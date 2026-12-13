@@ -8,6 +8,7 @@ import {
   type DictationLessonState,
   type DictationLineProblem,
   type DictationVoice,
+  type RequiredLineText,
 } from "@/core";
 
 export const LESSON_STATE_LABELS: Record<DictationLessonState, string> = {
@@ -66,8 +67,16 @@ export function lineProblemMessage(problem: DictationLineProblem): string {
       return `Cụm “${problem.phrase}” chưa có cách viết khác.`;
     case "blank-phrase":
       return `Cách viết “${problem.spelling}” chưa ghi cụm từ trong câu mà nó thay.`;
+    case "blank-part":
+      return `Bài đã đăng nên không được để trống ${REQUIRED_TEXT_LABELS[problem.part]}.`;
   }
 }
+
+const REQUIRED_TEXT_LABELS: Record<RequiredLineText, string> = {
+  speaker: "người nói",
+  english: "câu tiếng Anh",
+  vietnamese: "bản dịch tiếng Việt",
+};
 
 /**
  * Accepted Spellings as the Operator types them, one a line as

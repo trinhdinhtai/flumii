@@ -64,13 +64,10 @@ describe("Publishing a Dictation Lesson", () => {
     );
   });
 
-  it("keeps a published or hidden lesson, its lines and their audio from being changed", async () => {
+  it("keeps a published or hidden lesson's level, Collection and audio from being changed, and it from being deleted", async () => {
     const { operator, id } = await withPublished();
     const details = { collectionId: (await operator.getDictationLesson(id))!.collection.id, title: "New", level: "B1" } as const;
 
-    await expect(operator.editDictationLine(id, 0, line({ english: "Hi." }))).rejects.toThrow(
-      DictationLessonNotDraftError,
-    );
     await expect(operator.editDictationLessonDetails(id, details)).rejects.toThrow(DictationLessonNotDraftError);
     await expect(operator.generateDictationAudio(id)).rejects.toThrow(DictationLessonNotDraftError);
     await operator.hideDictationLesson(id);

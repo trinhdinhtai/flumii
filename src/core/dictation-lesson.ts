@@ -2,8 +2,10 @@ import { and, asc, count, eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine, tidyTitle } from "./content-text";
+import { DictationLineAudioError, speakDictationLine, TtsNotConfiguredError } from "./dictation-line-audio";
 import { dictationWords, findPhrase } from "./dictation-text";
 import { LEVELS, type Level } from "./passage";
+import { ACCENTS } from "./word-audio";
 
 export type DictationLessonState = "draft" | "published" | "hidden";
 /** Who wrote a Dictation Lesson: AI, or an Operator by hand. */
@@ -74,7 +76,9 @@ export type DictationLesson = {
 export type DictationLineProblem =
   | { kind: "blank-phrase"; spelling: string }
   | { kind: "phrase-not-in-line"; phrase: string }
-  | { kind: "blank-spelling"; phrase: string };
+  | { kind: "blank-spelling"; phrase: string }
+  /** A line of a published Dictation Lesson must keep this. */
+  | { kind: "blank-part"; part: RequiredLineText };
 
 /** Thrown when a Dictation Line's Accepted Spellings do not fit it. */
 export class DictationLineError extends Error {
@@ -84,7 +88,11 @@ export class DictationLineError extends Error {
   }
 }
 
-const LINE_PARTS = ["speaker", "english", "vietnamese", "audioUk", "audioUs"] as const;
+const LINE_TEXT = ["speaker", "english", "vietnamese"] as const;
+const LINE_PARTS = [...LINE_TEXT, "audioUk", "audioUs"] as const;
+
+/** Words a line of a published Dictation Lesson cannot be without. */
+export type RequiredLineText = (typeof LINE_TEXT)[number];
 
 /** A part of a Dictation Line a published Dictation Lesson needs. */
 export type DictationLinePart = (typeof LINE_PARTS)[number];
@@ -107,7 +115,7 @@ export class DictationLessonNotDraftError extends Error {
 }
 
 /** Dictation Lesson actions only an Operator may take. Reached through asOperator. */
-export function dictationLessonEditing({ db, clock }: CoreDeps) {
+export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
   return {
     /** Creates an empty draft Dictation Lesson written by hand. Returns its id. */
     async createDictationLesson(input: DictationLessonDetails): Promise<string> {
@@ -121,6 +129,19 @@ export function dictationLessonEditing({ db, clock }: CoreDeps) {
         await requireDraft(tx, id);
         await tx.update(schema.dictationLesson).set(details).where(eq(schema.dictationLesson.id, id));
       });
+    },
+
+    /**
+     * Changes the title of the Dictation Lesson `id`, whatever its state:
+     * a Learner's progress does not depend on it.
+     */
+    async renameDictationLesson(id: string, title: string): Promise<void> {
+      const renamed = await db
+        .update(schema.dictationLesson)
+        .set({ title: tidyTitle(title) })
+        .where(eq(schema.dictationLesson.id, id))
+        .returning({ id: schema.dictationLesson.id });
+      if (renamed.length === 0) throw new Error(`No Dictation Lesson "${id}"`);
     },
 
     /**
@@ -228,12 +249,19 @@ export function dictationLessonEditing({ db, clock }: CoreDeps) {
     },
 
     /**
-     * Replaces the line at `position` of the draft `lessonId`, checked as
-     * addDictationLine checks it. Changing its English or voice drops its
-     * audio.
+     * Replaces the line at `position` of `lessonId`, checked as
+     * addDictationLine checks it. In a draft, changing its English or voice
+     * drops its audio. In a published or hidden Lesson the line is changed
+     * in place and must keep its speaker, English and translation; new
+     * English or voice gets new audio first, and a DictationLineAudioError
+     * leaves the line as it was.
      */
     async editDictationLine(lessonId: string, position: number, input: DictationLineInput): Promise<void> {
       const line = checkLine(input);
+      if ((await lessonState(db, lessonId)) !== "draft") {
+        await editPublishedLine({ db, wordAudio }, lessonId, position, line);
+        return;
+      }
       await changeDraftLines(db, lessonId, (lines) => {
         requirePosition(lines, position);
         const old = lines[position];
@@ -386,6 +414,94 @@ async function requireDraft(db: Db, id: string): Promise<void> {
     .for("update");
   if (!row) throw new Error(`No Dictation Lesson "${id}"`);
   if (row.state !== "draft") throw new DictationLessonNotDraftError();
+}
+
+async function lessonState(db: Db, id: string): Promise<DictationLessonState> {
+  const [row] = await db
+    .select({ state: schema.dictationLesson.state })
+    .from(schema.dictationLesson)
+    .where(eq(schema.dictationLesson.id, id));
+  if (!row) throw new Error(`No Dictation Lesson "${id}"`);
+  return row.state;
+}
+
+/**
+ * Saves `line` over the line at `position` of the published or hidden
+ * Dictation Lesson `lessonId`, in place, so it keeps its id and the
+ * Learners' outcomes and Line Notes on it. New English or a new voice
+ * needs new audio: it is made in both accents first and saved with the
+ * words in one go, so Learners never hear audio that says other words.
+ */
+async function editPublishedLine(
+  { db, wordAudio }: Pick<CoreDeps, "db" | "wordAudio">,
+  lessonId: string,
+  position: number,
+  line: DictationLineInput,
+) {
+  const blank = LINE_TEXT.filter((part) => !line[part]);
+  if (blank.length > 0) throw new DictationLineError(blank.map((part) => ({ kind: "blank-part", part })));
+  // Another Operator may change the line's English or voice meanwhile: the
+  // save then matches nothing and starts again from the line as it is now.
+  for (let attempt = 0; attempt < 3; attempt++) {
+    if (await savePublishedLine({ db, wordAudio }, lessonId, position, line)) return;
+  }
+  throw new Error(`The Dictation Line at position ${position} kept changing while it was saved`);
+}
+
+/** One go of editPublishedLine. False when the line's English or voice changed before it was saved. */
+async function savePublishedLine(
+  { db, wordAudio }: Pick<CoreDeps, "db" | "wordAudio">,
+  lessonId: string,
+  position: number,
+  line: DictationLineInput,
+): Promise<boolean> {
+  const [old] = await db
+    .select()
+    .from(schema.dictationLine)
+    .where(and(eq(schema.dictationLine.lessonId, lessonId), eq(schema.dictationLine.position, position)));
+  if (!old) throw new Error(`No Dictation Line at position ${position}`);
+
+  const { speaker, voice, english, vietnamese, acceptedSpellings } = line;
+  const heard = old.english === english && old.voice === voice;
+  let audio: Partial<Pick<LineRow, "audioUk" | "audioUs">> = {};
+  if (!heard) {
+    if (!wordAudio) throw new TtsNotConfiguredError();
+    const made = await Promise.all(
+      ACCENTS.map(async (accent) => {
+        try {
+          return await speakDictationLine(db, wordAudio, english, accent, voice);
+        } catch (error) {
+          console.error(`No ${accent} audio for Dictation Line "${english}":`, error);
+          return null;
+        }
+      }),
+    );
+    const failed = ACCENTS.filter((_, i) => made[i] === null);
+    if (failed.length > 0) throw new DictationLineAudioError(failed);
+    const [audioUk, audioUs] = made;
+    audio = { audioUk, audioUs };
+  }
+  const saved = await db
+    .update(schema.dictationLine)
+    .set({
+      speaker,
+      voice,
+      english,
+      vietnamese,
+      acceptedSpellings,
+      pronunciations: wordsOf(english, line.pronunciations ?? old.pronunciations),
+      ...audio,
+    })
+    .where(
+      and(
+        eq(schema.dictationLine.id, old.id),
+        // The audio kept or made is right only for the English and voice read above.
+        eq(schema.dictationLine.english, old.english),
+        eq(schema.dictationLine.voice, old.voice),
+      ),
+    )
+    .returning({ id: schema.dictationLine.id });
+  return saved.length > 0;
 }
 
 async function readLines(db: Db, lessonId: string): Promise<LineRow[]> {

@@ -55,6 +55,8 @@ function describeLineProblem(problem: DictationLineProblem): string {
       return `the accepted spelling's phrase "${problem.phrase}" is not in the line`;
     case "blank-spelling":
       return `the accepted spelling of "${problem.phrase}" is blank`;
+    case "blank-part":
+      return `the line's ${problem.part} is blank`;
   }
 }
 
