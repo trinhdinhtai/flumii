@@ -2,6 +2,7 @@ import { and, asc, count, eq, inArray, type SQL } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { Accent, CoreDeps, Db } from ".";
 import type { AcceptedSpelling } from "./dictation-lesson";
+import { readLineNotes } from "./dictation-note";
 import { foldName } from "./folded-name";
 import { readProgress, readStandings, type DictationProgress, type DictationStanding } from "./dictation-run";
 import type { Level } from "./passage";
@@ -71,6 +72,8 @@ export type DictationLineToStudy = {
   pronunciations: Record<string, Record<Accent, SaidWord>>;
   /** The URL of the line said in the Learner's accent. */
   audio: string;
+  /** The Learner's Line Note on it; empty when they have none. */
+  note: string;
 };
 
 export type OpenedDictationLesson = {
@@ -228,6 +231,7 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
       const opened = { ...rest, accent };
       const lines = await db
         .select({
+          id: schema.dictationLine.id,
           position: schema.dictationLine.position,
           speaker: schema.dictationLine.speaker,
           english: schema.dictationLine.english,
@@ -239,9 +243,10 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
         .from(schema.dictationLine)
         .where(eq(schema.dictationLine.lessonId, lessonId))
         .orderBy(asc(schema.dictationLine.position));
+      const notes = await readLineNotes(db, learnerId, lines.map(({ id }) => id));
       return {
         ...opened,
-        lines: lines.map((line) => {
+        lines: lines.map(({ id, ...line }) => {
           // Publishing requires it, and published lines do not change.
           if (line.audio === null) throw new Error(`No ${accent} audio for line ${line.position} of "${lessonId}"`);
           const pronunciations = Object.fromEntries(
@@ -253,7 +258,7 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
               },
             ]),
           );
-          return { ...line, pronunciations, audio: line.audio };
+          return { ...line, pronunciations, audio: line.audio, note: notes.get(id) ?? "" };
         }),
         progress: await readProgress(db, learnerId, lessonId),
         nextLessonId: await nextLessonId(db, collectionId, lessonId),

@@ -752,3 +752,23 @@ export const dictationLineOutcome = pgTable(
   },
   (t) => [primaryKey({ columns: [t.runId, t.lineId] })],
 );
+
+/**
+ * A Line Note: what a Learner wrote down for themself about a Dictation
+ * Line. It belongs to the line, not to a Dictation Run, so it stays when
+ * they redo the Lesson. A line has none rather than a blank one.
+ */
+export const dictationLineNote = pgTable(
+  "dictation_line_note",
+  {
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    lineId: uuid("line_id")
+      .notNull()
+      .references(() => dictationLine.id, { onDelete: "cascade" }),
+    text: text("text").notNull(),
+    updatedAt: timestamp("updated_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.learnerId, t.lineId] })],
+);

@@ -209,6 +209,10 @@ Mỗi từ của Dictation Line có thể kèm cách đọc: IPA giọng Anh và
 
 _Tránh_: Sentence (chỉ dùng cho Passage); Name Hint (gợi ý tên riêng, đã bỏ).
 
+## Line Note (Ghi chú)
+
+Điều một **Learner** tự ghi lại cho mình về một **Dictation Line**, ví dụ từ hay nghe nhầm hay cách nối âm. Trên giao diện gọi là "ghi chú", nằm ngay dưới câu và chỉ hiện khi câu đã xong (gõ đúng hoặc bỏ qua câu), vì ghi chú thường có chữ của đáp án. Mỗi Learner có nhiều nhất một Line Note cho mỗi câu, dài tối đa 1000 ký tự, và chỉ mình họ thấy. Line Note gắn với câu chứ không gắn với **Dictation Run**: làm lại bài vẫn còn. Xoá hết chữ là xoá ghi chú.
+
 ## Dictation Run (Lần làm bài)
 
 Một lần một **Learner** làm một **Dictation Lesson** từ đầu. Dictation Run **hoàn thành** khi không còn **Dictation Line** nào chưa làm; số lần hoàn thành của bài là số Dictation Run đã hoàn thành. Làm lại cả bài là bắt đầu Dictation Run mới. Làm lại riêng các câu đã xem đáp án thì không tạo Dictation Run và không đổi kết quả cũ.
