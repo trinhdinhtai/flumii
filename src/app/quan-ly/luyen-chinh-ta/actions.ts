@@ -11,6 +11,7 @@ import {
   type DictationBatch,
   type DictationBatchEstimate,
   type DictationDraftResult,
+  DictationLineAudioError,
   DictationLineError,
   DuplicateDictationCollectionError,
   TtsNotConfiguredError,
@@ -19,7 +20,12 @@ import {
 } from "@/core";
 import { requireOperator } from "@/server/session";
 import { isLevel, isUuid } from "../bai-doc/labels";
-import { audioFailureMessage, lineProblemMessage, publishBlockerMessage } from "./labels";
+import {
+  audioFailureMessage,
+  lineAudioMessage,
+  lineProblemMessage,
+  publishBlockerMessage,
+} from "./labels";
 
 export type FormState = { error: string | null };
 
@@ -137,6 +143,22 @@ export async function saveLessonDetailsAction(
   return { error: null, saved: true };
 }
 
+/** Changes the title of the Dictation Lesson `id`, published or not. */
+export async function renameLessonAction(
+  id: string,
+  _previous: FormState & { saved?: boolean },
+  formData: FormData,
+): Promise<FormState & { saved?: boolean }> {
+  const operator = await requireOperator();
+  try {
+    await operator.renameDictationLesson(id, String(formData.get("title") ?? ""));
+  } catch (error) {
+    return { error: detailsError(error) };
+  }
+  refresh();
+  return { error: null, saved: true };
+}
+
 export async function deleteLessonAction(id: string, collectionSlug: string): Promise<void> {
   const operator = await requireOperator();
   await operator.deleteDictationLesson(id);
@@ -146,8 +168,9 @@ export async function deleteLessonAction(id: string, collectionSlug: string): Pr
 export type LineState = { errors: string[] };
 
 /**
- * Saves `input` as the line at `position` of the draft `lessonId`, or as a
- * new last line when `position` is null. Returns why it cannot be saved.
+ * Saves `input` as the line at `position` of `lessonId`, or as a new last
+ * line of the draft when `position` is null. Returns why it cannot be
+ * saved, including new audio a published line could not get.
  */
 export async function saveLineAction(
   lessonId: string,
@@ -161,6 +184,12 @@ export async function saveLineAction(
   } catch (error) {
     if (error instanceof DictationLineError) {
       return { errors: error.problems.map(lineProblemMessage) };
+    }
+    if (error instanceof DictationLineAudioError) {
+      return { errors: [lineAudioMessage(error.accents)] };
+    }
+    if (error instanceof TtsNotConfiguredError) {
+      return { errors: ["Chưa cấu hình dịch vụ đọc giọng nên chưa đổi được câu tiếng Anh hay giọng."] };
     }
     throw error;
   }
