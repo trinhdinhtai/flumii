@@ -265,3 +265,37 @@
   }
 }
 
+/* The mascot on the way out of a lesson: a heart floating up when it
+   beams, and its tears when it is sad. See src/components/exit-lesson.tsx. */
+@keyframes heart-float {
+  from {
+    transform: translateY(8px) scale(0.4);
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-14px) scale(1) rotate(12deg);
+    opacity: 0;
+  }
+}
+@keyframes tear-drop {
+  from {
+    transform: translateY(-4px);
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  to {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+}
+@keyframes tear-stream {
+  50% {
+    transform: translateY(1.5px) scaleY(1.06);
+    opacity: 0.8;
+  }
+}

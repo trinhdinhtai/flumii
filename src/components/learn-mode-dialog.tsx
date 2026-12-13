@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useLayoutEffect, useState, useSyncExternalStore, type ReactNode } from "react";
+import { useLayoutEffect, useState, type ReactNode } from "react";
 import { ChevronRight, GraduationCap, List, Zap } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import {
@@ -21,6 +21,7 @@ import {
   DrawerTrigger,
 } from "@/components/ui/drawer";
 import { MODES, type LessonMode } from "@/lib/lesson";
+import { useTouchLayout } from "@/hooks/use-touch-layout";
 
 const option =
   "group flex items-start gap-3 rounded-xl p-4 outline-none transition-colors focus-visible:ring-3 focus-visible:ring-ring/50";
@@ -28,29 +29,6 @@ const option =
 /** The default way to learn stands out: tinted, with a filled icon. */
 const defaultOption = `${option} bg-primary/5 ring-2 ring-primary/50 hover:bg-primary/10`;
 const otherOption = `${option} ring-1 ring-foreground/10 hover:bg-muted/60 hover:ring-primary/30`;
-
-/** Phones and tablets held upright: below Tailwind's lg breakpoint. */
-const TOUCH_QUERY = "(max-width: 1023px)";
-
-function subscribeToTouch(onChange: () => void) {
-  const mql = window.matchMedia(TOUCH_QUERY);
-  mql.addEventListener("change", onChange);
-  return () => mql.removeEventListener("change", onChange);
-}
-
-/**
- * Whether the screen is a phone's or an upright tablet's, where the choice
- * rises from the bottom within reach of a thumb. The server renders the
- * dialog; nothing is open until a click, so the swap after hydration is
- * not seen.
- */
-function useTouchLayout() {
-  return useSyncExternalStore(
-    subscribeToTouch,
-    () => window.matchMedia(TOUCH_QUERY).matches,
-    () => false,
-  );
-}
 
 /** What the dialog says above its choices, when learning or practicing. */
 const DESCRIPTIONS = {
