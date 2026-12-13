@@ -134,12 +134,15 @@ function useLessonKeys(onKey: (event: KeyboardEvent) => void) {
   }, []);
 }
 
-/** The key a button answers to, on it; left out on a touch screen, which has none. */
+/**
+ * The key a button answers to, on it; left out on a touch screen, which has none, and on
+ * a narrow one, which is most likely a phone, as the Rating keys in Ôn tập are.
+ */
 export function KeyHint({ children }: { children: ReactNode }) {
   return (
     <Kbd
       aria-hidden
-      className="ml-1 bg-transparent text-current opacity-75 ring-1 ring-current/30 pointer-coarse:hidden"
+      className={cn(keycap, "ml-1 max-sm:hidden pointer-coarse:hidden")}
     >
       {children}
     </Kbd>
@@ -589,9 +592,13 @@ function Feedback({ correct, children }: { correct: boolean; children: ReactNode
   );
 }
 
-/** A key on a button, in the button's own colour: the Quiz options' A–D and the Rating keys in Ôn tập. */
+/**
+ * A key on a button, in the button's own colour: the Quiz options' A–D, the Rating keys in
+ * Ôn tập and every KeyHint. Its fill is tinted from that colour too, not paper, which
+ * would sit as a dark block on a filled button.
+ */
 export const keycap =
-  "bg-background/80 font-semibold text-current shadow-[0_1px_0_0] shadow-current/20 ring-1 ring-current/25";
+  "bg-current/10 font-semibold text-current shadow-[0_1px_0_0] shadow-current/20 ring-1 ring-current/25";
 
 const OPTION_KEYS = ["A", "B", "C", "D"];
 
