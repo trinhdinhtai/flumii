@@ -23,7 +23,7 @@ describe("Choosing a Dictation Lesson", () => {
     const collections = await core.dictationCollections(learnerId);
 
     expect(collections.map(({ name, lessonCount, completedCount }) => [name, lessonCount, completedCount]).slice(0, 4)).toEqual([
-      ["Truyện ngắn", 0, 0],
+      ["Đoạn văn ngắn", 0, 0],
       ["Hội thoại", 2, 1],
       ["Truyện thiếu nhi", 0, 0],
       ["Luyện nghe kiểu TOEIC", 0, 0],

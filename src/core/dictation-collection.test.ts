@@ -16,7 +16,7 @@ describe("Dictation Collection", () => {
     const collections = await operator.listDictationCollections();
 
     expect(collections.map(({ slug, name, lessonCount }) => ({ slug, name, lessonCount }))).toEqual([
-      { slug: "truyen-ngan", name: "Truyện ngắn", lessonCount: 0 },
+      { slug: "truyen-ngan", name: "Đoạn văn ngắn", lessonCount: 0 },
       { slug: "hoi-thoai", name: "Hội thoại", lessonCount: 0 },
       { slug: "truyen-thieu-nhi", name: "Truyện thiếu nhi", lessonCount: 0 },
       { slug: "toeic", name: "Luyện nghe kiểu TOEIC", lessonCount: 0 },
