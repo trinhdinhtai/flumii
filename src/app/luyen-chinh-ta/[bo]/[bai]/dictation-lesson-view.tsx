@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import type { DictationOutcome, OpenedDictationLesson } from "@/core";
 import { DictationResult } from "./dictation-result";
 import { DictationView } from "./dictation-view";
+import { useLineNotes } from "./line-note";
 import { useDictationRun, withOutcome } from "./use-dictation-run";
 
 /** What the Learner is at: the run's lines, its result, or again the lines they saw the answer of. */
@@ -21,6 +22,7 @@ type Stage = "lines" | "just-done" | "result" | "seen-lines";
  */
 export function DictationLessonView({ lesson }: { lesson: OpenedDictationLesson }) {
   const run = useDictationRun(lesson.id, lesson.progress);
+  const lineNotes = useLineNotes(lesson.id, lesson.lines);
   const [stage, setStage] = useState<Stage>(run.complete ? "result" : "lines");
 
   const notice = run.problem && (
@@ -51,6 +53,8 @@ export function DictationLessonView({ lesson }: { lesson: OpenedDictationLesson 
         outcomes={run.outcomes}
         notice={notice}
         finishLabel="Xem kết quả"
+        notes={lineNotes.notes}
+        onSaveNote={lineNotes.save}
         onAnswer={run.record}
         onFinish={() => {
           playFeedback("done");
@@ -64,6 +68,7 @@ export function DictationLessonView({ lesson }: { lesson: OpenedDictationLesson 
       <SeenLines
         lesson={lesson}
         lines={lesson.lines.filter((_, i) => run.outcomes[i] === "answer-seen")}
+        lineNotes={lineNotes}
         notice={notice}
         onFinish={() => setStage("result")}
       />
@@ -90,11 +95,13 @@ export function DictationLessonView({ lesson }: { lesson: OpenedDictationLesson 
 function SeenLines({
   lesson,
   lines,
+  lineNotes,
   notice,
   onFinish,
 }: {
   lesson: OpenedDictationLesson;
   lines: OpenedDictationLesson["lines"];
+  lineNotes: ReturnType<typeof useLineNotes>;
   notice: ReactNode;
   onFinish: () => void;
 }) {
@@ -108,6 +115,8 @@ function SeenLines({
       outcomes={outcomes}
       notice={notice}
       finishLabel="Về kết quả"
+      notes={lineNotes.notes}
+      onSaveNote={lineNotes.save}
       onAnswer={(index, { outcome }) => setOutcomes((before) => withOutcome(before, index, outcome))}
       onFinish={onFinish}
     />

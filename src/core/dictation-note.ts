@@ -1,9 +1,9 @@
 import { and, eq, inArray } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
+import { LINE_NOTE_MAX_LENGTH } from "./dictation-note-limit";
 
-/** The most characters a Line Note keeps. */
-export const LINE_NOTE_MAX_LENGTH = 1000;
+export { LINE_NOTE_MAX_LENGTH };
 
 /** Thrown when a Line Note is longer than LINE_NOTE_MAX_LENGTH. */
 export class LineNoteTooLongError extends Error {

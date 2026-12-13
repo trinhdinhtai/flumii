@@ -40,6 +40,7 @@ import { NARRATOR } from "@/core/dictation-writer";
 import { cn } from "@/lib/utils";
 import { MistakeFeedback, MistakeMark } from "./mistake-feedback";
 import { setDictationSetting, useDictationSetting } from "./dictation-settings";
+import { LineNote } from "./line-note";
 import { ListeningSettings } from "./listening-settings";
 import { useDictationKeys } from "./use-dictation-keys";
 import { useLinePlayer } from "./use-line-player";
@@ -95,6 +96,8 @@ export function DictationView({
   outcomes,
   notice,
   finishLabel,
+  notes,
+  onSaveNote,
   onAnswer,
   onFinish,
 }: {
@@ -110,6 +113,10 @@ export function DictationView({
   notice?: ReactNode;
   /** The button that calls `onFinish`. */
   finishLabel: string;
+  /** The Learner's Line Notes, by line position in the lesson. */
+  notes: Record<number, string>;
+  /** Saves the note on the line at a position in the lesson; the error, or null once saved. */
+  onSaveNote: (position: number, text: string) => Promise<string | null>;
   /** Called with the index in `lines` of one typed right, or whose answer was just seen. */
   onAnswer: (index: number, answer: DictationAnswer) => void;
   /** Called when the Learner goes on with no line left to do. */
@@ -460,6 +467,16 @@ export function DictationView({
                   onReveal={reveal}
                   onShowWhole={showWhole}
                   onSkip={skip}
+                />
+              )}
+
+              {/* Only once the line is done: a note most often has words of the answer. */}
+              {right && (
+                <LineNote
+                  key={line.position}
+                  note={notes[line.position] ?? ""}
+                  onSave={(text) => onSaveNote(line.position, text)}
+                  answer={input}
                 />
               )}
             </section>
