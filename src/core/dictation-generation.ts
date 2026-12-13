@@ -50,10 +50,19 @@ function requireWriter(writer: DictationWriter | undefined): DictationWriter {
 
 /** The style of each Dictation Collection made with the app, by slug (its slug never changes). */
 const STYLES: Record<string, DictationStyle> = {
-  "hoi-thoai": "conversation",
   "truyen-ngan": "story",
+  "hoi-thoai": "conversation",
+  "truyen-thieu-nhi": "kids-story",
   toeic: "toeic",
   ielts: "ielts",
+  "video-ngau-nhien": "video",
+  "tin-tuc": "news",
+  ted: "ted",
+  toefl: "toefl",
+  oet: "oet",
+  ipa: "ipa",
+  "con-so": "numbers",
+  "danh-van-ten": "spelling",
 };
 
 /** The brief for `batch`, after checking its count and Collection. */
@@ -187,7 +196,8 @@ export type DictationDraftResult = {
 /**
  * The lesson, tidied, when it has a title, DICTATION_LINES lines and every
  * line a speaker, a voice, a translation and English of `words` words; a
- * conversation must have two speakers and a story a NARRATOR. Otherwise null. A speaker
+ * conversation must have two speakers and a story, for children or not, a
+ * NARRATOR. Otherwise null. A speaker
  * keeps the voice of their first line throughout. Accepted Spellings that
  * do not fit their line are dropped rather than failing the lesson: an
  * Operator can add them back.
@@ -222,6 +232,6 @@ function checkedLesson(
     });
   }
   if (style === "conversation" && voices.size !== 2) return null;
-  if (style === "story" && !voices.has(NARRATOR)) return null;
+  if ((style === "story" || style === "kids-story") && !voices.has(NARRATOR)) return null;
   return { title, lines };
 }

@@ -126,6 +126,24 @@ describe("Drafting Dictation Lessons unlike those a Collection has", () => {
     expect(writer.calls[0]).toMatchObject({ avoid: expect.not.arrayContaining(["Thuê nhà"]) });
   });
 
+  it.each([
+    ["truyen-thieu-nhi", "kids-story"],
+    ["video-ngau-nhien", "video"],
+    ["tin-tuc", "news"],
+    ["ted", "ted"],
+    ["toefl", "toefl"],
+    ["oet", "oet"],
+    ["ipa", "ipa"],
+    ["con-so", "numbers"],
+    ["danh-van-ten", "spelling"],
+  ] as const)("asks AI for lessons in the style of the launch Collection %s", async (slug, style) => {
+    const { operator, writer, collection } = await withWriter();
+
+    await operator.generateDictationLessons({ collectionId: collection(slug).id, level: "B1", count: 1 });
+
+    expect(writer.calls[0]).toMatchObject({ kind: "plan", style });
+  });
+
   it("gives a Collection an Operator added its own name and no set style", async () => {
     const { operator, writer } = await withWriter();
     const business = await operator.createDictationCollection("Tiếng Anh thương mại");

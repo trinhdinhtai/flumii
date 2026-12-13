@@ -185,7 +185,7 @@ Cách luyện nghe: Learner nghe từng **Dictation Line** rồi gõ lại đún
 
 ## Dictation Collection (Bộ bài nghe)
 
-Nhóm các **Dictation Lesson** cùng loại, ví dụ Hội thoại, Truyện ngắn, Luyện nghe kiểu TOEIC. Do **Operator** quản lý. Dictation Collection nói về loại bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
+Nhóm các **Dictation Lesson** cùng loại, ví dụ Hội thoại, Truyện ngắn, Luyện nghe kiểu TOEIC. Ứng dụng có sẵn 13 bộ, theo thứ tự: Truyện ngắn, Hội thoại, Truyện thiếu nhi, Luyện nghe kiểu TOEIC, Luyện nghe kiểu IELTS, Video ngẫu nhiên, Tin tức, TED, Luyện nghe kiểu TOEFL, Tiếng Anh y khoa (OET), Phát âm IPA, Con số, Đánh vần tên riêng. **Operator** vẫn thêm, đổi tên, đổi thứ tự hay xoá được. Mỗi bộ có sẵn có một kiểu bài riêng để AI soạn đúng loại, gắn với slug của bộ nên vẫn giữ khi đổi tên; bộ Operator thêm sau thì AI soạn theo tên. Dictation Collection nói về loại bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
 
 _Tránh_: chủ đề.
 

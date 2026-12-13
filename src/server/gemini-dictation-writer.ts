@@ -41,8 +41,26 @@ const STYLE_GUIDE: Record<DictationStyle, string> = {
     `Each lesson is a short story told by one narrator; use the speaker "${NARRATOR}" for every line. A character may speak in a line of the narration.`,
   toeic:
     "Each lesson imitates a TOEIC listening task, newly written: a workplace conversation between two people, or a short talk such as an announcement, voicemail or tour by one speaker. Never copy a real TOEIC question.",
+  "kids-story":
+    `Each lesson is a short, gentle story for children, told by one narrator with simple words and a clear happy ending; use the speaker "${NARRATOR}" for every line. A character may speak in a line of the narration.`,
   ielts:
     "Each lesson imitates an IELTS listening section, newly written: an everyday conversation, a talk on a social topic, or an academic discussion or lecture. Never copy a real IELTS recording.",
+  toefl:
+    "Each lesson imitates a TOEFL listening task, newly written: a campus conversation between a student and a professor or staff member, or part of an academic lecture by one speaker. Never copy a real TOEFL recording.",
+  oet:
+    "Each lesson imitates an OET listening task, newly written: a consultation between a health professional and a patient, or a short talk on a health topic by one speaker. Use common medical words a patient or nurse would hear; no drug brand names.",
+  video:
+    "Each lesson sounds like the speech of a short online video on an everyday topic, such as a vlog, a cooking clip or a how-to, newly written: one speaker talking to the camera, or two talking together.",
+  news:
+    "Each lesson is a short news report read by one news presenter, newly written about an invented, harmless event: no real people, places in the news or current events.",
+  ted:
+    "Each lesson is part of a short inspiring talk in the style of a TED talk, newly written: one speaker sharing an idea or a personal story with an audience. Never copy or adapt a real talk.",
+  ipa:
+    "Each lesson trains the ear on English sounds Vietnamese learners often confuse, such as ship and sheep, or the final sounds of words like rice and rise: natural sentences that put such words side by side. One speaker, or two in a conversation.",
+  numbers:
+    "Each lesson trains the ear on numbers, unlike the general rule: prices, times, dates, phone numbers, ages and amounts in everyday situations, one speaker or two. Write each number as people write it, in digits, such as 15, $3.50, 7:45 or 0912 345 678, so that it is read aloud clearly, and add an accepted spelling with the number in words, such as fifteen.",
+  spelling:
+    "Each lesson trains the ear on spelling, unlike the general rule: people give a name, an email or an address and spell the harder words of it letter by letter, written as capital letters joined by hyphens, such as \"My surname is Nguyen, N-G-U-Y-E-N.\" The name may be uncommon, since it is spelled out. One speaker, or two in a conversation.",
   other:
     "Write lessons that fit the collection's name. Use one speaker for a talk or story and two for a conversation.",
 };
