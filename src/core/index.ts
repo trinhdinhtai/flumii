@@ -276,6 +276,7 @@ export type {
   DictationLessonToStudy,
   DictationLineToStudy,
   OpenedDictationLesson,
+  SaidWord,
   UnfinishedDictationLesson,
 } from "./dictation";
 export { DictationLineNotRightError } from "./dictation-run";
@@ -317,4 +318,5 @@ export type {
   DictationPublishBlocker,
   DictationPublishResult,
   DictationVoice,
+  WordPronunciation,
 } from "./dictation-lesson";

@@ -205,6 +205,8 @@ Một câu trong **Dictation Lesson**, đủ ngắn để nghe một lượt r�
 
 Tên riêng trong Dictation Line chỉ là tên phổ biến, nghe sao viết vậy (Tom, Anna, Ben): không có gợi ý tên riêng, nên Learner phải tự viết được mọi từ mình nghe.
 
+Mỗi từ của Dictation Line có thể kèm cách đọc: IPA giọng Anh và giọng Mỹ, cùng audio của riêng từ đó. Sau khi làm xong câu, Learner bấm vào từ để nghe và xem cả hai giọng. Audio từng từ là giọng đọc chung với **Word**: từ đã có trong Kho từ vựng thì dùng lại file của Word đó, nên có thể khác giọng người nói trong câu. Từ chỉ có trong Dictation Line không trở thành Word.
+
 _Tránh_: Sentence (chỉ dùng cho Passage); Name Hint (gợi ý tên riêng, đã bỏ).
 
 ## Dictation Run (Lần làm bài)

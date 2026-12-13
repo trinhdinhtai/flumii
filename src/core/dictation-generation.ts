@@ -229,6 +229,8 @@ function checkedLesson(
       acceptedSpellings: (line.acceptedSpellings ?? [])
         .map(({ phrase, spelling }) => ({ phrase: tidyLine(phrase ?? ""), spelling: tidyLine(spelling ?? "") }))
         .filter(({ phrase, spelling }) => spelling && findPhrase(english, phrase) >= 0),
+      // Kept for the words the line has: see checkLine.
+      pronunciations: line.pronunciations ?? [],
     });
   }
   if (style === "conversation" && voices.size !== 2) return null;

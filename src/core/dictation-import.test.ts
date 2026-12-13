@@ -23,6 +23,7 @@ function lessonFile(overrides: Record<string, unknown> = {}, source = "content/d
           vietnamese: "Mẹ tôi không thích tuyết.",
           audio: "dictation/short-stories/first-snowfall/01.mp3",
           acceptedSpellings: [{ phrase: "mom", spelling: "mum" }],
+          pronunciations: [{ word: "doesn't", uk: "ˈdʌznt", us: "ˈdʌzənt" }],
         },
         {
           speaker: "Người kể",
@@ -69,12 +70,14 @@ describe("Dictation Lesson import", () => {
         speaker: "Người kể",
         english: "My mom doesn't like the snow.",
         acceptedSpellings: [{ phrase: "mom", spelling: "mum" }],
+        pronunciations: [{ word: "doesnt", uk: "ˈdʌznt", us: "ˈdʌzənt" }],
         audioUk: `${AUDIO}/dictation/short-stories/first-snowfall/01.mp3`,
         audioUs: `${AUDIO}/dictation/short-stories/first-snowfall/01.mp3`,
       },
       {
         position: 1,
         acceptedSpellings: [],
+        pronunciations: [],
         audioUk: `${AUDIO}/dictation/short-stories/first-snowfall/02-uk.mp3`,
         audioUs: `${AUDIO}/dictation/short-stories/first-snowfall/02-us.mp3`,
       },
@@ -134,6 +137,19 @@ describe("Dictation Lesson import", () => {
 
     expect(await problemsOf([file])).toEqual([
       `${file.source}: lines[0]: the accepted spelling's phrase "dad" is not in the line`,
+    ]);
+  });
+
+  it("refuses a pronunciation of a word the line does not have, or with an accent left blank", async () => {
+    const file = lessonFile();
+    const [first] = (file.content as { lines: Record<string, unknown>[] }).lines;
+    first.pronunciations = [{ word: "rain", uk: "reɪn", us: "reɪn" }];
+    const blank = lessonFile({}, "b.json");
+    (blank.content as { lines: Record<string, unknown>[] }).lines[1].pronunciations = [{ word: "snowed", uk: "snəʊd", us: " " }];
+
+    expect(await problemsOf([file, blank])).toEqual([
+      `${file.source}: lines[0].pronunciations: "rain" is not a word of the line`,
+      "b.json: lines[1].pronunciations: must be a list of { word, uk, us }, none blank",
     ]);
   });
 

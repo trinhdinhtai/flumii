@@ -17,6 +17,13 @@ function tokens(text: string): Token[] {
   return found;
 }
 
+/** Each word of `text` as Dictation compares it, with how it was first written there, as "doesn't" for "doesnt". */
+export function writtenWords(text: string): Map<string, string> {
+  const written = new Map<string, string>();
+  for (const { word, raw } of tokens(text)) if (!written.has(word)) written.set(word, raw);
+  return written;
+}
+
 /**
  * The words of a Dictation Line as Dictation compares them: letter case,
  * punctuation, apostrophes (straight, curly or alike) and extra spaces do not

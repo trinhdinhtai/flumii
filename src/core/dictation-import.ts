@@ -11,6 +11,7 @@ import {
   type DictationLineProblem,
   type DictationVoice,
 } from "./dictation-lesson";
+import { dictationWords } from "./dictation-text";
 import { LEVELS, type Level } from "./passage";
 
 /** Thrown, with nothing imported, when any Dictation Lesson file is wrong. */
@@ -80,7 +81,7 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
     lines.forEach((line: unknown, i) => {
       const at = `lines[${i}]`;
       if (!isObject(line)) return problem(at, "must be an object");
-      const { speaker, voice, english, vietnamese, audio, acceptedSpellings = [] } = line;
+      const { speaker, voice, english, vietnamese, audio, acceptedSpellings = [], pronunciations = [] } = line;
       const lineBefore = problems.length;
       for (const [name, value] of Object.entries({ speaker, english, vietnamese })) {
         if (!isText(value)) problem(`${at}.${name}`, "must not be blank");
@@ -97,6 +98,18 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
         Array.isArray(acceptedSpellings) &&
         acceptedSpellings.every((s) => isObject(s) && typeof s.phrase === "string" && typeof s.spelling === "string");
       if (!spellingsOk) problem(`${at}.acceptedSpellings`, "must be a list of { phrase, spelling }");
+      const pronunciationsOk =
+        Array.isArray(pronunciations) &&
+        pronunciations.every((p) => isObject(p) && isText(p.word) && isText(p.uk) && isText(p.us));
+      if (!pronunciationsOk) problem(`${at}.pronunciations`, "must be a list of { word, uk, us }, none blank");
+      else if (isText(english)) {
+        // A word written by hand that the line does not have is a slip, not something to drop.
+        const words = new Set(dictationWords(english));
+        for (const { word } of pronunciations as { word: string }[]) {
+          const [key, ...more] = dictationWords(word);
+          if (!key || more.length > 0 || !words.has(key)) problem(`${at}.pronunciations`, `"${word}" is not a word of the line`);
+        }
+      }
       if (problems.length > lineBefore) return;
 
       try {
@@ -106,6 +119,7 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
           english: english as string,
           vietnamese: vietnamese as string,
           acceptedSpellings: acceptedSpellings as DictationLineInput["acceptedSpellings"],
+          pronunciations: pronunciations as DictationLineInput["pronunciations"],
         });
         checked.push({ ...input, audio: { uk: keys.uk as string, us: keys.us as string } });
       } catch (error) {
@@ -195,6 +209,7 @@ export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
               ...line,
               lessonId: created.id,
               position,
+              pronunciations: line.pronunciations ?? [],
               audioUk: `${base}/${audio.uk}`,
               audioUs: `${base}/${audio.us}`,
             })),

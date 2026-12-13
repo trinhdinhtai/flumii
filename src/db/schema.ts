@@ -651,6 +651,18 @@ export const dictationLesson = pgTable(
 export type AcceptedSpellingRow = { phrase: string; spelling: string };
 
 /**
+ * How a word of a Dictation Line is said, in IPA, in a British and an
+ * American accent, with the audio of the word said on its own once made.
+ */
+export type WordPronunciationRow = {
+  word: string;
+  uk: string;
+  us: string;
+  audioUk?: string | null;
+  audioUs?: string | null;
+};
+
+/**
  * A Dictation Line: one line of a Dictation Lesson, said by `speaker` in a
  * male or female voice, with audio in a British and an American accent
  * (ADR 0008). Once the Lesson is published, (Lesson, position)
@@ -671,6 +683,11 @@ export const dictationLine = pgTable(
     acceptedSpellings: jsonb("accepted_spellings")
       .$type<AcceptedSpellingRow[]>()
       .notNull(),
+    /** How each word of `english` is said, in order; empty when not known. */
+    pronunciations: jsonb("pronunciations")
+      .$type<WordPronunciationRow[]>()
+      .notNull()
+      .default([]),
     /** The line said in a British accent in its voice; null until made. */
     audioUk: text("audio_uk"),
     /** The line said in an American accent in its voice; null until made. */

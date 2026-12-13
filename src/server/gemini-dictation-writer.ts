@@ -21,8 +21,8 @@ const ESTIMATE = {
   planInput: 1_000,
   planOutputPerScenario: 40,
   writeInput: 1_000,
-  /** One line with its speaker, voice, Vietnamese, spellings and the JSON around them. */
-  outputPerLine: 120,
+  /** One line with its speaker, voice, Vietnamese, spellings, the IPA of its words and the JSON around them. */
+  outputPerLine: 280,
   /** What the model spends thinking before it answers. */
   thinking: 1_000,
 };
@@ -84,8 +84,16 @@ const LINE_SCHEMA = {
         required: ["phrase", "spelling"],
       },
     },
+    pronunciations: {
+      type: "array",
+      items: {
+        type: "object",
+        properties: { word: { type: "string" }, uk: { type: "string" }, us: { type: "string" } },
+        required: ["word", "uk", "us"],
+      },
+    },
   },
-  required: ["speaker", "voice", "english", "vietnamese", "acceptedSpellings"],
+  required: ["speaker", "voice", "english", "vietnamese", "acceptedSpellings", "pronunciations"],
 };
 
 const isStrings = (value: unknown): value is string[] =>
@@ -101,7 +109,12 @@ function isLine(value: unknown): value is WrittenDictationLine {
     Array.isArray(line.acceptedSpellings) &&
     line.acceptedSpellings.every(
       (s) => typeof s?.phrase === "string" && typeof s?.spelling === "string",
-    )
+    ) &&
+    (line.pronunciations === undefined ||
+      (Array.isArray(line.pronunciations) &&
+        line.pronunciations.every(
+          (p) => typeof p?.word === "string" && typeof p?.uk === "string" && typeof p?.us === "string",
+        )))
   );
 }
 
@@ -159,6 +172,7 @@ For each line give:
 - english: the line;
 - vietnamese: its translation;
 - acceptedSpellings: other ways to write a run of words in the line that sound the same and are just as right, such as {"phrase": "colour", "spelling": "color"} or {"phrase": "ten", "spelling": "10"}. "phrase" is copied exactly from the line. Never give a different wording, such as "it is" for "it's".
+- pronunciations: every word of the line in order, each once, as {"word": the word as written in the line, "uk": its IPA in a British accent, "us": its IPA in an American accent}, without slashes or brackets, such as {"word": "doesn't", "uk": "ˈdʌznt", "us": "ˈdʌzənt"}. Give the form the word has in the line, such as "snowed", and how it is said on its own.
 Also give the lesson a short Vietnamese title.`,
         schema: {
           type: "object",

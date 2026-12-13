@@ -1,4 +1,4 @@
-import type { AcceptedSpelling, DictationVoice } from "./dictation-lesson";
+import type { AcceptedSpelling, DictationVoice, WordPronunciation } from "./dictation-lesson";
 import type { Level } from "./passage";
 import type { Written } from "./passage-writer";
 
@@ -43,6 +43,8 @@ export type WrittenDictationLine = {
   english: string;
   vietnamese: string;
   acceptedSpellings: AcceptedSpelling[];
+  /** How each word of the line is said, in IPA; AI may leave it out. */
+  pronunciations?: WordPronunciation[];
 };
 
 /** A Dictation Lesson as written by AI. */

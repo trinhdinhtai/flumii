@@ -204,12 +204,18 @@ describe("Opening a Dictation Lesson", () => {
     const { core, learnerId, addLesson } = await setUp();
     const colour = { phrase: "colour", spelling: "color" };
     const id = await addLesson({ title: "At the café", level: "A2" }, "published", [
-      line({ english: "Nice colour.", vietnamese: "Màu đẹp.", acceptedSpellings: [colour] }),
+      line({
+        english: "Nice colour.",
+        vietnamese: "Màu đẹp.",
+        acceptedSpellings: [colour],
+        pronunciations: [{ word: "colour", uk: "ˈkʌlə", us: "ˈkʌlɚ" }],
+      }),
       line({ speaker: "Ben", english: "Bye, Siobhan.", vietnamese: "Tạm biệt, Siobhan." }),
     ]);
 
     expect(await core.openDictationLesson(learnerId, id)).toEqual({
       id,
+      accent: "uk",
       title: "At the café",
       level: "A2",
       collection: { slug: "hoi-thoai", name: "Hội thoại" },
@@ -220,6 +226,9 @@ describe("Opening a Dictation Lesson", () => {
           english: "Nice colour.",
           vietnamese: "Màu đẹp.",
           acceptedSpellings: [colour],
+          pronunciations: {
+            colour: { uk: { ipa: "ˈkʌlə", audio: expect.any(String) }, us: { ipa: "ˈkʌlɚ", audio: expect.any(String) } },
+          },
           audio: expect.any(String),
         },
         {
@@ -228,11 +237,57 @@ describe("Opening a Dictation Lesson", () => {
           english: "Bye, Siobhan.",
           vietnamese: "Tạm biệt, Siobhan.",
           acceptedSpellings: [],
+          pronunciations: {},
           audio: expect.any(String),
         },
       ],
       progress: { run: 1, completions: 0, outcomes: [null, null] },
       nextLessonId: null,
+    });
+  });
+
+  it("gives how each word is said in both accents, once for each word of the line", async () => {
+    const { core, learnerId, addLesson, heard } = await setUp();
+    const id = await addLesson({}, "published", [
+      line({
+        english: "It doesn't snow.",
+        pronunciations: [
+          { word: "It", uk: "ɪt", us: "ɪt" },
+          { word: "doesn't", uk: "ˈdʌznt", us: "ˈdʌzənt" },
+          { word: "doesn't", uk: "dʌz", us: "dʌz" },
+          { word: "snow", uk: "snəʊ", us: "" },
+          { word: "rain", uk: "reɪn", us: "reɪn" },
+        ],
+      }),
+    ]);
+    const said = Object.entries((await core.openDictationLesson(learnerId, id))!.lines[0].pronunciations).map(
+      ([word, { uk, us }]) => [word, uk.ipa, heard(uk.audio), us.ipa, heard(us.audio)],
+    );
+
+    expect(said).toEqual([
+      ["it", "ɪt", "uk:It", "ɪt", "us:It"],
+      ["doesnt", "ˈdʌznt", "uk:doesn't", "ˈdʌzənt", "us:doesn't"],
+    ]);
+  });
+
+  it("keeps how the words still in a line are said when an Operator changes its English", async () => {
+    const { core, learnerId, operator, addLesson } = await setUp();
+    const id = await addLesson({}, "draft", [
+      line({
+        english: "Nice colour.",
+        pronunciations: [
+          { word: "nice", uk: "naɪs", us: "naɪs" },
+          { word: "colour", uk: "ˈkʌlə", us: "ˈkʌlɚ" },
+        ],
+      }),
+    ]);
+
+    await operator.editDictationLine(id, 0, line({ english: "What a colour." }));
+    await operator.generateDictationAudio(id);
+    await operator.publishDictationLesson(id);
+
+    expect((await core.openDictationLesson(learnerId, id))!.lines[0].pronunciations).toEqual({
+      colour: { uk: { ipa: "ˈkʌlə", audio: expect.any(String) }, us: { ipa: "ˈkʌlɚ", audio: expect.any(String) } },
     });
   });
 

@@ -3,7 +3,7 @@ import { and, asc, eq, isNotNull, isNull, or } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { Accent, CoreDeps } from ".";
 import { DictationLessonNotDraftError, type DictationVoice } from "./dictation-lesson";
-import { ACCENTS } from "./word-audio";
+import { ACCENTS, generateDictationWordAudio } from "./word-audio";
 
 /** Thrown when Dictation audio is asked for but no TTS is set up. */
 export class TtsNotConfiguredError extends Error {
@@ -114,6 +114,8 @@ export function dictationAudio({ db, wordAudio }: CoreDeps) {
           }
         }),
       );
+      // The words alone, for Learners to hear one by one; they never stop publishing.
+      await generateDictationWordAudio(db, wordAudio, lessonId);
       return {
         made: outcomes.filter((outcome) => outcome === "made").length,
         failed: outcomes.filter((outcome) => typeof outcome === "object"),

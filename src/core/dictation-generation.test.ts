@@ -69,6 +69,7 @@ describe("Drafting Dictation Lessons with AI", () => {
       english: "Line 2 of Tình huống 1.",
       vietnamese: "Câu 2 của Tình huống 1.",
       acceptedSpellings: [],
+      pronunciations: [],
       audioUk: null,
       audioUs: null,
     });
@@ -235,7 +236,7 @@ describe("Drafting Dictation Lessons with AI when it goes wrong", () => {
     expect(run.created).toHaveLength(1);
   });
 
-  it("drops the Accepted Spellings that do not fit their line, and keeps the lesson", async () => {
+  it("drops the Accepted Spellings and pronunciations that do not fit their line, and keeps the lesson", async () => {
     const { operator, collection } = await withWriter({
       write: () =>
         lessonOf([
@@ -245,6 +246,12 @@ describe("Drafting Dictation Lessons with AI when it goes wrong", () => {
               { phrase: "colour", spelling: "color" },
               { phrase: "eleven", spelling: "11" },
               { phrase: "dollars", spelling: " " },
+            ],
+            pronunciations: [
+              { word: "paid", uk: "peɪd", us: "peɪd" },
+              { word: "Colour", uk: "ˈkʌlə", us: "ˈkʌlɚ" },
+              { word: "eleven", uk: "ɪˈlevn", us: "ɪˈlevən" },
+              { word: "ten dollars", uk: "ten ˈdɒləz", us: "ten ˈdɑːlərz" },
             ],
           }),
           ...short(9),
@@ -258,6 +265,10 @@ describe("Drafting Dictation Lessons with AI when it goes wrong", () => {
       acceptedSpellings: [
         { phrase: "ten", spelling: "10" },
         { phrase: "colour", spelling: "color" },
+      ],
+      pronunciations: [
+        { word: "paid", uk: "peɪd", us: "peɪd" },
+        { word: "colour", uk: "ˈkʌlə", us: "ˈkʌlɚ" },
       ],
     });
   });
