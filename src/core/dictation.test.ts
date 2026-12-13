@@ -1,6 +1,12 @@
 import { randomUUID } from "node:crypto";
 import { describe, expect, it } from "vitest";
-import { DictationLineNotRightError, type DictationLessonDetails, type DictationLineInput } from ".";
+import {
+  DictationLineNotRightError,
+  LINE_NOTE_MAX_LENGTH,
+  LineNoteTooLongError,
+  type DictationLessonDetails,
+  type DictationLineInput,
+} from ".";
 import { createFakeWordAudio, createTestCore } from "./testing";
 
 const now = new Date("2026-12-10T08:00:00Z");
@@ -230,6 +236,7 @@ describe("Opening a Dictation Lesson", () => {
             colour: { uk: { ipa: "ˈkʌlə", audio: expect.any(String) }, us: { ipa: "ˈkʌlɚ", audio: expect.any(String) } },
           },
           audio: expect.any(String),
+          note: "",
         },
         {
           position: 1,
@@ -239,6 +246,7 @@ describe("Opening a Dictation Lesson", () => {
           acceptedSpellings: [],
           pronunciations: {},
           audio: expect.any(String),
+          note: "",
         },
       ],
       progress: { run: 1, completions: 0, outcomes: [null, null] },
@@ -462,6 +470,61 @@ describe("Keeping a Dictation Run", () => {
 });
 
 /** A Learner with a published lesson of these lines open. */
+describe("Keeping Line Notes", () => {
+  it("keeps a Learner's note on a line, trimmed, for the next visit", async () => {
+    const { core, learnerId, lessonId, notes } = await startLesson(["One.", "Two."]);
+
+    expect(await core.saveDictationLineNote(learnerId, { lessonId, position: 1 }, "  'two' not 'too'  ")).toBe(true);
+
+    expect(await notes()).toEqual(["", "'two' not 'too'"]);
+  });
+
+  it("puts a new note in place of the one before, and drops a blank one", async () => {
+    const { core, learnerId, lessonId, notes } = await startLesson(["One."]);
+    const save = (text: string) => core.saveDictationLineNote(learnerId, { lessonId, position: 0 }, text);
+
+    await save("first");
+    await save("second");
+    expect(await notes()).toEqual(["second"]);
+
+    await save("   ");
+    expect(await notes()).toEqual([""]);
+  });
+
+  it("keeps a note when the lesson is done again", async () => {
+    const { core, learnerId, lessonId, notes, saveRight } = await startLesson(["One."]);
+    await core.saveDictationLineNote(learnerId, { lessonId, position: 0 }, "easy");
+    await saveRight(0, "one");
+    await saveRight(0, "one", 2);
+
+    expect(await notes()).toEqual(["easy"]);
+  });
+
+  it("shows each Learner only their own notes", async () => {
+    const { core, lessonId, notes, signUp } = await startLesson(["One."]);
+    const other = await core.ensureLearner(await signUp("other@example.com"));
+
+    await core.saveDictationLineNote(other.id, { lessonId, position: 0 }, "mine");
+
+    expect(await notes()).toEqual([""]);
+  });
+
+  it("saves no note on a lesson that is not published", async () => {
+    const { core, learnerId, addLesson } = await setUp();
+    const lessonId = await addLesson({}, "hidden");
+
+    expect(await core.saveDictationLineNote(learnerId, { lessonId, position: 0 }, "hi")).toBe(false);
+  });
+
+  it("refuses a note that is too long", async () => {
+    const { core, learnerId, lessonId } = await startLesson(["One."]);
+
+    await expect(
+      core.saveDictationLineNote(learnerId, { lessonId, position: 0 }, "a".repeat(LINE_NOTE_MAX_LENGTH + 1)),
+    ).rejects.toThrow(LineNoteTooLongError);
+  });
+});
+
 async function startLesson(english: string[]) {
   const test = await setUp();
   const { core, learnerId } = test;
@@ -474,6 +537,7 @@ async function startLesson(english: string[]) {
     saveSeen: (position: number, run = 1) =>
       core.saveDictationLine(learnerId, { lessonId, run, position }, { outcome: "answer-seen" }),
     progress: async () => (await core.openDictationLesson(learnerId, lessonId))!.progress,
+    notes: async () => (await core.openDictationLesson(learnerId, lessonId))!.lines.map(({ note }) => note),
   };
 }
 
