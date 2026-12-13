@@ -1,0 +1,730 @@
+{
+  "collection": "truyen-ngan",
+  "title": "Vườn hoa của tôi",
+  "level": "A1",
+  "lines": [
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My name is Anne.",
+      "vietnamese": "Tôi tên là Anne.",
+      "audio": "dictation/short-stories/my-flower-garden/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "name is",
+          "spelling": "name's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Anne",
+          "uk": "æn",
+          "us": "æn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I love flowers.",
+      "vietnamese": "Tôi rất thích hoa.",
+      "audio": "dictation/short-stories/my-flower-garden/02.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "love",
+          "uk": "lʌv",
+          "us": "lʌv"
+        },
+        {
+          "word": "flowers",
+          "uk": "ˈflaʊəz",
+          "us": "ˈflaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I have a flower garden.",
+      "vietnamese": "Tôi có một vườn hoa.",
+      "audio": "dictation/short-stories/my-flower-garden/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "flower",
+          "uk": "ˈflaʊə",
+          "us": "ˈflaʊɚ"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My garden is in front of my house.",
+      "vietnamese": "Vườn của tôi ở trước nhà.",
+      "audio": "dictation/short-stories/my-flower-garden/04.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "front",
+          "uk": "frʌnt",
+          "us": "frʌnt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My neighbor has a garden too.",
+      "vietnamese": "Hàng xóm của tôi cũng có một khu vườn.",
+      "audio": "dictation/short-stories/my-flower-garden/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "neighbor",
+          "spelling": "neighbour"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "neighbor",
+          "uk": "ˈneɪbə",
+          "us": "ˈneɪbɚ"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My garden has different types of flowers.",
+      "vietnamese": "Vườn của tôi có nhiều loại hoa khác nhau.",
+      "audio": "dictation/short-stories/my-flower-garden/06.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "types",
+          "uk": "taɪps",
+          "us": "taɪps"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "flowers",
+          "uk": "ˈflaʊəz",
+          "us": "ˈflaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I have roses in my garden.",
+      "vietnamese": "Vườn tôi có hoa hồng.",
+      "audio": "dictation/short-stories/my-flower-garden/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "roses",
+          "uk": "ˈrəʊzɪz",
+          "us": "ˈroʊzɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I have tulips in my garden.",
+      "vietnamese": "Vườn tôi có hoa tulip.",
+      "audio": "dictation/short-stories/my-flower-garden/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "tulips",
+          "uk": "ˈtjuːlɪps",
+          "us": "ˈtuːlɪps"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I have petunias in my garden.",
+      "vietnamese": "Vườn tôi có hoa dạ yến thảo.",
+      "audio": "dictation/short-stories/my-flower-garden/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "petunias",
+          "uk": "pəˈtjuːniəz",
+          "us": "pəˈtuːniəz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My garden has different colors.",
+      "vietnamese": "Vườn của tôi có nhiều màu sắc.",
+      "audio": "dictation/short-stories/my-flower-garden/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "colors",
+          "spelling": "colours"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "colors",
+          "uk": "ˈkʌləz",
+          "us": "ˈkʌlɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I plant red flowers.",
+      "vietnamese": "Tôi trồng hoa màu đỏ.",
+      "audio": "dictation/short-stories/my-flower-garden/11.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "plant",
+          "uk": "plɑːnt",
+          "us": "plænt"
+        },
+        {
+          "word": "red",
+          "uk": "red",
+          "us": "red"
+        },
+        {
+          "word": "flowers",
+          "uk": "ˈflaʊəz",
+          "us": "ˈflaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I plant orange flowers.",
+      "vietnamese": "Tôi trồng hoa màu cam.",
+      "audio": "dictation/short-stories/my-flower-garden/12.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "plant",
+          "uk": "plɑːnt",
+          "us": "plænt"
+        },
+        {
+          "word": "orange",
+          "uk": "ˈɒrɪndʒ",
+          "us": "ˈɔːrɪndʒ"
+        },
+        {
+          "word": "flowers",
+          "uk": "ˈflaʊəz",
+          "us": "ˈflaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I plant blue flowers.",
+      "vietnamese": "Tôi trồng hoa màu xanh dương.",
+      "audio": "dictation/short-stories/my-flower-garden/13.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "plant",
+          "uk": "plɑːnt",
+          "us": "plænt"
+        },
+        {
+          "word": "blue",
+          "uk": "bluː",
+          "us": "bluː"
+        },
+        {
+          "word": "flowers",
+          "uk": "ˈflaʊəz",
+          "us": "ˈflaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I plant purple flowers.",
+      "vietnamese": "Tôi trồng hoa màu tím.",
+      "audio": "dictation/short-stories/my-flower-garden/14.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "plant",
+          "uk": "plɑːnt",
+          "us": "plænt"
+        },
+        {
+          "word": "purple",
+          "uk": "ˈpɜːpl",
+          "us": "ˈpɝːpəl"
+        },
+        {
+          "word": "flowers",
+          "uk": "ˈflaʊəz",
+          "us": "ˈflaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I take care of my garden.",
+      "vietnamese": "Tôi tự chăm sóc khu vườn của mình.",
+      "audio": "dictation/short-stories/my-flower-garden/15.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "care",
+          "uk": "keə",
+          "us": "ker"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I water my garden every day.",
+      "vietnamese": "Ngày nào tôi cũng tưới vườn.",
+      "audio": "dictation/short-stories/my-flower-garden/16.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "water",
+          "uk": "ˈwɔːtə",
+          "us": "ˈwɑːt̬ɚ"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I kill the weeds in my garden.",
+      "vietnamese": "Tôi diệt cỏ dại trong vườn.",
+      "audio": "dictation/short-stories/my-flower-garden/17.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "kill",
+          "uk": "kɪl",
+          "us": "kɪl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "weeds",
+          "uk": "wiːdz",
+          "us": "wiːdz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I kill insects that eat my flowers.",
+      "vietnamese": "Tôi diệt sâu bọ ăn hoa của tôi.",
+      "audio": "dictation/short-stories/my-flower-garden/18.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "kill",
+          "uk": "kɪl",
+          "us": "kɪl"
+        },
+        {
+          "word": "insects",
+          "uk": "ˈɪnsekts",
+          "us": "ˈɪnsekts"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "eat",
+          "uk": "iːt",
+          "us": "iːt"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "flowers",
+          "uk": "ˈflaʊəz",
+          "us": "ˈflaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I love my beautiful garden.",
+      "vietnamese": "Tôi yêu khu vườn xinh đẹp của mình.",
+      "audio": "dictation/short-stories/my-flower-garden/19.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "love",
+          "uk": "lʌv",
+          "us": "lʌv"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "beautiful",
+          "uk": "ˈbjuːtɪfl",
+          "us": "ˈbjuːtɪfəl"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        }
+      ]
+    }
+  ]
+}
