@@ -16,23 +16,27 @@ import {
   ChevronRight,
   CircleCheck,
   Eye,
+  Lightbulb,
   Play,
   RotateCcw,
+  SkipForward,
+  SlidersHorizontal,
   TriangleAlert,
   Volume2,
 } from "lucide-react";
 import { playFeedback } from "@/components/feedback-sound";
 import { isComposing, KeyHint, SessionHeader, type ShortcutGroup } from "@/components/lesson";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
-import { Switch } from "@/components/ui/switch";
+import { Popover, PopoverContent, PopoverTitle, PopoverTrigger } from "@/components/ui/popover";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Textarea } from "@/components/ui/textarea";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import type { DictationAnswer, DictationLineToStudy, DictationOutcome, OpenedDictationLesson } from "@/core";
 import { gradeDictation, type DictationMistake } from "@/core/dictation-text";
+import { NARRATOR } from "@/core/dictation-writer";
 import { cn } from "@/lib/utils";
-import { MistakeFeedback } from "./mistake-feedback";
+import { MistakeFeedback, MistakeMark } from "./mistake-feedback";
 import { setDictationSetting, useDictationSetting } from "./dictation-settings";
 import { ListeningSettings } from "./listening-settings";
 import { useDictationKeys } from "./use-dictation-keys";
@@ -209,20 +213,6 @@ export function DictationView({
     input.current?.focus();
   }
 
-  /** Puts a Name Hint where the cursor is, as a word of its own. */
-  function insertName(name: string) {
-    const box = input.current;
-    const start = box?.selectionStart ?? text.length;
-    const end = box?.selectionEnd ?? text.length;
-    const before = text.slice(0, start);
-    const after = text.slice(end);
-    const lead = /[\p{L}\p{N}]$/u.test(before) ? " " : "";
-    const trail = /^[\p{L}\p{N}]/u.test(after) ? " " : "";
-    caret.current = before.length + lead.length + name.length + trail.length;
-    setText(before + lead + name + trail + after);
-    box?.focus();
-  }
-
   // A new line, once the player has its audio.
   const showNewLine = useEffectEvent(() => {
     playNewLine();
@@ -314,36 +304,38 @@ export function DictationView({
         </TabsContent>
 
         <TabsContent value="tung-cau" className="flex flex-col gap-4 text-base">
-          {/* Two halves, as the card of a Learn Session: what is heard, then what is written. */}
-          <section
-            data-typing-card
-            aria-label={`Câu ${position + 1} trên ${lines.length}`}
-            className={cn(
-              "flex flex-1 flex-col overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10",
-              right && "motion-safe:animate-answer-pop",
-              problem?.kind === "mistake" && "motion-safe:animate-answer-shake",
-            )}
-          >
-            <div className="flex flex-1 basis-0 flex-col items-center justify-center gap-3 px-5 py-6 sm:px-8 typing:flex-none typing:basis-auto typing:py-1">
-              {failed ? (
-                <div role="alert" className="flex flex-col items-center gap-4 text-center typing:py-4">
-                  <TriangleAlert aria-hidden className="size-8 text-destructive" />
-                  <div className="flex flex-col gap-1">
-                    <p className="font-medium">Không tải được âm thanh của câu này</p>
-                    <p className="text-sm text-muted-foreground">Hãy kiểm tra kết nối mạng rồi thử lại.</p>
-                  </div>
-                  <Button variant="outline" size="lg" className="h-11 px-5" onClick={pressPlay}>
-                    <RotateCcw aria-hidden />
-                    Thử lại
-                  </Button>
-                </div>
-              ) : (
-                <ListenButton player={player} started={started} onListen={pressPlay} />
-              )}
-              <ListeningSettings onAutoRepeats={chooseAutoRepeats} />
-            </div>
+          {/* What is heard in a slim bar on top; what the Learner writes, large, in the middle. */}
+          <div data-typing-card className="flex flex-1 flex-col gap-4">
+            <PlayerBar
+              player={player}
+              started={started}
+              failed={failed}
+              onListen={pressPlay}
+              settings={
+                <ListeningSettings
+                  onAutoRepeats={chooseAutoRepeats}
+                  onRevealNow={(on) => {
+                    setDictationSetting("reveal-now", on);
+                    if (on) reveal();
+                  }}
+                />
+              }
+            />
 
-            <div className="flex flex-1 basis-0 flex-col items-center justify-center gap-4 border-t px-5 py-6 text-center sm:px-8 typing:justify-start typing:py-4">
+            <section
+              aria-label={`Câu ${position + 1} trên ${lines.length}`}
+              className={cn(
+                "flex flex-1 flex-col items-center justify-center gap-4 py-6 text-center typing:justify-start typing:py-2",
+                right && "motion-safe:animate-answer-pop",
+                problem?.kind === "mistake" && "motion-safe:animate-answer-shake",
+              )}
+            >
+              <p
+                lang={line.speaker === NARRATOR ? undefined : "en"}
+                className="text-sm font-medium text-muted-foreground"
+              >
+                {line.speaker}
+              </p>
               <div className={cn("flex w-full flex-col items-center", right && "gap-1")}>
                 {/* Right, the box steps back to what was typed, to hold against the line as written. */}
                 <Label
@@ -352,52 +344,55 @@ export function DictationView({
                 >
                   {right ? "Bạn đã gõ" : "Gõ lại câu vừa nghe"}
                 </Label>
-                {!right && line.nameHints.length > 0 && (
-                  <div role="group" aria-label="Gợi ý tên riêng" className="mb-3 flex flex-wrap justify-center gap-2">
-                    {line.nameHints.map((name) => (
-                      <Button
-                        key={name}
-                        variant="outline"
-                        size="sm"
-                        lang="en"
-                        aria-label={`Chèn tên ${name}`}
-                        onMouseDown={keepFocus}
-                        onClick={() => insertName(name)}
-                      >
-                        {name}
-                      </Button>
-                    ))}
-                  </div>
-                )}
-                <Textarea
-                  ref={input}
-                  id="cau-vua-nghe"
-                  lang="en"
-                  rows={1}
-                  placeholder="Gõ lại câu bạn nghe được"
-                  value={text}
-                  // One line of speech: a pasted or composed line break is a space.
-                  onChange={(event) => setText(event.target.value.replace(/\n/g, " "))}
-                  onKeyDown={onKeyDown}
-                  readOnly={right}
-                  aria-invalid={problem?.kind === "mistake" || undefined}
-                  aria-describedby="ket-qua"
-                  autoCapitalize="off"
-                  autoCorrect="off"
-                  autoComplete="off"
-                  spellCheck={false}
-                  enterKeyHint="done"
-                  // Written on the card, as in Viết lại: an underline rather than a box.
-                  className={cn(
-                    "min-h-0 max-w-xl resize-none rounded-none border-0 bg-transparent px-0 text-center focus-visible:ring-0 aria-invalid:ring-0 dark:bg-transparent",
-                    right
-                      ? // Done before, or skipped with nothing typed, it only takes Enter.
-                        text
-                        ? "py-0 text-base text-muted-foreground md:text-base"
-                        : "sr-only"
-                      : "border-b-2 border-input pt-0 pb-2 text-xl font-medium placeholder:font-normal focus-visible:border-primary aria-invalid:border-destructive sm:text-2xl md:text-2xl",
+                <div className="grid w-full max-w-xl">
+                  {/* The mistake marked in the box itself, on a copy of the text laid under it. */}
+                  {!right && problem?.kind === "mistake" && problem.typed === text && (
+                    <p
+                      aria-hidden
+                      lang="en"
+                      className={cn(
+                        TYPED_TEXT,
+                        "pointer-events-none col-start-1 row-start-1 border-0 border-b-2 border-transparent break-words whitespace-pre-wrap text-transparent",
+                      )}
+                    >
+                      {text.slice(0, problem.mistake.from)}
+                      <MistakeMark mistake={problem.mistake} typed={text} />
+                      {text.slice(problem.mistake.to)}
+                    </p>
                   )}
-                />
+                  <Textarea
+                    ref={input}
+                    id="cau-vua-nghe"
+                    lang="en"
+                    rows={1}
+                    placeholder="Gõ lại câu bạn nghe được"
+                    value={text}
+                    // One line of speech: a pasted or composed line break is a space.
+                    onChange={(event) => setText(event.target.value.replace(/\n/g, " "))}
+                    onKeyDown={onKeyDown}
+                    readOnly={right}
+                    aria-invalid={problem?.kind === "mistake" || undefined}
+                    aria-describedby="ket-qua"
+                    autoCapitalize="off"
+                    autoCorrect="off"
+                    autoComplete="off"
+                    spellCheck={false}
+                    enterKeyHint="done"
+                    // Written on the page, as in Viết lại: an underline rather than a box.
+                    className={cn(
+                      "col-start-1 row-start-1 min-h-0 resize-none rounded-none border-0 bg-transparent text-center focus-visible:ring-0 aria-invalid:ring-0 dark:bg-transparent",
+                      right
+                        ? // Done before, or skipped with nothing typed, it only takes Enter.
+                          text
+                          ? "px-0 py-0 text-base text-muted-foreground md:text-base"
+                          : "sr-only"
+                        : cn(
+                            TYPED_TEXT,
+                            "border-b-2 border-input placeholder:font-normal focus-visible:border-primary aria-invalid:border-destructive",
+                          ),
+                    )}
+                  />
+                </div>
               </div>
 
               <div id="ket-qua" aria-live="polite" className="flex min-h-6 max-w-xl flex-col items-center gap-2">
@@ -433,7 +428,7 @@ export function DictationView({
                         Đúng rồi!
                       </p>
                     )}
-                    <p lang="en" className="text-xl font-semibold tracking-tight text-balance sm:text-2xl">
+                    <p lang="en" className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
                       {line.english}
                     </p>
                     <p className="text-muted-foreground text-balance">{line.vietnamese}</p>
@@ -445,18 +440,13 @@ export function DictationView({
                 <AnswerControls
                   canReveal={problem?.kind === "mistake" && !problem.revealed}
                   wholeShown={wholeShown}
-                  revealNow={revealNow}
                   onReveal={reveal}
-                  onRevealNow={(on) => {
-                    setDictationSetting("reveal-now", on);
-                    if (on) reveal();
-                  }}
                   onShowWhole={showWhole}
                   onSkip={skip}
                 />
               )}
-            </div>
-          </section>
+            </section>
+          </div>
 
           {/* Within reach of a thumb, and in sight over a phone's keyboard. */}
           <div className="sticky bottom-0 -mx-4 -mb-6 flex gap-2 bg-background/95 px-4 pt-2 pb-4 backdrop-blur-sm sm:-mx-6 sm:px-6">
@@ -506,80 +496,127 @@ export function DictationView({
   );
 }
 
+/** The size and weight of the line the Learner types, in the box and in the copy marking a mistake. */
+const TYPED_TEXT = "px-0 pt-0 pb-2 text-2xl font-medium sm:text-3xl md:text-3xl";
+
+/** Seconds as "0:03". */
+function formatSeconds(seconds: number): string {
+  const whole = Math.round(seconds);
+  return `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, "0")}`;
+}
+
 /**
- * Plays the line from its start. While it plays, a ring around the button
- * fills as far as it has got.
+ * The player of the line, as a slim bar: pressing it plays the line from its
+ * start, and while it plays a bar fills as far as it has got, beside how long
+ * the line takes at the speed chosen. Its settings sit at its end; a line whose audio would not load
+ * offers to try again.
  */
-function ListenButton({
+function PlayerBar({
   player,
   started,
+  failed,
   onListen,
+  settings,
 }: {
   player: RefObject<HTMLAudioElement | null>;
   started: boolean;
+  failed: boolean;
   onListen: () => void;
+  settings: ReactNode;
 }) {
   const [playing, setPlaying] = useState(false);
-  /** How much of the line has been heard, from 0 to 1. */
-  const [heard, setHeard] = useState(0);
+  /** Where the line has got, and how long it is, in seconds at its speed; 0 until its audio is known. */
+  const [time, setTime] = useState({ at: 0, length: 0 });
 
   useEffect(() => {
     const audio = player.current;
     if (!audio) return;
     const follow = () => {
       setPlaying(!audio.paused && !audio.ended);
-      setHeard(audio.duration ? audio.currentTime / audio.duration : 0);
+      const rate = audio.playbackRate || 1;
+      setTime({ at: audio.currentTime / rate, length: Number.isFinite(audio.duration) ? audio.duration / rate : 0 });
     };
-    const events = ["play", "timeupdate", "pause", "ended", "emptied"];
+    follow();
+    const events = ["play", "timeupdate", "pause", "ended", "emptied", "loadedmetadata", "durationchange", "loadeddata", "canplay", "ratechange"];
     events.forEach((event) => audio.addEventListener(event, follow));
     return () => events.forEach((event) => audio.removeEventListener(event, follow));
   }, [player]);
 
+  const heard = playing && time.length ? time.at / time.length : 0;
   const Icon = playing ? Volume2 : started ? RotateCcw : Play;
   return (
-    <Button
-      variant="ghost"
-      className="group h-auto flex-col gap-3 rounded-2xl p-3 text-base typing:flex-row typing:py-2 hover:bg-transparent dark:hover:bg-transparent"
-      onMouseDown={keepFocus}
-      onClick={onListen}
-    >
-      <span
-        className={cn(
-          "relative grid size-24 typing:size-12 place-items-center rounded-full transition-colors duration-200",
-          started
-            ? "bg-primary/10 text-primary group-hover:bg-primary/15"
-            : "bg-primary text-primary-foreground group-hover:bg-primary/80",
-        )}
-      >
-        <svg
-          aria-hidden
-          viewBox="0 0 100 100"
-          className={cn(
-            "absolute inset-0 size-full -rotate-90 transition-opacity duration-300",
-            !playing && "opacity-0",
-          )}
+    <div className="flex items-center gap-2 rounded-2xl bg-card p-2 ring-1 ring-foreground/10">
+      {failed ? (
+        <div role="alert" className="flex min-w-0 flex-1 items-center gap-3 px-1">
+          <TriangleAlert aria-hidden className="size-5 shrink-0 text-destructive" />
+          <p className="min-w-0 flex-1 text-sm">
+            <span className="font-medium">Không tải được âm thanh của câu này.</span>{" "}
+            <span className="text-muted-foreground">Hãy kiểm tra kết nối mạng.</span>
+          </p>
+          <Button variant="outline" size="sm" onClick={onListen}>
+            <RotateCcw data-icon="inline-start" aria-hidden />
+            Thử lại
+          </Button>
+        </div>
+      ) : (
+        <Button
+          variant="ghost"
+          className="group h-auto min-w-0 flex-1 justify-start gap-3 rounded-xl p-1 text-base hover:bg-transparent dark:hover:bg-transparent"
+          onMouseDown={keepFocus}
+          onClick={onListen}
         >
-          <circle
-            cx="50"
-            cy="50"
-            r="48"
-            fill="none"
-            strokeWidth="4"
-            strokeLinecap="round"
-            pathLength={1}
-            strokeDasharray={1}
-            strokeDashoffset={1 - heard}
-            // The browser tells how far it has got about four times a second.
-            className="stroke-primary transition-[stroke-dashoffset] duration-300 ease-linear"
-          />
-        </svg>
-        <Icon aria-hidden className="size-9 typing:size-5" />
-      </span>
-      <span className="flex items-center gap-1">
-        {started ? "Nghe lại" : "Nghe câu này"}
-        <KeyHint>Ctrl</KeyHint>
-      </span>
-    </Button>
+          <span
+            className={cn(
+              "grid size-11 shrink-0 place-items-center rounded-full transition-colors duration-200",
+              started
+                ? "bg-primary/10 text-primary group-hover:bg-primary/15"
+                : "bg-primary text-primary-foreground group-hover:bg-primary/80",
+            )}
+          >
+            <Icon aria-hidden className="size-5" />
+          </span>
+          <span className="flex min-w-0 flex-1 flex-col gap-1.5">
+            <span className="flex items-center justify-between gap-2">
+              <span className="flex items-center">
+                {started ? "Nghe lại" : "Nghe câu này"}
+                <KeyHint>Ctrl</KeyHint>
+              </span>
+              {time.length > 0 && (
+                <span className="text-sm font-normal text-muted-foreground tabular-nums">
+                  {playing ? `${formatSeconds(time.at)} / ${formatSeconds(time.length)}` : formatSeconds(time.length)}
+                </span>
+              )}
+            </span>
+            <span aria-hidden className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
+              <span
+                // The browser tells how far it has got about four times a second.
+                className="block h-full rounded-full bg-primary transition-[width] duration-300 ease-linear"
+                style={{ width: `${heard * 100}%` }}
+              />
+            </span>
+          </span>
+        </Button>
+      )}
+      <Popover>
+        <Tooltip>
+          <TooltipTrigger
+            render={
+              <PopoverTrigger
+                aria-label="Cài đặt nghe"
+                className={cn(buttonVariants({ variant: "ghost", size: "icon-lg" }), "shrink-0 data-popup-open:bg-muted")}
+              />
+            }
+          >
+            <SlidersHorizontal aria-hidden />
+          </TooltipTrigger>
+          <TooltipContent>Cài đặt nghe</TooltipContent>
+        </Tooltip>
+        <PopoverContent align="end" className="w-[min(20rem,calc(100vw-2rem))] gap-3 p-4">
+          <PopoverTitle className="text-sm font-semibold">Cài đặt nghe</PopoverTitle>
+          {settings}
+        </PopoverContent>
+      </Popover>
+    </div>
   );
 }
 
@@ -659,44 +696,40 @@ function LineCount({ count, position }: { count: number; position: number }) {
 /**
  * Help with a line not yet finished: the right words at the mistake, the
  * whole line, or skipping it, each counting it as a line whose answer was
- * seen; and whether a mistake shows its right words at once.
+ * seen.
  */
 function AnswerControls({
   canReveal,
   wholeShown,
-  revealNow,
   onReveal,
-  onRevealNow,
   onShowWhole,
   onSkip,
 }: {
   canReveal: boolean;
   wholeShown: boolean;
-  revealNow: boolean;
   onReveal: () => void;
-  onRevealNow: (on: boolean) => void;
   onShowWhole: () => void;
   onSkip: () => void;
 }) {
   return (
-    <div className="flex flex-wrap items-center justify-center gap-x-1 gap-y-2 text-sm">
+    // Outlined, with an icon each: as ghost buttons they read as plain text.
+    <div className="flex flex-wrap items-center justify-center gap-2 text-sm">
       {canReveal && (
-        <Button variant="ghost" size="sm" onMouseDown={keepFocus} onClick={onReveal}>
+        <Button variant="outline" size="sm" onMouseDown={keepFocus} onClick={onReveal}>
+          <Lightbulb data-icon="inline-start" aria-hidden />
           Hiện đáp án
         </Button>
       )}
       {!wholeShown && (
-        <Button variant="ghost" size="sm" onMouseDown={keepFocus} onClick={onShowWhole}>
+        <Button variant="outline" size="sm" onMouseDown={keepFocus} onClick={onShowWhole}>
+          <Eye data-icon="inline-start" aria-hidden />
           Hiện cả câu
         </Button>
       )}
-      <Button variant="ghost" size="sm" onMouseDown={keepFocus} onClick={onSkip}>
+      <Button variant="outline" size="sm" onMouseDown={keepFocus} onClick={onSkip}>
+        <SkipForward data-icon="inline-start" aria-hidden />
         Bỏ qua câu
       </Button>
-      <Label className="ml-2 gap-2 font-normal text-muted-foreground">
-        <Switch size="sm" checked={revealNow} onCheckedChange={onRevealNow} />
-        Hiện đáp án ngay
-      </Label>
     </div>
   );
 }
