@@ -281,6 +281,13 @@
       "when": 1797163150224,
       "tag": "0039_dictation_pronunciations",
       "breakpoints": true
+    },
+    {
+      "idx": 40,
+      "version": "7",
+      "when": 1797173509430,
+      "tag": "0040_dictation_line_notes",
+      "breakpoints": true
     }
   ]
 }
