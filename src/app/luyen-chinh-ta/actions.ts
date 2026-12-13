@@ -2,7 +2,10 @@
 
 import {
   DictationLineNotRightError,
+  LINE_NOTE_MAX_LENGTH,
+  LineNoteTooLongError,
   type DictationAnswer,
+  type DictationLineRef,
   type DictationProgress,
   type DictationRunLine,
 } from "@/core";
@@ -36,6 +39,30 @@ export async function saveDictationLineAction(
   } catch (error) {
     if (error instanceof DictationLineNotRightError) {
       return { ok: false, error: "Câu này vừa được sửa. Hãy tải lại trang để làm tiếp." };
+    }
+    throw error;
+  }
+}
+
+export type SaveLineNoteState = { ok: true } | { ok: false; error: string };
+
+/** Keeps the Learner's note on a Dictation Line; a blank one removes it. */
+export async function saveLineNoteAction(line: DictationLineRef, text: string): Promise<SaveLineNoteState> {
+  const { learner } = await requireLearner();
+  if (
+    typeof line?.lessonId !== "string" ||
+    !isUuid(line.lessonId) ||
+    !Number.isInteger(line.position) ||
+    typeof text !== "string"
+  ) {
+    throw new Error("Invalid Line Note");
+  }
+  try {
+    const saved = await core.saveDictationLineNote(learner.id, line, text);
+    return saved ? { ok: true } : { ok: false, error: "Bài này hiện không còn được đăng nên chưa lưu được ghi chú." };
+  } catch (error) {
+    if (error instanceof LineNoteTooLongError) {
+      return { ok: false, error: `Ghi chú dài tối đa ${LINE_NOTE_MAX_LENGTH} ký tự.` };
     }
     throw error;
   }
