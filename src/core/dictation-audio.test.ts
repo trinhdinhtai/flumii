@@ -43,6 +43,48 @@ describe("Dictation audio", () => {
     expect(heard((await linesOf(operator, id))[1].audioUs)).toBe("us:female:Two.");
   });
 
+  it("says each word with a pronunciation on its own in both accents, once whatever its case", async () => {
+    const ipa = (word: string) => ({ word, uk: "x", us: "x" });
+    const { operator, id, heard, spoken } = await withDraft([
+      line({ english: "It doesn't snow.", pronunciations: [ipa("doesn't"), ipa("snow")] }),
+      line({ english: "Snow, snow!", pronunciations: [ipa("snow")] }),
+    ]);
+
+    await operator.generateDictationAudio(id);
+
+    expect(spoken.filter((said) => !said.includes(":female:")).sort()).toEqual([
+      "uk:doesn't",
+      "uk:snow",
+      "us:doesn't",
+      "us:snow",
+    ]);
+    const [first, second] = await linesOf(operator, id);
+    expect(first.pronunciations.map((word) => [heard(word.audioUk!), heard(word.audioUs!)])).toEqual([
+      ["uk:doesn't", "us:doesn't"],
+      ["uk:snow", "us:snow"],
+    ]);
+    expect(second.pronunciations[0].audioUk).toBe(first.pronunciations[1].audioUk);
+  });
+
+  it("tries a word it could not say again next time, and keeps the audio of words still in a changed line", async () => {
+    let down = true;
+    const ipa = (word: string) => ({ word, uk: "x", us: "x" });
+    const { core, operator, id, heard } = await withDraft(
+      [line({ english: "Nice colour.", pronunciations: [ipa("nice"), ipa("colour")] })],
+      createFakeWordAudio({ fail: (text, accent, voice) => down && !voice && text === "colour" && accent === "us" }),
+    );
+
+    await operator.generateDictationAudio(id);
+    expect((await linesOf(operator, id))[0].pronunciations[1].audioUs).toBeUndefined();
+
+    down = false;
+    expect(await core.generateDictationWordAudio(id)).toEqual({ made: 1, failed: 0 });
+    await operator.editDictationLine(id, 0, line({ english: "What a colour." }));
+    expect(
+      (await linesOf(operator, id))[0].pronunciations.map((word) => [word.word, heard(word.audioUs!)]),
+    ).toEqual([["colour", "us:colour"]]);
+  });
+
   it("leaves a line with no English yet without audio", async () => {
     const { operator, id, spoken } = await withDraft([line({ english: "" })]);
 
@@ -132,7 +174,6 @@ function line(overrides: Partial<DictationLineInput> = {}): DictationLineInput {
     voice: "female",
     english: "Good morning.",
     vietnamese: "Chào buổi sáng.",
-    nameHints: [],
     acceptedSpellings: [],
     ...overrides,
   };

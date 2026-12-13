@@ -40,8 +40,8 @@ async function Generator({ params }: { params: Params }) {
       <section className="flex flex-col gap-2">
         <h1 className="text-2xl font-semibold tracking-tight">Soạn bài bằng AI · {collection.name}</h1>
         <p className="text-muted-foreground">
-          AI soạn tối đa {MAX_DICTATION_LESSONS_PER_RUN} bài mỗi lần, mỗi bài 10–20 câu kèm người nói, bản dịch,
-          gợi ý tên riêng và cách viết khác, tránh trùng tình huống với các bài đã có trong bộ. Bạn xem ước tính chi
+          AI soạn tối đa {MAX_DICTATION_LESSONS_PER_RUN} bài mỗi lần, mỗi bài 10–20 câu kèm người nói, bản dịch
+          và cách viết khác, tránh trùng tình huống với các bài đã có trong bộ. Bạn xem ước tính chi
           phí trước khi chạy. AI không bao giờ tự đăng bài: mọi bài là bản nháp chờ bạn duyệt.
         </p>
       </section>

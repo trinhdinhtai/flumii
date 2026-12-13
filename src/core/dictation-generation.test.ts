@@ -68,8 +68,8 @@ describe("Drafting Dictation Lessons with AI", () => {
       voice: "male",
       english: "Line 2 of Tình huống 1.",
       vietnamese: "Câu 2 của Tình huống 1.",
-      nameHints: [],
       acceptedSpellings: [],
+      pronunciations: [],
       audioUk: null,
       audioUs: null,
     });
@@ -127,6 +127,24 @@ describe("Drafting Dictation Lessons unlike those a Collection has", () => {
     expect(writer.calls[0]).toMatchObject({ avoid: expect.not.arrayContaining(["Thuê nhà"]) });
   });
 
+  it.each([
+    ["truyen-thieu-nhi", "kids-story"],
+    ["video-ngau-nhien", "video"],
+    ["tin-tuc", "news"],
+    ["ted", "ted"],
+    ["toefl", "toefl"],
+    ["oet", "oet"],
+    ["ipa", "ipa"],
+    ["con-so", "numbers"],
+    ["danh-van-ten", "spelling"],
+  ] as const)("asks AI for lessons in the style of the launch Collection %s", async (slug, style) => {
+    const { operator, writer, collection } = await withWriter();
+
+    await operator.generateDictationLessons({ collectionId: collection(slug).id, level: "B1", count: 1 });
+
+    expect(writer.calls[0]).toMatchObject({ kind: "plan", style });
+  });
+
   it("gives a Collection an Operator added its own name and no set style", async () => {
     const { operator, writer } = await withWriter();
     const business = await operator.createDictationCollection("Tiếng Anh thương mại");
@@ -177,7 +195,6 @@ describe("Drafting Dictation Lessons with AI when it goes wrong", () => {
     voice: "female" as const,
     english,
     vietnamese: "Một câu.",
-    nameHints: [],
     acceptedSpellings: [],
     ...overrides,
   });
@@ -219,17 +236,22 @@ describe("Drafting Dictation Lessons with AI when it goes wrong", () => {
     expect(run.created).toHaveLength(1);
   });
 
-  it("drops the Name Hints and Accepted Spellings that do not fit their line, and keeps the lesson", async () => {
+  it("drops the Accepted Spellings and pronunciations that do not fit their line, and keeps the lesson", async () => {
     const { operator, collection } = await withWriter({
       write: () =>
         lessonOf([
           line("Mr Nguyen paid ten dollars for the colour.", {
-            nameHints: ["Nguyen", "Tran"],
             acceptedSpellings: [
               { phrase: "ten", spelling: "10" },
               { phrase: "colour", spelling: "color" },
               { phrase: "eleven", spelling: "11" },
               { phrase: "dollars", spelling: " " },
+            ],
+            pronunciations: [
+              { word: "paid", uk: "peɪd", us: "peɪd" },
+              { word: "Colour", uk: "ˈkʌlə", us: "ˈkʌlɚ" },
+              { word: "eleven", uk: "ɪˈlevn", us: "ɪˈlevən" },
+              { word: "ten dollars", uk: "ten ˈdɒləz", us: "ten ˈdɑːlərz" },
             ],
           }),
           ...short(9),
@@ -240,10 +262,13 @@ describe("Drafting Dictation Lessons with AI when it goes wrong", () => {
 
     const lesson = await operator.getDictationLesson(run.created[0]);
     expect(lesson!.lines[0]).toMatchObject({
-      nameHints: ["Nguyen"],
       acceptedSpellings: [
         { phrase: "ten", spelling: "10" },
         { phrase: "colour", spelling: "color" },
+      ],
+      pronunciations: [
+        { word: "paid", uk: "peɪd", us: "peɪd" },
+        { word: "colour", uk: "ˈkʌlə", us: "ˈkʌlɚ" },
       ],
     });
   });

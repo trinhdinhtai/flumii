@@ -169,10 +169,11 @@ function Card({ item }: { item: ReviewItem }) {
           >
             <span className="flex items-center justify-between gap-1">
               <span className="text-[13px] font-semibold whitespace-nowrap sm:text-sm">{label}</span>
-              {/* Its key, for those with a keyboard. */}
+              {/* Its key, for those with a keyboard; left out on a touch screen, as every
+                  KeyHint is, and on a narrow one, where four buttons leave it no room. */}
               <Kbd
                 aria-hidden
-                className={cn(keycap, "hidden sm:inline-flex")}
+                className={cn(keycap, "max-sm:hidden pointer-coarse:hidden")}
               >
                 {i + 1}
               </Kbd>
@@ -186,8 +187,8 @@ function Card({ item }: { item: ReviewItem }) {
 
       {/* How to turn the Card, one line in one size whichever face is up. */}
       <p className="-mt-1 flex items-center justify-center gap-1.5 text-sm text-muted-foreground">
-        <span className="sm:hidden">Chạm vào thẻ để {flipped ? "lật lại" : "lật thẻ"}</span>
-        <span className="hidden items-center gap-1.5 sm:flex">
+        <span className="hidden pointer-coarse:inline">Chạm vào thẻ để {flipped ? "lật lại" : "lật thẻ"}</span>
+        <span className="flex items-center gap-1.5 pointer-coarse:hidden">
           Click hoặc ấn <Kbd>Space</Kbd> để {flipped ? "lật lại" : "lật thẻ"}
         </span>
       </p>

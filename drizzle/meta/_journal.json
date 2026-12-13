@@ -260,6 +260,27 @@
       "when": 1796907996714,
       "tag": "0036_dictation_run",
       "breakpoints": true
+    },
+    {
+      "idx": 37,
+      "version": "7",
+      "when": 1797090567055,
+      "tag": "0037_drop_name_hints",
+      "breakpoints": true
+    },
+    {
+      "idx": 38,
+      "version": "7",
+      "when": 1797159227328,
+      "tag": "0038_dictation_topics",
+      "breakpoints": true
+    },
+    {
+      "idx": 39,
+      "version": "7",
+      "when": 1797163150224,
+      "tag": "0039_dictation_pronunciations",
+      "breakpoints": true
     }
   ]
 }

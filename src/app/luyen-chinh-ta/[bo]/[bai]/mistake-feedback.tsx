@@ -34,9 +34,9 @@ function describeMistake({ kind, from, to, letter }: DictationMistake, typed: st
 }
 
 /**
- * The first mistake in a typed Dictation Line: said in words, and marked
- * in what was typed, by a mark that is more than a colour. Revealed, the
- * line is shown up to the right words there, with later words masked.
+ * The first mistake in a typed Dictation Line, said in words; MistakeMark
+ * marks it in the box. Revealed, the line is shown up to the right words
+ * there, with later words masked.
  */
 export function MistakeFeedback({
   mistake,
@@ -55,12 +55,6 @@ export function MistakeFeedback({
         <CircleX aria-hidden className="size-5 shrink-0" />
         {describeMistake(mistake, typed)}
       </p>
-      {/* The words above say it to a screen reader. */}
-      <p aria-hidden lang="en" className="text-lg text-balance break-words whitespace-pre-wrap">
-        {typed.slice(0, mistake.from)}
-        <Marked mistake={mistake} typed={typed} />
-        {typed.slice(mistake.to)}
-      </p>
       {revealed && (
         <p className="text-balance">
           <span className="text-sm text-muted-foreground">Đáp án: </span>
@@ -71,21 +65,27 @@ export function MistakeFeedback({
   );
 }
 
-/** The typed words at fault, marked for the kind of mistake. */
-function Marked({ mistake, typed }: { mistake: DictationMistake; typed: string }): ReactNode {
+/**
+ * The typed words at fault, marked for the kind of mistake by more than a
+ * colour, on the copy of the text laid under the box: their letters are
+ * clear, and nothing here may take more room than the letters above it.
+ */
+export function MistakeMark({ mistake, typed }: { mistake: DictationMistake; typed: string }): ReactNode {
   const { kind, from, to, letter } = mistake;
   if (kind === "missing-word") {
-    // A gap to fill, boxed with a dashed line.
+    // A bar standing in the gap, taking no room of its own.
     return (
-      <span className="mx-1 inline-block h-[1.2em] w-10 translate-y-1 rounded-sm border-2 border-dashed border-destructive bg-destructive/10" />
+      <span className="relative">
+        <span className="absolute top-[0.15em] -left-0.5 h-[1.1em] w-1 rounded-full bg-destructive" />
+      </span>
     );
   }
   const word = typed.slice(from, to);
   if (kind === "wrong-letter" && letter) {
     return (
-      <span className="rounded-sm bg-destructive/10">
+      <span className="rounded-sm bg-destructive/15">
         {typed.slice(from, letter.from)}
-        <span className="font-semibold text-destructive underline decoration-2 underline-offset-4">
+        <span className="underline decoration-destructive decoration-2 underline-offset-4">
           {typed.slice(letter.from, letter.to)}
         </span>
         {typed.slice(letter.to, to)}
@@ -95,7 +95,7 @@ function Marked({ mistake, typed }: { mistake: DictationMistake; typed: string }
   return (
     <span
       className={cn(
-        "rounded-sm bg-destructive/10 text-destructive decoration-2",
+        "rounded-sm bg-destructive/15 decoration-destructive decoration-2",
         kind === "extra-word" ? "line-through" : "underline decoration-wavy underline-offset-4",
       )}
     >

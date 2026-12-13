@@ -1,6 +1,6 @@
 import { and, asc, count, eq, inArray, type SQL } from "drizzle-orm";
 import * as schema from "@/db/schema";
-import type { CoreDeps, Db } from ".";
+import type { Accent, CoreDeps, Db } from ".";
 import type { AcceptedSpelling } from "./dictation-lesson";
 import { foldName } from "./folded-name";
 import { readProgress, readStandings, type DictationProgress, type DictationStanding } from "./dictation-run";
@@ -52,6 +52,9 @@ export type UnfinishedDictationLesson = {
   percent: number;
 };
 
+/** How a word of a Dictation Line is said in one accent. */
+export type SaidWord = { ipa: string; audio: string | null };
+
 /** A Dictation Line to hear and type. */
 export type DictationLineToStudy = {
   position: number;
@@ -59,15 +62,21 @@ export type DictationLineToStudy = {
   speaker: string;
   english: string;
   vietnamese: string;
-  /** Proper names hard to spell, offered as they are written in the line. */
-  nameHints: string[];
   acceptedSpellings: AcceptedSpelling[];
+  /**
+   * How words of the line are said in each accent: in IPA, and the URL of
+   * the word said on its own, null until made. Keyed by the word as
+   * Dictation compares words; those not known are not here.
+   */
+  pronunciations: Record<string, Record<Accent, SaidWord>>;
   /** The URL of the line said in the Learner's accent. */
   audio: string;
 };
 
 export type OpenedDictationLesson = {
   id: string;
+  /** The accent the Learner chose, which `audio` of each line is in. */
+  accent: Accent;
   title: string;
   level: Level;
   collection: { slug: string; name: string };
@@ -215,15 +224,16 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
         .where(and(eq(schema.dictationLesson.id, lessonId), eq(schema.dictationLesson.state, "published")));
       if (!lesson) return null;
 
-      const { accent, collectionId, ...opened } = lesson;
+      const { accent, collectionId, ...rest } = lesson;
+      const opened = { ...rest, accent };
       const lines = await db
         .select({
           position: schema.dictationLine.position,
           speaker: schema.dictationLine.speaker,
           english: schema.dictationLine.english,
           vietnamese: schema.dictationLine.vietnamese,
-          nameHints: schema.dictationLine.nameHints,
           acceptedSpellings: schema.dictationLine.acceptedSpellings,
+          pronunciations: schema.dictationLine.pronunciations,
           audio: accent === "uk" ? schema.dictationLine.audioUk : schema.dictationLine.audioUs,
         })
         .from(schema.dictationLine)
@@ -234,7 +244,16 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
         lines: lines.map((line) => {
           // Publishing requires it, and published lines do not change.
           if (line.audio === null) throw new Error(`No ${accent} audio for line ${line.position} of "${lessonId}"`);
-          return { ...line, audio: line.audio };
+          const pronunciations = Object.fromEntries(
+            line.pronunciations.map((word) => [
+              word.word,
+              {
+                uk: { ipa: word.uk, audio: word.audioUk ?? null },
+                us: { ipa: word.us, audio: word.audioUs ?? null },
+              },
+            ]),
+          );
+          return { ...line, pronunciations, audio: line.audio };
         }),
         progress: await readProgress(db, learnerId, lessonId),
         nextLessonId: await nextLessonId(db, collectionId, lessonId),

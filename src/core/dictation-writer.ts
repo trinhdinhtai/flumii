@@ -1,14 +1,29 @@
-import type { AcceptedSpelling, DictationVoice } from "./dictation-lesson";
+import type { AcceptedSpelling, DictationVoice, WordPronunciation } from "./dictation-lesson";
 import type { Level } from "./passage";
 import type { Written } from "./passage-writer";
 
 /**
  * What a Dictation Collection's lessons are like, so AI writes the right
- * kind: a conversation between two people, a story with a narrator, or
- * listening practice in the style of TOEIC or IELTS. A Collection an
- * Operator added later is `other`, and AI goes by its name.
+ * kind: a conversation between two people, a story with a narrator (one for
+ * children too), listening practice in the style of an exam, talks like the
+ * news, a TED talk or a video, or drills on sounds, numbers or spelling. A
+ * Collection an Operator added later is `other`, and AI goes by its name.
  */
-export type DictationStyle = "conversation" | "story" | "toeic" | "ielts" | "other";
+export type DictationStyle =
+  | "conversation"
+  | "story"
+  | "kids-story"
+  | "toeic"
+  | "ielts"
+  | "toefl"
+  | "oet"
+  | "video"
+  | "news"
+  | "ted"
+  | "ipa"
+  | "numbers"
+  | "spelling"
+  | "other";
 
 /** The speaker of the narration in a story. */
 export const NARRATOR = "Người kể";
@@ -27,8 +42,9 @@ export type WrittenDictationLine = {
   voice: DictationVoice;
   english: string;
   vietnamese: string;
-  nameHints: string[];
   acceptedSpellings: AcceptedSpelling[];
+  /** How each word of the line is said, in IPA; AI may leave it out. */
+  pronunciations?: WordPronunciation[];
 };
 
 /** A Dictation Lesson as written by AI. */

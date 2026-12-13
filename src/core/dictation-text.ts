@@ -17,6 +17,13 @@ function tokens(text: string): Token[] {
   return found;
 }
 
+/** Each word of `text` as Dictation compares it, with how it was first written there, as "doesn't" for "doesnt". */
+export function writtenWords(text: string): Map<string, string> {
+  const written = new Map<string, string>();
+  for (const { word, raw } of tokens(text)) if (!written.has(word)) written.set(word, raw);
+  return written;
+}
+
 /**
  * The words of a Dictation Line as Dictation compares them: letter case,
  * punctuation, apostrophes (straight, curly or alike) and extra spaces do not
@@ -40,17 +47,6 @@ export function findPhrase(line: string, phrase: string): number {
     if (startsWith(words, start, wanted)) return start;
   }
   return -1;
-}
-
-/**
- * Whether `name` stands in `line` exactly as written, letter case and
- * apostrophes too, as whole words: "Mary" is in "Mary's cat" but not in
- * "Maryland", and "mary" is not in either.
- */
-export function spelledIn(line: string, name: string): boolean {
-  if (!name) return false;
-  const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  return new RegExp(`(?<![\\p{L}\\p{N}])${escaped}(?![\\p{L}\\p{N}])`, "u").test(line);
 }
 
 /** A Dictation Line as grading needs it. */

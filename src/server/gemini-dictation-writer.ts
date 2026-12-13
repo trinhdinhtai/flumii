@@ -21,14 +21,14 @@ const ESTIMATE = {
   planInput: 1_000,
   planOutputPerScenario: 40,
   writeInput: 1_000,
-  /** One line with its speaker, voice, Vietnamese, hints and the JSON around them. */
-  outputPerLine: 120,
+  /** One line with its speaker, voice, Vietnamese, spellings, the IPA of its words and the JSON around them. */
+  outputPerLine: 280,
   /** What the model spends thinking before it answers. */
   thinking: 1_000,
 };
 
 const SYSTEM = `You write English listening lessons for Vietnamese learners. A learner hears each line once or a few times, then types exactly what they heard.
-Write for the ear, not the eye: natural spoken English with everyday contractions ("I'm", "don't"), no lists, symbols, URLs, abbreviations or numbers written as digits that a voice would read oddly, and nothing a listener could not spell from hearing it.
+Write for the ear, not the eye: natural spoken English with everyday contractions ("I'm", "don't"), no lists, symbols, URLs, abbreviations or numbers written as digits that a voice would read oddly, and nothing a listener could not spell from hearing it. Use only common names spelled the way they sound, such as Tom, Anna or Ben, since the learner gets no help with names.
 Each line is one short sentence a speaker says in one breath. The English is correct and fits the CEFR level asked for.
 The Vietnamese is how a Vietnamese person would naturally say the same line, not word for word.
 Everything is newly written: never copy or adapt real exam questions, recordings or published texts.`;
@@ -41,8 +41,26 @@ const STYLE_GUIDE: Record<DictationStyle, string> = {
     `Each lesson is a short story told by one narrator; use the speaker "${NARRATOR}" for every line. A character may speak in a line of the narration.`,
   toeic:
     "Each lesson imitates a TOEIC listening task, newly written: a workplace conversation between two people, or a short talk such as an announcement, voicemail or tour by one speaker. Never copy a real TOEIC question.",
+  "kids-story":
+    `Each lesson is a short, gentle story for children, told by one narrator with simple words and a clear happy ending; use the speaker "${NARRATOR}" for every line. A character may speak in a line of the narration.`,
   ielts:
     "Each lesson imitates an IELTS listening section, newly written: an everyday conversation, a talk on a social topic, or an academic discussion or lecture. Never copy a real IELTS recording.",
+  toefl:
+    "Each lesson imitates a TOEFL listening task, newly written: a campus conversation between a student and a professor or staff member, or part of an academic lecture by one speaker. Never copy a real TOEFL recording.",
+  oet:
+    "Each lesson imitates an OET listening task, newly written: a consultation between a health professional and a patient, or a short talk on a health topic by one speaker. Use common medical words a patient or nurse would hear; no drug brand names.",
+  video:
+    "Each lesson sounds like the speech of a short online video on an everyday topic, such as a vlog, a cooking clip or a how-to, newly written: one speaker talking to the camera, or two talking together.",
+  news:
+    "Each lesson is a short news report read by one news presenter, newly written about an invented, harmless event: no real people, places in the news or current events.",
+  ted:
+    "Each lesson is part of a short inspiring talk in the style of a TED talk, newly written: one speaker sharing an idea or a personal story with an audience. Never copy or adapt a real talk.",
+  ipa:
+    "Each lesson trains the ear on English sounds Vietnamese learners often confuse, such as ship and sheep, or the final sounds of words like rice and rise: natural sentences that put such words side by side. One speaker, or two in a conversation.",
+  numbers:
+    "Each lesson trains the ear on numbers, unlike the general rule: prices, times, dates, phone numbers, ages and amounts in everyday situations, one speaker or two. Write each number as people write it, in digits, such as 15, $3.50, 7:45 or 0912 345 678, so that it is read aloud clearly, and add an accepted spelling with the number in words, such as fifteen.",
+  spelling:
+    "Each lesson trains the ear on spelling, unlike the general rule: people give a name, an email or an address and spell the harder words of it letter by letter, written as capital letters joined by hyphens, such as \"My surname is Nguyen, N-G-U-Y-E-N.\" The name may be uncommon, since it is spelled out. One speaker, or two in a conversation.",
   other:
     "Write lessons that fit the collection's name. Use one speaker for a talk or story and two for a conversation.",
 };
@@ -58,7 +76,6 @@ const LINE_SCHEMA = {
     voice: { type: "string", enum: [...DICTATION_VOICES] },
     english: { type: "string" },
     vietnamese: { type: "string" },
-    nameHints: { type: "array", items: { type: "string" } },
     acceptedSpellings: {
       type: "array",
       items: {
@@ -67,8 +84,16 @@ const LINE_SCHEMA = {
         required: ["phrase", "spelling"],
       },
     },
+    pronunciations: {
+      type: "array",
+      items: {
+        type: "object",
+        properties: { word: { type: "string" }, uk: { type: "string" }, us: { type: "string" } },
+        required: ["word", "uk", "us"],
+      },
+    },
   },
-  required: ["speaker", "voice", "english", "vietnamese", "nameHints", "acceptedSpellings"],
+  required: ["speaker", "voice", "english", "vietnamese", "acceptedSpellings", "pronunciations"],
 };
 
 const isStrings = (value: unknown): value is string[] =>
@@ -81,11 +106,15 @@ function isLine(value: unknown): value is WrittenDictationLine {
     DICTATION_VOICES.includes(line.voice) &&
     typeof line.english === "string" &&
     typeof line.vietnamese === "string" &&
-    isStrings(line.nameHints) &&
     Array.isArray(line.acceptedSpellings) &&
     line.acceptedSpellings.every(
       (s) => typeof s?.phrase === "string" && typeof s?.spelling === "string",
-    )
+    ) &&
+    (line.pronunciations === undefined ||
+      (Array.isArray(line.pronunciations) &&
+        line.pronunciations.every(
+          (p) => typeof p?.word === "string" && typeof p?.uk === "string" && typeof p?.us === "string",
+        )))
   );
 }
 
@@ -142,8 +171,8 @@ For each line give:
 - voice: "female" or "male", the same for a speaker throughout;
 - english: the line;
 - vietnamese: its translation;
-- nameHints: proper names in the line that a listener could not spell from hearing them, such as unusual people's or company names, written exactly as in the line; usually none;
 - acceptedSpellings: other ways to write a run of words in the line that sound the same and are just as right, such as {"phrase": "colour", "spelling": "color"} or {"phrase": "ten", "spelling": "10"}. "phrase" is copied exactly from the line. Never give a different wording, such as "it is" for "it's".
+- pronunciations: every word of the line in order, each once, as {"word": the word as written in the line, "uk": its IPA in a British accent, "us": its IPA in an American accent}, without slashes or brackets, such as {"word": "doesn't", "uk": "ˈdʌznt", "us": "ˈdʌzənt"}. Give the form the word has in the line, such as "snowed", and how it is said on its own.
 Also give the lesson a short Vietnamese title.`,
         schema: {
           type: "object",

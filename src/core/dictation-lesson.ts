@@ -2,7 +2,7 @@ import { and, asc, count, eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine, tidyTitle } from "./content-text";
-import { findPhrase, spelledIn } from "./dictation-text";
+import { dictationWords, findPhrase } from "./dictation-text";
 import { LEVELS, type Level } from "./passage";
 
 export type DictationLessonState = "draft" | "published" | "hidden";
@@ -19,20 +19,27 @@ export const DICTATION_VOICES = ["female", "male"] as const satisfies readonly D
  */
 export type AcceptedSpelling = schema.AcceptedSpellingRow;
 
+/** How a word of a Dictation Line is said, in IPA, in a British and an American accent. */
+export type WordPronunciation = schema.WordPronunciationRow;
+
 /** What an Operator writes for a Dictation Line. */
 export type DictationLineInput = {
   speaker: string;
   voice: DictationVoice;
   english: string;
   vietnamese: string;
-  /** Proper names offered as they are spelled in `english`. */
-  nameHints: string[];
   acceptedSpellings: AcceptedSpelling[];
+  /**
+   * How words of the line are said, as AI or a lesson file gives them.
+   * Left out, a line keeps those it has for the words it still has.
+   */
+  pronunciations?: WordPronunciation[];
 };
 
 /** A Dictation Line as an Operator reads it, with its audio URLs, null until made. */
 export type DictationLine = DictationLineInput & {
   position: number;
+  pronunciations: WordPronunciation[];
   audioUk: string | null;
   audioUs: string | null;
 };
@@ -65,12 +72,11 @@ export type DictationLesson = {
 
 /** Why a Dictation Line cannot be saved. */
 export type DictationLineProblem =
-  | { kind: "name-hint-not-in-line"; nameHint: string }
   | { kind: "blank-phrase"; spelling: string }
   | { kind: "phrase-not-in-line"; phrase: string }
   | { kind: "blank-spelling"; phrase: string };
 
-/** Thrown when a Dictation Line's Name Hints or Accepted Spellings do not fit it. */
+/** Thrown when a Dictation Line's Accepted Spellings do not fit it. */
 export class DictationLineError extends Error {
   constructor(public readonly problems: DictationLineProblem[]) {
     super(`The Dictation Line cannot be saved: ${problems.map((p) => p.kind).join(", ")}`);
@@ -210,14 +216,14 @@ export function dictationLessonEditing({ db, clock }: CoreDeps) {
 
     /**
      * Adds a line at the end of the draft `lessonId`. Throws
-     * DictationLineError when a Name Hint or Accepted Spelling does not fit
-     * its English. Blank fields are kept: they only stop the draft being
+     * DictationLineError when an Accepted Spelling does not fit its
+     * English. Blank fields are kept: they only stop the draft being
      * published.
      */
     async addDictationLine(lessonId: string, input: DictationLineInput): Promise<void> {
       const line = checkLine(input);
       await changeDraftLines(db, lessonId, (lines) => {
-        lines.push({ ...line, audioUk: null, audioUs: null });
+        lines.push({ ...line, pronunciations: line.pronunciations ?? [], audioUk: null, audioUs: null });
       });
     },
 
@@ -233,7 +239,8 @@ export function dictationLessonEditing({ db, clock }: CoreDeps) {
         const old = lines[position];
         // Audio says the English in the voice: change either and it is wrong.
         const heard = old.english === line.english && old.voice === line.voice;
-        lines[position] = { ...old, ...line, ...(heard ? {} : { audioUk: null, audioUs: null }) };
+        const changed = { ...old, ...line, ...(heard ? {} : { audioUk: null, audioUs: null }) };
+        lines[position] = { ...changed, pronunciations: wordsOf(changed.english, changed.pronunciations) };
       });
     },
 
@@ -296,23 +303,18 @@ async function checkDetails(db: Db, input: DictationLessonDetails) {
 }
 
 /**
- * `input` tidied, without blank or repeated Name Hints. Throws
- * DictationLineError listing every Name Hint and Accepted Spelling that
- * does not fit the English line.
+ * `input` tidied. Throws DictationLineError listing every Accepted
+ * Spelling that does not fit the English line.
  */
-function checkLine(input: DictationLineInput): DictationLineInput {
+export function checkLine(input: DictationLineInput): DictationLineInput {
   if (!DICTATION_VOICES.includes(input.voice)) throw new Error(`No voice "${input.voice}"`);
   const english = tidyLine(input.english);
-  const nameHints = [...new Set(input.nameHints.map(tidyLine).filter(Boolean))];
   const acceptedSpellings = input.acceptedSpellings.map(({ phrase, spelling }) => ({
     phrase: tidyLine(phrase),
     spelling: tidyLine(spelling),
   }));
 
   const problems: DictationLineProblem[] = [];
-  for (const nameHint of nameHints) {
-    if (!spelledIn(english, nameHint)) problems.push({ kind: "name-hint-not-in-line", nameHint });
-  }
   for (const { phrase, spelling } of acceptedSpellings) {
     if (!phrase) problems.push({ kind: "blank-phrase", spelling });
     else if (findPhrase(english, phrase) < 0) problems.push({ kind: "phrase-not-in-line", phrase });
@@ -325,9 +327,27 @@ function checkLine(input: DictationLineInput): DictationLineInput {
     voice: input.voice,
     english,
     vietnamese: tidyLine(input.vietnamese),
-    nameHints,
     acceptedSpellings,
+    ...(input.pronunciations && { pronunciations: wordsOf(english, input.pronunciations) }),
   };
+}
+
+/**
+ * The pronunciations of words `english` has, tidied, one for each word: a
+ * word is one as Dictation compares words, and one with a blank accent is
+ * left out. AI may give a word the line does not have; it is dropped.
+ */
+function wordsOf(english: string, pronunciations: WordPronunciation[]): WordPronunciation[] {
+  const words = new Set(dictationWords(english));
+  const kept = new Map<string, WordPronunciation>();
+  for (const { word, uk, us, audioUk, audioUs } of pronunciations) {
+    const [key, ...more] = dictationWords(word ?? "");
+    const ipa = { uk: tidyLine(uk ?? ""), us: tidyLine(us ?? "") };
+    if (!key || more.length > 0 || !words.has(key) || kept.has(key) || !ipa.uk || !ipa.us) continue;
+    // A word's audio is the word alone, so it stays right whatever line it is in.
+    kept.set(key, { word: key, ...ipa, ...(audioUk && { audioUk }), ...(audioUs && { audioUs }) });
+  }
+  return [...kept.values()];
 }
 
 type LineRow = typeof schema.dictationLine.$inferSelect;
@@ -344,8 +364,8 @@ type DraftLine = Omit<LineRow, "id" | "lessonId" | "position"> & { id?: string }
 
 /** A stored line as an Operator reads it. */
 function toLine(row: LineRow): DictationLine {
-  const { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings, audioUk, audioUs } = row;
-  return { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings, audioUk, audioUs };
+  const { position, speaker, voice, english, vietnamese, acceptedSpellings, pronunciations, audioUk, audioUs } = row;
+  return { position, speaker, voice, english, vietnamese, acceptedSpellings, pronunciations, audioUk, audioUs };
 }
 
 function requirePosition(lines: unknown[], position: number) {

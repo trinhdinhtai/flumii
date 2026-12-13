@@ -3,6 +3,7 @@
 import { useId } from "react";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Switch } from "@/components/ui/switch";
 import { dictationChoices, setDictationSetting, useDictationSetting, type DictationValue } from "./dictation-settings";
 
 const SPEEDS = dictationChoices("speed").map((value) => ({ value, label: `${value.toLocaleString("vi-VN")}×` }));
@@ -10,15 +11,19 @@ const AUTO_REPEATS = dictationChoices("auto-repeats").map((value) => ({ value, l
 
 /**
  * How the Learner hears a line: how fast, and how often it plays again by
- * itself. Put away while a phone's keyboard needs the room.
+ * itself; and whether a mistake shows its right words at once. One under
+ * another, as the settings of the player hold them.
  */
 export function ListeningSettings({
   onAutoRepeats,
+  onRevealNow,
 }: {
   onAutoRepeats: (count: DictationValue<"auto-repeats">) => void;
+  onRevealNow: (on: boolean) => void;
 }) {
+  const revealNowId = useId();
   return (
-    <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 sm:gap-x-4 typing:hidden">
+    <div className="flex flex-col gap-3">
       <Choice
         label="Tốc độ"
         items={SPEEDS}
@@ -31,6 +36,12 @@ export function ListeningSettings({
         value={useDictationSetting("auto-repeats")}
         onChoose={onAutoRepeats}
       />
+      <div className="flex items-center justify-between gap-3">
+        <Label htmlFor={revealNowId} className="font-normal text-muted-foreground">
+          Hiện đáp án ngay khi sai
+        </Label>
+        <Switch id={revealNowId} checked={useDictationSetting("reveal-now")} onCheckedChange={onRevealNow} />
+      </div>
     </div>
   );
 }
@@ -48,7 +59,7 @@ function Choice<Value extends number>({
 }) {
   const id = useId();
   return (
-    <div className="flex items-center gap-1.5 sm:gap-2">
+    <div className="flex items-center justify-between gap-3">
       <Label htmlFor={id} className="font-normal text-muted-foreground">
         {label}
       </Label>

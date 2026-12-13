@@ -185,7 +185,7 @@ Cách luyện nghe: Learner nghe từng **Dictation Line** rồi gõ lại đún
 
 ## Dictation Collection (Bộ bài nghe)
 
-Nhóm các **Dictation Lesson** cùng loại, ví dụ Hội thoại, Truyện ngắn, Luyện nghe kiểu TOEIC. Do **Operator** quản lý. Dictation Collection nói về loại bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
+Nhóm các **Dictation Lesson** cùng loại, ví dụ Hội thoại, Truyện ngắn, Luyện nghe kiểu TOEIC. Ứng dụng có sẵn 13 bộ, theo thứ tự: Truyện ngắn, Hội thoại, Truyện thiếu nhi, Luyện nghe kiểu TOEIC, Luyện nghe kiểu IELTS, Video ngẫu nhiên, Tin tức, TED, Luyện nghe kiểu TOEFL, Tiếng Anh y khoa (OET), Phát âm IPA, Con số, Đánh vần tên riêng. **Operator** vẫn thêm, đổi tên, đổi thứ tự hay xoá được. Mỗi bộ có sẵn có một kiểu bài riêng để AI soạn đúng loại, gắn với slug của bộ nên vẫn giữ khi đổi tên; bộ Operator thêm sau thì AI soạn theo tên. Dictation Collection nói về loại bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
 
 _Tránh_: chủ đề.
 
@@ -203,17 +203,17 @@ Một câu trong **Dictation Lesson**, đủ ngắn để nghe một lượt r�
 - **Đã xem đáp án** — Learner bỏ qua câu, hoặc đã xem ít nhất một từ của đáp án.
 - **Chưa làm** — chưa thuộc hai trạng thái trên.
 
-_Tránh_: Sentence (chỉ dùng cho Passage).
+Tên riêng trong Dictation Line chỉ là tên phổ biến, nghe sao viết vậy (Tom, Anna, Ben): không có gợi ý tên riêng, nên Learner phải tự viết được mọi từ mình nghe.
+
+Mỗi từ của Dictation Line có thể kèm cách đọc: IPA giọng Anh và giọng Mỹ, cùng audio của riêng từ đó. Sau khi làm xong câu, Learner bấm vào từ để nghe và xem cả hai giọng. Audio từng từ là giọng đọc chung với **Word**: từ đã có trong Kho từ vựng thì dùng lại file của Word đó, nên có thể khác giọng người nói trong câu. Từ chỉ có trong Dictation Line không trở thành Word.
+
+_Tránh_: Sentence (chỉ dùng cho Passage); Name Hint (gợi ý tên riêng, đã bỏ).
 
 ## Dictation Run (Lần làm bài)
 
 Một lần một **Learner** làm một **Dictation Lesson** từ đầu. Dictation Run **hoàn thành** khi không còn **Dictation Line** nào chưa làm; số lần hoàn thành của bài là số Dictation Run đã hoàn thành. Làm lại cả bài là bắt đầu Dictation Run mới. Làm lại riêng các câu đã xem đáp án thì không tạo Dictation Run và không đổi kết quả cũ.
 
 _Tránh_: Luyện lại (tên của **Practice**).
-
-## Name Hint (Gợi ý tên riêng)
-
-Tên riêng khó nghe mà viết đúng, được cho sẵn khi làm một **Dictation Line**. Dùng Name Hint không tính là đã xem đáp án.
 
 ## Accepted Spelling (Cách viết khác)
 
