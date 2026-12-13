@@ -296,7 +296,7 @@ async function checkDetails(db: Db, input: DictationLessonDetails) {
  * `input` tidied. Throws DictationLineError listing every Accepted
  * Spelling that does not fit the English line.
  */
-function checkLine(input: DictationLineInput): DictationLineInput {
+export function checkLine(input: DictationLineInput): DictationLineInput {
   if (!DICTATION_VOICES.includes(input.voice)) throw new Error(`No voice "${input.voice}"`);
   const english = tidyLine(input.english);
   const acceptedSpellings = input.acceptedSpellings.map(({ phrase, spelling }) => ({
