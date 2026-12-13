@@ -1,0 +1,1 @@
+ALTER TABLE "dictation_line" DROP COLUMN "name_hints";

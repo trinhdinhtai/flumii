@@ -201,7 +201,7 @@ describe("Opening a Dictation Lesson", () => {
     const colour = { phrase: "colour", spelling: "color" };
     const id = await addLesson({ title: "At the café", level: "A2" }, "published", [
       line({ english: "Nice colour.", vietnamese: "Màu đẹp.", acceptedSpellings: [colour] }),
-      line({ speaker: "Ben", english: "Bye, Siobhan.", vietnamese: "Tạm biệt, Siobhan.", nameHints: ["Siobhan"] }),
+      line({ speaker: "Ben", english: "Bye, Siobhan.", vietnamese: "Tạm biệt, Siobhan." }),
     ]);
 
     expect(await core.openDictationLesson(learnerId, id)).toEqual({
@@ -215,7 +215,6 @@ describe("Opening a Dictation Lesson", () => {
           speaker: "Anna",
           english: "Nice colour.",
           vietnamese: "Màu đẹp.",
-          nameHints: [],
           acceptedSpellings: [colour],
           audio: expect.any(String),
         },
@@ -224,7 +223,6 @@ describe("Opening a Dictation Lesson", () => {
           speaker: "Ben",
           english: "Bye, Siobhan.",
           vietnamese: "Tạm biệt, Siobhan.",
-          nameHints: ["Siobhan"],
           acceptedSpellings: [],
           audio: expect.any(String),
         },
@@ -463,7 +461,6 @@ function line(overrides: Partial<DictationLineInput> = {}): DictationLineInput {
     voice: "female",
     english: "Good morning.",
     vietnamese: "Chào buổi sáng.",
-    nameHints: [],
     acceptedSpellings: [],
     ...overrides,
   };

@@ -59,8 +59,6 @@ export type DictationLineToStudy = {
   speaker: string;
   english: string;
   vietnamese: string;
-  /** Proper names hard to spell, offered as they are written in the line. */
-  nameHints: string[];
   acceptedSpellings: AcceptedSpelling[];
   /** The URL of the line said in the Learner's accent. */
   audio: string;
@@ -222,7 +220,6 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
           speaker: schema.dictationLine.speaker,
           english: schema.dictationLine.english,
           vietnamese: schema.dictationLine.vietnamese,
-          nameHints: schema.dictationLine.nameHints,
           acceptedSpellings: schema.dictationLine.acceptedSpellings,
           audio: accent === "uk" ? schema.dictationLine.audioUk : schema.dictationLine.audioUs,
         })

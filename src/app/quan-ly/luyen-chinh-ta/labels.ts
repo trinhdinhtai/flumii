@@ -60,8 +60,6 @@ export function audioFailureMessage({ position, accent }: DictationAudioFailure)
 /** Why a Dictation Line cannot be saved, in words the Operator reads. */
 export function lineProblemMessage(problem: DictationLineProblem): string {
   switch (problem.kind) {
-    case "name-hint-not-in-line":
-      return `Gợi ý tên riêng “${problem.nameHint}” không có trong câu tiếng Anh.`;
     case "phrase-not-in-line":
       return `“${problem.phrase}” không phải một cụm từ liền nhau trong câu tiếng Anh.`;
     case "blank-spelling":
@@ -69,15 +67,6 @@ export function lineProblemMessage(problem: DictationLineProblem): string {
     case "blank-phrase":
       return `Cách viết “${problem.spelling}” chưa ghi cụm từ trong câu mà nó thay.`;
   }
-}
-
-/** Name Hints as the Operator types them: separated by commas. */
-export function parseNameHints(text: string): string[] {
-  return text.split(",").map((hint) => hint.trim()).filter(Boolean);
-}
-
-export function formatNameHints(hints: string[]): string {
-  return hints.join(", ");
 }
 
 /**

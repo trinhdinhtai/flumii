@@ -87,7 +87,7 @@ describe("Dictation Lesson", () => {
 });
 
 describe("Dictation Line", () => {
-  it("saves each line's speaker, voice, English, translation, Name Hints and Accepted Spellings", async () => {
+  it("saves each line's speaker, voice, English, translation and Accepted Spellings", async () => {
     const { operator, id } = await withDraft();
 
     await operator.addDictationLine(id, {
@@ -95,7 +95,6 @@ describe("Dictation Line", () => {
       voice: "female",
       english: "Siobhan  painted the fence  ten colours.",
       vietnamese: "Siobhan sơn hàng rào mười màu.",
-      nameHints: [" Siobhan ", ""],
       acceptedSpellings: [
         { phrase: "colours", spelling: "colors" },
         { phrase: "ten", spelling: "10" },
@@ -109,7 +108,6 @@ describe("Dictation Line", () => {
         voice: "female",
         english: "Siobhan painted the fence ten colours.",
         vietnamese: "Siobhan sơn hàng rào mười màu.",
-        nameHints: ["Siobhan"],
         acceptedSpellings: [
           { phrase: "colours", spelling: "colors" },
           { phrase: "ten", spelling: "10" },
@@ -159,14 +157,13 @@ describe("Dictation Line", () => {
     expect((await operator.getDictationLesson(id))!.lines).toHaveLength(1);
   });
 
-  it("refuses an Accepted Spelling or Name Hint whose words are not in the line, saying which", async () => {
+  it("refuses an Accepted Spelling whose words are not in the line, saying which", async () => {
     const { operator, id } = await withDraft();
 
     const saving = operator.addDictationLine(
       id,
       line({
         english: "Siobhan painted it red.",
-        nameHints: ["Siobhan", "Niamh"],
         acceptedSpellings: [
           { phrase: "colour", spelling: "color" },
           { phrase: "painted red", spelling: "painted-red" },
@@ -178,26 +175,12 @@ describe("Dictation Line", () => {
     await expect(saving).rejects.toThrow(DictationLineError);
     await expect(saving).rejects.toMatchObject({
       problems: [
-        { kind: "name-hint-not-in-line", nameHint: "Niamh" },
         { kind: "phrase-not-in-line", phrase: "colour" },
         { kind: "phrase-not-in-line", phrase: "painted red" },
         { kind: "blank-spelling", phrase: "red" },
       ],
     });
     expect((await operator.getDictationLesson(id))!.lines).toEqual([]);
-  });
-
-  it("refuses a Name Hint not spelled exactly as in the line, since Learners copy it", async () => {
-    const { operator, id } = await withDraft();
-
-    await expect(
-      operator.addDictationLine(id, line({ english: "Mary O'Brien is here.", nameHints: ["mary", "OBrien"] })),
-    ).rejects.toMatchObject({
-      problems: [
-        { kind: "name-hint-not-in-line", nameHint: "mary" },
-        { kind: "name-hint-not-in-line", nameHint: "OBrien" },
-      ],
-    });
   });
 
   it("refuses an Accepted Spelling with only part of a word", async () => {
@@ -237,7 +220,7 @@ describe("Dictation Line", () => {
     await operator.addDictationLine(id, line());
 
     await expect(
-      operator.editDictationLine(id, 0, line({ nameHints: ["Zed"] })),
+      operator.editDictationLine(id, 0, line({ acceptedSpellings: [{ phrase: "Zed", spelling: "Zee" }] })),
     ).rejects.toThrow(DictationLineError);
   });
 
@@ -300,7 +283,6 @@ function line(overrides: Partial<DictationLineInput> = {}): DictationLineInput {
     voice: "female",
     english: "Good morning.",
     vietnamese: "Chào buổi sáng.",
-    nameHints: [],
     acceptedSpellings: [],
     ...overrides,
   };

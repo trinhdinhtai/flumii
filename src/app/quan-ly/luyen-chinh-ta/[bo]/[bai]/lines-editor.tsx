@@ -17,9 +17,7 @@ import type { DictationLine, DictationVoice } from "@/core";
 import { moveLineAction, removeLineAction, saveLineAction } from "../../actions";
 import {
   formatAcceptedSpellings,
-  formatNameHints,
   parseAcceptedSpellings,
-  parseNameHints,
   VOICE_ITEMS,
 } from "../../labels";
 import { IconButton } from "../../icon-button";
@@ -75,7 +73,6 @@ function LineForm({
         voice: text("voice") as DictationVoice,
         english: text("english"),
         vietnamese: text("vietnamese"),
-        nameHints: parseNameHints(text("nameHints")),
         acceptedSpellings: spellings.spellings,
       });
       setErrors(result.errors);
@@ -182,20 +179,7 @@ function LineForm({
           <Textarea id={`${id}-vietnamese`} name="vietnamese" rows={2} defaultValue={line?.vietnamese} />
         </Field>
       </div>
-      <div className="grid gap-4 md:grid-cols-2">
-        <Field
-          id={`${id}-names`}
-          label="Gợi ý tên riêng"
-          hint="Tên riêng khó nghe, viết đúng như trong câu, cách nhau bởi dấu phẩy."
-        >
-          <Input
-            id={`${id}-names`}
-            name="nameHints"
-            lang="en"
-            defaultValue={line && formatNameHints(line.nameHints)}
-            placeholder="Ví dụ: Siobhan, Leicester"
-          />
-        </Field>
+      <div className="grid gap-4">
         <Field
           id={`${id}-spellings`}
           label="Cách viết khác"

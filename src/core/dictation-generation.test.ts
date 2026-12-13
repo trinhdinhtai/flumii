@@ -68,7 +68,6 @@ describe("Drafting Dictation Lessons with AI", () => {
       voice: "male",
       english: "Line 2 of Tình huống 1.",
       vietnamese: "Câu 2 của Tình huống 1.",
-      nameHints: [],
       acceptedSpellings: [],
       audioUk: null,
       audioUs: null,
@@ -177,7 +176,6 @@ describe("Drafting Dictation Lessons with AI when it goes wrong", () => {
     voice: "female" as const,
     english,
     vietnamese: "Một câu.",
-    nameHints: [],
     acceptedSpellings: [],
     ...overrides,
   });
@@ -219,12 +217,11 @@ describe("Drafting Dictation Lessons with AI when it goes wrong", () => {
     expect(run.created).toHaveLength(1);
   });
 
-  it("drops the Name Hints and Accepted Spellings that do not fit their line, and keeps the lesson", async () => {
+  it("drops the Accepted Spellings that do not fit their line, and keeps the lesson", async () => {
     const { operator, collection } = await withWriter({
       write: () =>
         lessonOf([
           line("Mr Nguyen paid ten dollars for the colour.", {
-            nameHints: ["Nguyen", "Tran"],
             acceptedSpellings: [
               { phrase: "ten", spelling: "10" },
               { phrase: "colour", spelling: "color" },
@@ -240,7 +237,6 @@ describe("Drafting Dictation Lessons with AI when it goes wrong", () => {
 
     const lesson = await operator.getDictationLesson(run.created[0]);
     expect(lesson!.lines[0]).toMatchObject({
-      nameHints: ["Nguyen"],
       acceptedSpellings: [
         { phrase: "ten", spelling: "10" },
         { phrase: "colour", spelling: "color" },

@@ -27,7 +27,6 @@ export type WrittenDictationLine = {
   voice: DictationVoice;
   english: string;
   vietnamese: string;
-  nameHints: string[];
   acceptedSpellings: AcceptedSpelling[];
 };
 

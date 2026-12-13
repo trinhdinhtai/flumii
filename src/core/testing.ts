@@ -290,7 +290,6 @@ export function fakeDictationLesson(
       voice: conversation && i % 2 === 1 ? "male" : "female",
       english: `Line ${i + 1} of ${brief.scenario}.`,
       vietnamese: `Câu ${i + 1} của ${brief.scenario}.`,
-      nameHints: [],
       acceptedSpellings: [],
     })),
   };

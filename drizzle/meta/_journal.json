@@ -260,6 +260,13 @@
       "when": 1796907996714,
       "tag": "0036_dictation_run",
       "breakpoints": true
+    },
+    {
+      "idx": 37,
+      "version": "7",
+      "when": 1797090567055,
+      "tag": "0037_drop_name_hints",
+      "breakpoints": true
     }
   ]
 }

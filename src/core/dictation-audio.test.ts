@@ -132,7 +132,6 @@ function line(overrides: Partial<DictationLineInput> = {}): DictationLineInput {
     voice: "female",
     english: "Good morning.",
     vietnamese: "Chào buổi sáng.",
-    nameHints: [],
     acceptedSpellings: [],
     ...overrides,
   };

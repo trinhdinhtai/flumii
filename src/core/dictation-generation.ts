@@ -3,7 +3,7 @@ import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
 import { DICTATION_VOICES, insertDraftDictationLesson, type DictationLineInput } from "./dictation-lesson";
-import { dictationWords, findPhrase, spelledIn } from "./dictation-text";
+import { dictationWords, findPhrase } from "./dictation-text";
 import type { Level } from "./passage";
 import { AiNotConfiguredError, tryTwice } from "./ai-writing";
 import type { Written } from "./passage-writer";
@@ -188,9 +188,9 @@ export type DictationDraftResult = {
  * The lesson, tidied, when it has a title, DICTATION_LINES lines and every
  * line a speaker, a voice, a translation and English of `words` words; a
  * conversation must have two speakers and a story a NARRATOR. Otherwise null. A speaker
- * keeps the voice of their first line throughout. Name Hints and Accepted
- * Spellings that do not fit their line are dropped rather than failing the
- * lesson: an Operator can add them back.
+ * keeps the voice of their first line throughout. Accepted Spellings that
+ * do not fit their line are dropped rather than failing the lesson: an
+ * Operator can add them back.
  */
 function checkedLesson(
   lesson: WrittenDictationLesson,
@@ -216,7 +216,6 @@ function checkedLesson(
       voice: voices.get(speaker)!,
       english,
       vietnamese,
-      nameHints: (line.nameHints ?? []).map(tidyLine).filter((hint) => spelledIn(english, hint)),
       acceptedSpellings: (line.acceptedSpellings ?? [])
         .map(({ phrase, spelling }) => ({ phrase: tidyLine(phrase ?? ""), spelling: tidyLine(spelling ?? "") }))
         .filter(({ phrase, spelling }) => spelling && findPhrase(english, phrase) >= 0),

@@ -668,7 +668,6 @@ export const dictationLine = pgTable(
     voice: text("voice", { enum: ["male", "female"] }).notNull(),
     english: text("english").notNull(),
     vietnamese: text("vietnamese").notNull(),
-    nameHints: jsonb("name_hints").$type<string[]>().notNull(),
     acceptedSpellings: jsonb("accepted_spellings")
       .$type<AcceptedSpellingRow[]>()
       .notNull(),

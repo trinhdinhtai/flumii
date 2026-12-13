@@ -21,14 +21,14 @@ const ESTIMATE = {
   planInput: 1_000,
   planOutputPerScenario: 40,
   writeInput: 1_000,
-  /** One line with its speaker, voice, Vietnamese, hints and the JSON around them. */
+  /** One line with its speaker, voice, Vietnamese, spellings and the JSON around them. */
   outputPerLine: 120,
   /** What the model spends thinking before it answers. */
   thinking: 1_000,
 };
 
 const SYSTEM = `You write English listening lessons for Vietnamese learners. A learner hears each line once or a few times, then types exactly what they heard.
-Write for the ear, not the eye: natural spoken English with everyday contractions ("I'm", "don't"), no lists, symbols, URLs, abbreviations or numbers written as digits that a voice would read oddly, and nothing a listener could not spell from hearing it.
+Write for the ear, not the eye: natural spoken English with everyday contractions ("I'm", "don't"), no lists, symbols, URLs, abbreviations or numbers written as digits that a voice would read oddly, and nothing a listener could not spell from hearing it. Use only common names spelled the way they sound, such as Tom, Anna or Ben, since the learner gets no help with names.
 Each line is one short sentence a speaker says in one breath. The English is correct and fits the CEFR level asked for.
 The Vietnamese is how a Vietnamese person would naturally say the same line, not word for word.
 Everything is newly written: never copy or adapt real exam questions, recordings or published texts.`;
@@ -58,7 +58,6 @@ const LINE_SCHEMA = {
     voice: { type: "string", enum: [...DICTATION_VOICES] },
     english: { type: "string" },
     vietnamese: { type: "string" },
-    nameHints: { type: "array", items: { type: "string" } },
     acceptedSpellings: {
       type: "array",
       items: {
@@ -68,7 +67,7 @@ const LINE_SCHEMA = {
       },
     },
   },
-  required: ["speaker", "voice", "english", "vietnamese", "nameHints", "acceptedSpellings"],
+  required: ["speaker", "voice", "english", "vietnamese", "acceptedSpellings"],
 };
 
 const isStrings = (value: unknown): value is string[] =>
@@ -81,7 +80,6 @@ function isLine(value: unknown): value is WrittenDictationLine {
     DICTATION_VOICES.includes(line.voice) &&
     typeof line.english === "string" &&
     typeof line.vietnamese === "string" &&
-    isStrings(line.nameHints) &&
     Array.isArray(line.acceptedSpellings) &&
     line.acceptedSpellings.every(
       (s) => typeof s?.phrase === "string" && typeof s?.spelling === "string",
@@ -142,7 +140,6 @@ For each line give:
 - voice: "female" or "male", the same for a speaker throughout;
 - english: the line;
 - vietnamese: its translation;
-- nameHints: proper names in the line that a listener could not spell from hearing them, such as unusual people's or company names, written exactly as in the line; usually none;
 - acceptedSpellings: other ways to write a run of words in the line that sound the same and are just as right, such as {"phrase": "colour", "spelling": "color"} or {"phrase": "ten", "spelling": "10"}. "phrase" is copied exactly from the line. Never give a different wording, such as "it is" for "it's".
 Also give the lesson a short Vietnamese title.`,
         schema: {

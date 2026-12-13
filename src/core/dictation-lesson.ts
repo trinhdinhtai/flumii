@@ -2,7 +2,7 @@ import { and, asc, count, eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine, tidyTitle } from "./content-text";
-import { findPhrase, spelledIn } from "./dictation-text";
+import { findPhrase } from "./dictation-text";
 import { LEVELS, type Level } from "./passage";
 
 export type DictationLessonState = "draft" | "published" | "hidden";
@@ -25,8 +25,6 @@ export type DictationLineInput = {
   voice: DictationVoice;
   english: string;
   vietnamese: string;
-  /** Proper names offered as they are spelled in `english`. */
-  nameHints: string[];
   acceptedSpellings: AcceptedSpelling[];
 };
 
@@ -65,12 +63,11 @@ export type DictationLesson = {
 
 /** Why a Dictation Line cannot be saved. */
 export type DictationLineProblem =
-  | { kind: "name-hint-not-in-line"; nameHint: string }
   | { kind: "blank-phrase"; spelling: string }
   | { kind: "phrase-not-in-line"; phrase: string }
   | { kind: "blank-spelling"; phrase: string };
 
-/** Thrown when a Dictation Line's Name Hints or Accepted Spellings do not fit it. */
+/** Thrown when a Dictation Line's Accepted Spellings do not fit it. */
 export class DictationLineError extends Error {
   constructor(public readonly problems: DictationLineProblem[]) {
     super(`The Dictation Line cannot be saved: ${problems.map((p) => p.kind).join(", ")}`);
@@ -210,8 +207,8 @@ export function dictationLessonEditing({ db, clock }: CoreDeps) {
 
     /**
      * Adds a line at the end of the draft `lessonId`. Throws
-     * DictationLineError when a Name Hint or Accepted Spelling does not fit
-     * its English. Blank fields are kept: they only stop the draft being
+     * DictationLineError when an Accepted Spelling does not fit its
+     * English. Blank fields are kept: they only stop the draft being
      * published.
      */
     async addDictationLine(lessonId: string, input: DictationLineInput): Promise<void> {
@@ -296,23 +293,18 @@ async function checkDetails(db: Db, input: DictationLessonDetails) {
 }
 
 /**
- * `input` tidied, without blank or repeated Name Hints. Throws
- * DictationLineError listing every Name Hint and Accepted Spelling that
- * does not fit the English line.
+ * `input` tidied. Throws DictationLineError listing every Accepted
+ * Spelling that does not fit the English line.
  */
 function checkLine(input: DictationLineInput): DictationLineInput {
   if (!DICTATION_VOICES.includes(input.voice)) throw new Error(`No voice "${input.voice}"`);
   const english = tidyLine(input.english);
-  const nameHints = [...new Set(input.nameHints.map(tidyLine).filter(Boolean))];
   const acceptedSpellings = input.acceptedSpellings.map(({ phrase, spelling }) => ({
     phrase: tidyLine(phrase),
     spelling: tidyLine(spelling),
   }));
 
   const problems: DictationLineProblem[] = [];
-  for (const nameHint of nameHints) {
-    if (!spelledIn(english, nameHint)) problems.push({ kind: "name-hint-not-in-line", nameHint });
-  }
   for (const { phrase, spelling } of acceptedSpellings) {
     if (!phrase) problems.push({ kind: "blank-phrase", spelling });
     else if (findPhrase(english, phrase) < 0) problems.push({ kind: "phrase-not-in-line", phrase });
@@ -325,7 +317,6 @@ function checkLine(input: DictationLineInput): DictationLineInput {
     voice: input.voice,
     english,
     vietnamese: tidyLine(input.vietnamese),
-    nameHints,
     acceptedSpellings,
   };
 }
@@ -344,8 +335,8 @@ type DraftLine = Omit<LineRow, "id" | "lessonId" | "position"> & { id?: string }
 
 /** A stored line as an Operator reads it. */
 function toLine(row: LineRow): DictationLine {
-  const { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings, audioUk, audioUs } = row;
-  return { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings, audioUk, audioUs };
+  const { position, speaker, voice, english, vietnamese, acceptedSpellings, audioUk, audioUs } = row;
+  return { position, speaker, voice, english, vietnamese, acceptedSpellings, audioUk, audioUs };
 }
 
 function requirePosition(lines: unknown[], position: number) {

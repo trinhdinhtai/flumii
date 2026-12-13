@@ -203,17 +203,15 @@ Một câu trong **Dictation Lesson**, đủ ngắn để nghe một lượt r�
 - **Đã xem đáp án** — Learner bỏ qua câu, hoặc đã xem ít nhất một từ của đáp án.
 - **Chưa làm** — chưa thuộc hai trạng thái trên.
 
-_Tránh_: Sentence (chỉ dùng cho Passage).
+Tên riêng trong Dictation Line chỉ là tên phổ biến, nghe sao viết vậy (Tom, Anna, Ben): không có gợi ý tên riêng, nên Learner phải tự viết được mọi từ mình nghe.
+
+_Tránh_: Sentence (chỉ dùng cho Passage); Name Hint (gợi ý tên riêng, đã bỏ).
 
 ## Dictation Run (Lần làm bài)
 
 Một lần một **Learner** làm một **Dictation Lesson** từ đầu. Dictation Run **hoàn thành** khi không còn **Dictation Line** nào chưa làm; số lần hoàn thành của bài là số Dictation Run đã hoàn thành. Làm lại cả bài là bắt đầu Dictation Run mới. Làm lại riêng các câu đã xem đáp án thì không tạo Dictation Run và không đổi kết quả cũ.
 
 _Tránh_: Luyện lại (tên của **Practice**).
-
-## Name Hint (Gợi ý tên riêng)
-
-Tên riêng khó nghe mà viết đúng, được cho sẵn khi làm một **Dictation Line**. Dùng Name Hint không tính là đã xem đáp án.
 
 ## Accepted Spelling (Cách viết khác)
 
