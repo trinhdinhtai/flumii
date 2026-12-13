@@ -33,7 +33,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Textarea } from "@/components/ui/textarea";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import type { DictationAnswer, DictationLineToStudy, DictationOutcome, OpenedDictationLesson } from "@/core";
-import { gradeDictation, type DictationMistake } from "@/core/dictation-text";
+import { dictationWords, gradeDictation, type DictationMistake } from "@/core/dictation-text";
 import { NARRATOR } from "@/core/dictation-writer";
 import { cn } from "@/lib/utils";
 import { MistakeFeedback, MistakeMark } from "./mistake-feedback";
@@ -139,6 +139,17 @@ export function DictationView({
   const text = typed[position] ?? "";
   const right = done.has(position);
   const sawAnswer = outcomes[position] === "answer-seen";
+  /**
+   * Right, what was typed shows under the line only where its words differ,
+   * as with an accepted spelling; the same words again would only repeat it.
+   */
+  const typedOtherWords =
+    right && !!text.trim() && dictationWords(text).join(" ") !== dictationWords(line.english).join(" ");
+  const speaker = (
+    <p lang={line.speaker === NARRATOR ? undefined : "en"} className="text-sm font-medium text-muted-foreground">
+      {line.speaker}
+    </p>
+  );
   const firstLeft = outcomes.indexOf(null);
 
   function pressPlay() {
@@ -330,18 +341,10 @@ export function DictationView({
                 problem?.kind === "mistake" && "motion-safe:animate-answer-shake",
               )}
             >
-              <p
-                lang={line.speaker === NARRATOR ? undefined : "en"}
-                className="text-sm font-medium text-muted-foreground"
-              >
-                {line.speaker}
-              </p>
-              <div className={cn("flex w-full flex-col items-center", right && "gap-1")}>
-                {/* Right, the box steps back to what was typed, to hold against the line as written. */}
-                <Label
-                  htmlFor="cau-vua-nghe"
-                  className={right && text ? "text-xs text-muted-foreground" : "sr-only"}
-                >
+              {!right && speaker}
+              {/* Right, the box stays for Enter but out of sight: the line as written takes its place. */}
+              <div className={cn("flex w-full flex-col items-center", right && "sr-only")}>
+                <Label htmlFor="cau-vua-nghe" className="sr-only">
                   {right ? "Bạn đã gõ" : "Gõ lại câu vừa nghe"}
                 </Label>
                 <div className="grid w-full max-w-xl">
@@ -382,10 +385,7 @@ export function DictationView({
                     className={cn(
                       "col-start-1 row-start-1 min-h-0 resize-none rounded-none border-0 bg-transparent text-center focus-visible:ring-0 aria-invalid:ring-0 dark:bg-transparent",
                       right
-                        ? // Done before, or skipped with nothing typed, it only takes Enter.
-                          text
-                          ? "px-0 py-0 text-base text-muted-foreground md:text-base"
-                          : "sr-only"
+                        ? "px-0 py-0"
                         : cn(
                             TYPED_TEXT,
                             "border-b-2 border-input placeholder:font-normal focus-visible:border-primary aria-invalid:border-destructive",
@@ -417,21 +417,33 @@ export function DictationView({
                 )}
                 {right && (
                   <>
+                    {/* How it went first, then the line as written, said by its speaker, and what it means. */}
                     {sawAnswer ? (
-                      <p className="flex items-center gap-1.5 text-sm font-medium text-muted-foreground">
+                      <p className="flex items-center gap-1.5 rounded-full bg-muted px-3 py-1 text-sm font-medium text-muted-foreground">
                         <Eye aria-hidden className="size-4 shrink-0" />
                         Đã xem đáp án
                       </p>
                     ) : (
-                      <p className="flex items-center gap-1.5 text-sm font-medium text-primary">
+                      <p className="flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary">
                         <CircleCheck aria-hidden className="size-4 shrink-0" />
                         Đúng rồi!
                       </p>
                     )}
-                    <p lang="en" className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
-                      {line.english}
-                    </p>
-                    <p className="text-muted-foreground text-balance">{line.vietnamese}</p>
+                    <div className="mt-4 flex flex-col items-center gap-2">
+                      {speaker}
+                      <p lang="en" className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+                        {line.english}
+                      </p>
+                      <p className="text-lg text-muted-foreground text-balance">{line.vietnamese}</p>
+                    </div>
+                    {typedOtherWords && (
+                      <p className="mt-4 text-sm text-muted-foreground">
+                        Bạn gõ:{" "}
+                        <span lang="en" className="text-foreground">
+                          {text}
+                        </span>
+                      </p>
+                    )}
                   </>
                 )}
               </div>
