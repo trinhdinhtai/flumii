@@ -49,3 +49,6 @@ next-env.d.ts
 
 # The Gemini batch job scripts/fill-definitions.ts waits on
 .definitions-batch.json
+
+# Audio pulled from R2 for local work
+/public/r2/
