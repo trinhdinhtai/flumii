@@ -24,16 +24,7 @@ import {
   X,
   type LucideIcon,
 } from "lucide-react";
-import {
-  AlertDialog,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-  AlertDialogTrigger,
-} from "@/components/ui/alert-dialog";
+import { ExitLesson } from "@/components/exit-lesson";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import {
@@ -279,23 +270,14 @@ export function SessionHeader({
     <header className="flex flex-col gap-3">
       <div className="flex items-center gap-2">
         {lessonUnderWay ? (
-          <AlertDialog open={exitOpen} onOpenChange={setExitOpen}>
-            <AlertDialogTrigger aria-label={exitLabel} className={exitClass}>
-              <X />
-            </AlertDialogTrigger>
-            <AlertDialogContent>
-              <AlertDialogHeader>
-                <AlertDialogTitle>Thoát bài học?</AlertDialogTitle>
-                <AlertDialogDescription>{exitNote}</AlertDialogDescription>
-              </AlertDialogHeader>
-              <AlertDialogFooter>
-                <AlertDialogCancel variant="default">Học tiếp</AlertDialogCancel>
-                <Link href={backHref} className={buttonVariants({ variant: "outline" })}>
-                  Thoát
-                </Link>
-              </AlertDialogFooter>
-            </AlertDialogContent>
-          </AlertDialog>
+          <ExitLesson
+            open={exitOpen}
+            onOpenChange={setExitOpen}
+            label={exitLabel}
+            triggerClassName={exitClass}
+            backHref={backHref}
+            exitNote={exitNote}
+          />
         ) : (
           <Link href={backHref} aria-label={exitLabel} className={exitClass}>
             <X />
