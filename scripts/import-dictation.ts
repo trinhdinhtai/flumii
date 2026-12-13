@@ -66,6 +66,21 @@ function audioKeys(files: ContentFile[]): Map<string, string> {
   return keys;
 }
 
+/**
+ * A HEAD request to `url`, tried up to 4 times while there is no answer or a
+ * server error: a public r2.dev bucket drops some of many requests at once.
+ * Null when it never answers.
+ */
+async function headWithRetry(url: string): Promise<Response | null> {
+  let response: Response | null = null;
+  for (let attempt = 0; attempt < 4; attempt++) {
+    if (attempt > 0) await new Promise((resolve) => setTimeout(resolve, 500 * 2 ** attempt));
+    response = await fetch(url, { method: "HEAD", signal: AbortSignal.timeout(15_000) }).catch(() => null);
+    if (response && response.status < 500) return response;
+  }
+  return response;
+}
+
 /** Adds to `problems` each key that is not in the bucket at `audioUrl`. */
 async function checkAudio(keys: Map<string, string>, audioUrl: string, problems: string[]) {
   const queue = [...keys];
@@ -73,7 +88,7 @@ async function checkAudio(keys: Map<string, string>, audioUrl: string, problems:
     Array.from({ length: 8 }, async () => {
       for (let item; (item = queue.shift()); ) {
         const [key, source] = item;
-        const response = await fetch(`${audioUrl}/${key}`, { method: "HEAD" }).catch(() => null);
+        const response = await headWithRetry(`${audioUrl}/${key}`);
         if (!response?.ok) problems.push(`${source}: audio "${key}" is not in the bucket (${response?.status ?? "no answer"})`);
       }
     }),

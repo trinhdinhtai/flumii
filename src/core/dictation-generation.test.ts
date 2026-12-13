@@ -95,7 +95,7 @@ describe("Drafting Dictation Lessons with AI", () => {
     expect(writer.calls[1]).toEqual({
       kind: "write",
       level,
-      collection: "Truyện ngắn",
+      collection: "Đoạn văn ngắn",
       style: "story",
       scenario: "Tình huống 1",
       lines: { min: 10, max: 20 },
