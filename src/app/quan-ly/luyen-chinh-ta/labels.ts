@@ -66,7 +66,15 @@ export function lineProblemMessage(problem: DictationLineProblem): string {
       return `Cụm “${problem.phrase}” chưa có cách viết khác.`;
     case "blank-phrase":
       return `Cách viết “${problem.spelling}” chưa ghi cụm từ trong câu mà nó thay.`;
+    case "blank-part":
+      return `Bài đã đăng nên không được để trống ${LINE_PART_LABELS[problem.part]}.`;
   }
+}
+
+/** Why a changed line of a published Lesson was not saved: its new audio could not be made. */
+export function lineAudioMessage(accents: Accent[]): string {
+  const missing = accents.map((accent) => ACCENT_LABELS[accent]).join(" và ");
+  return `Chưa tạo được audio ${missing} cho câu mới nên câu chưa đổi. Bấm “Lưu câu” để thử lại.`;
 }
 
 /**

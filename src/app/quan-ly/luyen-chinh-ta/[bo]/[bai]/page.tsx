@@ -8,11 +8,10 @@ import { requireOperator } from "@/server/session";
 import { isUuid } from "../../../bai-doc/labels";
 import { OperatorShell } from "../../../operator-shell";
 import { LESSON_STATE_LABELS } from "../../labels";
-import { DeleteLessonButton, LessonDetailsForm } from "../../lesson-forms";
+import { DeleteLessonButton, LessonDetailsForm, RenameLessonForm } from "../../lesson-forms";
 import {
   GenerateAudioButton,
   HideLessonButton,
-  LineAudio,
   PublishLessonButton,
 } from "./lesson-publishing";
 import { LinesEditor } from "./lines-editor";
@@ -92,22 +91,8 @@ async function LessonEditor({ params }: { params: Params }) {
           ) : (
             <PublishLessonButton lessonId={lesson.id} again />
           )}
-          <ol className="flex flex-col gap-3">
-            {lesson.lines.map((line) => (
-              <li
-                key={line.position}
-                className="grid gap-2 rounded-xl p-3 text-sm ring-1 ring-foreground/10 md:grid-cols-[2rem_8rem_1fr_1fr] md:gap-4"
-              >
-                <span className="text-muted-foreground tabular-nums">{line.position + 1}</span>
-                <span className="font-medium">{line.speaker}</span>
-                <p lang="en">{line.english}</p>
-                <p>{line.vietnamese}</p>
-                <div className="md:col-start-3">
-                  <LineAudio line={line} />
-                </div>
-              </li>
-            ))}
-          </ol>
+          <RenameLessonForm lessonId={lesson.id} title={lesson.title} />
+          <LinesEditor lessonId={lesson.id} lines={lesson.lines} locked />
         </>
       )}
     </>

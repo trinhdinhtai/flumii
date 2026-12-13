@@ -23,22 +23,42 @@ import {
 import { IconButton } from "../../icon-button";
 import { LineAudio } from "./lesson-publishing";
 
-/** Every line of a draft Dictation Lesson, each editable, and a form for one more. */
-export function LinesEditor({ lessonId, lines }: { lessonId: string; lines: DictationLine[] }) {
+/**
+ * Every line of a Dictation Lesson, each editable. A draft also has a
+ * form for one more and lets lines be moved and removed; a published or
+ * hidden lesson keeps its lines where they are.
+ */
+export function LinesEditor({
+  lessonId,
+  lines,
+  locked = false,
+}: {
+  lessonId: string;
+  lines: DictationLine[];
+  /** True for a published or hidden lesson: its lines stay as many and in the order they are. */
+  locked?: boolean;
+}) {
   return (
     <section className="flex flex-col gap-4">
       <h2 className="text-lg font-semibold tracking-tight">Các câu ({lines.length})</h2>
-      {lines.length === 0 && (
-        <p className="text-muted-foreground">Bài chưa có câu nào. Thêm câu đầu tiên ở dưới.</p>
+      {locked ? (
+        <p className="text-sm text-muted-foreground">
+          Bài đã đăng (kể cả khi đang ẩn) nên chỉ sửa được chữ của từng câu, không thêm, xoá hay đổi thứ tự câu. Đổi câu tiếng
+          Anh hoặc giọng thì audio mới được tạo trước, xong mới lưu.
+        </p>
+      ) : (
+        lines.length === 0 && (
+          <p className="text-muted-foreground">Bài chưa có câu nào. Thêm câu đầu tiên ở dưới.</p>
+        )
       )}
       <ol className="flex flex-col gap-4">
         {lines.map((line) => (
           <li key={`${line.position}:${JSON.stringify(line)}`}>
-            <LineForm lessonId={lessonId} line={line} count={lines.length} />
+            <LineForm lessonId={lessonId} line={line} count={lines.length} locked={locked} />
           </li>
         ))}
       </ol>
-      <LineForm key={lines.length} lessonId={lessonId} count={lines.length} />
+      {!locked && <LineForm key={lines.length} lessonId={lessonId} count={lines.length} locked={false} />}
     </section>
   );
 }
@@ -47,11 +67,14 @@ function LineForm({
   lessonId,
   line,
   count,
+  locked,
 }: {
   lessonId: string;
   /** The line to edit; none for a new line. */
   line?: DictationLine;
   count: number;
+  /** Whether the line stays where it is, as in a published or hidden lesson. */
+  locked: boolean;
 }) {
   const formRef = useRef<HTMLFormElement>(null);
   const [errors, setErrors] = useState<string[]>([]);
@@ -104,7 +127,7 @@ function LineForm({
           </h3>
           {line && <LineAudio line={line} />}
         </div>
-        {position !== null && (
+        {position !== null && !locked && (
           <div className="flex items-center gap-1">
             <IconButton
               hint="Lên trên"
@@ -214,6 +237,8 @@ function LineForm({
             <Plus />
             Thêm câu
           </>
+        ) : pending ? (
+          "Đang lưu…"
         ) : (
           "Lưu câu"
         )}

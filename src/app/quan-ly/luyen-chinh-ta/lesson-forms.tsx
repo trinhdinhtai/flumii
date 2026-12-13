@@ -28,6 +28,7 @@ import { LEVEL_ITEMS } from "../bai-doc/labels";
 import {
   createLessonAction,
   deleteLessonAction,
+  renameLessonAction,
   saveLessonDetailsAction,
   type FormState,
 } from "./actions";
@@ -120,6 +121,39 @@ export function LessonDetailsForm({
       <div className="flex flex-wrap items-center gap-3">
         <Button type="submit" variant="outline" disabled={!dirty || pending}>
           Lưu tiêu đề, trình độ và bộ
+        </Button>
+        <p aria-live="polite" className="text-sm">
+          {state.error ? (
+            <span className="text-destructive">{state.error}</span>
+          ) : (
+            state.saved && !dirty && <span className="text-muted-foreground">Đã lưu.</span>
+          )}
+        </p>
+      </div>
+    </form>
+  );
+}
+
+/** The title of a published or hidden Dictation Lesson: the only detail it may change. */
+export function RenameLessonForm({ lessonId, title }: { lessonId: string; title: string }) {
+  const [dirty, setDirty] = useState(false);
+  const [state, formAction, pending] = useActionState(
+    async (previous: FormState & { saved?: boolean }, formData: FormData) => {
+      const next = await renameLessonAction(lessonId, previous, formData);
+      if (next.saved) setDirty(false);
+      return next;
+    },
+    { error: null },
+  );
+
+  return (
+    <form action={formAction} className="flex flex-col gap-3">
+      <div className="sm:max-w-xl">
+        <TitleField id="lesson-title" defaultValue={title} disabled={pending} onChange={() => setDirty(true)} />
+      </div>
+      <div className="flex flex-wrap items-center gap-3">
+        <Button type="submit" variant="outline" disabled={!dirty || pending}>
+          Lưu tiêu đề
         </Button>
         <p aria-live="polite" className="text-sm">
           {state.error ? (
