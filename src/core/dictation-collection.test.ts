@@ -10,16 +10,25 @@ import { createTestCore } from "./testing";
 const now = new Date("2026-12-09T08:00:00Z");
 
 describe("Dictation Collection", () => {
-  it("starts with the four launch Collections, each with an unaccented slug", async () => {
+  it("starts with the thirteen launch Collections in order, each with an unaccented slug", async () => {
     const { operator } = await withOperator();
 
     const collections = await operator.listDictationCollections();
 
     expect(collections.map(({ slug, name, lessonCount }) => ({ slug, name, lessonCount }))).toEqual([
-      { slug: "hoi-thoai", name: "Hội thoại", lessonCount: 0 },
       { slug: "truyen-ngan", name: "Truyện ngắn", lessonCount: 0 },
+      { slug: "hoi-thoai", name: "Hội thoại", lessonCount: 0 },
+      { slug: "truyen-thieu-nhi", name: "Truyện thiếu nhi", lessonCount: 0 },
       { slug: "toeic", name: "Luyện nghe kiểu TOEIC", lessonCount: 0 },
       { slug: "ielts", name: "Luyện nghe kiểu IELTS", lessonCount: 0 },
+      { slug: "video-ngau-nhien", name: "Video ngẫu nhiên", lessonCount: 0 },
+      { slug: "tin-tuc", name: "Tin tức", lessonCount: 0 },
+      { slug: "ted", name: "TED", lessonCount: 0 },
+      { slug: "toefl", name: "Luyện nghe kiểu TOEFL", lessonCount: 0 },
+      { slug: "oet", name: "Tiếng Anh y khoa (OET)", lessonCount: 0 },
+      { slug: "ipa", name: "Phát âm IPA", lessonCount: 0 },
+      { slug: "con-so", name: "Con số", lessonCount: 0 },
+      { slug: "danh-van-ten", name: "Đánh vần tên riêng", lessonCount: 0 },
     ]);
   });
 
@@ -41,7 +50,7 @@ describe("Dictation Collection", () => {
       await expect(operator.createDictationCollection(name)).rejects.toThrow(
         DuplicateDictationCollectionError,
       );
-      expect(await operator.listDictationCollections()).toHaveLength(4);
+      expect(await operator.listDictationCollections()).toHaveLength(13);
     },
   );
 
@@ -82,8 +91,9 @@ describe("Dictation Collection", () => {
     await operator.moveDictationCollection(ielts.id, "up");
     await operator.moveDictationCollection(talk.id, "down");
 
-    expect(await slugs(operator)).toEqual([
+    expect((await slugs(operator)).slice(0, 5)).toEqual([
       "truyen-ngan",
+      "truyen-thieu-nhi",
       "hoi-thoai",
       "ielts",
       "toeic",
@@ -93,10 +103,24 @@ describe("Dictation Collection", () => {
   it("leaves the list as it is when a Collection moves past either end", async () => {
     const { operator } = await withOperator();
 
-    await operator.moveDictationCollection((await collection(operator, "hoi-thoai")).id, "up");
-    await operator.moveDictationCollection((await collection(operator, "ielts")).id, "down");
+    await operator.moveDictationCollection((await collection(operator, "truyen-ngan")).id, "up");
+    await operator.moveDictationCollection((await collection(operator, "danh-van-ten")).id, "down");
 
-    expect(await slugs(operator)).toEqual(["hoi-thoai", "truyen-ngan", "toeic", "ielts"]);
+    expect(await slugs(operator)).toEqual([
+      "truyen-ngan",
+      "hoi-thoai",
+      "truyen-thieu-nhi",
+      "toeic",
+      "ielts",
+      "video-ngau-nhien",
+      "tin-tuc",
+      "ted",
+      "toefl",
+      "oet",
+      "ipa",
+      "con-so",
+      "danh-van-ten",
+    ]);
   });
 
   it("lets an Operator delete an empty Collection", async () => {

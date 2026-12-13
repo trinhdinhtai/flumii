@@ -16,12 +16,13 @@ describe("Choosing a Dictation Lesson", () => {
 
     const collections = await core.dictationCollections(learnerId);
 
-    expect(collections.map(({ name, lessonCount, completedCount }) => [name, lessonCount, completedCount])).toEqual([
-      ["Hội thoại", 2, 1],
+    expect(collections.map(({ name, lessonCount, completedCount }) => [name, lessonCount, completedCount]).slice(0, 4)).toEqual([
       ["Truyện ngắn", 0, 0],
+      ["Hội thoại", 2, 1],
+      ["Truyện thiếu nhi", 0, 0],
       ["Luyện nghe kiểu TOEIC", 0, 0],
-      ["Luyện nghe kiểu IELTS", 0, 0],
     ]);
+    expect(collections).toHaveLength(13);
   });
 
   it("does not count a completed lesson once it is hidden", async () => {
@@ -31,7 +32,10 @@ describe("Choosing a Dictation Lesson", () => {
 
     await operator.hideDictationLesson(done);
 
-    expect((await core.dictationCollections(learnerId))[0]).toMatchObject({ lessonCount: 0, completedCount: 0 });
+    expect((await core.dictationCollections(learnerId)).find(({ name }) => name === "Hội thoại")).toMatchObject({
+      lessonCount: 0,
+      completedCount: 0,
+    });
   });
 
   it("names a Dictation Collection by its slug, and knows none by another", async () => {
