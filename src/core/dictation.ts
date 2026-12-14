@@ -4,7 +4,13 @@ import type { Accent, CoreDeps, Db } from ".";
 import type { AcceptedSpelling } from "./dictation-lesson";
 import { readLineNotes } from "./dictation-note";
 import { foldName } from "./folded-name";
-import { readProgress, readStandings, type DictationProgress, type DictationStanding } from "./dictation-run";
+import {
+  readProgress,
+  readStandings,
+  repeatedLinesOf,
+  type DictationProgress,
+  type DictationStanding,
+} from "./dictation-run";
 import type { Level } from "./passage";
 
 /** A Dictation Collection as a Learner picks one. */
@@ -38,6 +44,7 @@ export type DictationLessonToStudy = {
   /** Who sings a Song Lesson; null for every other Dictation Lesson. */
   artist: string | null;
   level: Level;
+  /** How many lines the Learner types: a Song Lesson's repeated lines are not counted. */
   lineCount: number;
   status: DictationLessonStatus;
   /** How much of the run under way is done, rounded down; 100 once completed. */
@@ -297,9 +304,13 @@ async function nextLessonId(db: Db, collectionId: string, lessonId: string): Pro
   return lessons.at(lessons.findIndex(({ id }) => id === lessonId) + 1)?.id ?? null;
 }
 
-/** The published lessons `where` picks, in the order Learners go through them. */
+/**
+ * The published lessons `where` picks, in the order Learners go through
+ * them, each with how many lines the Learner types: a Song Lesson's
+ * repeated lines are not counted.
+ */
 async function publishedLessons(db: Db, where: SQL) {
-  return db
+  const lessons = await db
     .select({
       id: schema.dictationLesson.id,
       title: schema.dictationLesson.title,
@@ -307,6 +318,7 @@ async function publishedLessons(db: Db, where: SQL) {
       level: schema.dictationLesson.level,
       collection: { slug: schema.dictationCollection.slug, name: schema.dictationCollection.name },
       lineCount: count(schema.dictationLine.id),
+      youtubeVideoId: schema.dictationLesson.youtubeVideoId,
     })
     .from(schema.dictationLesson)
     .innerJoin(schema.dictationCollection, eq(schema.dictationCollection.id, schema.dictationLesson.collectionId))
@@ -314,6 +326,21 @@ async function publishedLessons(db: Db, where: SQL) {
     .where(and(where, eq(schema.dictationLesson.state, "published")))
     .groupBy(schema.dictationLesson.id, schema.dictationCollection.id)
     .orderBy(...LESSON_ORDER);
+  // Only a song has repeated lines, so only a song's lines are needed to count them.
+  const songIds = lessons.flatMap(({ id, youtubeVideoId }) => (youtubeVideoId ? [id] : []));
+  const songLines =
+    songIds.length === 0
+      ? []
+      : await db
+          .select({ lessonId: schema.dictationLine.lessonId, english: schema.dictationLine.english })
+          .from(schema.dictationLine)
+          .where(inArray(schema.dictationLine.lessonId, songIds))
+          .orderBy(asc(schema.dictationLine.position));
+  return lessons.map(({ youtubeVideoId, ...lesson }) => {
+    if (!youtubeVideoId) return lesson;
+    const english = songLines.flatMap((line) => (line.lessonId === lesson.id ? [line.english] : []));
+    return { ...lesson, lineCount: repeatedLinesOf(youtubeVideoId, english).filter((repeated) => !repeated).length };
+  });
 }
 
 /** Where the Learner is with a lesson of `lineCount` lines, from how they stand with it. */

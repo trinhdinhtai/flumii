@@ -387,6 +387,19 @@ describe("Learning a Song Lesson", () => {
     });
   });
 
+  it("counts neither the lines nor how far the Learner is with a song's repeated lines", async () => {
+    const { core, learnerId, publishSong } = await withLearner();
+    const lessonId = await publishSong(song({ lyrics: "Hello\nIt's me\nHello\nHello" }), [0, 1000, 2000, 3000]);
+    await core.saveDictationLine(learnerId, { lessonId, run: 1, position: 0 }, { outcome: "answer-seen" });
+
+    expect((await core.dictationLessons(learnerId, "hoc-qua-bai-hat"))![0]).toMatchObject({
+      lineCount: 2,
+      status: "in-progress",
+      percent: 50,
+    });
+    expect(await core.unfinishedDictationLessons(learnerId)).toMatchObject([{ id: lessonId, percent: 50 }]);
+  });
+
   it("saves nothing for a repeated line of a song, as it is never typed", async () => {
     const { core, learnerId, publishSong } = await withLearner();
     const lessonId = await publishSong(song({ lyrics: "Hello\nHello" }), [0, 3000]);
