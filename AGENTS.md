@@ -4,7 +4,7 @@
 
 ### Issue tracker
 
-Issues are tracked in GitHub Issues on `trinhdinhtai/lutrish` (via the `gh` CLI). See `docs/agents/issue-tracker.md`.
+Issues are tracked in GitHub Issues on `trinhdinhtai/flumii` (via the `gh` CLI). See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
