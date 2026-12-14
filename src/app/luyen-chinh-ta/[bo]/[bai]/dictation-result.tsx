@@ -5,7 +5,8 @@ import { useEffect, useRef, type ReactNode } from "react";
 import { PartyPopper } from "lucide-react";
 import { Message, SessionHeader } from "@/components/lesson";
 import { Button, buttonVariants } from "@/components/ui/button";
-import type { DictationOutcome, OpenedDictationLesson } from "@/core";
+import type { DictationLineState, OpenedDictationLesson } from "@/core";
+import { typedLineCount } from "./use-dictation-run";
 
 /** How a completed Dictation Run went, and what to do next. */
 export function DictationResult({
@@ -19,7 +20,7 @@ export function DictationResult({
   onRedoSeen,
 }: {
   lesson: OpenedDictationLesson;
-  outcomes: (DictationOutcome | null)[];
+  outcomes: DictationLineState[];
   completions: number;
   /** Whether the run was completed just now. */
   celebrate: boolean;
@@ -33,6 +34,7 @@ export function DictationResult({
   const listHref = `/luyen-chinh-ta/${collection.slug}`;
   const nextLabel = nextLessonId ? "Bài tiếp theo" : "Chọn bài khác";
   const typedRight = outcomes.filter((outcome) => outcome === "typed-right").length;
+  const typedLines = typedLineCount(outcomes);
 
   // The line that had the focus is gone: from here a keyboard goes on to the
   // buttons, and a screen reader reads the result.
@@ -52,7 +54,7 @@ export function DictationResult({
         <Message
           icon={<PartyPopper />}
           title="Xong bài chính tả!"
-          description={`${typedRight}/${outcomes.length} câu tự gõ đúng`}
+          description={`${typedRight}/${typedLines} câu tự gõ đúng`}
           celebrate={celebrate}
         >
           {completions > 1 && (
@@ -71,7 +73,7 @@ export function DictationResult({
                 {nextLabel}
               </Button>
             )}
-            {typedRight < outcomes.length && (
+            {typedRight < typedLines && (
               <Button variant="outline" size="lg" className="h-11 px-6" onClick={onRedoSeen}>
                 Làm lại câu đã xem đáp án
               </Button>

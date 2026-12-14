@@ -285,7 +285,13 @@ export type {
 export { DictationLineNotRightError } from "./dictation-run";
 export { LINE_NOTE_MAX_LENGTH, LineNoteTooLongError } from "./dictation-note";
 export type { DictationLineRef } from "./dictation-note";
-export type { DictationAnswer, DictationOutcome, DictationProgress, DictationRunLine } from "./dictation-run";
+export type {
+  DictationAnswer,
+  DictationLineState,
+  DictationOutcome,
+  DictationProgress,
+  DictationRunLine,
+} from "./dictation-run";
 export { DictationLineAudioError, TtsNotConfiguredError } from "./dictation-line-audio";
 export { DictationImportValidationError } from "./dictation-import";
 export type { DictationImportSummary } from "./dictation-import";

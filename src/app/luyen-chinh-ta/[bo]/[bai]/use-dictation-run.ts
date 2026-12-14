@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { DictationAnswer, DictationOutcome, DictationProgress } from "@/core";
+import type { DictationAnswer, DictationLineState, DictationOutcome, DictationProgress } from "@/core";
 import { saveDictationLineAction, type SaveDictationLineState } from "../../actions";
 
 type Outcomes = DictationProgress["outcomes"];
@@ -9,6 +9,11 @@ export type SaveProblem = { message: string; canRetry: boolean };
 
 const NOT_SAVED = "Chưa lưu được kết quả. Hãy kiểm tra kết nối mạng rồi thử lại.";
 const REDONE_ELSEWHERE = "Bài này đã được làm lại ở nơi khác nên chưa lưu được. Hãy tải lại trang để làm tiếp.";
+
+/** How many of the lines are typed: a song's repeated lines are not. */
+export function typedLineCount(outcomes: readonly DictationLineState[]): number {
+  return outcomes.filter((outcome) => outcome !== "repeated").length;
+}
 
 /** `outcomes` with one more for the line at `index`, unless it has one: the first stays. */
 export function withOutcome(outcomes: Outcomes, index: number, outcome: DictationOutcome): Outcomes {
@@ -55,7 +60,7 @@ export function useDictationRun(lessonId: string, initial: DictationProgress) {
 
   return {
     ...progress,
-    /** Whether every line has an outcome. */
+    /** Whether every line has an outcome, but the repeated lines of a song. */
     complete: !progress.outcomes.includes(null),
     /** Whether every outcome shown is saved. */
     settled: saving === 0 && unsaved.size === 0,
@@ -72,9 +77,13 @@ export function useDictationRun(lessonId: string, initial: DictationProgress) {
       setUnsaved(new Map());
       for (const [position, answer] of unsaved) void save(position, answer);
     },
-    /** Goes on to the next run, which begins once a line is saved in it. */
+    /** Goes on to the next run, which begins once a line is saved in it; repeated lines stay as they are. */
     redo() {
-      setProgress(({ run, completions, outcomes }) => ({ run: run + 1, completions, outcomes: outcomes.map(() => null) }));
+      setProgress(({ run, completions, outcomes }) => ({
+        run: run + 1,
+        completions,
+        outcomes: outcomes.map((outcome) => (outcome === "repeated" ? outcome : null)),
+      }));
     },
   };
 }

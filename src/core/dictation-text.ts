@@ -35,6 +35,21 @@ export function dictationWords(text: string): string[] {
 }
 
 /**
+ * Which lines of a Song Lesson's lyrics are repeated lines: those whose
+ * words, compared as dictationWords does, are those of an earlier line, as a
+ * chorus sung again is.
+ */
+export function repeatedLines(lines: string[]): boolean[] {
+  const sung = new Set<string>();
+  return lines.map((line) => {
+    const words = dictationWords(line).join(" ");
+    if (sung.has(words)) return true;
+    sung.add(words);
+    return false;
+  });
+}
+
+/**
  * Where the words of `phrase` first stand together, in order, among the
  * words of `line`, as a word index; -1 when they do not, or `phrase` has
  * no words.

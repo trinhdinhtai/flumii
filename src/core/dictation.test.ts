@@ -394,6 +394,14 @@ describe("Keeping a Dictation Run", () => {
     expect(await progress()).toEqual({ run: 1, completions: 1, outcomes: ["answer-seen", "typed-right"] });
   });
 
+  it("has every line typed, the same words twice too, as only a song has repeated lines", async () => {
+    const { saveRight, progress } = await startLesson(["Run!", "run."]);
+
+    expect(await progress()).toEqual({ run: 1, completions: 0, outcomes: [null, null] });
+    expect(await saveRight(0, "run")).toMatchObject({ completions: 0, outcomes: ["typed-right", null] });
+    expect(await saveRight(1, "run")).toMatchObject({ completions: 1, outcomes: ["typed-right", "typed-right"] });
+  });
+
   it("redoes the whole lesson in a new run, and counts it once completed again", async () => {
     const { saveRight, saveSeen, progress } = await startLesson(["One.", "Two."]);
     await saveSeen(0);

@@ -368,6 +368,51 @@ describe("Learning a Song Lesson", () => {
       completions: 1,
     });
   });
+
+  it("leaves a repeated line of a song untyped, and completes the run once every other line is done", async () => {
+    const { core, learnerId, publishSong } = await withLearner();
+    const lessonId = await publishSong(song({ lyrics: "Hello, it's me\nI was wondering\nhello its me!" }), [0, 3000, 6000]);
+    const save = (position: number, answer: Parameters<typeof core.saveDictationLine>[2]) =>
+      core.saveDictationLine(learnerId, { lessonId, run: 1, position }, answer);
+
+    expect((await core.openDictationLesson(learnerId, lessonId))!.progress.outcomes).toEqual([null, null, "repeated"]);
+    expect(await save(0, { outcome: "typed-right", typed: "hello its me" })).toMatchObject({
+      completions: 0,
+      outcomes: ["typed-right", null, "repeated"],
+    });
+    expect(await save(1, { outcome: "answer-seen" })).toEqual({
+      run: 1,
+      completions: 1,
+      outcomes: ["typed-right", "answer-seen", "repeated"],
+    });
+  });
+
+  it("counts neither the lines nor how far the Learner is with a song's repeated lines", async () => {
+    const { core, learnerId, publishSong } = await withLearner();
+    const lessonId = await publishSong(song({ lyrics: "Hello\nIt's me\nHello\nHello" }), [0, 1000, 2000, 3000]);
+    await core.saveDictationLine(learnerId, { lessonId, run: 1, position: 0 }, { outcome: "answer-seen" });
+
+    expect((await core.dictationLessons(learnerId, "hoc-qua-bai-hat"))![0]).toMatchObject({
+      lineCount: 2,
+      status: "in-progress",
+      percent: 50,
+    });
+    expect(await core.unfinishedDictationLessons(learnerId)).toMatchObject([{ id: lessonId, percent: 50 }]);
+  });
+
+  it("saves nothing for a repeated line of a song, as it is never typed", async () => {
+    const { core, learnerId, publishSong } = await withLearner();
+    const lessonId = await publishSong(song({ lyrics: "Hello\nHello" }), [0, 3000]);
+
+    await expect(
+      core.saveDictationLine(learnerId, { lessonId, run: 1, position: 1 }, { outcome: "answer-seen" }),
+    ).rejects.toThrow();
+    expect((await core.openDictationLesson(learnerId, lessonId))!.progress).toEqual({
+      run: 1,
+      completions: 0,
+      outcomes: [null, "repeated"],
+    });
+  });
 });
 
 async function translate(operator: Awaited<ReturnType<typeof withOperator>>["operator"], id: string, vietnamese: string[]) {

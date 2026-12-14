@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { gradeDictation, isDictationRight, revealDictationLine } from "./dictation-text";
+import { gradeDictation, isDictationRight, repeatedLines, revealDictationLine } from "./dictation-text";
 
 describe("Grading a typed Dictation Line", () => {
   it.each([
@@ -317,5 +317,17 @@ describe("Revealing a Dictation Line up to a mistake", () => {
       { text: "*******", part: "masked" },
       { text: ".", part: "shown" },
     ]);
+  });
+});
+
+describe("Finding the repeated lines of a song", () => {
+  it("marks a line whose words are those of an earlier line, whatever their case, punctuation and spaces", () => {
+    expect(
+      repeatedLines(["Hello, it's me", "I was wondering", "hello  its ME!", "Hello it's you", "I was wondering..."]),
+    ).toEqual([false, false, true, false, true]);
+  });
+
+  it("marks no line of lyrics that are never sung again", () => {
+    expect(repeatedLines(["Yesterday", "All my troubles seemed so far away"])).toEqual([false, false]);
   });
 });
