@@ -701,6 +701,11 @@ export const dictationLine = pgTable(
     audioUk: text("audio_uk"),
     /** The line said in an American accent in its voice; null until made. */
     audioUs: text("audio_us"),
+    /**
+     * When a line of a Song Lesson starts in its video, in milliseconds;
+     * null until an Operator marks it, and for every other Dictation Line.
+     */
+    startMs: integer("start_ms"),
   },
   (t) => [
     unique("dictation_line_lesson_id_position_unique").on(

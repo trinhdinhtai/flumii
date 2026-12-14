@@ -40,15 +40,22 @@ const LINE_PART_LABELS: Record<DictationLinePart, string> = {
   vietnamese: "bản dịch",
   audioUk: `audio ${ACCENT_LABELS.uk}`,
   audioUs: `audio ${ACCENT_LABELS.us}`,
+  startMs: "mốc thời gian",
 };
 
-/** Why a Dictation Lesson cannot be published yet, in words the Operator reads. */
-export function publishBlockerMessage(blocker: DictationPublishBlocker): string {
+/**
+ * Why a Dictation Lesson cannot be published yet, in words the Operator
+ * reads. The lines of a Song Lesson are called "dòng", not "câu".
+ */
+export function publishBlockerMessage(blocker: DictationPublishBlocker, song = false): string {
+  const line = song ? "Dòng" : "Câu";
   switch (blocker.kind) {
     case "no-lines":
-      return "Bài chưa có câu nào.";
+      return song ? "Bài hát chưa có dòng lời nào." : "Bài chưa có câu nào.";
     case "incomplete-line":
-      return `Câu ${blocker.position + 1} còn thiếu ${blocker.missing.map((part) => LINE_PART_LABELS[part]).join(", ")}.`;
+      return `${line} ${blocker.position + 1} còn thiếu ${blocker.missing.map((part) => LINE_PART_LABELS[part]).join(", ")}.`;
+    case "start-not-after-previous":
+      return `${line} ${blocker.position + 1} có mốc không sau mốc của dòng trước. Mốc phải tăng dần.`;
   }
 }
 

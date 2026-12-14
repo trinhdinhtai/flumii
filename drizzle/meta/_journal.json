@@ -302,6 +302,13 @@
       "when": 1797227808206,
       "tag": "0042_song_lessons",
       "breakpoints": true
+    },
+    {
+      "idx": 43,
+      "version": "7",
+      "when": 1797234072891,
+      "tag": "0043_song_line_start",
+      "breakpoints": true
     }
   ]
 }
