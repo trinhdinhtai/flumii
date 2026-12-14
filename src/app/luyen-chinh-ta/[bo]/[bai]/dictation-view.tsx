@@ -388,6 +388,22 @@ export function DictationView({
                   {repeated ? "Dòng lặp, không cần gõ" : right ? "Bạn đã gõ" : "Gõ lại câu vừa nghe"}
                 </Label>
                 <div className="grid w-full max-w-xl">
+                  {/*
+                   * The box grows with its text on a copy laid under it, out of
+                   * sight: Safari on iOS does not size a textarea to its content.
+                   */}
+                  {!right && (
+                    <p
+                      aria-hidden
+                      lang="en"
+                      className={cn(
+                        TYPED_TEXT,
+                        "invisible col-start-1 row-start-1 border-0 border-b-2 border-transparent break-words whitespace-pre-wrap",
+                      )}
+                    >
+                      {text || "Gõ lại câu bạn nghe được"}{" "}
+                    </p>
+                  )}
                   {/* The mistake marked in the box itself, on a copy of the text laid under it. */}
                   {!right && problem?.kind === "mistake" && problem.typed === text && (
                     <p
@@ -423,7 +439,7 @@ export function DictationView({
                     enterKeyHint="done"
                     // Written on the page, as in Viết lại: an underline rather than a box.
                     className={cn(
-                      "col-start-1 row-start-1 min-h-0 resize-none rounded-none border-0 bg-transparent text-center focus-visible:ring-0 aria-invalid:ring-0 dark:bg-transparent",
+                      "col-start-1 row-start-1 h-full min-h-0 resize-none overflow-hidden rounded-none border-0 bg-transparent text-center focus-visible:ring-0 aria-invalid:ring-0 dark:bg-transparent",
                       right
                         ? "px-0 py-0"
                         : cn(
