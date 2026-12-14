@@ -9,7 +9,7 @@ import { songLineClips, songStartProblems, type DictationLine, type SongLineClip
 import { saveSongStartsAction } from "../../actions";
 import { IconButton } from "../../icon-button";
 import { formatStart, parseStart } from "./song-start-text";
-import { useYoutubePlayer } from "./youtube-player";
+import { useYoutubePlayer } from "@/components/youtube-player";
 
 /** How far one press of − or + moves a start. */
 const NUDGE_MS = 100;

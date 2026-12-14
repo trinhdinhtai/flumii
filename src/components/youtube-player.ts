@@ -2,13 +2,24 @@
 
 import { useEffect, useRef, useState, type RefObject } from "react";
 
-/** The part of YouTube's IFrame Player API the Operator pages use. */
+/** What YouTube's player is doing, as getPlayerState and onStateChange tell it. */
+export const YOUTUBE_STATE = { unstarted: -1, ended: 0, playing: 1, paused: 2, buffering: 3, cued: 5 } as const;
+
+/** What YouTube's player tells of itself: its new state, or the code of an error. */
+type YoutubeEvents = { onStateChange: { data: number }; onError: { data: number } };
+
+/** The part of YouTube's IFrame Player API the pages use. */
 export type YoutubePlayer = {
   playVideo(): void;
   pauseVideo(): void;
   seekTo(seconds: number, allowSeekAhead: boolean): void;
   getCurrentTime(): number;
   getDuration(): number;
+  getPlayerState(): number;
+  setPlaybackRate(rate: number): void;
+  getPlaybackRate(): number;
+  addEventListener<E extends keyof YoutubeEvents>(event: E, listener: (event: YoutubeEvents[E]) => void): void;
+  removeEventListener<E extends keyof YoutubeEvents>(event: E, listener: (event: YoutubeEvents[E]) => void): void;
   getIframe(): HTMLIFrameElement;
   destroy(): void;
 };
