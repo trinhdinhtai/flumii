@@ -6,10 +6,12 @@ import { ChevronRight, Sparkles } from "lucide-react";
 import { PageSkeleton } from "@/components/loading";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
+import { SONG_COLLECTION_SLUG } from "@/core";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../../operator-shell";
 import { LESSON_STATE_LABELS } from "../labels";
 import { CreateLessonForm } from "../lesson-forms";
+import { CreateSongLessonForm } from "../song-forms";
 
 export const metadata: Metadata = {
   title: "Bộ bài nghe · Quản lý nội dung · Flumii",
@@ -36,15 +38,19 @@ async function Collection({ params }: { params: Params }) {
   const collection = await operator.getDictationCollection(bo);
   if (!collection) notFound();
   const lessons = await operator.listDictationLessons(collection.id);
+  // Học qua bài hát holds Song Lessons only, and AI does not write lyrics (ADR 0009).
+  const songs = collection.slug === SONG_COLLECTION_SLUG;
 
   return (
     <>
       <section className="flex flex-col gap-2">
         <h1 className="text-2xl font-semibold tracking-tight">{collection.name}</h1>
         <p className="text-muted-foreground">
-          Bài chính tả của bộ này, xếp theo trình độ. Bài mới bắt đầu là bản nháp; người học chưa thấy.
+          {songs
+            ? "Bài hát của bộ này, xếp theo trình độ. Mỗi bài nghe từ một video YouTube; bạn chép lời, AI không soạn bài cho bộ này. Bài mới bắt đầu là bản nháp; người học chưa thấy."
+            : "Bài chính tả của bộ này, xếp theo trình độ. Bài mới bắt đầu là bản nháp; người học chưa thấy."}
         </p>
-        {operator.canGenerateDictationLessons ? (
+        {songs ? null : operator.canGenerateDictationLessons ? (
           <Link
             href={`/quan-ly/luyen-chinh-ta/${collection.slug}/soan-bang-ai`}
             className={buttonVariants({ variant: "outline", className: "self-start" })}
@@ -75,8 +81,11 @@ async function Collection({ params }: { params: Params }) {
                 className="flex items-center gap-4 rounded-xl px-4 py-3 outline-none transition-colors hover:bg-muted/60 focus-visible:ring-3 focus-visible:ring-ring/50"
               >
                 <span className="w-8 text-sm font-medium text-muted-foreground">{lesson.level}</span>
-                <span className="flex-1 font-medium">{lesson.title}</span>
-                <span className="text-sm text-muted-foreground tabular-nums">{lesson.lineCount} câu</span>
+                <span className="flex-1 font-medium">
+                  {lesson.title}
+                  {lesson.artist && <span className="font-normal text-muted-foreground"> · {lesson.artist}</span>}
+                </span>
+                <span className="text-sm text-muted-foreground tabular-nums">{lesson.lineCount} {songs ? "dòng" : "câu"}</span>
                 <Badge variant={lesson.state === "draft" ? "outline" : "secondary"}>
                   {LESSON_STATE_LABELS[lesson.state]}
                 </Badge>
@@ -86,7 +95,7 @@ async function Collection({ params }: { params: Params }) {
           ))}
         </ul>
       )}
-      <CreateLessonForm collectionId={collection.id} />
+      {songs ? <CreateSongLessonForm /> : <CreateLessonForm collectionId={collection.id} />}
     </>
   );
 }

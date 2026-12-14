@@ -4,9 +4,12 @@ import { refresh } from "next/cache";
 import { redirect } from "next/navigation";
 import {
   AiNotConfiguredError,
+  BlankArtistError,
+  BlankLyricsError,
   BlankTitleError,
   DictationCollectionHasLessonsError,
   DictationLessonCountError,
+  DictationLessonNotDraftError,
   MAX_DICTATION_LESSONS_PER_RUN,
   type DictationBatch,
   type DictationBatchEstimate,
@@ -14,9 +17,12 @@ import {
   DictationLineAudioError,
   DictationLineError,
   DuplicateDictationCollectionError,
+  InvalidYoutubeLinkError,
+  SongCollectionError,
   TtsNotConfiguredError,
   type DictationLessonDetails,
   type DictationLineInput,
+  type SongLineInput,
 } from "@/core";
 import { requireOperator } from "@/server/session";
 import { isLevel, isUuid } from "../bai-doc/labels";
@@ -78,6 +84,9 @@ export async function deleteCollectionAction(id: string): Promise<FormState> {
         error: `Bộ này còn ${error.lessonCount} bài nên chưa xoá được. Hãy chuyển hoặc xoá các bài trước.`,
       };
     }
+    if (error instanceof SongCollectionError) {
+      return { error: "Bộ Học qua bài hát là nơi duy nhất chứa bài hát nên không xoá được." };
+    }
     throw error;
   }
   refresh();
@@ -95,7 +104,41 @@ function detailsFrom(formData: FormData): DictationLessonDetails | null {
 
 function detailsError(error: unknown): string {
   if (error instanceof BlankTitleError) return "Hãy nhập tiêu đề bài.";
+  if (error instanceof SongCollectionError) return SONG_COLLECTION_ERROR;
   throw error;
+}
+
+const SONG_COLLECTION_ERROR = "Bộ Học qua bài hát chỉ chứa bài hát; bài hát cũng không chuyển sang bộ khác được.";
+
+/** Starts a draft Song Lesson from the link, title, singer, level and lyrics a form gives. */
+export async function createSongLessonAction(
+  _previous: FormState,
+  formData: FormData,
+): Promise<FormState> {
+  const operator = await requireOperator();
+  const text = (name: string) => String(formData.get(name) ?? "");
+  const level = formData.get("level");
+  if (!isLevel(level)) return { error: "Hãy chọn trình độ của bài hát." };
+  let path: string;
+  try {
+    const id = await operator.createSongLesson({
+      youtubeLink: text("youtubeLink"),
+      title: text("title"),
+      artist: text("artist"),
+      level,
+      lyrics: text("lyrics"),
+    });
+    path = (await lessonPath(id))!;
+  } catch (error) {
+    if (error instanceof InvalidYoutubeLinkError) {
+      return { error: "Link YouTube không hợp lệ. Hãy dán link của một video, ví dụ https://www.youtube.com/watch?v=…" };
+    }
+    if (error instanceof BlankTitleError) return { error: "Hãy nhập tên bài hát." };
+    if (error instanceof BlankArtistError) return { error: "Hãy nhập tên ca sĩ." };
+    if (error instanceof BlankLyricsError) return { error: "Hãy dán lời bài hát: cần ít nhất một dòng." };
+    throw error;
+  }
+  redirect(path);
 }
 
 export async function createLessonAction(
@@ -197,6 +240,28 @@ export async function saveLineAction(
   return { errors: [] };
 }
 
+/** Saves `input` as the line at `position` of the Song Lesson `lessonId`. */
+export async function saveSongLineAction(
+  lessonId: string,
+  position: number,
+  input: SongLineInput,
+): Promise<LineState> {
+  const operator = await requireOperator();
+  try {
+    await operator.editSongLine(lessonId, position, input);
+  } catch (error) {
+    if (error instanceof DictationLineError) {
+      return { errors: error.problems.map(lineProblemMessage) };
+    }
+    if (error instanceof DictationLessonNotDraftError) {
+      return { errors: ["Bài hát đã đăng nên chưa sửa được dòng lời ở đây."] };
+    }
+    throw error;
+  }
+  refresh();
+  return { errors: [] };
+}
+
 export async function removeLineAction(lessonId: string, position: number): Promise<void> {
   const operator = await requireOperator();
   await operator.removeDictationLine(lessonId, position);
@@ -265,6 +330,7 @@ const BATCH_ERROR = `Hãy chọn trình độ và số bài (1 đến ${MAX_DICT
 function generationError(error: unknown): string {
   if (error instanceof AiNotConfiguredError) return "Chưa cấu hình AI nên chưa soạn bài được.";
   if (error instanceof DictationLessonCountError) return BATCH_ERROR;
+  if (error instanceof SongCollectionError) return "AI không soạn bài cho bộ Học qua bài hát.";
   throw error;
 }
 
