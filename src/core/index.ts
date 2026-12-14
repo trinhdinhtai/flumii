@@ -334,3 +334,5 @@ export {
   SongCollectionError,
 } from "./song-lesson";
 export type { SongLessonInput } from "./song-lesson";
+export { songLineClips, songStartProblems } from "./song-timing";
+export type { SongLineClip, SongStartProblem } from "./song-timing";
