@@ -1,11 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Brand } from "@/components/brand";
+import { CONTACT_EMAIL } from "@/lib/contact";
 
 export const metadata: Metadata = { title: "Chính sách quyền riêng tư · Flumii" };
-
-/** Where a Learner writes to ask about or delete their data. */
-const CONTACT_EMAIL = "lienhe@ngochancorner.com";
 
 const sections = [
   {
