@@ -42,6 +42,8 @@ import { MistakeFeedback, MistakeMark } from "./mistake-feedback";
 import { setDictationSetting, useDictationSetting } from "./dictation-settings";
 import { LineNote } from "./line-note";
 import { ListeningSettings } from "./listening-settings";
+import { SongClip, type LineSound } from "./song-clip";
+import { SongVideo } from "./song-video";
 import { useDictationKeys } from "./use-dictation-keys";
 import { useLinePlayer } from "./use-line-player";
 import { WholeLesson } from "./whole-lesson";
@@ -137,13 +139,15 @@ export function DictationView({
   /** Whether the whole line shows, for the Learner to type from. */
   const [wholeShown, setWholeShown] = useState(false);
   const revealNow = useDictationSetting("reveal-now");
-  const { player, started, failed, listen, playNewLine, leaveLine, chooseAutoRepeats, onEnded, onError } =
-    useLinePlayer();
+  // A song is heard from its video, one clip for each line, in Từng câu and Cả bài alike.
+  const [song] = useState(() => (lesson.song ? new SongClip() : null));
+  const line = lines[position];
+  const { player, audio, started, failed, blocked, listen, playNewLine, leaveLine, backToLine, chooseAutoRepeats } =
+    useLinePlayer(song, line.clip);
   const input = useRef<HTMLTextAreaElement>(null);
   /** Where the cursor goes in the box once it shows what it should. */
   const caret = useRef<number | null>(null);
 
-  const line = lines[position];
   const next = lines.at(position + 1);
   const text = typed[position] ?? "";
   const right = done.has(position);
@@ -154,7 +158,8 @@ export function DictationView({
    */
   const typedOtherWords =
     right && !!text.trim() && dictationWords(text).join(" ") !== dictationWords(line.english).join(" ");
-  const speaker = (
+  // A line of a song has no speaker.
+  const speaker = line.speaker && (
     <p lang={line.speaker === NARRATOR ? undefined : "en"} className="text-sm font-medium text-muted-foreground">
       {line.speaker}
     </p>
@@ -246,11 +251,15 @@ export function DictationView({
   }, [position]);
 
   // Back on Từng câu, the box takes the keys again, Enter included.
+  const showLineAgain = useEffectEvent(() => {
+    backToLine();
+    input.current?.focus();
+  });
   const shownTab = useRef(tab);
   useEffect(() => {
     if (shownTab.current === tab) return;
     shownTab.current = tab;
-    if (tab === "tung-cau") input.current?.focus();
+    if (tab === "tung-cau") showLineAgain();
   }, [tab]);
 
   function check() {
@@ -291,7 +300,7 @@ export function DictationView({
       <SessionHeader
         backHref={`/luyen-chinh-ta/${lesson.collection.slug}`}
         exitLabel="Thoát bài chính tả"
-        deckName={lesson.title}
+        deckName={lesson.song ? `${lesson.title} · ${lesson.song.artist}` : lesson.title}
         modeName={modeName}
         lessonUnderWay
         exitNote={exitNote}
@@ -309,9 +318,15 @@ export function DictationView({
       </SessionHeader>
       {notice}
 
-      {/* One player for every line: a phone lets it play by itself once a tap has played it. */}
-      <audio ref={player} src={line.audio ?? undefined} preload="auto" onEnded={onEnded} onError={onError} />
-      {next?.audio && <audio key={next.audio} src={next.audio} preload="auto" />}
+      {lesson.song && song ? (
+        <SongVideo song={song} videoId={lesson.song.youtubeVideoId} title={lesson.title} blocked={blocked} />
+      ) : (
+        <>
+          {/* One player for every line: a phone lets it play by itself once a tap has played it. */}
+          <audio ref={audio} src={line.audio ?? undefined} preload="auto" />
+          {next?.audio && <audio key={next.audio} src={next.audio} preload="auto" />}
+        </>
+      )}
 
       <Tabs value={tab} onValueChange={(to: Tab) => showTab(to)} className="flex-1 gap-4">
         <TabsList aria-label="Cách làm bài" className="w-full group-data-horizontal/tabs:h-11">
@@ -320,7 +335,7 @@ export function DictationView({
         </TabsList>
 
         <TabsContent value="ca-bai" className="text-base">
-          <WholeLesson lines={lines} finished={done} />
+          <WholeLesson lines={lines} finished={done} song={song} />
         </TabsContent>
 
         <TabsContent value="tung-cau" className="flex flex-col gap-4 text-base">
@@ -330,9 +345,15 @@ export function DictationView({
               player={player}
               started={started}
               failed={failed}
+              failedText={
+                song
+                  ? ["Không phát được video của câu này.", "Hãy thử lại sau ít phút."]
+                  : ["Không tải được âm thanh của câu này.", "Hãy kiểm tra kết nối mạng."]
+              }
               onListen={pressPlay}
               settings={
                 <ListeningSettings
+                  song={song !== null}
                   onAutoRepeats={chooseAutoRepeats}
                   onRevealNow={(on) => {
                     setDictationSetting("reveal-now", on);
@@ -444,6 +465,7 @@ export function DictationView({
                         english={line.english}
                         pronunciations={line.pronunciations}
                         accent={lesson.accent}
+                        oneAccent={song !== null}
                         answer={input}
                       />
                       <p className="text-lg text-muted-foreground text-balance">{line.vietnamese}</p>
@@ -543,11 +565,14 @@ function SaidLine({
   english,
   pronunciations,
   accent,
+  oneAccent,
   answer,
 }: {
   english: string;
   pronunciations: DictationLineToStudy["pronunciations"];
   accent: Accent;
+  /** Whether only `accent` shows, unnamed: a song is sung in one, not read out in either (ADR 0009). */
+  oneAccent: boolean;
   /** Where focus goes back to, so Enter still goes on to the next line. */
   answer: RefObject<HTMLTextAreaElement | null>;
 }) {
@@ -595,11 +620,13 @@ function SaidLine({
               <PopoverTitle className="px-1 text-base font-semibold" lang="en">
                 {bare}
               </PopoverTitle>
-              {([accent, accent === "uk" ? "us" : "uk"] as const).map((each) => (
+              {(oneAccent ? [accent] : ([accent, accent === "uk" ? "us" : "uk"] as const)).map((each) => (
                 <div key={each} className="flex items-center gap-3 rounded-md px-1 py-0.5">
-                  <Badge variant="outline" className="w-9 justify-center">
-                    {ACCENT_NAMES[each]}
-                  </Badge>
+                  {!oneAccent && (
+                    <Badge variant="outline" className="w-9 justify-center">
+                      {ACCENT_NAMES[each]}
+                    </Badge>
+                  )}
                   <span lang="en" className="flex-1 text-base">
                     /{ipa(each)}/
                   </span>
@@ -607,7 +634,7 @@ function SaidLine({
                     <Button
                       variant="ghost"
                       size="icon-sm"
-                      aria-label={each === "uk" ? "Nghe giọng Anh-Anh" : "Nghe giọng Anh-Mỹ"}
+                      aria-label={oneAccent ? `Nghe từ ${bare}` : each === "uk" ? "Nghe giọng Anh-Anh" : "Nghe giọng Anh-Mỹ"}
                       onMouseDown={keepFocus}
                       onClick={() => play(audio(each))}
                     >
@@ -643,12 +670,15 @@ function PlayerBar({
   player,
   started,
   failed,
+  failedText,
   onListen,
   settings,
 }: {
-  player: RefObject<HTMLAudioElement | null>;
+  player: RefObject<LineSound | null>;
   started: boolean;
   failed: boolean;
+  /** What went wrong, then what to do. */
+  failedText: [string, string];
   onListen: () => void;
   settings: ReactNode;
 }) {
@@ -678,8 +708,8 @@ function PlayerBar({
         <div role="alert" className="flex min-w-0 flex-1 items-center gap-3 px-1">
           <TriangleAlert aria-hidden className="size-5 shrink-0 text-destructive" />
           <p className="min-w-0 flex-1 text-sm">
-            <span className="font-medium">Không tải được âm thanh của câu này.</span>{" "}
-            <span className="text-muted-foreground">Hãy kiểm tra kết nối mạng.</span>
+            <span className="font-medium">{failedText[0]}</span>{" "}
+            <span className="text-muted-foreground">{failedText[1]}</span>
           </p>
           <Button variant="outline" size="sm" onClick={onListen}>
             <RotateCcw data-icon="inline-start" aria-hidden />
