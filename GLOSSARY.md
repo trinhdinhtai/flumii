@@ -185,15 +185,25 @@ Cách luyện nghe: Learner nghe từng **Dictation Line** rồi gõ lại đún
 
 ## Dictation Collection (Bộ bài nghe)
 
-Nhóm các **Dictation Lesson** cùng loại, ví dụ Hội thoại, Đoạn văn ngắn, Luyện nghe kiểu TOEIC. Ứng dụng có sẵn 13 bộ, theo thứ tự: Đoạn văn ngắn, Hội thoại, Truyện thiếu nhi, Luyện nghe kiểu TOEIC, Luyện nghe kiểu IELTS, Video ngẫu nhiên, Tin tức, TED, Luyện nghe kiểu TOEFL, Tiếng Anh y khoa (OET), Phát âm IPA, Con số, Đánh vần tên riêng. **Operator** vẫn thêm, đổi tên, đổi thứ tự hay xoá được. Mỗi bộ có sẵn có một kiểu bài riêng để AI soạn đúng loại, gắn với slug của bộ nên vẫn giữ khi đổi tên; bộ Operator thêm sau thì AI soạn theo tên. Dictation Collection nói về loại bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
+Nhóm các **Dictation Lesson** cùng loại, ví dụ Hội thoại, Đoạn văn ngắn, Luyện nghe kiểu TOEIC. Ứng dụng có sẵn 14 bộ, theo thứ tự: Đoạn văn ngắn, Hội thoại, Truyện thiếu nhi, Luyện nghe kiểu TOEIC, Luyện nghe kiểu IELTS, Video ngẫu nhiên, Tin tức, TED, Luyện nghe kiểu TOEFL, Tiếng Anh y khoa (OET), Phát âm IPA, Con số, Đánh vần tên riêng, Học qua bài hát. Bộ Học qua bài hát chỉ chứa **Song Lesson** và AI không soạn bài cho bộ này. **Operator** vẫn thêm, đổi tên, đổi thứ tự hay xoá được, trừ bộ Học qua bài hát: bộ này không xoá được vì Song Lesson chỉ tạo được ở đây. Mỗi bộ có sẵn có một kiểu bài riêng để AI soạn đúng loại, gắn với slug của bộ nên vẫn giữ khi đổi tên; bộ Operator thêm sau thì AI soạn theo tên. Dictation Collection nói về loại bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
 
 _Tránh_: chủ đề.
 
 ## Dictation Lesson (Bài chính tả)
 
-Một bài nghe tiếng Anh gồm các **Dictation Line** theo thứ tự, có trình độ (A1, A2…) và thuộc một **Dictation Collection**. Do **Operator** soạn và đăng; bài chỉ đăng được khi mọi Dictation Line có đủ audio giọng Anh và giọng Mỹ. Dictation Lesson không phải **Passage**: Passage viết để đọc và dịch, Dictation Lesson viết để nghe.
+Một bài nghe tiếng Anh gồm các **Dictation Line** theo thứ tự, có trình độ (A1, A2…) và thuộc một **Dictation Collection**. Do **Operator** soạn và đăng; bài chỉ đăng được khi mọi Dictation Line có đủ audio giọng Anh và giọng Mỹ, trừ **Song Lesson**. Dictation Lesson không phải **Passage**: Passage viết để đọc và dịch, Dictation Lesson viết để nghe.
 
 _Tránh_: gọi tắt là Lesson (dễ lẫn với bài trong **Learn Session**).
+
+## Song Lesson (Bài hát)
+
+Một **Dictation Lesson** lấy âm thanh từ một bài hát có thật trên YouTube, thay vì giọng đọc máy. Song Lesson mang tên bài hát và tên ca sĩ; trình độ do Operator chọn theo độ khó của lời. Mỗi **Dictation Line** là một dòng lời bài hát, ứng với một đoạn của video (từ lúc dòng đó bắt đầu tới lúc dòng sau bắt đầu). Câu hát không có người nói và không có audio giọng Anh hay giọng Mỹ, nhưng vẫn có bản dịch tiếng Việt và cách đọc từng từ. **Operator** chép lời và đánh dấu lúc bắt đầu mỗi dòng; AI chỉ dịch và thêm cách đọc, không viết lời. Song Lesson đăng được khi mọi dòng đã có mốc thời gian.
+
+Dòng có lời giống hệt một dòng trước đó trong bài, như điệp khúc hát lại, là **dòng lặp**: Learner không phải gõ, lời hiện sẵn, và dòng lặp không tính vào kết quả hay vào việc Dictation Run hoàn thành.
+
+Learner luôn thấy video khi làm bài. Khi video không còn phát được (bị gỡ hoặc chặn nhúng), Song Lesson tự ẩn cho tới khi Operator thay video khác; kết quả cũ của Learner vẫn giữ.
+
+_Tránh_: bài nhạc, MV.
 
 ## Dictation Line (Câu chính tả)
 
