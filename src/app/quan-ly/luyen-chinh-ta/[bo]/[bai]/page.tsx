@@ -16,6 +16,7 @@ import {
   PublishLessonButton,
 } from "./lesson-publishing";
 import { LinesEditor } from "./lines-editor";
+import { SongTiming } from "./song-timing";
 import { SongVideo } from "./song-video";
 
 export const metadata: Metadata = {
@@ -71,14 +72,30 @@ async function LessonEditor({ params }: { params: Params }) {
 
   if (lesson.song) {
     // A Song Lesson's lines come from its lyrics and are heard from its
-    // video, so it has no audio to make and stays in Học qua bài hát.
+    // video, so it has no audio to make and stays in Học qua bài hát. A
+    // draft's lines are marked against its video before it is published.
+    const songTitle = `${lesson.title} · ${lesson.song.artist}`;
     return (
       <>
         {header}
+        {lesson.state === "published" ? (
+          <HideLessonButton lessonId={lesson.id} />
+        ) : (
+          <PublishLessonButton lessonId={lesson.id} again={!draft} />
+        )}
         <RenameLessonForm lessonId={lesson.id} title={lesson.title} />
         <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
           <div className="lg:sticky lg:top-6">
-            <SongVideo videoId={lesson.song.videoId} title={`${lesson.title} · ${lesson.song.artist}`} />
+            {draft ? (
+              <SongTiming
+                lessonId={lesson.id}
+                videoId={lesson.song.videoId}
+                title={songTitle}
+                lines={lesson.lines}
+              />
+            ) : (
+              <SongVideo videoId={lesson.song.videoId} title={songTitle} />
+            )}
           </div>
           <LinesEditor lessonId={lesson.id} lines={lesson.lines} locked={!draft} song />
         </div>

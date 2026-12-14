@@ -262,6 +262,24 @@ export async function saveSongLineAction(
   return { errors: [] };
 }
 
+/** Saves when each line of the draft Song Lesson `lessonId` starts, in milliseconds. */
+export async function saveSongStartsAction(
+  lessonId: string,
+  startsMs: (number | null)[],
+): Promise<{ error: string | null }> {
+  const operator = await requireOperator();
+  try {
+    await operator.setSongLineStarts(lessonId, startsMs);
+  } catch (error) {
+    if (error instanceof DictationLessonNotDraftError) {
+      return { error: "Bài hát đã đăng nên chưa đổi được mốc ở đây." };
+    }
+    throw error;
+  }
+  refresh();
+  return { error: null };
+}
+
 export async function removeLineAction(lessonId: string, position: number): Promise<void> {
   const operator = await requireOperator();
   await operator.removeDictationLine(lessonId, position);
