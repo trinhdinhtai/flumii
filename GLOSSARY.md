@@ -199,7 +199,7 @@ _Tránh_: gọi tắt là Lesson (dễ lẫn với bài trong **Learn Session**)
 
 Một **Dictation Lesson** lấy âm thanh từ một bài hát có thật trên YouTube, thay vì giọng đọc máy. Song Lesson mang tên bài hát và tên ca sĩ; trình độ do Operator chọn theo độ khó của lời. Mỗi **Dictation Line** là một dòng lời bài hát, ứng với một đoạn của video (từ lúc dòng đó bắt đầu tới lúc dòng sau bắt đầu). Câu hát không có người nói và không có audio giọng Anh hay giọng Mỹ, nhưng vẫn có bản dịch tiếng Việt và cách đọc từng từ. **Operator** chép lời và đánh dấu lúc bắt đầu mỗi dòng; AI chỉ dịch và thêm cách đọc, không viết lời. Song Lesson đăng được khi mọi dòng đã có mốc thời gian.
 
-Dòng có lời giống hệt một dòng trước đó trong bài, như điệp khúc hát lại, là **dòng lặp**: Learner không phải gõ, lời hiện sẵn, và dòng lặp không tính vào kết quả hay vào việc Dictation Run hoàn thành.
+Dòng có lời giống hệt một dòng trước đó trong bài, như điệp khúc hát lại, là **dòng lặp**; lời được so như khi chấm chính tả, nên chữ hoa, dấu câu và khoảng trắng thừa không tính: Learner không phải gõ, lời hiện sẵn, và dòng lặp không tính vào kết quả hay vào việc Dictation Run hoàn thành.
 
 Learner luôn thấy video khi làm bài. Khi video không còn phát được (bị gỡ hoặc chặn nhúng), Song Lesson tự ẩn cho tới khi Operator thay video khác; kết quả cũ của Learner vẫn giữ.
 
@@ -212,6 +212,8 @@ Một câu trong **Dictation Lesson**, đủ ngắn để nghe một lượt r�
 - **Tự gõ đúng** — Learner gõ đúng cả câu mà chưa xem từ nào của đáp án, dù trước đó có gõ sai.
 - **Đã xem đáp án** — Learner bỏ qua câu, hoặc đã xem ít nhất một từ của đáp án.
 - **Chưa làm** — chưa thuộc hai trạng thái trên.
+
+Dòng lặp của **Song Lesson** không có trạng thái nào trong ba trạng thái này: Learner không gõ nó.
 
 Tên riêng trong Dictation Line chỉ là tên phổ biến, nghe sao viết vậy (Tom, Anna, Ben): không có gợi ý tên riêng, nên Learner phải tự viết được mọi từ mình nghe.
 
