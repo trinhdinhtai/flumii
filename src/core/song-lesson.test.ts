@@ -232,7 +232,78 @@ describe("Song Lesson", () => {
     await expect(operator.setSongLineStarts(id, [0])).rejects.toThrow(SongCollectionError);
   });
 
+  it("publishes a song whose every line has its start and translation, with no audio in either accent", async () => {
+    const { operator } = await withOperator();
+    const id = await operator.createSongLesson(song({ lyrics: "One\nTwo" }));
+    await translate(operator, id, ["Một", "Hai"]);
+    await operator.setSongLineStarts(id, [0, 3000]);
+
+    expect(await operator.publishDictationLesson(id)).toEqual({ published: true });
+    expect((await operator.getDictationLesson(id))!.state).toBe("published");
+  });
+
+  it("names every line of a song still missing its start or translation", async () => {
+    const { operator } = await withOperator();
+    const id = await operator.createSongLesson(song({ lyrics: "One\nTwo\nThree" }));
+    await translate(operator, id, ["Một", "", "Ba"]);
+    await operator.setSongLineStarts(id, [0, 3000, null]);
+
+    expect(await operator.publishDictationLesson(id)).toEqual({
+      published: false,
+      reasons: [
+        { kind: "incomplete-line", position: 1, missing: ["vietnamese"] },
+        { kind: "incomplete-line", position: 2, missing: ["startMs"] },
+      ],
+    });
+    expect((await operator.getDictationLesson(id))!.state).toBe("draft");
+  });
+
+  it("names every line of a song that does not start after the line before it", async () => {
+    const { operator } = await withOperator();
+    const id = await operator.createSongLesson(song({ lyrics: "One\nTwo\nThree\nFour" }));
+    await translate(operator, id, ["Một", "Hai", "Ba", "Bốn"]);
+    await operator.setSongLineStarts(id, [1000, 1000, 5000, 4000]);
+
+    expect(await operator.publishDictationLesson(id)).toEqual({
+      published: false,
+      reasons: [
+        { kind: "start-not-after-previous", position: 1 },
+        { kind: "start-not-after-previous", position: 3 },
+      ],
+    });
+  });
+
+  it("refuses a song with a line whose English was cleared", async () => {
+    const { operator } = await withOperator();
+    const id = await operator.createSongLesson(song({ lyrics: "One" }));
+    await operator.editSongLine(id, 0, { english: " ", vietnamese: "Một", acceptedSpellings: [] });
+    await operator.setSongLineStarts(id, [0]);
+
+    expect(await operator.publishDictationLesson(id)).toEqual({
+      published: false,
+      reasons: [{ kind: "incomplete-line", position: 0, missing: ["english"] }],
+    });
+  });
+
+  it("refuses a song left with no lines", async () => {
+    const { operator } = await withOperator();
+    const id = await operator.createSongLesson(song());
+    await operator.removeDictationLine(id, 0);
+
+    expect(await operator.publishDictationLesson(id)).toEqual({ published: false, reasons: [{ kind: "no-lines" }] });
+  });
 });
+
+async function translate(operator: Awaited<ReturnType<typeof withOperator>>["operator"], id: string, vietnamese: string[]) {
+  const { lines } = (await operator.getDictationLesson(id))!;
+  for (const line of lines) {
+    await operator.editSongLine(id, line.position, {
+      english: line.english,
+      vietnamese: vietnamese[line.position],
+      acceptedSpellings: [],
+    });
+  }
+}
 
 async function withOperator(deps: Omit<Parameters<typeof createTestCore>[0], "now"> = {}) {
   const test = await createTestCore({ now, ...deps });

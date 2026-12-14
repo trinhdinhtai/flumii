@@ -6,6 +6,7 @@ import { DictationLineAudioError, speakDictationLine, TtsNotConfiguredError } fr
 import { dictationWords, findPhrase } from "./dictation-text";
 import { LEVELS, type Level } from "./passage";
 import { SONG_COLLECTION_SLUG, SongCollectionError } from "./song-lesson";
+import { songStartProblems } from "./song-timing";
 import { ACCENTS } from "./word-audio";
 
 export type DictationLessonState = "draft" | "published" | "hidden";
@@ -104,17 +105,21 @@ export class DictationLineError extends Error {
 
 const LINE_TEXT = ["speaker", "english", "vietnamese"] as const;
 const LINE_PARTS = [...LINE_TEXT, "audioUk", "audioUs"] as const;
+/** What a line of a Song Lesson needs: no speaker or audio, but its start in the video (ADR 0009). */
+const SONG_LINE_PARTS = ["english", "vietnamese", "startMs"] as const;
 
 /** Words a line of a published Dictation Lesson cannot be without. */
 export type RequiredLineText = (typeof LINE_TEXT)[number];
 
 /** A part of a Dictation Line a published Dictation Lesson needs. */
-export type DictationLinePart = (typeof LINE_PARTS)[number];
+export type DictationLinePart = (typeof LINE_PARTS)[number] | (typeof SONG_LINE_PARTS)[number];
 
 /** Why a Dictation Lesson cannot be published yet. */
 export type DictationPublishBlocker =
   | { kind: "no-lines" }
-  | { kind: "incomplete-line"; position: number; missing: DictationLinePart[] };
+  | { kind: "incomplete-line"; position: number; missing: DictationLinePart[] }
+  /** A line of a Song Lesson does not start after the nearest line before it that has a start. */
+  | { kind: "start-not-after-previous"; position: number };
 
 export type DictationPublishResult =
   | { published: true }
@@ -166,21 +171,28 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
     /**
      * Publishes the draft or hidden Dictation Lesson `id` when it has at
      * least one line and every line has its speaker, English, translation
-     * and audio in both accents. Otherwise returns every reason it cannot
-     * be published yet. A published Lesson stays as it is.
+     * and audio in both accents. A Song Lesson needs no speaker or audio
+     * instead, but every line needs its start, each later than the one
+     * before. Otherwise returns every reason it cannot be published yet.
+     * A published Lesson stays as it is.
      */
     async publishDictationLesson(id: string): Promise<DictationPublishResult> {
       return db.transaction(async (tx) => {
         // Locked so the draft cannot change while it is checked.
         const [row] = await tx
-          .select({ state: schema.dictationLesson.state, publishedAt: schema.dictationLesson.publishedAt })
+          .select({
+            state: schema.dictationLesson.state,
+            publishedAt: schema.dictationLesson.publishedAt,
+            videoId: schema.dictationLesson.youtubeVideoId,
+          })
           .from(schema.dictationLesson)
           .where(eq(schema.dictationLesson.id, id))
           .for("update");
         if (!row) throw new Error(`No Dictation Lesson "${id}"`);
         if (row.state === "published") return { published: true };
 
-        const reasons = publishBlockers(await readLines(tx, id));
+        const lines = await readLines(tx, id);
+        const reasons = publishBlockers(lines, row.videoId !== null);
         if (reasons.length > 0) return { published: false, reasons };
 
         await tx
@@ -453,14 +465,21 @@ function wordsOf(english: string, pronunciations: WordPronunciation[]): WordPron
 
 type LineRow = typeof schema.dictationLine.$inferSelect;
 
-function publishBlockers(lines: LineRow[]): DictationPublishBlocker[] {
+/** Why `lines` of a Dictation Lesson, or of a Song Lesson when `song`, cannot be published yet. */
+function publishBlockers(lines: LineRow[], song: boolean): DictationPublishBlocker[] {
   if (lines.length === 0) return [{ kind: "no-lines" }];
-  return lines.flatMap((line) => {
-    const missing = LINE_PARTS.filter((part) => !line[part]);
+  const parts: readonly DictationLinePart[] = song ? SONG_LINE_PARTS : LINE_PARTS;
+  const incomplete = lines.flatMap((line) => {
+    // A start of 0 is a start: the line begins with the video.
+    const missing = parts.filter((part) => (part === "startMs" ? line.startMs === null : !line[part]));
     return missing.length > 0 ? [{ kind: "incomplete-line" as const, position: line.position, missing }] : [];
   });
+  if (!song) return incomplete;
+  const outOfOrder = songStartProblems(lines.map((line) => line.startMs))
+    .filter((problem) => problem.kind === "not-after-previous")
+    .map(({ position }) => ({ kind: "start-not-after-previous" as const, position }));
+  return [...incomplete, ...outOfOrder].sort((a, b) => a.position - b.position);
 }
-
 /** A line being changed; a new one has no id yet. */
 type DraftLine = Omit<LineRow, "id" | "lessonId" | "position"> & { id?: string };
 

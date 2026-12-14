@@ -305,7 +305,10 @@ export async function generateAudioAction(lessonId: string): Promise<AudioState>
 export async function publishLessonAction(id: string): Promise<{ reasons: string[] }> {
   const operator = await requireOperator();
   const result = await operator.publishDictationLesson(id);
-  if (!result.published) return { reasons: result.reasons.map(publishBlockerMessage) };
+  if (!result.published) {
+    const song = Boolean((await operator.getDictationLesson(id))?.song);
+    return { reasons: result.reasons.map((reason) => publishBlockerMessage(reason, song)) };
+  }
   refresh();
   return { reasons: [] };
 }
