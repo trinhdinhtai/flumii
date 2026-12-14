@@ -294,6 +294,82 @@ describe("Song Lesson", () => {
   });
 });
 
+describe("Learning a Song Lesson", () => {
+  it("opens a published song with its video, its singer and the clip of each line, and no audio", async () => {
+    const { core, learnerId, publishSong } = await withLearner();
+    const id = await publishSong(song({ lyrics: "Hello\nIt's me", title: "Hello", artist: "Adele" }), [1500, 4200]);
+
+    const lesson = await core.openDictationLesson(learnerId, id);
+
+    expect(lesson).toMatchObject({
+      id,
+      title: "Hello",
+      collection: { slug: "hoc-qua-bai-hat", name: "Học qua bài hát" },
+      song: { youtubeVideoId: "YQHsXMglC9A", artist: "Adele" },
+      progress: { run: 1, completions: 0, outcomes: [null, null] },
+    });
+    expect(lesson!.lines.map(({ english, vietnamese, audio, clip }) => ({ english, vietnamese, audio, clip }))).toEqual([
+      { english: "Hello", vietnamese: "Dòng 1", audio: null, clip: { startMs: 1500, endMs: 4200 } },
+      // The last line plays on to the end of the video.
+      { english: "It's me", vietnamese: "Dòng 2", audio: null, clip: { startMs: 4200, endMs: null } },
+    ]);
+  });
+
+  it("lists the published songs of Học qua bài hát with their singers", async () => {
+    const { core, operator, learnerId, publishSong } = await withLearner();
+    await publishSong(song({ title: "Yesterday", artist: "The Beatles", level: "B1", lyrics: "Yesterday\nAll my troubles" }), [0, 2000]);
+    await operator.createSongLesson(song({ title: "Draft" }));
+
+    expect(await core.dictationLessons(learnerId, "hoc-qua-bai-hat")).toEqual([
+      {
+        id: expect.any(String),
+        title: "Yesterday",
+        artist: "The Beatles",
+        level: "B1",
+        lineCount: 2,
+        status: "not-started",
+        percent: 0,
+        completions: 0,
+      },
+    ]);
+  });
+
+  it("finds songs by words of their title or their singer, and filters them by level and status", async () => {
+    const { core, learnerId, publishSong } = await withLearner();
+    await publishSong(song({ title: "Hello", artist: "Adele", level: "B1" }), [0]);
+    await publishSong(song({ title: "Yesterday", artist: "The Beatles", level: "A2" }), [0]);
+    const titles = async (filter: Parameters<typeof core.dictationLessons>[2]) =>
+      (await core.dictationLessons(learnerId, "hoc-qua-bai-hat", filter))!.map(({ title }) => title);
+
+    expect(await titles({ search: "beatles" })).toEqual(["Yesterday"]);
+    expect(await titles({ search: "hello adele" })).toEqual(["Hello"]);
+    expect(await titles({ level: "B1" })).toEqual(["Hello"]);
+    expect(await titles({ status: "completed" })).toEqual([]);
+  });
+
+  it("keeps a Dictation Run of a song and completes it as any other lesson", async () => {
+    const { core, learnerId, publishSong } = await withLearner();
+    const lessonId = await publishSong(song({ lyrics: "Hello, it's me\nI was wondering" }), [0, 3000]);
+    const save = (position: number, answer: Parameters<typeof core.saveDictationLine>[2]) =>
+      core.saveDictationLine(learnerId, { lessonId, run: 1, position }, answer);
+
+    expect(await save(0, { outcome: "typed-right", typed: "hello its me" })).toEqual({
+      run: 1,
+      completions: 0,
+      outcomes: ["typed-right", null],
+    });
+    expect(await save(1, { outcome: "answer-seen" })).toEqual({
+      run: 1,
+      completions: 1,
+      outcomes: ["typed-right", "answer-seen"],
+    });
+    expect((await core.dictationLessons(learnerId, "hoc-qua-bai-hat"))![0]).toMatchObject({
+      status: "completed",
+      completions: 1,
+    });
+  });
+});
+
 async function translate(operator: Awaited<ReturnType<typeof withOperator>>["operator"], id: string, vietnamese: string[]) {
   const { lines } = (await operator.getDictationLesson(id))!;
   for (const line of lines) {
@@ -310,6 +386,25 @@ async function withOperator(deps: Omit<Parameters<typeof createTestCore>[0], "no
   const operator = await test.signInOperator();
   const songs = (await operator.getDictationCollection("hoc-qua-bai-hat"))!;
   return { ...test, operator, songs };
+}
+
+/** A core with a Learner, and an Operator who publishes songs translated line by line. */
+async function withLearner() {
+  const test = await withOperator();
+  const learner = await test.core.ensureLearner(await test.signUp("learner@example.com"));
+  let added = 0;
+
+  /** Publishes `input` with its lines starting at `startsMs`, a second after the song before. */
+  async function publishSong(input: SongLessonInput, startsMs: number[]) {
+    test.clock.set(new Date(now.getTime() + ++added * 1000));
+    const id = await test.operator.createSongLesson(input);
+    await translate(test.operator, id, startsMs.map((_, i) => `Dòng ${i + 1}`));
+    await test.operator.setSongLineStarts(id, startsMs);
+    expect(await test.operator.publishDictationLesson(id)).toEqual({ published: true });
+    return id;
+  }
+
+  return { ...test, learnerId: learner.id, publishSong };
 }
 
 function song(overrides: Partial<SongLessonInput> = {}): SongLessonInput {

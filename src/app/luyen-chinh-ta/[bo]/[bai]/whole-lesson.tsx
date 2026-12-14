@@ -39,7 +39,7 @@ export function WholeLesson({
   function play(next: Playing) {
     const audio = player.current;
     if (!audio) return;
-    audio.src = lines[next.index].audio;
+    audio.src = lines[next.index].audio ?? "";
     setPlaying(next);
     setFailed(null);
     audio.play().catch((error: unknown) => {

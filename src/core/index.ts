@@ -279,6 +279,7 @@ export type {
   DictationLineToStudy,
   OpenedDictationLesson,
   SaidWord,
+  SongLineToHear,
   UnfinishedDictationLesson,
 } from "./dictation";
 export { DictationLineNotRightError } from "./dictation-run";

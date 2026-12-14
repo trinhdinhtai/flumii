@@ -26,7 +26,7 @@ export type DictationLessonStatus = (typeof DICTATION_LESSON_STATUSES)[number];
 
 /** Which lessons of a Collection to list; every one when empty. */
 export type DictationLessonFilter = {
-  /** Words in the title, in any order, whatever their case and accents. */
+  /** Words in the title, or a Song Lesson's singer, in any order, whatever their case and accents. */
   search?: string;
   level?: Level;
   status?: DictationLessonStatus;
@@ -35,6 +35,8 @@ export type DictationLessonFilter = {
 export type DictationLessonToStudy = {
   id: string;
   title: string;
+  /** Who sings a Song Lesson; null for every other Dictation Lesson. */
+  artist: string | null;
   level: Level;
   lineCount: number;
   status: DictationLessonStatus;
@@ -56,6 +58,13 @@ export type UnfinishedDictationLesson = {
 /** How a word of a Dictation Line is said in one accent. */
 export type SaidWord = { ipa: string; audio: string | null };
 
+/**
+ * The part of a Song Lesson's video a line is heard in, in milliseconds from
+ * its start: up to the start of the next line, or, for the last line, to
+ * the end of the video (`endMs` null).
+ */
+export type SongLineToHear = { startMs: number; endMs: number | null };
+
 /** A Dictation Line to hear and type. */
 export type DictationLineToStudy = {
   position: number;
@@ -70,8 +79,10 @@ export type DictationLineToStudy = {
    * Dictation compares words; those not known are not here.
    */
   pronunciations: Record<string, Record<Accent, SaidWord>>;
-  /** The URL of the line said in the Learner's accent. */
-  audio: string;
+  /** The URL of the line said in the Learner's accent; null for a line of a Song Lesson, which has none. */
+  audio: string | null;
+  /** The part of the video a line of a Song Lesson is heard in; null for every other line. */
+  clip: SongLineToHear | null;
   /** The Learner's Line Note on it; empty when they have none. */
   note: string;
 };
@@ -81,6 +92,8 @@ export type OpenedDictationLesson = {
   /** The accent the Learner chose, which `audio` of each line is in. */
   accent: Accent;
   title: string;
+  /** Where a Song Lesson is heard from, and who sings it; null for every other Dictation Lesson. */
+  song: { youtubeVideoId: string; artist: string } | null;
   level: Level;
   collection: { slug: string; name: string };
   lines: DictationLineToStudy[];
@@ -161,16 +174,17 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
       ]);
       const words = foldName(search).split(/\s+/).filter(Boolean);
       return lessons
-        .map(({ id, title, level, lineCount }) => ({
+        .map(({ id, title, artist, level, lineCount }) => ({
           id,
           title,
+          artist,
           level,
           lineCount,
           ...standingOf(lineCount, standings.get(id)),
         }))
         .filter(
           (lesson) =>
-            words.every((word) => foldName(lesson.title).includes(word)) &&
+            words.every((word) => foldName(`${lesson.title} ${lesson.artist ?? ""}`).includes(word)) &&
             (!level || lesson.level === level) &&
             (!status || lesson.status === status),
         );
@@ -217,6 +231,8 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
           },
           collectionId: schema.dictationLesson.collectionId,
           accent: schema.learner.accent,
+          youtubeVideoId: schema.dictationLesson.youtubeVideoId,
+          artist: schema.dictationLesson.artist,
         })
         .from(schema.dictationLesson)
         .innerJoin(
@@ -227,8 +243,9 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
         .where(and(eq(schema.dictationLesson.id, lessonId), eq(schema.dictationLesson.state, "published")));
       if (!lesson) return null;
 
-      const { accent, collectionId, ...rest } = lesson;
-      const opened = { ...rest, accent };
+      const { accent, collectionId, youtubeVideoId, artist, ...rest } = lesson;
+      const song = youtubeVideoId === null ? null : { youtubeVideoId, artist: artist ?? "" };
+      const opened = { ...rest, accent, song };
       const lines = await db
         .select({
           id: schema.dictationLine.id,
@@ -239,6 +256,7 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
           acceptedSpellings: schema.dictationLine.acceptedSpellings,
           pronunciations: schema.dictationLine.pronunciations,
           audio: accent === "uk" ? schema.dictationLine.audioUk : schema.dictationLine.audioUs,
+          startMs: schema.dictationLine.startMs,
         })
         .from(schema.dictationLine)
         .where(eq(schema.dictationLine.lessonId, lessonId))
@@ -246,9 +264,10 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
       const notes = await readLineNotes(db, learnerId, lines.map(({ id }) => id));
       return {
         ...opened,
-        lines: lines.map(({ id, ...line }) => {
+        lines: lines.map(({ id, startMs, ...line }, i) => {
           // Publishing requires it, and published lines do not change.
-          if (line.audio === null) throw new Error(`No ${accent} audio for line ${line.position} of "${lessonId}"`);
+          if (!song && line.audio === null) throw new Error(`No ${accent} audio for line ${line.position} of "${lessonId}"`);
+          if (song && startMs === null) throw new Error(`No start for line ${line.position} of "${lessonId}"`);
           const pronunciations = Object.fromEntries(
             line.pronunciations.map((word) => [
               word.word,
@@ -258,7 +277,8 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
               },
             ]),
           );
-          return { ...line, pronunciations, audio: line.audio, note: notes.get(id) ?? "" };
+          const clip = song && startMs !== null ? { startMs, endMs: lines.at(i + 1)?.startMs ?? null } : null;
+          return { ...line, pronunciations, audio: song ? null : line.audio, clip, note: notes.get(id) ?? "" };
         }),
         progress: await readProgress(db, learnerId, lessonId),
         nextLessonId: await nextLessonId(db, collectionId, lessonId),
@@ -283,6 +303,7 @@ async function publishedLessons(db: Db, where: SQL) {
     .select({
       id: schema.dictationLesson.id,
       title: schema.dictationLesson.title,
+      artist: schema.dictationLesson.artist,
       level: schema.dictationLesson.level,
       collection: { slug: schema.dictationCollection.slug, name: schema.dictationCollection.name },
       lineCount: count(schema.dictationLine.id),

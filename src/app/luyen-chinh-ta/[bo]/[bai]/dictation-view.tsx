@@ -310,8 +310,8 @@ export function DictationView({
       {notice}
 
       {/* One player for every line: a phone lets it play by itself once a tap has played it. */}
-      <audio ref={player} src={line.audio} preload="auto" onEnded={onEnded} onError={onError} />
-      {next && <audio key={next.audio} src={next.audio} preload="auto" />}
+      <audio ref={player} src={line.audio ?? undefined} preload="auto" onEnded={onEnded} onError={onError} />
+      {next?.audio && <audio key={next.audio} src={next.audio} preload="auto" />}
 
       <Tabs value={tab} onValueChange={(to: Tab) => showTab(to)} className="flex-1 gap-4">
         <TabsList aria-label="Cách làm bài" className="w-full group-data-horizontal/tabs:h-11">
