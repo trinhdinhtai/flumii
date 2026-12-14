@@ -5,10 +5,12 @@
 @custom-variant dark (&:is(.dark *));
 
 /* A line being typed in Luyện chính tả on a touch screen, whose keyboard then
-   covers the lower half of the page: the card draws up to its top. */
+   covers the lower half of the page: the card draws up to its top. A line
+   done keeps the focus in its box, read-only and so with no keyboard: the
+   card stays where it is. */
 @custom-variant typing {
   @media (pointer: coarse) {
-    [data-typing-card]:has(textarea:focus) & {
+    [data-typing-card]:has(textarea:focus:not([readonly])) & {
       @slot;
     }
   }
@@ -144,6 +146,13 @@
   }
   html {
     @apply font-sans;
+  }
+  /*
+   * A study session scrolls the page itself: the room for the scrollbar is
+   * kept, so its header and bars stay put as a line grows past the screen.
+   */
+  html:has([data-study-session]) {
+    scrollbar-gutter: stable;
   }
 }
 

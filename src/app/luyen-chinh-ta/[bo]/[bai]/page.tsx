@@ -18,7 +18,7 @@ export const viewport: Viewport = { interactiveWidget: "resizes-content" };
 /** A Dictation Lesson being done, full screen like the other study sessions. */
 export default function DictationLessonPage({ params }: Props) {
   return (
-    <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-4 px-4 pt-4 pb-6 sm:px-6 lg:max-w-3xl">
+    <main data-study-session className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-4 px-4 pt-4 pb-6 sm:px-6 lg:max-w-3xl">
       <Suspense fallback={<DictationSkeleton />}>
         <Lesson params={params} />
       </Suspense>
