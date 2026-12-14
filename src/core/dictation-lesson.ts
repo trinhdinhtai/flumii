@@ -5,6 +5,7 @@ import { tidyLine, tidyTitle } from "./content-text";
 import { DictationLineAudioError, speakDictationLine, TtsNotConfiguredError } from "./dictation-line-audio";
 import { dictationWords, findPhrase } from "./dictation-text";
 import { LEVELS, type Level } from "./passage";
+import { SONG_COLLECTION_SLUG, SongCollectionError } from "./song-lesson";
 import { ACCENTS } from "./word-audio";
 
 export type DictationLessonState = "draft" | "published" | "hidden";
@@ -38,6 +39,9 @@ export type DictationLineInput = {
   pronunciations?: WordPronunciation[];
 };
 
+/** What an Operator writes for a line of a Song Lesson: it has no speaker or voice. */
+export type SongLineInput = Pick<DictationLineInput, "english" | "vietnamese" | "acceptedSpellings">;
+
 /**
  * A Dictation Line as an Operator reads it, with its audio URLs, null until
  * made. A line of a Song Lesson has no voice.
@@ -63,6 +67,8 @@ export type DictationLessonSummary = {
   level: Level;
   state: DictationLessonState;
   source: DictationLessonSource;
+  /** Who sings a Song Lesson; null for every other Dictation Lesson. */
+  artist: string | null;
   lineCount: number;
 };
 
@@ -73,6 +79,8 @@ export type DictationLesson = {
   state: DictationLessonState;
   source: DictationLessonSource;
   collection: { id: string; slug: string; name: string };
+  /** The video and singer of a Song Lesson; null for every other Dictation Lesson. */
+  song: { videoId: string; artist: string } | null;
   lines: DictationLine[];
 };
 
@@ -126,11 +134,16 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
       return insertDraftDictationLesson(db, clock.now(), input, "operator", []);
     },
 
-    /** Changes the title, level and Collection of the draft `id`. */
+    /**
+     * Changes the title, level and Collection of the draft `id`. Throws
+     * SongCollectionError for a Song Lesson or to move a Lesson into
+     * Học qua bài hát.
+     */
     async editDictationLessonDetails(id: string, input: DictationLessonDetails): Promise<void> {
       const details = await checkDetails(db, input);
       await db.transaction(async (tx) => {
         await requireDraft(tx, id);
+        if (await isSongLesson(tx, id)) throw new SongCollectionError();
         await tx.update(schema.dictationLesson).set(details).where(eq(schema.dictationLesson.id, id));
       });
     },
@@ -204,6 +217,7 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
           level: schema.dictationLesson.level,
           state: schema.dictationLesson.state,
           source: schema.dictationLesson.source,
+          artist: schema.dictationLesson.artist,
           lineCount: count(schema.dictationLine.id),
         })
         .from(schema.dictationLesson)
@@ -222,6 +236,8 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
           level: schema.dictationLesson.level,
           state: schema.dictationLesson.state,
           source: schema.dictationLesson.source,
+          videoId: schema.dictationLesson.youtubeVideoId,
+          artist: schema.dictationLesson.artist,
           collection: {
             id: schema.dictationCollection.id,
             slug: schema.dictationCollection.slug,
@@ -235,18 +251,20 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
         )
         .where(eq(schema.dictationLesson.id, id));
       if (!row) return null;
+      const { videoId, artist, ...lesson } = row;
       const lines = (await readLines(db, id)).map(toLine);
-      return { ...row, lines };
+      return { ...lesson, song: videoId ? { videoId, artist: artist ?? "" } : null, lines };
     },
 
     /**
      * Adds a line at the end of the draft `lessonId`. Throws
      * DictationLineError when an Accepted Spelling does not fit its
-     * English. Blank fields are kept: they only stop the draft being
+     * English, and SongCollectionError for a Song Lesson. Blank fields are kept: they only stop the draft being
      * published.
      */
     async addDictationLine(lessonId: string, input: DictationLineInput): Promise<void> {
       const line = checkLine(input);
+      if (await isSongLesson(db, lessonId)) throw new SongCollectionError();
       await changeDraftLines(db, lessonId, (lines) => {
         lines.push({ ...line, pronunciations: line.pronunciations ?? [], audioUk: null, audioUs: null });
       });
@@ -262,6 +280,7 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
      */
     async editDictationLine(lessonId: string, position: number, input: DictationLineInput): Promise<void> {
       const line = checkLine(input);
+      if (await isSongLesson(db, lessonId)) throw new SongCollectionError();
       if ((await lessonState(db, lessonId)) !== "draft") {
         await editPublishedLine({ db, wordAudio }, lessonId, position, line);
         return;
@@ -272,6 +291,22 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
         // Audio says the English in the voice: change either and it is wrong.
         const heard = old.english === line.english && old.voice === line.voice;
         const changed = { ...old, ...line, ...(heard ? {} : { audioUk: null, audioUs: null }) };
+        lines[position] = { ...changed, pronunciations: wordsOf(changed.english, changed.pronunciations) };
+      });
+    },
+
+    /**
+     * Replaces the English, translation and Accepted Spellings of the line
+     * at `position` of the draft Song Lesson `lessonId`, checked as
+     * addDictationLine checks them. Throws SongCollectionError for any
+     * other Dictation Lesson.
+     */
+    async editSongLine(lessonId: string, position: number, input: SongLineInput): Promise<void> {
+      const line = checkLineText(input);
+      if (!(await isSongLesson(db, lessonId))) throw new SongCollectionError();
+      await changeDraftLines(db, lessonId, (lines) => {
+        requirePosition(lines, position);
+        const changed = { ...lines[position], ...line };
         lines[position] = { ...changed, pronunciations: wordsOf(changed.english, changed.pronunciations) };
       });
     },
@@ -327,10 +362,12 @@ async function checkDetails(db: Db, input: DictationLessonDetails) {
   const title = tidyTitle(input.title);
   if (!LEVELS.includes(input.level)) throw new Error(`No level "${input.level}"`);
   const [collection] = await db
-    .select({ id: schema.dictationCollection.id })
+    .select({ slug: schema.dictationCollection.slug })
     .from(schema.dictationCollection)
     .where(eq(schema.dictationCollection.id, input.collectionId));
   if (!collection) throw new Error(`No Dictation Collection "${input.collectionId}"`);
+  // Song Lessons are made only by createSongLesson.
+  if (collection.slug === SONG_COLLECTION_SLUG) throw new SongCollectionError();
   return { collectionId: input.collectionId, title, level: input.level };
 }
 
@@ -340,6 +377,22 @@ async function checkDetails(db: Db, input: DictationLessonDetails) {
  */
 export function checkLine(input: DictationLineInput): DictationLineInput {
   if (!DICTATION_VOICES.includes(input.voice)) throw new Error(`No voice "${input.voice}"`);
+  const { english, vietnamese, acceptedSpellings } = checkLineText(input);
+  return {
+    speaker: tidyLine(input.speaker),
+    voice: input.voice,
+    english,
+    vietnamese,
+    acceptedSpellings,
+    ...(input.pronunciations && { pronunciations: wordsOf(english, input.pronunciations) }),
+  };
+}
+
+/**
+ * The words of `input` tidied. Throws DictationLineError listing every
+ * Accepted Spelling that does not fit the English line.
+ */
+function checkLineText(input: SongLineInput): SongLineInput {
   const english = tidyLine(input.english);
   const acceptedSpellings = input.acceptedSpellings.map(({ phrase, spelling }) => ({
     phrase: tidyLine(phrase),
@@ -353,15 +406,7 @@ export function checkLine(input: DictationLineInput): DictationLineInput {
     else if (!spelling) problems.push({ kind: "blank-spelling", phrase });
   }
   if (problems.length > 0) throw new DictationLineError(problems);
-
-  return {
-    speaker: tidyLine(input.speaker),
-    voice: input.voice,
-    english,
-    vietnamese: tidyLine(input.vietnamese),
-    acceptedSpellings,
-    ...(input.pronunciations && { pronunciations: wordsOf(english, input.pronunciations) }),
-  };
+  return { english, vietnamese: tidyLine(input.vietnamese), acceptedSpellings };
 }
 
 /**
@@ -418,6 +463,16 @@ async function requireDraft(db: Db, id: string): Promise<void> {
     .for("update");
   if (!row) throw new Error(`No Dictation Lesson "${id}"`);
   if (row.state !== "draft") throw new DictationLessonNotDraftError();
+}
+
+/** Whether the Dictation Lesson `id` is a Song Lesson. */
+export async function isSongLesson(db: Db, id: string): Promise<boolean> {
+  const [row] = await db
+    .select({ videoId: schema.dictationLesson.youtubeVideoId })
+    .from(schema.dictationLesson)
+    .where(eq(schema.dictationLesson.id, id));
+  if (!row) throw new Error(`No Dictation Lesson "${id}"`);
+  return row.videoId !== null;
 }
 
 async function lessonState(db: Db, id: string): Promise<DictationLessonState> {

@@ -3,6 +3,7 @@ import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { freeSlug, tidyTitle } from "./content-text";
 import { isUniqueViolation } from "./db-errors";
+import { SONG_COLLECTION_SLUG, SongCollectionError } from "./song-lesson";
 
 export type DictationCollection = {
   id: string;
@@ -157,10 +158,16 @@ export function dictationCollectionEditing({ db, clock }: CoreDeps) {
     /**
      * Deletes the Dictation Collection `id`. Throws
      * DictationCollectionHasLessonsError while it has any Dictation Lesson,
-     * so no Lesson loses its place.
+     * so no Lesson loses its place, and SongCollectionError for Học qua bài
+     * hát, the only Collection Song Lessons are made in.
      */
     async deleteDictationCollection(id: string): Promise<void> {
       await db.transaction(async (tx) => {
+        const [collection] = await tx
+          .select({ slug: schema.dictationCollection.slug })
+          .from(schema.dictationCollection)
+          .where(eq(schema.dictationCollection.id, id));
+        if (collection?.slug === SONG_COLLECTION_SLUG) throw new SongCollectionError();
         const [{ lessons }] = await tx
           .select({ lessons: count() })
           .from(schema.dictationLesson)

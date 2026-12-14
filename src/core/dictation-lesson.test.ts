@@ -25,6 +25,7 @@ describe("Dictation Lesson", () => {
       state: "draft",
       source: "operator",
       collection: { id: talk.id, slug: "hoi-thoai", name: "Hội thoại" },
+      song: null,
       lines: [],
     });
   });
@@ -70,8 +71,8 @@ describe("Dictation Lesson", () => {
     await operator.addDictationLine(easy, line());
 
     expect(await operator.listDictationLessons(talk.id)).toEqual([
-      { id: easy, title: "Easy", level: "A1", state: "draft", source: "operator", lineCount: 1 },
-      { id: hard, title: "Hard", level: "C1", state: "draft", source: "operator", lineCount: 0 },
+      { id: easy, title: "Easy", level: "A1", state: "draft", source: "operator", artist: null, lineCount: 1 },
+      { id: hard, title: "Hard", level: "C1", state: "draft", source: "operator", artist: null, lineCount: 0 },
     ]);
   });
 

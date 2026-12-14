@@ -320,8 +320,17 @@ export type {
   DictationLinePart,
   RequiredLineText,
   DictationLineProblem,
+  SongLineInput,
   DictationPublishBlocker,
   DictationPublishResult,
   DictationVoice,
   WordPronunciation,
 } from "./dictation-lesson";
+export {
+  BlankArtistError,
+  BlankLyricsError,
+  InvalidYoutubeLinkError,
+  SONG_COLLECTION_SLUG,
+  SongCollectionError,
+} from "./song-lesson";
+export type { SongLessonInput } from "./song-lesson";

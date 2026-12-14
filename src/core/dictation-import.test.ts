@@ -101,6 +101,12 @@ describe("Dictation Lesson import", () => {
     ]);
   });
 
+  it("imports nothing into Học qua bài hát, which holds Song Lessons only", async () => {
+    expect(await problemsOf([lessonFile({ collection: "hoc-qua-bai-hat" })])).toEqual([
+      'content/dictation/short-stories/first-snowfall.json: collection: "hoc-qua-bai-hat" holds Song Lessons only',
+    ]);
+  });
+
   it("imports nothing and lists every problem of every file", async () => {
     const problems = await problemsOf([
       lessonFile({ level: "A0", title: " " }),
