@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { TriangleAlert } from "lucide-react";
+import { LoaderCircle, TriangleAlert } from "lucide-react";
+import { Skeleton } from "@/components/ui/skeleton";
 import { useYoutubePlayer } from "@/components/youtube-player";
 import type { SongClip } from "./song-clip";
 
@@ -35,6 +36,16 @@ export function SongVideo({
     <div className="flex flex-col items-center gap-2">
       <div className="relative aspect-video min-h-[200px] w-full max-w-sm min-w-[200px] overflow-hidden rounded-xl bg-muted ring-1 ring-foreground/10">
         <div ref={holder} className="absolute inset-0 [&>iframe]:size-full" />
+        {/* YouTube's player takes some seconds to come: until then the box shows it is on its way. */}
+        {!player && !failed && (
+          <div role="status" className="absolute inset-0 grid place-items-center">
+            <Skeleton className="absolute inset-0 rounded-none" />
+            <span className="relative flex items-center gap-2 text-sm text-muted-foreground">
+              <LoaderCircle aria-hidden className="size-4 motion-safe:animate-spin" />
+              Đang tải video…
+            </span>
+          </div>
+        )}
         {failed && (
           <p role="alert" className="absolute inset-0 grid place-items-center p-4 text-center text-sm">
             <span>
