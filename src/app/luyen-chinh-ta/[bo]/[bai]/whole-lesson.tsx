@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { Play, Square, TriangleAlert } from "lucide-react";
 import { Alert, AlertAction, AlertDescription } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
@@ -10,6 +10,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import type { DictationLineToStudy } from "@/core";
 import { cn } from "@/lib/utils";
 import { setDictationSetting, useDictationSetting } from "./dictation-settings";
+import type { LineSound, SongClip } from "./song-clip";
 
 /** The line being played, and whether the ones after it follow. */
 type Playing = { index: number; through: boolean };
@@ -18,18 +19,24 @@ type Playing = { index: number; through: boolean };
  * Every line of a Dictation Lesson, to hear one by one or one after another.
  * A line not finished shows only its number and speaker, so listening here
  * gives no answer away; a finished one shows its words and translation.
+ * A song is heard from `song`'s video: Nghe cả bài plays the video on from
+ * the first line, marking the line being sung.
  */
 export function WholeLesson({
   lines,
   finished,
+  song,
 }: {
   lines: DictationLineToStudy[];
   /** The lines that show in full. */
   finished: ReadonlySet<number>;
+  song: SongClip | null;
 }) {
   const [playing, setPlaying] = useState<Playing | null>(null);
   /** The line whose audio would not load, to try again as it was played. */
   const [failed, setFailed] = useState<Playing | null>(null);
+  /** Whether the browser would not play a song until the Learner touches its video. */
+  const [blocked, setBlocked] = useState(false);
   const repeat = useDictationSetting("repeat-lesson");
   const follow = useDictationSetting("follow-line");
   // One player for every line: a phone lets it go on to the next once a tap has played it.
@@ -37,14 +44,26 @@ export function WholeLesson({
   const items = useRef<(HTMLLIElement | null)[]>([]);
 
   function play(next: Playing) {
-    const audio = player.current;
-    if (!audio) return;
-    audio.src = lines[next.index].audio;
+    const sound: LineSound | null = song ?? player.current;
+    if (!sound) return;
+    const line = lines[next.index];
+    if (song && line.clip) {
+      // Through the lesson, the song plays on without a break.
+      song.clip = next.through ? { startMs: line.clip.startMs, endMs: null } : line.clip;
+      if (sound.error) sound.load();
+      sound.currentTime = 0;
+    } else if (player.current) player.current.src = line.audio ?? "";
     setPlaying(next);
     setFailed(null);
-    audio.play().catch((error: unknown) => {
+    setBlocked(false);
+    sound.play().catch((error: unknown) => {
+      if (!(error instanceof DOMException)) return;
+      if (error.name === "NotSupportedError") fail(next);
+      else if (error.name === "NotAllowedError") {
+        setPlaying(null);
+        setBlocked(true);
+      }
       // Any other reason, such as another line taking over, is no fault of the file.
-      if (error instanceof DOMException && error.name === "NotSupportedError") fail(next);
     });
   }
 
@@ -54,13 +73,14 @@ export function WholeLesson({
   }
 
   function stop() {
-    player.current?.pause();
+    (song ?? player.current)?.pause();
     setPlaying(null);
   }
 
   /** Goes on to the next line when the whole lesson is playing, from the first again with Lặp lại. */
   function onEnded() {
     if (!playing?.through) return stop();
+    if (song) return repeat ? play({ index: 0, through: true }) : stop();
     const next = playing.index + 1;
     if (next < lines.length) play({ index: next, through: true });
     else if (repeat) play({ index: 0, through: true });
@@ -72,9 +92,30 @@ export function WholeLesson({
    * behind by the next line taking over finds it playing again.
    */
   function onPause() {
-    const audio = player.current;
-    if (audio?.paused && !audio.ended) setPlaying(null);
+    const sound = song ?? player.current;
+    if (sound?.paused && !sound.ended) setPlaying(null);
   }
+
+  /** Through a song, the line being sung is the last one started. */
+  function onTimeUpdate() {
+    if (!song?.clip || !playing?.through) return;
+    const atMs = song.clip.startMs + song.currentTime * 1000;
+    const index = lines.findLastIndex(({ clip }) => clip !== null && clip.startMs <= atMs);
+    if (index >= 0 && index !== playing.index) setPlaying({ index, through: true });
+  }
+
+  const ended = useEffectEvent(onEnded);
+  const paused = useEffectEvent(onPause);
+  const timed = useEffectEvent(onTimeUpdate);
+  const errored = useEffectEvent(() => playing && fail(playing));
+  useEffect(() => {
+    const sound = song ?? player.current;
+    if (!sound) return;
+    const events = { ended, pause: paused, timeupdate: timed, error: errored };
+    const listeners = Object.entries(events).map(([event, on]) => [event, () => on()] as const);
+    listeners.forEach(([event, listener]) => sound.addEventListener(event, listener));
+    return () => listeners.forEach(([event, listener]) => sound.removeEventListener(event, listener));
+  }, [song]);
 
   // The line being played, kept in sight.
   const index = playing?.index;
@@ -86,20 +127,14 @@ export function WholeLesson({
 
   // Back on Từng câu, or out of the lesson, nothing goes on playing here.
   useEffect(() => {
-    const audio = player.current;
-    return () => audio?.pause();
-  }, []);
+    const sound = song ?? player.current;
+    return () => sound?.pause();
+  }, [song]);
 
   const playingAll = playing?.through ?? false;
   return (
     <div className="flex flex-col gap-3">
-      <audio
-        ref={player}
-        preload="none"
-        onEnded={onEnded}
-        onPause={onPause}
-        onError={() => playing && fail(playing)}
-      />
+      {!song && <audio ref={player} preload="none" />}
 
       <div className="sticky top-0 z-10 -mx-1 flex flex-wrap items-center gap-x-4 gap-y-2 bg-background/95 px-1 py-2 backdrop-blur-sm">
         <Button size="lg" className="h-11 px-5" onClick={() => (playingAll ? stop() : play({ index: 0, through: true }))}>
@@ -118,11 +153,19 @@ export function WholeLesson({
         </div>
       </div>
 
+      {blocked && (
+        <p role="status" className="text-sm text-muted-foreground">
+          Trình duyệt chưa cho phát. Hãy chạm vào video một lần rồi nghe lại.
+        </p>
+      )}
+
       {failed && (
         <Alert variant="destructive">
           <TriangleAlert aria-hidden />
           <AlertDescription>
-            Không tải được âm thanh của câu {failed.index + 1}. Hãy kiểm tra kết nối mạng rồi thử lại.
+            {song
+              ? `Không phát được video của câu ${failed.index + 1}. Hãy thử lại sau ít phút.`
+              : `Không tải được âm thanh của câu ${failed.index + 1}. Hãy kiểm tra kết nối mạng rồi thử lại.`}
           </AlertDescription>
           <AlertAction className="top-1/2 -translate-y-1/2">
             <Button variant="outline" size="sm" onClick={() => play(failed)}>
@@ -165,10 +208,16 @@ export function WholeLesson({
               </Tooltip>
               <div className="flex min-w-0 flex-1 flex-col gap-0.5 pt-0.5">
                 <p className="text-sm text-muted-foreground">
-                  <span className="tabular-nums">Câu {i + 1}</span> ·{" "}
-                  <span lang="en" className="font-medium text-foreground">
-                    {line.speaker}
-                  </span>
+                  <span className="tabular-nums">Câu {i + 1}</span>
+                  {/* A line of a song has no speaker. */}
+                  {line.speaker && (
+                    <>
+                      {" · "}
+                      <span lang="en" className="font-medium text-foreground">
+                        {line.speaker}
+                      </span>
+                    </>
+                  )}
                 </p>
                 {shown ? (
                   <>

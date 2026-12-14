@@ -5,7 +5,7 @@ import { PageSkeleton, TOPIC_GRID } from "@/components/loading";
 import { SearchX } from "lucide-react";
 import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@/components/ui/empty";
 import { isLevel } from "@/app/quan-ly/bai-doc/labels";
-import type { DictationLessonFilter } from "@/core";
+import { SONG_COLLECTION_SLUG, type DictationLessonFilter } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { DictationCard, LevelBadge } from "../dictation-card";
@@ -57,7 +57,7 @@ async function Collection({ params, searchParams }: Pick<Props, "params" | "sear
         <p className="text-muted-foreground">Bộ này chưa có bài nào. Hãy thử một bộ khác nhé.</p>
       ) : (
         <>
-          <DictationLessonFilters />
+          <DictationLessonFilters songs={collection.slug === SONG_COLLECTION_SLUG} />
           {lessons.length === 0 ? (
             <Empty className="border">
               <EmptyHeader>

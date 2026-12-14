@@ -26,10 +26,11 @@ const STATUS_ITEMS = [
 const OPTIONS = { shallow: false, scroll: false } as const;
 
 /**
- * Searches the Dictation Lessons of a Collection by title and filters them by
- * level and status, all kept in the address so a reload or Back keeps them.
+ * Searches the Dictation Lessons of a Collection by title, and songs by
+ * their singer too, and filters them by level and status, all kept in the
+ * address so a reload or Back keeps them.
  */
-export function DictationLessonFilters() {
+export function DictationLessonFilters({ songs = false }: { songs?: boolean }) {
   const [filters, setFilters] = useQueryStates(
     {
       tim: parseAsString.withDefault(""),
@@ -54,8 +55,8 @@ export function DictationLessonFilters() {
             // Cleared, the box empties the address at once.
             void setFilters({ tim: term || null }, { limitUrlUpdates: term ? debounce(DEBOUNCE_MS) : undefined });
           }}
-          placeholder="Tìm theo tiêu đề"
-          aria-label="Tìm bài theo tiêu đề"
+          placeholder={songs ? "Tìm theo tên bài hoặc ca sĩ" : "Tìm theo tiêu đề"}
+          aria-label={songs ? "Tìm bài hát theo tên bài hoặc ca sĩ" : "Tìm bài theo tiêu đề"}
           autoComplete="off"
           className="h-9 pl-9"
         />

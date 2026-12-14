@@ -61,8 +61,8 @@ describe("Choosing a Dictation Lesson", () => {
     const lessons = await core.dictationLessons(learnerId, "hoi-thoai");
 
     expect(lessons).toEqual([
-      { id: expect.any(String), title: "At the café", level: "A2", lineCount: 2, status: "not-started", percent: 0, completions: 0 },
-      { id: expect.any(String), title: "The interview", level: "B2", lineCount: 1, status: "not-started", percent: 0, completions: 0 },
+      { id: expect.any(String), title: "At the café", artist: null, level: "A2", lineCount: 2, status: "not-started", percent: 0, completions: 0 },
+      { id: expect.any(String), title: "The interview", artist: null, level: "B2", lineCount: 1, status: "not-started", percent: 0, completions: 0 },
     ]);
   });
 
@@ -223,6 +223,7 @@ describe("Opening a Dictation Lesson", () => {
       id,
       accent: "uk",
       title: "At the café",
+      song: null,
       level: "A2",
       collection: { slug: "hoi-thoai", name: "Hội thoại" },
       lines: [
@@ -236,6 +237,7 @@ describe("Opening a Dictation Lesson", () => {
             colour: { uk: { ipa: "ˈkʌlə", audio: expect.any(String) }, us: { ipa: "ˈkʌlɚ", audio: expect.any(String) } },
           },
           audio: expect.any(String),
+          clip: null,
           note: "",
         },
         {
@@ -246,6 +248,7 @@ describe("Opening a Dictation Lesson", () => {
           acceptedSpellings: [],
           pronunciations: {},
           audio: expect.any(String),
+          clip: null,
           note: "",
         },
       ],

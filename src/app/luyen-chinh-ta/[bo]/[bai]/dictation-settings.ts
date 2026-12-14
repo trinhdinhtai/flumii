@@ -13,7 +13,7 @@ const SETTINGS = {
   /** Whether Cả bài scrolls to keep the line being played in sight. */
   "follow-line": { choices: OFF_ON, initial: true },
   /** How fast a line plays, 1 being as it was recorded. */
-  speed: { choices: [0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.25, 1.5], initial: 1 },
+  speed: { choices: [0.5, 0.6, 0.7, 0.75, 0.8, 0.9, 1, 1.25, 1.5], initial: 1 },
   /** How many more times a line plays by itself once it has been heard. */
   "auto-repeats": { choices: [0, 1, 2, 3], initial: 0 },
 } as const;

@@ -1,46 +1,78 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useEffectEvent, useRef, useState, type RefObject } from "react";
+import type { SongLineToHear } from "@/core";
 import { setDictationSetting, useDictationSetting, type DictationValue } from "./dictation-settings";
+import type { LineSound, SongClip } from "./song-clip";
 
 /** The pause before a line plays again by itself. */
 const REPEAT_GAP_MS = 1000;
 
 /**
- * Plays the Dictation Line in `player`, at the Learner's speed. The first
- * time a line is heard it plays again by itself as often as they chose, a
- * second apart; that ends once they leave the line or press to hear it again.
+ * Plays the Dictation Line in `player`, at the Learner's speed: the <audio>
+ * of the line, or for a Song Lesson the clip of `song`'s video that is
+ * `clip`. The first time a line is heard it plays again by itself as often
+ * as they chose, a second apart; that ends once they leave the line or
+ * press to hear it again.
  */
-export function useLinePlayer() {
-  const player = useRef<HTMLAudioElement>(null);
+export function useLinePlayer(song: SongClip | null, clip: SongLineToHear | null) {
+  const audio = useRef<HTMLAudioElement>(null);
+  const clipRef = useRef<LineSound | null>(song);
+  const player: RefObject<LineSound | null> = song ? clipRef : audio;
   const speed = useDictationSetting("speed");
   const autoRepeats = useDictationSetting("auto-repeats");
   /** Whether the Learner has pressed play: from then on a new line plays by itself. */
   const [started, setStarted] = useState(false);
   /** Whether the line's audio would not load. */
   const [failed, setFailed] = useState(false);
+  /** Whether the browser would not play until the Learner touches the page, or a song's video. */
+  const [blocked, setBlocked] = useState(false);
   /** Whether the line has been heard, so that pressing again plays it just once. */
   const heard = useRef(false);
   /** How many more times the line plays by itself. */
   const repeatsLeft = useRef(0);
   /** The timer of the next of those, while it waits. */
   const nextRepeat = useRef<number | null>(null);
+  /**
+   * Whether what plays is this line, played here: a song's video is shared
+   * with Cả bài, whose clips are no business of this line.
+   */
+  const playingHere = useRef(false);
 
   // The default too: the browser goes back to it whenever another line loads.
   useEffect(() => {
-    const audio = player.current;
-    if (!audio) return;
-    audio.defaultPlaybackRate = speed;
-    audio.playbackRate = speed;
-  }, [speed]);
+    const sound = song ?? audio.current;
+    if (!sound) return;
+    sound.defaultPlaybackRate = speed;
+    sound.playbackRate = speed;
+  }, [song, speed]);
 
+  // A song's clip shows the line's length before it plays; Cả bài may have played another.
+  useEffect(() => {
+    if (song) song.clip = clip;
+  }, [song, clip]);
+
+  const ended = useEffectEvent(() => playingHere.current && onEnded());
+  const errored = useEffectEvent(() => playingHere.current && fail());
+  // Played from the video itself, a song needs no more telling to touch it.
+  const played = useEffectEvent(() => setBlocked(false));
   // Next keeps a page left behind in the document, hidden, where its audio
   // would go on playing.
   useEffect(() => {
-    const audio = player.current;
+    const sound = song ?? audio.current;
+    if (!sound) return;
+    const onEnd = () => ended();
+    const onError = () => errored();
+    const onPlay = () => played();
+    sound.addEventListener("ended", onEnd);
+    sound.addEventListener("error", onError);
+    sound.addEventListener("play", onPlay);
     return () => {
+      sound.removeEventListener("ended", onEnd);
+      sound.removeEventListener("error", onError);
+      sound.removeEventListener("play", onPlay);
       stopWaiting();
-      audio?.pause();
+      sound.pause();
     };
-  }, []);
+  }, [song]);
 
   function stopWaiting() {
     if (nextRepeat.current !== null) window.clearTimeout(nextRepeat.current);
@@ -56,11 +88,14 @@ export function useLinePlayer() {
   /** Plays the line from its start, loading it again if that failed before. */
   function play() {
     stopWaiting();
-    const audio = player.current;
-    if (!audio) return;
-    if (audio.error) audio.load();
-    audio.currentTime = 0;
-    audio.play().catch((error: unknown) => {
+    const sound = player.current;
+    if (!sound) return;
+    if (song) song.clip = clip;
+    if (sound.error) sound.load();
+    sound.currentTime = 0;
+    playingHere.current = true;
+    setBlocked(false);
+    sound.play().catch((error: unknown) => {
       if (!(error instanceof DOMException)) return;
       if (error.name === "NotSupportedError") fail();
       // Nothing is heard until the Learner does something on the page, which
@@ -68,6 +103,7 @@ export function useLinePlayer() {
       else if (error.name === "NotAllowedError") {
         heard.current = false;
         setStarted(false);
+        setBlocked(true);
       }
       // Any other reason, such as another line taking over, is no fault of the file.
     });
@@ -87,12 +123,20 @@ export function useLinePlayer() {
     if (started) listen();
   }
 
-  /** Falls silent and forgets how the line went, as the Learner leaves it. */
+  /** Falls silent and forgets how the line went, as the Learner leaves it or goes to Cả bài. */
   function leaveLine() {
     stopWaiting();
     player.current?.pause();
+    playingHere.current = false;
+    repeatsLeft.current = 0;
     heard.current = false;
     setFailed(false);
+    setBlocked(false);
+  }
+
+  /** Back on the line from Cả bài: a song's clip is the line's again, to show its length. */
+  function backToLine() {
+    if (song) song.clip = clip;
   }
 
   function onEnded() {
@@ -114,14 +158,17 @@ export function useLinePlayer() {
   }
 
   return {
+    /** The <audio> of the line; for a Song Lesson, its clip. */
     player,
+    /** Goes on the <audio> of a line that is not a song's. */
+    audio,
     started,
     failed,
+    blocked,
     listen,
     playNewLine,
     leaveLine,
+    backToLine,
     chooseAutoRepeats,
-    onEnded,
-    onError: fail,
   };
 }
