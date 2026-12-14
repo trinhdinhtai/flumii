@@ -26,7 +26,7 @@ Quan hệ giữa Learner đang xem và một Learner khác, nhìn từ phía ng�
 
 ## Profile (Hồ sơ)
 
-Trang công khai của một **Learner** với mọi Learner khác, kể cả khi chưa là bạn: ảnh đại diện, tên, ngày tham gia, **Streak** và số **Word đã học**. Profile không bao giờ hiện email hay Word List, Card cụ thể. Learner không có tên thì hiện là "Người học Flumii" và không tìm được theo tên.
+Trang công khai của một **Learner** với mọi Learner khác, kể cả khi chưa là bạn: ảnh đại diện, tên, ngày tham gia, **Streak**, số **Word đã học** và Tổng **XP**. Profile không bao giờ hiện email hay Word List, Card cụ thể. Learner không có tên thì hiện là "Người học Flumii" và không tìm được theo tên.
 
 ## Notification (Thông báo)
 
@@ -148,6 +148,19 @@ Một ngày (theo múi giờ của Learner) mà Learner đạt ít nhất một 
 ## Streak (Chuỗi ngày học)
 
 Số Studied Day liên tiếp kết thúc ở hôm nay, hoặc ở hôm qua nếu hôm nay chưa phải Studied Day — Streak không mất giữa ngày khi Learner chưa kịp học.
+
+## XP (Lá)
+
+Điểm thưởng một **Learner** nhận khi xong một đơn vị học trọn vẹn: mỗi Card đã chấm trong **Daily Review** (dừng giữa lượt vẫn giữ XP của các Card đã chấm), một bài **Learn Session**, một **Dictation Run** hoàn thành hoặc một **Passage** dịch xong. Trên giao diện gọi là "lá", vì linh vật con lười ăn lá. Số XP tương xứng với công sức của đơn vị đó. **Rating** không làm đổi số XP; Rating đã hoàn tác thì không có XP. **Practice** và Word đánh dấu Biết rồi không có XP. Làm lại một Dictation Lesson hay Passage đã hoàn thành trước đó thì chỉ được một nửa XP. XP đã nhận không bao giờ bị trừ, kể cả khi nội dung đã học bị xoá hay ẩn.
+
+Mỗi Learner có hai con số:
+
+- **Tổng XP** — mọi XP từ trước tới nay, kể cả phần quy đổi từ việc học trước khi có XP. Hiện công khai trên **Profile**.
+- **XP tuần** — XP kiếm được từ 0 giờ thứ Hai tuần này, theo múi giờ của Learner; sang tuần mới thì bắt đầu lại từ 0.
+
+XP nói về khối lượng đã học, Streak nói về sự đều đặn; hai thứ không thay nhau.
+
+_Tránh_: điểm, điểm kinh nghiệm.
 
 ## Topic (Chủ đề bài đọc)
 
