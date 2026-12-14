@@ -72,6 +72,7 @@ describe("Drafting Dictation Lessons with AI", () => {
       pronunciations: [],
       audioUk: null,
       audioUs: null,
+      startMs: null,
     });
     // Drafted at the same moment, they come in either order.
     expect(await operator.listDictationLessons(conversations.id)).toEqual(

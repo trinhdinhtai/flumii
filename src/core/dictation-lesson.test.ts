@@ -116,6 +116,7 @@ describe("Dictation Line", () => {
         pronunciations: [],
         audioUk: null,
         audioUs: null,
+        startMs: null,
       },
     ]);
   });

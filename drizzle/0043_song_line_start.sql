@@ -1,0 +1,1 @@
+ALTER TABLE "dictation_line" ADD COLUMN "start_ms" integer;

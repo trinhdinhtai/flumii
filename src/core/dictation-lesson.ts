@@ -52,6 +52,8 @@ export type DictationLine = Omit<DictationLineInput, "voice"> & {
   pronunciations: WordPronunciation[];
   audioUk: string | null;
   audioUs: string | null;
+  /** When a line of a Song Lesson starts in its video, in milliseconds; null until marked. */
+  startMs: number | null;
 };
 
 /** How a Dictation Lesson is filed. */
@@ -266,7 +268,7 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
       const line = checkLine(input);
       if (await isSongLesson(db, lessonId)) throw new SongCollectionError();
       await changeDraftLines(db, lessonId, (lines) => {
-        lines.push({ ...line, pronunciations: line.pronunciations ?? [], audioUk: null, audioUs: null });
+        lines.push({ ...line, pronunciations: line.pronunciations ?? [], audioUk: null, audioUs: null, startMs: null });
       });
     },
 
@@ -308,6 +310,28 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
         requirePosition(lines, position);
         const changed = { ...lines[position], ...line };
         lines[position] = { ...changed, pronunciations: wordsOf(changed.english, changed.pronunciations) };
+      });
+    },
+
+    /**
+     * Marks when each line of the draft Song Lesson `lessonId` starts in its
+     * video, in milliseconds, one start for each line in order; null
+     * clears a mark. Starts out of order are kept: they only stop the
+     * Lesson being published. Throws SongCollectionError for any other
+     * Dictation Lesson.
+     */
+    async setSongLineStarts(lessonId: string, startsMs: readonly (number | null)[]): Promise<void> {
+      for (const startMs of startsMs) {
+        if (startMs !== null && !(Number.isSafeInteger(startMs) && startMs >= 0)) {
+          throw new Error(`A line cannot start at ${startMs} ms`);
+        }
+      }
+      if (!(await isSongLesson(db, lessonId))) throw new SongCollectionError();
+      await changeDraftLines(db, lessonId, (lines) => {
+        if (lines.length !== startsMs.length) {
+          throw new Error(`${startsMs.length} starts were given for ${lines.length} lines`);
+        }
+        lines.forEach((line, i) => (line.startMs = startsMs[i]));
       });
     },
 
@@ -436,13 +460,26 @@ function publishBlockers(lines: LineRow[]): DictationPublishBlocker[] {
     return missing.length > 0 ? [{ kind: "incomplete-line" as const, position: line.position, missing }] : [];
   });
 }
+
 /** A line being changed; a new one has no id yet. */
 type DraftLine = Omit<LineRow, "id" | "lessonId" | "position"> & { id?: string };
 
 /** A stored line as an Operator reads it. */
 function toLine(row: LineRow): DictationLine {
-  const { position, speaker, voice, english, vietnamese, acceptedSpellings, pronunciations, audioUk, audioUs } = row;
-  return { position, speaker, voice, english, vietnamese, acceptedSpellings, pronunciations, audioUk, audioUs };
+  const { position, speaker, voice, english, vietnamese, acceptedSpellings, pronunciations, audioUk, audioUs, startMs } =
+    row;
+  return {
+    position,
+    speaker,
+    voice,
+    english,
+    vietnamese,
+    acceptedSpellings,
+    pronunciations,
+    audioUk,
+    audioUs,
+    startMs,
+  };
 }
 
 function requirePosition(lines: unknown[], position: number) {
