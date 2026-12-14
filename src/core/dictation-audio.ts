@@ -40,17 +40,18 @@ export function dictationAudio({ db, wordAudio }: CoreDeps) {
           ),
         )
         .orderBy(asc(schema.dictationLine.position));
-      const jobs = lines.flatMap((line) =>
-        line.english
-          ? ACCENTS.filter((accent) => line[COLUMN[accent]] === null).map((accent) => ({ line, accent }))
+      // A line with no voice is a line of a song, heard from its video.
+      const jobs = lines.flatMap(({ voice, ...line }) =>
+        line.english && voice
+          ? ACCENTS.filter((accent) => line[COLUMN[accent]] === null).map((accent) => ({ line, voice, accent }))
           : [],
       );
 
       // A Lesson has a few dozen files at most, so they are made all at once.
       const outcomes = await Promise.all(
-        jobs.map(async ({ line, accent }): Promise<"made" | "skipped" | DictationAudioFailure> => {
+        jobs.map(async ({ line, voice, accent }): Promise<"made" | "skipped" | DictationAudioFailure> => {
           try {
-            const url = await speakDictationLine(db, wordAudio, line.english, accent, line.voice);
+            const url = await speakDictationLine(db, wordAudio, line.english, accent, voice);
             // Skipped when an Operator changed the line meanwhile: it needs
             // audio of its own, which the next run makes.
             const saved = await db
@@ -60,7 +61,7 @@ export function dictationAudio({ db, wordAudio }: CoreDeps) {
                 and(
                   eq(schema.dictationLine.id, line.id),
                   eq(schema.dictationLine.english, line.english),
-                  eq(schema.dictationLine.voice, line.voice),
+                  eq(schema.dictationLine.voice, voice),
                   isNull(schema.dictationLine[COLUMN[accent]]),
                 ),
               )

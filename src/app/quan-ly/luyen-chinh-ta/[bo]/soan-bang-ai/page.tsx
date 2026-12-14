@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { PageSkeleton } from "@/components/loading";
-import { MAX_DICTATION_LESSONS_PER_RUN } from "@/core";
+import { MAX_DICTATION_LESSONS_PER_RUN, SONG_COLLECTION_SLUG } from "@/core";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../../../operator-shell";
 import { GenerateLessonsForm } from "./generate-lessons-form";
@@ -33,7 +33,8 @@ async function Generator({ params }: { params: Params }) {
   const operator = await requireOperator();
   const { bo } = await params;
   const collection = await operator.getDictationCollection(bo);
-  if (!collection) notFound();
+  // AI does not write lyrics (ADR 0009).
+  if (!collection || collection.slug === SONG_COLLECTION_SLUG) notFound();
 
   return (
     <>

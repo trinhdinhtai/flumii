@@ -28,7 +28,7 @@ describe("Choosing a Dictation Lesson", () => {
       ["Truyện thiếu nhi", 0, 0],
       ["Luyện nghe kiểu TOEIC", 0, 0],
     ]);
-    expect(collections).toHaveLength(13);
+    expect(collections).toHaveLength(14);
   });
 
   it("does not count a completed lesson once it is hidden", async () => {

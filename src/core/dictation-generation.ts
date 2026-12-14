@@ -7,6 +7,7 @@ import { dictationWords, findPhrase } from "./dictation-text";
 import type { Level } from "./passage";
 import { AiNotConfiguredError, tryTwice } from "./ai-writing";
 import type { Written } from "./passage-writer";
+import { SONG_COLLECTION_SLUG, SongCollectionError } from "./song-lesson";
 import {
   NARRATOR,
   type DictationBrief,
@@ -75,6 +76,8 @@ async function briefFor(db: Db, batch: DictationBatch): Promise<DictationBrief> 
     .from(schema.dictationCollection)
     .where(eq(schema.dictationCollection.id, batch.collectionId));
   if (!collection) throw new Error(`No Dictation Collection "${batch.collectionId}"`);
+  // AI does not write lyrics (ADR 0009).
+  if (collection.slug === SONG_COLLECTION_SLUG) throw new SongCollectionError();
   return {
     level: batch.level,
     collection: collection.name,

@@ -4,6 +4,7 @@ import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
 import { PageSkeleton } from "@/components/loading";
 import { Badge } from "@/components/ui/badge";
+import { SONG_COLLECTION_SLUG } from "@/core";
 import { requireOperator } from "@/server/session";
 import { isUuid } from "../../../bai-doc/labels";
 import { OperatorShell } from "../../../operator-shell";
@@ -15,6 +16,7 @@ import {
   PublishLessonButton,
 } from "./lesson-publishing";
 import { LinesEditor } from "./lines-editor";
+import { SongVideo } from "./song-video";
 
 export const metadata: Metadata = {
   title: "Soạn bài chính tả · Quản lý nội dung · Flumii",
@@ -51,30 +53,54 @@ async function LessonEditor({ params }: { params: Params }) {
     redirect(`/quan-ly/luyen-chinh-ta/${lesson.collection.slug}/${lesson.id}`);
   }
   const draft = lesson.state === "draft";
+  const header = (
+    <section className="flex flex-col gap-2">
+      <div className="flex items-center gap-3">
+        <h1 className="text-2xl font-semibold tracking-tight">{lesson.title}</h1>
+        <Badge variant={draft ? "outline" : "secondary"}>{LESSON_STATE_LABELS[lesson.state]}</Badge>
+      </div>
+      <p className="text-muted-foreground">
+        {lesson.level} ·{" "}
+        {lesson.song && <>{lesson.song.artist} · </>}
+        <Link href={`/quan-ly/luyen-chinh-ta/${lesson.collection.slug}`} className="underline-offset-4 hover:underline">
+          {lesson.collection.name}
+        </Link>
+      </p>
+    </section>
+  );
+
+  if (lesson.song) {
+    // A Song Lesson's lines come from its lyrics and are heard from its
+    // video, so it has no audio to make and stays in Học qua bài hát.
+    return (
+      <>
+        {header}
+        <RenameLessonForm lessonId={lesson.id} title={lesson.title} />
+        <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
+          <div className="lg:sticky lg:top-6">
+            <SongVideo videoId={lesson.song.videoId} title={`${lesson.title} · ${lesson.song.artist}`} />
+          </div>
+          <LinesEditor lessonId={lesson.id} lines={lesson.lines} locked={!draft} song />
+        </div>
+        {draft && <DeleteLessonButton lessonId={lesson.id} collectionSlug={lesson.collection.slug} />}
+      </>
+    );
+  }
+
   const missingAudio = lesson.lines
     .filter((line) => line.english)
     .reduce((sum, line) => sum + Number(!line.audioUk) + Number(!line.audioUs), 0);
 
   return (
     <>
-      <section className="flex flex-col gap-2">
-        <div className="flex items-center gap-3">
-          <h1 className="text-2xl font-semibold tracking-tight">{lesson.title}</h1>
-          <Badge variant={draft ? "outline" : "secondary"}>{LESSON_STATE_LABELS[lesson.state]}</Badge>
-        </div>
-        <p className="text-muted-foreground">
-          {lesson.level} ·{" "}
-          <Link href={`/quan-ly/luyen-chinh-ta/${lesson.collection.slug}`} className="underline-offset-4 hover:underline">
-            {lesson.collection.name}
-          </Link>
-        </p>
-      </section>
+      {header}
       {draft ? (
         <>
           <LessonDetailsForm
             lessonId={lesson.id}
             collectionSlug={lesson.collection.slug}
-            collections={collections}
+            // Học qua bài hát holds Song Lessons only.
+            collections={collections.filter((c) => c.slug !== SONG_COLLECTION_SLUG)}
             title={lesson.title}
             level={lesson.level}
             collectionId={lesson.collection.id}

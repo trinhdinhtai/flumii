@@ -13,6 +13,7 @@ import {
 } from "./dictation-lesson";
 import { dictationWords } from "./dictation-text";
 import { LEVELS, type Level } from "./passage";
+import { SONG_COLLECTION_SLUG } from "./song-lesson";
 
 /** Thrown, with nothing imported, when any Dictation Lesson file is wrong. */
 export class DictationImportValidationError extends Error {
@@ -177,6 +178,7 @@ export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         );
         for (const { source, collection } of lessons) {
           if (!collections.has(collection)) problems.push(`${source}: collection: there is no Dictation Collection "${collection}"`);
+          else if (collection === SONG_COLLECTION_SLUG) problems.push(`${source}: collection: "${collection}" holds Song Lessons only`);
         }
         if (problems.length > 0) throw new DictationImportValidationError(problems);
 

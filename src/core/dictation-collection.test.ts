@@ -10,7 +10,7 @@ import { createTestCore } from "./testing";
 const now = new Date("2026-12-09T08:00:00Z");
 
 describe("Dictation Collection", () => {
-  it("starts with the thirteen launch Collections in order, each with an unaccented slug", async () => {
+  it("starts with the fourteen launch Collections in order, each with an unaccented slug", async () => {
     const { operator } = await withOperator();
 
     const collections = await operator.listDictationCollections();
@@ -29,6 +29,7 @@ describe("Dictation Collection", () => {
       { slug: "ipa", name: "Phát âm IPA", lessonCount: 0 },
       { slug: "con-so", name: "Con số", lessonCount: 0 },
       { slug: "danh-van-ten", name: "Đánh vần tên riêng", lessonCount: 0 },
+      { slug: "hoc-qua-bai-hat", name: "Học qua bài hát", lessonCount: 0 },
     ]);
   });
 
@@ -50,7 +51,7 @@ describe("Dictation Collection", () => {
       await expect(operator.createDictationCollection(name)).rejects.toThrow(
         DuplicateDictationCollectionError,
       );
-      expect(await operator.listDictationCollections()).toHaveLength(13);
+      expect(await operator.listDictationCollections()).toHaveLength(14);
     },
   );
 
@@ -104,7 +105,7 @@ describe("Dictation Collection", () => {
     const { operator } = await withOperator();
 
     await operator.moveDictationCollection((await collection(operator, "truyen-ngan")).id, "up");
-    await operator.moveDictationCollection((await collection(operator, "danh-van-ten")).id, "down");
+    await operator.moveDictationCollection((await collection(operator, "hoc-qua-bai-hat")).id, "down");
 
     expect(await slugs(operator)).toEqual([
       "truyen-ngan",
@@ -120,6 +121,7 @@ describe("Dictation Collection", () => {
       "ipa",
       "con-so",
       "danh-van-ten",
+      "hoc-qua-bai-hat",
     ]);
   });
 
