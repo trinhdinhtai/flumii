@@ -20,14 +20,19 @@ export function statusFromSlug(slug: string | null | undefined): DictationLesson
   return DICTATION_LESSON_STATUSES.find((status) => STATUS_SLUGS[status] === slug);
 }
 
-/** How far a Learner is with a Dictation Lesson, under its title: "12 câu · 40% · Hoàn thành 2 lần". */
+/**
+ * Who sings a Song Lesson, and how far a Learner is with a Dictation Lesson,
+ * under its title: "Adele · 12 câu · Đang làm 40% · Hoàn thành 2 lần".
+ */
 export function lessonDetail({
+  artist,
   lineCount,
   status,
   percent,
   completions,
-}: Pick<DictationLessonToStudy, "lineCount" | "status" | "percent" | "completions">): string {
+}: Pick<DictationLessonToStudy, "artist" | "lineCount" | "status" | "percent" | "completions">): string {
   return [
+    artist,
     `${lineCount} câu`,
     status === "in-progress" ? `Đang làm ${percent}%` : null,
     completions > 0 ? `Hoàn thành ${completions} lần` : null,
