@@ -145,6 +145,13 @@
   html {
     @apply font-sans;
   }
+  /*
+   * A study session scrolls the page itself: the room for the scrollbar is
+   * kept, so its header and bars stay put as a line grows past the screen.
+   */
+  html:has([data-study-session]) {
+    scrollbar-gutter: stable;
+  }
 }
 
 /* Loading placeholders stay still for people who ask for less motion. */
