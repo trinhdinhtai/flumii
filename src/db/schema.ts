@@ -641,6 +641,13 @@ export const dictationLesson = pgTable(
     }).notNull(),
     state: text("state", { enum: ["draft", "published", "hidden"] }).notNull(),
     source: text("source", { enum: ["ai", "operator"] }).notNull(),
+    /**
+     * The YouTube video a Song Lesson's lines are heard from (ADR 0009);
+     * null for every other Dictation Lesson.
+     */
+    youtubeVideoId: text("youtube_video_id"),
+    /** Who sings a Song Lesson; null for every other Dictation Lesson. */
+    artist: text("artist"),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
     publishedAt: timestamp("published_at", { withTimezone: true }),
   },
@@ -665,8 +672,9 @@ export type WordPronunciationRow = {
 /**
  * A Dictation Line: one line of a Dictation Lesson, said by `speaker` in a
  * male or female voice, with audio in a British and an American accent
- * (ADR 0008). Once the Lesson is published, (Lesson, position)
- * is the line's fixed identity.
+ * (ADR 0008). A line of a Song Lesson is a line of lyrics: it has no
+ * speaker, no voice and no audio of its own (ADR 0009). Once the Lesson
+ * is published, (Lesson, position) is the line's fixed identity.
  */
 export const dictationLine = pgTable(
   "dictation_line",
@@ -677,7 +685,8 @@ export const dictationLine = pgTable(
       .references(() => dictationLesson.id, { onDelete: "cascade" }),
     position: integer("position").notNull(),
     speaker: text("speaker").notNull(),
-    voice: text("voice", { enum: ["male", "female"] }).notNull(),
+    /** Null for a line of a Song Lesson. */
+    voice: text("voice", { enum: ["male", "female"] }),
     english: text("english").notNull(),
     vietnamese: text("vietnamese").notNull(),
     acceptedSpellings: jsonb("accepted_spellings")

@@ -1,4 +1,4 @@
-import { and, asc, count, eq } from "drizzle-orm";
+import { and, asc, count, eq, isNull } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine, tidyTitle } from "./content-text";
@@ -38,8 +38,12 @@ export type DictationLineInput = {
   pronunciations?: WordPronunciation[];
 };
 
-/** A Dictation Line as an Operator reads it, with its audio URLs, null until made. */
-export type DictationLine = DictationLineInput & {
+/**
+ * A Dictation Line as an Operator reads it, with its audio URLs, null until
+ * made. A line of a Song Lesson has no voice.
+ */
+export type DictationLine = Omit<DictationLineInput, "voice"> & {
+  voice: DictationVoice | null;
   position: number;
   pronunciations: WordPronunciation[];
   audioUk: string | null;
@@ -497,7 +501,7 @@ async function savePublishedLine(
         eq(schema.dictationLine.id, old.id),
         // The audio kept or made is right only for the English and voice read above.
         eq(schema.dictationLine.english, old.english),
-        eq(schema.dictationLine.voice, old.voice),
+        old.voice === null ? isNull(schema.dictationLine.voice) : eq(schema.dictationLine.voice, old.voice),
       ),
     )
     .returning({ id: schema.dictationLine.id });
