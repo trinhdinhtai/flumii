@@ -1,13 +1,20 @@
 import { and, asc, count, desc, eq, isNotNull, max } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
-import { isDictationRight } from "./dictation-text";
+import { isDictationRight, repeatedLines } from "./dictation-text";
 
 /**
  * How a Dictation Line went in a Dictation Run: typed right with no word of
  * the answer seen, or with the answer seen. A line without one is not done.
  */
 export type DictationOutcome = (typeof schema.dictationLineOutcome.$inferSelect)["outcome"];
+
+/**
+ * Where a Dictation Line is in a Dictation Run: its outcome, "repeated" for a
+ * repeated line of a Song Lesson, which is never typed and so is never done
+ * or left, or null for a line not done.
+ */
+export type DictationLineState = DictationOutcome | "repeated" | null;
 
 /** Where a Learner is in a Dictation Lesson. */
 export type DictationProgress = {
@@ -18,8 +25,8 @@ export type DictationProgress = {
   run: number;
   /** How many Dictation Runs of the Lesson they have completed. */
   completions: number;
-  /** How each line went in the run, in order; null for a line not done. */
-  outcomes: (DictationOutcome | null)[];
+  /** How each line went in the run, in order, as DictationLineState tells. */
+  outcomes: DictationLineState[];
 };
 
 /** A Dictation Line in a Learner's Dictation Run. */
@@ -80,6 +87,11 @@ export function dictationRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         if (!line) throw new Error(`No Dictation Line at position ${position}`);
         if (answer.outcome === "typed-right" && !isDictationRight(line, answer.typed)) {
           throw new DictationLineNotRightError();
+        }
+
+        const lines = await readRunLines(tx, lessonId);
+        if (lines.some(({ id, repeated }) => id === line.id && repeated)) {
+          throw new Error(`Line ${position} of "${lessonId}" is a repeated line, which is not typed`);
         }
 
         const before = await readProgress(tx, learnerId, lessonId);
@@ -146,11 +158,7 @@ export async function readProgress(db: Db, learnerId: string, lessonId: string):
         isNotNull(schema.dictationRun.completedAt),
       ),
     );
-  const lines = await db
-    .select({ id: schema.dictationLine.id })
-    .from(schema.dictationLine)
-    .where(eq(schema.dictationLine.lessonId, lessonId))
-    .orderBy(asc(schema.dictationLine.position));
+  const lines = await readRunLines(db, lessonId);
   const outcomes = latest
     ? await db.select().from(schema.dictationLineOutcome).where(eq(schema.dictationLineOutcome.runId, latest.id))
     : [];
@@ -158,8 +166,33 @@ export async function readProgress(db: Db, learnerId: string, lessonId: string):
   return {
     run: latest?.number ?? 1,
     completions,
-    outcomes: lines.map(({ id }) => byLine.get(id) ?? null),
+    outcomes: lines.map(({ id, repeated }) => (repeated ? "repeated" : (byLine.get(id) ?? null))),
   };
+}
+
+/** The lines of the Dictation Lesson `lessonId` in order, each telling whether it is a repeated line. */
+async function readRunLines(db: Db, lessonId: string): Promise<{ id: string; repeated: boolean }[]> {
+  const lines = await db
+    .select({
+      id: schema.dictationLine.id,
+      english: schema.dictationLine.english,
+      youtubeVideoId: schema.dictationLesson.youtubeVideoId,
+    })
+    .from(schema.dictationLine)
+    .innerJoin(schema.dictationLesson, eq(schema.dictationLesson.id, schema.dictationLine.lessonId))
+    .where(eq(schema.dictationLine.lessonId, lessonId))
+    .orderBy(asc(schema.dictationLine.position));
+  const repeated = repeatedLinesOf(lines[0]?.youtubeVideoId ?? null, lines.map(({ english }) => english));
+  return lines.map(({ id }, i) => ({ id, repeated: repeated[i] }));
+}
+
+/**
+ * Which lines of a Dictation Lesson are repeated lines, from their English
+ * in order. Only a Song Lesson, heard from the video `youtubeVideoId`, has
+ * any: two lines of any other lesson alike are both typed.
+ */
+export function repeatedLinesOf(youtubeVideoId: string | null, english: string[]): boolean[] {
+  return youtubeVideoId ? repeatedLines(english) : english.map(() => false);
 }
 
 /** How a Learner stands with a Dictation Lesson they have saved a line of. */

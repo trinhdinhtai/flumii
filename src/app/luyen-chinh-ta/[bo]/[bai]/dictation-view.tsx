@@ -18,6 +18,7 @@ import {
   Eye,
   Lightbulb,
   Play,
+  Repeat,
   RotateCcw,
   SkipForward,
   SlidersHorizontal,
@@ -34,7 +35,13 @@ import { Popover, PopoverContent, PopoverTitle, PopoverTrigger } from "@/compone
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Textarea } from "@/components/ui/textarea";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import type { Accent, DictationAnswer, DictationLineToStudy, DictationOutcome, OpenedDictationLesson } from "@/core";
+import type {
+  Accent,
+  DictationAnswer,
+  DictationLineState,
+  DictationLineToStudy,
+  OpenedDictationLesson,
+} from "@/core";
 import { dictationWords, gradeDictation, type DictationMistake } from "@/core/dictation-text";
 import { NARRATOR } from "@/core/dictation-writer";
 import { cn } from "@/lib/utils";
@@ -45,6 +52,7 @@ import { ListeningSettings } from "./listening-settings";
 import { SongClip, type LineSound } from "./song-clip";
 import { SongVideo } from "./song-video";
 import { useDictationKeys } from "./use-dictation-keys";
+import { typedLineCount } from "./use-dictation-run";
 import { useLinePlayer } from "./use-line-player";
 import { WholeLesson } from "./whole-lesson";
 
@@ -109,8 +117,8 @@ export function DictationView({
   modeName: string;
   /** What becomes of what the Learner did if they leave. */
   exitNote: string;
-  /** How each of the lines went; null for one not done. */
-  outcomes: (DictationOutcome | null)[];
+  /** How each of the lines went; null for one not done, and "repeated" for a repeated line of a song, shown in full. */
+  outcomes: DictationLineState[];
   /** Something to tell the Learner, above the line. */
   notice?: ReactNode;
   /** The button that calls `onFinish`. */
@@ -152,6 +160,8 @@ export function DictationView({
   const text = typed[position] ?? "";
   const right = done.has(position);
   const sawAnswer = outcomes[position] === "answer-seen";
+  /** A repeated line of a song: sung before, it shows in full with nothing to type. */
+  const repeated = outcomes[position] === "repeated";
   /**
    * Right, what was typed shows under the line only where its words differ,
    * as with an accepted spelling; the same words again would only repeat it.
@@ -375,7 +385,7 @@ export function DictationView({
               {/* Right, the box stays for Enter but out of sight: the line as written takes its place. */}
               <div className={cn("flex w-full flex-col items-center", right && "sr-only")}>
                 <Label htmlFor="cau-vua-nghe" className="sr-only">
-                  {right ? "Bạn đã gõ" : "Gõ lại câu vừa nghe"}
+                  {repeated ? "Dòng lặp, không cần gõ" : right ? "Bạn đã gõ" : "Gõ lại câu vừa nghe"}
                 </Label>
                 <div className="grid w-full max-w-xl">
                   {/* The mistake marked in the box itself, on a copy of the text laid under it. */}
@@ -448,7 +458,12 @@ export function DictationView({
                 {right && (
                   <>
                     {/* How it went first, then the line as written, said by its speaker, and what it means. */}
-                    {sawAnswer ? (
+                    {repeated ? (
+                      <p className="flex items-center gap-1.5 rounded-full bg-muted px-3 py-1 text-sm font-medium text-muted-foreground">
+                        <Repeat aria-hidden className="size-4 shrink-0" />
+                        Dòng lặp, không cần gõ
+                      </p>
+                    ) : sawAnswer ? (
                       <p className="flex items-center gap-1.5 rounded-full bg-muted px-3 py-1 text-sm font-medium text-muted-foreground">
                         <Eye aria-hidden className="size-4 shrink-0" />
                         Đã xem đáp án
@@ -779,29 +794,32 @@ function PlayerBar({
 }
 
 /** What a mark says of its line to screen readers. */
-const OUTCOME_LABELS: Record<DictationOutcome, string> = {
+const OUTCOME_LABELS: Record<NonNullable<DictationLineState>, string> = {
   "typed-right": ", tự gõ đúng",
   "answer-seen": ", đã xem đáp án",
+  repeated: ", dòng lặp",
 };
 
 /**
  * A mark for each line: filled once typed right, paler with the answer
- * seen, and darker for the one shown. Pressing a mark goes to its line.
+ * seen, faint for a repeated line of a song, and darker for the one shown.
+ * Pressing a mark goes to its line.
  */
 function LinesDone({
   outcomes,
   position,
   onPick,
 }: {
-  outcomes: (DictationOutcome | null)[];
+  outcomes: DictationLineState[];
   position: number;
   onPick: (position: number) => void;
 }) {
   const typedRight = outcomes.filter((outcome) => outcome === "typed-right").length;
+  const typedLines = typedLineCount(outcomes);
   return (
     <div
       role="group"
-      aria-label={`Các câu, tự gõ đúng ${typedRight}/${outcomes.length} câu`}
+      aria-label={`Các câu, tự gõ đúng ${typedRight}/${typedLines} câu`}
       className="flex gap-1"
     >
       {outcomes.map((outcome, i) => (
@@ -828,7 +846,9 @@ function LinesDone({
                     ? "bg-primary/40 group-hover:bg-primary/30"
                     : i === position
                       ? "bg-foreground/40"
-                      : "bg-foreground/10 group-hover:bg-foreground/25",
+                      : outcome === "repeated"
+                        ? "bg-foreground/20 group-hover:bg-foreground/30"
+                        : "bg-foreground/10 group-hover:bg-foreground/25",
               )}
             />
           </TooltipTrigger>
