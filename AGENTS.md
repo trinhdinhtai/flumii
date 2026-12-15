@@ -25,6 +25,7 @@ Commit ticket work as several small commits, one per logical step, so each can b
 ## UI
 
 - Build UI with shadcn/ui components (`components.json`, base-ui). When a component is missing from `src/components/ui`, add it with `pnpm exec shadcn add <name>` in its own `build:` commit; never fall back to native form controls like `<select>`.
+- Every dialog becomes a drawer from the bottom on phones and upright tablets: pick `Drawer` (with `showSwipeHandle`) over `Dialog` with `useTouchLayout()` from `@/hooks/use-touch-layout`, as `src/components/learn-mode-dialog.tsx` does. Never ship a `Dialog` alone.
 - Hover hints use the shadcn `Tooltip`, never the native `title` attribute, which shows late, unstyled and not at all on touch.
 - Everything a person sees is Vietnamese: text, error messages, aria-labels and URL paths (unaccented slugs such as `/hoc/bo-tu`). Glossary terms in English (Curated Deck, Topic, Passage, Operator) stay in code and docs only; `GLOSSARY.md` gives the on-screen names.
 
