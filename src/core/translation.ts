@@ -4,7 +4,7 @@ import type { CoreDeps, Db } from ".";
 import { getLearner } from "./daily-review";
 import { tidy, type Length, type Level } from "./passage";
 import type { Topic } from "./topic";
-import { XP_PER_SENTENCE, xpForRedo } from "./xp-rules";
+import { passageRunXp } from "./xp-rules";
 
 export const DIRECTIONS = ["en-vi", "vi-en"] as const;
 
@@ -417,13 +417,19 @@ async function finishedRunXp(
         eq(schema.passageRun.direction, direction),
       ),
     );
-  const finished = (run: string | null) =>
-    sentences.every((s) => isDone(tries.filter((t) => t.runId === run && t.sentenceId === s.id)));
+  const finished = (run: string | null) => translatedAll(sentences, tries.filter((t) => t.runId === run));
   if (!finished(runId)) return 0;
 
-  const xp = sentences.length * XP_PER_SENTENCE;
   const otherRuns = new Set(tries.map((t) => t.runId).filter((run) => run !== runId));
-  return [...otherRuns].some(finished) ? xpForRedo(xp) : xp;
+  return passageRunXp(sentences.length, [...otherRuns].some(finished));
+}
+
+/** Whether a run with these tries has every one of the Passage's `sentences` done. */
+export function translatedAll(
+  sentences: { id: string }[],
+  tries: { sentenceId: string; grade: string | null }[],
+): boolean {
+  return sentences.every((s) => isDone(tries.filter((t) => t.sentenceId === s.id)));
 }
 
 /** Throws unless `passageId` is a published Passage. */

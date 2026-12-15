@@ -21,6 +21,8 @@ Database production là Neon, gắn vào project Vercel qua Storage, chỉ cho m
 
 Migration chạy trước khi build xong, nên một migration chỉ nên thêm (bảng, cột); xóa hay đổi tên thì để một lần deploy sau, khi code không còn dùng chỗ đó. `pnpm db:import-decks` không chạy khi deploy: chạy tay khi nội dung bộ từ đổi.
 
+`pnpm db:convert-xp` quy đổi việc học trước khi có lá thành tổng lá của mỗi Learner. Chạy tay một lần với `DATABASE_URL` của production, ngay sau lần deploy production đầu tiên có lá (migration `0044_xp_entry` đã lên). Lá quy đổi chỉ vào tổng, không vào lá hôm nay hay lá tuần. Script chỉ tính việc học trước dòng lá đầu tiên của mỗi Learner, nên chạy muộn cũng không cộng hai lần, và chạy lại không đổi gì.
+
 ## Script
 
 | Lệnh | Việc |
@@ -32,6 +34,7 @@ Migration chạy trước khi build xong, nên một migration chỉ nên thêm 
 | `pnpm db:generate` | Sinh migration từ `src/db/schema.ts` |
 | `pnpm db:migrate` | Áp migration vào `DATABASE_URL_UNPOOLED`, không có thì vào `DATABASE_URL` |
 | `pnpm db:import-decks` | Import Course từ `content/courses/` và Curated Deck từ `content/decks/` vào `DATABASE_URL` |
+| `pnpm db:convert-xp` | Quy đổi việc học trước khi có lá thành tổng lá cho mọi Learner trong `DATABASE_URL`; chạy một lần sau khi lá lên production (xem Deploy) |
 | `pnpm db:set-operator <email> [--off]` | Bật (hoặc tắt với `--off`) cờ Operator cho tài khoản có email đó; tài khoản cần đăng nhập ít nhất một lần |
 
 ## Course và Curated Deck

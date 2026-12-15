@@ -26,3 +26,22 @@ export const XP_PER_SENTENCE = 3;
 export function xpForRedo(xp: number): number {
   return Math.floor(xp / 2);
 }
+
+/**
+ * The XP for a completed Dictation Run: for each line typed, a song's
+ * repeated lines not, and more for each typed right. `redo` when the
+ * Learner had completed the lesson before.
+ */
+export function dictationRunXp({ typed, typedRight }: { typed: number; typedRight: number }, redo: boolean): number {
+  const xp = typed * XP_PER_DICTATION_LINE + typedRight * XP_PER_DICTATION_LINE_TYPED_RIGHT;
+  return redo ? xpForRedo(xp) : xp;
+}
+
+/**
+ * The XP for a Passage translated to the end, by its Sentences. `redo`
+ * when the Learner had finished it in the same direction before.
+ */
+export function passageRunXp(sentences: number, redo: boolean): number {
+  const xp = sentences * XP_PER_SENTENCE;
+  return redo ? xpForRedo(xp) : xp;
+}

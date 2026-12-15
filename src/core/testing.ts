@@ -72,6 +72,12 @@ export async function createTestCore({
       .where(eq(schema.learner.id, learnerId));
   }
 
+  /**
+   * Stands in for learning done before XP existed: forgets every lá the
+   * Learners have earned, keeping what they learned.
+   */
+  const forgetXp = () => db.delete(schema.xpEntry);
+
   /** Stands in for scripts/set-operator.ts. */
   const setOperatorFlag = (email: string, isOperator: boolean) =>
     setOperator(db, email, isOperator);
@@ -117,6 +123,7 @@ export async function createTestCore({
     signUp,
     useCCollationForLessonTitles,
     setTimezone,
+    forgetXp,
     clearDefinition,
     signInOperator,
     setOperator: setOperatorFlag,
