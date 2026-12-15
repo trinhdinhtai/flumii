@@ -25,10 +25,10 @@ export async function skipWordAction(wordId: string) {
   await core.skipWord(learner.id, wordId);
 }
 
-/** Makes the Words of a finished lesson the Learner's Cards. */
+/** Makes the Words of a finished lesson the Learner's Cards; gives the lá it earned. */
 export async function finishLessonAction(
   results: LessonResult[],
-): Promise<{ ok: true } | { ok: false; error: string }> {
+): Promise<{ ok: true; xp: number } | { ok: false; error: string }> {
   if (
     !Array.isArray(results) ||
     !results.every(
@@ -40,11 +40,11 @@ export async function finishLessonAction(
   }
   const { learner } = await requireLearner();
   try {
-    await core.finishLesson(
+    const xp = await core.finishLesson(
       learner.id,
       results.map(({ wordId, missed }) => ({ wordId, missed })),
     );
-    return { ok: true };
+    return { ok: true, xp };
   } catch (error) {
     if (error instanceof NewWordLimitError) {
       return { ok: false, error: "Hôm nay bạn đã học đủ số từ mới tối đa. Hãy quay lại vào ngày mai." };

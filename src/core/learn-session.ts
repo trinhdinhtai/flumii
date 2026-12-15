@@ -8,6 +8,7 @@ import { checkLearnableWord, libraryWordFields } from "./library-word";
 import { markStudiedDay } from "./studied-day";
 import { startOfDay } from "./time";
 import { ownList } from "./word-list";
+import { XP_PER_LESSON_WORD } from "./xp-rules";
 
 /** The New Word Limit: Words a Learner may learn through Học each day. */
 export const NEW_WORD_LIMIT = 200;
@@ -263,15 +264,16 @@ export function learnSessions(deps: CoreDeps) {
     /**
      * Ends a lesson: each Word becomes the Learner's Card, its first review
      * rated Đã nhớ, or Quên rồi when it was missed, and
-     * today becomes a Studied Day. A Word that is their Card already, as when
-     * the same lesson is sent again, stays as it is. Throws NewWordLimitError
-     * when the new Cards would pass today's New Word Limit; then no Word
-     * becomes a Card.
+     * today becomes a Studied Day. Returns the XP (lá) the lesson earned: the
+     * same for each new Card, missed or not. A Word that is their Card
+     * already, as when the same lesson is sent again, stays as it is and
+     * earns nothing. Throws NewWordLimitError when the new Cards would pass
+     * today's New Word Limit; then no Word becomes a Card.
      */
-    async finishLesson(learnerId: string, results: LessonResult[]): Promise<void> {
+    async finishLesson(learnerId: string, results: LessonResult[]): Promise<number> {
       if (results.length === 0) throw new Error("A lesson has at least one Word");
       const now = clock.now();
-      await db.transaction(async (tx) => {
+      return db.transaction(async (tx) => {
         // Locking the Learner serializes their lessons against the limit.
         const [learner] = await tx
           .select()
@@ -290,23 +292,35 @@ export function learnSessions(deps: CoreDeps) {
           );
         const learned = new Set(cards.map((c) => c.wordId));
         const fresh = results.filter((r) => !learned.has(r.wordId));
-        if (fresh.length === 0) return;
+        if (fresh.length === 0) return 0;
         if (fresh.length > (await newWordsLeftToday(tx, learner, now))) {
           throw new NewWordLimitError();
         }
 
         let lastLog: string | null = null;
+        let learnedCount = 0;
         for (const { wordId, missed } of fresh) {
-          lastLog =
-            (await learnWord(tx, {
-              learnerId,
-              wordId,
-              rating: missed ? "again" : "good",
-              origin: "lesson",
-              now,
-            })) ?? lastLog;
+          const log = await learnWord(tx, {
+            learnerId,
+            wordId,
+            rating: missed ? "again" : "good",
+            origin: "lesson",
+            now,
+          });
+          if (!log) continue;
+          lastLog = log;
+          learnedCount++;
         }
-        if (lastLog) await markStudiedDay(tx, learner, now, lastLog);
+        if (!lastLog) return 0;
+        await markStudiedDay(tx, learner, now, lastLog);
+        const xp = learnedCount * XP_PER_LESSON_WORD;
+        await tx.insert(schema.xpEntry).values({
+          learnerId,
+          amount: xp,
+          kind: "lesson",
+          earnedAt: now,
+        });
+        return xp;
       });
     },
 

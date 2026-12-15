@@ -47,6 +47,69 @@ async function setup(wordCount = 3) {
   return { ...test, learner, words, learnLesson, rateNext, waitUntilAllDue, xp };
 }
 
+describe("XP (lá) from Learn Session lessons", () => {
+  it("gives 4 lá for each Word of a lesson", async () => {
+    const { core, learner, words, xp } = await setup(5);
+
+    const earned = await core.finishLesson(
+      learner.id,
+      words.map((w) => ({ wordId: w.id, missed: false })),
+    );
+
+    expect(earned).toBe(20);
+    expect(await xp()).toEqual({ today: 20, week: 20, total: 20 });
+  });
+
+  it("gives a shorter lesson its share, missed Words included", async () => {
+    const { core, learner, words, xp } = await setup(3);
+
+    const earned = await core.finishLesson(learner.id, [
+      { wordId: words[0].id, missed: true },
+      { wordId: words[1].id, missed: false },
+      { wordId: words[2].id, missed: true },
+    ]);
+
+    expect(earned).toBe(12);
+    expect(await xp()).toEqual({ today: 12, week: 12, total: 12 });
+  });
+
+  it("gives nothing again when the same lesson is sent twice", async () => {
+    const { core, learner, words, xp } = await setup(2);
+    const lesson = words.map((w) => ({ wordId: w.id, missed: false }));
+    await core.finishLesson(learner.id, lesson);
+
+    expect(await core.finishLesson(learner.id, lesson)).toBe(0);
+
+    expect(await xp()).toEqual({ today: 8, week: 8, total: 8 });
+  });
+
+  it("gives nothing for a Word marked Biết rồi, in the lesson or out of it", async () => {
+    const { core, learner, words, xp } = await setup(3);
+    await core.markWordKnown(learner.id, words[0].id);
+
+    // The Word marked Biết rồi is their Card already, so only the other counts.
+    const earned = await core.finishLesson(learner.id, [
+      { wordId: words[0].id, missed: false },
+      { wordId: words[1].id, missed: false },
+    ]);
+
+    expect(earned).toBe(4);
+    expect(await xp()).toEqual({ today: 4, week: 4, total: 4 });
+  });
+
+  it("gives nothing for Practice on a Curated Deck or a Word List", async () => {
+    const { core, learner, words, learnLesson, xp } = await setup(1);
+    await learnLesson(1);
+    const [list] = await core.wordLists(learner.id);
+    await core.saveWord(learner.id, words[0].id, list.id);
+
+    await core.practiceWords(learner.id, "hop-hanh");
+    await core.wordListPracticeWords(learner.id, list.id);
+
+    expect(await xp()).toEqual({ today: 4, week: 4, total: 4 });
+  });
+});
+
 describe("XP (lá) from Daily Review", () => {
   it("gives 1 lá for each Card rated, whatever the Rating", async () => {
     const { learnLesson, rateNext, waitUntilAllDue, xp } = await setup(4);
@@ -55,7 +118,8 @@ describe("XP (lá) from Daily Review", () => {
 
     for (const rating of RATINGS) expect(await rateNext(rating)).toBe(1);
 
-    expect(await xp()).toEqual({ today: 4, week: 4, total: 4 });
+    // 16 lá came from the lesson, days before.
+    expect(await xp()).toEqual({ today: 4, week: 20, total: 20 });
   });
 
   it("takes the lá of an undone Rating back, from today, the week and the total", async () => {
@@ -67,7 +131,8 @@ describe("XP (lá) from Daily Review", () => {
 
     expect(await core.undoLastRating(learner.id)).toBe(true);
 
-    expect(await xp()).toEqual({ today: 1, week: 1, total: 1 });
+    // 8 lá came from the lesson.
+    expect(await xp()).toEqual({ today: 1, week: 9, total: 9 });
   });
 
   it("keeps the lá of the Cards rated when the Learner stops mid-round", async () => {
@@ -78,16 +143,8 @@ describe("XP (lá) from Daily Review", () => {
     for (let i = 0; i < 12; i++) await rateNext();
 
     expect(await core.dailyReview(learner.id)).toMatchObject({ dueCount: 3 });
-    expect(await xp()).toEqual({ today: 12, week: 12, total: 12 });
-  });
-
-  it("gives no Daily Review lá for the first Rating a lesson or Biết rồi gives a Card", async () => {
-    const { core, learner, words, learnLesson, xp } = await setup(2);
-
-    await learnLesson(1);
-    await core.markWordKnown(learner.id, words[1].id);
-
-    expect(await xp()).toEqual({ today: 0, week: 0, total: 0 });
+    // 60 lá came from the lesson.
+    expect(await xp()).toEqual({ today: 12, week: 72, total: 72 });
   });
 
   it("keeps the lá once the Personal Word that earned it is deleted", async () => {
@@ -105,7 +162,8 @@ describe("XP (lá) from Daily Review", () => {
 
     await core.deletePersonalWord(learner.id, wordId);
 
-    expect(await xp()).toEqual({ today: 1, week: 1, total: 1 });
+    // 4 lá came from the lesson.
+    expect(await xp()).toEqual({ today: 1, week: 5, total: 5 });
   });
 
   describe("days and weeks in the Learner's timezone", () => {
@@ -119,11 +177,12 @@ describe("XP (lá) from Daily Review", () => {
       await learnLesson(1);
       clock.set(sundayNight);
       await rateNext();
-      expect(await xp()).toEqual({ today: 1, week: 1, total: 1 });
+      // 4 lá came from the lesson on Monday morning.
+      expect(await xp()).toEqual({ today: 1, week: 5, total: 5 });
 
       clock.set(mondayJustAfterMidnight);
 
-      expect(await xp()).toEqual({ today: 0, week: 0, total: 1 });
+      expect(await xp()).toEqual({ today: 0, week: 0, total: 5 });
     });
 
     it("keeps the week going through the days before Monday", async () => {
@@ -134,7 +193,7 @@ describe("XP (lá) from Daily Review", () => {
 
       clock.set(sundayNight);
 
-      expect(await xp()).toMatchObject({ today: 0, week: 1, total: 1 });
+      expect(await xp()).toEqual({ today: 0, week: 5, total: 5 });
     });
 
     it("follows a Learner in another timezone", async () => {
@@ -148,7 +207,8 @@ describe("XP (lá) from Daily Review", () => {
       // Monday 00:30 in New York.
       clock.set(new Date("2026-12-07T05:30:00Z"));
 
-      expect(await xp()).toEqual({ today: 0, week: 0, total: 1 });
+      // 4 lá came from the lesson, the week before.
+      expect(await xp()).toEqual({ today: 0, week: 0, total: 5 });
     });
   });
 });
