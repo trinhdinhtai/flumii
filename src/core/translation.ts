@@ -4,7 +4,7 @@ import type { CoreDeps, Db } from ".";
 import { getLearner } from "./daily-review";
 import { tidy, type Length, type Level } from "./passage";
 import type { Topic } from "./topic";
-import { XP_PER_SENTENCE, xpForRedo } from "./xp-rules";
+import { passageRunXp } from "./xp-rules";
 
 export const DIRECTIONS = ["en-vi", "vi-en"] as const;
 
@@ -421,9 +421,8 @@ async function finishedRunXp(
     sentences.every((s) => isDone(tries.filter((t) => t.runId === run && t.sentenceId === s.id)));
   if (!finished(runId)) return 0;
 
-  const xp = sentences.length * XP_PER_SENTENCE;
   const otherRuns = new Set(tries.map((t) => t.runId).filter((run) => run !== runId));
-  return [...otherRuns].some(finished) ? xpForRedo(xp) : xp;
+  return passageRunXp(sentences.length, [...otherRuns].some(finished));
 }
 
 /** Throws unless `passageId` is a published Passage. */

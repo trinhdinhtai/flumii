@@ -2,7 +2,7 @@ import { and, asc, count, desc, eq, isNotNull, max } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { isDictationRight, repeatedLines } from "./dictation-text";
-import { XP_PER_DICTATION_LINE, XP_PER_DICTATION_LINE_TYPED_RIGHT, xpForRedo } from "./xp-rules";
+import { dictationRunXp } from "./xp-rules";
 
 /**
  * How a Dictation Line went in a Dictation Run: typed right with no word of
@@ -132,8 +132,7 @@ export function dictationRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
 function runXp(outcomes: DictationLineState[], completedBefore: boolean): number {
   const typed = outcomes.filter((outcome) => outcome !== "repeated").length;
   const typedRight = outcomes.filter((outcome) => outcome === "typed-right").length;
-  const xp = typed * XP_PER_DICTATION_LINE + typedRight * XP_PER_DICTATION_LINE_TYPED_RIGHT;
-  return completedBefore ? xpForRedo(xp) : xp;
+  return dictationRunXp({ typed, typedRight }, completedBefore);
 }
 
 async function findOrBeginRun(
