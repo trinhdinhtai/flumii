@@ -4,16 +4,15 @@ import { useState, useTransition } from "react";
 import { UserMinus } from "lucide-react";
 import { removeFriendAction } from "@/app/(khung)/ban-be/actions";
 import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-  AlertDialogTrigger,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+  ResponsiveDialogTrigger,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
 
 /**
@@ -35,7 +34,8 @@ export function UnfriendButton({
   const [error, setError] = useState<string | null>(null);
 
   return (
-    <AlertDialog
+    <ResponsiveDialog
+      alert
       open={open}
       onOpenChange={(next) => {
         if (pending) return;
@@ -43,28 +43,30 @@ export function UnfriendButton({
         if (!next) setError(null);
       }}
     >
-      <AlertDialogTrigger
+      <ResponsiveDialogTrigger
         render={<Button size={size} variant="outline" aria-label={`Huỷ kết bạn với ${name}`} />}
       >
         <UserMinus aria-hidden />
         Huỷ kết bạn
-      </AlertDialogTrigger>
-      <AlertDialogContent>
-        <AlertDialogHeader>
-          <AlertDialogTitle>Huỷ kết bạn với {name}?</AlertDialogTitle>
-          <AlertDialogDescription>
+      </ResponsiveDialogTrigger>
+      <ResponsiveDialogContent>
+        <ResponsiveDialogHeader>
+          <ResponsiveDialogTitle>Huỷ kết bạn với {name}?</ResponsiveDialogTitle>
+          <ResponsiveDialogDescription>
             Hai bạn sẽ không còn là bạn bè. {name} sẽ không được báo, và hai bạn có thể
             kết bạn lại bất cứ lúc nào.
-          </AlertDialogDescription>
-        </AlertDialogHeader>
+          </ResponsiveDialogDescription>
+        </ResponsiveDialogHeader>
         {error && (
           <p role="alert" className="text-sm text-destructive">
             {error}
           </p>
         )}
-        <AlertDialogFooter>
-          <AlertDialogCancel disabled={pending}>Thôi</AlertDialogCancel>
-          <AlertDialogAction
+        <ResponsiveDialogFooter>
+          <ResponsiveDialogClose disabled={pending} render={<Button variant="outline" />}>
+            Thôi
+          </ResponsiveDialogClose>
+          <Button
             variant="destructive"
             disabled={pending}
             onClick={() =>
@@ -76,9 +78,9 @@ export function UnfriendButton({
             }
           >
             {pending ? "Đang huỷ…" : "Huỷ kết bạn"}
-          </AlertDialogAction>
-        </AlertDialogFooter>
-      </AlertDialogContent>
-    </AlertDialog>
+          </Button>
+        </ResponsiveDialogFooter>
+      </ResponsiveDialogContent>
+    </ResponsiveDialog>
   );
 }

@@ -11,24 +11,15 @@ import {
   X,
 } from "lucide-react";
 import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
-import {
-  Dialog,
-  DialogContent,
-  DialogDescription,
-  DialogFooter,
-  DialogHeader,
-  DialogTitle,
-} from "@/components/ui/dialog";
 import {
   DropdownMenu,
   DropdownMenuCheckboxItem,
@@ -82,8 +73,8 @@ function NameDialog({
   onDone?: (state: SaveToNewListState) => boolean | void;
 }) {
   return (
-    <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent>
+    <ResponsiveDialog open={open} onOpenChange={onOpenChange}>
+      <ResponsiveDialogContent>
         {/* Mounted only while open, so each opening starts without the last error. */}
         <NameForm
           title={title}
@@ -95,8 +86,8 @@ function NameDialog({
             if (onDone?.(state) !== false) onOpenChange(false);
           }}
         />
-      </DialogContent>
-    </Dialog>
+      </ResponsiveDialogContent>
+    </ResponsiveDialog>
   );
 }
 
@@ -126,10 +117,10 @@ function NameForm({
 
   return (
     <form action={formAction} className="flex flex-col gap-4">
-      <DialogHeader>
-        <DialogTitle>{title}</DialogTitle>
-        {description && <DialogDescription>{description}</DialogDescription>}
-      </DialogHeader>
+      <ResponsiveDialogHeader>
+        <ResponsiveDialogTitle>{title}</ResponsiveDialogTitle>
+        {description && <ResponsiveDialogDescription>{description}</ResponsiveDialogDescription>}
+      </ResponsiveDialogHeader>
       <div className="flex flex-col gap-2">
         <Label htmlFor="word-list-name">Tên danh sách</Label>
         <Input
@@ -147,11 +138,11 @@ function NameForm({
           {state.error}
         </p>
       </div>
-      <DialogFooter>
+      <ResponsiveDialogFooter>
         <Button type="submit" disabled={pending}>
           {submitLabel}
         </Button>
-      </DialogFooter>
+      </ResponsiveDialogFooter>
     </form>
   );
 }
@@ -218,19 +209,19 @@ export function WordListMenu({ list }: { list: { id: string; name: string } }) {
         action={(previous, formData) => renameWordListAction(list.id, previous, formData)}
       />
 
-      <AlertDialog open={deleting} onOpenChange={setDeleting}>
-        <AlertDialogContent>
-          <AlertDialogHeader>
-            <AlertDialogTitle>Xoá danh sách “{list.name}”?</AlertDialogTitle>
-            <AlertDialogDescription>
+      <ResponsiveDialog alert open={deleting} onOpenChange={setDeleting}>
+        <ResponsiveDialogContent>
+          <ResponsiveDialogHeader>
+            <ResponsiveDialogTitle>Xoá danh sách “{list.name}”?</ResponsiveDialogTitle>
+            <ResponsiveDialogDescription>
               Các từ trong danh sách vẫn giữ nguyên tiến độ học và lịch ôn tập.
               Không thể hoàn tác việc xoá danh sách.
-            </AlertDialogDescription>
-          </AlertDialogHeader>
+            </ResponsiveDialogDescription>
+          </ResponsiveDialogHeader>
           {error && <p className="text-sm text-destructive">{error}</p>}
-          <AlertDialogFooter>
-            <AlertDialogCancel>Huỷ</AlertDialogCancel>
-            <AlertDialogAction
+          <ResponsiveDialogFooter>
+            <ResponsiveDialogClose render={<Button variant="outline" />}>Huỷ</ResponsiveDialogClose>
+            <Button
               variant="destructive"
               disabled={pending}
               onClick={() =>
@@ -241,10 +232,10 @@ export function WordListMenu({ list }: { list: { id: string; name: string } }) {
               }
             >
               Xoá danh sách
-            </AlertDialogAction>
-          </AlertDialogFooter>
-        </AlertDialogContent>
-      </AlertDialog>
+            </Button>
+          </ResponsiveDialogFooter>
+        </ResponsiveDialogContent>
+      </ResponsiveDialog>
     </>
   );
 }
@@ -379,17 +370,17 @@ export function SaveWordMenu({
         }}
       />
 
-      <AlertDialog open={notice !== null} onOpenChange={(open) => !open && setNotice(null)}>
-        <AlertDialogContent>
-          <AlertDialogHeader>
-            <AlertDialogTitle>Lưu từ</AlertDialogTitle>
-            <AlertDialogDescription>{notice}</AlertDialogDescription>
-          </AlertDialogHeader>
-          <AlertDialogFooter>
-            <AlertDialogAction>Đã hiểu</AlertDialogAction>
-          </AlertDialogFooter>
-        </AlertDialogContent>
-      </AlertDialog>
+      <ResponsiveDialog alert open={notice !== null} onOpenChange={(open) => !open && setNotice(null)}>
+        <ResponsiveDialogContent>
+          <ResponsiveDialogHeader>
+            <ResponsiveDialogTitle>Lưu từ</ResponsiveDialogTitle>
+            <ResponsiveDialogDescription>{notice}</ResponsiveDialogDescription>
+          </ResponsiveDialogHeader>
+          <ResponsiveDialogFooter>
+            <ResponsiveDialogClose render={<Button />}>Đã hiểu</ResponsiveDialogClose>
+          </ResponsiveDialogFooter>
+        </ResponsiveDialogContent>
+      </ResponsiveDialog>
     </>
   );
 }

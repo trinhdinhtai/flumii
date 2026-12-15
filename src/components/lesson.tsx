@@ -25,15 +25,15 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { ExitLesson } from "@/components/exit-lesson";
+import {
+  ResponsiveDialog,
+  ResponsiveDialogContent,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+  ResponsiveDialogTrigger,
+} from "@/components/responsive-dialog";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
-import {
-  Dialog,
-  DialogContent,
-  DialogHeader,
-  DialogTitle,
-  DialogTrigger,
-} from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { Kbd } from "@/components/ui/kbd";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
@@ -180,11 +180,11 @@ function ShortcutsDialog({
 }) {
   const byKey = openedByKey(shortcuts);
   return (
-    <Dialog open={open} onOpenChange={onOpenChange}>
+    <ResponsiveDialog open={open} onOpenChange={onOpenChange}>
       <Tooltip>
         <TooltipTrigger
           render={
-            <DialogTrigger
+            <ResponsiveDialogTrigger
               aria-label="Phím tắt"
               aria-keyshortcuts={byKey ? "?" : undefined}
               className={buttonVariants({
@@ -199,10 +199,10 @@ function ShortcutsDialog({
         </TooltipTrigger>
         <TooltipContent side="bottom">{byKey ? "Phím tắt (?)" : "Phím tắt"}</TooltipContent>
       </Tooltip>
-      <DialogContent className="sm:max-w-sm">
-        <DialogHeader>
-          <DialogTitle>Phím tắt</DialogTitle>
-        </DialogHeader>
+      <ResponsiveDialogContent className="sm:max-w-sm">
+        <ResponsiveDialogHeader>
+          <ResponsiveDialogTitle>Phím tắt</ResponsiveDialogTitle>
+        </ResponsiveDialogHeader>
         <div className="flex flex-col gap-4">
           {shortcuts.map(({ title, keys }, i) => (
             <section key={i} className="flex flex-col gap-2">
@@ -220,8 +220,8 @@ function ShortcutsDialog({
             </section>
           ))}
         </div>
-      </DialogContent>
-    </Dialog>
+      </ResponsiveDialogContent>
+    </ResponsiveDialog>
   );
 }
 
