@@ -1,0 +1,148 @@
+"use client";
+
+import { createContext, use, type ComponentProps, type ReactNode } from "react";
+import {
+  AlertDialog,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+  AlertDialogTrigger,
+} from "@/components/ui/alert-dialog";
+import {
+  Dialog,
+  DialogClose,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from "@/components/ui/dialog";
+import {
+  Drawer,
+  DrawerClose,
+  DrawerContent,
+  DrawerDescription,
+  DrawerHeader,
+  DrawerTitle,
+  DrawerTrigger,
+} from "@/components/ui/drawer";
+import { useTouchLayout } from "@/hooks/use-touch-layout";
+import { cn } from "@/lib/utils";
+
+/** What the parts render as: a dialog, a confirming alert dialog, or a drawer. */
+type Kind = "dialog" | "alert" | "drawer";
+
+const KindContext = createContext<Kind>("dialog");
+
+/**
+ * A dialog that on phones and upright tablets rises from the bottom as a
+ * drawer instead, within reach of a thumb, as Chọn kiểu học does. With
+ * `alert` it is an alert dialog on larger screens, for confirmations that
+ * a click outside should not put away.
+ */
+export function ResponsiveDialog({
+  alert = false,
+  open,
+  onOpenChange,
+  children,
+}: {
+  alert?: boolean;
+  open?: boolean;
+  onOpenChange?: (open: boolean) => void;
+  children: ReactNode;
+}) {
+  const touch = useTouchLayout();
+  const kind: Kind = touch ? "drawer" : alert ? "alert" : "dialog";
+  const Root = { dialog: Dialog, alert: AlertDialog, drawer: Drawer }[kind];
+  return (
+    <KindContext value={kind}>
+      <Root open={open} onOpenChange={onOpenChange} {...(touch && { showSwipeHandle: true })}>
+        {children}
+      </Root>
+    </KindContext>
+  );
+}
+
+export function ResponsiveDialogTrigger(
+  props: Omit<ComponentProps<typeof DialogTrigger>, "handle">,
+) {
+  const Trigger = { dialog: DialogTrigger, alert: AlertDialogTrigger, drawer: DrawerTrigger }[
+    use(KindContext)
+  ];
+  return <Trigger {...props} />;
+}
+
+/**
+ * The box itself. `className` is for the dialog only, such as its width;
+ * the drawer spans the screen and its body scrolls when it is too tall.
+ */
+export function ResponsiveDialogContent({
+  className,
+  children,
+}: {
+  className?: string;
+  children: ReactNode;
+}) {
+  const kind = use(KindContext);
+  if (kind === "drawer") {
+    return (
+      <DrawerContent>
+        <div className="mx-auto flex min-h-0 w-full max-w-lg flex-col gap-4 overflow-y-auto p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+          {children}
+        </div>
+      </DrawerContent>
+    );
+  }
+  const Content = kind === "alert" ? AlertDialogContent : DialogContent;
+  return <Content className={className}>{children}</Content>;
+}
+
+export function ResponsiveDialogHeader({ className, ...props }: ComponentProps<"div">) {
+  const kind = use(KindContext);
+  if (kind === "drawer") return <DrawerHeader className={cn("p-0", className)} {...props} />;
+  const Header = kind === "alert" ? AlertDialogHeader : DialogHeader;
+  return <Header className={className} {...props} />;
+}
+
+export function ResponsiveDialogTitle(props: ComponentProps<typeof DialogTitle>) {
+  const Title = { dialog: DialogTitle, alert: AlertDialogTitle, drawer: DrawerTitle }[
+    use(KindContext)
+  ];
+  return <Title {...props} />;
+}
+
+export function ResponsiveDialogDescription(props: ComponentProps<typeof DialogDescription>) {
+  const Description = {
+    dialog: DialogDescription,
+    alert: AlertDialogDescription,
+    drawer: DrawerDescription,
+  }[use(KindContext)];
+  return <Description {...props} />;
+}
+
+/** The buttons; in a drawer they stand full width, the first in the code at the bottom. */
+export function ResponsiveDialogFooter({ className, ...props }: ComponentProps<"div">) {
+  const kind = use(KindContext);
+  if (kind === "drawer") {
+    return (
+      <div
+        className={cn("flex flex-col-reverse gap-2 pt-2 *:h-11 *:w-full *:text-base", className)}
+        {...props}
+      />
+    );
+  }
+  const Footer = kind === "alert" ? AlertDialogFooter : DialogFooter;
+  return <Footer className={className} {...props} />;
+}
+
+/** Closes the dialog or drawer, as Huỷ does. */
+export function ResponsiveDialogClose(props: ComponentProps<typeof DialogClose>) {
+  const Close = { dialog: DialogClose, alert: AlertDialogCancel, drawer: DrawerClose }[
+    use(KindContext)
+  ];
+  return <Close {...props} />;
+}
