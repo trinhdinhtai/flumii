@@ -6,20 +6,53 @@ import type { Accent } from "@/core";
 import { Button } from "@/components/ui/button";
 import { soundOn } from "@/components/sound-setting";
 
-/** The one player every Word audio button shares, made on first use. */
+/** The player for audio not loaded ahead, made on first use. */
 let player: HTMLAudioElement | undefined;
+/** Audio loaded ahead by preloadAudio, by url, least recently wanted first. */
+const loaded = new Map<string, HTMLAudioElement>();
+/** How many files stay loaded ahead: a browser allows only so many players. */
+const MAX_LOADED = 24;
+/** The player that played last, cut off when another one starts. */
+let current: HTMLAudioElement | undefined;
+/**
+ * Seconds of silence Google TTS puts before a Word, skipped so it is heard
+ * the moment it is clicked. Measured at 0.088 s or more; this leaves margin.
+ */
+const LEAD_IN = 0.07;
 
 /**
- * Plays `url`, cutting off any other audio this player was playing. While
+ * Starts loading `urls`, so playAudio can play them without waiting on the
+ * network. Only the most recently wanted MAX_LOADED stay loaded. A browser
+ * that loads nothing ahead, as iOS Safari, just loads on play.
+ */
+export function preloadAudio(urls: Iterable<string>) {
+  for (const url of urls) {
+    const sound = loaded.get(url);
+    loaded.delete(url);
+    loaded.set(url, sound ?? Object.assign(new Audio(), { preload: "auto", src: url }));
+  }
+  for (const [url, sound] of loaded) {
+    if (loaded.size <= MAX_LOADED) break;
+    if (sound === current) continue;
+    loaded.delete(url);
+    sound.removeAttribute("src");
+    sound.load();
+  }
+}
+
+/**
+ * Plays `url`, cutting off any other audio playAudio was playing. While
  * `url` is still playing, clicking again does nothing, so quick clicks do
  * not make it stutter. A file that will not play is left silent.
  */
 export function playAudio(url: string) {
-  player ??= new Audio();
-  if (player.src === url && !player.paused && !player.ended) return;
-  if (player.src !== url) player.src = url;
-  player.currentTime = 0;
-  player.play().catch(() => {});
+  const sound = loaded.get(url) ?? (player ??= new Audio());
+  if (current && current !== sound) current.pause();
+  current = sound;
+  if (sound.src === url && !sound.paused && !sound.ended) return;
+  if (sound.src !== url) sound.src = url;
+  sound.currentTime = LEAD_IN;
+  sound.play().catch(() => {});
 }
 
 /** Says a Word's term in `accent`, unless the Learner turned sounds off or it has no audio there. */
