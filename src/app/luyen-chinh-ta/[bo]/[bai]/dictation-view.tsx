@@ -26,7 +26,7 @@ import {
   Volume2,
 } from "lucide-react";
 import { playFeedback } from "@/components/feedback-sound";
-import { playAudio } from "@/components/word-audio-button";
+import { playAudio, preloadAudio } from "@/components/word-audio-button";
 import { isComposing, KeyHint, SessionHeader, type ShortcutGroup } from "@/components/lesson";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
@@ -259,6 +259,13 @@ export function DictationView({
     shown.current = position;
     showNewLine();
   }, [position]);
+
+  // While the line is typed, its Words load, to be heard at once when they show.
+  useEffect(() => {
+    preloadAudio(
+      Object.values(line.pronunciations).flatMap((word) => word[lesson.accent].audio ?? []),
+    );
+  }, [line.pronunciations, lesson.accent]);
 
   // Back on Từng câu, the box takes the keys again, Enter included.
   const showLineAgain = useEffectEvent(() => {
