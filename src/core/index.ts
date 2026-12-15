@@ -111,6 +111,7 @@ export {
   PARTS_OF_SPEECH,
 } from "./curated-deck-file";
 export { NotOperatorError } from "./operator";
+export { LearnerNameError, MAX_LEARNER_NAME } from "./learner-name";
 export { BlankTopicNameError, DuplicateTopicError } from "./topic";
 export type { Operator } from "./operator";
 export { RATINGS } from "./daily-review";

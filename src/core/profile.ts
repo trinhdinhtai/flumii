@@ -4,7 +4,7 @@ import type { CoreDeps } from ".";
 import { friendships, type RelationshipStatus } from "./friendship";
 import { learnedWordCountOf } from "./progress";
 import { streakOf } from "./studied-day";
-import { learnerDisplayName } from "./learner-name";
+import { LearnerNameError, MAX_LEARNER_NAME, learnerDisplayName } from "./learner-name";
 import { lastActiveOf, studySecondsOf } from "./study-time";
 import { UUID } from "./word-list";
 import { totalXpOf } from "./xp";
@@ -77,6 +77,25 @@ export function profiles({ db, clock }: CoreDeps) {
         isSelf,
         relationship,
       };
+    },
+
+    /**
+     * Gives the Learner the name others see on their Profile, trimmed with
+     * its runs of spaces made one. Throws LearnerNameError when it is blank
+     * or longer than MAX_LEARNER_NAME.
+     */
+    async renameLearner(learnerId: string, name: string): Promise<void> {
+      const tidy = name.trim().replace(/\s+/g, " ");
+      if (!tidy || [...tidy].length > MAX_LEARNER_NAME) throw new LearnerNameError();
+      const [learner] = await db
+        .select({ userId: schema.learner.userId })
+        .from(schema.learner)
+        .where(eq(schema.learner.id, learnerId));
+      if (!learner) throw new Error(`No Learner ${learnerId}`);
+      await db
+        .update(schema.user)
+        .set({ name: tidy, updatedAt: clock.now() })
+        .where(eq(schema.user.id, learner.userId));
     },
   };
 }
