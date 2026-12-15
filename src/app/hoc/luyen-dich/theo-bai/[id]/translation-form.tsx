@@ -9,6 +9,7 @@ import { Textarea } from "@/components/ui/textarea";
 import type { CurrentSentence, Direction, TranslationResult } from "@/core";
 import { submitTranslationAction } from "../../actions";
 import { DIRECTION_LABELS, sourceLang, targetLang } from "../../labels";
+import { useRunXp } from "./run-xp";
 
 /**
  * The Sentence being translated: the Learner types and submits up to their
@@ -26,6 +27,7 @@ export function TranslationForm({
   sentenceCount: number;
 }) {
   const router = useRouter();
+  const { setXp } = useRunXp();
   const [text, setText] = useState("");
   const [tries, setTries] = useState(sentence.attempts);
   const [result, setResult] = useState<TranslationResult | null>(null);
@@ -53,6 +55,7 @@ export function TranslationForm({
         return;
       }
       setError(null);
+      if (state.result.xp > 0) setXp(state.result.xp);
       setResult(state.result);
       setTries((earlier) => [...earlier, text.trim()]);
     });

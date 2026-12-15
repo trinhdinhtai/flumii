@@ -5,6 +5,7 @@ import { RotateCcw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import type { Direction } from "@/core";
 import { redoPassageAction } from "../../actions";
+import { useRunXp } from "./run-xp";
 
 /** Starts the Passage over from its first Sentence. */
 export function RedoButton({
@@ -15,12 +16,18 @@ export function RedoButton({
   direction: Direction;
 }) {
   const [pending, startTransition] = useTransition();
+  const { setXp } = useRunXp();
   return (
     <Button
       variant="outline"
       className="h-11"
       disabled={pending}
-      onClick={() => startTransition(() => redoPassageAction(passageId, direction))}
+      onClick={() =>
+        startTransition(async () => {
+          await redoPassageAction(passageId, direction);
+          setXp(0);
+        })
+      }
     >
       <RotateCcw />
       Làm lại

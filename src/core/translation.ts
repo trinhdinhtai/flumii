@@ -4,6 +4,7 @@ import type { CoreDeps, Db } from ".";
 import { getLearner } from "./daily-review";
 import { tidy, type Length, type Level } from "./passage";
 import type { Topic } from "./topic";
+import { XP_PER_SENTENCE, xpForRedo } from "./xp-rules";
 
 export const DIRECTIONS = ["en-vi", "vi-en"] as const;
 
@@ -32,6 +33,8 @@ export type TranslationResult = {
   done: boolean;
   /** The Sentence's answers, once it is done; empty before. */
   acceptedTranslations: string[];
+  /** XP (lá) earned by finishing the run with this Sentence; 0 for every other submission. */
+  xp: number;
 };
 
 /** A Sentence the Learner has finished in their run of a Passage. */
@@ -349,11 +352,16 @@ export function translations({ db, clock }: CoreDeps) {
 
         const attemptsLeft = MAX_ATTEMPTS - earlier.length - 1;
         const done = matched || attemptsLeft === 0;
+        const xp = done ? await finishedRunXp(tx, learnerId, { passageId, direction }, runId) : 0;
+        if (xp > 0) {
+          await tx.insert(schema.xpEntry).values({ learnerId, amount: xp, kind: "translation", earnedAt: now });
+        }
         return {
           grade: matched ? "correct" : null,
           attemptsLeft,
           done,
           acceptedTranslations: done ? answers : [],
+          xp,
         };
       });
     },
@@ -376,6 +384,46 @@ function isDone(attempts: { grade: string | null }[]): boolean {
     attempts.length >= MAX_ATTEMPTS ||
     attempts.some((a) => a.grade === "correct")
   );
+}
+
+/**
+ * The XP (lá) the Learner's run `runId` of a Passage earns once its last
+ * Sentence is done: for each Sentence, and half of that total, rounded
+ * down, when they have finished another run of the Passage in that
+ * direction. 0 while a Sentence is left.
+ */
+async function finishedRunXp(
+  db: Db,
+  learnerId: string,
+  { passageId, direction }: Pick<SentenceToTranslate, "passageId" | "direction">,
+  runId: string,
+): Promise<number> {
+  const sentences = await db
+    .select({ id: schema.sentence.id })
+    .from(schema.sentence)
+    .where(eq(schema.sentence.passageId, passageId));
+  const tries = await db
+    .select({
+      runId: schema.translationAttempt.runId,
+      sentenceId: schema.translationAttempt.sentenceId,
+      grade: schema.translationAttempt.grade,
+    })
+    .from(schema.translationAttempt)
+    .innerJoin(schema.passageRun, eq(schema.passageRun.id, schema.translationAttempt.runId))
+    .where(
+      and(
+        eq(schema.passageRun.learnerId, learnerId),
+        eq(schema.passageRun.passageId, passageId),
+        eq(schema.passageRun.direction, direction),
+      ),
+    );
+  const finished = (run: string | null) =>
+    sentences.every((s) => isDone(tries.filter((t) => t.runId === run && t.sentenceId === s.id)));
+  if (!finished(runId)) return 0;
+
+  const xp = sentences.length * XP_PER_SENTENCE;
+  const otherRuns = new Set(tries.map((t) => t.runId).filter((run) => run !== runId));
+  return [...otherRuns].some(finished) ? xpForRedo(xp) : xp;
 }
 
 /** Throws unless `passageId` is a published Passage. */

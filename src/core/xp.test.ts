@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { RATINGS, type Rating } from ".";
+import { type Direction, MAX_ATTEMPTS, RATINGS, type Rating, SentenceDoneError } from ".";
 import { createFakeWordAudio, createTestCore, deckFile as deck } from "./testing";
 
 // Learners default to Asia/Ho_Chi_Minh (UTC+7): their day starts at 17:00 UTC.
@@ -348,5 +348,108 @@ describe("XP (lá) from Dictation", () => {
     expect(await save(lessonId, 1, 1, null)).toBe(0);
 
     expect(await xp()).toEqual({ today: 6, week: 6, total: 6 });
+  });
+});
+
+const ENGLISH = ["One.", "Two.", "Three.", "Four.", "Five.", "Six."];
+const VIETNAMESE = ["Một.", "Hai.", "Ba.", "Bốn.", "Năm.", "Sáu."];
+
+/** A Learner, and a published Passage of `sentenceCount` Sentences, at most six, for them to translate. */
+async function translationSetup(sentenceCount = 6) {
+  const test = await createTestCore({ now: mondayMorning });
+  const operator = await test.signInOperator();
+  const learner = await test.core.ensureLearner(await test.signUp("lan@example.com"));
+  const topic = (await test.core.listTopics()).find((t) => t.name === "Văn phòng")!;
+  const passageId = await operator.createPassage({
+    level: "A2",
+    length: "short",
+    topicId: topic.id,
+    english: ENGLISH.slice(0, sentenceCount).join("\n"),
+    vietnamese: VIETNAMESE.slice(0, sentenceCount).join("\n"),
+  });
+  await operator.publishPassage(passageId);
+  const answers = { "en-vi": VIETNAMESE.slice(0, sentenceCount), "vi-en": ENGLISH.slice(0, sentenceCount) };
+
+  /** Submits `text` for the Sentence at `position`; returns the XP it earned. */
+  async function submit(position: number, text: string, direction: Direction = "en-vi") {
+    const result = await test.core.submitTranslation(learner.id, { passageId, position, direction }, text);
+    return result.xp;
+  }
+
+  /**
+   * Translates every Sentence in `direction`, right but for the positions in
+   * `outOfTries`, which run out of tries; returns the XP of the last submission.
+   */
+  async function translateAll(direction: Direction = "en-vi", outOfTries: number[] = []) {
+    let earned = 0;
+    for (const [position, answer] of answers[direction].entries()) {
+      if (outOfTries.includes(position)) {
+        for (let i = 0; i < MAX_ATTEMPTS; i++) earned = await submit(position, "Sai rồi.", direction);
+      } else {
+        earned = await submit(position, answer, direction);
+      }
+    }
+    return earned;
+  }
+
+  const redo = (direction: Direction = "en-vi") => test.core.redoPassage(learner.id, passageId, direction);
+  const xp = () => test.core.xp(learner.id);
+
+  return { ...test, learner, passageId, submit, translateAll, redo, xp };
+}
+
+describe("XP (lá) from translating", () => {
+  it("gives 3 lá for each Sentence as the last one is done, those out of tries too", async () => {
+    const { translateAll, xp } = await translationSetup();
+
+    expect(await translateAll("en-vi", [1, 4])).toBe(18);
+
+    expect(await xp()).toEqual({ today: 18, week: 18, total: 18 });
+  });
+
+  it("gives half, rounded down, for translating the Passage again in the same direction", async () => {
+    const { translateAll, redo, xp } = await translationSetup(3);
+    expect(await translateAll()).toBe(9);
+
+    await redo();
+    expect(await translateAll()).toBe(4);
+    await redo();
+    expect(await translateAll("en-vi", [0, 1, 2])).toBe(4);
+
+    expect(await xp()).toEqual({ today: 17, week: 17, total: 17 });
+  });
+
+  it("gives the full lá for translating the Passage the other way for the first time", async () => {
+    const { translateAll, xp } = await translationSetup();
+    await translateAll("en-vi");
+
+    expect(await translateAll("vi-en")).toBe(18);
+
+    expect(await xp()).toEqual({ today: 36, week: 36, total: 36 });
+  });
+
+  it("counts the first finished run as the first, after a run left half done", async () => {
+    const { submit, translateAll, redo, xp } = await translationSetup();
+    await submit(0, "Một.");
+    await submit(1, "Hai.");
+
+    await redo();
+    expect(await translateAll()).toBe(18);
+
+    expect(await xp()).toEqual({ today: 18, week: 18, total: 18 });
+  });
+
+  it("gives the lá once in a run, as its last Sentence is done, in whatever order they are done", async () => {
+    const { core, learner, passageId, submit, xp } = await translationSetup(3);
+
+    expect(await submit(2, "Ba.")).toBe(0);
+    expect(await submit(0, "Một.")).toBe(0);
+    expect(await submit(1, "Sai rồi.")).toBe(0);
+    expect(await submit(1, "Hai.")).toBe(9);
+    await expect(
+      core.submitTranslation(learner.id, { passageId, position: 1, direction: "en-vi" }, "Hai."),
+    ).rejects.toThrow(SentenceDoneError);
+
+    expect(await xp()).toEqual({ today: 9, week: 9, total: 9 });
   });
 });
