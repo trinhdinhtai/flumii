@@ -19,6 +19,8 @@ describe("Profile", () => {
       streak: 0,
       learnedWordCount: 0,
       totalXp: 0,
+      studySeconds: 0,
+      lastActiveAt: null,
       isSelf: false,
       relationship: "none",
     });

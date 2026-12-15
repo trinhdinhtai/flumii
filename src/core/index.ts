@@ -16,6 +16,7 @@ import { profiles } from "./profile";
 import { progresses } from "./progress";
 import type { PassageWriter } from "./passage-writer";
 import type { DictationWriter } from "./dictation-writer";
+import { studyTimes } from "./study-time";
 import { topics } from "./topic";
 import { translations } from "./translation";
 import { wordAudios, type WordAudio } from "./word-audio";
@@ -64,6 +65,7 @@ export function createCore(deps: CoreDeps) {
     ...profiles({ db, clock }),
     ...progresses({ db, clock }),
     ...operators(deps),
+    ...studyTimes({ db, clock }),
     ...topics({ db, clock }),
     ...translations(deps),
     ...wordAudios(deps),
