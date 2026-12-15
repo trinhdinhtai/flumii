@@ -16,6 +16,7 @@ import {
   targetLang,
 } from "../../labels";
 import { RedoButton } from "./redo-button";
+import { RunXpEarned, RunXpProvider } from "./run-xp";
 import { TranslationForm } from "./translation-form";
 import { PageSkeleton } from "@/components/loading";
 
@@ -54,7 +55,7 @@ async function Practice({
   const listHref = `/hoc/luyen-dich/theo-bai?chieu=${directionSlug(direction)}&cap-do=${practice.level}`;
 
   return (
-    <>
+    <RunXpProvider>
       <header className="flex items-center justify-between gap-4">
         <Link
           href={listHref}
@@ -99,6 +100,7 @@ async function Practice({
           <p className="text-muted-foreground">
             Đúng {practice.done.filter((s) => s.correct).length}/{practice.sentenceCount} câu.
           </p>
+          <RunXpEarned />
           <div className="grid w-full max-w-sm grid-cols-2 gap-3">
             <RedoButton passageId={practice.passageId} direction={direction} />
             <Link
@@ -110,7 +112,7 @@ async function Practice({
           </div>
         </section>
       )}
-    </>
+    </RunXpProvider>
   );
 }
 
