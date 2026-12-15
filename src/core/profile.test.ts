@@ -18,6 +18,7 @@ describe("Profile", () => {
       joinedAt: new Date("2026-11-27T08:00:00Z"),
       streak: 0,
       learnedWordCount: 0,
+      totalXp: 0,
       isSelf: false,
       relationship: "none",
     });
@@ -94,6 +95,41 @@ describe("Profile", () => {
     expect(await test.core.profile(minh.id, lan.id)).toMatchObject({
       streak: 1,
       learnedWordCount: 10,
+    });
+  });
+
+  it("shows the Learner's total lá to them and to a Learner who is not their friend", async () => {
+    const test = await createTestCore({ now: new Date("2026-11-30T01:00:00Z") });
+    await test.importDecks(deckFile("w", ["w1", "w2", "w3"]));
+    const lan = await test.core.ensureLearner(await test.signUp("lan@example.com", "Lan"));
+    const minh = await test.core.ensureLearner(await test.signUp("minh@example.com", "Minh"));
+    const { words } = (await test.core.learnSession(lan.id, "w"))!;
+    await test.core.finishLesson(
+      lan.id,
+      words.map((w) => ({ wordId: w.id, missed: false })),
+    );
+
+    // 4 lá for each of the 3 Words of the lesson.
+    expect(await test.core.profile(lan.id, lan.id)).toMatchObject({ totalXp: 12 });
+    expect(await test.core.profile(minh.id, lan.id)).toMatchObject({ totalXp: 12 });
+  });
+
+  it("keeps the lá on the Profile once the Personal Word that earned it is deleted", async () => {
+    const test = await createTestCore({ now: new Date("2026-11-30T01:00:00Z") });
+    const lan = await test.core.ensureLearner(await test.signUp("lan@example.com", "Lan"));
+    const [list] = await test.core.wordLists(lan.id);
+    const wordId = await test.core.addPersonalWord(lan.id, list.id, {
+      term: "kickoff",
+      partOfSpeech: "n",
+      meaning: "buổi khởi động",
+    });
+    await test.core.finishLesson(lan.id, [{ wordId, missed: false }]);
+
+    await test.core.deletePersonalWord(lan.id, wordId);
+
+    expect(await test.core.profile(lan.id, lan.id)).toMatchObject({
+      learnedWordCount: 0,
+      totalXp: 4,
     });
   });
 });

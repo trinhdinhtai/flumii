@@ -6,6 +6,7 @@ import { learnedWordCountOf } from "./progress";
 import { streakOf } from "./studied-day";
 import { learnerDisplayName } from "./learner-name";
 import { UUID } from "./word-list";
+import { totalXpOf } from "./xp";
 
 /**
  * A Learner as every signed-in Learner may see them. Holds no email,
@@ -19,6 +20,8 @@ export type Profile = {
   joinedAt: Date;
   streak: number;
   learnedWordCount: number;
+  /** Tổng XP: every lá the Learner has ever earned, converted lá included. */
+  totalXp: number;
   /** Whether the Learner looking is the one shown. */
   isSelf: boolean;
   /** How the Learner looking relates to the one shown; null on their own Profile. */
@@ -47,9 +50,10 @@ export function profiles({ db, clock }: CoreDeps) {
       if (!row) return null;
 
       const isSelf = viewerId === row.learner.id;
-      const [{ streak }, learnedWordCount, relationship] = await Promise.all([
+      const [{ streak }, learnedWordCount, totalXp, relationship] = await Promise.all([
         streakOf(db, row.learner, clock.now()),
         learnedWordCountOf(db, learnerId),
+        totalXpOf(db, learnerId),
         isSelf ? null : relationshipStatus(viewerId, row.learner.id),
       ]);
       return {
@@ -59,6 +63,7 @@ export function profiles({ db, clock }: CoreDeps) {
         joinedAt: row.learner.createdAt,
         streak,
         learnedWordCount,
+        totalXp,
         isSelf,
         relationship,
       };
