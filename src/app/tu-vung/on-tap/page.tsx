@@ -6,6 +6,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { ReviewCard } from "./review-card";
+import { RoundXp, RoundXpProvider } from "./round-xp";
 import { UndoButton } from "./undo-button";
 import { PageSkeleton } from "@/components/loading";
 
@@ -26,7 +27,7 @@ async function Review() {
   const { dueCount, next, canUndo } = await core.dailyReview(learner.id);
 
   return (
-    <>
+    <RoundXpProvider>
       <header className="flex items-center justify-between">
         <Link
           href="/"
@@ -43,7 +44,7 @@ async function Review() {
         </div>
       </header>
       {next ? <ReviewCard key={next.wordId} item={next} accent={learner.accent} /> : <Done />}
-    </>
+    </RoundXpProvider>
   );
 }
 
@@ -52,6 +53,7 @@ function Done() {
     <section className="flex flex-1 flex-col items-center justify-center gap-4 text-center">
       <PartyPopper className="size-12 text-primary" aria-hidden />
       <h1 className="text-2xl font-semibold tracking-tight">Xong hôm nay!</h1>
+      <RoundXp />
       <p className="max-w-xs text-muted-foreground">
         Bạn đã ôn hết thẻ đến hạn hôm nay. Hẹn gặp lại ngày mai.
       </p>
