@@ -3,24 +3,15 @@
 import { useActionState, useState, useTransition } from "react";
 import { EllipsisVertical, Pencil, Plus, Trash2 } from "lucide-react";
 import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
-import {
-  Dialog,
-  DialogContent,
-  DialogDescription,
-  DialogFooter,
-  DialogHeader,
-  DialogTitle,
-} from "@/components/ui/dialog";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -68,8 +59,8 @@ export function AddPersonalWordButton({ listId }: { listId: string }) {
         <Plus aria-hidden />
         Thêm từ
       </Button>
-      <Dialog open={open} onOpenChange={setOpen}>
-        <DialogContent className="sm:max-w-lg">
+      <ResponsiveDialog open={open} onOpenChange={setOpen}>
+        <ResponsiveDialogContent className="sm:max-w-lg">
           {/* Mounted only while open, so each opening starts empty. */}
           <PersonalWordForm
             title="Thêm từ mới"
@@ -79,8 +70,8 @@ export function AddPersonalWordButton({ listId }: { listId: string }) {
             saveExistingTo={listId}
             onDone={() => setOpen(false)}
           />
-        </DialogContent>
-      </Dialog>
+        </ResponsiveDialogContent>
+      </ResponsiveDialog>
     </>
   );
 }
@@ -119,8 +110,8 @@ export function PersonalWordMenu({ word }: { word: PersonalWordValues }) {
         </DropdownMenuContent>
       </DropdownMenu>
 
-      <Dialog open={editing} onOpenChange={setEditing}>
-        <DialogContent className="sm:max-w-lg">
+      <ResponsiveDialog open={editing} onOpenChange={setEditing}>
+        <ResponsiveDialogContent className="sm:max-w-lg">
           <PersonalWordForm
             title="Sửa từ"
             description="Tiến độ học và lịch ôn tập của từ vẫn giữ nguyên."
@@ -129,28 +120,29 @@ export function PersonalWordMenu({ word }: { word: PersonalWordValues }) {
             action={(previous, formData) => editPersonalWordAction(word.id, previous, formData)}
             onDone={() => setEditing(false)}
           />
-        </DialogContent>
-      </Dialog>
+        </ResponsiveDialogContent>
+      </ResponsiveDialog>
 
-      <AlertDialog
+      <ResponsiveDialog
+        alert
         open={deleting}
         onOpenChange={(open) => {
           setDeleting(open);
           if (!open) setError(null);
         }}
       >
-        <AlertDialogContent>
-          <AlertDialogHeader>
-            <AlertDialogTitle>Xoá từ “{word.term}”?</AlertDialogTitle>
-            <AlertDialogDescription>
+        <ResponsiveDialogContent>
+          <ResponsiveDialogHeader>
+            <ResponsiveDialogTitle>Xoá từ “{word.term}”?</ResponsiveDialogTitle>
+            <ResponsiveDialogDescription>
               Từ sẽ bị xoá khỏi mọi danh sách của bạn, cùng tiến độ học và lịch
               ôn tập của nó. Không thể hoàn tác.
-            </AlertDialogDescription>
-          </AlertDialogHeader>
+            </ResponsiveDialogDescription>
+          </ResponsiveDialogHeader>
           {error && <p className="text-sm text-destructive">{error}</p>}
-          <AlertDialogFooter>
-            <AlertDialogCancel>Huỷ</AlertDialogCancel>
-            <AlertDialogAction
+          <ResponsiveDialogFooter>
+            <ResponsiveDialogClose render={<Button variant="outline" />}>Huỷ</ResponsiveDialogClose>
+            <Button
               variant="destructive"
               disabled={pending}
               onClick={() =>
@@ -162,10 +154,10 @@ export function PersonalWordMenu({ word }: { word: PersonalWordValues }) {
               }
             >
               Xoá từ
-            </AlertDialogAction>
-          </AlertDialogFooter>
-        </AlertDialogContent>
-      </AlertDialog>
+            </Button>
+          </ResponsiveDialogFooter>
+        </ResponsiveDialogContent>
+      </ResponsiveDialog>
     </>
   );
 }
@@ -215,10 +207,10 @@ function PersonalWordForm({
 
   return (
     <form action={formAction} className="flex flex-col gap-4">
-      <DialogHeader>
-        <DialogTitle>{title}</DialogTitle>
-        <DialogDescription>{description}</DialogDescription>
-      </DialogHeader>
+      <ResponsiveDialogHeader>
+        <ResponsiveDialogTitle>{title}</ResponsiveDialogTitle>
+        <ResponsiveDialogDescription>{description}</ResponsiveDialogDescription>
+      </ResponsiveDialogHeader>
 
       <div className="grid gap-4 sm:grid-cols-2">
         <Field label="Từ" name="term" word={values} required autoFocus lang="en" placeholder="Ví dụ: onboarding" />
@@ -290,11 +282,11 @@ function PersonalWordForm({
         )}
       </div>
 
-      <DialogFooter>
+      <ResponsiveDialogFooter>
         <Button type="submit" disabled={pending}>
           {submitLabel}
         </Button>
-      </DialogFooter>
+      </ResponsiveDialogFooter>
     </form>
   );
 }
