@@ -234,7 +234,7 @@ describe("Daily Review", () => {
     const day = 24 * 60 * minute;
     const firstIntervals = { again: 10 * minute, hard: day, good: 2 * day, easy: 7 * day };
 
-    it.each(["remembered", "missed", "known"] as const)(
+    it.each(["remembered", "missed"] as const)(
       "offers 10 phút, 1 ngày, 2 ngày and 1 tuần the first time a Card %s comes up",
       async (how) => {
         const { core, learner, learn, waitUntilDue } = await setup();
@@ -244,6 +244,17 @@ describe("Daily Review", () => {
         expect((await core.dailyReview(learner.id)).next!.intervals).toEqual(firstIntervals);
       },
     );
+
+    it("lets FSRS schedule the first Daily Review of a Card marked Biết rồi, never sooner than it waited", async () => {
+      const { core, learner, learn, waitUntilDue, wordIds } = await setup();
+      await learn(["meeting1"], "known");
+      const [known] = await core.reviewHistory(learner.id, wordIds.get("meeting1")!);
+      await waitUntilDue("meeting1");
+
+      const { intervals } = (await core.dailyReview(learner.id)).next!;
+      expect(intervals).not.toEqual(firstIntervals);
+      expect(intervals.good).toBeGreaterThan(known.after.scheduledDays * day);
+    });
 
     it.each(Object.entries(firstIntervals))(
       "brings the Card back %s after its first Rating",

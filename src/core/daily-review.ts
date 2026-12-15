@@ -134,7 +134,7 @@ export async function learnWord(
     learnerId: string;
     wordId: string;
     rating: Rating;
-    origin: (typeof schema.card.origin.enumValues)[number];
+    origin: CardOrigin;
     now: Date;
   },
 ): Promise<string | null> {
@@ -167,6 +167,9 @@ export async function getLearner(db: Db, learnerId: string) {
   return learner;
 }
 
+/** How a Word became the Learner's Card: in a lesson, or marked Biết rồi. */
+type CardOrigin = (typeof schema.card.origin.enumValues)[number];
+
 const MINUTE = 60_000;
 const DAY = 24 * 60 * MINUTE;
 
@@ -183,22 +186,26 @@ const FIRST_REVIEW_INTERVALS: Record<Rating, number> = {
 
 /**
  * The FSRS state of `card` after the Learner rates it `rating` at `now`.
- * On its first Daily Review, and on every review while it is learning or
- * relearning, a Card waits a fixed FIRST_REVIEW_INTERVALS: rated Quên rồi
- * it stays learning, otherwise it goes to review. FSRS still updates its
- * memory model (stability, difficulty) as usual, and alone schedules every
- * review in between.
+ * On the first Daily Review of a Card from a lesson, and on every review
+ * while a Card is learning or relearning, it waits a fixed
+ * FIRST_REVIEW_INTERVALS: rated Quên rồi it stays learning, otherwise it
+ * goes to review. FSRS still updates its memory model (stability,
+ * difficulty) as usual, and alone schedules every other review: also the
+ * first of a Card marked Biết rồi, which has waited weeks already and would
+ * otherwise come back sooner for being remembered.
  */
 async function reviewed(
-  card: FsrsState & { cardId: string },
+  card: FsrsState & { cardId: string; origin: CardOrigin },
   rating: Rating,
   now: Date,
 ): Promise<FsrsState> {
   const fsrs = await getScheduler();
   const after = fsrsState(fsrs.review({ card, grade: fsrsGrades[rating], now }).card);
-  // Its first Daily Review, or any review while it is (re)learning: a Card
-  // rated Quên rồi keeps these waits until it is rated otherwise.
-  if (card.reps !== 1 && card.scheduleStatus !== "learning") return after;
+  // Its first Daily Review after a lesson, or any review while it is
+  // (re)learning: a Card rated Quên rồi keeps these waits until it is rated
+  // otherwise.
+  const firstAfterLesson = card.reps === 1 && card.origin === "lesson";
+  if (!firstAfterLesson && card.scheduleStatus !== "learning") return after;
 
   const interval = FIRST_REVIEW_INTERVALS[rating];
   const dueAt = new Date(now.getTime() + interval);
@@ -215,7 +222,7 @@ async function reviewed(
 
 /** How long each Rating of `card` at `now` would put off its next review. */
 async function previewIntervals(
-  card: FsrsState & { cardId: string },
+  card: FsrsState & { cardId: string; origin: CardOrigin },
   now: Date,
 ): Promise<Record<Rating, number>> {
   const entries = await Promise.all(
@@ -336,7 +343,7 @@ export function dailyReviews({ db, clock }: CoreDeps) {
           );
         next = reviewItem(
           nextCard,
-          await previewIntervals({ ...fsrsState(card), cardId: card.id }, now),
+          await previewIntervals({ ...fsrsState(card), cardId: card.id, origin: card.origin }, now),
         );
       }
 
@@ -376,7 +383,11 @@ export function dailyReviews({ db, clock }: CoreDeps) {
           );
 
         const before = fsrsState(card);
-        const after = await reviewed({ ...before, cardId: card.id }, rating, now);
+        const after = await reviewed(
+          { ...before, cardId: card.id, origin: card.origin },
+          rating,
+          now,
+        );
         await tx.update(schema.card).set(after).where(eq(schema.card.id, card.id));
         const [log] = await tx
           .insert(schema.reviewLog)
