@@ -44,6 +44,7 @@ describe("Translating a Sentence of a Passage", () => {
       attemptsLeft: 2,
       done: true,
       acceptedTranslations: ["The meeting starts at nine."],
+      xp: 0,
     });
   });
 
@@ -73,6 +74,7 @@ describe("Translating a Sentence of a Passage", () => {
       attemptsLeft: 2,
       done: false,
       acceptedTranslations: [],
+      xp: 0,
     });
   });
 
@@ -113,6 +115,7 @@ describe("Translating a Sentence of a Passage", () => {
       attemptsLeft: 0,
       done: true,
       acceptedTranslations: ["Vui lòng đến đúng giờ!"],
+      xp: 0,
     });
     await expect(
       core.submitTranslation(learnerId, sentence, "Vui lòng đến đúng giờ!"),
