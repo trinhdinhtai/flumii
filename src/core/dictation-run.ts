@@ -2,6 +2,7 @@ import { and, asc, count, desc, eq, isNotNull, max } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { isDictationRight, repeatedLines } from "./dictation-text";
+import { XP_PER_DICTATION_LINE, XP_PER_DICTATION_LINE_TYPED_RIGHT, xpForRedo } from "./xp-rules";
 
 /**
  * How a Dictation Line went in a Dictation Run: typed right with no word of
@@ -29,6 +30,12 @@ export type DictationProgress = {
   outcomes: DictationLineState[];
 };
 
+/** Where the Learner is after saving a Dictation Line, and the XP (lá) saving it earned. */
+export type SavedDictationLine = DictationProgress & {
+  /** XP earned by completing the run with this line; 0 for every other line. */
+  xp: number;
+};
+
 /** A Dictation Line in a Learner's Dictation Run. */
 export type DictationRunLine = {
   lessonId: string;
@@ -54,8 +61,12 @@ export function dictationRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
     /**
      * Saves how the Learner's Dictation Line went, graded again here when
      * they typed it, and returns where they are now. The first line saved
-     * begins the run, and the last one left completes it. A line that has an
-     * outcome in the run keeps it, so saving it again is safe. Throws
+     * begins the run, and the last one left completes it, which earns XP
+     * (lá): for each line typed, a song's repeated lines not, and more for
+     * each typed right; half, rounded down, when the Learner has completed
+     * the lesson before. A line that has an
+     * outcome in the run keeps it, so saving it again is safe and earns
+     * nothing. Throws
      * DictationLineNotRightError when the typed line is wrong; null, with
      * nothing saved, when the Lesson is not published.
      */
@@ -63,7 +74,7 @@ export function dictationRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
       learnerId: string,
       { lessonId, run: number, position }: DictationRunLine,
       answer: DictationAnswer,
-    ): Promise<DictationProgress | null> {
+    ): Promise<SavedDictationLine | null> {
       return db.transaction(async (tx) => {
         // Locked so lines saved at once, from two devices too, go in one run.
         await tx
@@ -97,7 +108,7 @@ export function dictationRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         const before = await readProgress(tx, learnerId, lessonId);
         // Runs are completed in order, so the one to save in follows the last
         // completed. A completed one has every line's outcome already.
-        if (number >= 1 && number <= before.completions) return before;
+        if (number >= 1 && number <= before.completions) return { ...before, xp: 0 };
         if (number !== before.completions + 1) throw new Error(`Cannot begin run ${number} of "${lessonId}"`);
 
         const now = clock.now();
@@ -107,12 +118,22 @@ export function dictationRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
           .values({ runId, lineId: line.id, outcome: answer.outcome, createdAt: now })
           .onConflictDoNothing();
         const after = await readProgress(tx, learnerId, lessonId);
-        if (after.outcomes.includes(null)) return after;
+        if (after.outcomes.includes(null)) return { ...after, xp: 0 };
         await tx.update(schema.dictationRun).set({ completedAt: now }).where(eq(schema.dictationRun.id, runId));
-        return { ...after, completions: number };
+        const xp = runXp(after.outcomes, before.completions > 0);
+        await tx.insert(schema.xpEntry).values({ learnerId, amount: xp, kind: "dictation", earnedAt: now });
+        return { ...after, completions: number, xp };
       });
     },
   };
+}
+
+/** The XP (lá) a completed run earns, by how its lines went; `completedBefore` when the Learner has completed the lesson before. */
+function runXp(outcomes: DictationLineState[], completedBefore: boolean): number {
+  const typed = outcomes.filter((outcome) => outcome !== "repeated").length;
+  const typedRight = outcomes.filter((outcome) => outcome === "typed-right").length;
+  const xp = typed * XP_PER_DICTATION_LINE + typedRight * XP_PER_DICTATION_LINE_TYPED_RIGHT;
+  return completedBefore ? xpForRedo(xp) : xp;
 }
 
 async function findOrBeginRun(

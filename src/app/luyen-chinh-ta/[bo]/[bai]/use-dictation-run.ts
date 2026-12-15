@@ -32,6 +32,8 @@ export function useDictationRun(lessonId: string, initial: DictationProgress) {
   /** What was not saved, by line. */
   const [unsaved, setUnsaved] = useState<ReadonlyMap<number, DictationAnswer>>(new Map());
   const [problem, setProblem] = useState<SaveProblem | null>(null);
+  /** The lá completing this run earned, once its last line is saved. */
+  const [xp, setXp] = useState(0);
 
   async function save(position: number, answer: DictationAnswer) {
     setSaving((n) => n + 1);
@@ -51,6 +53,7 @@ export function useDictationRun(lessonId: string, initial: DictationProgress) {
       );
       return;
     }
+    if (saved.xp > 0) setXp(saved.xp);
     setProgress((before) => ({
       ...saved.progress,
       // Lines still being saved keep the outcome shown here.
@@ -60,6 +63,7 @@ export function useDictationRun(lessonId: string, initial: DictationProgress) {
 
   return {
     ...progress,
+    xp,
     /** Whether every line has an outcome, but the repeated lines of a song. */
     complete: !progress.outcomes.includes(null),
     /** Whether every outcome shown is saved. */
@@ -79,6 +83,7 @@ export function useDictationRun(lessonId: string, initial: DictationProgress) {
     },
     /** Goes on to the next run, which begins once a line is saved in it; repeated lines stay as they are. */
     redo() {
+      setXp(0);
       setProgress(({ run, completions, outcomes }) => ({
         run: run + 1,
         completions,

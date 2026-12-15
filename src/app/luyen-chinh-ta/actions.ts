@@ -13,10 +13,13 @@ import { isUuid } from "@/app/quan-ly/bai-doc/labels";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 
-export type SaveDictationLineState = { ok: true; progress: DictationProgress } | { ok: false; error: string };
+export type SaveDictationLineState =
+  | { ok: true; progress: DictationProgress; xp: number }
+  | { ok: false; error: string };
 
 /**
- * Saves how one Dictation Line went. It leaves the page as it is: the
+ * Saves how one Dictation Line went; gives the lá completing the run with it
+ * earned. It leaves the page as it is: the
  * browser keeps the Learner's place and what they typed.
  */
 export async function saveDictationLineAction(
@@ -34,8 +37,10 @@ export async function saveDictationLineAction(
     throw new Error("Invalid Dictation Line");
   }
   try {
-    const progress = await core.saveDictationLine(learner.id, line, answer);
-    return progress ? { ok: true, progress } : { ok: false, error: "Bài này hiện không còn được đăng nên chưa lưu được." };
+    const saved = await core.saveDictationLine(learner.id, line, answer);
+    if (!saved) return { ok: false, error: "Bài này hiện không còn được đăng nên chưa lưu được." };
+    const { xp, ...progress } = saved;
+    return { ok: true, progress, xp };
   } catch (error) {
     if (error instanceof DictationLineNotRightError) {
       return { ok: false, error: "Câu này vừa được sửa. Hãy tải lại trang để làm tiếp." };

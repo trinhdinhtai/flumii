@@ -353,12 +353,12 @@ describe("Learning a Song Lesson", () => {
     const save = (position: number, answer: Parameters<typeof core.saveDictationLine>[2]) =>
       core.saveDictationLine(learnerId, { lessonId, run: 1, position }, answer);
 
-    expect(await save(0, { outcome: "typed-right", typed: "hello its me" })).toEqual({
+    expect(await save(0, { outcome: "typed-right", typed: "hello its me" })).toMatchObject({
       run: 1,
       completions: 0,
       outcomes: ["typed-right", null],
     });
-    expect(await save(1, { outcome: "answer-seen" })).toEqual({
+    expect(await save(1, { outcome: "answer-seen" })).toMatchObject({
       run: 1,
       completions: 1,
       outcomes: ["typed-right", "answer-seen"],
@@ -380,7 +380,7 @@ describe("Learning a Song Lesson", () => {
       completions: 0,
       outcomes: ["typed-right", null, "repeated"],
     });
-    expect(await save(1, { outcome: "answer-seen" })).toEqual({
+    expect(await save(1, { outcome: "answer-seen" })).toMatchObject({
       run: 1,
       completions: 1,
       outcomes: ["typed-right", "answer-seen", "repeated"],

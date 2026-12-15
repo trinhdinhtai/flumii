@@ -79,6 +79,7 @@ export function DictationLessonView({ lesson }: { lesson: OpenedDictationLesson 
       lesson={lesson}
       outcomes={run.outcomes}
       completions={run.completions}
+      xp={run.xp}
       celebrate={stage === "just-done"}
       settled={run.settled}
       notice={notice}
