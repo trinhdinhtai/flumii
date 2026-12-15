@@ -1,6 +1,6 @@
 import { and, eq, gte, ne, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
-import type { CoreDeps } from ".";
+import type { CoreDeps, Db } from ".";
 import { getLearner } from "./daily-review";
 import { startOfDay, startOfWeek } from "./time";
 
@@ -13,6 +13,9 @@ export type Xp = {
   /** Ever, with the XP converted from learning before XP existed. */
   total: number;
 };
+
+/** Every lá of the rows summed, 0 when there are none. */
+const totalAmount = sql<number>`coalesce(sum(${schema.xpEntry.amount}), 0)`.mapWith(Number);
 
 export function xps({ db, clock }: CoreDeps) {
   return {
@@ -31,11 +34,20 @@ export function xps({ db, clock }: CoreDeps) {
         .select({
           today: sql<number>`coalesce(sum(${schema.xpEntry.amount}) filter (where ${today}), 0)`.mapWith(Number),
           week: sql<number>`coalesce(sum(${schema.xpEntry.amount}) filter (where ${week}), 0)`.mapWith(Number),
-          total: sql<number>`coalesce(sum(${schema.xpEntry.amount}), 0)`.mapWith(Number),
+          total: totalAmount,
         })
         .from(schema.xpEntry)
         .where(eq(schema.xpEntry.learnerId, learnerId));
       return row;
     },
   };
+}
+
+/** Every lá the Learner has ever earned, converted lá included; 0 when none. */
+export async function totalXpOf(q: Db, learnerId: string) {
+  const [{ total }] = await q
+    .select({ total: totalAmount })
+    .from(schema.xpEntry)
+    .where(eq(schema.xpEntry.learnerId, learnerId));
+  return total;
 }

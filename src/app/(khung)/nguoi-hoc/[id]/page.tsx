@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense, type ReactNode } from "react";
-import { BookOpen, CalendarDays, Flame } from "lucide-react";
+import { BookOpen, CalendarDays, Flame, Leaf } from "lucide-react";
 import { LearnerAvatar } from "@/components/learner-avatar";
 import { PageSkeleton } from "@/components/loading";
 import { RelationshipButton } from "@/components/relationship-button";
@@ -15,7 +15,7 @@ type Props = PageProps<"/nguoi-hoc/[id]">;
 
 /**
  * A Learner's Profile, which every signed-in Learner may see: their
- * picture, name, when they joined, Streak and Word đã học.
+ * picture, name, when they joined, Streak, Word đã học and total lá.
  */
 export default function ProfilePage({ params }: Props) {
   return (
@@ -66,13 +66,17 @@ async function ProfileView({ params }: { params: Props["params"] }) {
           status={profile.relationship}
         />
       )}
-      <dl className="grid grid-cols-2 gap-3">
+      <dl className="grid grid-cols-2 gap-3 sm:grid-cols-3">
         <Stat icon={<Flame aria-hidden className="size-4 text-primary" />} label="Chuỗi ngày học">
           {profile.streak}
           <span className="ml-1.5 text-sm font-normal text-muted-foreground">ngày</span>
         </Stat>
         <Stat icon={<BookOpen aria-hidden className="size-4 text-primary" />} label="Từ đã học">
           {profile.learnedWordCount}
+        </Stat>
+        <Stat icon={<Leaf aria-hidden className="size-4 text-primary" />} label="Tổng lá">
+          {profile.totalXp}
+          <span className="ml-1.5 text-sm font-normal text-muted-foreground">lá</span>
         </Stat>
       </dl>
     </div>
