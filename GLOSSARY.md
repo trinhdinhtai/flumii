@@ -26,7 +26,7 @@ Quan hệ giữa Learner đang xem và một Learner khác, nhìn từ phía ng�
 
 ## Profile (Hồ sơ)
 
-Trang công khai của một **Learner** với mọi Learner khác, kể cả khi chưa là bạn: ảnh đại diện, tên, ngày tham gia, **Streak**, số **Word đã học** và Tổng **XP**. Profile không bao giờ hiện email hay Word List, Card cụ thể. Learner không có tên thì hiện là "Người học Flumii" và không tìm được theo tên.
+Trang công khai của một **Learner** với mọi Learner khác, kể cả khi chưa là bạn: ảnh đại diện, tên, ngày tham gia, **Last Active**, **Streak**, số **Word đã học**, Tổng **XP** và **Study Time**. Profile không bao giờ hiện email hay Word List, Card cụ thể. Learner tự sửa được tên của mình trên Profile (tối đa 50 ký tự, không để trống), và tải lên hoặc gỡ ảnh đại diện (ADR 0012). Learner không có tên thì hiện là "Người học Flumii" và không tìm được theo tên.
 
 ## Notification (Thông báo)
 
@@ -161,6 +161,14 @@ Mỗi Learner có hai con số:
 XP nói về khối lượng đã học, Streak nói về sự đều đặn; hai thứ không thay nhau.
 
 _Tránh_: điểm, điểm kinh nghiệm.
+
+## Study Time (Thời gian học)
+
+Tổng thời gian một **Learner** thực sự học trên các màn học toàn màn hình: **Daily Review**, **Learn Session**, **Practice**, học Word List, luyện dịch **Passage** và **Dictation**. Chỉ những giây tab đang hiện và Learner có thao tác trong 60 giây gần nhất mới được tính; để màn học mở rồi bỏ đi thì không tính. Được lưu theo ngày, theo múi giờ của Learner, và chỉ có từ ngày tính năng ra mắt (ADR 0011).
+
+## Last Active (Hoạt động lần cuối)
+
+Ngày gần nhất **Learner** đã học: kiếm được **XP** (không tính XP quy đổi) hoặc có **Study Time**. Profile chỉ hiện theo ngày ("Hôm nay", "Hôm qua", "3 ngày trước"), không hiện giờ, để không lộ lúc Learner đang online.
 
 ## Topic (Chủ đề bài đọc)
 

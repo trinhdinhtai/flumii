@@ -384,6 +384,24 @@ export const studiedDay = pgTable(
 );
 
 /**
+ * A Learner's Study Time on a date in their timezone: the seconds they spent
+ * active on a study screen (ADR 0011). `lastRecordedAt` caps each report by
+ * the real time gone since the one before.
+ */
+export const studyTime = pgTable(
+  "study_time",
+  {
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    day: date("day").notNull(),
+    seconds: integer("seconds").notNull(),
+    lastRecordedAt: timestamp("last_recorded_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.learnerId, t.day] })],
+);
+
+/**
  * The ledger of XP (lá): one row each time a Learner earns some, with what
  * earned it. XP is kept, not worked out again from history, because deleting
  * a Card or hiding a lesson must not lower anyone's total (ADR 0010): what

@@ -1,6 +1,7 @@
 import type { PgDatabase, PgQueryResultHKT } from "drizzle-orm/pg-core";
 import { eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
+import { avatars, type AvatarStore } from "./avatar";
 import { courses } from "./course";
 import { curatedDecks } from "./curated-deck";
 import { dailyReviews } from "./daily-review";
@@ -16,6 +17,7 @@ import { profiles } from "./profile";
 import { progresses } from "./progress";
 import type { PassageWriter } from "./passage-writer";
 import type { DictationWriter } from "./dictation-writer";
+import { studyTimes } from "./study-time";
 import { topics } from "./topic";
 import { translations } from "./translation";
 import { wordAudios, type WordAudio } from "./word-audio";
@@ -40,6 +42,8 @@ export type CoreDeps = {
   wordAudio?: WordAudio;
   /** Writes Word Definitions with AI; missing when no AI is set up. */
   definitionWriter?: DefinitionWriter;
+  /** Keeps uploaded avatars; missing when R2 is not set up. */
+  avatarStore?: AvatarStore;
 };
 
 export type Learner = typeof schema.learner.$inferSelect;
@@ -51,6 +55,7 @@ export const DEFAULT_TIMEZONE = "Asia/Ho_Chi_Minh";
 export function createCore(deps: CoreDeps) {
   const { db, clock } = deps;
   return {
+    ...avatars(deps),
     ...courses({ db, clock }),
     ...curatedDecks({ db, clock }),
     ...dailyReviews({ db, clock }),
@@ -64,6 +69,7 @@ export function createCore(deps: CoreDeps) {
     ...profiles({ db, clock }),
     ...progresses({ db, clock }),
     ...operators(deps),
+    ...studyTimes({ db, clock }),
     ...topics({ db, clock }),
     ...translations(deps),
     ...wordAudios(deps),
@@ -109,6 +115,9 @@ export {
   PARTS_OF_SPEECH,
 } from "./curated-deck-file";
 export { NotOperatorError } from "./operator";
+export { AvatarError, AvatarStoreMissingError, MAX_AVATAR_BYTES } from "./avatar";
+export type { AvatarStore, AvatarType } from "./avatar";
+export { LearnerNameError, MAX_LEARNER_NAME } from "./learner-name";
 export { BlankTopicNameError, DuplicateTopicError } from "./topic";
 export type { Operator } from "./operator";
 export { RATINGS } from "./daily-review";

@@ -105,6 +105,16 @@ export function createR2AudioStore(config: R2Config): AudioStore {
  */
 export function wordAudioFromEnv(env = process.env): WordAudio | undefined {
   const apiKey = env.GOOGLE_TTS_API_KEY;
+  const r2 = r2ConfigFromEnv(env);
+  if (!apiKey || !r2) return undefined;
+  return {
+    synthesizer: createGoogleSpeechSynthesizer(apiKey),
+    store: createR2AudioStore(r2),
+  };
+}
+
+/** The R2 bucket set up in the environment, or undefined when any variable is missing. */
+export function r2ConfigFromEnv(env = process.env): R2Config | undefined {
   const r2 = {
     accountId: env.R2_ACCOUNT_ID,
     accessKeyId: env.R2_ACCESS_KEY_ID,
@@ -112,9 +122,6 @@ export function wordAudioFromEnv(env = process.env): WordAudio | undefined {
     bucket: env.R2_BUCKET,
     publicUrl: env.R2_PUBLIC_URL?.replace(/\/+$/, ""),
   };
-  if (!apiKey || Object.values(r2).some((value) => !value)) return undefined;
-  return {
-    synthesizer: createGoogleSpeechSynthesizer(apiKey),
-    store: createR2AudioStore(r2 as R2Config),
-  };
+  if (Object.values(r2).some((value) => !value)) return undefined;
+  return r2 as R2Config;
 }

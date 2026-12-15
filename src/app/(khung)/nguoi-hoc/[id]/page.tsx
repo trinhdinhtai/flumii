@@ -1,13 +1,17 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense, type ReactNode } from "react";
-import { BookOpen, CalendarDays, Flame, Leaf } from "lucide-react";
+import { Activity, BookOpen, CalendarDays, Clock, Flame, Leaf } from "lucide-react";
 import { LearnerAvatar } from "@/components/learner-avatar";
 import { PageSkeleton } from "@/components/loading";
 import { RelationshipButton } from "@/components/relationship-button";
 import { Badge } from "@/components/ui/badge";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
+import { lastActiveLabel, studyTimeParts } from "./labels";
+import { ShareProfileButton } from "./share-profile-button";
+import { EditProfileButton } from "./edit-profile-button";
+import { NAMELESS_LEARNER } from "@/core/learner-name";
 
 export const metadata: Metadata = { title: "Hồ sơ · Flumii" };
 
@@ -15,7 +19,8 @@ type Props = PageProps<"/nguoi-hoc/[id]">;
 
 /**
  * A Learner's Profile, which every signed-in Learner may see: their
- * picture, name, when they joined, Streak, Word đã học and total lá.
+ * picture, name, when they joined and last studied, Streak, Word đã học,
+ * total lá and Study Time.
  */
 export default function ProfilePage({ params }: Props) {
   return (
@@ -38,6 +43,8 @@ async function ProfileView({ params }: { params: Props["params"] }) {
     month: "numeric",
     year: "numeric",
   }).format(profile.joinedAt);
+  const lastActive = lastActiveLabel(profile.lastActiveAt, new Date(), learner.timezone);
+  const studyTime = studyTimeParts(profile.studySeconds);
 
   return (
     <div className="flex flex-col gap-8">
@@ -57,16 +64,34 @@ async function ProfileView({ params }: { params: Props["params"] }) {
             <CalendarDays aria-hidden className="size-4" />
             Tham gia ngày {joined}
           </p>
+          <p className="flex items-center gap-1.5 text-sm text-muted-foreground">
+            <Activity aria-hidden className="size-4" />
+            {lastActive}
+          </p>
         </div>
       </div>
-      {profile.relationship && (
-        <RelationshipButton
+      <div className="flex flex-wrap items-start gap-2">
+        {profile.relationship && (
+          <RelationshipButton
+            learnerId={profile.learnerId}
+            name={profile.name}
+            status={profile.relationship}
+          />
+        )}
+        {profile.isSelf && (
+          <EditProfileButton
+            name={profile.name === NAMELESS_LEARNER ? "" : profile.name}
+            image={profile.image}
+            canUpload={core.canUploadAvatar()}
+          />
+        )}
+        <ShareProfileButton
           learnerId={profile.learnerId}
           name={profile.name}
-          status={profile.relationship}
+          isSelf={profile.isSelf}
         />
-      )}
-      <dl className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+      </div>
+      <dl className="grid grid-cols-2 gap-3">
         <Stat icon={<Flame aria-hidden className="size-4 text-primary" />} label="Chuỗi ngày học">
           {profile.streak}
           <span className="ml-1.5 text-sm font-normal text-muted-foreground">ngày</span>
@@ -78,9 +103,23 @@ async function ProfileView({ params }: { params: Props["params"] }) {
           {profile.totalXp}
           <span className="ml-1.5 text-sm font-normal text-muted-foreground">lá</span>
         </Stat>
+        <Stat icon={<Clock aria-hidden className="size-4 text-primary" />} label="Thời gian học">
+          {studyTime.hours > 0 && (
+            <>
+              {studyTime.hours}
+              <Unit>giờ</Unit>{" "}
+            </>
+          )}
+          {studyTime.minutes}
+          <Unit>phút</Unit>
+        </Stat>
       </dl>
     </div>
   );
+}
+
+function Unit({ children }: { children: ReactNode }) {
+  return <span className="ml-1.5 text-sm font-normal text-muted-foreground">{children}</span>;
 }
 
 function Stat({

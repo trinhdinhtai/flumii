@@ -4,7 +4,8 @@ import type { CoreDeps } from ".";
 import { friendships, type RelationshipStatus } from "./friendship";
 import { learnedWordCountOf } from "./progress";
 import { streakOf } from "./studied-day";
-import { learnerDisplayName } from "./learner-name";
+import { LearnerNameError, MAX_LEARNER_NAME, learnerDisplayName } from "./learner-name";
+import { lastActiveOf, studySecondsOf } from "./study-time";
 import { UUID } from "./word-list";
 import { totalXpOf } from "./xp";
 
@@ -22,6 +23,10 @@ export type Profile = {
   learnedWordCount: number;
   /** Tổng XP: every lá the Learner has ever earned, converted lá included. */
   totalXp: number;
+  /** Seconds of Study Time, ever. */
+  studySeconds: number;
+  /** When the Learner last studied; null when they never have. */
+  lastActiveAt: Date | null;
   /** Whether the Learner looking is the one shown. */
   isSelf: boolean;
   /** How the Learner looking relates to the one shown; null on their own Profile. */
@@ -50,12 +55,15 @@ export function profiles({ db, clock }: CoreDeps) {
       if (!row) return null;
 
       const isSelf = viewerId === row.learner.id;
-      const [{ streak }, learnedWordCount, totalXp, relationship] = await Promise.all([
-        streakOf(db, row.learner, clock.now()),
-        learnedWordCountOf(db, learnerId),
-        totalXpOf(db, learnerId),
-        isSelf ? null : relationshipStatus(viewerId, row.learner.id),
-      ]);
+      const [{ streak }, learnedWordCount, totalXp, studySeconds, lastActiveAt, relationship] =
+        await Promise.all([
+          streakOf(db, row.learner, clock.now()),
+          learnedWordCountOf(db, learnerId),
+          totalXpOf(db, learnerId),
+          studySecondsOf(db, learnerId),
+          lastActiveOf(db, learnerId),
+          isSelf ? null : relationshipStatus(viewerId, row.learner.id),
+        ]);
       return {
         learnerId,
         name: learnerDisplayName(row.name),
@@ -64,9 +72,30 @@ export function profiles({ db, clock }: CoreDeps) {
         streak,
         learnedWordCount,
         totalXp,
+        studySeconds,
+        lastActiveAt,
         isSelf,
         relationship,
       };
+    },
+
+    /**
+     * Gives the Learner the name others see on their Profile, trimmed with
+     * its runs of spaces made one. Throws LearnerNameError when it is blank
+     * or longer than MAX_LEARNER_NAME.
+     */
+    async renameLearner(learnerId: string, name: string): Promise<void> {
+      const tidy = name.trim().replace(/\s+/g, " ");
+      if (!tidy || [...tidy].length > MAX_LEARNER_NAME) throw new LearnerNameError();
+      const [learner] = await db
+        .select({ userId: schema.learner.userId })
+        .from(schema.learner)
+        .where(eq(schema.learner.id, learnerId));
+      if (!learner) throw new Error(`No Learner ${learnerId}`);
+      await db
+        .update(schema.user)
+        .set({ name: tidy, updatedAt: clock.now() })
+        .where(eq(schema.user.id, learner.userId));
     },
   };
 }

@@ -1,5 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { describe, expect, it } from "vitest";
+import { LearnerNameError } from ".";
 import { createTestCore, deckFile } from "./testing";
 
 describe("Profile", () => {
@@ -19,6 +20,8 @@ describe("Profile", () => {
       streak: 0,
       learnedWordCount: 0,
       totalXp: 0,
+      studySeconds: 0,
+      lastActiveAt: null,
       isSelf: false,
       relationship: "none",
     });
@@ -130,6 +133,29 @@ describe("Profile", () => {
     expect(await test.core.profile(lan.id, lan.id)).toMatchObject({
       learnedWordCount: 0,
       totalXp: 4,
+    });
+  });
+
+  describe("renaming", () => {
+    it("gives the Learner the name others see, trimmed and with single spaces", async () => {
+      const { core, signUp } = await createTestCore({ now: new Date("2026-11-27T08:00:00Z") });
+      const lan = await core.ensureLearner(await signUp("lan@example.com"));
+      const minh = await core.ensureLearner(await signUp("minh@example.com", "Minh"));
+
+      await core.renameLearner(lan.id, "  Nguyễn    Thị Lan  ");
+
+      expect(await core.profile(minh.id, lan.id)).toMatchObject({ name: "Nguyễn Thị Lan" });
+    });
+
+    it("refuses a blank name or one longer than 50 characters", async () => {
+      const { core, signUp } = await createTestCore({ now: new Date("2026-11-27T08:00:00Z") });
+      const lan = await core.ensureLearner(await signUp("lan@example.com", "Lan"));
+
+      await expect(core.renameLearner(lan.id, "   ")).rejects.toThrow(LearnerNameError);
+      await expect(core.renameLearner(lan.id, "a".repeat(51))).rejects.toThrow(LearnerNameError);
+      await core.renameLearner(lan.id, "ầ".repeat(50));
+
+      expect(await core.profile(lan.id, lan.id)).toMatchObject({ name: "ầ".repeat(50) });
     });
   });
 });

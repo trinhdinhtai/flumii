@@ -19,6 +19,7 @@ import { RedoButton } from "./redo-button";
 import { RunXpEarned, RunXpProvider } from "./run-xp";
 import { TranslationForm } from "./translation-form";
 import { PageSkeleton } from "@/components/loading";
+import { StudyClock } from "@/components/study-clock";
 
 export const metadata: Metadata = { title: "Luyện dịch · Flumii" };
 
@@ -27,6 +28,7 @@ export default function PassagePracticePage(
 ) {
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-6 px-4 pt-4 pb-6 sm:px-6">
+      <StudyClock />
       <Suspense fallback={<PageSkeleton />}>
         <Practice {...props} />
       </Suspense>

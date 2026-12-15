@@ -5,6 +5,7 @@ import { drizzle } from "drizzle-orm/pglite";
 import { migrate } from "drizzle-orm/pglite/migrator";
 import * as schema from "@/db/schema";
 import { createCore, type Accent, type Clock } from ".";
+import type { AvatarStore } from "./avatar";
 import {
   DEFINITION_FIELDS,
   deckFileWord,
@@ -42,12 +43,14 @@ export async function createTestCore({
   dictationWriter,
   wordAudio,
   definitionWriter,
+  avatarStore,
 }: {
   now: Date;
   passageWriter?: PassageWriter;
   dictationWriter?: DictationWriter;
   wordAudio?: WordAudio;
   definitionWriter?: DefinitionWriter;
+  avatarStore?: AvatarStore;
 }) {
   defaultTopics = 0;
   const db = drizzle({ client: new PGlite(), schema });
@@ -56,11 +59,12 @@ export async function createTestCore({
 
   /**
    * Stands in for Better Auth creating a user on first sign-in. Without a
-   * name it is blank, as signing in by email link leaves it.
+   * name it is blank, as signing in by email link leaves it; `image` is
+   * the picture Google gives.
    */
-  async function signUp(email: string, name = "") {
+  async function signUp(email: string, name = "", image: string | null = null) {
     const id = randomUUID();
-    await db.insert(schema.user).values({ id, email, name });
+    await db.insert(schema.user).values({ id, email, name, image });
     return id;
   }
 
@@ -82,7 +86,15 @@ export async function createTestCore({
   const setOperatorFlag = (email: string, isOperator: boolean) =>
     setOperator(db, email, isOperator);
 
-  const core = createCore({ db, clock, passageWriter, dictationWriter, wordAudio, definitionWriter });
+  const core = createCore({
+    db,
+    clock,
+    passageWriter,
+    dictationWriter,
+    wordAudio,
+    definitionWriter,
+    avatarStore,
+  });
 
   /** The actions of a new Operator account, for tests that need content set up. */
   async function signInOperator() {
@@ -318,6 +330,23 @@ export function fakeDictationLesson(
  * `heard(url)` says what the stored audio at `url` says, or null when
  * nothing is there, and `spoken` lists everything asked for, as said.
  */
+/** An AvatarStore in memory, with the files it holds by key. */
+export function createFakeAvatarStore() {
+  const files = new Map<string, { image: Uint8Array; contentType: string }>();
+  const prefix = "https://avatars.test/";
+  const avatarStore: AvatarStore = {
+    async put(key, image, contentType) {
+      files.set(key, { image, contentType });
+      return prefix + key;
+    },
+    keyOf: (url) => (url.startsWith(prefix) ? url.slice(prefix.length) : null),
+    async remove(key) {
+      files.delete(key);
+    },
+  };
+  return { avatarStore, files };
+}
+
 export function createFakeWordAudio({
   fail = () => false,
 }: {

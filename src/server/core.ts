@@ -1,5 +1,6 @@
 import "server-only";
 import { createCore } from "@/core";
+import { avatarStoreFromEnv } from "./avatar-store";
 import { db } from "./db";
 import { createGeminiDictationWriter } from "./gemini-dictation-writer";
 import { createGeminiPassageWriter } from "./gemini-passage-writer";
@@ -20,4 +21,6 @@ export const core = createCore({
     : undefined,
   // Without Google TTS and R2 set up, Words have no audio.
   wordAudio: wordAudioFromEnv(),
+  // Without R2 set up, Learners cannot upload an avatar.
+  avatarStore: avatarStoreFromEnv(),
 });

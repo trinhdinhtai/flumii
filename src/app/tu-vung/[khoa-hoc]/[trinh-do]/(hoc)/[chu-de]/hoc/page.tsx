@@ -12,6 +12,7 @@ import { FreshOnVisit } from "@/components/fresh-on-visit";
 import { LearnSessionView } from "@/components/learn-session-view";
 import { DeckSheet } from "@/app/tu-vung/deck-sidebar";
 import { levelDecks } from "@/app/tu-vung/level-decks";
+import { StudyClock } from "@/components/study-clock";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]/[trinh-do]/[chu-de]/hoc">;
 
@@ -32,6 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default function LearnPage({ params, searchParams }: Props) {
   return (
     <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-4 px-4 pt-4 pb-6 sm:px-6 lg:max-w-3xl">
+      <StudyClock />
       <Suspense fallback={<LearnSessionSkeleton deckSheet />}>
         <Learn params={params} searchParams={searchParams} />
       </Suspense>
