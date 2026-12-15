@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { PGlite } from "@electric-sql/pglite";
-import { and, eq, isNull } from "drizzle-orm";
+import { and, eq, isNull, sql } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/pglite";
 import { migrate } from "drizzle-orm/pglite/migrator";
 import * as schema from "@/db/schema";
@@ -104,10 +104,18 @@ export async function createTestCore({
       .where(and(eq(schema.word.term, term), isNull(schema.word.learnerId)));
   }
 
+  /**
+   * Stands in for a database whose collation is "C", as production's is:
+   * there lower() leaves every letter but A to Z as it is, so "Đ" stays "Đ".
+   */
+  const useCCollationForLessonTitles = () =>
+    db.execute(sql`alter table ${schema.dictationLesson} alter column title type text collate "C"`);
+
   return {
     core,
     clock,
     signUp,
+    useCCollationForLessonTitles,
     setTimezone,
     clearDefinition,
     signInOperator,
