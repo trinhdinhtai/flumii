@@ -10,6 +10,8 @@ import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { lastActiveLabel, studyTimeParts } from "./labels";
 import { ShareProfileButton } from "./share-profile-button";
+import { EditProfileButton } from "./edit-profile-button";
+import { NAMELESS_LEARNER } from "@/core/learner-name";
 
 export const metadata: Metadata = { title: "Hồ sơ · Flumii" };
 
@@ -75,6 +77,9 @@ async function ProfileView({ params }: { params: Props["params"] }) {
             name={profile.name}
             status={profile.relationship}
           />
+        )}
+        {profile.isSelf && (
+          <EditProfileButton name={profile.name === NAMELESS_LEARNER ? "" : profile.name} />
         )}
         <ShareProfileButton
           learnerId={profile.learnerId}
