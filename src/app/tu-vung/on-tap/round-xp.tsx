@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, use, useState, type ReactNode } from "react";
-import { Leaf } from "lucide-react";
+import { XpEarned } from "@/components/xp-earned";
 
 type RoundXpContext = {
   /** The lá earned by each Rating of this round, latest last. */
@@ -43,11 +43,5 @@ export function useRoundXp() {
 
 /** "+N lá" for the round, on its summary; nothing when the round earned none. */
 export function RoundXp() {
-  const total = useRoundXp().earned.reduce((sum, xp) => sum + xp, 0);
-  if (total === 0) return null;
-  return (
-    <p className="flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 font-semibold text-primary tabular-nums">
-      <Leaf aria-hidden className="size-4" />+{total} lá
-    </p>
-  );
+  return <XpEarned xp={useRoundXp().earned.reduce((sum, xp) => sum + xp, 0)} />;
 }
