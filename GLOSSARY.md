@@ -26,7 +26,7 @@ Quan hệ giữa Learner đang xem và một Learner khác, nhìn từ phía ng�
 
 ## Profile (Hồ sơ)
 
-Trang công khai của một **Learner** với mọi Learner khác, kể cả khi chưa là bạn: ảnh đại diện, tên, ngày tham gia, **Last Active**, **Streak**, số **Word đã học**, Tổng **XP** và **Study Time**. Profile không bao giờ hiện email hay Word List, Card cụ thể. Learner tự sửa được tên của mình trên Profile (tối đa 50 ký tự, không để trống). Learner không có tên thì hiện là "Người học Flumii" và không tìm được theo tên.
+Trang công khai của một **Learner** với mọi Learner khác, kể cả khi chưa là bạn: ảnh đại diện, tên, ngày tham gia, **Last Active**, **Streak**, số **Word đã học**, Tổng **XP** và **Study Time**. Profile không bao giờ hiện email hay Word List, Card cụ thể. Learner tự sửa được tên của mình trên Profile (tối đa 50 ký tự, không để trống), và tải lên hoặc gỡ ảnh đại diện (ADR 0012). Learner không có tên thì hiện là "Người học Flumii" và không tìm được theo tên.
 
 ## Notification (Thông báo)
 
