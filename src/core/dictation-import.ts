@@ -1,4 +1,3 @@
-import { sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
 import { tidyTitle } from "./content-text";
@@ -182,12 +181,14 @@ export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         }
         if (problems.length > 0) throw new DictationImportValidationError(problems);
 
+        // Lowercased here, not by the database: under its "C" collation lower()
+        // leaves "Đ" as it is, so a title starting with it never matched.
         const existing = new Set(
           (
             await tx
-              .select({ collectionId: schema.dictationLesson.collectionId, title: sql<string>`lower(${schema.dictationLesson.title})` })
+              .select({ collectionId: schema.dictationLesson.collectionId, title: schema.dictationLesson.title })
               .from(schema.dictationLesson)
-          ).map(({ collectionId, title }) => `${collectionId}\n${title}`),
+          ).map(({ collectionId, title }) => `${collectionId}\n${title.toLowerCase()}`),
         );
 
         for (const lesson of lessons) {

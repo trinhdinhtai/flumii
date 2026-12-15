@@ -95,6 +95,18 @@ describe("Dictation Lesson import", () => {
     expect(await lessons()).toHaveLength(1);
   });
 
+  it("skips a lesson whose title starts with a capital the database's lower() leaves alone, as Đ", async () => {
+    const { core, lessons, useCCollationForLessonTitles } = await setUp();
+    await useCCollationForLessonTitles();
+    await core.importDictationLessons([lessonFile({ title: "Đêm Halloween" })], AUDIO);
+
+    expect(await core.importDictationLessons([lessonFile({ title: "Đêm Halloween" })], AUDIO)).toEqual({
+      created: 0,
+      skipped: ["truyen-ngan/Đêm Halloween"],
+    });
+    expect(await lessons()).toHaveLength(1);
+  });
+
   it("imports nothing and names the problem when a Collection does not exist", async () => {
     expect(await problemsOf([lessonFile(), lessonFile({ collection: "short-stories" }, "b.json")])).toEqual([
       'b.json: collection: there is no Dictation Collection "short-stories"',
