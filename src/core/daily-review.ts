@@ -5,6 +5,7 @@ import type { CoreDeps, Db, Learner } from ".";
 import { checkLearnableWord } from "./library-word";
 import { recordStudiedDay } from "./studied-day";
 import { startOfDay, startOfNextDay } from "./time";
+import { XP_PER_REVIEWED_CARD } from "./xp-rules";
 
 /** A Learner's self-assessments after flipping a Card: Quên rồi / Mơ hồ / Đã nhớ / Quá dễ. */
 export const RATINGS = ["again", "hard", "good", "easy"] as const;
@@ -347,13 +348,13 @@ export function dailyReviews({ db, clock }: CoreDeps) {
     },
 
     /**
-     * Records the Learner's Rating of a Word's Card due today and schedules
-     * its next review.
+     * Records the Learner's Rating of a Word's Card due today, schedules its
+     * next review and returns the XP (lá) it earned, the same for any Rating.
      */
-    async rate(learnerId: string, wordId: string, rating: Rating): Promise<void> {
+    async rate(learnerId: string, wordId: string, rating: Rating): Promise<number> {
       const now = clock.now();
 
-      await db.transaction(async (tx) => {
+      return db.transaction(async (tx) => {
         // Locking the Learner serializes their Ratings, so racing requests
         // cannot rate a Card twice.
         const [learner] = await tx
@@ -389,6 +390,14 @@ export function dailyReviews({ db, clock }: CoreDeps) {
           reviewLogId: log.id,
           dueCount: await dueCountToday(tx, learner, now),
         });
+        await tx.insert(schema.xpEntry).values({
+          learnerId,
+          amount: XP_PER_REVIEWED_CARD,
+          kind: "review",
+          reviewLogId: log.id,
+          earnedAt: now,
+        });
+        return XP_PER_REVIEWED_CARD;
       });
     },
 
@@ -421,6 +430,9 @@ export function dailyReviews({ db, clock }: CoreDeps) {
           .update(schema.card)
           .set(reviveState(last.before))
           .where(eq(schema.card.id, last.cardId));
+        // The Rating never counted, so its XP goes; this is no XP taken back
+        // (ADR 0010). The ledger keeps XP when a review log goes otherwise.
+        await tx.delete(schema.xpEntry).where(eq(schema.xpEntry.reviewLogId, last.id));
         await tx.delete(schema.reviewLog).where(eq(schema.reviewLog.id, last.id));
         // A Studied Day made by this Rating goes with it.
         return true;

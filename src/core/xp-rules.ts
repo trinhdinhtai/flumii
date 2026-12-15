@@ -1,0 +1,28 @@
+/**
+ * How much XP (lá) each unit of learning earns: about 5 a minute of focused
+ * study. Both awarding XP and converting past learning use these, so the two
+ * never disagree. A Rating never changes the XP (ADR 0010).
+ */
+
+/** Each Card rated in Daily Review, whatever the Rating. */
+export const XP_PER_REVIEWED_CARD = 1;
+
+/** Each Word learned in a Learn Session lesson, remembered or missed. */
+export const XP_PER_LESSON_WORD = 4;
+
+/** Each Dictation Line typed in a completed Dictation Run. */
+export const XP_PER_DICTATION_LINE = 2;
+
+/** On top, for each of those typed right without seeing the answer. */
+export const XP_PER_DICTATION_LINE_TYPED_RIGHT = 1;
+
+/** Each Sentence of a Passage translated to the end. */
+export const XP_PER_SENTENCE = 3;
+
+/**
+ * The XP for doing again what the Learner has already completed: a
+ * Dictation Lesson, or a Passage in the same direction. Half, rounded down.
+ */
+export function xpForRedo(xp: number): number {
+  return Math.floor(xp / 2);
+}

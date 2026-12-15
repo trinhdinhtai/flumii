@@ -8,6 +8,7 @@ import { AccentContext, keycap, WordBack, WordFace } from "@/components/lesson";
 import { formatInterval } from "@/core/interval";
 import { cn } from "@/lib/utils";
 import { rateAction } from "./actions";
+import { useRoundXp } from "./round-xp";
 
 /**
  * One side of the Card. Both stack in one place and turn together; the
@@ -57,6 +58,7 @@ function Card({ item }: { item: ReviewItem }) {
   /** Ratings made of this Card, so it says the Word again when it comes straight back. */
   const [showings, setShowings] = useState(0);
   const [pending, startTransition] = useTransition();
+  const round = useRoundXp();
   const { word } = item;
 
   function flip() {
@@ -67,7 +69,7 @@ function Card({ item }: { item: ReviewItem }) {
   function rate(rating: Rating) {
     if (pending) return;
     startTransition(async () => {
-      await rateAction(item.wordId, rating);
+      round.rated(await rateAction(item.wordId, rating));
       // The same Card can come straight back: start face down at once, so
       // its answer never shows on the way round.
       setAnimate(false);

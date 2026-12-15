@@ -44,6 +44,13 @@ export function startOfNextDay(date: Date, timeZone: string): Date {
   return localMidnight(year, month, day + 1, timeZone);
 }
 
+/** When the week containing `date` starts in `timeZone`: 0:00 on its Monday. */
+export function startOfWeek(date: Date, timeZone: string): Date {
+  const today = localDate(date, timeZone);
+  const weekday = new Date(`${today}T00:00:00Z`).getUTCDay(); // 0 Sunday … 6 Saturday
+  return startOfLocalDate(addDays(today, -((weekday + 6) % 7)), timeZone);
+}
+
 /** The calendar date `date` falls on in `timeZone`, as `YYYY-MM-DD`. */
 export function localDate(date: Date, timeZone: string): string {
   const { year, month, day } = wallClock(date, timeZone);

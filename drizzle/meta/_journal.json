@@ -309,6 +309,13 @@
       "when": 1797234072891,
       "tag": "0043_song_line_start",
       "breakpoints": true
+    },
+    {
+      "idx": 44,
+      "version": "7",
+      "when": 1797299863674,
+      "tag": "0044_xp_entry",
+      "breakpoints": true
     }
   ]
 }

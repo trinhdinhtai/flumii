@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import {
   ChevronRight,
   Flame,
+  Leaf,
   Library,
   Shuffle,
   TextQuote,
@@ -11,7 +12,7 @@ import {
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
-import type { Progress as LearnerProgress } from "@/core";
+import type { Progress as LearnerProgress, Xp } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { PageSkeleton } from "@/components/loading";
@@ -32,9 +33,10 @@ export default function TodayPage() {
 
 async function Today() {
   const { user, learner } = await requireLearner();
-  const [progress, inProgress] = await Promise.all([
+  const [progress, inProgress, xp] = await Promise.all([
     core.progress(learner.id),
     core.decksInProgress(learner.id),
+    core.xp(learner.id),
   ]);
 
   return (
@@ -61,7 +63,7 @@ async function Today() {
           aria-label="Thành tích"
           className="flex flex-col gap-4 lg:col-start-2 lg:row-span-3 lg:row-start-1"
         >
-          <Streak progress={progress} />
+          <Streak progress={progress} xp={xp} />
         </aside>
 
         <div className="lg:col-start-1">
@@ -99,8 +101,11 @@ function FirstWords() {
   );
 }
 
-/** The Streak, whether today counts yet, and the Words learned so far. */
-function Streak({ progress }: { progress: LearnerProgress }) {
+/**
+ * The Streak, whether today counts yet, the lá earned today and this week,
+ * and the Words learned so far.
+ */
+function Streak({ progress, xp }: { progress: LearnerProgress; xp: Xp }) {
   const { streak, studiedToday, learnedWordCount } = progress;
   return (
     <section aria-labelledby="chuoi-ngay" className={`${panel} flex flex-col gap-4 p-5`}>
@@ -123,11 +128,28 @@ function Streak({ progress }: { progress: LearnerProgress }) {
           </p>
         </div>
       </div>
+      <dl className="grid grid-cols-2 gap-3 border-t pt-4">
+        <XpStat label="Hôm nay" xp={xp.today} />
+        <XpStat label="Tuần này" xp={xp.week} />
+      </dl>
       <p className="border-t pt-4 text-sm text-muted-foreground">
         <span className="font-medium text-foreground tabular-nums">{learnedWordCount}</span>{" "}
         từ đã học
       </p>
     </section>
+  );
+}
+
+/** The lá earned over a span, shown even when it is 0. */
+function XpStat({ label, xp }: { label: string; xp: number }) {
+  return (
+    <div className="flex flex-col gap-0.5">
+      <dt className="text-sm text-muted-foreground">{label}</dt>
+      <dd className="flex items-center gap-1.5 font-semibold tabular-nums">
+        <Leaf aria-hidden className="size-4 text-primary" />
+        {xp} lá
+      </dd>
+    </div>
   );
 }
 

@@ -384,6 +384,36 @@ export const studiedDay = pgTable(
 );
 
 /**
+ * The ledger of XP (lá): one row each time a Learner earns some, with what
+ * earned it. XP is kept, not worked out again from history, because deleting
+ * a Card or hiding a lesson must not lower anyone's total (ADR 0010): what
+ * earned it may go, leaving its reference empty, but the row stays.
+ */
+export const xpEntry = pgTable(
+  "xp_entry",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    amount: integer("amount").notNull(),
+    /** What kind of learning earned it; `conversion` is XP from before XP existed. */
+    kind: text("kind", {
+      enum: ["review", "lesson", "dictation", "translation", "conversion"],
+    }).notNull(),
+    /** The Daily Review Rating that earned it; undoing the Rating takes the row away. */
+    reviewLogId: uuid("review_log_id").references(() => reviewLog.id, {
+      onDelete: "set null",
+    }),
+    earnedAt: timestamp("earned_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [
+    index("xp_entry_learner_id_earned_at_idx").on(t.learnerId, t.earnedAt),
+    index("xp_entry_review_log_id_idx").on(t.reviewLogId),
+  ],
+);
+
+/**
  * A Passage: an English text with its Vietnamese translation, as Sentence
  * pairs. Learners only ever see published Passages.
  */
