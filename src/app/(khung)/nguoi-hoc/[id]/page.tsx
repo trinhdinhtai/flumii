@@ -9,6 +9,7 @@ import { Badge } from "@/components/ui/badge";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { lastActiveLabel, studyTimeParts } from "./labels";
+import { ShareProfileButton } from "./share-profile-button";
 
 export const metadata: Metadata = { title: "Hồ sơ · Flumii" };
 
@@ -67,13 +68,20 @@ async function ProfileView({ params }: { params: Props["params"] }) {
           </p>
         </div>
       </div>
-      {profile.relationship && (
-        <RelationshipButton
+      <div className="flex flex-wrap items-start gap-2">
+        {profile.relationship && (
+          <RelationshipButton
+            learnerId={profile.learnerId}
+            name={profile.name}
+            status={profile.relationship}
+          />
+        )}
+        <ShareProfileButton
           learnerId={profile.learnerId}
           name={profile.name}
-          status={profile.relationship}
+          isSelf={profile.isSelf}
         />
-      )}
+      </div>
       <dl className="grid grid-cols-2 gap-3">
         <Stat icon={<Flame aria-hidden className="size-4 text-primary" />} label="Chuỗi ngày học">
           {profile.streak}
