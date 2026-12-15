@@ -39,6 +39,7 @@ import {
 import { playFeedback } from "@/components/feedback-sound";
 import { finishLessonAction, markWordKnownAction, skipWordAction } from "@/app/tu-vung/learn-actions";
 import { SaveWordMenu } from "@/app/tu-vung/word-list-controls";
+import { XpEarned } from "@/components/xp-earned";
 
 
 /** What the session says of where its Words come from. */
@@ -105,7 +106,7 @@ export function LearnSessionView({
   /** Answers given so far, so each question gets fresh state. */
   const [answers, setAnswers] = useState(0);
   /** How the lesson just saved went, shown until the Learner goes on. */
-  const [finished, setFinished] = useState<LessonResult[] | null>(null);
+  const [finished, setFinished] = useState<{ results: LessonResult[]; xp: number } | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
   /** The Word whose meaning the Learner has uncovered; another Word starts covered. */
@@ -161,7 +162,7 @@ export function LearnSessionView({
         setPicked([]);
         if (outcome.ok) {
           setLeftToday((l) => l - results.length);
-          setFinished(results);
+          setFinished({ results, xp: outcome.xp });
           playFeedback("done");
         } else {
           setLeftToday(0);
@@ -226,7 +227,8 @@ export function LearnSessionView({
 
   if (finished) {
     const canLearnMore = queue.length > 0 && leftToday > 0;
-    const missed = finished.filter((r) => r.missed).length;
+    const { results, xp } = finished;
+    const missed = results.filter((r) => r.missed).length;
     return frame(
       null,
       <Message
@@ -235,11 +237,12 @@ export function LearnSessionView({
         celebrate
         description={
           missed > 0
-            ? `${finished.length} từ mới đã vào lịch ôn tập. ${missed} từ bạn còn nhầm sẽ được nhắc ôn sớm hơn.`
-            : `${finished.length} từ mới đã vào lịch ôn tập của bạn.`
+            ? `${results.length} từ mới đã vào lịch ôn tập. ${missed} từ bạn còn nhầm sẽ được nhắc ôn sớm hơn.`
+            : `${results.length} từ mới đã vào lịch ôn tập của bạn.`
         }
       >
-        <LessonResults results={finished} pool={pool} label="Các từ vừa học" />
+        <XpEarned xp={xp} />
+        <LessonResults results={results} pool={pool} label="Các từ vừa học" />
         <div className="flex flex-wrap justify-center gap-2">
           {canLearnMore && (
             <Button size="lg" className="h-11 px-6" onClick={() => setFinished(null)}>
