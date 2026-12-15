@@ -7,6 +7,7 @@ import { DictationSkeleton } from "@/components/loading";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { DictationLessonView } from "./dictation-lesson-view";
+import { StudyClock } from "@/components/study-clock";
 
 type Props = PageProps<"/luyen-chinh-ta/[bo]/[bai]">;
 
@@ -19,6 +20,7 @@ export const viewport: Viewport = { interactiveWidget: "resizes-content" };
 export default function DictationLessonPage({ params }: Props) {
   return (
     <main data-study-session className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-4 px-4 pt-4 pb-6 sm:px-6 lg:max-w-3xl">
+      <StudyClock />
       <Suspense fallback={<DictationSkeleton />}>
         <Lesson params={params} />
       </Suspense>

@@ -9,12 +9,14 @@ import { ReviewCard } from "./review-card";
 import { RoundXp, RoundXpProvider } from "./round-xp";
 import { UndoButton } from "./undo-button";
 import { PageSkeleton } from "@/components/loading";
+import { StudyClock } from "@/components/study-clock";
 
 export const metadata: Metadata = { title: "Ôn tập · Flumii" };
 
 export default function ReviewPage() {
   return (
     <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-4 px-4 pt-4 pb-6 sm:px-6">
+      <StudyClock />
       <Suspense fallback={<PageSkeleton />}>
         <Review />
       </Suspense>
