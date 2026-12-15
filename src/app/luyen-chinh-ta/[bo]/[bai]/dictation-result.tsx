@@ -5,6 +5,7 @@ import { useEffect, useRef, type ReactNode } from "react";
 import { PartyPopper } from "lucide-react";
 import { Message, SessionHeader } from "@/components/lesson";
 import { Button, buttonVariants } from "@/components/ui/button";
+import { XpEarned } from "@/components/xp-earned";
 import type { DictationLineState, OpenedDictationLesson } from "@/core";
 import { typedLineCount } from "./use-dictation-run";
 
@@ -13,6 +14,7 @@ export function DictationResult({
   lesson,
   outcomes,
   completions,
+  xp,
   celebrate,
   settled,
   notice,
@@ -22,6 +24,8 @@ export function DictationResult({
   lesson: OpenedDictationLesson;
   outcomes: DictationLineState[];
   completions: number;
+  /** The lá completing the run earned: 0 until its last line is saved, and when it was completed before this visit. */
+  xp: number;
   /** Whether the run was completed just now. */
   celebrate: boolean;
   /** Whether the run is all saved: until then the Learner stays, to see it if that fails. */
@@ -58,6 +62,7 @@ export function DictationResult({
           description={`${typedRight}/${typedLines} câu tự gõ đúng`}
           celebrate={celebrate}
         >
+          <XpEarned xp={xp} />
           {completions > 1 && (
             <p className="text-sm text-muted-foreground">Bạn đã hoàn thành bài này {completions} lần.</p>
           )}
