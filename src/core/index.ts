@@ -23,6 +23,7 @@ import { wordDefinitions, type DefinitionWriter } from "./word-definition";
 import { personalWords } from "./personal-word";
 import { wordLists } from "./word-list";
 import { xps } from "./xp";
+import { xpConversions } from "./xp-conversion";
 
 export type Db = PgDatabase<PgQueryResultHKT, typeof schema>;
 
@@ -70,6 +71,7 @@ export function createCore(deps: CoreDeps) {
     ...wordLists({ db, clock }),
     ...personalWords({ db, clock }),
     ...xps({ db, clock }),
+    ...xpConversions({ db, clock }),
 
     /** Returns the user's Learner, creating it with defaults on first sign-in. */
     async ensureLearner(userId: string): Promise<Learner> {
@@ -164,6 +166,7 @@ export type {
 } from "./passage";
 export type { Progress } from "./progress";
 export type { Xp } from "./xp";
+export type { XpConversion } from "./xp-conversion";
 export { learnerDisplayName, NAMELESS_LEARNER } from "./learner-name";
 export type { Profile } from "./profile";
 export type { Topic } from "./topic";
