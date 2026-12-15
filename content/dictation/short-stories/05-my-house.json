@@ -1,0 +1,864 @@
+{
+  "collection": "truyen-ngan",
+  "title": "Ngôi nhà của tôi",
+  "level": "A1",
+  "lines": [
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I live in a house.",
+      "vietnamese": "Tôi sống trong một ngôi nhà.",
+      "audio": "dictation/short-stories/my-house/01.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "live",
+          "uk": "lɪv",
+          "us": "lɪv"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My house is small.",
+      "vietnamese": "Nhà tôi nhỏ.",
+      "audio": "dictation/short-stories/my-house/02.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "small",
+          "uk": "smɔːl",
+          "us": "smɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My house has two bedrooms.",
+      "vietnamese": "Nhà tôi có hai phòng ngủ.",
+      "audio": "dictation/short-stories/my-house/03.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "bedrooms",
+          "uk": "ˈbedruːmz",
+          "us": "ˈbedruːmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My mom and dad sleep in one bedroom.",
+      "vietnamese": "Bố mẹ tôi ngủ ở một phòng.",
+      "audio": "dictation/short-stories/my-house/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "mom",
+          "spelling": "mum"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "mom",
+          "uk": "mɒm",
+          "us": "mɑːm"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "dad",
+          "uk": "dæd",
+          "us": "dæd"
+        },
+        {
+          "word": "sleep",
+          "uk": "sliːp",
+          "us": "sliːp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "bedroom",
+          "uk": "ˈbedruːm",
+          "us": "ˈbedruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My sister and I share the other bedroom.",
+      "vietnamese": "Tôi và chị gái ở chung phòng còn lại.",
+      "audio": "dictation/short-stories/my-house/05.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "sister",
+          "uk": "ˈsɪstə",
+          "us": "ˈsɪstɚ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "share",
+          "uk": "ʃeə",
+          "us": "ʃer"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "bedroom",
+          "uk": "ˈbedruːm",
+          "us": "ˈbedruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My house has a kitchen.",
+      "vietnamese": "Nhà tôi có một gian bếp.",
+      "audio": "dictation/short-stories/my-house/06.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "kitchen",
+          "uk": "ˈkɪtʃɪn",
+          "us": "ˈkɪtʃən"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My mom and dad cook dinner there every night.",
+      "vietnamese": "Tối nào bố mẹ tôi cũng nấu bữa tối ở đó.",
+      "audio": "dictation/short-stories/my-house/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "mom",
+          "spelling": "mum"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "mom",
+          "uk": "mɒm",
+          "us": "mɑːm"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "dad",
+          "uk": "dæd",
+          "us": "dæd"
+        },
+        {
+          "word": "cook",
+          "uk": "kʊk",
+          "us": "kʊk"
+        },
+        {
+          "word": "dinner",
+          "uk": "ˈdɪnə",
+          "us": "ˈdɪnɚ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "night",
+          "uk": "naɪt",
+          "us": "naɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My house has a living room.",
+      "vietnamese": "Nhà tôi có một phòng khách.",
+      "audio": "dictation/short-stories/my-house/08.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "living",
+          "uk": "ˈlɪvɪŋ",
+          "us": "ˈlɪvɪŋ"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My family watches television there every night.",
+      "vietnamese": "Tối nào cả nhà tôi cũng xem ti vi ở đó.",
+      "audio": "dictation/short-stories/my-house/09.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "family",
+          "uk": "ˈfæməli",
+          "us": "ˈfæməli"
+        },
+        {
+          "word": "watches",
+          "uk": "ˈwɒtʃɪz",
+          "us": "ˈwɑːtʃɪz"
+        },
+        {
+          "word": "television",
+          "uk": "ˈtelɪvɪʒn",
+          "us": "ˈteləvɪʒn"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "night",
+          "uk": "naɪt",
+          "us": "naɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My house has a big bathroom.",
+      "vietnamese": "Nhà tôi có một phòng tắm lớn.",
+      "audio": "dictation/short-stories/my-house/10.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "big",
+          "uk": "bɪɡ",
+          "us": "bɪɡ"
+        },
+        {
+          "word": "bathroom",
+          "uk": "ˈbɑːθruːm",
+          "us": "ˈbæθruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My house has a lot of closets.",
+      "vietnamese": "Nhà tôi có nhiều tủ âm tường.",
+      "audio": "dictation/short-stories/my-house/11.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "closets",
+          "uk": "ˈklɒzɪts",
+          "us": "ˈklɑːzɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My house has a basement.",
+      "vietnamese": "Nhà tôi có một tầng hầm.",
+      "audio": "dictation/short-stories/my-house/12.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "basement",
+          "uk": "ˈbeɪsmənt",
+          "us": "ˈbeɪsmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My dad has a workshop in the basement.",
+      "vietnamese": "Bố tôi có một xưởng nhỏ dưới tầng hầm.",
+      "audio": "dictation/short-stories/my-house/13.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "dad",
+          "uk": "dæd",
+          "us": "dæd"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "workshop",
+          "uk": "ˈwɜːkʃɒp",
+          "us": "ˈwɝːkʃɑːp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "basement",
+          "uk": "ˈbeɪsmənt",
+          "us": "ˈbeɪsmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My dad makes wood furniture.",
+      "vietnamese": "Bố tôi làm đồ nội thất bằng gỗ.",
+      "audio": "dictation/short-stories/my-house/14.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "dad",
+          "uk": "dæd",
+          "us": "dæd"
+        },
+        {
+          "word": "makes",
+          "uk": "meɪks",
+          "us": "meɪks"
+        },
+        {
+          "word": "wood",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "furniture",
+          "uk": "ˈfɜːnɪtʃə",
+          "us": "ˈfɝːnɪtʃɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My house does not have a second floor.",
+      "vietnamese": "Nhà tôi không có tầng hai.",
+      "audio": "dictation/short-stories/my-house/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "does not",
+          "spelling": "doesn't"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "second",
+          "uk": "ˈsekənd",
+          "us": "ˈsekənd"
+        },
+        {
+          "word": "floor",
+          "uk": "flɔː",
+          "us": "flɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My house has a garage.",
+      "vietnamese": "Nhà tôi có một nhà để xe.",
+      "audio": "dictation/short-stories/my-house/16.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "garage",
+          "uk": "ˈɡærɑːʒ",
+          "us": "ɡəˈrɑːʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My house has a big backyard.",
+      "vietnamese": "Nhà tôi có một sân sau rộng.",
+      "audio": "dictation/short-stories/my-house/17.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "big",
+          "uk": "bɪɡ",
+          "us": "bɪɡ"
+        },
+        {
+          "word": "backyard",
+          "uk": "ˌbækˈjɑːd",
+          "us": "ˌbækˈjɑːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My backyard has a maple tree.",
+      "vietnamese": "Sân sau nhà tôi có một cây phong.",
+      "audio": "dictation/short-stories/my-house/18.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "backyard",
+          "uk": "ˌbækˈjɑːd",
+          "us": "ˌbækˈjɑːrd"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "maple",
+          "uk": "ˈmeɪpl",
+          "us": "ˈmeɪpl"
+        },
+        {
+          "word": "tree",
+          "uk": "triː",
+          "us": "triː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My backyard has a swimming pool.",
+      "vietnamese": "Sân sau nhà tôi có một hồ bơi.",
+      "audio": "dictation/short-stories/my-house/19.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "backyard",
+          "uk": "ˌbækˈjɑːd",
+          "us": "ˌbækˈjɑːrd"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "swimming",
+          "uk": "ˈswɪmɪŋ",
+          "us": "ˈswɪmɪŋ"
+        },
+        {
+          "word": "pool",
+          "uk": "puːl",
+          "us": "puːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My backyard has a vegetable garden.",
+      "vietnamese": "Sân sau nhà tôi có một vườn rau.",
+      "audio": "dictation/short-stories/my-house/20.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "backyard",
+          "uk": "ˌbækˈjɑːd",
+          "us": "ˌbækˈjɑːrd"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "vegetable",
+          "uk": "ˈvedʒtəbl",
+          "us": "ˈvedʒtəbl"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My family likes our house.",
+      "vietnamese": "Gia đình tôi thích ngôi nhà của chúng tôi.",
+      "audio": "dictation/short-stories/my-house/21.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "family",
+          "uk": "ˈfæməli",
+          "us": "ˈfæməli"
+        },
+        {
+          "word": "likes",
+          "uk": "laɪks",
+          "us": "laɪks"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        }
+      ]
+    }
+  ]
+}

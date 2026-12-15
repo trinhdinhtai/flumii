@@ -9,7 +9,7 @@
  *
  *   pnpm db:import-dictation
  *
- * A file, e.g. content/dictation/short-stories/first-snowfall.json:
+ * A file, e.g. content/dictation/short-stories/01-first-snowfall.json:
  *
  *   {
  *     "collection": "truyen-ngan",          // the slug of a Dictation Collection

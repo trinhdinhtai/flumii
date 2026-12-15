@@ -1,0 +1,889 @@
+{
+  "collection": "truyen-ngan",
+  "title": "Lễ Tạ ơn",
+  "level": "A1",
+  "lines": [
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "We are having Thanksgiving at our house.",
+      "vietnamese": "Chúng tôi tổ chức lễ Tạ ơn ở nhà mình.",
+      "audio": "dictation/short-stories/thanksgiving/01.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "having",
+          "uk": "ˈhævɪŋ",
+          "us": "ˈhævɪŋ"
+        },
+        {
+          "word": "Thanksgiving",
+          "uk": "ˌθæŋksˈɡɪvɪŋ",
+          "us": "ˌθæŋksˈɡɪvɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My whole family is coming.",
+      "vietnamese": "Cả gia đình tôi đều đến.",
+      "audio": "dictation/short-stories/thanksgiving/02.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "whole",
+          "uk": "həʊl",
+          "us": "hoʊl"
+        },
+        {
+          "word": "family",
+          "uk": "ˈfæməli",
+          "us": "ˈfæməli"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "coming",
+          "uk": "ˈkʌmɪŋ",
+          "us": "ˈkʌmɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My parents bought a turkey.",
+      "vietnamese": "Bố mẹ tôi đã mua một con gà tây.",
+      "audio": "dictation/short-stories/thanksgiving/03.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "parents",
+          "uk": "ˈpeərənts",
+          "us": "ˈperənts"
+        },
+        {
+          "word": "bought",
+          "uk": "bɔːt",
+          "us": "bɑːt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "turkey",
+          "uk": "ˈtɜːki",
+          "us": "ˈtɝːki"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "It weighs 30 pounds.",
+      "vietnamese": "Nó nặng 30 pound.",
+      "audio": "dictation/short-stories/thanksgiving/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "30",
+          "spelling": "thirty"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "weighs",
+          "uk": "weɪz",
+          "us": "weɪz"
+        },
+        {
+          "word": "30",
+          "uk": "ˈθɜːti",
+          "us": "ˈθɝːt̬i"
+        },
+        {
+          "word": "pounds",
+          "uk": "paʊndz",
+          "us": "paʊndz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "It takes a long time to cook.",
+      "vietnamese": "Phải mất nhiều thời gian để nấu nó.",
+      "audio": "dictation/short-stories/thanksgiving/05.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "takes",
+          "uk": "teɪks",
+          "us": "teɪks"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "cook",
+          "uk": "kʊk",
+          "us": "kʊk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My mom wakes up early to cook the turkey.",
+      "vietnamese": "Mẹ tôi dậy sớm để nấu gà tây.",
+      "audio": "dictation/short-stories/thanksgiving/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "mom",
+          "spelling": "mum"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "mom",
+          "uk": "mɒm",
+          "us": "mɑːm"
+        },
+        {
+          "word": "wakes",
+          "uk": "weɪks",
+          "us": "weɪks"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "early",
+          "uk": "ˈɜːli",
+          "us": "ˈɝːli"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "cook",
+          "uk": "kʊk",
+          "us": "kʊk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "turkey",
+          "uk": "ˈtɜːki",
+          "us": "ˈtɝːki"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I clean the house with my dad.",
+      "vietnamese": "Tôi dọn nhà cùng bố.",
+      "audio": "dictation/short-stories/thanksgiving/07.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "clean",
+          "uk": "kliːn",
+          "us": "kliːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "dad",
+          "uk": "dæd",
+          "us": "dæd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The house smells good.",
+      "vietnamese": "Căn nhà thơm phức.",
+      "audio": "dictation/short-stories/thanksgiving/08.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "smells",
+          "uk": "smelz",
+          "us": "smelz"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "We help Mom in the kitchen.",
+      "vietnamese": "Chúng tôi phụ mẹ trong bếp.",
+      "audio": "dictation/short-stories/thanksgiving/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Mom",
+          "spelling": "Mum"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "Mom",
+          "uk": "mɒm",
+          "us": "mɑːm"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "kitchen",
+          "uk": "ˈkɪtʃɪn",
+          "us": "ˈkɪtʃən"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I peel potatoes and carrots.",
+      "vietnamese": "Tôi gọt khoai tây và cà rốt.",
+      "audio": "dictation/short-stories/thanksgiving/10.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "peel",
+          "uk": "piːl",
+          "us": "piːl"
+        },
+        {
+          "word": "potatoes",
+          "uk": "pəˈteɪtəʊz",
+          "us": "pəˈteɪtoʊz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "carrots",
+          "uk": "ˈkærəts",
+          "us": "ˈkerəts"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My dad makes pumpkin pies.",
+      "vietnamese": "Bố tôi làm bánh bí ngô.",
+      "audio": "dictation/short-stories/thanksgiving/11.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "dad",
+          "uk": "dæd",
+          "us": "dæd"
+        },
+        {
+          "word": "makes",
+          "uk": "meɪks",
+          "us": "meɪks"
+        },
+        {
+          "word": "pumpkin",
+          "uk": "ˈpʌmpkɪn",
+          "us": "ˈpʌmpkɪn"
+        },
+        {
+          "word": "pies",
+          "uk": "paɪz",
+          "us": "paɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My mom cooks squash.",
+      "vietnamese": "Mẹ tôi nấu bí.",
+      "audio": "dictation/short-stories/thanksgiving/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "mom",
+          "spelling": "mum"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "mom",
+          "uk": "mɒm",
+          "us": "mɑːm"
+        },
+        {
+          "word": "cooks",
+          "uk": "kʊks",
+          "us": "kʊks"
+        },
+        {
+          "word": "squash",
+          "uk": "skwɒʃ",
+          "us": "skwɑːʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I help my mom make stuffing.",
+      "vietnamese": "Tôi giúp mẹ làm nhân nhồi.",
+      "audio": "dictation/short-stories/thanksgiving/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "mom",
+          "spelling": "mum"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "mom",
+          "uk": "mɒm",
+          "us": "mɑːm"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "stuffing",
+          "uk": "ˈstʌfɪŋ",
+          "us": "ˈstʌfɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I mix the bread and spices.",
+      "vietnamese": "Tôi trộn bánh mì với gia vị.",
+      "audio": "dictation/short-stories/thanksgiving/14.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "mix",
+          "uk": "mɪks",
+          "us": "mɪks"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bread",
+          "uk": "bred",
+          "us": "bred"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "spices",
+          "uk": "ˈspaɪsɪz",
+          "us": "ˈspaɪsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "We make good stuffing.",
+      "vietnamese": "Chúng tôi làm món nhân nhồi rất ngon.",
+      "audio": "dictation/short-stories/thanksgiving/15.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "stuffing",
+          "uk": "ˈstʌfɪŋ",
+          "us": "ˈstʌfɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "It goes inside the turkey.",
+      "vietnamese": "Nó được nhồi vào trong con gà tây.",
+      "audio": "dictation/short-stories/thanksgiving/16.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "goes",
+          "uk": "ɡəʊz",
+          "us": "ɡoʊz"
+        },
+        {
+          "word": "inside",
+          "uk": "ˌɪnˈsaɪd",
+          "us": "ˌɪnˈsaɪd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "turkey",
+          "uk": "ˈtɜːki",
+          "us": "ˈtɝːki"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "We put on nice clothes.",
+      "vietnamese": "Chúng tôi mặc quần áo đẹp.",
+      "audio": "dictation/short-stories/thanksgiving/17.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "nice",
+          "uk": "naɪs",
+          "us": "naɪs"
+        },
+        {
+          "word": "clothes",
+          "uk": "kləʊðz",
+          "us": "kloʊðz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "I set the table.",
+      "vietnamese": "Tôi dọn bàn ăn.",
+      "audio": "dictation/short-stories/thanksgiving/18.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "table",
+          "uk": "ˈteɪbl",
+          "us": "ˈteɪbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My dad carves the turkey.",
+      "vietnamese": "Bố tôi lạng thịt gà tây.",
+      "audio": "dictation/short-stories/thanksgiving/19.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "dad",
+          "uk": "dæd",
+          "us": "dæd"
+        },
+        {
+          "word": "carves",
+          "uk": "kɑːvz",
+          "us": "kɑːrvz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "turkey",
+          "uk": "ˈtɜːki",
+          "us": "ˈtɝːki"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "My mom makes the gravy.",
+      "vietnamese": "Mẹ tôi làm nước sốt.",
+      "audio": "dictation/short-stories/thanksgiving/20.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "mom",
+          "spelling": "mum"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "mom",
+          "uk": "mɒm",
+          "us": "mɑːm"
+        },
+        {
+          "word": "makes",
+          "uk": "meɪks",
+          "us": "meɪks"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "gravy",
+          "uk": "ˈɡreɪvi",
+          "us": "ˈɡreɪvi"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Our relatives arrive.",
+      "vietnamese": "Họ hàng của chúng tôi đến.",
+      "audio": "dictation/short-stories/thanksgiving/21.mp3",
+      "pronunciations": [
+        {
+          "word": "Our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "relatives",
+          "uk": "ˈrelətɪvz",
+          "us": "ˈrelətɪvz"
+        },
+        {
+          "word": "arrive",
+          "uk": "əˈraɪv",
+          "us": "əˈraɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "We say \"thank you\" for all we have.",
+      "vietnamese": "Chúng tôi nói \"cảm ơn\" vì tất cả những gì mình có.",
+      "audio": "dictation/short-stories/thanksgiving/22.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "We eat and eat.",
+      "vietnamese": "Chúng tôi ăn mãi không thôi.",
+      "audio": "dictation/short-stories/thanksgiving/23.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "eat",
+          "uk": "iːt",
+          "us": "iːt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "It is a good Thanksgiving.",
+      "vietnamese": "Đó là một lễ Tạ ơn tuyệt vời.",
+      "audio": "dictation/short-stories/thanksgiving/24.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "Thanksgiving",
+          "uk": "ˌθæŋksˈɡɪvɪŋ",
+          "us": "ˌθæŋksˈɡɪvɪŋ"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,768 @@
+{
+  "collection": "truyen-ngan",
+  "title": "Học lái xe",
+  "level": "A2",
+  "lines": [
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Amy is 16 years old.",
+      "vietnamese": "Amy 16 tuổi.",
+      "audio": "dictation/short-stories/learning-how-to-drive/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "16",
+          "spelling": "sixteen"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Amy",
+          "uk": "ˈeɪmi",
+          "us": "ˈeɪmi"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "16",
+          "uk": "ˌsɪksˈtiːn",
+          "us": "ˌsɪksˈtiːn"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "old",
+          "uk": "əʊld",
+          "us": "oʊld"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "She lives in a small town.",
+      "vietnamese": "Cô ấy sống ở một thị trấn nhỏ.",
+      "audio": "dictation/short-stories/learning-how-to-drive/02.mp3",
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "lives",
+          "uk": "laɪvz",
+          "us": "laɪvz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "small",
+          "uk": "smɔːl",
+          "us": "smɑːl"
+        },
+        {
+          "word": "town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Amy is learning how to drive.",
+      "vietnamese": "Amy đang học lái xe.",
+      "audio": "dictation/short-stories/learning-how-to-drive/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Amy",
+          "uk": "ˈeɪmi",
+          "us": "ˈeɪmi"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "learning",
+          "uk": "ˈlɜːnɪŋ",
+          "us": "ˈlɝːnɪŋ"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "drive",
+          "uk": "draɪv",
+          "us": "draɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Amy's dad is giving her lessons.",
+      "vietnamese": "Bố của Amy đang dạy cô ấy.",
+      "audio": "dictation/short-stories/learning-how-to-drive/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Amy's",
+          "uk": "ˈeɪmiz",
+          "us": "ˈeɪmiz"
+        },
+        {
+          "word": "dad",
+          "uk": "dæd",
+          "us": "dæd"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "giving",
+          "uk": "ˈɡɪvɪŋ",
+          "us": "ˈɡɪvɪŋ"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "lessons",
+          "uk": "ˈlesnz",
+          "us": "ˈlesnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Amy's dad's name is Howard.",
+      "vietnamese": "Bố của Amy tên là Howard.",
+      "audio": "dictation/short-stories/learning-how-to-drive/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "name is",
+          "spelling": "name's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Amy's",
+          "uk": "ˈeɪmiz",
+          "us": "ˈeɪmiz"
+        },
+        {
+          "word": "dad's",
+          "uk": "dædz",
+          "us": "dædz"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Howard",
+          "uk": "ˈhaʊəd",
+          "us": "ˈhaʊɚd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Amy has had three lessons.",
+      "vietnamese": "Amy đã học ba buổi.",
+      "audio": "dictation/short-stories/learning-how-to-drive/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Amy",
+          "uk": "ˈeɪmi",
+          "us": "ˈeɪmi"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "lessons",
+          "uk": "ˈlesnz",
+          "us": "ˈlesnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Amy and her dad argue during the lessons.",
+      "vietnamese": "Amy và bố cãi nhau trong các buổi học.",
+      "audio": "dictation/short-stories/learning-how-to-drive/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Amy",
+          "uk": "ˈeɪmi",
+          "us": "ˈeɪmi"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "dad",
+          "uk": "dæd",
+          "us": "dæd"
+        },
+        {
+          "word": "argue",
+          "uk": "ˈɑːɡjuː",
+          "us": "ˈɑːrɡjuː"
+        },
+        {
+          "word": "during",
+          "uk": "ˈdjʊərɪŋ",
+          "us": "ˈdʊrɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "lessons",
+          "uk": "ˈlesnz",
+          "us": "ˈlesnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Amy's mom is giving her driving lessons.",
+      "vietnamese": "Mẹ của Amy đang dạy cô ấy lái xe.",
+      "audio": "dictation/short-stories/learning-how-to-drive/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "mom",
+          "spelling": "mum"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Amy's",
+          "uk": "ˈeɪmiz",
+          "us": "ˈeɪmiz"
+        },
+        {
+          "word": "mom",
+          "uk": "mɒm",
+          "us": "mɑːm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "giving",
+          "uk": "ˈɡɪvɪŋ",
+          "us": "ˈɡɪvɪŋ"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "driving",
+          "uk": "ˈdraɪvɪŋ",
+          "us": "ˈdraɪvɪŋ"
+        },
+        {
+          "word": "lessons",
+          "uk": "ˈlesnz",
+          "us": "ˈlesnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Amy's mom's name is Jane.",
+      "vietnamese": "Mẹ của Amy tên là Jane.",
+      "audio": "dictation/short-stories/learning-how-to-drive/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "name is",
+          "spelling": "name's"
+        },
+        {
+          "phrase": "mom's",
+          "spelling": "mum's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Amy's",
+          "uk": "ˈeɪmiz",
+          "us": "ˈeɪmiz"
+        },
+        {
+          "word": "mom's",
+          "uk": "mɒmz",
+          "us": "mɑːmz"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Jane",
+          "uk": "dʒeɪn",
+          "us": "dʒeɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Jane has given Amy a lesson.",
+      "vietnamese": "Jane đã dạy Amy một buổi.",
+      "audio": "dictation/short-stories/learning-how-to-drive/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Jane",
+          "uk": "dʒeɪn",
+          "us": "dʒeɪn"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "given",
+          "uk": "ˈɡɪvn",
+          "us": "ˈɡɪvn"
+        },
+        {
+          "word": "Amy",
+          "uk": "ˈeɪmi",
+          "us": "ˈeɪmi"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lesson",
+          "uk": "ˈlesn",
+          "us": "ˈlesn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Jane has decided to stop giving Amy lessons.",
+      "vietnamese": "Jane đã quyết định thôi dạy Amy.",
+      "audio": "dictation/short-stories/learning-how-to-drive/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Jane",
+          "uk": "dʒeɪn",
+          "us": "dʒeɪn"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "decided",
+          "uk": "dɪˈsaɪdɪd",
+          "us": "dɪˈsaɪdɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "stop",
+          "uk": "stɒp",
+          "us": "stɑːp"
+        },
+        {
+          "word": "giving",
+          "uk": "ˈɡɪvɪŋ",
+          "us": "ˈɡɪvɪŋ"
+        },
+        {
+          "word": "Amy",
+          "uk": "ˈeɪmi",
+          "us": "ˈeɪmi"
+        },
+        {
+          "word": "lessons",
+          "uk": "ˈlesnz",
+          "us": "ˈlesnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Jane and Amy argue during the lessons too.",
+      "vietnamese": "Jane và Amy cũng cãi nhau trong các buổi học.",
+      "audio": "dictation/short-stories/learning-how-to-drive/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Jane",
+          "uk": "dʒeɪn",
+          "us": "dʒeɪn"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Amy",
+          "uk": "ˈeɪmi",
+          "us": "ˈeɪmi"
+        },
+        {
+          "word": "argue",
+          "uk": "ˈɑːɡjuː",
+          "us": "ˈɑːrɡjuː"
+        },
+        {
+          "word": "during",
+          "uk": "ˈdjʊərɪŋ",
+          "us": "ˈdʊrɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "lessons",
+          "uk": "ˈlesnz",
+          "us": "ˈlesnz"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Amy's parents call a driving school.",
+      "vietnamese": "Bố mẹ Amy gọi cho một trường dạy lái xe.",
+      "audio": "dictation/short-stories/learning-how-to-drive/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Amy's",
+          "uk": "ˈeɪmiz",
+          "us": "ˈeɪmiz"
+        },
+        {
+          "word": "parents",
+          "uk": "ˈpeərənts",
+          "us": "ˈperənts"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "driving",
+          "uk": "ˈdraɪvɪŋ",
+          "us": "ˈdraɪvɪŋ"
+        },
+        {
+          "word": "school",
+          "uk": "skuːl",
+          "us": "skuːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Amy is going to get lessons from a professional.",
+      "vietnamese": "Amy sẽ học với một người dạy chuyên nghiệp.",
+      "audio": "dictation/short-stories/learning-how-to-drive/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Amy",
+          "uk": "ˈeɪmi",
+          "us": "ˈeɪmi"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "lessons",
+          "uk": "ˈlesnz",
+          "us": "ˈlesnz"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "professional",
+          "uk": "prəˈfeʃənl",
+          "us": "prəˈfeʃənl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The classes cost $300 for 10 lessons.",
+      "vietnamese": "Khóa học có giá 300 đô la cho 10 buổi.",
+      "audio": "dictation/short-stories/learning-how-to-drive/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "10",
+          "spelling": "ten"
+        },
+        {
+          "phrase": "$300",
+          "spelling": "300 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "classes",
+          "uk": "ˈklɑːsɪz",
+          "us": "ˈklæsɪz"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        },
+        {
+          "word": "300",
+          "uk": "θriː",
+          "us": "ˈhʌndrəd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "10",
+          "uk": "ten",
+          "us": "ten"
+        },
+        {
+          "word": "lessons",
+          "uk": "ˈlesnz",
+          "us": "ˈlesnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The lessons are very good.",
+      "vietnamese": "Các buổi học rất tốt.",
+      "audio": "dictation/short-stories/learning-how-to-drive/16.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "lessons",
+          "uk": "ˈlesnz",
+          "us": "ˈlesnz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Amy learns how to drive.",
+      "vietnamese": "Amy học được cách lái xe.",
+      "audio": "dictation/short-stories/learning-how-to-drive/17.mp3",
+      "pronunciations": [
+        {
+          "word": "Amy",
+          "uk": "ˈeɪmi",
+          "us": "ˈeɪmi"
+        },
+        {
+          "word": "learns",
+          "uk": "lɜːnz",
+          "us": "lɝːnz"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "drive",
+          "uk": "draɪv",
+          "us": "draɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Amy gets her licence.",
+      "vietnamese": "Amy có bằng lái.",
+      "audio": "dictation/short-stories/learning-how-to-drive/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "licence",
+          "spelling": "license"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Amy",
+          "uk": "ˈeɪmi",
+          "us": "ˈeɪmi"
+        },
+        {
+          "word": "gets",
+          "uk": "ɡets",
+          "us": "ɡets"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "licence",
+          "uk": "ˈlaɪsns",
+          "us": "ˈlaɪsns"
+        }
+      ]
+    }
+  ]
+}
