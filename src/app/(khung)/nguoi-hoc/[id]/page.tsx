@@ -79,7 +79,11 @@ async function ProfileView({ params }: { params: Props["params"] }) {
           />
         )}
         {profile.isSelf && (
-          <EditProfileButton name={profile.name === NAMELESS_LEARNER ? "" : profile.name} />
+          <EditProfileButton
+            name={profile.name === NAMELESS_LEARNER ? "" : profile.name}
+            image={profile.image}
+            canUpload={core.canUploadAvatar()}
+          />
         )}
         <ShareProfileButton
           learnerId={profile.learnerId}
