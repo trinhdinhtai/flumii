@@ -5,6 +5,7 @@ import "./globals.css";
 import { OfflineNotice, RegisterServiceWorker } from "@/components/connection";
 import { ThemeProvider } from "@/components/theme";
 import { themeColor } from "./manifest";
+import { DESCRIPTION, SLOGAN } from "./slogan";
 import { DeckSidebarScript } from "@/app/tu-vung/deck-sidebar-script";
 
 // Designed for Vietnamese: diacritics sit cleanly at every weight.
@@ -33,8 +34,13 @@ const googleSansCode = Google_Sans_Code({
 });
 
 export const metadata: Metadata = {
-  title: "Flumii",
-  description: "Học từ vựng tiếng Anh công việc bằng lặp lại ngắt quãng",
+  // The app's own origin, so og:image is an absolute URL: Facebook and
+  // Messenger drop a relative one and show the link with no picture.
+  metadataBase: process.env.BETTER_AUTH_URL ? new URL(process.env.BETTER_AUTH_URL) : undefined,
+  title: `Flumii - ${SLOGAN}`,
+  description: DESCRIPTION,
+  // og:title and og:description come from each page's own title and description.
+  openGraph: { type: "website", siteName: "Flumii", locale: "vi_VN" },
   // Added to the home screen on iOS, Flumii opens full screen like an app.
   appleWebApp: { capable: true, title: "Flumii", statusBarStyle: "default" },
 };
