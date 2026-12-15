@@ -341,13 +341,14 @@ describe("Keeping a Dictation Run", () => {
     const { core, learnerId, addLesson } = await setUp();
     const lessonId = await addLesson({}, "published", [line({ english: "It's Anna." }), line({ english: "Bye." })]);
 
-    const saved = await core.saveDictationLine(
+    const { xp, ...saved } = (await core.saveDictationLine(
       learnerId,
       { lessonId, run: 1, position: 0 },
       { outcome: "typed-right", typed: "its anna" },
-    );
+    ))!;
 
     expect(saved).toEqual({ run: 1, completions: 0, outcomes: ["typed-right", null] });
+    expect(xp).toBe(0);
     expect((await core.openDictationLesson(learnerId, lessonId))!.progress).toEqual(saved);
   });
 
@@ -389,7 +390,7 @@ describe("Keeping a Dictation Run", () => {
     const { saveRight, saveSeen, progress } = await startLesson(["One.", "Two."]);
 
     await saveRight(1, "two");
-    expect(await saveSeen(0)).toEqual({ run: 1, completions: 1, outcomes: ["answer-seen", "typed-right"] });
+    expect(await saveSeen(0)).toMatchObject({ run: 1, completions: 1, outcomes: ["answer-seen", "typed-right"] });
 
     expect(await progress()).toEqual({ run: 1, completions: 1, outcomes: ["answer-seen", "typed-right"] });
   });
@@ -416,10 +417,11 @@ describe("Keeping a Dictation Run", () => {
 
   it("begins no new run when a line of a completed one is saved again", async () => {
     const { saveRight, saveSeen, progress } = await startLesson(["One."]);
-    const saved = await saveRight(0, "one");
+    const { xp, ...saved } = (await saveRight(0, "one"))!;
+    expect(xp).toBe(3);
 
-    expect(await saveRight(0, "one")).toEqual(saved);
-    expect(await saveSeen(0)).toEqual(saved);
+    expect(await saveRight(0, "one")).toEqual({ ...saved, xp: 0 });
+    expect(await saveSeen(0)).toEqual({ ...saved, xp: 0 });
     expect(await progress()).toEqual(saved);
   });
 

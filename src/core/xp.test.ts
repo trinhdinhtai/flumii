@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { RATINGS, type Rating } from ".";
-import { createTestCore, deckFile as deck } from "./testing";
+import { createFakeWordAudio, createTestCore, deckFile as deck } from "./testing";
 
 // Learners default to Asia/Ho_Chi_Minh (UTC+7): their day starts at 17:00 UTC.
 // 2026-11-30 is a Monday.
@@ -210,5 +210,143 @@ describe("XP (lá) from Daily Review", () => {
       // 4 lá came from the lesson, the week before.
       expect(await xp()).toEqual({ today: 0, week: 0, total: 5 });
     });
+  });
+});
+
+/** A Learner, and an Operator who publishes Dictation Lessons and Song Lessons for them. */
+async function dictationSetup() {
+  const test = await createTestCore({ now: mondayMorning, wordAudio: createFakeWordAudio().wordAudio });
+  const operator = await test.signInOperator();
+  const learner = await test.core.ensureLearner(await test.signUp("lan@example.com"));
+
+  /** Publishes a Dictation Lesson with a line for each English text. */
+  async function publishLesson(english: string[]) {
+    const { id: collectionId } = (await operator.getDictationCollection("hoi-thoai"))!;
+    const id = await operator.createDictationLesson({ collectionId, title: "At the café", level: "A2" });
+    for (const text of english) {
+      await operator.addDictationLine(id, {
+        speaker: "Anna",
+        voice: "female",
+        english: text,
+        vietnamese: "Một câu.",
+        acceptedSpellings: [],
+      });
+    }
+    await operator.generateDictationAudio(id);
+    expect(await operator.publishDictationLesson(id)).toEqual({ published: true });
+    return id;
+  }
+
+  /** Publishes a Song Lesson, a line for each line of `lyrics`. */
+  async function publishSong(lyrics: string[]) {
+    const id = await operator.createSongLesson({
+      youtubeLink: "https://www.youtube.com/watch?v=YQHsXMglC9A",
+      title: "Hello",
+      artist: "Adele",
+      level: "B1",
+      lyrics: lyrics.join("\n"),
+    });
+    for (const [position, english] of lyrics.entries()) {
+      await operator.editSongLine(id, position, { english, vietnamese: "Một dòng.", acceptedSpellings: [] });
+    }
+    await operator.setSongLineStarts(id, lyrics.map((_, i) => i * 1000));
+    expect(await operator.publishDictationLesson(id)).toEqual({ published: true });
+    return id;
+  }
+
+  /**
+   * Saves the line at `position` of run `run`, typed right as `typed`, or
+   * with its answer seen when `typed` is null; returns the XP it earned.
+   */
+  async function save(lessonId: string, run: number, position: number, typed: string | null) {
+    const saved = await test.core.saveDictationLine(
+      learner.id,
+      { lessonId, run, position },
+      typed === null ? { outcome: "answer-seen" } : { outcome: "typed-right", typed },
+    );
+    return saved!.xp;
+  }
+
+  /** Does run `run` of the lesson, line by line, typed right where `typed` has text; returns the XP of the last save. */
+  async function doRun(lessonId: string, run: number, typed: (string | null)[]) {
+    let earned = 0;
+    for (const [position, text] of typed.entries()) earned = await save(lessonId, run, position, text);
+    return earned;
+  }
+
+  const xp = () => test.core.xp(learner.id);
+
+  return { ...test, learner, publishLesson, publishSong, save, doRun, xp };
+}
+
+const TEN = ["One.", "Two.", "Three.", "Four.", "Five.", "Six.", "Seven.", "Eight.", "Nine.", "Ten."];
+const SIX_RIGHT_FOUR_SEEN = ["one", "two", "three", "four", "five", "six", null, null, null, null];
+
+describe("XP (lá) from Dictation", () => {
+  it("gives 2 lá for each line of a completed run, and 1 more for each typed right", async () => {
+    const { publishLesson, doRun, xp } = await dictationSetup();
+    const lessonId = await publishLesson(TEN);
+
+    expect(await doRun(lessonId, 1, SIX_RIGHT_FOUR_SEEN)).toBe(26);
+
+    expect(await xp()).toEqual({ today: 26, week: 26, total: 26 });
+  });
+
+  it("gives nothing for the repeated lines of a Song Lesson, which are not typed", async () => {
+    const { publishSong, save, xp } = await dictationSetup();
+    // The third line repeats the first, so only two are typed.
+    const lessonId = await publishSong(["Hello, it's me", "I was wondering", "hello its me!"]);
+
+    expect(await save(lessonId, 1, 0, "hello its me")).toBe(0);
+    expect(await save(lessonId, 1, 1, null)).toBe(5);
+
+    expect(await xp()).toEqual({ today: 5, week: 5, total: 5 });
+  });
+
+  it("gives half, rounded down, for completing the lesson again, the lá for lines typed right too", async () => {
+    const { publishLesson, doRun, xp } = await dictationSetup();
+    const lessonId = await publishLesson(["One.", "Two.", "Three."]);
+    await doRun(lessonId, 1, [null, null, null]);
+
+    expect(await doRun(lessonId, 2, ["one", "two", null])).toBe(4);
+    expect(await doRun(lessonId, 3, ["one", "two", "three"])).toBe(4);
+
+    expect(await xp()).toEqual({ today: 14, week: 14, total: 14 });
+  });
+
+  it("counts the first completed run as the first, after a run left half done", async () => {
+    const { publishLesson, save, doRun, xp, clock } = await dictationSetup();
+    const lessonId = await publishLesson(TEN);
+    await save(lessonId, 1, 0, "one");
+    await save(lessonId, 1, 1, null);
+
+    // Days later, the Learner goes on with the run they left.
+    clock.set(new Date("2026-12-02T01:00:00Z"));
+    expect(await doRun(lessonId, 1, SIX_RIGHT_FOUR_SEEN)).toBe(25);
+
+    expect(await xp()).toEqual({ today: 25, week: 25, total: 25 });
+  });
+
+  it("gives nothing for redoing only the lines whose answer was seen, as that saves no run", async () => {
+    const { core, learner, publishLesson, doRun, xp } = await dictationSetup();
+    const lessonId = await publishLesson(TEN);
+    await doRun(lessonId, 1, SIX_RIGHT_FOUR_SEEN);
+
+    // Redoing the seen lines happens in the browser only: the run stays as it was.
+    expect((await core.openDictationLesson(learner.id, lessonId))!.progress).toMatchObject({ run: 1, completions: 1 });
+
+    expect(await xp()).toEqual({ today: 26, week: 26, total: 26 });
+  });
+
+  it("gives the lá once, as the run is completed, however often its lines are saved again", async () => {
+    const { publishLesson, save, doRun, xp } = await dictationSetup();
+    const lessonId = await publishLesson(["One.", "Two."]);
+    expect(await save(lessonId, 1, 0, "one")).toBe(0);
+    expect(await save(lessonId, 1, 1, "two")).toBe(6);
+
+    expect(await doRun(lessonId, 1, ["one", "two"])).toBe(0);
+    expect(await save(lessonId, 1, 1, null)).toBe(0);
+
+    expect(await xp()).toEqual({ today: 6, week: 6, total: 6 });
   });
 });
