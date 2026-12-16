@@ -6,14 +6,14 @@ import {
   useRef,
   useState,
   type KeyboardEvent,
-  type MouseEvent,
   type ReactNode,
 } from "react";
-import { BookA, CircleCheck } from "lucide-react";
+import { BookA, Volume2 } from "lucide-react";
 import type { DictionaryWord } from "@/core";
-import { ACCENTS, Ipa } from "@/app/ipa";
+import { ACCENTS } from "@/app/ipa";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 import {
   Command,
   CommandEmpty,
@@ -23,7 +23,7 @@ import {
   CommandList,
 } from "@/components/ui/command";
 import { matchAt, useLookUp } from "@/components/use-look-up";
-import { WordAudioButton } from "@/components/word-audio-button";
+import { playAudio } from "@/components/word-audio-button";
 import { WordExample } from "@/components/word-example";
 import { cn } from "@/lib/utils";
 
@@ -88,6 +88,7 @@ export function WordSearch({
     <Command
       shouldFilter={false}
       vimBindings={false}
+      disablePointerSelection
       label="Tra từ điển"
       className="**:data-[slot=input-group]:h-11!"
     >
@@ -131,19 +132,20 @@ export function WordSearch({
   );
 }
 
-/** A tag of two letters, as small as the EN and VI of LanguageLines. */
-const TAG = "h-4 w-6 px-0 text-[0.625rem] font-semibold tracking-wide text-muted-foreground";
+/**
+ * What a card says of its Word beside the term: a filled, square tag, apart
+ * from the outlined pills to press. Its fill shows on a chosen card too.
+ */
+const TAG =
+  "h-4.5 rounded-[5px] bg-foreground/10 px-1.5 text-[0.6875rem] leading-none font-medium text-foreground/80";
 
 /**
- * For the buttons on a card: what happens in them, and in the menu and
- * dialogs they open, is not the list's. Escape still closes the dialog.
+ * For the buttons on a card: the keys pressed in them, and in the menu and
+ * dialogs they open, are not the list's. Escape still closes the dialog.
  */
-const OWN_EVENTS = {
-  onClick: (event: MouseEvent) => event.stopPropagation(),
-  onKeyDown: (event: KeyboardEvent) => {
-    if (event.key !== "Escape") event.stopPropagation();
-  },
-};
+function keepKeys(event: KeyboardEvent) {
+  if (event.key !== "Escape") event.stopPropagation();
+}
 
 /**
  * A Word found: how it is written, said, what it means and an example, and
@@ -165,68 +167,111 @@ const WordCard = memo(function WordCard({
     <CommandItem
       value={word.id}
       onSelect={() => save.current?.querySelector("button")?.click()}
-      // The last is the tick shadcn puts in every item, which a card has no use for.
-      className="items-start gap-1 bg-card py-2.5 pr-2 pl-3 ring-1 ring-foreground/10 ring-inset [&>svg:last-child]:hidden"
+      // Not a button: it does not light up, and only the arrow keys mark it.
+      // The last is the tick shadcn puts in every item, of no use here.
+      className="bg-card p-0 ring-1 ring-foreground/10 ring-inset data-selected:bg-card data-selected:ring-foreground/30 [&>svg:last-child]:hidden"
     >
-      <span className="flex min-w-0 flex-1 flex-col gap-0.5">
-        <span className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
-          <span lang="en" className="text-base leading-snug font-medium break-words">
-            <Matched term={word.term} sought={sought} />
+      {/* A click goes no further than this, so it does not choose the item. */}
+      <span
+        onClick={(event) => event.stopPropagation()}
+        className="flex min-w-0 flex-1 cursor-auto flex-col p-3 pl-4 select-text"
+      >
+        <span className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+          <span className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1">
+            <span lang="en" className="text-lg leading-tight font-semibold break-words">
+              <Matched term={word.term} sought={sought} />
+            </span>
+            <span className="text-xs text-muted-foreground">
+              {partOfSpeechLabel(word.partOfSpeech)}
+            </span>
+            {word.level && (
+              <Badge variant="secondary" className={TAG}>
+                <span className="sr-only">Trình độ </span>
+                {word.level}
+              </Badge>
+            )}
+            {word.learned && (
+              <Badge variant="secondary" className={TAG}>
+                Đã học
+              </Badge>
+            )}
+            {word.personal && (
+              <Badge variant="secondary" className={TAG}>
+                Từ tự thêm
+              </Badge>
+            )}
           </span>
-          <span className="text-xs text-muted-foreground">
-            {partOfSpeechLabel(word.partOfSpeech)}
+          {/* Beside the term where there is room, else on a line of its own. */}
+          <span
+            onKeyDown={keepKeys}
+            className="flex flex-wrap gap-1.5 empty:hidden max-sm:order-last max-sm:basis-full"
+          >
+            {ACCENTS.map((accent) => (
+              <Pronunciation key={accent.accent} word={word} {...accent} />
+            ))}
           </span>
-          {word.level && (
-            <Badge variant="outline" className={cn(TAG, "self-center")}>
-              <span className="sr-only">Trình độ </span>
-              {word.level}
-            </Badge>
-          )}
-          {word.personal && (
-            <Badge variant="secondary" className="self-center">
-              Từ tự thêm
-            </Badge>
-          )}
-          {word.learned && (
-            <Badge variant="outline" className="self-center">
-              <CircleCheck aria-hidden />
-              Đã học
-            </Badge>
-          )}
+          <span ref={save} onKeyDown={keepKeys} className="-mr-1 shrink-0">
+            {action(word, update)}
+          </span>
         </span>
-        <span {...OWN_EVENTS} className="flex flex-wrap items-center gap-x-5 text-muted-foreground empty:hidden">
-          {ACCENTS.map(
-            ({ accent, label, short }) =>
-              (accent === "uk" ? word.ipaUk || word.audioUk : word.ipaUs || word.audioUs) && (
-                <span key={accent} className="flex items-center gap-1.5">
-                  <Badge variant="outline" aria-hidden className={TAG}>
-                    {short}
-                  </Badge>
-                  <span className="sr-only">{label}</span>
-                  <Ipa word={word} accent={accent} />
-                  <WordAudioButton word={word} accent={accent} className="size-7" />
-                </span>
-              ),
-          )}
-        </span>
-        <span className="text-pretty">{word.meaning}</span>
-        {word.example && (
-          <span lang="en" className="mt-1.5 text-pretty text-muted-foreground">
-            <WordExample word={word} />
+        <span className="mt-1 text-base text-pretty max-sm:mt-2">{word.meaning}</span>
+        {(word.example || word.exampleTranslation) && (
+          <span className="mt-2 flex flex-col gap-0.5 text-muted-foreground">
+            {word.example && (
+              <span lang="en" className="text-pretty">
+                <WordExample word={word} />
+              </span>
+            )}
+            {word.exampleTranslation && (
+              <span className="text-xs text-pretty">{word.exampleTranslation}</span>
+            )}
           </span>
         )}
-        {word.exampleTranslation && (
-          <span className="text-xs text-pretty text-muted-foreground">
-            {word.exampleTranslation}
-          </span>
-        )}
-      </span>
-      <span ref={save} {...OWN_EVENTS} className="-mt-1 shrink-0">
-        {action(word, update)}
       </span>
     </CommandItem>
   );
 });
+
+/**
+ * How a Word is said in one accent: its IPA on a button that plays it, or by
+ * itself without audio. Nothing when the Word has neither.
+ */
+function Pronunciation({
+  word,
+  accent,
+  label,
+  short,
+}: { word: DictionaryWord } & (typeof ACCENTS)[number]) {
+  const ipa = accent === "uk" ? word.ipaUk : word.ipaUs;
+  const url = accent === "uk" ? word.audioUk : word.audioUs;
+  if (!ipa && !url) return null;
+  const content = (
+    <>
+      <span aria-hidden className="text-[0.6875rem] font-semibold">
+        {short}
+      </span>
+      <span className="sr-only">{url ? `Nghe giọng ${label}` : label}</span>
+      {ipa && (
+        <span lang="en" className="text-[0.8125rem] font-normal">
+          {ipa}
+        </span>
+      )}
+    </>
+  );
+  const shape = "h-7 gap-1.5 rounded-full px-2.5 leading-none text-muted-foreground";
+  if (!url) return <span className={cn("inline-flex items-center", shape)}>{content}</span>;
+  return (
+    <Button
+      variant="outline"
+      size="sm"
+      onClick={() => playAudio(url)}
+      className={cn(shape, "bg-transparent hover:text-foreground")}
+    >
+      {content}
+      <Volume2 aria-hidden className="size-3.5" />
+    </Button>
+  );
+}
 
 /** A term with the part of it the Learner typed in amber. */
 function Matched({ term, sought }: { term: string; sought: string }) {

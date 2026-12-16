@@ -22,8 +22,3 @@ export function FadeScrollArea({ className, ...props }: ComponentProps<typeof Sc
     />
   );
 }
-
-/** The part of a FadeScrollArea around `element` that scrolls. */
-export function viewportOf(element: HTMLElement | null) {
-  return element?.closest("[data-slot=scroll-area-viewport]") ?? null;
-}
