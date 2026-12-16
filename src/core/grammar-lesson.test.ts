@@ -5,6 +5,7 @@ import {
   NotOperatorError,
   TtsNotConfiguredError,
   type GrammarLessonDetails,
+  type GrammarLessonInput,
   type WordAudio,
 } from ".";
 import { createFakeWordAudio, createTestCore } from "./testing";
@@ -198,7 +199,7 @@ function example(english: string) {
   return { english, vietnamese: `Dịch: ${english}` };
 }
 
-async function withPublished(details?: GrammarLessonDetails) {
+async function withPublished(details?: GrammarLessonDetails & Partial<GrammarLessonInput>) {
   const { wordAudio } = createFakeWordAudio();
   const test = await withDraft(details, wordAudio);
   await test.operator.saveGrammarLesson(test.id, { ...complete, ...details });
@@ -227,11 +228,24 @@ describe("Studying grammar", () => {
       {
         level: "A1",
         lessons: [
-          { slug: "thi-hien-tai-don-a1", title: "Thì hiện tại đơn" },
-          { slug: "dong-tu-to-be-a1", title: "Động từ to be" },
+          { slug: "thi-hien-tai-don-a1", title: "Thì hiện tại đơn", summary: "Dùng cho thói quen." },
+          { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Dùng cho thói quen." },
         ],
       },
-      { level: "A2", lessons: [{ slug: "cau-bi-dong-a2", title: "Câu bị động" }] },
+      { level: "A2", lessons: [{ slug: "cau-bi-dong-a2", title: "Câu bị động", summary: "Dùng cho thói quen." }] },
+    ]);
+  });
+
+  it("sums a lesson up in the path by the first sentence of its explanation, without its marks", async () => {
+    const { core } = await withPublished({
+      title: "Động từ to be",
+      level: "A1",
+      explanation: "Động từ **to be** nghĩa là \"là, ở\". Nó có ba dạng.\n\nI → **am**",
+      examples: [example("I **am** here."), example("She **is** here.")],
+    });
+    const [{ lessons }] = await core.grammarPath();
+    expect(lessons).toEqual([
+      { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Động từ to be nghĩa là \"là, ở\"." },
     ]);
   });
 

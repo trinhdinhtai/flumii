@@ -2,10 +2,15 @@ import { and, asc, eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
 import type { GrammarLevel } from "./grammar-lesson";
-import { boldRuns, type ExamplePart } from "./grammar-text";
+import { boldRuns, lessonSummary, type ExamplePart } from "./grammar-text";
 
 /** A published Grammar Lesson as the path lists it. */
-export type GrammarLessonInPath = { slug: string; title: string };
+export type GrammarLessonInPath = {
+  slug: string;
+  title: string;
+  /** The first sentence of its explanation, as plain text. */
+  summary: string;
+};
 
 /** The published Grammar Lessons of one level, in the order an Operator set. */
 export type GrammarPathLevel = { level: GrammarLevel; lessons: GrammarLessonInPath[] };
@@ -39,14 +44,15 @@ export function grammar({ db }: Pick<CoreDeps, "db">) {
           slug: schema.grammarLesson.slug,
           title: schema.grammarLesson.title,
           level: schema.grammarLesson.level,
+          explanation: schema.grammarLesson.explanation,
         })
         .from(schema.grammarLesson)
         .where(published)
         .orderBy(asc(schema.grammarLesson.level), asc(schema.grammarLesson.position));
       const path: GrammarPathLevel[] = [];
-      for (const { level, ...lesson } of rows) {
+      for (const { level, explanation, ...lesson } of rows) {
         if (path.at(-1)?.level !== level) path.push({ level, lessons: [] });
-        path.at(-1)!.lessons.push(lesson);
+        path.at(-1)!.lessons.push({ ...lesson, summary: lessonSummary(explanation) });
       }
       return path;
     },
