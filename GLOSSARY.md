@@ -164,7 +164,7 @@ _Tránh_: điểm, điểm kinh nghiệm.
 
 ## Study Time (Thời gian học)
 
-Tổng thời gian một **Learner** thực sự học trên các màn học toàn màn hình: **Daily Review**, **Learn Session**, **Practice**, học Word List, luyện dịch **Passage** và **Dictation**. Chỉ những giây tab đang hiện và Learner có thao tác trong 60 giây gần nhất mới được tính; để màn học mở rồi bỏ đi thì không tính. Được lưu theo ngày, theo múi giờ của Learner, và chỉ có từ ngày tính năng ra mắt (ADR 0011).
+Tổng thời gian một **Learner** thực sự học trên các màn học toàn màn hình: **Daily Review**, **Learn Session**, **Practice**, học Word List, luyện dịch **Passage**, **Dictation** và **Grammar Lesson**. Chỉ những giây tab đang hiện và Learner có thao tác trong 60 giây gần nhất mới được tính; để màn học mở rồi bỏ đi thì không tính. Được lưu theo ngày, theo múi giờ của Learner, và chỉ có từ ngày tính năng ra mắt (ADR 0011).
 
 ## Last Active (Hoạt động lần cuối)
 
