@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { ChevronLeft, ChevronRight, UserSearch, Users } from "lucide-react";
+import { ChevronLeft, ChevronRight, Flame, UserSearch, Users } from "lucide-react";
 import { profilePath } from "@/app/nguoi-hoc/profile-path";
 import { LearnerAvatar } from "@/components/learner-avatar";
 import { PageSkeleton } from "@/components/loading";
@@ -104,12 +104,30 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
               >
                 <LearnerAvatar name={friend.name} image={friend.image} />
                 {/* Its ::after covers the row, so all of it opens the Profile but the menu. */}
-                <Link
-                  href={profilePath(friend.learnerId)}
-                  className="min-w-0 flex-1 truncate font-medium outline-none after:absolute after:inset-0"
-                >
-                  {friend.name}
-                </Link>
+                <span className="flex min-w-0 flex-1 flex-col">
+                  <Link
+                    href={profilePath(friend.learnerId)}
+                    className="truncate font-medium outline-none after:absolute after:inset-0"
+                  >
+                    {friend.name}
+                  </Link>
+                  <span className="text-sm text-muted-foreground">
+                    {friend.studiedToday ? "Đã học hôm nay" : "Chưa học hôm nay"}
+                  </span>
+                </span>
+                {friend.streak > 0 && (
+                  <span
+                    className={
+                      friend.studiedToday
+                        ? "flex items-center gap-1 text-sm font-medium tabular-nums text-primary"
+                        : "flex items-center gap-1 text-sm font-medium tabular-nums text-muted-foreground"
+                    }
+                  >
+                    <Flame aria-hidden className="size-4" />
+                    {friend.streak}
+                    <span className="sr-only"> ngày liên tiếp</span>
+                  </span>
+                )}
                 <div className="relative -my-1 -mr-2">
                   <FriendMenu learnerId={friend.learnerId} name={friend.name} />
                 </div>
