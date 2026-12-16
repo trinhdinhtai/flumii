@@ -9,6 +9,7 @@ import { dictations } from "./dictation";
 import { dictationImport } from "./dictation-import";
 import { dictationNotes } from "./dictation-note";
 import { dictationRuns } from "./dictation-run";
+import { dictionaries } from "./dictionary";
 import { friendships } from "./friendship";
 import { learnSessions } from "./learn-session";
 import { notifications } from "./notification";
@@ -63,6 +64,7 @@ export function createCore(deps: CoreDeps) {
     ...dictationImport({ db, clock }),
     ...dictationRuns({ db, clock }),
     ...dictationNotes({ db, clock }),
+    ...dictionaries({ db, clock }),
     ...friendships({ db, clock }),
     ...learnSessions({ db, clock }),
     ...notifications({ db, clock }),
@@ -244,6 +246,8 @@ export {
   WordExistsError,
 } from "./personal-word";
 export type { PersonalWordInput } from "./personal-word";
+export { soughtTerm } from "./dictionary";
+export type { DictionaryWord } from "./dictionary";
 export {
   askedAbout,
   checkDefinitionAnswers,
