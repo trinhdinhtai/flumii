@@ -57,13 +57,18 @@ export async function markStudiedDay(
  * while today is not a Studied Day yet.
  */
 export async function streakOf(q: Db, learner: Learner, now: Date) {
-  const today = localDate(now, learner.timezone);
   const rows = await q
     .select({ day: schema.studiedDay.day })
     .from(schema.studiedDay)
     .where(eq(schema.studiedDay.learnerId, learner.id));
-  const days = new Set(rows.map((r) => r.day));
+  return streakFrom(
+    new Set(rows.map((r) => r.day)),
+    localDate(now, learner.timezone),
+  );
+}
 
+/** The Streak that Studied `days` make, `today` being the Learner's date. */
+export function streakFrom(days: Set<string>, today: string) {
   const studiedToday = days.has(today);
   let streak = 0;
   let day = studiedToday ? today : addDays(today, -1);
