@@ -9,7 +9,7 @@ import {
   SelfFriendRequestError,
   SUGGESTION_LIMIT,
 } from "./friendship";
-import { createTestCore } from "./testing";
+import { createTestCore, deckFile } from "./testing";
 
 async function setUp() {
   const test = await createTestCore({ now: new Date("2026-12-01T08:00:00Z") });
@@ -443,6 +443,39 @@ describe("Friend Requests sent", () => {
 });
 
 describe("Friend list", () => {
+  it("shows each friend's Streak and whether they studied today", async () => {
+    const test = await createTestCore({ now: new Date("2026-09-01T01:00:00Z") });
+    const terms = Array.from({ length: 12 }, (_, i) => `w${i + 1}`);
+    await test.importDecks(deckFile("w", terms));
+    const lan = (await test.core.ensureLearner(await test.signUp("lan@example.com", "Lan"))).id;
+    const minh = (await test.core.ensureLearner(await test.signUp("minh@example.com", "Minh"))).id;
+    await test.core.sendFriendRequest(lan, minh);
+    await test.core.acceptFriendRequest(minh, lan);
+    const { words } = (await test.core.learnSession(minh, "w"))!;
+    for (const word of words.slice(0, 10)) {
+      await test.core.markWordKnown(minh, word.id);
+    }
+
+    // Long after, all 10 Cards are due; rating them makes today a Studied Day.
+    test.clock.set(new Date("2026-11-30T01:00:00Z"));
+    for (let i = 0; i < 10; i++) {
+      const { next } = await test.core.dailyReview(minh);
+      await test.core.rate(minh, next!.wordId, "good");
+    }
+
+    expect((await test.core.friends(lan)).friends[0]).toMatchObject({
+      learnerId: minh,
+      streak: 1,
+      studiedToday: true,
+    });
+    // The next day, yesterday still counts until today does.
+    test.clock.set(new Date("2026-12-01T01:00:00Z"));
+    expect((await test.core.friends(lan)).friends[0]).toMatchObject({
+      streak: 1,
+      studiedToday: false,
+    });
+  });
+
   it("filters by name, accents and letter case aside", async () => {
     const { core, learner } = await setUp();
     const lan = await learner("lan@example.com", "Lan");
@@ -495,12 +528,16 @@ describe("Friend list", () => {
           name: "Minh",
           image: null,
           since: new Date("2026-12-03T08:00:00Z"),
+          streak: 0,
+          studiedToday: false,
         },
         {
           learnerId: hoa,
           name: "Hoa",
           image: null,
           since: new Date("2026-12-01T08:00:00Z"),
+          streak: 0,
+          studiedToday: false,
         },
       ],
       total: 2,

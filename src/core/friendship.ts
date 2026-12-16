@@ -18,6 +18,8 @@ import { isUniqueViolation } from "./db-errors";
 import { foldedSql, foldName } from "./folded-name";
 import { learnerDisplayName } from "./learner-name";
 import { notify } from "./notification";
+import { streakFrom } from "./studied-day";
+import { localDate } from "./time";
 import { UUID } from "./word-list";
 
 /**
@@ -63,6 +65,9 @@ type LearnerSummary = {
 export type Friend = LearnerSummary & {
   /** When the Friendship began. */
   since: Date;
+  /** The friend's Streak, and whether today counts in it yet. */
+  streak: number;
+  studiedToday: boolean;
 };
 
 export type FriendPage = {
@@ -313,6 +318,7 @@ export function friendships({ db, clock }: CoreDeps) {
           name: schema.user.name,
           image: schema.user.image,
           since: schema.friendship.createdAt,
+          timezone: schema.learner.timezone,
         })
         .from(schema.friendship)
         .innerJoin(schema.learner, eq(schema.learner.id, friendId))
@@ -322,8 +328,31 @@ export function friendships({ db, clock }: CoreDeps) {
         .limit(FRIENDS_PER_PAGE)
         .offset((current - 1) * FRIENDS_PER_PAGE);
 
+      // Every Studied Day of the page's friends, in one query.
+      const studied = rows.length
+        ? await db
+            .select({ learnerId: schema.studiedDay.learnerId, day: schema.studiedDay.day })
+            .from(schema.studiedDay)
+            .where(
+              inArray(
+                schema.studiedDay.learnerId,
+                rows.map((row) => row.learnerId),
+              ),
+            )
+        : [];
+      const daysOf = new Map<string, Set<string>>();
+      for (const { learnerId: id, day } of studied) {
+        if (!daysOf.has(id)) daysOf.set(id, new Set());
+        daysOf.get(id)!.add(day);
+      }
+      const now = clock.now();
+
       return {
-        friends: rows.map((row) => ({ ...row, name: learnerDisplayName(row.name) })),
+        friends: rows.map(({ timezone, ...row }) => ({
+          ...row,
+          name: learnerDisplayName(row.name),
+          ...streakFrom(daysOf.get(row.learnerId) ?? new Set(), localDate(now, timezone)),
+        })),
         total,
         page: current,
         pageCount,
