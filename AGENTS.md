@@ -22,6 +22,10 @@ Before starting work on any ticket, create a new branch from an up-to-date `main
 
 Commit ticket work as several small commits, one per logical step, so each can be reviewed on its own. Never put a whole ticket in one commit. Put new dependencies in their own `build:` commit. Every commit must stand alone: typecheck, lint and its tests pass. Fold review fixes into the commit they fix while the branch is unpushed; after that, add a small `fix:` commit.
 
+### Merge
+
+Right after opening a PR, enable GitHub auto-merge on it (merge commit, not squash) while checks are still running, so it lands once the required "Vercel" check passes. If the checks have already finished, merge it yourself once every check is green. Never merge a PR with a failing check.
+
 ## UI
 
 - Build UI with shadcn/ui components (`components.json`, base-ui). When a component is missing from `src/components/ui`, add it with `pnpm exec shadcn add <name>` in its own `build:` commit; never fall back to native form controls like `<select>`.
