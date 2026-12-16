@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { Search, X } from "lucide-react";
 import { soughtTerm, type DictionaryWord } from "@/core";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
@@ -13,6 +13,7 @@ import {
   ComboboxList,
   useComboboxAnchor,
 } from "@/components/ui/combobox";
+import { cn } from "@/lib/utils";
 import { InputGroupAddon, InputGroupButton } from "@/components/ui/input-group";
 
 /** How long after the last keystroke the look-up runs. */
@@ -84,14 +85,24 @@ export function WordSearch({
   onTextChange,
   chosen,
   onChoose,
+  id,
+  placeholder = "Gõ một từ tiếng Anh",
+  hint,
   className,
+  listClassName,
 }: {
   text: string;
   onTextChange: (text: string) => void;
   /** Whether `text` is a Word chosen already, so its matches stay closed. */
   chosen: boolean;
   onChoose: (word: DictionaryWord) => void;
+  id?: string;
+  placeholder?: string;
+  /** Shown at the end of the box while it is empty, such as its shortcut. */
+  hint?: ReactNode;
   className?: string;
+  /** For a list wider than the box. */
+  listClassName?: string;
 }) {
   // Set once the Learner opens or closes the list themselves. It holds for
   // what the box shows then, not for what Back brings.
@@ -150,7 +161,8 @@ export function WordSearch({
       <div ref={box}>
         <ComboboxInput
           showTrigger={false}
-          placeholder="Gõ một từ tiếng Anh"
+          id={id}
+          placeholder={placeholder}
           aria-label="Tra từ tiếng Anh"
           lang="en"
           autoComplete="off"
@@ -161,6 +173,7 @@ export function WordSearch({
           <InputGroupAddon>
             <Search aria-hidden />
           </InputGroupAddon>
+          {text === "" && hint && <InputGroupAddon align="inline-end">{hint}</InputGroupAddon>}
           {text !== "" && (
             <InputGroupAddon align="inline-end">
               <InputGroupButton
@@ -181,7 +194,11 @@ export function WordSearch({
       <p role="status" aria-live="polite" className="sr-only">
         {open && answered && (words.length > 0 ? `${words.length} kết quả` : message)}
       </p>
-      <ComboboxContent anchor={box} className="rounded-xl shadow-lg">
+      <ComboboxContent
+        anchor={box}
+        align="end"
+        className={cn("rounded-xl shadow-lg", listClassName)}
+      >
         {words.length === 0 && (
           <p className="px-3 py-6 text-center text-sm text-muted-foreground">{message}</p>
         )}
