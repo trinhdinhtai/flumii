@@ -12,7 +12,7 @@ XP còn được quy đổi từ lịch sử trước khi có XP, và sẽ đư�
 ## Quyết định
 
 - Số XP của một đơn vị học chỉ phụ thuộc vào công sức của đơn vị đó: số Card đã chấm, số Word học qua bài, số câu hay Sentence đã làm. Rating không bao giờ làm đổi số XP.
-- Ngoại lệ duy nhất là Dictation: câu Tự gõ đúng được thêm XP, vì kết quả do app chấm, Learner không tự chấm.
+- Ngoại lệ là nội dung do app chấm, Learner không tự chấm: câu Tự gõ đúng trong Dictation và Grammar Exercise trả lời đúng được thêm XP. Grammar Exercise chỉ được trả lời một lần, nên không đoán lại để lấy XP được.
 - XP đã nhận không bao giờ bị trừ, kể cả khi nội dung đã học bị xoá hay ẩn. Chỉ Rating được hoàn tác ngay trong Daily Review là không để lại XP, vì nó chưa từng được tính.
 
 ## Hệ quả
