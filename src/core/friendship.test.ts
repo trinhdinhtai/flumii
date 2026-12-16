@@ -443,6 +443,28 @@ describe("Friend Requests sent", () => {
 });
 
 describe("Friend list", () => {
+  it("filters by name, accents and letter case aside", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Trần Minh");
+    const hoa = await learner("hoa@example.com", "Lê Hoà");
+    // Not a friend: never in the list, whatever the name.
+    await learner("hoa2@example.com", "Hoà Bình");
+    for (const friend of [minh, hoa]) {
+      await core.sendFriendRequest(lan, friend);
+      await core.acceptFriendRequest(friend, lan);
+    }
+
+    const found = await core.friends(lan, { query: "  HOA " });
+    expect(found.friends.map((f) => f.learnerId)).toEqual([hoa]);
+    expect(found.total).toBe(1);
+    expect((await core.friends(lan, { query: "tran" })).friends.map((f) => f.learnerId)).toEqual([
+      minh,
+    ]);
+    expect((await core.friends(lan, { query: "xyz" })).total).toBe(0);
+    expect((await core.friends(lan, { query: "  " })).total).toBe(2);
+  });
+
   it("is empty for a Learner with no friends", async () => {
     const { core, learner } = await setUp();
     const lan = await learner("lan@example.com", "Lan");

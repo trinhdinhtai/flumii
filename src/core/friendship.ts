@@ -55,7 +55,7 @@ export type Friend = LearnerSummary & {
 
 export type FriendPage = {
   friends: Friend[];
-  /** How many friends the Learner has in all. */
+  /** How many friends the Learner has in all, or that match the query. */
   total: number;
   page: number;
   pageCount: number;
@@ -268,23 +268,33 @@ export function friendships({ db, clock }: CoreDeps) {
     },
 
     /**
-     * A page of `learnerId`'s friends, newest Friendship first. A page
-     * past either end gives the nearest page there is.
+     * A page of `learnerId`'s friends, newest Friendship first; with
+     * `query`, only those whose name holds it, accents and letter case
+     * aside. A page past either end gives the nearest page there is.
      */
-    async friends(learnerId: string, { page = 1 }: { page?: number } = {}): Promise<FriendPage> {
-      const mine = or(
-        eq(schema.friendship.learnerAId, learnerId),
-        eq(schema.friendship.learnerBId, learnerId),
+    async friends(
+      learnerId: string,
+      { page = 1, query = "" }: { page?: number; query?: string } = {},
+    ): Promise<FriendPage> {
+      const term = searchTerm(query);
+      const friendId = sql`case when ${schema.friendship.learnerAId} = ${learnerId}
+        then ${schema.friendship.learnerBId} else ${schema.friendship.learnerAId} end`;
+      const mine = and(
+        or(
+          eq(schema.friendship.learnerAId, learnerId),
+          eq(schema.friendship.learnerBId, learnerId),
+        ),
+        term ? sql`strpos(${foldedSql(schema.user.name)}, ${term}) > 0` : undefined,
       );
       const [{ total }] = await db
         .select({ total: count() })
         .from(schema.friendship)
+        .innerJoin(schema.learner, eq(schema.learner.id, friendId))
+        .innerJoin(schema.user, eq(schema.user.id, schema.learner.userId))
         .where(mine);
       const pageCount = Math.max(1, Math.ceil(total / FRIENDS_PER_PAGE));
       const current = Math.min(Math.max(1, Math.trunc(page) || 1), pageCount);
 
-      const friendId = sql`case when ${schema.friendship.learnerAId} = ${learnerId}
-        then ${schema.friendship.learnerBId} else ${schema.friendship.learnerAId} end`;
       const rows = await db
         .select({
           learnerId: schema.learner.id,
