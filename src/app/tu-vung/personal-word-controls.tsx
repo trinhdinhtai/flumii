@@ -61,7 +61,11 @@ export function AddWordButtons({ listId }: { listId: string }) {
   const openDictionary = useOpenDictionary();
   return (
     <>
-      <ButtonGroup aria-label="Thêm từ" className="max-sm:w-full max-sm:*:flex-1">
+      {/* On the narrowest phones the labels need the room of the icons. */}
+      <ButtonGroup
+        aria-label="Thêm từ"
+        className="max-sm:w-full max-sm:*:flex-1 max-[400px]:[&_svg]:hidden"
+      >
         <Button variant="outline" size="lg" onClick={openDictionary}>
           <BookA aria-hidden />
           Thêm từ từ điển

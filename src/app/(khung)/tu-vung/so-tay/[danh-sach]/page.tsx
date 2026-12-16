@@ -112,7 +112,7 @@ async function WordListWords({ params }: { params: Props["params"] }) {
       </header>
 
       {total === 0 ? (
-        <Empty className="rounded-2xl bg-card py-12 ring-1 ring-foreground/10">
+        <Empty className="rounded-2xl bg-card px-2 py-12 ring-1 ring-foreground/10">
           <EmptyHeader>
             <EmptyTitle className="text-base">Danh sách chưa có từ nào</EmptyTitle>
             <EmptyDescription>

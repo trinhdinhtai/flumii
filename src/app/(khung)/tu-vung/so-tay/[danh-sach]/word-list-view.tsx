@@ -20,7 +20,7 @@ const FILTERS = [
 ];
 
 /** The fewest Words worth searching and filtering; fewer are seen at a glance. */
-const MIN_TOOLS = 6;
+const MIN_WORDS_TO_NARROW = 6;
 
 /**
  * The Words of a Word List, to look through: narrowed by what the Learner
@@ -37,15 +37,15 @@ export function WordListView({
 }) {
   const [text, setText] = useState("");
   const [filter, setFilter] = useState(FILTERS[0]);
-  const tools = words.length >= MIN_TOOLS;
   const sought = soughtTerm(text);
-  const shown = tools
-    ? words.filter(
-        (word) =>
-          filter.has(word) &&
-          (word.term.toLowerCase().includes(sought) || word.meaning.toLowerCase().includes(sought)),
-      )
-    : words;
+  const narrowed = sought !== "" || filter !== FILTERS[0];
+  // Stays while in use, even once Words taken out leave too few.
+  const tools = narrowed || words.length >= MIN_WORDS_TO_NARROW;
+  const shown = words.filter(
+    (word) =>
+      filter.has(word) &&
+      (word.term.toLowerCase().includes(sought) || word.meaning.toLowerCase().includes(sought)),
+  );
 
   return (
     <section aria-label="Các từ trong danh sách" className="flex flex-col gap-3">
@@ -86,7 +86,7 @@ export function WordListView({
         </div>
       )}
       <p role="status" className="sr-only">
-        {tools && (sought || filter !== FILTERS[0]) ? `${shown.length} từ` : ""}
+        {narrowed && `${shown.length} từ`}
       </p>
       {shown.length === 0 ? (
         <p className="rounded-2xl bg-card px-5 py-10 text-center text-muted-foreground ring-1 ring-foreground/10">

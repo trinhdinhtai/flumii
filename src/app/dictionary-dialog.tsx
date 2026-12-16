@@ -28,7 +28,8 @@ export function useOpenDictionary() {
 
 /**
  * The Dictionary (Từ điển), over whatever page the Learner is on: opened by
- * a DictionaryButton in the frame's header, or with Ctrl K.
+ * a DictionaryButton in the frame's header, with Ctrl K, or by a page that
+ * calls useOpenDictionary.
  */
 export function DictionaryProvider({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState(false);
