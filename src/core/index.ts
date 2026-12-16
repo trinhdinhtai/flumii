@@ -11,6 +11,7 @@ import { dictationNotes } from "./dictation-note";
 import { dictationRuns } from "./dictation-run";
 import { dictionaries } from "./dictionary";
 import { friendships } from "./friendship";
+import { grammar } from "./grammar";
 import { learnSessions } from "./learn-session";
 import { notifications } from "./notification";
 import { operators } from "./operator";
@@ -66,6 +67,7 @@ export function createCore(deps: CoreDeps) {
     ...dictationNotes({ db, clock }),
     ...dictionaries({ db, clock }),
     ...friendships({ db, clock }),
+    ...grammar({ db }),
     ...learnSessions({ db, clock }),
     ...notifications({ db, clock }),
     ...profiles({ db, clock }),
@@ -365,3 +367,31 @@ export {
 export type { SongLessonInput } from "./song-lesson";
 export { songLineClips, songStartProblems } from "./song-timing";
 export type { SongLineClip, SongStartProblem } from "./song-timing";
+export {
+  GRAMMAR_LEVELS,
+  GrammarExampleError,
+  GrammarLessonNotDraftError,
+} from "./grammar-lesson";
+export type {
+  GrammarExample,
+  GrammarExampleInput,
+  GrammarLesson,
+  GrammarLessonDetails,
+  GrammarLessonInput,
+  GrammarLessonState,
+  GrammarLessonSummary,
+  GrammarAudioFailure,
+  GrammarAudioRun,
+  GrammarExamplePart,
+  GrammarPublishBlocker,
+  GrammarPublishResult,
+  GrammarLevel,
+} from "./grammar-lesson";
+export { exampleParts } from "./grammar-text";
+export type { ExamplePart } from "./grammar-text";
+export type {
+  GrammarExampleToStudy,
+  GrammarLessonInPath,
+  GrammarLessonToStudy,
+  GrammarPathLevel,
+} from "./grammar";

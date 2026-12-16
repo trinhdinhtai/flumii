@@ -1,0 +1,90 @@
+import { and, asc, eq } from "drizzle-orm";
+import * as schema from "@/db/schema";
+import type { CoreDeps } from ".";
+import type { GrammarLevel } from "./grammar-lesson";
+import { boldRuns, type ExamplePart } from "./grammar-text";
+
+/** A published Grammar Lesson as the path lists it. */
+export type GrammarLessonInPath = { slug: string; title: string };
+
+/** The published Grammar Lessons of one level, in the order an Operator set. */
+export type GrammarPathLevel = { level: GrammarLevel; lessons: GrammarLessonInPath[] };
+
+/** An example sentence as a Learner reads and hears it. */
+export type GrammarExampleToStudy = {
+  parts: ExamplePart[];
+  vietnamese: string;
+  audioUk: string | null;
+  audioUs: string | null;
+};
+
+/** A published Grammar Lesson as a Learner reads it. */
+export type GrammarLessonToStudy = {
+  slug: string;
+  title: string;
+  level: GrammarLevel;
+  explanation: string;
+  examples: GrammarExampleToStudy[];
+};
+
+const published = eq(schema.grammarLesson.state, "published");
+
+/** Grammar for Learners: only published Grammar Lessons. */
+export function grammar({ db }: Pick<CoreDeps, "db">) {
+  return {
+    /** The levels that have published Grammar Lessons, easiest first, each with its lessons in order. */
+    async grammarPath(): Promise<GrammarPathLevel[]> {
+      const rows = await db
+        .select({
+          slug: schema.grammarLesson.slug,
+          title: schema.grammarLesson.title,
+          level: schema.grammarLesson.level,
+        })
+        .from(schema.grammarLesson)
+        .where(published)
+        .orderBy(asc(schema.grammarLesson.level), asc(schema.grammarLesson.position));
+      const path: GrammarPathLevel[] = [];
+      for (const { level, ...lesson } of rows) {
+        if (path.at(-1)?.level !== level) path.push({ level, lessons: [] });
+        path.at(-1)!.lessons.push(lesson);
+      }
+      return path;
+    },
+
+    /** The published Grammar Lesson `slug`, or null when there is none. */
+    async grammarLesson(slug: string): Promise<GrammarLessonToStudy | null> {
+      const [lesson] = await db
+        .select({
+          id: schema.grammarLesson.id,
+          slug: schema.grammarLesson.slug,
+          title: schema.grammarLesson.title,
+          level: schema.grammarLesson.level,
+          explanation: schema.grammarLesson.explanation,
+        })
+        .from(schema.grammarLesson)
+        .where(and(eq(schema.grammarLesson.slug, slug), published));
+      if (!lesson) return null;
+      const examples = await db
+        .select({
+          english: schema.grammarExample.english,
+          vietnamese: schema.grammarExample.vietnamese,
+          audioUk: schema.grammarExample.audioUk,
+          audioUs: schema.grammarExample.audioUs,
+        })
+        .from(schema.grammarExample)
+        .where(eq(schema.grammarExample.lessonId, lesson.id))
+        .orderBy(asc(schema.grammarExample.position));
+      const { slug: found, title, level, explanation } = lesson;
+      return {
+        slug: found,
+        title,
+        level,
+        explanation,
+        examples: examples.map(({ english, ...example }) => ({
+          parts: boldRuns(english),
+          ...example,
+        })),
+      };
+    },
+  };
+}

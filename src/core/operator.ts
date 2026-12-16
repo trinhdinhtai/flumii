@@ -8,6 +8,7 @@ import { dictationAudio } from "./dictation-audio";
 import { dictationCollectionEditing } from "./dictation-collection";
 import { dictationGeneration } from "./dictation-generation";
 import { dictationLessonEditing } from "./dictation-lesson";
+import { grammarLessonEditing } from "./grammar-lesson";
 import { songLessonEditing } from "./song-lesson";
 import { libraryWordEditing } from "./library-word";
 import { passageEditing } from "./passage";
@@ -69,6 +70,7 @@ export function operators(deps: CoreDeps) {
         ...dictationAudio(deps),
         ...dictationGeneration(deps),
         ...songLessonEditing(deps),
+        ...grammarLessonEditing(deps),
       };
     },
   };
