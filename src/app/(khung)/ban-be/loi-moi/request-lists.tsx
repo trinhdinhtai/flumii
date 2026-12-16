@@ -133,7 +133,7 @@ function RequestSection({
                       ) : (
                         // The server and the browser may read the clock a minute apart.
                         <time dateTime={request.sentAt.toISOString()} suppressHydrationWarning>
-                          {timeAgo(request.sentAt, now)}
+                          Gửi {timeAgo(request.sentAt, now).toLocaleLowerCase("vi")}
                         </time>
                       )}
                     </span>
