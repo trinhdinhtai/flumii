@@ -1,4 +1,4 @@
-import { tidyLine } from "./content-text";
+import { RESERVED_SLUGS, tidyLine } from "./content-text";
 import { LEVEL_SCALES, type LevelScale } from "./course";
 import { VOCABULARY_TOPICS, vocabularyTopic } from "./vocabulary-topic";
 
@@ -181,6 +181,9 @@ export function parseContentFiles(
       continue;
     }
     checkSlug(content, source, courseSources);
+    if (RESERVED_SLUGS.has(content.slug as string)) {
+      problem("slug", `"${content.slug}" is a page of the app`);
+    }
     if (!isText(content.title)) problem("title", "must be a non-empty string");
     const { levelScale } = content;
     if (typeof levelScale === "string" && levelScale in LEVEL_SCALES) {

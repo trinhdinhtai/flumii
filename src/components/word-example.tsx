@@ -19,19 +19,25 @@ export function WordExample({ word }: { word: { example: string; term: string } 
 
 /**
  * The Word in its example sentence, with the sentence in Vietnamese, each
- * tagged with its language, in a box.
+ * tagged with its language, in a box. A part the Word does not have is left
+ * out, and the box too when it has neither.
  */
 export function ExampleBox({
   word,
 }: {
   word: { example: string; term: string; exampleTranslation: string };
 }) {
+  if (!word.example && !word.exampleTranslation) return null;
   return (
     <LanguageLines
       className="w-full rounded-2xl bg-muted/60 px-4 py-3 text-left"
       lines={[
-        { lang: "en", text: <WordExample word={word} />, className: "font-medium" },
-        { lang: "vi", text: word.exampleTranslation, className: "text-sm text-muted-foreground" },
+        ...(word.example
+          ? [{ lang: "en" as const, text: <WordExample word={word} />, className: "font-medium" }]
+          : []),
+        ...(word.exampleTranslation
+          ? [{ lang: "vi" as const, text: word.exampleTranslation, className: "text-sm text-muted-foreground" }]
+          : []),
       ]}
     />
   );

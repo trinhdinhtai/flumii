@@ -28,7 +28,7 @@ export function tidyTitle(title: string): string {
  * Course or Deck may take them. cua-toi, the old path of /tu-vung/so-tay,
  * stays taken for its redirect.
  */
-const RESERVED_SLUGS = new Set(["moi", "so-tay", "cua-toi", "on-tap"]);
+export const RESERVED_SLUGS = new Set(["moi", "so-tay", "tu-dien", "cua-toi", "on-tap"]);
 
 /**
  * `text` as an unaccented slug of lowercase letters, digits and dashes, as

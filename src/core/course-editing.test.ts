@@ -85,6 +85,14 @@ describe("Operator editing Courses", () => {
     expect(course.slug).toBe("on-tap-2");
   });
 
+  it("never gives a Course the slug of Từ điển", async () => {
+    const { operator } = await withOperator();
+
+    const course = await operator.createCourse({ title: "Từ điển", levelScale: "cefr" });
+
+    expect(course.slug).toBe("tu-dien-2");
+  });
+
   it("makes a slug for a title with no letters", async () => {
     const { operator } = await withOperator();
 

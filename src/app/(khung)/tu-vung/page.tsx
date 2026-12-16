@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { Bookmark } from "lucide-react";
+import { BookA, Bookmark } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { CourseBands, bandsOf } from "./course-bands";
 import { BandsSkeleton } from "@/components/loading";
-import { MY_LISTS_PATH } from "@/app/tu-vung-labels";
+import { DICTIONARY_PATH, MY_LISTS_PATH } from "@/app/tu-vung-labels";
 import { TodayPanel, TodayPanelSkeleton } from "@/components/today-panel";
 
 export const metadata: Metadata = { title: "Từ vựng · Flumii" };
@@ -23,13 +23,16 @@ export default function VocabularyPage() {
             xem các từ trong đó.
           </p>
         </div>
-        <Link
-          href={MY_LISTS_PATH}
-          className={buttonVariants({ variant: "outline", className: "shrink-0 self-start" })}
-        >
-          <Bookmark aria-hidden />
-          Sổ tay từ vựng
-        </Link>
+        <div className="flex shrink-0 flex-wrap gap-2">
+          <Link href={DICTIONARY_PATH} className={buttonVariants({ variant: "outline" })}>
+            <BookA aria-hidden />
+            Từ điển
+          </Link>
+          <Link href={MY_LISTS_PATH} className={buttonVariants({ variant: "outline" })}>
+            <Bookmark aria-hidden />
+            Sổ tay từ vựng
+          </Link>
+        </div>
       </header>
       <Suspense fallback={<TodayPanelSkeleton />}>
         <Today />

@@ -88,6 +88,9 @@ export function practicePath(deck: Parameters<typeof deckPath>[0]) {
 /** The Learner's own Word Lists (Sổ tay từ vựng): /tu-vung/so-tay. */
 export const MY_LISTS_PATH = "/tu-vung/so-tay";
 
+/** The Dictionary (Từ điển): /tu-vung/tu-dien. */
+export const DICTIONARY_PATH = "/tu-vung/tu-dien";
+
 /** The path segment of "Đã lưu", which every Learner has. */
 export const SAVED_LIST_SLUG = "da-luu";
 
