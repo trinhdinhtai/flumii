@@ -7,7 +7,7 @@ import { FriendTabs } from "./friend-tabs";
 /** The Bạn bè page: the Learner's friends and the Friend Requests sent to them. */
 export default function FriendsLayout({ children }: LayoutProps<"/ban-be">) {
   return (
-    <div className="flex w-full max-w-2xl flex-col gap-6">
+    <div className="flex w-full max-w-5xl flex-col gap-6">
       <h1 className="text-2xl font-semibold tracking-tight">Bạn bè</h1>
       <FriendTabs
         requestCount={

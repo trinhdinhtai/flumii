@@ -26,9 +26,11 @@ export const metadata: Metadata = { title: "Lời mời kết bạn · Flumii" }
  */
 export default function FriendRequestsPage() {
   return (
-    <Suspense fallback={<PageSkeleton />}>
-      <RequestLists />
-    </Suspense>
+    <div className="w-full max-w-2xl">
+      <Suspense fallback={<PageSkeleton />}>
+        <RequestLists />
+      </Suspense>
+    </div>
   );
 }
 

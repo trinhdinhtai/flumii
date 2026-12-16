@@ -17,7 +17,7 @@ import { Pagination, PaginationContent, PaginationItem } from "@/components/ui/p
 import { Skeleton } from "@/components/ui/skeleton";
 import { RelationshipButton } from "@/components/relationship-button";
 import { isSearchable, SEARCH_LIMIT, SEARCH_MIN_LENGTH } from "@/core";
-import type { Friend, FriendSuggestion, IncomingFriendRequest } from "@/core";
+import type { Friend, IncomingFriendRequest } from "@/core";
 import { timeAgo } from "@/lib/time-ago";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
@@ -30,39 +30,49 @@ export const metadata: Metadata = { title: "Bạn bè · Flumii" };
 /** How many Friend Requests the Bạn bè tab shows before Xem tất cả. */
 const PENDING_REQUESTS_SHOWN = 3;
 
-/** The most Friend Suggestions under a Learner's friends before Xem thêm. */
+/** The most Friend Suggestions beside a Learner's friends before Xem thêm. */
 const FRIENDS_TAB_SUGGESTIONS = 3;
 
 type Props = PageProps<"/ban-be">;
 
 /**
- * The Bạn bè tab: one name box over the Learner's friends, newest
- * Friendship first, 20 a page, and Friend Suggestions. A name in the box
- * finds both the friends and the other Learners it matches.
+ * The Bạn bè tab: one name box over the Friend Requests waiting and the
+ * Learner's friends, newest Friendship first, 20 a page, with Friend
+ * Suggestions beside them on a wide screen. A name in the box finds both
+ * the friends and the other Learners it matches.
  */
 export default function FriendsPage({ searchParams }: Props) {
   return (
-    <div className="flex flex-col gap-4">
-      {/* The box reads the address, which only the request knows. */}
-      <Suspense fallback={<Skeleton className="h-9 w-full rounded-lg" />}>
-        <SearchBox placeholder="Tìm bạn bè hoặc người học khác" label="Tìm theo tên" />
-      </Suspense>
-      <Suspense fallback={<PageSkeleton />}>
-        <FriendsContent searchParams={searchParams} />
+    <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start lg:gap-x-8">
+      <div className="flex min-w-0 flex-col gap-4">
+        {/* The box reads the address, which only the request knows. */}
+        <Suspense fallback={<Skeleton className="h-9 w-full rounded-lg" />}>
+          <SearchBox placeholder="Tìm bạn bè hoặc người học khác" label="Tìm theo tên" />
+        </Suspense>
+        <Suspense fallback={<PageSkeleton />}>
+          <FriendsContent searchParams={searchParams} />
+        </Suspense>
+      </div>
+      <Suspense>
+        <Suggestions searchParams={searchParams} />
       </Suspense>
     </div>
   );
 }
 
+/** The `q` of the address, trimmed: what the name box searches. */
+function queryOf(q: string | string[] | undefined) {
+  return (Array.isArray(q) ? q[0] : q)?.trim() ?? "";
+}
+
 async function FriendsContent({ searchParams }: { searchParams: Props["searchParams"] }) {
   const [{ trang, q }, { learner }] = await Promise.all([searchParams, requireLearner()]);
   const asked = Number(Array.isArray(trang) ? trang[0] : trang) || 1;
-  const query = (Array.isArray(q) ? q[0] : q)?.trim() ?? "";
+  const query = queryOf(q);
   if (query) return <SearchResults learnerId={learner.id} query={query} page={asked} />;
 
-  const [friendPage, suggestions, requests] = await Promise.all([
+  const [friendPage, requests] = await Promise.all([
     core.friends(learner.id, { page: asked }),
-    core.friendSuggestions(learner.id),
     core.incomingFriendRequests(learner.id),
   ]);
   const pending = <PendingRequests requests={requests} />;
@@ -80,7 +90,6 @@ async function FriendsContent({ searchParams }: { searchParams: Props["searchPar
             <EmptyDescription>Kết bạn với những người cùng học trên Flumii.</EmptyDescription>
           </EmptyHeader>
         </Empty>
-        {suggestions.length > 0 && <FriendSuggestionList suggestions={suggestions} />}
       </div>
     );
   }
@@ -93,7 +102,6 @@ async function FriendsContent({ searchParams }: { searchParams: Props["searchPar
       {friendPage.pageCount > 1 && (
         <Pages page={friendPage.page} pageCount={friendPage.pageCount} query="" />
       )}
-      {friendPage.page === 1 && <MutualSuggestions suggestions={suggestions} />}
     </div>
   );
 }
@@ -274,10 +282,20 @@ function FriendRows({ friends }: { friends: Friend[] }) {
 }
 
 /**
- * Below a Learner's friends, Friend Suggestions when some are friends of
- * friends: those first, the rest behind Xem thêm; nothing otherwise.
+ * Friend Suggestions beside the friend list, or below it on a narrow
+ * screen; none while a name is searched. With no friend yet, all of them;
+ * with friends, only when some are friends of friends: those first, the
+ * rest behind Xem thêm.
  */
-function MutualSuggestions({ suggestions }: { suggestions: FriendSuggestion[] }) {
+async function Suggestions({ searchParams }: { searchParams: Props["searchParams"] }) {
+  const [{ q }, { learner }] = await Promise.all([searchParams, requireLearner()]);
+  if (queryOf(q)) return null;
+  const [suggestions, { total }] = await Promise.all([
+    core.friendSuggestions(learner.id),
+    core.friends(learner.id),
+  ]);
+  if (suggestions.length === 0) return null;
+  if (total === 0) return <FriendSuggestionList suggestions={suggestions} />;
   const mutual = suggestions.filter((suggestion) => suggestion.mutualFriendCount > 0).length;
   if (mutual === 0) return null;
   return (
