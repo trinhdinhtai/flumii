@@ -299,12 +299,14 @@ describe("Friend Requests waiting", () => {
         name: "Người học Flumii",
         image: null,
         sentAt: new Date("2026-12-02T08:00:00Z"),
+        lastActiveAt: new Date("2026-12-01T08:00:00Z"),
       },
       {
         learnerId: minh,
         name: "Minh",
         image: null,
         sentAt: new Date("2026-12-01T08:00:00Z"),
+        lastActiveAt: new Date("2026-12-01T08:00:00Z"),
       },
     ]);
     expect(await core.incomingFriendRequestCount(lan)).toBe(2);
@@ -420,12 +422,14 @@ describe("Friend Requests sent", () => {
         name: "Người học Flumii",
         image: null,
         sentAt: new Date("2026-12-02T08:00:00Z"),
+        lastActiveAt: new Date("2026-12-01T08:00:00Z"),
       },
       {
         learnerId: minh,
         name: "Minh",
         image: null,
         sentAt: new Date("2026-12-01T08:00:00Z"),
+        lastActiveAt: new Date("2026-12-01T08:00:00Z"),
       },
     ]);
     expect(await core.outgoingFriendRequests(other)).toHaveLength(1);

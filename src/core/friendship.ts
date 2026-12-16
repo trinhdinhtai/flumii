@@ -16,6 +16,7 @@ import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { isUniqueViolation } from "./db-errors";
 import { foldedSql, foldName } from "./folded-name";
+import { lastActiveAtOf } from "./last-active";
 import { learnerDisplayName } from "./learner-name";
 import { notify } from "./notification";
 import { streakFrom } from "./studied-day";
@@ -78,7 +79,8 @@ export type FriendPage = {
   pageCount: number;
 };
 
-export type IncomingFriendRequest = LearnerSummary & { sentAt: Date };
+/** A Friend Request waiting for the Learner, with who sent it and when they were last active. */
+export type IncomingFriendRequest = LearnerSummary & { sentAt: Date; lastActiveAt: Date };
 
 /**
  * A Learner Friend Suggestions offer, with how many friends they share with
@@ -89,8 +91,11 @@ export type FriendSuggestion = LearnerSummary & {
   lastStudiedAt: Date | null;
 };
 
-/** A Friend Request the Learner sent, still waiting, with who it went to. */
-export type OutgoingFriendRequest = LearnerSummary & { sentAt: Date };
+/**
+ * A Friend Request the Learner sent, still waiting, with who it went to and
+ * when they were last active.
+ */
+export type OutgoingFriendRequest = LearnerSummary & { sentAt: Date; lastActiveAt: Date };
 
 /** A Learner a name search found, with how the searcher sees them. */
 export type FoundLearner = LearnerSummary & { status: RelationshipStatus };
@@ -545,13 +550,15 @@ export function friendships({ db, clock }: CoreDeps) {
           name: schema.user.name,
           image: schema.user.image,
           sentAt: schema.friendRequest.createdAt,
+          userId: schema.learner.userId,
+          createdAt: schema.learner.createdAt,
         })
         .from(schema.friendRequest)
         .innerJoin(schema.learner, eq(schema.learner.id, schema.friendRequest.senderId))
         .innerJoin(schema.user, eq(schema.user.id, schema.learner.userId))
         .where(eq(schema.friendRequest.recipientId, learnerId))
         .orderBy(desc(schema.friendRequest.createdAt), schema.learner.id);
-      return rows.map((row) => ({ ...row, name: learnerDisplayName(row.name) }));
+      return withLastActive(db, rows);
     },
 
     /** The Friend Requests `learnerId` sent that still wait for an answer, newest first. */
@@ -562,13 +569,15 @@ export function friendships({ db, clock }: CoreDeps) {
           name: schema.user.name,
           image: schema.user.image,
           sentAt: schema.friendRequest.createdAt,
+          userId: schema.learner.userId,
+          createdAt: schema.learner.createdAt,
         })
         .from(schema.friendRequest)
         .innerJoin(schema.learner, eq(schema.learner.id, schema.friendRequest.recipientId))
         .innerJoin(schema.user, eq(schema.user.id, schema.learner.userId))
         .where(eq(schema.friendRequest.senderId, learnerId))
         .orderBy(desc(schema.friendRequest.createdAt), schema.learner.id);
-      return rows.map((row) => ({ ...row, name: learnerDisplayName(row.name) }));
+      return withLastActive(db, rows);
     },
 
     /** How many Friend Requests wait for `learnerId` to answer. */
@@ -580,6 +589,27 @@ export function friendships({ db, clock }: CoreDeps) {
       return row.n;
     },
   };
+}
+
+/** Friend Request rows as the lists give them, each with when its Learner was last active. */
+function withLastActive(
+  db: Db,
+  rows: {
+    learnerId: string;
+    name: string;
+    image: string | null;
+    sentAt: Date;
+    userId: string;
+    createdAt: Date;
+  }[],
+) {
+  return Promise.all(
+    rows.map(async ({ userId, createdAt, ...row }) => ({
+      ...row,
+      name: learnerDisplayName(row.name),
+      lastActiveAt: await lastActiveAtOf(db, { id: row.learnerId, userId, createdAt }),
+    })),
+  );
 }
 
 /**
