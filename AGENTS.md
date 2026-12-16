@@ -24,7 +24,12 @@ Commit ticket work as several small commits, one per logical step, so each can b
 
 ### Merge
 
-Right after opening a PR, enable GitHub auto-merge on it (merge commit, not squash) while checks are still running, so it lands once the required "Vercel" check passes. If the checks have already finished, merge it yourself once every check is green. Never merge a PR with a failing check.
+A PR merges only once every check on it is green. Auto-merge waits only for the checks that branch protection on `main` marks required, so first compare the PR's checks (`gh pr checks`) with the required ones:
+
+- Every check is required: right after opening the PR, enable GitHub auto-merge on it (merge commit, not squash) while checks are still running.
+- Some check is not required, or the checks have already finished: wait for every check, then merge it yourself (`gh pr merge --merge`).
+
+Never merge a PR with a failing check. When you add a new CI check, mark it required on `main` in the same change, or tell the user to.
 
 ## UI
 
