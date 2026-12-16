@@ -5,11 +5,11 @@ import {
   use,
   useCallback,
   useEffect,
-  useRef,
   useState,
   type ReactNode,
 } from "react";
-import { ArrowLeft, Search } from "lucide-react";
+import { Search } from "lucide-react";
+import type { DictionaryWord } from "@/core";
 import {
   ResponsiveDialog,
   ResponsiveDialogContent,
@@ -19,12 +19,9 @@ import {
 import { Button } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import { useLookUp, WordSearch } from "@/components/word-search";
-import { useTouchLayout } from "@/hooks/use-touch-layout";
-import { cn } from "@/lib/utils";
-import { SaveToListButton } from "@/app/tu-vung/word-list-controls";
+import { WordSearch } from "@/components/word-search";
+import { SaveWordMenu } from "@/app/tu-vung/word-list-controls";
 import type { Notebook } from "./api/tu-dien/so-tay/route";
-import { DictionaryEntry } from "./dictionary-entry";
 
 const OpenContext = createContext<() => void>(() => {});
 
@@ -52,8 +49,8 @@ export function DictionaryProvider({ children }: { children: ReactNode }) {
       {children}
       <ResponsiveDialog open={open} onOpenChange={setOpen}>
         {/* Its padding is the frame the dialog draws inside itself; the parts bring their own. */}
-        <ResponsiveDialogContent flush className="gap-0 overflow-hidden p-[7px] sm:max-w-3xl lg:top-[10dvh] lg:translate-y-0">
-          <Dictionary onLeave={() => setOpen(false)} />
+        <ResponsiveDialogContent flush className="gap-0 overflow-hidden p-[7px] sm:max-w-xl lg:top-[10dvh] lg:translate-y-0">
+          <Dictionary />
         </ResponsiveDialogContent>
       </ResponsiveDialog>
     </OpenContext>
@@ -100,91 +97,38 @@ export function DictionaryButton({ compact = false }: { compact?: boolean }) {
 }
 
 /**
- * The search over what it found. On a wide screen the entry of the Word the
- * Learner is at stands beside the list, so the arrow keys alone read through
- * the matches; on a narrow one it takes the list's place, with a way back.
+ * The search, each Word it finds with a menu to save it to any Word List.
+ * The dialog hangs from its top and is only as tall as what it shows; the
+ * drawer keeps one height, so its box stays put above the keyboard.
  */
-function Dictionary({ onLeave }: { onLeave: () => void }) {
-  const narrow = useTouchLayout();
-  const [text, setText] = useState("");
-  const [at, setAt] = useState<string | null>(null);
-  const found = useLookUp(text);
-  const { notebook, reload: reloadNotebook } = useNotebook();
-  const entry = useRef<HTMLDivElement>(null);
+function Dictionary() {
+  const { notebook, reload } = useNotebook();
 
-  // Wide, the first match stands open until the Learner moves.
-  const word = found.words.find((w) => w.id === at) ?? (narrow ? undefined : found.words[0]);
-  async function onSaved() {
-    await Promise.all([found.reload(), reloadNotebook()]);
+  function saved(word: DictionaryWord, listId: string, into: boolean): DictionaryWord {
+    // A list made just now has to be fetched for its name.
+    if (!notebook?.lists.some((list) => list.id === listId)) void reload();
+    const others = word.listIds.filter((id) => id !== listId);
+    return { ...word, listIds: into ? [...others, listId] : others };
   }
-  const savedList = notebook?.lists[0];
-  const shown = word && (
-    <DictionaryEntry
-      key={word.id}
-      word={word}
-      notebook={notebook}
-      onSaved={onSaved}
-      onLeave={onLeave}
-    />
-  );
 
   return (
-    // One height for any list of matches, so it does not jump as they change.
-    <div
-      className={cn(
-        "flex min-h-0 flex-col max-lg:h-[82dvh]",
-        found.words.length > 0 && "lg:h-[min(38rem,80dvh)]",
-      )}
-    >
+    <div className="flex min-h-0 flex-col max-lg:h-[82dvh] lg:max-h-[min(40rem,80dvh)]">
       <ResponsiveDialogHeader className="shrink-0 px-4 pt-2 pb-3 lg:px-5 lg:pt-5">
         <ResponsiveDialogTitle>Tra từ điển</ResponsiveDialogTitle>
       </ResponsiveDialogHeader>
-      {narrow && shown ? (
-        <>
-          <div className="shrink-0 border-b px-2 pb-2">
-            <Button variant="ghost" autoFocus onClick={() => setAt(null)}>
-              <ArrowLeft aria-hidden />
-              Kết quả cho “{text.trim()}”
-            </Button>
-          </div>
-          {shown}
-        </>
-      ) : (
-        <WordSearch
-          text={text}
-          onTextChange={(next) => {
-            setText(next);
-            setAt(null);
-          }}
-          found={found}
-          current={narrow ? undefined : word?.id}
-          onMove={narrow ? undefined : (w) => setAt(w.id)}
-          onChoose={(w) => {
-            setAt(w.id);
-            // Wide, Enter on the Word already open goes to its save button.
-            if (w.id === word?.id) entry.current?.querySelector<HTMLElement>("footer button")?.focus();
-          }}
-          action={
-            savedList &&
-            ((w) => (
-              <SaveToListButton
-                compact
-                word={w}
-                list={savedList}
-                saved={w.listIds.includes(savedList.id)}
-                onSaved={onSaved}
-              />
-            ))
-          }
-          beside={
-            narrow ? undefined : (
-              <div ref={entry} className="flex min-w-0 flex-1">
-                {shown}
-              </div>
-            )
-          }
-        />
-      )}
+      <WordSearch
+        accent={notebook?.accent}
+        action={(word, update) =>
+          notebook && (
+            <SaveWordMenu
+              word={word}
+              lists={notebook.lists}
+              holding={word.listIds}
+              onSaved={(listId, into) => update(saved(word, listId, into))}
+            />
+          )
+        }
+      />
     </div>
   );
 }

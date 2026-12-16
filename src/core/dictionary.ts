@@ -1,4 +1,4 @@
-import { and, asc, eq, sql } from "drizzle-orm";
+import { and, asc, eq, sql, type SQL } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
 import { tidyLine } from "./content-text";
@@ -6,8 +6,17 @@ import { knowsWord } from "./known-word";
 import { libraryWordFields, visibleTo } from "./library-word";
 import { wordLists, type WordListWord } from "./word-list";
 
-/** How many Words a look-up in the Dictionary gives at most. */
-export const MAX_LOOK_UP_RESULTS = 30;
+/** How many Words a look-up in the Dictionary gives at a time. */
+export const LOOK_UP_PAGE = 30;
+
+/** How many Words the Dictionary guesses at most for a text that matches none. */
+const MAX_GUESSES = 8;
+
+/** The shortest text to guess for; in a shorter one every letter counts. */
+const MIN_GUESSED_LENGTH = 4;
+
+/** The longest text to guess for, well within what Postgres compares. */
+const MAX_GUESSED_LENGTH = 50;
 
 /**
  * A Word found in the Dictionary, with the ids of the Learner's Word Lists
@@ -15,56 +24,122 @@ export const MAX_LOOK_UP_RESULTS = 30;
  */
 export type DictionaryWord = WordListWord & { listIds: string[] };
 
+/** What a look-up gives: one page of `words` out of `total`. */
+export type LookUp = {
+  words: DictionaryWord[];
+  total: number;
+  /** Whether nothing matches, and `words` are only spelled like the text. */
+  guessed: boolean;
+};
+
 /** `text` as the Dictionary looks it up: in lower case, without extra spaces. */
 export function soughtTerm(text: string): string {
   // Postgres takes no NUL in a text, and an address may hold one.
   return tidyLine(text.replaceAll("\0", " ")).toLowerCase();
 }
 
+/** The letters of `text` in order, the same for texts that only swap theirs. */
+function sortedLetters(text: SQL): SQL {
+  return sql`(select string_agg(letter, '' order by letter) from regexp_split_to_table(${text}, '') letter)`;
+}
+
 export function dictionaries(deps: CoreDeps) {
   const { db } = deps;
   const { listsHoldingWords } = wordLists(deps);
+  const term = sql`lower(${schema.word.term})`;
+
+  /**
+   * The Words the Learner can see that meet `condition`, by `rank`, then
+   * shorter terms first, then by alphabet: `limit` of them from `offset` on.
+   */
+  async function find(
+    learnerId: string,
+    condition: SQL,
+    rank: SQL,
+    limit: number,
+    offset = 0,
+  ): Promise<Omit<LookUp, "guessed">> {
+    const rows = await db
+      .select({
+        word: { ...libraryWordFields, learned: knowsWord(learnerId, schema.word.id) },
+        owner: schema.word.learnerId,
+        total: sql<number>`(count(*) over ())::int`,
+      })
+      .from(schema.word)
+      // Drizzle names the table of each column only in a query with a join,
+      // and knowsWord needs it named.
+      .innerJoin(schema.learner, eq(schema.learner.id, learnerId))
+      .where(and(visibleTo(learnerId), condition))
+      .orderBy(
+        rank,
+        sql`length(${schema.word.term})`,
+        asc(term),
+        asc(schema.word.partOfSpeech),
+        asc(schema.word.id),
+      )
+      .limit(limit)
+      .offset(offset);
+    const holding = await listsHoldingWords(
+      learnerId,
+      rows.map((row) => row.word.id),
+    );
+    return {
+      words: rows.map(({ owner, word }) => ({
+        ...word,
+        personal: owner !== null,
+        listIds: holding[word.id] ?? [],
+      })),
+      total: rows[0]?.total ?? 0,
+    };
+  }
+
   return {
     /**
      * Looks up `text`, whatever its case and extra spaces, among every
      * Library Word and the Learner's own Personal Words: the term that is
      * exactly it, then terms starting with it, then phrases with a later
-     * word starting with it; shorter terms first, then by alphabet. Gives at
-     * most MAX_LOOK_UP_RESULTS, and nothing for a blank text.
+     * word starting with it; shorter terms first, then by alphabet. Gives
+     * LOOK_UP_PAGE of them from `offset` on, and nothing for a blank text.
+     *
+     * When none match, guesses: the terms with letters of `text` swapped, then
+     * those a letter or two away from it, nearest first; of these, the ones
+     * with the same first letter first, as it is seldom the one mistyped.
      */
-    async lookUpWords(learnerId: string, text: string): Promise<DictionaryWord[]> {
+    async lookUpWords(learnerId: string, text: string, offset = 0): Promise<LookUp> {
       const sought = soughtTerm(text);
-      if (!sought) return [];
-      const term = sql`lower(${schema.word.term})`;
-      const rows = await db
-        .select({
-          ...libraryWordFields,
-          owner: schema.word.learnerId,
-          learned: knowsWord(learnerId, schema.word.id),
-        })
-        .from(schema.word)
-        // Drizzle names the table of each column only in a query with a join,
-        // and knowsWord needs it named.
-        .innerJoin(schema.learner, eq(schema.learner.id, learnerId))
+      if (!sought) return { words: [], total: 0, guessed: false };
+      const found = await find(
+        learnerId,
         // With a space before both, the text only matches where a word starts.
         // strpos, unlike LIKE, takes % and _ as they are.
-        .where(and(visibleTo(learnerId), sql`strpos(' ' || ${term}, ' ' || ${sought}::text) > 0`))
-        .orderBy(
-          sql`case when ${term} = ${sought} then 0 when starts_with(${term}, ${sought}) then 1 else 2 end`,
-          sql`length(${schema.word.term})`,
-          asc(term),
-          asc(schema.word.partOfSpeech),
-        )
-        .limit(MAX_LOOK_UP_RESULTS);
-      const holding = await listsHoldingWords(
-        learnerId,
-        rows.map((w) => w.id),
+        sql`strpos(' ' || ${term}, ' ' || ${sought}::text) > 0`,
+        sql`case when ${term} = ${sought} then 0 when starts_with(${term}, ${sought}) then 1 else 2 end`,
+        LOOK_UP_PAGE,
+        offset,
       );
-      return rows.map(({ owner, ...word }) => ({
-        ...word,
-        personal: owner !== null,
-        listIds: holding[word.id] ?? [],
-      }));
+      if (
+        found.words.length > 0 ||
+        offset > 0 ||
+        sought.length < MIN_GUESSED_LENGTH ||
+        sought.length > MAX_GUESSED_LENGTH
+      ) {
+        return { ...found, guessed: false };
+      }
+
+      // Cut to what can be near, as Postgres refuses to compare long texts.
+      const distance = sql`levenshtein_less_equal(left(${term}, ${MAX_GUESSED_LENGTH + 3}::int), ${sought}::text, 2)`;
+      // Letters swapped, the commonest slip, count as two changes: told by
+      // the term having the very same letters.
+      const swapped = sql`(${distance} <= 2 and ${sortedLetters(term)} = ${sortedLetters(sql`${sought}::text`)})`;
+      const changes = sought.length > MIN_GUESSED_LENGTH ? 2 : 1;
+      const near = await find(
+        learnerId,
+        sql`(${distance} <= ${changes}::int or ${swapped})`,
+        sql`case when ${swapped} then 0 else ${distance} * 2 end
+          + case when left(${term}, 1) = left(${sought}::text, 1) then 0 else 1 end`,
+        MAX_GUESSES,
+      );
+      return { ...near, guessed: near.words.length > 0 };
     },
   };
 }

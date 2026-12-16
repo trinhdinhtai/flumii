@@ -12,10 +12,10 @@ async function setup(words: (string | ReturnType<typeof wordInput>)[]) {
   const learner = await test.core.ensureLearner(await test.signUp("lan@example.com"));
   const [saved] = await test.core.wordLists(learner.id);
 
-  /** What the Learner finds for `text`, as "book (n)". */
+  /** What matches `text` for the Learner, as "book (n)"; guesses do not. */
   async function found(text: string, learnerId = learner.id) {
-    const results = await test.core.lookUpWords(learnerId, text);
-    return results.map((w) => `${w.term} (${w.partOfSpeech})`);
+    const { words, guessed } = await test.core.lookUpWords(learnerId, text);
+    return (guessed ? [] : words).map((w) => `${w.term} (${w.partOfSpeech})`);
   }
 
   return { ...test, learner, saved: saved.id, found };
@@ -53,11 +53,65 @@ describe("Dictionary", () => {
     expect(await found("book")).toEqual(["book (n)", "book (v)"]);
   });
 
-  it("gives at most 30 Words, the best matches", async () => {
-    const terms = Array.from({ length: 31 }, (_, i) => `port${String(i + 10)}`);
-    const { found } = await setup(terms);
+  it("gives every match, 30 at a time, and says how many there are", async () => {
+    const terms = Array.from({ length: 31 }, (_, i) => `port${i + 10}`);
+    const { core, learner } = await setup(terms);
 
-    expect(await found("port")).toEqual(terms.slice(0, 30).map((term) => `${term} (n)`));
+    const first = await core.lookUpWords(learner.id, "port");
+    const rest = await core.lookUpWords(learner.id, "port", 30);
+
+    expect(first.total).toBe(31);
+    expect(first.words.map((w) => w.term)).toEqual(terms.slice(0, 30));
+    expect(rest.words.map((w) => w.term)).toEqual(["port40"]);
+  });
+
+  it("offers the terms spelled most like a text that matches none, and says so", async () => {
+    const { core, learner } = await setup(["receive", "relieve", "believe", "that", "which", "agenda"]);
+    async function offered(text: string) {
+      const { words, guessed } = await core.lookUpWords(learner.id, text);
+      return { guessed, terms: words.map((w) => w.term) };
+    }
+
+    // Letters swapped come before one letter wrong, then the same first letter.
+    expect(await offered("recieve")).toEqual({
+      guessed: true,
+      terms: ["receive", "relieve", "believe"],
+    });
+    expect(await offered("Beleive")).toEqual({
+      guessed: true,
+      terms: ["believe", "receive"],
+    });
+    expect(await offered("taht")).toEqual({ guessed: true, terms: ["that"] });
+    expect(await offered("wich")).toEqual({ guessed: true, terms: ["which"] });
+  });
+
+  it("guesses nothing when the text matches, is under 4 letters or is like no term", async () => {
+    const { core, learner } = await setup(["house", "mouse", "cat"]);
+
+    expect(await core.lookUpWords(learner.id, "house")).toMatchObject({
+      guessed: false,
+      words: [{ term: "house" }],
+    });
+    for (const text of ["cot", "zzqqzzqq", "x".repeat(300)]) {
+      expect(await core.lookUpWords(learner.id, text)).toEqual({
+        words: [],
+        total: 0,
+        guessed: false,
+      });
+    }
+  });
+
+  it("never guesses another Learner's Personal Word", async () => {
+    const { core, learner, saved, signUp } = await setup(["agenda"]);
+    const other = await core.ensureLearner(await signUp("minh@example.com"));
+    await core.addPersonalWord(learner.id, saved, {
+      term: "onboarding",
+      partOfSpeech: "n",
+      meaning: "hội nhập",
+    });
+
+    expect((await core.lookUpWords(learner.id, "onbording")).words).toHaveLength(1);
+    expect((await core.lookUpWords(other.id, "onbording")).words).toEqual([]);
   });
 
   it("ignores case and extra spaces, in the text and in the term", async () => {
@@ -107,10 +161,10 @@ describe("Dictionary", () => {
       meaning: "hội nhập",
     });
 
-    expect(await core.lookUpWords(learner.id, "onb")).toMatchObject([
+    expect((await core.lookUpWords(learner.id, "onb")).words).toMatchObject([
       { term: "onboarding", meaning: "hội nhập", personal: true },
     ]);
-    expect(await core.lookUpWords(learner.id, "board")).toMatchObject([
+    expect((await core.lookUpWords(learner.id, "board")).words).toMatchObject([
       { term: "board", personal: false },
     ]);
     expect(await found("onb", other.id)).toEqual([]);
@@ -120,18 +174,18 @@ describe("Dictionary", () => {
     const { core, learner, saved, signUp } = await setup(["memo", "memory"]);
     const other = await core.ensureLearner(await signUp("minh@example.com"));
     const work = await core.createWordList(learner.id, "Công việc");
-    const [memo, memory] = await core.lookUpWords(learner.id, "memo");
+    const [memo, memory] = (await core.lookUpWords(learner.id, "memo")).words;
     expect(memo).toMatchObject({ term: "memo", learned: false, listIds: [] });
 
     await core.saveWord(learner.id, memo.id, work);
     await core.saveWord(learner.id, memo.id);
     await core.finishLesson(learner.id, [{ wordId: memory.id, missed: false }]);
 
-    expect(await core.lookUpWords(learner.id, "memo")).toMatchObject([
+    expect((await core.lookUpWords(learner.id, "memo")).words).toMatchObject([
       { term: "memo", learned: false, listIds: [saved, work] },
       { term: "memory", learned: true, listIds: [] },
     ]);
-    expect(await core.lookUpWords(other.id, "memo")).toMatchObject([
+    expect((await core.lookUpWords(other.id, "memo")).words).toMatchObject([
       { term: "memo", learned: false, listIds: [] },
       { term: "memory", learned: false, listIds: [] },
     ]);

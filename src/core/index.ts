@@ -246,8 +246,8 @@ export {
   WordExistsError,
 } from "./personal-word";
 export type { PersonalWordInput } from "./personal-word";
-export { MAX_LOOK_UP_RESULTS, soughtTerm } from "./dictionary";
-export type { DictionaryWord } from "./dictionary";
+export { LOOK_UP_PAGE, soughtTerm } from "./dictionary";
+export type { DictionaryWord, LookUp } from "./dictionary";
 export {
   askedAbout,
   checkDefinitionAnswers,

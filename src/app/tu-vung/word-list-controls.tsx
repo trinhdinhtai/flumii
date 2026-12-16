@@ -276,76 +276,6 @@ export function RemoveWordButton({
 }
 
 /**
- * Saves a Word to the list `list` in one press, or takes it out again. With
- * `compact` it is an icon for the pointer alone, beside a fuller way to save.
- */
-export function SaveToListButton({
-  word,
-  list,
-  saved,
-  onSaved,
-  compact = false,
-}: {
-  word: { id: string; term: string };
-  list: { id: string; name: string };
-  /** Whether the list holds the Word now. */
-  saved: boolean;
-  /** Brings `saved` up to date where the page does not do it by itself. */
-  onSaved?: () => Promise<void>;
-  compact?: boolean;
-}) {
-  const [optimistic, setOptimistic] = useOptimistic(saved);
-  const [, startTransition] = useTransition();
-  const [error, setError] = useState<string | null>(null);
-
-  function toggle() {
-    startTransition(async () => {
-      setOptimistic(!optimistic);
-      const result = await setWordSavedAction(word.id, list.id, !optimistic);
-      setError(result.error);
-      await onSaved?.();
-    });
-  }
-
-  const icon = optimistic ? <BookmarkCheck aria-hidden /> : <Bookmark aria-hidden />;
-  const label = optimistic ? `Bỏ khỏi “${list.name}”` : `Lưu vào “${list.name}”`;
-  if (compact) {
-    return (
-      <Tooltip>
-        <TooltipTrigger
-          render={
-            <Button
-              variant="ghost"
-              size="icon-lg"
-              tabIndex={-1}
-              aria-label={`${label}: ${word.term}`}
-              aria-invalid={error ? true : undefined}
-              onClick={toggle}
-              className={optimistic ? "text-primary" : "text-muted-foreground hover:text-foreground"}
-            />
-          }
-        >
-          {icon}
-        </TooltipTrigger>
-        <TooltipContent>{error ?? label}</TooltipContent>
-      </Tooltip>
-    );
-  }
-
-  return (
-    <div className="flex flex-col gap-1">
-      <Button variant={optimistic ? "outline" : "default"} onClick={toggle}>
-        {icon}
-        {label}
-      </Button>
-      <p aria-live="polite" className="text-sm text-destructive empty:hidden">
-        {error}
-      </p>
-    </div>
-  );
-}
-
-/**
  * Saves a Word to the Learner's lists: a menu of every list, ticked where
  * the Word is, and a way to save it to a new list.
  */
@@ -359,8 +289,11 @@ export function SaveWordMenu({
   lists: { id: string; name: string }[];
   /** The ids of the lists that hold the Word now. */
   holding: string[];
-  /** Brings `lists` and `holding` up to date where the page does not do it by itself. */
-  onSaved?: () => Promise<void>;
+  /**
+   * Told the list the Word went into, or out of, to bring `lists` and
+   * `holding` up to date where the page does not do it by itself.
+   */
+  onSaved?: (listId: string, saved: boolean) => void;
 }) {
   const [optimistic, setOptimistic] = useOptimistic(
     holding,
@@ -380,7 +313,7 @@ export function SaveWordMenu({
       setOptimistic({ listId, saved: checked });
       const result = await setWordSavedAction(word.id, listId, checked);
       setNotice(result.error);
-      await onSaved?.();
+      if (!result.error) onSaved?.(listId, checked);
     });
   }
 
@@ -436,7 +369,7 @@ export function SaveWordMenu({
         submitLabel="Tạo và lưu"
         action={(previous, formData) => saveWordToNewListAction(word.id, previous, formData)}
         onDone={(state) => {
-          void onSaved?.();
+          if (state.listId) onSaved?.(state.listId, true);
           setNotice(
             state.fellBack
               ? `Bạn đã có đủ danh sách nên “${word.term}” được lưu vào “Đã lưu”.`

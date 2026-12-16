@@ -111,6 +111,8 @@ export async function setWordSavedAction(
 export type SaveToNewListState = WordListFormState & {
   /** Set once saved: whether the Word went to Đã lưu for want of room. */
   fellBack?: boolean;
+  /** Set once saved: the list the Word went to. */
+  listId?: string;
 };
 
 /** Makes a list and saves the Word to it, or to Đã lưu once all lists are taken. */
@@ -122,9 +124,9 @@ export async function saveWordToNewListAction(
   checkId(wordId);
   const { learner } = await requireLearner();
   try {
-    const { fellBack } = await core.saveWordToNewList(learner.id, wordId, nameFrom(formData));
+    const { fellBack, listId } = await core.saveWordToNewList(learner.id, wordId, nameFrom(formData));
     refresh();
-    return { error: null, fellBack };
+    return { error: null, fellBack, listId };
   } catch (error) {
     return { error: listErrorMessage(error) };
   }

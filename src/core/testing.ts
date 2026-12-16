@@ -1,5 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { PGlite } from "@electric-sql/pglite";
+import { fuzzystrmatch } from "@electric-sql/pglite/contrib/fuzzystrmatch";
 import { and, eq, isNull, sql } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/pglite";
 import { migrate } from "drizzle-orm/pglite/migrator";
@@ -53,7 +54,7 @@ export async function createTestCore({
   avatarStore?: AvatarStore;
 }) {
   defaultTopics = 0;
-  const db = drizzle({ client: new PGlite(), schema });
+  const db = drizzle({ client: new PGlite({ extensions: { fuzzystrmatch } }), schema });
   await migrate(db, { migrationsFolder: "drizzle" });
   const clock = createTestClock(now);
 
