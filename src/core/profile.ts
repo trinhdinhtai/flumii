@@ -1,11 +1,12 @@
-import { eq, max } from "drizzle-orm";
+import { eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
-import type { CoreDeps, Db } from ".";
+import type { CoreDeps } from ".";
 import { friendships, type RelationshipStatus } from "./friendship";
 import { learnedWordCountOf } from "./progress";
 import { streakOf } from "./studied-day";
 import { LearnerNameError, MAX_LEARNER_NAME, learnerDisplayName } from "./learner-name";
-import { lastActiveOf, studySecondsOf } from "./study-time";
+import { lastActiveAtOf } from "./last-active";
+import { studySecondsOf } from "./study-time";
 import { UUID } from "./word-list";
 import { totalXpOf } from "./xp";
 
@@ -63,16 +64,14 @@ export function profiles({ db, clock }: CoreDeps) {
         learnedWordCount,
         totalXp,
         studySeconds,
-        lastStudiedAt,
-        lastSignedInAt,
+        lastActiveAt,
         relationship,
       ] = await Promise.all([
           streakOf(db, row.learner, clock.now()),
           learnedWordCountOf(db, learnerId),
           totalXpOf(db, learnerId),
           studySecondsOf(db, learnerId),
-          lastActiveOf(db, learnerId),
-          lastSessionOf(db, row.learner.userId),
+          lastActiveAtOf(db, row.learner),
           isSelf ? null : relationshipStatus(viewerId, row.learner.id),
         ]);
       return {
@@ -84,7 +83,7 @@ export function profiles({ db, clock }: CoreDeps) {
         learnedWordCount,
         totalXp,
         studySeconds,
-        lastActiveAt: latest(row.learner.createdAt, lastStudiedAt, lastSignedInAt),
+        lastActiveAt,
         isSelf,
         relationship,
       };
@@ -109,17 +108,4 @@ export function profiles({ db, clock }: CoreDeps) {
         .where(eq(schema.user.id, learner.userId));
     },
   };
-}
-
-/** When the user last signed in or had a session refreshed; null when never. */
-async function lastSessionOf(q: Db, userId: string): Promise<Date | null> {
-  const [{ at }] = await q
-    .select({ at: max(schema.session.updatedAt) })
-    .from(schema.session)
-    .where(eq(schema.session.userId, userId));
-  return at;
-}
-
-function latest(first: Date, ...rest: (Date | null)[]): Date {
-  return rest.reduce<Date>((a, b) => (b && b > a ? b : a), first);
 }
