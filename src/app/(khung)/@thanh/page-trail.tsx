@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Fragment, type ReactNode } from "react";
 import {
   Bookmark,
+  BookOpenText,
   ChartColumn,
   GraduationCap,
   Headphones,
@@ -30,6 +31,8 @@ type Crumb = { label: string; href: string; icon?: LucideIcon };
 /** The first step of every trail. */
 const HOME: Crumb = { label: "Trang chủ", href: "/", icon: House };
 export const DICTATION: Crumb = { label: "Luyện chính tả", href: "/luyen-chinh-ta", icon: Headphones };
+/** The Grammar Lessons, by level. */
+export const GRAMMAR: Crumb = { label: "Ngữ pháp", href: "/ngu-phap", icon: BookOpenText };
 export const VOCABULARY: Crumb = { label: "Từ vựng", href: "/tu-vung", icon: Library };
 /** The Learner's own Word Lists, under Từ vựng. */
 export const MY_LISTS: Crumb = { label: "Sổ tay từ vựng", href: MY_LISTS_PATH, icon: Bookmark };

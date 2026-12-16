@@ -838,3 +838,50 @@ export const dictationLineNote = pgTable(
   },
   (t) => [primaryKey({ columns: [t.learnerId, t.lineId] })],
 );
+
+/**
+ * A Grammar Lesson: one English grammar point at one CEFR level, with an
+ * explanation in Vietnamese and Grammar Examples (ADR 0013). Lessons of a
+ * level follow `position`, the order an Operator sets. Learners only ever
+ * see published ones; the slug names the page of one.
+ */
+export const grammarLesson = pgTable(
+  "grammar_lesson",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    slug: text("slug").notNull().unique(),
+    /** The grammar point, such as "Câu bị động cơ bản". */
+    title: text("title").notNull(),
+    level: text("level", { enum: ["A1", "A2", "B1", "B2", "C1"] }).notNull(),
+    position: integer("position").notNull(),
+    state: text("state", { enum: ["draft", "published", "hidden"] }).notNull(),
+    source: text("source", { enum: ["ai", "operator"] }).notNull(),
+    explanation: text("explanation").notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+    publishedAt: timestamp("published_at", { withTimezone: true }),
+  },
+  (t) => [index("grammar_lesson_level_position_idx").on(t.level, t.position)],
+);
+
+/**
+ * An example sentence of a Grammar Lesson, in order. `english` marks the
+ * words the grammar point is about between double asterisks, as in
+ * "She **is reading** a book."; the audio says it without them.
+ */
+export const grammarExample = pgTable(
+  "grammar_example",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    lessonId: uuid("lesson_id")
+      .notNull()
+      .references(() => grammarLesson.id, { onDelete: "cascade" }),
+    position: integer("position").notNull(),
+    english: text("english").notNull(),
+    vietnamese: text("vietnamese").notNull(),
+    /** The sentence said in a British accent; null until made. */
+    audioUk: text("audio_uk"),
+    /** The sentence said in an American accent; null until made. */
+    audioUs: text("audio_us"),
+  },
+  (t) => [unique("grammar_example_lesson_id_position_unique").on(t.lessonId, t.position)],
+);

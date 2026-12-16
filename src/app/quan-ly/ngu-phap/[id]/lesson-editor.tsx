@@ -1,0 +1,232 @@
+"use client";
+
+import { useState, useTransition } from "react";
+import { ArrowDown, ArrowUp, Plus, Save, Trash2 } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
+import type { GrammarExample, GrammarLesson, GrammarLevel } from "@/core";
+import { IconButton } from "../../luyen-chinh-ta/icon-button";
+import { LineAudio } from "../../luyen-chinh-ta/[bo]/[bai]/lesson-publishing";
+import { saveGrammarLessonAction, type SaveState } from "../actions";
+import { GrammarLevelField } from "../grammar-level-field";
+import { BoldPreview } from "./bold-preview";
+
+/** An example being written; `key` keeps its row while examples move. */
+type Row = Pick<GrammarExample, "english" | "vietnamese"> &
+  Partial<Pick<GrammarExample, "audioUk" | "audioUs">> & { key: number };
+
+let nextKey = 0;
+
+/**
+ * Everything of a draft Grammar Lesson, saved with one button: its grammar
+ * point, level, explanation and examples. An example's audio shows until
+ * its words change; saving then drops it.
+ */
+export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
+  const [title, setTitle] = useState(lesson.title);
+  const [level, setLevel] = useState<GrammarLevel>(lesson.level);
+  const [explanation, setExplanation] = useState(lesson.explanation);
+  const [rows, setRows] = useState<Row[]>(() => lesson.examples.map((e) => ({ ...e, key: nextKey++ })));
+  const [dirty, setDirty] = useState(false);
+  const [state, setState] = useState<SaveState>({ error: null });
+  const [pending, startTransition] = useTransition();
+
+  // What was saved changes after saving and once audio is made: show it,
+  // unless the Operator is still writing.
+  const saved = JSON.stringify(lesson);
+  const [shown, setShown] = useState(saved);
+  if (saved !== shown) {
+    setShown(saved);
+    if (!dirty) {
+      setTitle(lesson.title);
+      setLevel(lesson.level);
+      setExplanation(lesson.explanation);
+      setRows(lesson.examples.map((e) => ({ ...e, key: nextKey++ })));
+    }
+  }
+
+  const change = () => {
+    setDirty(true);
+    setState({ error: null });
+  };
+  const changeRow = (key: number, patch: Partial<Row>) => {
+    setRows((all) => all.map((row) => (row.key === key ? { ...row, ...patch } : row)));
+    change();
+  };
+  const move = (from: number, to: number) => {
+    setRows((all) => {
+      const next = [...all];
+      const [row] = next.splice(from, 1);
+      next.splice(to, 0, row);
+      return next;
+    });
+    change();
+  };
+
+  const save = () =>
+    startTransition(async () => {
+      const next = await saveGrammarLessonAction(lesson.id, {
+        title,
+        level,
+        explanation,
+        examples: rows.map(({ english, vietnamese }) => ({ english, vietnamese })),
+      });
+      setState(next);
+      if (next.saved) setDirty(false);
+    });
+
+  return (
+    <form
+      className="flex flex-col gap-6"
+      onSubmit={(event) => {
+        event.preventDefault();
+        save();
+      }}
+    >
+      <div className="grid gap-4 sm:grid-cols-[1fr_10rem]">
+        <div className="flex flex-col gap-2">
+          <Label htmlFor="grammar-title">Điểm ngữ pháp</Label>
+          <Input
+            id="grammar-title"
+            required
+            maxLength={120}
+            value={title}
+            disabled={pending}
+            onChange={(event) => {
+              setTitle(event.target.value);
+              change();
+            }}
+          />
+        </div>
+        <GrammarLevelField
+          id="grammar-level"
+          value={level}
+          disabled={pending}
+          onChange={(next) => {
+            setLevel(next);
+            change();
+          }}
+        />
+      </div>
+
+      <div className="flex flex-col gap-2">
+        <Label htmlFor="grammar-explanation">Giải thích</Label>
+        <Textarea
+          id="grammar-explanation"
+          rows={8}
+          value={explanation}
+          disabled={pending}
+          placeholder="Giải thích bằng tiếng Việt. Để một dòng trống giữa hai đoạn; viết **chữ** để tô đậm."
+          onChange={(event) => {
+            setExplanation(event.target.value);
+            change();
+          }}
+        />
+      </div>
+
+      <section aria-labelledby="cau-vi-du" className="flex flex-col gap-3">
+        <div className="flex flex-col gap-1">
+          <h2 id="cau-vi-du" className="text-lg font-semibold tracking-tight">
+            Câu ví dụ
+          </h2>
+          <p className="text-sm text-muted-foreground">
+            Đặt phần ngữ pháp cần tô đậm giữa hai dấu **, ví dụ: She **is reading** a book.
+          </p>
+        </div>
+        {rows.length === 0 && <p className="text-sm text-muted-foreground">Bài chưa có câu ví dụ nào.</p>}
+        <ol className="flex flex-col gap-3">
+          {rows.map((row, index) => (
+            <li key={row.key} className="flex flex-col gap-3 rounded-xl p-4 ring-1 ring-foreground/10">
+              <div className="flex items-center gap-2">
+                <span className="flex-1 text-sm font-medium text-muted-foreground">Câu {index + 1}</span>
+                <IconButton
+                  label={`Đưa câu ${index + 1} lên`}
+                  hint="Đưa lên"
+                  disabled={pending || index === 0}
+                  onClick={() => move(index, index - 1)}
+                >
+                  <ArrowUp />
+                </IconButton>
+                <IconButton
+                  label={`Đưa câu ${index + 1} xuống`}
+                  hint="Đưa xuống"
+                  disabled={pending || index === rows.length - 1}
+                  onClick={() => move(index, index + 1)}
+                >
+                  <ArrowDown />
+                </IconButton>
+                <IconButton
+                  label={`Xoá câu ${index + 1}`}
+                  hint="Xoá câu"
+                  disabled={pending}
+                  onClick={() => {
+                    setRows((all) => all.filter((other) => other.key !== row.key));
+                    change();
+                  }}
+                >
+                  <Trash2 />
+                </IconButton>
+              </div>
+              <div className="grid gap-3 sm:grid-cols-2">
+                <div className="flex flex-col gap-2">
+                  <Label htmlFor={`example-${row.key}-english`}>Tiếng Anh</Label>
+                  <Input
+                    id={`example-${row.key}-english`}
+                    value={row.english}
+                    disabled={pending}
+                    onChange={(event) =>
+                      // New words need new audio, made once they are saved.
+                      changeRow(row.key, { english: event.target.value, audioUk: null, audioUs: null })
+                    }
+                  />
+                  <BoldPreview english={row.english} />
+                </div>
+                <div className="flex flex-col gap-2">
+                  <Label htmlFor={`example-${row.key}-vietnamese`}>Bản dịch</Label>
+                  <Input
+                    id={`example-${row.key}-vietnamese`}
+                    value={row.vietnamese}
+                    disabled={pending}
+                    onChange={(event) => changeRow(row.key, { vietnamese: event.target.value })}
+                  />
+                </div>
+              </div>
+              <LineAudio line={{ position: index, audioUk: row.audioUk ?? null, audioUs: row.audioUs ?? null }} />
+            </li>
+          ))}
+        </ol>
+        <Button
+          type="button"
+          variant="outline"
+          className="self-start"
+          disabled={pending}
+          onClick={() => {
+            setRows((all) => [...all, { english: "", vietnamese: "", key: nextKey++ }]);
+            change();
+          }}
+        >
+          <Plus />
+          Thêm câu ví dụ
+        </Button>
+      </section>
+
+      <div className="sticky bottom-0 flex flex-wrap items-center gap-3 border-t bg-background py-3">
+        <Button type="submit" disabled={!dirty || pending}>
+          <Save />
+          {pending ? "Đang lưu…" : "Lưu bài"}
+        </Button>
+        <p aria-live="polite" className="text-sm">
+          {state.error ? (
+            <span className="text-destructive">{state.error}</span>
+          ) : dirty ? (
+            <span className="text-muted-foreground">Có thay đổi chưa lưu.</span>
+          ) : (
+            state.saved && <span className="text-muted-foreground">Đã lưu.</span>
+          )}
+        </p>
+      </div>
+    </form>
+  );
+}

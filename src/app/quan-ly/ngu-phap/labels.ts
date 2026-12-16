@@ -1,0 +1,45 @@
+import {
+  GRAMMAR_LEVELS,
+  type GrammarAudioFailure,
+  type GrammarExamplePart,
+  type GrammarLessonState,
+  type GrammarLevel,
+  type GrammarPublishBlocker,
+} from "@/core";
+import { ACCENT_LABELS } from "../luyen-chinh-ta/labels";
+
+export const GRAMMAR_STATE_LABELS: Record<GrammarLessonState, string> = {
+  draft: "Nháp",
+  published: "Đã đăng",
+  hidden: "Đã ẩn",
+};
+
+export const GRAMMAR_LEVEL_ITEMS = GRAMMAR_LEVELS.map((level) => ({ value: level, label: level }));
+
+export function isGrammarLevel(value: unknown): value is GrammarLevel {
+  return GRAMMAR_LEVELS.includes(value as GrammarLevel);
+}
+
+const EXAMPLE_PART_LABELS: Record<GrammarExamplePart, string> = {
+  english: "câu tiếng Anh",
+  vietnamese: "bản dịch",
+  audioUk: `audio ${ACCENT_LABELS.uk}`,
+  audioUs: `audio ${ACCENT_LABELS.us}`,
+};
+
+/** Why a Grammar Lesson cannot be published yet, in words the Operator reads. */
+export function grammarBlockerMessage(blocker: GrammarPublishBlocker): string {
+  switch (blocker.kind) {
+    case "no-explanation":
+      return "Bài chưa có phần giải thích.";
+    case "no-examples":
+      return "Bài chưa có câu ví dụ nào.";
+    case "incomplete-example":
+      return `Câu ví dụ ${blocker.position + 1} còn thiếu ${blocker.missing.map((part) => EXAMPLE_PART_LABELS[part]).join(", ")}.`;
+  }
+}
+
+/** A Grammar Example's audio that could not be made, as the Operator reads it. */
+export function grammarAudioFailureMessage({ position, accent }: GrammarAudioFailure): string {
+  return `Câu ví dụ ${position + 1}, ${ACCENT_LABELS[accent]}`;
+}
