@@ -280,11 +280,14 @@ export function SaveToListButton({
   word,
   list,
   saved,
+  onSaved,
 }: {
   word: { id: string };
   list: { id: string; name: string };
   /** Whether the list holds the Word now. */
   saved: boolean;
+  /** Brings `saved` up to date where the page does not do it by itself. */
+  onSaved?: () => Promise<void>;
 }) {
   const [optimistic, setOptimistic] = useOptimistic(saved);
   const [, startTransition] = useTransition();
@@ -295,6 +298,7 @@ export function SaveToListButton({
       setOptimistic(!optimistic);
       const result = await setWordSavedAction(word.id, list.id, !optimistic);
       setError(result.error);
+      await onSaved?.();
     });
   }
 
@@ -319,11 +323,14 @@ export function SaveWordMenu({
   word,
   lists,
   holding,
+  onSaved,
 }: {
   word: { id: string; term: string };
   lists: { id: string; name: string }[];
   /** The ids of the lists that hold the Word now. */
   holding: string[];
+  /** Brings `lists` and `holding` up to date where the page does not do it by itself. */
+  onSaved?: () => Promise<void>;
 }) {
   const [optimistic, setOptimistic] = useOptimistic(
     holding,
@@ -343,6 +350,7 @@ export function SaveWordMenu({
       setOptimistic({ listId, saved: checked });
       const result = await setWordSavedAction(word.id, listId, checked);
       setNotice(result.error);
+      await onSaved?.();
     });
   }
 
@@ -398,6 +406,7 @@ export function SaveWordMenu({
         submitLabel="Tạo và lưu"
         action={(previous, formData) => saveWordToNewListAction(word.id, previous, formData)}
         onDone={(state) => {
+          void onSaved?.();
           setNotice(
             state.fellBack
               ? `Bạn đã có đủ danh sách nên “${word.term}” được lưu vào “Đã lưu”.`

@@ -16,6 +16,9 @@ const nextConfig: NextConfig = {
       { source: "/hoc/on-tap", destination: "/tu-vung/on-tap", permanent: true },
       // Từ vựng của tôi became Sổ tay từ vựng.
       { source: "/tu-vung/cua-toi/:path*", destination: "/tu-vung/so-tay/:path*", permanent: true },
+      // Từ điển was a page before it opened over any page. Not permanent, so
+      // the address can be a page again.
+      { source: "/tu-vung/tu-dien", destination: "/tu-vung", permanent: false },
       { source: "/learn/progress", destination: "/hoc/tien-do", permanent: true },
       { source: "/learn", destination: "/", permanent: true },
       // Trang chủ, once Hôm nay, moved from /hoc to /.

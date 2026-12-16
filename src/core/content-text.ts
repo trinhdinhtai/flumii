@@ -26,7 +26,7 @@ export function tidyTitle(title: string): string {
  * Slugs the app's own pages use next to a Course's or Deck's slug, such as
  * /tu-vung/so-tay or /tu-vung/on-tap beside /tu-vung/[khoa-hoc], so no
  * Course or Deck may take them. cua-toi, the old path of /tu-vung/so-tay,
- * stays taken for its redirect.
+ * and tu-dien, where Từ điển was, stay taken for their redirects.
  */
 export const RESERVED_SLUGS = new Set(["moi", "so-tay", "tu-dien", "cua-toi", "on-tap"]);
 

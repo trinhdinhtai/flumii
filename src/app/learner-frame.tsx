@@ -16,7 +16,7 @@ import { core } from "@/server/core";
 import { loadBell } from "@/server/notification-bell";
 import { requireLearner } from "@/server/session";
 import { FrameScroll } from "./frame-scroll";
-import { HeaderWordSearch, WordSearchLink } from "./header-word-search";
+import { DictionaryButton, DictionaryProvider } from "./dictionary-dialog";
 import { FriendsNav, SidebarNav, TabBar } from "./learner-nav";
 import { profilePath } from "./nguoi-hoc/profile-path";
 import { LearnerSidebarProvider, SidebarToggle } from "./learner-sidebar";
@@ -35,94 +35,91 @@ export function LearnerFrame({
   bar?: ReactNode;
 }) {
   return (
-    <LearnerSidebarProvider>
-      {/*
-       * Inset: the sidebar sits flat on the white frame, and the page is a
-       * frost panel set into it, ringed rather than shadowed (DESIGN.md).
-       * Closed, it leaves the screen entirely; there is no icon rail.
-       */}
-      <Sidebar variant="inset" collapsible="offcanvas">
-        <SidebarHeader className="px-4 pt-5 pb-4">
-          <Brand />
-        </SidebarHeader>
-        <SidebarContent>
-          <SidebarGroup className="px-3">
-            <SidebarNav
-              dueBadge={
-                <Suspense>
-                  <DueBadge />
-                </Suspense>
-              }
-            />
-          </SidebarGroup>
-          <SidebarGroup className="mt-auto px-3">
-            <FriendsNav
-              requestBadge={
-                <Suspense>
-                  <RequestBadge />
-                </Suspense>
-              }
-            />
-          </SidebarGroup>
-        </SidebarContent>
-        <SidebarFooter className="border-t p-3">
-          <Suspense fallback={<AccountSkeleton />}>
-            <Account />
-          </Suspense>
-        </SidebarFooter>
-      </Sidebar>
+    <DictionaryProvider>
+      <LearnerSidebarProvider>
+        {/*
+         * Inset: the sidebar sits flat on the white frame, and the page is a
+         * frost panel set into it, ringed rather than shadowed (DESIGN.md).
+         * Closed, it leaves the screen entirely; there is no icon rail.
+         */}
+        <Sidebar variant="inset" collapsible="offcanvas">
+          <SidebarHeader className="px-4 pt-5 pb-4">
+            <Brand />
+          </SidebarHeader>
+          <SidebarContent>
+            <SidebarGroup className="px-3">
+              <SidebarNav
+                dueBadge={
+                  <Suspense>
+                    <DueBadge />
+                  </Suspense>
+                }
+              />
+            </SidebarGroup>
+            <SidebarGroup className="mt-auto px-3">
+              <FriendsNav
+                requestBadge={
+                  <Suspense>
+                    <RequestBadge />
+                  </Suspense>
+                }
+              />
+            </SidebarGroup>
+          </SidebarContent>
+          <SidebarFooter className="border-t p-3">
+            <Suspense fallback={<AccountSkeleton />}>
+              <Account />
+            </Suspense>
+          </SidebarFooter>
+        </Sidebar>
 
-      {/* As tall as the screen less its margins from `md` up, where only FrameScroll scrolls. */}
-      <SidebarInset className="min-w-0 pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:h-[calc(100svh-(--spacing(4)))] md:overflow-hidden md:pb-0 md:peer-data-[variant=inset]:shadow-none md:peer-data-[variant=inset]:ring-1 md:peer-data-[variant=inset]:ring-foreground/10">
-        {/* Stays at the top as the page scrolls, like the tab bar at the bottom. */}
-        <header className="sticky top-0 z-20 flex items-center justify-between border-b bg-card/95 px-4 pt-[max(0.625rem,env(safe-area-inset-top))] pb-2.5 backdrop-blur-sm md:hidden">
-          <Brand />
-          <div className="flex items-center gap-1.5">
-            <Suspense>
-              <WordSearchLink />
-            </Suspense>
-            <Suspense fallback={<Skeleton className="size-9 rounded-lg" />}>
-              <Notifications />
-            </Suspense>
-            <Suspense fallback={<Skeleton className="size-9 rounded-full" />}>
-              <Account compact />
-            </Suspense>
-          </div>
-        </header>
-        <FrameScroll>
-          {/*
-           * The panel's own bar: the button that brings a closed sidebar back,
-           * then whatever the page puts beside it. Phones have no button, so
-           * there the bar shows only when the page puts something in it.
-           * From `md` up it stays as the page scrolls under it, with a rule as
-           * wide as the page. It is inside what scrolls, so the scrollbar
-           * takes the same room from both.
-           */}
-          <div className="hidden px-4 pt-6 sm:px-6 has-data-thanh:block md:sticky md:top-0 md:z-20 md:block md:bg-background md:px-10 md:pt-0">
-            <div className="flex min-w-0 items-center gap-3 md:border-b md:py-3">
-              {/* Out by its padding, so its icon lines up with the page. */}
-              <SidebarToggle className="hidden md:-ml-2 md:inline-flex" />
-              {/* A page's bar may wait on data; it streams in beside the button. */}
-              <Suspense>{bar}</Suspense>
-              {/* Phones have these in the header instead. */}
-              <div className="ml-auto hidden shrink-0 items-center gap-2 md:-mr-2 md:flex">
-                <Suspense fallback={<Skeleton className="hidden h-9 w-64 rounded-lg lg:block" />}>
-                  <HeaderWordSearch />
-                  <WordSearchLink />
-                </Suspense>
-                <Suspense fallback={<Skeleton className="size-9 rounded-lg" />}>
-                  <Notifications />
-                </Suspense>
+        {/* As tall as the screen less its margins from `md` up, where only FrameScroll scrolls. */}
+        <SidebarInset className="min-w-0 pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:h-[calc(100svh-(--spacing(4)))] md:overflow-hidden md:pb-0 md:peer-data-[variant=inset]:shadow-none md:peer-data-[variant=inset]:ring-1 md:peer-data-[variant=inset]:ring-foreground/10">
+          {/* Stays at the top as the page scrolls, like the tab bar at the bottom. */}
+          <header className="sticky top-0 z-20 flex items-center justify-between border-b bg-card/95 px-4 pt-[max(0.625rem,env(safe-area-inset-top))] pb-2.5 backdrop-blur-sm md:hidden">
+            <Brand />
+            <div className="flex items-center gap-1.5">
+              <DictionaryButton compact />
+              <Suspense fallback={<Skeleton className="size-9 rounded-lg" />}>
+                <Notifications />
+              </Suspense>
+              <Suspense fallback={<Skeleton className="size-9 rounded-full" />}>
+                <Account compact />
+              </Suspense>
+            </div>
+          </header>
+          <FrameScroll>
+            {/*
+             * The panel's own bar: the button that brings a closed sidebar back,
+             * then whatever the page puts beside it. Phones have no button, so
+             * there the bar shows only when the page puts something in it.
+             * From `md` up it stays as the page scrolls under it, with a rule as
+             * wide as the page. It is inside what scrolls, so the scrollbar
+             * takes the same room from both.
+             */}
+            <div className="hidden px-4 pt-6 sm:px-6 has-data-thanh:block md:sticky md:top-0 md:z-20 md:block md:bg-background md:px-10 md:pt-0">
+              <div className="flex min-w-0 items-center gap-3 md:border-b md:py-3">
+                {/* Out by its padding, so its icon lines up with the page. */}
+                <SidebarToggle className="hidden md:-ml-2 md:inline-flex" />
+                {/* A page's bar may wait on data; it streams in beside the button. */}
+                <Suspense>{bar}</Suspense>
+                {/* Phones have these in the header instead. */}
+                <div className="ml-auto hidden shrink-0 items-center gap-2 md:-mr-2 md:flex">
+                  <DictionaryButton />
+                  <Suspense fallback={<Skeleton className="size-9 rounded-lg" />}>
+                    <Notifications />
+                  </Suspense>
+                </div>
               </div>
             </div>
-          </div>
-          <div className="flex w-full flex-1 flex-col px-4 py-6 sm:px-6 md:px-10 md:pb-10">
-            {children}
-          </div>
-        </FrameScroll>
-      </SidebarInset>
-      <TabBar />
-    </LearnerSidebarProvider>
+            <div className="flex w-full flex-1 flex-col px-4 py-6 sm:px-6 md:px-10 md:pb-10">
+              {children}
+            </div>
+          </FrameScroll>
+        </SidebarInset>
+        <TabBar />
+      </LearnerSidebarProvider>
+    </DictionaryProvider>
   );
 }
 

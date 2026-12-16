@@ -79,16 +79,21 @@ export function ResponsiveDialogTrigger(
 /**
  * The box itself. `className` is for the dialog only, such as its width;
  * the drawer spans the screen and its body scrolls when it is too tall.
+ * With `flush` the drawer adds no padding or scrolling of its own, for
+ * content that lays out its whole height.
  */
 export function ResponsiveDialogContent({
   className,
+  flush = false,
   children,
 }: {
   className?: string;
+  flush?: boolean;
   children: ReactNode;
 }) {
   const kind = use(KindContext);
   if (kind === "drawer") {
+    if (flush) return <DrawerContent>{children}</DrawerContent>;
     return (
       <DrawerContent>
         <div className="mx-auto flex min-h-0 w-full max-w-lg flex-col gap-4 overflow-y-auto p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
