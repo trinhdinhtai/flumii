@@ -1,6 +1,6 @@
-import { eq } from "drizzle-orm";
+import { eq, max } from "drizzle-orm";
 import * as schema from "@/db/schema";
-import type { CoreDeps } from ".";
+import type { CoreDeps, Db } from ".";
 import { friendships, type RelationshipStatus } from "./friendship";
 import { learnedWordCountOf } from "./progress";
 import { streakOf } from "./studied-day";
@@ -25,8 +25,11 @@ export type Profile = {
   totalXp: number;
   /** Seconds of Study Time, ever. */
   studySeconds: number;
-  /** When the Learner last studied; null when they never have. */
-  lastActiveAt: Date | null;
+  /**
+   * Last Active: the latest of when the Learner last studied, last signed
+   * in or had their session refreshed, and joined.
+   */
+  lastActiveAt: Date;
   /** Whether the Learner looking is the one shown. */
   isSelf: boolean;
   /** How the Learner looking relates to the one shown; null on their own Profile. */
@@ -55,13 +58,21 @@ export function profiles({ db, clock }: CoreDeps) {
       if (!row) return null;
 
       const isSelf = viewerId === row.learner.id;
-      const [{ streak }, learnedWordCount, totalXp, studySeconds, lastActiveAt, relationship] =
-        await Promise.all([
+      const [
+        { streak },
+        learnedWordCount,
+        totalXp,
+        studySeconds,
+        lastStudiedAt,
+        lastSignedInAt,
+        relationship,
+      ] = await Promise.all([
           streakOf(db, row.learner, clock.now()),
           learnedWordCountOf(db, learnerId),
           totalXpOf(db, learnerId),
           studySecondsOf(db, learnerId),
           lastActiveOf(db, learnerId),
+          lastSessionOf(db, row.learner.userId),
           isSelf ? null : relationshipStatus(viewerId, row.learner.id),
         ]);
       return {
@@ -73,7 +84,7 @@ export function profiles({ db, clock }: CoreDeps) {
         learnedWordCount,
         totalXp,
         studySeconds,
-        lastActiveAt,
+        lastActiveAt: latest(row.learner.createdAt, lastStudiedAt, lastSignedInAt),
         isSelf,
         relationship,
       };
@@ -98,4 +109,17 @@ export function profiles({ db, clock }: CoreDeps) {
         .where(eq(schema.user.id, learner.userId));
     },
   };
+}
+
+/** When the user last signed in or had a session refreshed; null when never. */
+async function lastSessionOf(q: Db, userId: string): Promise<Date | null> {
+  const [{ at }] = await q
+    .select({ at: max(schema.session.updatedAt) })
+    .from(schema.session)
+    .where(eq(schema.session.userId, userId));
+  return at;
+}
+
+function latest(first: Date, ...rest: (Date | null)[]): Date {
+  return rest.reduce<Date>((a, b) => (b && b > a ? b : a), first);
 }

@@ -17,12 +17,12 @@ async function setup() {
 }
 
 describe("Study Time", () => {
-  it("is 0 and Last Active is empty for a Learner who never studied", async () => {
+  it("is 0 and Last Active is the day they joined for a Learner who never studied", async () => {
     const { test, lan, minh } = await setup();
 
     expect(await test.core.profile(minh.id, lan.id)).toMatchObject({
       studySeconds: 0,
-      lastActiveAt: null,
+      lastActiveAt: morning,
     });
   });
 
@@ -77,7 +77,7 @@ describe("Study Time", () => {
 
     expect(await test.core.profile(lan.id, lan.id)).toMatchObject({
       studySeconds: 0,
-      lastActiveAt: null,
+      lastActiveAt: morning,
     });
   });
 });

@@ -21,9 +21,23 @@ describe("Profile", () => {
       learnedWordCount: 0,
       totalXp: 0,
       studySeconds: 0,
-      lastActiveAt: null,
+      lastActiveAt: new Date("2026-11-27T08:00:00Z"),
       isSelf: false,
       relationship: "none",
+    });
+  });
+
+  it("counts signing in as being active, for a Learner who never studied", async () => {
+    const { core, clock, signUp, signIn } = await createTestCore({
+      now: new Date("2026-11-27T08:00:00Z"),
+    });
+    const userId = await signUp("lan@example.com", "Lan");
+    const lan = await core.ensureLearner(userId);
+    clock.set(new Date("2026-12-03T02:00:00Z"));
+    await signIn(userId);
+
+    expect(await core.profile(lan.id, lan.id)).toMatchObject({
+      lastActiveAt: new Date("2026-12-03T02:00:00Z"),
     });
   });
 
