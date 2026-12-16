@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { ChevronLeft, ChevronRight, ChevronRightIcon, UserSearch, Users } from "lucide-react";
+import { ChevronLeft, ChevronRight, UserSearch, Users } from "lucide-react";
 import { profilePath } from "@/app/nguoi-hoc/profile-path";
 import { LearnerAvatar } from "@/components/learner-avatar";
 import { PageSkeleton } from "@/components/loading";
@@ -79,18 +79,23 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
   return (
     <div className="flex flex-col gap-4">
       <p className="text-sm text-muted-foreground">{total} người bạn</p>
-      <ul className="flex flex-col divide-y rounded-xl bg-card ring-1 ring-foreground/10">
+      <ul className="flex flex-col divide-y overflow-hidden rounded-xl bg-card ring-1 ring-foreground/10">
         {friends.map((friend) => (
-          <li key={friend.learnerId} className="flex items-center gap-1 pr-2">
+          <li
+            key={friend.learnerId}
+            className="relative flex items-center gap-3 px-4 py-3 transition-colors hover:bg-muted/60 has-[a:focus-visible]:bg-muted"
+          >
+            <LearnerAvatar name={friend.name} image={friend.image} />
+            {/* Its ::after covers the row, so all of it opens the Profile but the menu. */}
             <Link
               href={profilePath(friend.learnerId)}
-              className="flex min-w-0 flex-1 items-center gap-3 px-4 py-3 outline-none transition-colors hover:bg-muted/60 focus-visible:bg-muted"
+              className="min-w-0 flex-1 truncate font-medium outline-none after:absolute after:inset-0"
             >
-              <LearnerAvatar name={friend.name} image={friend.image} />
-              <span className="min-w-0 flex-1 truncate font-medium">{friend.name}</span>
-              <ChevronRightIcon aria-hidden className="size-4 text-muted-foreground" />
+              {friend.name}
             </Link>
-            <FriendMenu learnerId={friend.learnerId} name={friend.name} />
+            <div className="relative -my-1 -mr-2">
+              <FriendMenu learnerId={friend.learnerId} name={friend.name} />
+            </div>
           </li>
         ))}
       </ul>
