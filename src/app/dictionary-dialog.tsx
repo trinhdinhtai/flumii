@@ -63,9 +63,9 @@ export function DictionaryProvider({ children }: { children: ReactNode }) {
           onOpenChange={setOpen}
           title="Tra từ điển"
           description="Gõ từ tiếng Anh để tìm kiếm và lưu vào sổ tay."
-          className="sm:max-w-lg"
+          className="top-[12vh] sm:max-w-2xl"
         >
-          <Dictionary />
+          <Dictionary listClassName="max-h-[min(32rem,64vh)]" />
         </CommandDialog>
       )}
     </OpenContext>

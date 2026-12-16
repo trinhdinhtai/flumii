@@ -79,7 +79,12 @@ export function WordSearch({
   return (
     // The server finds and orders the Words, so cmdk does neither. Its vim
     // keys would take Ctrl K.
-    <Command shouldFilter={false} vimBindings={false} label="Tra từ điển">
+    <Command
+      shouldFilter={false}
+      vimBindings={false}
+      label="Tra từ điển"
+      className="**:data-[slot=input-group]:h-11!"
+    >
       <CommandInput
         value={text}
         onValueChange={setText}
@@ -87,6 +92,7 @@ export function WordSearch({
         placeholder="Tra từ…"
         lang="en"
         autoCapitalize="none"
+        className="text-base"
       />
       <p role="status" aria-live="polite" className="sr-only">
         {sought && answered && message}
@@ -96,7 +102,7 @@ export function WordSearch({
         label="Các từ tìm thấy"
         className={cn("scroll-fade overscroll-contain", listClassName)}
       >
-        <CommandEmpty className="flex flex-col items-center gap-3 px-6 py-12 text-balance text-muted-foreground">
+        <CommandEmpty className="flex flex-col items-center gap-3 px-6 py-16 text-balance text-muted-foreground">
           <BookA aria-hidden className="size-8 stroke-[1.25]" />
           {sought ? message : "Gõ từ tiếng Anh để tìm kiếm và lưu vào sổ tay."}
         </CommandEmpty>
