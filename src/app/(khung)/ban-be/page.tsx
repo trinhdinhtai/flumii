@@ -20,6 +20,7 @@ import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { FriendMenu } from "./friend-menu";
 import { FriendSuggestionList } from "./friend-suggestions";
+import { SearchBox } from "./search-box";
 
 export const metadata: Metadata = { title: "Bạn bè · Flumii" };
 
@@ -42,14 +43,15 @@ export default function FriendsPage({ searchParams }: Props) {
 }
 
 async function FriendList({ searchParams }: { searchParams: Props["searchParams"] }) {
-  const [{ trang }, { learner }] = await Promise.all([searchParams, requireLearner()]);
+  const [{ trang, q }, { learner }] = await Promise.all([searchParams, requireLearner()]);
   const asked = Number(Array.isArray(trang) ? trang[0] : trang) || 1;
+  const query = (Array.isArray(q) ? q[0] : q)?.trim() ?? "";
   const [{ friends, total, page, pageCount }, suggestions] = await Promise.all([
-    core.friends(learner.id, { page: asked }),
+    core.friends(learner.id, { page: asked, query }),
     core.friendSuggestions(learner.id),
   ]);
 
-  if (total === 0) {
+  if (total === 0 && !query) {
     return (
       <div className="flex flex-col gap-6">
         <Empty className="border">
@@ -78,29 +80,46 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
 
   return (
     <div className="flex flex-col gap-4">
-      <p className="text-sm text-muted-foreground">{total} người bạn</p>
-      <ul className="flex flex-col divide-y overflow-hidden rounded-xl bg-card ring-1 ring-foreground/10">
-        {friends.map((friend) => (
-          <li
-            key={friend.learnerId}
-            className="relative flex items-center gap-3 px-4 py-3 transition-colors hover:bg-muted/60 has-[a:focus-visible]:bg-muted"
-          >
-            <LearnerAvatar name={friend.name} image={friend.image} />
-            {/* Its ::after covers the row, so all of it opens the Profile but the menu. */}
-            <Link
-              href={profilePath(friend.learnerId)}
-              className="min-w-0 flex-1 truncate font-medium outline-none after:absolute after:inset-0"
-            >
-              {friend.name}
-            </Link>
-            <div className="relative -my-1 -mr-2">
-              <FriendMenu learnerId={friend.learnerId} name={friend.name} />
-            </div>
-          </li>
-        ))}
-      </ul>
-      {pageCount > 1 && <Pages page={page} pageCount={pageCount} />}
-      {page === 1 && <MutualSuggestions suggestions={suggestions} />}
+      <SearchBox placeholder="Tìm trong danh sách bạn bè" label="Tìm bạn bè theo tên" />
+      {total === 0 ? (
+        <Empty className="border">
+          <EmptyHeader>
+            <EmptyMedia variant="icon">
+              <UserSearch aria-hidden />
+            </EmptyMedia>
+            <EmptyTitle>Không có bạn nào tên “{query}”</EmptyTitle>
+            <EmptyDescription>Thử gõ một phần khác của tên.</EmptyDescription>
+          </EmptyHeader>
+        </Empty>
+      ) : (
+        <>
+          <p className="text-sm text-muted-foreground">
+            {query ? `Tìm thấy ${total} người` : `${total} người bạn`}
+          </p>
+          <ul className="flex flex-col divide-y overflow-hidden rounded-xl bg-card ring-1 ring-foreground/10">
+            {friends.map((friend) => (
+              <li
+                key={friend.learnerId}
+                className="relative flex items-center gap-3 px-4 py-3 transition-colors hover:bg-muted/60 has-[a:focus-visible]:bg-muted"
+              >
+                <LearnerAvatar name={friend.name} image={friend.image} />
+                {/* Its ::after covers the row, so all of it opens the Profile but the menu. */}
+                <Link
+                  href={profilePath(friend.learnerId)}
+                  className="min-w-0 flex-1 truncate font-medium outline-none after:absolute after:inset-0"
+                >
+                  {friend.name}
+                </Link>
+                <div className="relative -my-1 -mr-2">
+                  <FriendMenu learnerId={friend.learnerId} name={friend.name} />
+                </div>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      {pageCount > 1 && <Pages page={page} pageCount={pageCount} query={query} />}
+      {page === 1 && !query && <MutualSuggestions suggestions={suggestions} />}
     </div>
   );
 }
@@ -117,9 +136,15 @@ function MutualSuggestions({ suggestions }: { suggestions: FriendSuggestion[] })
   return <FriendSuggestionList suggestions={mutual} moreHref="/ban-be/tim-kiem" />;
 }
 
-/** Links to the other pages of the friend list. */
-function Pages({ page, pageCount }: { page: number; pageCount: number }) {
-  const href = (n: number) => (n === 1 ? "/ban-be" : `/ban-be?trang=${n}`);
+/** Links to the other pages of the friend list, keeping its search. */
+function Pages({ page, pageCount, query }: { page: number; pageCount: number; query: string }) {
+  const href = (n: number) => {
+    const params = new URLSearchParams();
+    if (query) params.set("q", query);
+    if (n > 1) params.set("trang", String(n));
+    const search = params.toString();
+    return search ? `/ban-be?${search}` : "/ban-be";
+  };
   return (
     <Pagination aria-label="Các trang danh sách bạn bè">
       <PaginationContent>
