@@ -14,6 +14,12 @@ export function exampleParts(english: string): ExamplePart[] | null {
   return pieces.map((text, i) => ({ text, bold: i % 2 === 1 })).filter((part) => part.text !== "");
 }
 
+/** What a lesson is about, as the path sums it up: the first sentence of its `explanation`, without its marks. */
+export function lessonSummary(explanation: string): string {
+  const paragraph = explanation.split(/\n\s*\n/)[0].replaceAll(MARK, "").replace(/\s+/g, " ").trim();
+  return paragraph.split(/(?<=[.!?…])\s/)[0];
+}
+
 /** `english` as it is said: without its `**` marks. */
 export function spokenExample(english: string): string {
   return english.replaceAll(MARK, "");
