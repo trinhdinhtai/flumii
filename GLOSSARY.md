@@ -172,7 +172,7 @@ Tổng thời gian một **Learner** thực sự học trên các màn học to�
 
 ## Last Active (Hoạt động lần cuối)
 
-Ngày gần nhất **Learner** đã học: kiếm được **XP** (không tính XP quy đổi) hoặc có **Study Time**. Profile chỉ hiện theo ngày ("Hôm nay", "Hôm qua", "3 ngày trước"), không hiện giờ, để không lộ lúc Learner đang online.
+Lúc gần nhất **Learner** đã học: kiếm được **XP** (không tính XP quy đổi) hoặc có **Study Time**. Trong một ngày, Profile hiện theo phút và giờ ("Vừa xong", "5 phút trước", "3 giờ trước"); quá một ngày thì hiện theo ngày ("Hôm qua", "3 ngày trước"), và sau một tháng thì hiện ngày cụ thể.
 
 ## Topic (Chủ đề bài đọc)
 
