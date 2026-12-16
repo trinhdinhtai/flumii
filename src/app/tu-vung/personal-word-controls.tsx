@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState, useState, useTransition } from "react";
-import { BookA, EllipsisVertical, Pencil, Plus, Trash2 } from "lucide-react";
+import { BookA, BookmarkX, EllipsisVertical, Pencil, Plus, Trash2 } from "lucide-react";
 import {
   ResponsiveDialog,
   ResponsiveDialogClose,
@@ -61,12 +61,12 @@ export function AddWordButtons({ listId }: { listId: string }) {
   const openDictionary = useOpenDictionary();
   return (
     <>
-      <ButtonGroup aria-label="Thêm từ">
-        <Button variant="outline" onClick={openDictionary}>
+      <ButtonGroup aria-label="Thêm từ" className="max-sm:w-full max-sm:*:flex-1">
+        <Button variant="outline" size="lg" onClick={openDictionary}>
           <BookA aria-hidden />
           Thêm từ từ điển
         </Button>
-        <Button variant="outline" onClick={() => setOpen(true)}>
+        <Button variant="outline" size="lg" onClick={() => setOpen(true)}>
           <Plus aria-hidden />
           Thêm từ của bạn
         </Button>
@@ -88,8 +88,17 @@ export function AddWordButtons({ listId }: { listId: string }) {
   );
 }
 
-/** Sửa and Xoá for one of the Learner's own Personal Words. */
-export function PersonalWordMenu({ word }: { word: PersonalWordValues }) {
+/**
+ * What can be done with a Word in the list `listId`: taking it out, which
+ * keeps its Card, and for one of the Learner's own, Sửa and Xoá.
+ */
+export function WordMenu({
+  listId,
+  word,
+}: {
+  listId: string;
+  word: PersonalWordValues & { personal: boolean };
+}) {
   const [editing, setEditing] = useState(false);
   const [deleting, setDeleting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -110,15 +119,30 @@ export function PersonalWordMenu({ word }: { word: PersonalWordValues }) {
         >
           <EllipsisVertical aria-hidden />
         </DropdownMenuTrigger>
-        <DropdownMenuContent align="end">
-          <DropdownMenuItem onClick={() => setEditing(true)}>
-            <Pencil aria-hidden />
-            Sửa từ
+        <DropdownMenuContent align="end" className="w-auto">
+          {word.personal && (
+            <DropdownMenuItem onClick={() => setEditing(true)}>
+              <Pencil aria-hidden />
+              Sửa từ
+            </DropdownMenuItem>
+          )}
+          <DropdownMenuItem
+            disabled={pending}
+            onClick={() =>
+              startTransition(async () => {
+                await setWordSavedAction(word.id, listId, false);
+              })
+            }
+          >
+            <BookmarkX aria-hidden />
+            Bỏ khỏi danh sách
           </DropdownMenuItem>
-          <DropdownMenuItem variant="destructive" onClick={() => setDeleting(true)}>
-            <Trash2 aria-hidden />
-            Xoá từ
-          </DropdownMenuItem>
+          {word.personal && (
+            <DropdownMenuItem variant="destructive" onClick={() => setDeleting(true)}>
+              <Trash2 aria-hidden />
+              Xoá từ
+            </DropdownMenuItem>
+          )}
         </DropdownMenuContent>
       </DropdownMenu>
 

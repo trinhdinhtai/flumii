@@ -8,7 +8,6 @@ import {
   Pencil,
   Plus,
   Trash2,
-  X,
 } from "lucide-react";
 import {
   ResponsiveDialog,
@@ -237,41 +236,6 @@ export function WordListMenu({ list }: { list: { id: string; name: string } }) {
         </ResponsiveDialogContent>
       </ResponsiveDialog>
     </>
-  );
-}
-
-/** Takes a Word out of a list; its Card stays. */
-export function RemoveWordButton({
-  listId,
-  word,
-}: {
-  listId: string;
-  word: { id: string; term: string };
-}) {
-  const [pending, startTransition] = useTransition();
-  const label = `Bỏ “${word.term}” khỏi danh sách`;
-  return (
-    <Tooltip>
-      <TooltipTrigger
-        render={
-          <Button
-            variant="ghost"
-            size="icon"
-            aria-label={label}
-            disabled={pending}
-            onClick={() =>
-              startTransition(async () => {
-                await setWordSavedAction(word.id, listId, false);
-              })
-            }
-            className="text-muted-foreground hover:text-foreground"
-          />
-        }
-      >
-        <X aria-hidden />
-      </TooltipTrigger>
-      <TooltipContent>Bỏ khỏi danh sách</TooltipContent>
-    </Tooltip>
   );
 }
 
