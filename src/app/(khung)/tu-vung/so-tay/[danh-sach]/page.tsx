@@ -16,7 +16,7 @@ import {
 import { LearnModeDialog } from "@/components/learn-mode-dialog";
 import { wordListOf } from "@/app/tu-vung/word-list-of";
 import { RemoveWordButton, WordListMenu } from "@/app/tu-vung/word-list-controls";
-import { AddPersonalWordButton, PersonalWordMenu } from "@/app/tu-vung/personal-word-controls";
+import { AddWordButtons, PersonalWordMenu } from "@/app/tu-vung/personal-word-controls";
 import { Ipa } from "@/app/ipa";
 import { WordAudioButton } from "@/components/word-audio-button";
 import { WordsSkeleton } from "@/components/loading";
@@ -47,7 +47,7 @@ async function WordListWords({ params }: { params: Props["params"] }) {
 
   return (
     <>
-      <header className="flex items-start justify-between gap-3">
+      <header className="flex items-start justify-between gap-3 max-sm:flex-col">
         <div className="flex min-w-0 flex-col gap-1">
           <h1 className="text-2xl font-semibold tracking-tight break-words text-balance">
             {list.name}
@@ -58,7 +58,7 @@ async function WordListWords({ params }: { params: Props["params"] }) {
           </p>
         </div>
         <div className="flex shrink-0 items-center gap-2">
-          <AddPersonalWordButton listId={list.id} />
+          <AddWordButtons listId={list.id} />
           {!list.saved && <WordListMenu list={list} />}
         </div>
       </header>
@@ -93,9 +93,8 @@ async function WordListWords({ params }: { params: Props["params"] }) {
 
       {list.words.length === 0 ? (
         <p className="text-muted-foreground">
-          Danh sách chưa có từ nào. Mở một bộ từ và bấm biểu tượng dấu trang
-          cạnh một từ để lưu vào đây, hoặc bấm “Thêm từ” để tự thêm từ thư
-          viện chưa có.
+          Danh sách chưa có từ nào. Bấm “Thêm từ từ điển” để tìm và lưu từ có
+          sẵn, hoặc “Thêm từ của bạn” để tự viết từ thư viện chưa có.
         </p>
       ) : (
         <ol className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">

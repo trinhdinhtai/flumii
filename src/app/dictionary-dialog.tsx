@@ -21,6 +21,11 @@ import { SaveWordMenu } from "@/app/tu-vung/word-list-controls";
 
 const OpenContext = createContext<() => void>(() => {});
 
+/** Opens the Dictionary over the page, from anywhere in the frame. */
+export function useOpenDictionary() {
+  return use(OpenContext);
+}
+
 /**
  * The Dictionary (Từ điển), over whatever page the Learner is on: opened by
  * a DictionaryButton in the frame's header, or with Ctrl K.
@@ -73,7 +78,7 @@ export function DictionaryProvider({ children }: { children: ReactNode }) {
 
 /** Opens the Dictionary: as a search box where the header has room, else as an icon. */
 export function DictionaryButton({ compact = false }: { compact?: boolean }) {
-  const open = use(OpenContext);
+  const open = useOpenDictionary();
   return (
     <>
       {!compact && (

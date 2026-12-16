@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState, useState, useTransition } from "react";
-import { EllipsisVertical, Pencil, Plus, Trash2 } from "lucide-react";
+import { BookA, EllipsisVertical, Pencil, Plus, Trash2 } from "lucide-react";
 import {
   ResponsiveDialog,
   ResponsiveDialogClose,
@@ -12,6 +12,7 @@ import {
   ResponsiveDialogTitle,
 } from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
+import { ButtonGroup } from "@/components/ui/button-group";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -27,6 +28,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { useOpenDictionary } from "@/app/dictionary-dialog";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { DEFINITION_MAX_LENGTH, PARTS_OF_SPEECH, type PersonalWordInput } from "@/core";
 import {
@@ -50,15 +52,25 @@ type WordAction = (
 /** The Learner's own Word, to edit. */
 type PersonalWordValues = Required<PersonalWordInput> & { id: string };
 
-/** Thêm từ: writes a Personal Word into the list `listId`. */
-export function AddPersonalWordButton({ listId }: { listId: string }) {
+/**
+ * The two ways to add a Word: find one in the Dictionary, which saves it to
+ * any list, or write a Personal Word into the list `listId`.
+ */
+export function AddWordButtons({ listId }: { listId: string }) {
   const [open, setOpen] = useState(false);
+  const openDictionary = useOpenDictionary();
   return (
     <>
-      <Button variant="outline" onClick={() => setOpen(true)}>
-        <Plus aria-hidden />
-        Thêm từ
-      </Button>
+      <ButtonGroup aria-label="Thêm từ">
+        <Button variant="outline" onClick={openDictionary}>
+          <BookA aria-hidden />
+          Thêm từ từ điển
+        </Button>
+        <Button variant="outline" onClick={() => setOpen(true)}>
+          <Plus aria-hidden />
+          Thêm từ của bạn
+        </Button>
+      </ButtonGroup>
       <ResponsiveDialog open={open} onOpenChange={setOpen}>
         <ResponsiveDialogContent className="sm:max-w-lg">
           {/* Mounted only while open, so each opening starts empty. */}
