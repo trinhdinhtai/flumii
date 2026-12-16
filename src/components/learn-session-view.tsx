@@ -20,6 +20,7 @@ import {
   currentStep,
   LESSON_SIZE,
   lessonResults,
+  lessonSize,
   startLesson,
   MODES,
   type Lesson,
@@ -58,7 +59,7 @@ const SOURCES = {
 
 /**
  * A Learn Session: the Learner sorts the Words of a Deck or a Word List into Học, Biết rồi
- * and Để sau, which puts a Word at the end of the queue; once LESSON_SIZE
+ * and Để sau, which puts a Word at the end of the queue; once lessonSize
  * Words are picked for Học, a lesson on them
  * starts in the chosen mode, and its end makes them Cards.
  */
@@ -115,6 +116,8 @@ export function LearnSessionView({
   const text = SOURCES[source];
   const word = queue[0] as LibraryWord | undefined;
   const canPick = picked.length < leftToday;
+  /** How many Words the coming lesson takes: one or two that would trail it join it. */
+  const size = lessonSize(picked.length + queue.length);
   const revealed = word !== undefined && revealedId === word.id;
 
   function start(lessonWords: LibraryWord[]) {
@@ -125,7 +128,7 @@ export function LearnSessionView({
     if (!word || !canPick || !revealed || pending) return;
     const next = [...picked, word];
     setQueue((q) => q.slice(1));
-    if (next.length >= LESSON_SIZE) start(next);
+    if (next.length >= size) start(next);
     else setPicked(next);
   }
 
@@ -292,7 +295,7 @@ export function LearnSessionView({
   }
 
   return frame(
-    <PickProgress picked={picked} left={queue.length} />,
+    <PickProgress picked={picked} size={size} left={queue.length} />,
     <>
       {overloaded && (
         <Alert>
@@ -395,8 +398,8 @@ export function LearnSessionView({
             Học
           </Button>
         </div>
-        {/* Past today's limit, the Words picked so far make the lesson. */}
-        {!canPick && picked.length > 0 && (
+        {/* Past today's limit, or with a full lesson waiting on Words that would trail it, the Words picked so far make the lesson. */}
+        {(!canPick || picked.length >= LESSON_SIZE) && picked.length > 0 && (
           <Button variant="secondary" disabled={pending} onClick={() => start(picked)}>
             Vào bài ngay với {picked.length} từ
           </Button>
@@ -408,14 +411,28 @@ export function LearnSessionView({
 
 
 /**
- * The Words picked for the coming lesson, each in one of LESSON_SIZE slots
+ * The Words picked for the coming lesson, each in one of its `size` slots
  * in the order picked; the slots still empty wait for the next.
  */
-function PickProgress({ picked, left }: { picked: LibraryWord[]; left: number }) {
+function PickProgress({
+  picked,
+  size,
+  left,
+}: {
+  picked: LibraryWord[];
+  size: number;
+  left: number;
+}) {
+  // A lesson that took in trailing Words has more slots than LESSON_SIZE.
+  const slots = Math.max(size, picked.length);
   return (
     <div className="flex flex-col gap-2">
-      <ol className="grid grid-cols-5 gap-1.5" aria-label="Từ sẽ học">
-        {Array.from({ length: LESSON_SIZE }, (_, i) => {
+      <ol
+        className="grid gap-1.5"
+        style={{ gridTemplateColumns: `repeat(${slots}, minmax(0, 1fr))` }}
+        aria-label="Từ sẽ học"
+      >
+        {Array.from({ length: slots }, (_, i) => {
           const word = picked[i];
           return word ? (
             <li
@@ -439,7 +456,7 @@ function PickProgress({ picked, left }: { picked: LibraryWord[]; left: number })
         <span>
           Đã chọn{" "}
           <span className="font-medium text-foreground">
-            {picked.length}/{LESSON_SIZE}
+            {picked.length}/{slots}
           </span>{" "}
           từ để học
         </span>
