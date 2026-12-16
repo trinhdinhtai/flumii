@@ -6,14 +6,31 @@ import type { FriendSuggestion } from "@/core";
 
 /**
  * Friend Suggestions (Những người bạn có thể biết) under their heading,
- * each with why they are suggested and a Kết bạn button.
+ * each with why they are suggested and a Kết bạn button; with `moreHref`,
+ * a Xem thêm link there for the rest.
  */
-export function FriendSuggestionList({ suggestions }: { suggestions: FriendSuggestion[] }) {
+export function FriendSuggestionList({
+  suggestions,
+  moreHref,
+}: {
+  suggestions: FriendSuggestion[];
+  moreHref?: string;
+}) {
   return (
     <section aria-labelledby="co-the-biet" className="flex flex-col gap-3">
-      <h2 id="co-the-biet" className="font-medium">
-        Những người bạn có thể biết
-      </h2>
+      <div className="flex items-center justify-between gap-3">
+        <h2 id="co-the-biet" className="font-medium">
+          Những người bạn có thể biết
+        </h2>
+        {moreHref && (
+          <Link
+            href={moreHref}
+            className="rounded-md text-sm text-muted-foreground outline-none hover:text-foreground hover:underline focus-visible:ring-3 focus-visible:ring-ring/50"
+          >
+            Xem thêm
+          </Link>
+        )}
+      </div>
       <ul className="flex flex-col divide-y rounded-xl bg-card ring-1 ring-foreground/10">
         {suggestions.map((suggestion) => (
           <li key={suggestion.learnerId} className="flex items-center gap-3 px-4 py-3">

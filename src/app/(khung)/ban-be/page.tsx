@@ -16,17 +16,22 @@ import {
 } from "@/components/ui/empty";
 import { Pagination, PaginationContent, PaginationItem } from "@/components/ui/pagination";
 import { UnfriendButton } from "@/components/unfriend-button";
+import type { FriendSuggestion } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { FriendSuggestionList } from "./friend-suggestions";
 
 export const metadata: Metadata = { title: "Bạn bè · Flumii" };
 
+/** The most Friend Suggestions under a Learner's friends. */
+const FRIENDS_TAB_SUGGESTIONS = 3;
+
 type Props = PageProps<"/ban-be">;
 
 /**
  * The Bạn bè tab: the Learner's friends, newest Friendship first, 20 a
- * page; with none yet, Friend Suggestions to start from.
+ * page, and on the first a few friends of friends to add; with none yet,
+ * Friend Suggestions to start from.
  */
 export default function FriendsPage({ searchParams }: Props) {
   return (
@@ -39,10 +44,12 @@ export default function FriendsPage({ searchParams }: Props) {
 async function FriendList({ searchParams }: { searchParams: Props["searchParams"] }) {
   const [{ trang }, { learner }] = await Promise.all([searchParams, requireLearner()]);
   const asked = Number(Array.isArray(trang) ? trang[0] : trang) || 1;
-  const { friends, total, page, pageCount } = await core.friends(learner.id, { page: asked });
+  const [{ friends, total, page, pageCount }, suggestions] = await Promise.all([
+    core.friends(learner.id, { page: asked }),
+    core.friendSuggestions(learner.id),
+  ]);
 
   if (total === 0) {
-    const suggestions = await core.friendSuggestions(learner.id);
     return (
       <div className="flex flex-col gap-6">
         <Empty className="border">
@@ -100,8 +107,21 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
         ))}
       </ul>
       {pageCount > 1 && <Pages page={page} pageCount={pageCount} />}
+      {page === 1 && <MutualSuggestions suggestions={suggestions} />}
     </div>
   );
+}
+
+/**
+ * Below a Learner's friends, a few Friend Suggestions: only friends of
+ * friends, the rest left to Tìm bạn; nothing when there are none.
+ */
+function MutualSuggestions({ suggestions }: { suggestions: FriendSuggestion[] }) {
+  const mutual = suggestions
+    .filter((suggestion) => suggestion.mutualFriendCount > 0)
+    .slice(0, FRIENDS_TAB_SUGGESTIONS);
+  if (mutual.length === 0) return null;
+  return <FriendSuggestionList suggestions={mutual} moreHref="/ban-be/tim-kiem" />;
 }
 
 /** Links to the other pages of the friend list. */
