@@ -1,4 +1,4 @@
-# 11. Ngữ pháp là bài học riêng, không vào lịch ôn
+# 13. Ngữ pháp là bài học riêng, không vào lịch ôn
 
 - Trạng thái: Accepted
 - Ngày: 2026-12-15
