@@ -44,7 +44,15 @@ _Tránh_: admin.
 
 ## Word Library (Thư viện từ)
 
-Kho dùng chung chứa mọi **Library Word**. Mỗi Word chuẩn chỉ có một bản trong thư viện, dù nó nằm ở bao nhiêu **Curated Deck** hay **Word List**. Từ điển tra trong thư viện trước.
+Kho dùng chung chứa mọi **Library Word**. Mỗi Word chuẩn chỉ có một bản trong thư viện, dù nó nằm ở bao nhiêu **Curated Deck** hay **Word List**. **Dictionary** tra trong thư viện trước.
+
+## Dictionary (Từ điển)
+
+Nơi **Learner** tra một từ tiếng Anh trong mọi **Library Word**, kể cả từ chưa nằm ở Curated Deck nào đã đăng, và trong **Personal Word** của chính mình, rồi lưu vào **Word List**. Lưu một Library Word là lưu chính Word đó, không tạo bản sao. Tra hay lưu không tạo **Card**. Thư viện chưa có từ đang tra thì Learner có thể nhờ AI soạn **Word Draft**, hoặc tự viết Personal Word.
+
+## Word Draft (Bản nháp từ)
+
+Nội dung AI soạn cho một từ tiếng Anh khi Learner yêu cầu, gồm đủ các phần của một **Word**, cho một loại từ và nghĩa phổ biến nhất của loại từ đó. Một từ có nhiều loại từ thì có nhiều Word Draft để Learner chọn. Word Draft chưa phải Word: nó chỉ thành **Personal Word** khi Learner lưu, sau khi xem và sửa nếu muốn. Mỗi Learner nhờ AI soạn được tối đa 30 lượt mỗi ngày, theo múi giờ của họ; lượt AI lỗi không tính. Tra trong thư viện thì không giới hạn.
 
 ## Course (Khoá học)
 
@@ -66,8 +74,8 @@ Danh sách riêng của một **Learner**, chứa tham chiếu tới Word: Libra
 
 Nội dung cần học, ứng với **một nghĩa**: từ tiếng Anh + loại từ + nghĩa tiếng Việt, kèm **Definition**, phiên âm IPA và audio phát âm giọng Anh lẫn giọng Mỹ, câu ví dụ. "book (n)" và "book (v)" là hai Word khác nhau. Word là nội dung, không mang tiến độ của ai.
 
-- **Library Word** — Word chuẩn trong **Word Library**, dùng chung, Learner chỉ đọc. Library Word luôn có Definition. Learner chỉ gặp Library Word trong bộ khi nó nằm ở ít nhất một Curated Deck đã đăng; Từ điển thì tra được mọi Library Word. Library Word đã có Card của ai đó thì chỉ sửa được, không xoá được.
-- **Personal Word** (**Từ tự thêm**) — Word do một Learner tự thêm khi thư viện chưa có, riêng tư và chỉ Learner đó sửa được. Definition là tuỳ chọn. Hai Learner cùng thêm một từ là hai Personal Word khác nhau. Nếu sau này thư viện có Library Word cùng từ và loại từ, Learn Session coi Learner đã học Library Word đó. Xoá Personal Word thì xoá luôn Card của nó.
+- **Library Word** — Word chuẩn trong **Word Library**, dùng chung, Learner chỉ đọc. Library Word luôn có Definition. Learner chỉ gặp Library Word trong bộ khi nó nằm ở ít nhất một Curated Deck đã đăng; **Dictionary** thì tra được mọi Library Word. Library Word đã có Card của ai đó thì chỉ sửa được, không xoá được.
+- **Personal Word** (**Từ tự thêm**) — Word do một Learner tự thêm khi thư viện chưa có cùng từ và loại từ, tự viết hoặc lưu từ **Word Draft**, riêng tư và chỉ Learner đó sửa được. Phiên âm, câu ví dụ và Definition là tuỳ chọn; audio do app tạo, như Library Word. Hai Learner cùng thêm một từ là hai Personal Word khác nhau. Nếu sau này thư viện có Library Word cùng từ và loại từ, Learn Session coi Learner đã học Library Word đó. Xoá Personal Word thì xoá luôn Card của nó.
 
 _Tránh_: Curated Word.
 
