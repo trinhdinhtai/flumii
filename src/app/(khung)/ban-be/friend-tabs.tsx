@@ -6,7 +6,7 @@ import type { ReactNode } from "react";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 /**
- * The tabs of the Bạn bè page, each its own address: Bạn bè at /ban-be,
+ * The tabs of the Bạn bè page, each its own address: Danh sách at /ban-be,
  * with its name box, and Lời mời at /ban-be/loi-moi, with `requestCount`
  * beside it.
  */
@@ -17,7 +17,7 @@ export function FriendTabs({ requestCount }: { requestCount?: ReactNode }) {
     <Tabs value={current}>
       <TabsList aria-label="Bạn bè">
         <TabsTrigger value="/ban-be" nativeButton={false} render={<Link href="/ban-be" />} className="px-3">
-          Bạn bè
+          Danh sách
         </TabsTrigger>
         <TabsTrigger
           value="/ban-be/loi-moi"
