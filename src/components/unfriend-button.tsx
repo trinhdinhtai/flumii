@@ -89,7 +89,7 @@ export function UnfriendDialog({
         )}
         <ResponsiveDialogFooter>
           <ResponsiveDialogClose disabled={pending} render={<Button variant="outline" />}>
-            Thôi
+            Bỏ qua
           </ResponsiveDialogClose>
           <Button
             variant="destructive"
