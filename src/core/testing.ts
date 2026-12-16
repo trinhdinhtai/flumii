@@ -68,6 +68,19 @@ export async function createTestCore({
     return id;
   }
 
+  /** Stands in for Better Auth starting a session when the user signs in, now. */
+  async function signIn(userId: string) {
+    const now = clock.now();
+    await db.insert(schema.session).values({
+      id: randomUUID(),
+      token: randomUUID(),
+      userId,
+      createdAt: now,
+      updatedAt: now,
+      expiresAt: new Date(now.getTime() + 30 * 24 * 3600 * 1000),
+    });
+  }
+
   /** Stands in for the Learner choosing their timezone in settings. */
   async function setTimezone(learnerId: string, timezone: string) {
     await db
@@ -133,6 +146,7 @@ export async function createTestCore({
     core,
     clock,
     signUp,
+    signIn,
     useCCollationForLessonTitles,
     setTimezone,
     forgetXp,
