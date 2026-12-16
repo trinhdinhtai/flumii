@@ -18,12 +18,16 @@ import { Pagination, PaginationContent, PaginationItem } from "@/components/ui/p
 import { UnfriendButton } from "@/components/unfriend-button";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
+import { FriendSuggestionList } from "./friend-suggestions";
 
 export const metadata: Metadata = { title: "Bạn bè · Flumii" };
 
 type Props = PageProps<"/ban-be">;
 
-/** The Bạn bè tab: the Learner's friends, newest Friendship first, 20 a page. */
+/**
+ * The Bạn bè tab: the Learner's friends, newest Friendship first, 20 a
+ * page; with none yet, Friend Suggestions to start from.
+ */
 export default function FriendsPage({ searchParams }: Props) {
   return (
     <Suspense fallback={<PageSkeleton />}>
@@ -38,22 +42,30 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
   const { friends, total, page, pageCount } = await core.friends(learner.id, { page: asked });
 
   if (total === 0) {
+    const suggestions = await core.friendSuggestions(learner.id);
     return (
-      <Empty className="border">
-        <EmptyHeader>
-          <EmptyMedia variant="icon">
-            <Users aria-hidden />
-          </EmptyMedia>
-          <EmptyTitle>Chưa có bạn nào</EmptyTitle>
-          <EmptyDescription>Kết bạn với những người cùng học trên Flumii.</EmptyDescription>
-        </EmptyHeader>
-        <EmptyContent>
-          <Link href="/ban-be/tim-kiem" className={buttonVariants()}>
-            <UserSearch aria-hidden data-icon="inline-start" />
-            Tìm bạn
-          </Link>
-        </EmptyContent>
-      </Empty>
+      <div className="flex flex-col gap-6">
+        <Empty className="border">
+          <EmptyHeader>
+            <EmptyMedia variant="icon">
+              <Users aria-hidden />
+            </EmptyMedia>
+            <EmptyTitle>Chưa có bạn nào</EmptyTitle>
+            <EmptyDescription>Kết bạn với những người cùng học trên Flumii.</EmptyDescription>
+          </EmptyHeader>
+          <EmptyContent>
+            <Link
+              href="/ban-be/tim-kiem"
+              // Kết bạn on the suggestions below is the main action then.
+              className={buttonVariants({ variant: suggestions.length > 0 ? "outline" : "default" })}
+            >
+              <UserSearch aria-hidden data-icon="inline-start" />
+              Tìm bạn
+            </Link>
+          </EmptyContent>
+        </Empty>
+        {suggestions.length > 0 && <FriendSuggestionList suggestions={suggestions} />}
+      </div>
     );
   }
 
