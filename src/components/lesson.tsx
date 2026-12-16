@@ -48,7 +48,7 @@ import {
   type Round,
   type Step,
 } from "@/lib/lesson";
-import { Ipa } from "@/app/ipa";
+import { ACCENTS, Ipa } from "@/app/ipa";
 import { sayWord, WordAudioButton } from "@/components/word-audio-button";
 import { WordDefinition } from "@/components/word-definition";
 import { ExampleBox } from "@/components/word-example";
@@ -390,12 +390,6 @@ function Burst() {
     />
   ));
 }
-
-/** The accents a Word is given in, as Learners read their names. */
-const ACCENTS: { accent: Accent; label: string }[] = [
-  { accent: "uk", label: "Anh-Anh" },
-  { accent: "us", label: "Anh-Mỹ" },
-];
 
 /** What the front of a Card needs of its Word, in a lesson or in Daily Review. */
 type FaceWord = Pick<

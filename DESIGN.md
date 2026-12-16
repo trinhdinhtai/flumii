@@ -172,7 +172,7 @@ The same Quiet Desk with the lamp low. The `.dark` tokens in `globals.css` map r
 The app icon, the mascot and the confetti of a finished lesson keep their light-theme colors.
 
 ### Named Rules
-**The One Amber Rule.** Amber marks action, selection and focus, nothing else. Never use it for decoration, headings or large fills beyond a primary button.
+**The One Amber Rule.** Amber marks action, selection and focus, nothing else. Never use it for decoration, headings or large fills beyond a primary button. The one exception is text that points at itself: the letters typed, in each match of the Dictionary, and the Word underlined in its example.
 
 **The Paired Token Rule.** Every color token exists in both `:root` and `.dark`, and every one but the unset chart tokens is written in hex; and every text-on-ground pair reaches WCAG AA (4.5:1) in both themes. `src/app/palette.test.ts` checks both. Use tokens, never named Tailwind colors or white/black, so a component is right in both themes.
 
@@ -246,7 +246,7 @@ Compact and restrained: controls are small, quiet and consistent; the amber carr
 - Selects, textareas and toggles follow the same stroke and focus language. Never native form controls.
 
 ### Navigation
-- **Sidebar (md+):** inset: the sidebar sits flat on the white frame and the page is a frost panel set into it (14px radius, 10% ink ring). Brand at top, the places to study in the middle, Bạn bè apart from them at the bottom, the account menu at the foot behind a hairline. The current page is an amber-wash item with deep-amber text. The panel is as tall as the screen and scrolls by itself, under a bar (the page's trail, the Tra từ box and the bell) that stays, ruled off by a hairline as wide as the page. A button at the top left of the panel (also Ctrl B) closes it entirely, with no icon rail, and opens it again; a cookie remembers the choice.
+- **Sidebar (md+):** inset: the sidebar sits flat on the white frame and the page is a frost panel set into it (14px radius, 10% ink ring). Brand at top, the places to study in the middle, Bạn bè apart from them at the bottom, the account menu at the foot behind a hairline. The current page is an amber-wash item with deep-amber text. The panel is as tall as the screen and scrolls by itself, under a bar (the page's trail, the Tra từ button, which opens the Dictionary as a dialog over the page, and the bell) that stays, ruled off by a hairline as wide as the page. A button at the top left of the panel (also Ctrl B) closes it entirely, with no icon rail, and opens it again; a cookie remembers the choice.
 - **Tab bar (phones):** fixed to the bottom, clear of the safe-area inset.
 
 ### Brand Mark

@@ -1,65 +1,280 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
-import { Search, X } from "lucide-react";
-import { soughtTerm, type DictionaryWord } from "@/core";
-import { partOfSpeechLabel } from "@/app/tu-vung-labels";
-import { Badge } from "@/components/ui/badge";
 import {
-  Combobox,
-  ComboboxContent,
-  ComboboxInput,
-  ComboboxItem,
-  ComboboxList,
-  useComboboxAnchor,
-} from "@/components/ui/combobox";
+  memo,
+  useEffect,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type ReactNode,
+} from "react";
+import { BookA, Volume2 } from "lucide-react";
+import type { DictionaryWord } from "@/core";
+import { ACCENTS } from "@/app/ipa";
+import { partOfSpeechLabel } from "@/app/tu-vung-labels";
+import { FadeScrollArea, viewportOf } from "@/components/fade-scroll-area";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import {
+  Command,
+  CommandEmpty,
+  CommandGroup,
+  CommandInput,
+  CommandItem,
+  CommandList,
+} from "@/components/ui/command";
+import { matchAt, useLookUp } from "@/components/use-look-up";
+import { playAudio } from "@/components/word-audio-button";
+import { WordExample } from "@/components/word-example";
 import { cn } from "@/lib/utils";
-import { InputGroupAddon, InputGroupButton } from "@/components/ui/input-group";
 
-/** How long after the last keystroke the look-up runs. */
-const DEBOUNCE_MS = 250;
+type WordAction = (
+  word: DictionaryWord,
+  update: (word: DictionaryWord) => void,
+) => ReactNode;
 
-/** What the Dictionary has for `sought`; no `words` when it could not be asked. */
-type Answer = { sought: string; words?: DictionaryWord[] };
+/** How far before the end of the list the next page is asked for. */
+const LOAD_AHEAD = "1500px";
 
 /**
- * Looks up `sought` once it has stayed the same for DEBOUNCE_MS, unless it
- * is blank. Gives the latest answer, which may still be that of an earlier
- * text; one that arrives after the text changed is dropped.
+ * The Dictionary's search box over a card for each Word that matches what
+ * the Learner types, more of them as they scroll: the inside of a command
+ * dialog. `action` is the button each card offers for its Word, which Enter
+ * presses too, given a way to show the Word changed; it must stay the same
+ * function while what it gives does, or every card is drawn again.
  */
-function useLookUp(sought: string): Answer | null {
-  const [answer, setAnswer] = useState<Answer | null>(null);
+export function WordSearch({
+  action,
+  listClassName,
+}: {
+  action: WordAction;
+  listClassName?: string;
+}) {
+  const [text, setText] = useState("");
+  const { sought, answered, failed, guessed, total, words, hasMore, loadMore, update } =
+    useLookUp(text);
+  const list = useRef<HTMLDivElement>(null);
+  const end = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (!sought) return;
-    const asked = new AbortController();
-    const timer = setTimeout(async () => {
-      let words: DictionaryWord[] | undefined;
-      try {
-        const response = await fetch(`/api/tu-dien?tu=${encodeURIComponent(sought)}`, {
-          signal: asked.signal,
-        });
-        if (response.ok) words = await response.json();
-      } catch {
-        // Offline, or no longer wanted: told apart just below.
-      }
-      if (!asked.signal.aborted) setAnswer({ sought, words });
-    }, DEBOUNCE_MS);
-    return () => {
-      clearTimeout(timer);
-      asked.abort();
-    };
+    if (!hasMore || !end.current) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) void loadMore();
+      },
+      { root: viewportOf(end.current), rootMargin: LOAD_AHEAD },
+    );
+    observer.observe(end.current);
+    return () => observer.disconnect();
+  }, [hasMore, loadMore]);
+
+  // A new text starts at the top of its matches.
+  useEffect(() => {
+    viewportOf(list.current)?.scrollTo({ top: 0 });
   }, [sought]);
 
-  return answer;
+  const message = !answered
+    ? "Đang tìm…"
+    : failed
+      ? "Chưa tra được từ. Hãy kiểm tra kết nối mạng rồi thử lại."
+      : guessed
+        ? `Thư viện chưa có từ “${text.trim()}”. Có phải bạn muốn tìm:`
+        : total > 0
+          ? `${total.toLocaleString("vi-VN")} kết quả`
+          : `Thư viện chưa có từ “${text.trim()}”.`;
+
+  return (
+    // The server finds and orders the Words, so cmdk does neither. Its vim
+    // keys would take Ctrl K.
+    <Command
+      shouldFilter={false}
+      vimBindings={false}
+      disablePointerSelection
+      label="Tra từ điển"
+      className="**:data-[slot=input-group]:h-11!"
+    >
+      <CommandInput
+        value={text}
+        onValueChange={setText}
+        autoFocus
+        placeholder="Tra từ…"
+        lang="en"
+        autoCapitalize="none"
+        className="text-base"
+      />
+      <p role="status" aria-live="polite" className="sr-only">
+        {sought && answered && message}
+      </p>
+      {/* Scrolls in place of the list, whose own scroll bar shadcn hides. */}
+      <FadeScrollArea className={listClassName}>
+        <CommandList
+          ref={list}
+          label="Các từ tìm thấy"
+          className="max-h-none overflow-visible"
+        >
+          <CommandEmpty className="flex flex-col items-center gap-3 px-6 py-16 text-balance text-muted-foreground">
+            <BookA aria-hidden className="size-8 stroke-[1.25]" />
+            {sought ? message : "Gõ từ tiếng Anh để tìm kiếm và lưu vào sổ tay."}
+          </CommandEmpty>
+          {words.length > 0 && (
+            <CommandGroup heading={message} className="lg:pr-3 **:[[cmdk-group-items]]:space-y-2">
+              {words.map((word) => (
+                <WordCard
+                  key={word.id}
+                  word={word}
+                  sought={sought}
+                  action={action}
+                  update={update}
+                />
+              ))}
+            </CommandGroup>
+          )}
+          {hasMore && <div ref={end} className="h-px" />}
+        </CommandList>
+      </FadeScrollArea>
+    </Command>
+  );
 }
 
 /**
- * Where `term` has `sought`, at the start of one of its words as the core
- * matches it, or -1.
+ * What a card says of its Word beside the term: a filled, square tag, apart
+ * from the outlined pills to press. Its fill shows on a chosen card too.
  */
-function matchAt(term: string, sought: string) {
-  return ` ${term.toLowerCase()}`.indexOf(` ${sought}`);
+const TAG =
+  "h-4.5 rounded-[5px] bg-foreground/10 px-1.5 text-[0.6875rem] leading-none font-medium text-foreground/80";
+
+/**
+ * For the buttons on a card: the keys pressed in them, and in the menu and
+ * dialogs they open, are not the list's. Escape still closes the dialog.
+ */
+function keepKeys(event: KeyboardEvent) {
+  if (event.key !== "Escape") event.stopPropagation();
+}
+
+/**
+ * A Word found: how it is written, said, what it means and an example, and
+ * what to do with it. Memoized, so a page more leaves the cards before it alone.
+ */
+const WordCard = memo(function WordCard({
+  word,
+  sought,
+  action,
+  update,
+}: {
+  word: DictionaryWord;
+  sought: string;
+  action: WordAction;
+  update: (word: DictionaryWord) => void;
+}) {
+  const save = useRef<HTMLSpanElement>(null);
+  return (
+    <CommandItem
+      value={word.id}
+      onSelect={() => save.current?.querySelector("button")?.click()}
+      // Not a button: it does not light up, and only the arrow keys mark it.
+      // The last is the tick shadcn puts in every item, of no use here.
+      className="bg-card p-0 ring-1 ring-foreground/10 ring-inset data-selected:bg-card data-selected:ring-foreground/30 [&>svg:last-child]:hidden"
+    >
+      {/* A click goes no further than this, so it does not choose the item. */}
+      <span
+        onClick={(event) => event.stopPropagation()}
+        className="flex min-w-0 flex-1 cursor-auto flex-col p-3 pl-4 select-text"
+      >
+        <span className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+          <span className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1">
+            <span lang="en" className="text-lg leading-tight font-semibold break-words">
+              <Matched term={word.term} sought={sought} />
+            </span>
+            <span className="text-xs text-muted-foreground">
+              {partOfSpeechLabel(word.partOfSpeech)}
+            </span>
+            {word.level && (
+              <Badge variant="secondary" className={TAG}>
+                <span className="sr-only">Trình độ </span>
+                {word.level}
+              </Badge>
+            )}
+            {word.learned && (
+              <Badge variant="secondary" className={TAG}>
+                Đã học
+              </Badge>
+            )}
+            {word.personal && (
+              <Badge variant="secondary" className={TAG}>
+                Từ tự thêm
+              </Badge>
+            )}
+          </span>
+          {/* Beside the term where there is room, else on a line of its own. */}
+          <span
+            onKeyDown={keepKeys}
+            className="flex flex-wrap gap-1.5 empty:hidden max-sm:order-last max-sm:basis-full"
+          >
+            {ACCENTS.map((accent) => (
+              <Pronunciation key={accent.accent} word={word} {...accent} />
+            ))}
+          </span>
+          <span ref={save} onKeyDown={keepKeys} className="-mr-1 shrink-0">
+            {action(word, update)}
+          </span>
+        </span>
+        <span className="mt-1 text-base text-pretty max-sm:mt-2">{word.meaning}</span>
+        {(word.example || word.exampleTranslation) && (
+          <span className="mt-2 flex flex-col gap-0.5 text-muted-foreground">
+            {word.example && (
+              <span lang="en" className="text-pretty">
+                <WordExample word={word} />
+              </span>
+            )}
+            {word.exampleTranslation && (
+              <span className="text-xs text-pretty">{word.exampleTranslation}</span>
+            )}
+          </span>
+        )}
+      </span>
+    </CommandItem>
+  );
+});
+
+/**
+ * How a Word is said in one accent: its IPA on a button that plays it, or by
+ * itself without audio. Nothing when the Word has neither.
+ */
+function Pronunciation({
+  word,
+  accent,
+  label,
+  short,
+}: { word: DictionaryWord } & (typeof ACCENTS)[number]) {
+  const ipa = accent === "uk" ? word.ipaUk : word.ipaUs;
+  const url = accent === "uk" ? word.audioUk : word.audioUs;
+  if (!ipa && !url) return null;
+  const content = (
+    <>
+      <span aria-hidden className="text-[0.6875rem] font-semibold">
+        {short}
+      </span>
+      <span className="sr-only">{url ? `Nghe giọng ${label}` : label}</span>
+      {ipa && (
+        <span lang="en" className="text-[0.8125rem] font-normal">
+          {ipa}
+        </span>
+      )}
+    </>
+  );
+  const shape = "h-7 gap-1.5 rounded-full px-2.5 leading-none text-muted-foreground";
+  if (!url) return <span className={cn("inline-flex items-center", shape)}>{content}</span>;
+  return (
+    <Button
+      variant="outline"
+      size="sm"
+      onClick={() => playAudio(url)}
+      className={cn(shape, "bg-transparent hover:text-foreground")}
+    >
+      {content}
+      <Volume2 aria-hidden className="size-3.5" />
+    </Button>
+  );
 }
 
 /** A term with the part of it the Learner typed in amber. */
@@ -69,167 +284,8 @@ function Matched({ term, sought }: { term: string; sought: string }) {
   return (
     <>
       {term.slice(0, at)}
-      <span className="text-primary!">{term.slice(at, at + sought.length)}</span>
+      <span className="font-semibold text-primary">{term.slice(at, at + sought.length)}</span>
       {term.slice(at + sought.length)}
     </>
-  );
-}
-
-/**
- * The Dictionary's search box: the Words that match what the Learner types
- * drop down under it, to choose one by keyboard or touch. The text is the
- * caller's, and so is what choosing a Word does.
- */
-export function WordSearch({
-  text,
-  onTextChange,
-  chosen,
-  onChoose,
-  id,
-  placeholder = "Gõ một từ tiếng Anh",
-  hint,
-  className,
-  listClassName,
-}: {
-  text: string;
-  onTextChange: (text: string) => void;
-  /** Whether `text` is a Word chosen already, so its matches stay closed. */
-  chosen: boolean;
-  onChoose: (word: DictionaryWord) => void;
-  id?: string;
-  placeholder?: string;
-  /** Shown at the end of the box while it is empty, such as its shortcut. */
-  hint?: ReactNode;
-  className?: string;
-  /** For a list wider than the box. */
-  listClassName?: string;
-}) {
-  // Set once the Learner opens or closes the list themselves. It holds for
-  // what the box shows then, not for what Back brings.
-  const [opened, setOpened] = useState<{ showing: string; open: boolean } | null>(null);
-  const showing = `${chosen} ${text}`;
-  // The list is as wide as the whole box, not just its text.
-  const box = useComboboxAnchor();
-  const sought = soughtTerm(text);
-  const open = sought !== "" && (opened?.showing === showing ? opened.open : !chosen);
-  const answer = useLookUp(open ? sought : "");
-
-  const answered = answer?.sought === sought;
-  // Until the answer comes, those of the last one that still match stay.
-  const words = (answer?.words ?? []).filter(
-    (word) => answered || matchAt(word.term, sought) >= 0,
-  );
-  const message = !answered
-    ? "Đang tìm…"
-    : !answer.words
-      ? "Chưa tra được từ. Hãy kiểm tra kết nối mạng rồi thử lại."
-      : `Thư viện chưa có từ “${text.trim()}”.`;
-
-  return (
-    <Combobox
-      items={words}
-      filter={null}
-      autoHighlight
-      value={null}
-      onValueChange={(word: DictionaryWord | null, details) => {
-        if (!word) return;
-        // Enter on the matches of an earlier text would choose the wrong one.
-        if (!answered && details.event.type === "keydown") {
-          details.cancel();
-          return;
-        }
-        setOpened(null);
-        onChoose(word);
-      }}
-      itemToStringLabel={(word: DictionaryWord) => word.term}
-      inputValue={text}
-      onInputValueChange={(value, { reason }) => {
-        // The combobox also empties its box when the list closes; the text stays.
-        if (reason !== "input-change") return;
-        setOpened(null);
-        onTextChange(value);
-      }}
-      open={open}
-      onOpenChange={(next, details) => {
-        // Enter with nothing to choose: the search, or its message, stays.
-        if (details.reason === "none") details.cancel();
-        else if (details.reason !== "item-press" && details.reason !== "input-change") {
-          setOpened({ showing, open: next });
-        }
-      }}
-    >
-      <div ref={box}>
-        <ComboboxInput
-          showTrigger={false}
-          id={id}
-          placeholder={placeholder}
-          aria-label="Tra từ tiếng Anh"
-          lang="en"
-          autoComplete="off"
-          autoCapitalize="none"
-          spellCheck={false}
-          className={className}
-        >
-          <InputGroupAddon>
-            <Search aria-hidden />
-          </InputGroupAddon>
-          {text === "" && hint && <InputGroupAddon align="inline-end">{hint}</InputGroupAddon>}
-          {text !== "" && (
-            <InputGroupAddon align="inline-end">
-              <InputGroupButton
-                size="icon-sm"
-                aria-label="Xoá chữ đã gõ"
-                onClick={() => {
-                  setOpened(null);
-                  onTextChange("");
-                  box.current?.querySelector("input")?.focus();
-                }}
-              >
-                <X aria-hidden />
-              </InputGroupButton>
-            </InputGroupAddon>
-          )}
-        </ComboboxInput>
-      </div>
-      <p role="status" aria-live="polite" className="sr-only">
-        {open && answered && (words.length > 0 ? `${words.length} kết quả` : message)}
-      </p>
-      <ComboboxContent
-        anchor={box}
-        align="end"
-        className={cn("rounded-xl shadow-lg", listClassName)}
-      >
-        {words.length === 0 && (
-          <p className="px-3 py-6 text-center text-sm text-muted-foreground">{message}</p>
-        )}
-        {/* Tall enough for every match, unless the screen is not. */}
-        <ComboboxList
-          aria-label="Các từ tìm thấy"
-          className="max-h-[min(--spacing(120),var(--available-height))] p-1.5 @container"
-        >
-          {(word: DictionaryWord) => (
-            <ComboboxItem
-              key={word.id}
-              value={word}
-              className="gap-3 rounded-lg px-3 py-2"
-            >
-              {/* The meanings line up in a column of their own, or go under the term in a narrow list. */}
-              <span className="grid min-w-0 flex-1 gap-x-4 @lg:grid-cols-[--spacing(60)_minmax(0,1fr)] @lg:items-baseline">
-                <span className="flex min-w-0 flex-wrap items-baseline gap-x-2">
-                  <span lang="en" className="text-base font-medium break-words">
-                    <Matched term={word.term} sought={sought} />
-                  </span>
-                  <span className="text-xs text-muted-foreground italic">
-                    {partOfSpeechLabel(word.partOfSpeech)}
-                  </span>
-                </span>
-                <span className="truncate text-muted-foreground">{word.meaning}</span>
-              </span>
-              {word.personal && <Badge variant="secondary">Từ tự thêm</Badge>}
-            </ComboboxItem>
-          )}
-        </ComboboxList>
-      </ComboboxContent>
-    </Combobox>
   );
 }

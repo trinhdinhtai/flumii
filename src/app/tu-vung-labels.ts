@@ -1,10 +1,4 @@
-import { LEVEL_SCALES, type LevelScale } from "@/core";
-
-/**
- * The CEFR level of each level of the IELTS and TOEIC scales, which both
- * run A1 to C1 in scale order.
- */
-const SCALE_CEFR = ["A1", "A2", "B1", "B2", "C1"];
+import { cefrLevel, type LevelScale } from "@/core";
 
 /** A part of speech as Learners read it. */
 const PARTS_OF_SPEECH: Record<string, string> = {
@@ -33,7 +27,7 @@ export function partOfSpeechLabel(partOfSpeech: string) {
 export function levelLabel(scale: LevelScale, level: string) {
   if (scale === "cefr") return level;
   const range = level.replace("-", "–");
-  const cefr = SCALE_CEFR[(LEVEL_SCALES[scale] as readonly string[]).indexOf(level)];
+  const cefr = cefrLevel(scale, level);
   const label = scale === "ielts" ? `Band ${range}` : `${range} điểm`;
   return cefr ? `${label} (${cefr})` : label;
 }
@@ -87,17 +81,6 @@ export function practicePath(deck: Parameters<typeof deckPath>[0]) {
 
 /** The Learner's own Word Lists (Sổ tay từ vựng): /tu-vung/so-tay. */
 export const MY_LISTS_PATH = "/tu-vung/so-tay";
-
-/** The Dictionary (Từ điển): /tu-vung/tu-dien. */
-export const DICTIONARY_PATH = "/tu-vung/tu-dien";
-
-/** The search box of the Từ điển page, for Ctrl K to find. */
-export const DICTIONARY_SEARCH_ID = "tra-tu";
-
-/** A Word in the Dictionary: /tu-vung/tu-dien?tu=book&loai=n. */
-export function dictionaryWordPath(word: { term: string; partOfSpeech: string }) {
-  return `${DICTIONARY_PATH}?${new URLSearchParams({ tu: word.term, loai: word.partOfSpeech })}`;
-}
 
 /** The path segment of "Đã lưu", which every Learner has. */
 export const SAVED_LIST_SLUG = "da-luu";

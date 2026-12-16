@@ -8,9 +8,8 @@ import { LearnerFrame } from "@/app/learner-frame";
  * outside this group, full screen. Visitors see the introduction at / instead
  * (src/proxy.ts).
  *
- * `thanh` is what a page puts in the bar beside the sidebar button; only the
- * Từ vựng and Luyện chính tả pages put something there, their trail
- * (@thanh/page-trail.tsx).
+ * `thanh` is what a page puts in the bar beside the sidebar button; every
+ * page but Trang chủ puts its trail there (@thanh/page-trail.tsx).
  */
 export default function FrameLayout({ children, thanh }: LayoutProps<"/">) {
   return <LearnerFrame bar={thanh}>{children}</LearnerFrame>;

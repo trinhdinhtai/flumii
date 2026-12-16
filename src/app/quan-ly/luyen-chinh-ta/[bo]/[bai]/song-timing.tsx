@@ -2,6 +2,7 @@
 
 import { useEffect, useEffectEvent, useRef, useState, useTransition } from "react";
 import { Minus, Play, Plus, RotateCcw, Save, Square } from "lucide-react";
+import { FadeScrollArea } from "@/components/fade-scroll-area";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { inside, isComposing, KeyHint } from "@/components/lesson";
@@ -235,75 +236,77 @@ export function SongTiming({
         </p>
       )}
 
-      <ol className="flex max-h-[50vh] flex-col overflow-y-auto rounded-xl ring-1 ring-foreground/10">
-        {lines.map((line, i) => {
-          const start = starts[i];
-          const lineClip = clips[i];
-          const n = i + 1;
-          return (
-            <li
-              key={line.position}
-              aria-current={next === i ? "step" : undefined}
-              className="flex flex-col gap-1 border-b px-3 py-2 last:border-b-0 aria-[current=step]:bg-muted"
-            >
-              <div className="flex items-center gap-2">
-                <span className="w-6 shrink-0 text-xs text-muted-foreground tabular-nums">{n}</span>
-                <span lang="en" className="min-w-0 flex-1 truncate text-sm">
-                  {line.english}
-                </span>
-                <StartInput
-                  // A new start from a press, a nudge or a save shows afresh.
-                  key={start ?? "none"}
-                  line={n}
-                  start={start}
-                  invalid={unreadable.has(i)}
-                  onType={(text) => type(i, text)}
-                />
-                <IconButton
-                  hint="Lùi 0,1 giây"
-                  label={`Lùi mốc dòng ${n} 0,1 giây`}
-                  disabled={start === null || start === 0}
-                  onClick={() => nudge(i, -NUDGE_MS)}
-                >
-                  <Minus aria-hidden />
-                </IconButton>
-                <IconButton
-                  hint="Thêm 0,1 giây"
-                  label={`Thêm 0,1 giây cho mốc dòng ${n}`}
-                  disabled={start === null}
-                  onClick={() => nudge(i, NUDGE_MS)}
-                >
-                  <Plus aria-hidden />
-                </IconButton>
-                <IconButton
-                  hint={hearing === i ? "Đang phát" : "Nghe thử dòng này"}
-                  label={`Nghe thử dòng ${n}`}
-                  disabled={!player || !lineClip}
-                  onClick={() => lineClip && hear(i, lineClip)}
-                >
-                  <Play aria-hidden />
-                </IconButton>
-                <IconButton
-                  hint="Bấm lại từ dòng này"
-                  label={`Bấm lại theo nhạc từ dòng ${n}`}
-                  disabled={!player}
-                  onClick={() => markFrom(i)}
-                >
-                  <RotateCcw aria-hidden />
-                </IconButton>
-              </div>
-              {unreadable.has(i) && (
-                <p className="pl-8 text-xs text-destructive">
-                  Không đọc được mốc. Hãy gõ phút:giây, ví dụ 1:24,2, hoặc để trống để xoá mốc.
-                </p>
-              )}
-              {outOfOrder.has(i) && (
-                <p className="pl-8 text-xs text-destructive">Mốc không sau mốc của dòng trước. Mốc phải tăng dần.</p>
-              )}
-            </li>
-          );
-        })}
-      </ol>
+      <FadeScrollArea className="max-h-[50vh] rounded-xl ring-1 ring-foreground/10">
+        <ol className="flex flex-col">
+          {lines.map((line, i) => {
+            const start = starts[i];
+            const lineClip = clips[i];
+            const n = i + 1;
+            return (
+              <li
+                key={line.position}
+                aria-current={next === i ? "step" : undefined}
+                className="flex flex-col gap-1 border-b px-3 py-2 last:border-b-0 aria-[current=step]:bg-muted"
+              >
+                <div className="flex items-center gap-2">
+                  <span className="w-6 shrink-0 text-xs text-muted-foreground tabular-nums">{n}</span>
+                  <span lang="en" className="min-w-0 flex-1 truncate text-sm">
+                    {line.english}
+                  </span>
+                  <StartInput
+                    // A new start from a press, a nudge or a save shows afresh.
+                    key={start ?? "none"}
+                    line={n}
+                    start={start}
+                    invalid={unreadable.has(i)}
+                    onType={(text) => type(i, text)}
+                  />
+                  <IconButton
+                    hint="Lùi 0,1 giây"
+                    label={`Lùi mốc dòng ${n} 0,1 giây`}
+                    disabled={start === null || start === 0}
+                    onClick={() => nudge(i, -NUDGE_MS)}
+                  >
+                    <Minus aria-hidden />
+                  </IconButton>
+                  <IconButton
+                    hint="Thêm 0,1 giây"
+                    label={`Thêm 0,1 giây cho mốc dòng ${n}`}
+                    disabled={start === null}
+                    onClick={() => nudge(i, NUDGE_MS)}
+                  >
+                    <Plus aria-hidden />
+                  </IconButton>
+                  <IconButton
+                    hint={hearing === i ? "Đang phát" : "Nghe thử dòng này"}
+                    label={`Nghe thử dòng ${n}`}
+                    disabled={!player || !lineClip}
+                    onClick={() => lineClip && hear(i, lineClip)}
+                  >
+                    <Play aria-hidden />
+                  </IconButton>
+                  <IconButton
+                    hint="Bấm lại từ dòng này"
+                    label={`Bấm lại theo nhạc từ dòng ${n}`}
+                    disabled={!player}
+                    onClick={() => markFrom(i)}
+                  >
+                    <RotateCcw aria-hidden />
+                  </IconButton>
+                </div>
+                {unreadable.has(i) && (
+                  <p className="pl-8 text-xs text-destructive">
+                    Không đọc được mốc. Hãy gõ phút:giây, ví dụ 1:24,2, hoặc để trống để xoá mốc.
+                  </p>
+                )}
+                {outOfOrder.has(i) && (
+                  <p className="pl-8 text-xs text-destructive">Mốc không sau mốc của dòng trước. Mốc phải tăng dần.</p>
+                )}
+              </li>
+            );
+          })}
+        </ol>
+      </FadeScrollArea>
     </section>
   );
 }

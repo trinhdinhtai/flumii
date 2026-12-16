@@ -3,7 +3,7 @@
 import { CircleCheck } from "lucide-react";
 import Link from "next/link";
 import { useParams, useSearchParams } from "next/navigation";
-import { useEffect, useState, useSyncExternalStore, type CSSProperties } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { buttonVariants } from "@/components/ui/button";
 import {
   Drawer,
@@ -126,11 +126,6 @@ export function DeckSheet({
   }, [level, decks]);
   const current = useCurrentTopic();
   const [open, setOpen] = useState(false);
-  // The sheet opens on the Deck being learned, which may be far down the level.
-  const [list, fade] = useEdgeFade((scroller) => {
-    const here = scroller.querySelector<HTMLElement>("[aria-current=page]");
-    if (here) scroller.scrollTop = here.offsetTop - scroller.clientHeight / 2;
-  });
 
   return (
     <>
@@ -153,9 +148,8 @@ export function DeckSheet({
             <LevelSummary decks={decks} className="mt-3" />
           </DrawerHeader>
           <div
-            ref={list}
-            className="relative min-h-0 grow overflow-y-auto overscroll-contain pb-[max(1rem,env(safe-area-inset-bottom))] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-            style={fade}
+            ref={scrollToCurrent}
+            className="relative min-h-0 grow scroll-fade overflow-y-auto overscroll-contain pb-[max(1rem,env(safe-area-inset-bottom))] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
             <DeckRuler
               decks={decks}
@@ -194,7 +188,6 @@ export function DeckSidebar({
   const decks = useFreshDecks(level, loaded);
   const current = useCurrentTopic();
   const [open, setOpen] = useState(defaultOpen);
-  const [list, fade] = useEdgeFade();
   const label = open ? "Ẩn danh sách bộ từ" : "Hiện danh sách bộ từ";
 
   function toggle() {
@@ -235,9 +228,7 @@ export function DeckSidebar({
             <LevelSummary decks={decks} />
           </div>
           <div
-            ref={list}
-            className="grow overflow-x-clip overflow-y-auto overscroll-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-            style={fade}
+            className="grow scroll-fade overflow-x-clip overflow-y-auto overscroll-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
             <DeckRuler decks={decks} current={current} className="py-5.25 pr-3 pl-3" />
           </div>
@@ -268,45 +259,10 @@ export function DeckSidebar({
   );
 }
 
-const FADE = "min(12%, 2.5rem)";
-
-/**
- * Fades a scrolling list's ends, each only while more of the list is hidden
- * past it, so rows at rest are never dimmed. Give the list's element to the
- * returned ref; `onMount` runs once it has one, before the first fade.
- */
-function useEdgeFade(onMount?: (scroller: HTMLElement) => void) {
-  const [scroller, setScroller] = useState<HTMLElement | null>(null);
-  const [edges, setEdges] = useState({ top: false, bottom: false });
-
-  useEffect(() => {
-    if (!scroller) return;
-    onMount?.(scroller);
-    function measure() {
-      if (!scroller) return;
-      const { scrollTop, clientHeight, scrollHeight } = scroller;
-      setEdges({ top: scrollTop > 1, bottom: scrollTop + clientHeight < scrollHeight - 1 });
-    }
-    measure();
-    const observer = new ResizeObserver(measure);
-    observer.observe(scroller);
-    if (scroller.firstElementChild) observer.observe(scroller.firstElementChild);
-    scroller.addEventListener("scroll", measure, { passive: true });
-    return () => {
-      observer.disconnect();
-      scroller.removeEventListener("scroll", measure);
-    };
-    // onMount is for the first time only.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [scroller]);
-
-  const style: CSSProperties =
-    edges.top || edges.bottom
-      ? {
-          maskImage: `linear-gradient(transparent, #000 ${edges.top ? FADE : "0px"}, #000 calc(100% - ${edges.bottom ? FADE : "0px"}), transparent)`,
-        }
-      : {};
-  return [setScroller, style] as const;
+/** Scrolls a list to the Deck being learned, which may be far down the level. */
+function scrollToCurrent(scroller: HTMLElement | null) {
+  const here = scroller?.querySelector<HTMLElement>("[aria-current=page]");
+  if (scroller && here) scroller.scrollTop = here.offsetTop - scroller.clientHeight / 2;
 }
 
 /**
