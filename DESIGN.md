@@ -246,7 +246,7 @@ Compact and restrained: controls are small, quiet and consistent; the amber carr
 - Selects, textareas and toggles follow the same stroke and focus language. Never native form controls.
 
 ### Navigation
-- **Sidebar (md+):** inset: the sidebar sits flat on the white frame and the page is a frost panel set into it (14px radius, 10% ink ring). Brand at top, nav in the middle, the account menu at the foot behind a hairline. The current page is an amber-wash item with deep-amber text. The panel is as tall as the screen and scrolls by itself, under a bar (the page's trail and the bell) that stays, ruled off by a hairline as wide as the page. A button at the top left of the panel (also Ctrl B) closes it entirely, with no icon rail, and opens it again; a cookie remembers the choice.
+- **Sidebar (md+):** inset: the sidebar sits flat on the white frame and the page is a frost panel set into it (14px radius, 10% ink ring). Brand at top, the places to study in the middle, Bạn bè apart from them at the bottom, the account menu at the foot behind a hairline. The current page is an amber-wash item with deep-amber text. The panel is as tall as the screen and scrolls by itself, under a bar (the page's trail and the bell) that stays, ruled off by a hairline as wide as the page. A button at the top left of the panel (also Ctrl B) closes it entirely, with no icon rail, and opens it again; a cookie remembers the choice.
 - **Tab bar (phones):** fixed to the bottom, clear of the safe-area inset.
 
 ### Brand Mark

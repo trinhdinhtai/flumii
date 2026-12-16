@@ -16,7 +16,7 @@ import { core } from "@/server/core";
 import { loadBell } from "@/server/notification-bell";
 import { requireLearner } from "@/server/session";
 import { FrameScroll } from "./frame-scroll";
-import { SidebarNav, TabBar } from "./learner-nav";
+import { FriendsNav, SidebarNav, TabBar } from "./learner-nav";
 import { profilePath } from "./nguoi-hoc/profile-path";
 import { LearnerSidebarProvider, SidebarToggle } from "./learner-sidebar";
 
@@ -52,6 +52,10 @@ export function LearnerFrame({
                   <DueBadge />
                 </Suspense>
               }
+            />
+          </SidebarGroup>
+          <SidebarGroup className="mt-auto px-3">
+            <FriendsNav
               requestBadge={
                 <Suspense>
                   <RequestBadge />
