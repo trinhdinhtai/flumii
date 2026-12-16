@@ -6,6 +6,7 @@ import {
   DEEP_ROUNDS,
   hint,
   lessonResults,
+  lessonSize,
   matchesTerm,
   QUICK_ROUNDS,
   startLesson,
@@ -97,6 +98,32 @@ describe("Học nhanh lesson", () => {
 
 it("has no results until the lesson ends", () => {
   expect(() => lessonResults(startLesson(["a"], QUICK_ROUNDS))).toThrow();
+});
+
+describe("lessonSize", () => {
+  it("takes LESSON_SIZE Words when enough are left for later lessons", () => {
+    expect(lessonSize(21)).toBe(5);
+    expect(lessonSize(8)).toBe(5);
+  });
+
+  it("takes in up to two Words that would be left over", () => {
+    expect(lessonSize(6)).toBe(6);
+    expect(lessonSize(7)).toBe(7);
+  });
+
+  it("lets 21 Words end on a lesson of 6, not of 1", () => {
+    const lessons = [];
+    for (let left = 21; left > 0; ) {
+      const size = Math.min(lessonSize(left), left);
+      lessons.push(size);
+      left -= size;
+    }
+    expect(lessons).toEqual([5, 5, 5, 6]);
+  });
+
+  it("keeps LESSON_SIZE when fewer Words are available", () => {
+    expect(lessonSize(3)).toBe(5);
+  });
 });
 
 describe("choices", () => {

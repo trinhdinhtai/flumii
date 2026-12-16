@@ -8,7 +8,7 @@ import type { Accent, LessonResult, LibraryWord } from "@/core";
 import {
   answer,
   currentStep,
-  LESSON_SIZE,
+  lessonSize,
   lessonResults,
   startLesson,
   MODES,
@@ -39,7 +39,8 @@ const SOURCES = {
 
 /**
  * Luyện lại on a Curated Deck or a Word List: lessons of LESSON_SIZE of its
- * Words, in order, run as in a Learn Session but saving nothing, so no
+ * Words in order, the last taking in one or two that would trail it, run
+ * as in a Learn Session but saving nothing, so no
  * Card and no review schedule changes.
  */
 export function PracticeView({
@@ -71,8 +72,13 @@ export function PracticeView({
   const [answers, setAnswers] = useState(0);
   const [finished, setFinished] = useState<LessonResult[] | null>(null);
 
+  /** Where the lesson starting at `start` ends: one or two Words that would trail it join it. */
+  function end(start: number) {
+    return start + lessonSize(words.length - start);
+  }
+
   function lessonFrom(start: number): Lesson | null {
-    const ids = words.slice(start, start + LESSON_SIZE).map((w) => w.id);
+    const ids = words.slice(start, end(start)).map((w) => w.id);
     return ids.length > 0 ? startLesson(ids, MODES[mode].rounds) : null;
   }
 
@@ -105,7 +111,7 @@ export function PracticeView({
       pool={pool}
       backHref={backHref}
       backLabel={text.back}
-      next={from + LESSON_SIZE < words.length ? from + LESSON_SIZE : null}
+      next={end(from) < words.length ? end(from) : null}
       onContinue={begin}
     />
   ) : (
