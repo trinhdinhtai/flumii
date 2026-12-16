@@ -45,7 +45,7 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
             <Users aria-hidden />
           </EmptyMedia>
           <EmptyTitle>Chưa có bạn nào</EmptyTitle>
-          <EmptyDescription>Tìm người quen theo tên rồi bấm Kết bạn.</EmptyDescription>
+          <EmptyDescription>Kết bạn với những người cùng học trên Flumii.</EmptyDescription>
         </EmptyHeader>
         <EmptyContent>
           <Link href="/ban-be/tim-kiem" className={buttonVariants()}>
