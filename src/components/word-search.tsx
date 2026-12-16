@@ -1,10 +1,11 @@
 "use client";
 
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { memo, useEffect, useRef, useState, type ReactNode } from "react";
 import { CircleCheck, Search, X } from "lucide-react";
 import type { Accent, DictionaryWord } from "@/core";
 import { Ipa } from "@/app/ipa";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
+import { FadeScrollArea, viewportOf } from "@/components/fade-scroll-area";
 import { Badge } from "@/components/ui/badge";
 import {
   InputGroup,
@@ -12,19 +13,24 @@ import {
   InputGroupButton,
   InputGroupInput,
 } from "@/components/ui/input-group";
-import { ScrollArea } from "@/components/ui/scroll-area";
 import { Skeleton } from "@/components/ui/skeleton";
 import { matchAt, useLookUp } from "@/components/use-look-up";
 import { WordAudioButton } from "@/components/word-audio-button";
 
+type WordAction = (
+  word: DictionaryWord,
+  update: (word: DictionaryWord) => void,
+) => ReactNode;
+
 /** How far before the end of the list the next page is asked for. */
-const LOAD_AHEAD = "400px";
+const LOAD_AHEAD = "1500px";
 
 /**
  * The Dictionary's search box over a card for each Word that matches what
  * the Learner types, more of them as they scroll. It fills the height it is
  * given. `action` is what each card offers to do with its Word, given a way
- * to show the Word changed.
+ * to show the Word changed; it must stay the same function while what it
+ * gives does, or every card is drawn again.
  */
 export function WordSearch({
   accent,
@@ -32,7 +38,7 @@ export function WordSearch({
 }: {
   /** The accent of the IPA and audio, left out until it is known. */
   accent?: Accent;
-  action: (word: DictionaryWord, update: (word: DictionaryWord) => void) => ReactNode;
+  action: WordAction;
 }) {
   const [text, setText] = useState("");
   const { sought, answered, failed, guessed, total, words, hasMore, loadMore, update } =
@@ -126,9 +132,7 @@ export function WordSearch({
             {words.length > 0 && !answered ? "Đang tìm…" : message}
           </p>
           {words.length > 0 && (
-            // The viewport takes its height as a flex item: a percentage has
-            // nothing to go by here, where only the most it may be is set.
-            <ScrollArea className="flex min-h-0 flex-auto flex-col *:data-[slot=scroll-area-viewport]:h-auto *:data-[slot=scroll-area-viewport]:min-h-0 *:data-[slot=scroll-area-viewport]:flex-auto *:data-[slot=scroll-area-viewport]:scroll-fade *:data-[slot=scroll-area-viewport]:overscroll-contain">
+            <FadeScrollArea className="flex-auto">
               <ul
                 ref={list}
                 aria-label="Các từ tìm thấy"
@@ -140,7 +144,8 @@ export function WordSearch({
                     word={word}
                     sought={sought}
                     accent={accent}
-                    action={action(word, update)}
+                    action={action}
+                    update={update}
                   />
                 ))}
               </ul>
@@ -149,7 +154,7 @@ export function WordSearch({
                   <Skeleton className="h-17 rounded-xl" />
                 </div>
               )}
-            </ScrollArea>
+            </FadeScrollArea>
           )}
         </div>
       )}
@@ -157,22 +162,22 @@ export function WordSearch({
   );
 }
 
-/** The part of the ScrollArea around `element` that scrolls. */
-function viewportOf(element: HTMLElement | null) {
-  return element?.closest("[data-slot=scroll-area-viewport]") ?? null;
-}
-
-/** A Word found: how it is written, said and what it means, and what to do with it. */
-function WordCard({
+/**
+ * A Word found: how it is written, said and what it means, and what to do
+ * with it. Memoized, so a page more leaves the cards before it alone.
+ */
+const WordCard = memo(function WordCard({
   word,
   sought,
   accent,
   action,
+  update,
 }: {
   word: DictionaryWord;
   sought: string;
   accent?: Accent;
-  action: ReactNode;
+  action: WordAction;
+  update: (word: DictionaryWord) => void;
 }) {
   return (
     <li className="flex items-center gap-1 rounded-xl bg-card py-2.5 pr-2 pl-3.5 ring-1 ring-foreground/10">
@@ -206,10 +211,10 @@ function WordCard({
       {accent && (
         <WordAudioButton word={word} accent={accent} className="text-muted-foreground" />
       )}
-      {action}
+      {action(word, update)}
     </li>
   );
-}
+});
 
 /** A term with the part of it the Learner typed in amber. */
 function Matched({ term, sought }: { term: string; sought: string }) {

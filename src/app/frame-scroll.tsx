@@ -29,14 +29,15 @@ function historyStep() {
 /**
  * The page inside the frame, with its bar. From `md` up it scrolls by
  * itself; on phones the whole document scrolls, so the browser can tuck
- * its own bars away.
+ * its own bars away. That is why it keeps the browser's scroll bar, in the
+ * colours of the shadcn one, where lists use FadeScrollArea.
  */
 export function FrameScroll({ children }: { children: ReactNode }) {
   const scroller = useRef<HTMLDivElement>(null);
   return (
     <div
       ref={scroller}
-      className="flex w-full flex-1 flex-col md:min-h-0 md:scrollbar-thin md:overflow-y-auto"
+      className="flex w-full flex-1 flex-col md:min-h-0 md:scrollbar-thin md:overflow-y-auto md:[scrollbar-color:var(--border)_transparent]"
     >
       <Suspense>
         <ScrollPosition scroller={scroller} />

@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Bell } from "lucide-react";
 import { bellAction, markNotificationsReadAction } from "@/app/notification-actions";
+import { FadeScrollArea } from "@/components/fade-scroll-area";
 import { LearnerAvatar } from "@/components/learner-avatar";
 import { buttonVariants } from "@/components/ui/button";
 import {
@@ -122,29 +123,31 @@ export function NotificationBell({ bell, className }: { bell: Bell; className?: 
             </EmptyHeader>
           </Empty>
         ) : (
-          <ul className="max-h-[min(28rem,70vh)] overflow-y-auto border-t">
-            {notifications.map((n) => (
-              <li key={n.id} className="border-b last:border-b-0">
-                <Link
-                  href={n.href}
-                  onClick={() => setOpen(false)}
-                  className={cn(
-                    "flex items-start gap-3 px-4 py-2.5 outline-none hover:bg-muted focus-visible:bg-muted",
-                    !n.read && "bg-muted/60",
-                  )}
-                >
-                  <LearnerAvatar name={n.name} image={n.image} className="mt-0.5 size-8" />
-                  <span className="flex min-w-0 flex-1 flex-col gap-0.5">
-                    <span className="text-sm leading-snug">
-                      <span className="font-medium">{n.name}</span> {n.text}
-                      {!n.read && <span className="sr-only"> (mới)</span>}
+          <FadeScrollArea className="max-h-[min(28rem,70vh)] border-t">
+            <ul>
+              {notifications.map((n) => (
+                <li key={n.id} className="border-b last:border-b-0">
+                  <Link
+                    href={n.href}
+                    onClick={() => setOpen(false)}
+                    className={cn(
+                      "flex items-start gap-3 px-4 py-2.5 outline-none hover:bg-muted focus-visible:bg-muted",
+                      !n.read && "bg-muted/60",
+                    )}
+                  >
+                    <LearnerAvatar name={n.name} image={n.image} className="mt-0.5 size-8" />
+                    <span className="flex min-w-0 flex-1 flex-col gap-0.5">
+                      <span className="text-sm leading-snug">
+                        <span className="font-medium">{n.name}</span> {n.text}
+                        {!n.read && <span className="sr-only"> (mới)</span>}
+                      </span>
+                      <span className="text-xs text-muted-foreground">{n.ago}</span>
                     </span>
-                    <span className="text-xs text-muted-foreground">{n.ago}</span>
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </FadeScrollArea>
         )}
       </PopoverContent>
     </Popover>

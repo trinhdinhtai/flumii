@@ -104,31 +104,31 @@ export function DictionaryButton({ compact = false }: { compact?: boolean }) {
 function Dictionary() {
   const { notebook, reload } = useNotebook();
 
-  function saved(word: DictionaryWord, listId: string, into: boolean): DictionaryWord {
-    // A list made just now has to be fetched for its name.
-    if (!notebook?.lists.some((list) => list.id === listId)) void reload();
-    const others = word.listIds.filter((id) => id !== listId);
-    return { ...word, listIds: into ? [...others, listId] : others };
-  }
+  const lists = notebook?.lists;
+  const saveMenu = useCallback(
+    (word: DictionaryWord, update: (word: DictionaryWord) => void) =>
+      lists && (
+        <SaveWordMenu
+          word={word}
+          lists={lists}
+          holding={word.listIds}
+          onSaved={(listId, into) => {
+            const others = word.listIds.filter((id) => id !== listId);
+            update({ ...word, listIds: into ? [...others, listId] : others });
+            // A list made just now has to be fetched for its name.
+            if (!lists.some((list) => list.id === listId)) void reload();
+          }}
+        />
+      ),
+    [lists, reload],
+  );
 
   return (
     <div className="flex min-h-0 flex-col max-lg:h-[82dvh] lg:max-h-[min(40rem,80dvh)]">
       <ResponsiveDialogHeader className="shrink-0 px-4 pt-2 pb-3 lg:px-5 lg:pt-5">
         <ResponsiveDialogTitle>Tra từ điển</ResponsiveDialogTitle>
       </ResponsiveDialogHeader>
-      <WordSearch
-        accent={notebook?.accent}
-        action={(word, update) =>
-          notebook && (
-            <SaveWordMenu
-              word={word}
-              lists={notebook.lists}
-              holding={word.listIds}
-              onSaved={(listId, into) => update(saved(word, listId, into))}
-            />
-          )
-        }
-      />
+      <WordSearch accent={notebook?.accent} action={saveMenu} />
     </div>
   );
 }

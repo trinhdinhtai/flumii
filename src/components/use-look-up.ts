@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { startTransition, useCallback, useEffect, useRef, useState } from "react";
 import { soughtTerm, type DictionaryWord, type LookUp } from "@/core";
 
 /** How long after the last keystroke the look-up runs. */
@@ -52,24 +52,27 @@ export function useLookUp(text: string) {
     const more = await ask(sought, loaded);
     loading.current = false;
     if (!more) return;
-    setAnswer((current) => {
-      if (current?.sought !== sought || !current.found) return current;
-      const have = new Set(current.found.words.map((word) => word.id));
-      const words = [...current.found.words, ...more.words.filter((word) => !have.has(word.id))];
-      // An empty page is the end, even if Words went away since the first.
-      const total = more.words.length > 0 ? more.total : words.length;
-      return { sought, found: { ...current.found, words, total } };
-    });
+    // Drawn between frames, so the Learner goes on scrolling meanwhile.
+    startTransition(() =>
+      setAnswer((current) => {
+        if (current?.sought !== sought || !current.found) return current;
+        const have = new Set(current.found.words.map((word) => word.id));
+        const words = [...current.found.words, ...more.words.filter((word) => !have.has(word.id))];
+        // An empty page is the end, even if Words went away since the first.
+        const total = more.words.length > 0 ? more.total : words.length;
+        return { sought, found: { ...current.found, words, total } };
+      }),
+    );
   }, [hasMore, sought, loaded]);
 
   /** Changes a Word shown, such as once it was saved. */
-  function update(word: DictionaryWord) {
+  const update = useCallback((word: DictionaryWord) => {
     setAnswer((current) => {
       if (!current?.found) return current;
       const words = current.found.words.map((w) => (w.id === word.id ? word : w));
       return { ...current, found: { ...current.found, words } };
     });
-  }
+  }, []);
 
   return {
     sought,
