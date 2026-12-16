@@ -17,8 +17,7 @@ import { Pagination, PaginationContent, PaginationItem } from "@/components/ui/p
 import { Skeleton } from "@/components/ui/skeleton";
 import { RelationshipButton } from "@/components/relationship-button";
 import { isSearchable, SEARCH_LIMIT, SEARCH_MIN_LENGTH } from "@/core";
-import type { Friend, IncomingFriendRequest } from "@/core";
-import { timeAgo } from "@/lib/time-ago";
+import type { Friend } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { FriendMenu } from "./friend-menu";
@@ -27,19 +26,16 @@ import { SearchBox } from "./search-box";
 
 export const metadata: Metadata = { title: "Bạn bè · Flumii" };
 
-/** How many Friend Requests the Bạn bè tab shows before Xem tất cả. */
-const PENDING_REQUESTS_SHOWN = 3;
-
 /** The most Friend Suggestions beside a Learner's friends before Xem thêm. */
 const FRIENDS_TAB_SUGGESTIONS = 3;
 
 type Props = PageProps<"/ban-be">;
 
 /**
- * The Bạn bè tab: one name box over the Friend Requests waiting and the
- * Learner's friends, newest Friendship first, 20 a page, with Friend
- * Suggestions beside them on a wide screen. A name in the box finds both
- * the friends and the other Learners it matches.
+ * The Bạn bè tab: one name box over the Learner's friends, newest
+ * Friendship first, 20 a page, with Friend Suggestions beside them on a
+ * wide screen. A name in the box finds both the friends and the other
+ * Learners it matches.
  */
 export default function FriendsPage({ searchParams }: Props) {
   return (
@@ -71,16 +67,11 @@ async function FriendsContent({ searchParams }: { searchParams: Props["searchPar
   const query = queryOf(q);
   if (query) return <SearchResults learnerId={learner.id} query={query} page={asked} />;
 
-  const [friendPage, requests] = await Promise.all([
-    core.friends(learner.id, { page: asked }),
-    core.incomingFriendRequests(learner.id),
-  ]);
-  const pending = <PendingRequests requests={requests} />;
+  const friendPage = await core.friends(learner.id, { page: asked });
 
   if (friendPage.total === 0) {
     return (
       <div className="flex flex-col gap-6">
-        {pending}
         <Empty className="border">
           <EmptyHeader>
             <EmptyMedia variant="icon">
@@ -96,7 +87,6 @@ async function FriendsContent({ searchParams }: { searchParams: Props["searchPar
 
   return (
     <div className="flex flex-col gap-4">
-      {pending}
       <p className="text-sm text-muted-foreground">{friendPage.total} người bạn</p>
       <FriendRows friends={friendPage.friends} />
       {friendPage.pageCount > 1 && (
@@ -184,56 +174,6 @@ async function SearchResults({
         )}
       </section>
     </div>
-  );
-}
-
-/**
- * The Friend Requests waiting for the Learner, newest first, so they can
- * answer without leaving the tab: a few, then a link to Lời mời for all.
- */
-function PendingRequests({ requests }: { requests: IncomingFriendRequest[] }) {
-  if (requests.length === 0) return null;
-  const now = new Date();
-  return (
-    <section aria-labelledby="loi-moi-dang-cho" className="flex flex-col gap-3">
-      <div className="flex items-center justify-between gap-3">
-        <h2 id="loi-moi-dang-cho" className="font-medium">
-          Lời mời kết bạn
-        </h2>
-        {requests.length > PENDING_REQUESTS_SHOWN && (
-          <Link href="/ban-be/loi-moi" className={buttonVariants({ variant: "ghost", size: "sm" })}>
-            Xem tất cả {requests.length}
-          </Link>
-        )}
-      </div>
-      <ul className="flex flex-col divide-y rounded-xl bg-card ring-1 ring-foreground/10">
-        {requests.slice(0, PENDING_REQUESTS_SHOWN).map((request) => (
-          <li key={request.learnerId} className="flex flex-wrap items-center gap-3 px-4 py-3">
-            <Link
-              href={profilePath(request.learnerId)}
-              className="flex min-w-0 flex-1 items-center gap-3 rounded-lg outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
-            >
-              <LearnerAvatar name={request.name} image={request.image} />
-              <span className="flex min-w-0 flex-col">
-                <span className="truncate font-medium hover:underline">{request.name}</span>
-                <time
-                  dateTime={request.sentAt.toISOString()}
-                  className="text-sm text-muted-foreground"
-                >
-                  {timeAgo(request.sentAt, now)}
-                </time>
-              </span>
-            </Link>
-            <RelationshipButton
-              learnerId={request.learnerId}
-              name={request.name}
-              status="received"
-              size="sm"
-            />
-          </li>
-        ))}
-      </ul>
-    </section>
   );
 }
 
