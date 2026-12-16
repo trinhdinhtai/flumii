@@ -14,10 +14,6 @@ describe("studyTimeParts", () => {
 });
 
 describe("lastActiveLabel", () => {
-  it("says so when the Learner never studied", () => {
-    expect(lastActiveLabel(null, now, tz)).toBe("Chưa học lần nào");
-  });
-
   it("says it was just now within the minute", () => {
     expect(lastActiveLabel(new Date("2026-12-15T00:59:30Z"), now, tz)).toBe("Hoạt động vừa xong");
     expect(lastActiveLabel(now, now, tz)).toBe("Hoạt động vừa xong");

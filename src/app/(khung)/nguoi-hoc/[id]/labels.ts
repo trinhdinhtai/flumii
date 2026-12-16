@@ -7,13 +7,12 @@ export function studyTimeParts(seconds: number) {
 }
 
 /**
- * When a Learner last studied: "Hoạt động vừa xong", "… 5 phút trước" and
+ * When a Learner was last active: "Hoạt động vừa xong", "… 5 phút trước" and
  * "… 3 giờ trước" within a day, then "… hôm qua", "… 3 ngày trước", and a
  * date after a month. Days are counted in `timeZone`, the timezone of the
  * Learner looking.
  */
-export function lastActiveLabel(lastActiveAt: Date | null, now: Date, timeZone: string) {
-  if (!lastActiveAt) return "Chưa học lần nào";
+export function lastActiveLabel(lastActiveAt: Date, now: Date, timeZone: string) {
   const minutes = Math.floor((now.getTime() - lastActiveAt.getTime()) / 60_000);
   if (minutes < 1) return "Hoạt động vừa xong";
   if (minutes < 60) return `Hoạt động ${minutes} phút trước`;
