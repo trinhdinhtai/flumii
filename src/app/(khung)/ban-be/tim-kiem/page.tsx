@@ -17,7 +17,7 @@ import { isSearchable, SEARCH_LIMIT, SEARCH_MIN_LENGTH } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { FriendSuggestionList } from "../friend-suggestions";
-import { SearchBox } from "./search-box";
+import { SearchBox } from "../search-box";
 
 export const metadata: Metadata = { title: "Tìm bạn · Flumii" };
 
@@ -40,7 +40,7 @@ async function FindFriends({ searchParams }: { searchParams: Props["searchParams
   const query = (Array.isArray(q) ? q[0] : q)?.trim() ?? "";
   return (
     <div className="flex flex-col gap-4">
-      <SearchBox />
+      <SearchBox placeholder="Tìm theo tên, ví dụ: Ngọc Hân" label="Tìm bạn học theo tên" />
       <Suspense key={query} fallback={<PageSkeleton />}>
         <Results query={query} />
       </Suspense>
