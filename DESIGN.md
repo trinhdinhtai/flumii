@@ -151,6 +151,9 @@ A cool, low-chroma slate palette with a single amber voice.
 - **Mist** (mist): secondary, muted and accent fills; hover backgrounds.
 - **Hairline** (hairline): borders, input strokes, dividers.
 
+### Avatar tints
+- **Avatar 1–5** (avatar-1..avatar-5, each with a -foreground): the ground and letter of a Learner's letter avatar when they have no picture: quiet blue, teal, sage, violet and rose, picked by their name so the same person has the same tint everywhere. Never amber or red, which mean action and danger; never used for anything but these avatars. The dark theme has dimmed pairs of the same hues.
+
 ### Semantic
 - **Destructive** (destructive): errors and dangerous actions, usually as a 10% tint behind destructive-colored text rather than a solid fill.
 
