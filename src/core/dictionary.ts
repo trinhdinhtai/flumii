@@ -7,7 +7,7 @@ import { libraryWordFields, visibleTo } from "./library-word";
 import { wordLists, type WordListWord } from "./word-list";
 
 /** How many Words a look-up in the Dictionary gives at most. */
-const MAX_RESULTS = 8;
+export const MAX_LOOK_UP_RESULTS = 30;
 
 /**
  * A Word found in the Dictionary, with the ids of the Learner's Word Lists
@@ -30,7 +30,7 @@ export function dictionaries(deps: CoreDeps) {
      * Library Word and the Learner's own Personal Words: the term that is
      * exactly it, then terms starting with it, then phrases with a later
      * word starting with it; shorter terms first, then by alphabet. Gives at
-     * most MAX_RESULTS, and nothing for a blank text.
+     * most MAX_LOOK_UP_RESULTS, and nothing for a blank text.
      */
     async lookUpWords(learnerId: string, text: string): Promise<DictionaryWord[]> {
       const sought = soughtTerm(text);
@@ -55,7 +55,7 @@ export function dictionaries(deps: CoreDeps) {
           asc(term),
           asc(schema.word.partOfSpeech),
         )
-        .limit(MAX_RESULTS);
+        .limit(MAX_LOOK_UP_RESULTS);
       const holding = await listsHoldingWords(
         learnerId,
         rows.map((w) => w.id),

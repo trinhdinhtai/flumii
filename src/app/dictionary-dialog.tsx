@@ -22,6 +22,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import { useLookUp, WordSearch } from "@/components/word-search";
 import { useTouchLayout } from "@/hooks/use-touch-layout";
 import { cn } from "@/lib/utils";
+import { SaveToListButton } from "@/app/tu-vung/word-list-controls";
 import type { Notebook } from "./api/tu-dien/so-tay/route";
 import { DictionaryEntry } from "./dictionary-entry";
 
@@ -113,24 +114,26 @@ function Dictionary({ onLeave }: { onLeave: () => void }) {
 
   // Wide, the first match stands open until the Learner moves.
   const word = found.words.find((w) => w.id === at) ?? (narrow ? undefined : found.words[0]);
+  async function onSaved() {
+    await Promise.all([found.reload(), reloadNotebook()]);
+  }
+  const savedList = notebook?.lists[0];
   const shown = word && (
     <DictionaryEntry
       key={word.id}
       word={word}
       notebook={notebook}
-      onSaved={async () => {
-        await Promise.all([found.reload(), reloadNotebook()]);
-      }}
+      onSaved={onSaved}
       onLeave={onLeave}
     />
   );
 
   return (
-    // As tall as the list needs once there is something to list, so it does not jump as results change.
+    // One height for any list of matches, so it does not jump as they change.
     <div
       className={cn(
         "flex min-h-0 flex-col max-lg:h-[82dvh]",
-        found.sought && "lg:h-[min(38rem,80dvh)]",
+        found.words.length > 0 && "lg:h-[min(38rem,80dvh)]",
       )}
     >
       <ResponsiveDialogHeader className="shrink-0 px-4 pt-2 pb-3 lg:px-5 lg:pt-5">
@@ -161,6 +164,18 @@ function Dictionary({ onLeave }: { onLeave: () => void }) {
             // Wide, Enter on the Word already open goes to its save button.
             if (w.id === word?.id) entry.current?.querySelector<HTMLElement>("footer button")?.focus();
           }}
+          action={
+            savedList &&
+            ((w) => (
+              <SaveToListButton
+                compact
+                word={w}
+                list={savedList}
+                saved={w.listIds.includes(savedList.id)}
+                onSaved={onSaved}
+              />
+            ))
+          }
           beside={
             narrow ? undefined : (
               <div ref={entry} className="flex min-w-0 flex-1">

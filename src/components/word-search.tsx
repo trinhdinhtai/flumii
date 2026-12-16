@@ -1,8 +1,8 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
-import { Bookmark, CircleCheck, Search, X } from "lucide-react";
-import { soughtTerm, type DictionaryWord } from "@/core";
+import { CircleCheck, Search, X } from "lucide-react";
+import { MAX_LOOK_UP_RESULTS, soughtTerm, type DictionaryWord } from "@/core";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { Combobox, ComboboxInput, ComboboxItem, ComboboxList } from "@/components/ui/combobox";
 import { InputGroupAddon, InputGroupButton } from "@/components/ui/input-group";
@@ -76,7 +76,8 @@ function matchAt(term: string, sought: string) {
 /**
  * The Dictionary's search box over the Words `found` for its text, to choose
  * one by keyboard or touch. It fills the height it is given. `beside` stands
- * next to the Words, such as the one being looked at.
+ * next to the Words, such as the one being looked at, and `action` on each
+ * of them, for the pointer alone: the arrow keys pass it by.
  */
 export function WordSearch({
   text,
@@ -86,6 +87,7 @@ export function WordSearch({
   onMove,
   onChoose,
   beside,
+  action,
 }: {
   text: string;
   onTextChange: (text: string) => void;
@@ -96,6 +98,7 @@ export function WordSearch({
   onMove?: (word: DictionaryWord) => void;
   onChoose: (word: DictionaryWord) => void;
   beside?: ReactNode;
+  action?: (word: DictionaryWord) => ReactNode;
 }) {
   const box = useRef<HTMLDivElement>(null);
   const message = !answered
@@ -103,6 +106,12 @@ export function WordSearch({
     : failed
       ? "Chưa tra được từ. Hãy kiểm tra kết nối mạng rồi thử lại."
       : `Thư viện chưa có từ “${text.trim()}”.`;
+
+  // A full answer may have left some out.
+  const count =
+    words.length < MAX_LOOK_UP_RESULTS
+      ? `${words.length} kết quả`
+      : `${words.length} kết quả phù hợp nhất`;
 
   return (
     <Combobox
@@ -166,7 +175,7 @@ export function WordSearch({
         )}
       </div>
       <p role="status" aria-live="polite" className="sr-only">
-        {sought && answered && (words.length > 0 ? `${words.length} kết quả` : message)}
+        {sought && answered && (words.length > 0 ? count : message)}
       </p>
       {sought && (
         <div className="flex min-h-0 flex-1 border-t">
@@ -175,22 +184,34 @@ export function WordSearch({
               {message}
             </p>
           )}
-          <ComboboxList
-            aria-label="Các từ tìm thấy"
+          <div
             className={cn(
-              "flex max-h-none min-w-0 scroll-py-3 flex-col gap-2 bg-background p-3 data-empty:hidden",
-              beside ? "w-72 shrink-0 border-r" : "flex-1",
+              "flex min-w-0 flex-col bg-background",
+              words.length === 0 ? "hidden" : beside ? "w-72 shrink-0 border-r" : "flex-1",
             )}
           >
-            {(word: DictionaryWord) => (
-              <WordOption
-                key={word.id}
-                word={word}
-                sought={sought}
-                current={word.id === current}
-              />
-            )}
-          </ComboboxList>
+            {/* Read out by the status above. */}
+            <p
+              aria-hidden
+              className="shrink-0 px-4 pt-3 text-xs font-medium text-muted-foreground tabular-nums"
+            >
+              {count}
+            </p>
+            <ComboboxList
+              aria-label="Các từ tìm thấy"
+              className="flex max-h-none min-h-0 flex-1 scroll-py-3 flex-col gap-2 p-3 pt-2"
+            >
+              {(word: DictionaryWord) => (
+                <WordOption
+                  key={word.id}
+                  word={word}
+                  sought={sought}
+                  current={word.id === current}
+                  action={action?.(word)}
+                />
+              )}
+            </ComboboxList>
+          </div>
           {words.length > 0 && beside}
         </div>
       )}
@@ -199,51 +220,55 @@ export function WordSearch({
 }
 
 /**
- * A Word that matches, as a card: its term, part of speech and meaning, and
- * marks at the end when the Learner has learned or saved it.
+ * A Word that matches, as a card: its term, part of speech and meaning, a
+ * mark when the Learner has learned it, and `action` at the end.
  */
 function WordOption({
   word,
   sought,
   current,
+  action,
 }: {
   word: DictionaryWord;
   sought: string;
   current: boolean;
+  action?: ReactNode;
 }) {
   return (
-    <ComboboxItem
-      value={word}
-      className={cn(
-        "shrink-0 cursor-pointer rounded-xl bg-card px-3.5 py-2.5 ring-1 ring-foreground/10 transition-shadow hover:ring-foreground/25 data-highlighted:bg-card data-highlighted:ring-foreground/25",
-        current && "ring-2 ring-primary hover:ring-primary data-highlighted:ring-primary",
-      )}
-    >
-      <span className="flex min-w-0 flex-1 flex-col gap-0.5">
-        <span className="flex min-w-0 items-baseline justify-between gap-2">
+    // The action stands over the card, not in it: an option may hold no button.
+    <div role="presentation" className="relative shrink-0">
+      <ComboboxItem
+        value={word}
+        className={cn(
+          "cursor-pointer flex-col items-stretch gap-0.5 rounded-xl bg-card px-3.5 py-2.5 ring-1 ring-foreground/10 transition-shadow hover:ring-foreground/25 data-highlighted:bg-card data-highlighted:ring-foreground/25",
+          action && "pr-13",
+          current && "ring-2 ring-primary hover:ring-primary data-highlighted:ring-primary",
+        )}
+      >
+        <span className="flex min-w-0 items-baseline gap-2">
           <span lang="en" className="min-w-0 text-base leading-snug break-words">
             <Matched term={word.term} sought={sought} />
           </span>
           <span className="shrink-0 text-xs text-muted-foreground!">
             {partOfSpeechLabel(word.partOfSpeech)}
           </span>
+          {word.learned && (
+            <>
+              <CircleCheck
+                aria-hidden
+                className="size-3.5 shrink-0 self-center stroke-muted-foreground"
+              />
+              <span className="sr-only">, đã học</span>
+            </>
+          )}
         </span>
-        <span className="flex min-w-0 items-center gap-1.5 text-muted-foreground!">
-          <span className="min-w-0 flex-1 truncate text-muted-foreground!">{word.meaning}</span>
-          {word.learned && <Mark icon={CircleCheck} label="đã học" />}
-          {word.listIds.length > 0 && <Mark icon={Bookmark} label="đã lưu" />}
-        </span>
-      </span>
-    </ComboboxItem>
-  );
-}
-
-function Mark({ icon: Icon, label }: { icon: typeof Bookmark; label: string }) {
-  return (
-    <>
-      <Icon aria-hidden className="size-3.5 shrink-0 stroke-muted-foreground" />
-      <span className="sr-only">, {label}</span>
-    </>
+        <span className="truncate text-muted-foreground!">{word.meaning}</span>
+        {word.listIds.length > 0 && <span className="sr-only">, đã lưu</span>}
+      </ComboboxItem>
+      {action && (
+        <span className="absolute inset-y-0 right-2 flex items-center">{action}</span>
+      )}
+    </div>
   );
 }
 

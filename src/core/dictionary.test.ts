@@ -53,12 +53,11 @@ describe("Dictionary", () => {
     expect(await found("book")).toEqual(["book (n)", "book (v)"]);
   });
 
-  it("gives at most 8 Words", async () => {
-    const { found } = await setup(["a", "b", "c", "d", "e", "f", "g", "h", "i"].map((c) => `port${c}`));
+  it("gives at most 30 Words, the best matches", async () => {
+    const terms = Array.from({ length: 31 }, (_, i) => `port${String(i + 10)}`);
+    const { found } = await setup(terms);
 
-    expect(await found("port")).toEqual(
-      ["a", "b", "c", "d", "e", "f", "g", "h"].map((c) => `port${c} (n)`),
-    );
+    expect(await found("port")).toEqual(terms.slice(0, 30).map((term) => `${term} (n)`));
   });
 
   it("ignores case and extra spaces, in the text and in the term", async () => {
