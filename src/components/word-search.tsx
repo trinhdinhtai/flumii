@@ -1,9 +1,17 @@
 "use client";
 
-import { memo, useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  memo,
+  useEffect,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type MouseEvent,
+  type ReactNode,
+} from "react";
 import { BookA, CircleCheck } from "lucide-react";
-import type { Accent, DictionaryWord } from "@/core";
-import { Ipa } from "@/app/ipa";
+import type { DictionaryWord } from "@/core";
+import { ACCENTS, Ipa } from "@/app/ipa";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -35,12 +43,9 @@ const LOAD_AHEAD = "1500px";
  * function while what it gives does, or every card is drawn again.
  */
 export function WordSearch({
-  accent,
   action,
   listClassName,
 }: {
-  /** The accent of the IPA and audio, left out until it is known. */
-  accent?: Accent;
   action: WordAction;
   listClassName?: string;
 }) {
@@ -114,7 +119,6 @@ export function WordSearch({
                 key={word.id}
                 word={word}
                 sought={sought}
-                accent={accent}
                 action={action}
                 update={update}
               />
@@ -128,29 +132,38 @@ export function WordSearch({
 }
 
 /**
+ * For the buttons on a card: what happens in them, and in the menu and
+ * dialogs they open, is not the list's. Escape still closes the dialog.
+ */
+const OWN_EVENTS = {
+  onClick: (event: MouseEvent) => event.stopPropagation(),
+  onKeyDown: (event: KeyboardEvent) => {
+    if (event.key !== "Escape") event.stopPropagation();
+  },
+};
+
+/**
  * A Word found: how it is written, said, what it means and an example, and
  * what to do with it. Memoized, so a page more leaves the cards before it alone.
  */
 const WordCard = memo(function WordCard({
   word,
   sought,
-  accent,
   action,
   update,
 }: {
   word: DictionaryWord;
   sought: string;
-  accent?: Accent;
   action: WordAction;
   update: (word: DictionaryWord) => void;
 }) {
-  const actions = useRef<HTMLSpanElement>(null);
+  const save = useRef<HTMLSpanElement>(null);
   return (
     <CommandItem
       value={word.id}
-      onSelect={() => actions.current?.querySelector<HTMLElement>("button:last-of-type")?.click()}
+      onSelect={() => save.current?.querySelector("button")?.click()}
       // The last is the tick shadcn puts in every item, which a card has no use for.
-      className="gap-1 bg-card py-2 pr-1 pl-3 ring-1 ring-foreground/10 ring-inset [&>svg:last-child]:hidden"
+      className="items-start gap-1 bg-card py-2.5 pr-2 pl-3 ring-1 ring-foreground/10 ring-inset [&>svg:last-child]:hidden"
     >
       <span className="flex min-w-0 flex-1 flex-col gap-0.5">
         <span className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
@@ -160,11 +173,6 @@ const WordCard = memo(function WordCard({
           <span className="text-xs text-muted-foreground">
             {partOfSpeechLabel(word.partOfSpeech)}
           </span>
-          {accent && (
-            <span className="text-muted-foreground">
-              <Ipa word={word} accent={accent} />
-            </span>
-          )}
           {word.personal && (
             <Badge variant="secondary" className="self-center">
               Từ tự thêm
@@ -175,6 +183,18 @@ const WordCard = memo(function WordCard({
               <CircleCheck aria-hidden />
               Đã học
             </Badge>
+          )}
+        </span>
+        <span {...OWN_EVENTS} className="flex flex-wrap items-center gap-x-5 text-muted-foreground empty:hidden">
+          {ACCENTS.map(
+            ({ accent, label }) =>
+              (accent === "uk" ? word.ipaUk || word.audioUk : word.ipaUs || word.audioUs) && (
+                <span key={accent} className="flex items-center gap-1.5">
+                  <span className="text-xs">{label}</span>
+                  <Ipa word={word} accent={accent} />
+                  <WordAudioButton word={word} accent={accent} className="size-7" />
+                </span>
+              ),
           )}
         </span>
         <span className="text-pretty">{word.meaning}</span>
@@ -189,19 +209,7 @@ const WordCard = memo(function WordCard({
           </span>
         )}
       </span>
-      {/* What happens in the buttons, and in the menu and dialogs they open, is not the list's. */}
-      <span
-        ref={actions}
-        className="flex shrink-0 items-center"
-        onClick={(event) => event.stopPropagation()}
-        onKeyDown={(event) => {
-          // Escape still closes the dialog.
-          if (event.key !== "Escape") event.stopPropagation();
-        }}
-      >
-        {accent && (
-          <WordAudioButton word={word} accent={accent} className="text-muted-foreground" />
-        )}
+      <span ref={save} {...OWN_EVENTS} className="-mt-1 shrink-0">
         {action(word, update)}
       </span>
     </CommandItem>

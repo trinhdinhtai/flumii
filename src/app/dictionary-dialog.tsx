@@ -9,7 +9,7 @@ import {
   type ReactNode,
 } from "react";
 import { Search } from "lucide-react";
-import type { DictionaryWord } from "@/core";
+import type { DictionaryWord, WordListSummary } from "@/core";
 import { Button } from "@/components/ui/button";
 import { CommandDialog } from "@/components/ui/command";
 import { Drawer, DrawerContent, DrawerHeader, DrawerTitle } from "@/components/ui/drawer";
@@ -18,7 +18,6 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import { WordSearch } from "@/components/word-search";
 import { useTouchLayout } from "@/hooks/use-touch-layout";
 import { SaveWordMenu } from "@/app/tu-vung/word-list-controls";
-import type { Notebook } from "./api/tu-dien/so-tay/route";
 
 const OpenContext = createContext<() => void>(() => {});
 
@@ -113,9 +112,8 @@ export function DictionaryButton({ compact = false }: { compact?: boolean }) {
 
 /** The search, each Word it finds with a menu to save it to any Word List. */
 function Dictionary({ listClassName }: { listClassName?: string }) {
-  const { notebook, reload } = useNotebook();
+  const { lists, reload } = useWordLists();
 
-  const lists = notebook?.lists;
   const saveMenu = useCallback(
     (word: DictionaryWord, update: (word: DictionaryWord) => void) =>
       lists && (
@@ -135,21 +133,21 @@ function Dictionary({ listClassName }: { listClassName?: string }) {
   );
 
   return (
-    <WordSearch accent={notebook?.accent} action={saveMenu} listClassName={listClassName} />
+    <WordSearch action={saveMenu} listClassName={listClassName} />
   );
 }
 
-/** The Learner's accent and Word Lists, null until they are here. */
-function useNotebook() {
-  const [notebook, setNotebook] = useState<Notebook | null>(null);
+/** The Learner's Word Lists, null until they are here. */
+function useWordLists() {
+  const [lists, setLists] = useState<WordListSummary[] | null>(null);
   const reload = useCallback(async () => {
     const response = await fetch("/api/tu-dien/so-tay").catch(() => null);
-    if (response?.ok) setNotebook(await response.json());
+    if (response?.ok) setLists(await response.json());
   }, []);
   useEffect(() => {
     // Set only once the answer is here, not in the effect itself.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     void reload();
   }, [reload]);
-  return { notebook, reload };
+  return { lists, reload };
 }
