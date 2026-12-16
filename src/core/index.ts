@@ -279,6 +279,7 @@ export type {
   FriendSuggestion,
   IncomingFriendRequest,
   LearnerSearch,
+  OutgoingFriendRequest,
   RelationshipStatus,
 } from "./friendship";
 export type { Notification } from "./notification";

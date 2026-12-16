@@ -66,6 +66,9 @@ export type IncomingFriendRequest = LearnerSummary & { sentAt: Date };
 /** A Learner Friend Suggestions offer, with how many friends they share with the Learner. */
 export type FriendSuggestion = LearnerSummary & { mutualFriendCount: number };
 
+/** A Friend Request the Learner sent, still waiting, with who it went to. */
+export type OutgoingFriendRequest = LearnerSummary & { sentAt: Date };
+
 /** A Learner a name search found, with how the searcher sees them. */
 export type FoundLearner = LearnerSummary & { status: RelationshipStatus };
 
@@ -465,6 +468,23 @@ export function friendships({ db, clock }: CoreDeps) {
         .innerJoin(schema.learner, eq(schema.learner.id, schema.friendRequest.senderId))
         .innerJoin(schema.user, eq(schema.user.id, schema.learner.userId))
         .where(eq(schema.friendRequest.recipientId, learnerId))
+        .orderBy(desc(schema.friendRequest.createdAt), schema.learner.id);
+      return rows.map((row) => ({ ...row, name: learnerDisplayName(row.name) }));
+    },
+
+    /** The Friend Requests `learnerId` sent that still wait for an answer, newest first. */
+    async outgoingFriendRequests(learnerId: string): Promise<OutgoingFriendRequest[]> {
+      const rows = await db
+        .select({
+          learnerId: schema.learner.id,
+          name: schema.user.name,
+          image: schema.user.image,
+          sentAt: schema.friendRequest.createdAt,
+        })
+        .from(schema.friendRequest)
+        .innerJoin(schema.learner, eq(schema.learner.id, schema.friendRequest.recipientId))
+        .innerJoin(schema.user, eq(schema.user.id, schema.learner.userId))
+        .where(eq(schema.friendRequest.senderId, learnerId))
         .orderBy(desc(schema.friendRequest.createdAt), schema.learner.id);
       return rows.map((row) => ({ ...row, name: learnerDisplayName(row.name) }));
     },

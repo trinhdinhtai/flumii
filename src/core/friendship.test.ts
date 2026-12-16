@@ -398,6 +398,50 @@ describe("Friend suggestions", () => {
   });
 });
 
+describe("Friend Requests sent", () => {
+  it("lists the requests a Learner sent, newest first, with who they went to", async () => {
+    const { core, clock, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "  Minh  ");
+    const blank = await learner("an@example.com");
+    const other = await learner("hoa@example.com", "Hoa");
+    await core.sendFriendRequest(lan, minh);
+    clock.set(new Date("2026-12-02T08:00:00Z"));
+    await core.sendFriendRequest(lan, blank);
+    await core.sendFriendRequest(other, lan);
+
+    expect(await core.outgoingFriendRequests(lan)).toEqual([
+      {
+        learnerId: blank,
+        name: "Người học Flumii",
+        image: null,
+        sentAt: new Date("2026-12-02T08:00:00Z"),
+      },
+      {
+        learnerId: minh,
+        name: "Minh",
+        image: null,
+        sentAt: new Date("2026-12-01T08:00:00Z"),
+      },
+    ]);
+    expect(await core.outgoingFriendRequests(other)).toHaveLength(1);
+  });
+
+  it("drops a request once it is withdrawn or answered", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    const hoa = await learner("hoa@example.com", "Hoa");
+    await core.sendFriendRequest(lan, minh);
+    await core.sendFriendRequest(lan, hoa);
+
+    await core.withdrawFriendRequest(lan, minh);
+    await core.acceptFriendRequest(hoa, lan);
+
+    expect(await core.outgoingFriendRequests(lan)).toEqual([]);
+  });
+});
+
 describe("Friend list", () => {
   it("is empty for a Learner with no friends", async () => {
     const { core, learner } = await setUp();
