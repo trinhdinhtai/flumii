@@ -12,6 +12,7 @@ import { BookA, Volume2 } from "lucide-react";
 import type { DictionaryWord } from "@/core";
 import { ACCENTS } from "@/app/ipa";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
+import { FadeScrollArea, viewportOf } from "@/components/fade-scroll-area";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -61,7 +62,7 @@ export function WordSearch({
       ([entry]) => {
         if (entry.isIntersecting) void loadMore();
       },
-      { root: list.current, rootMargin: LOAD_AHEAD },
+      { root: viewportOf(end.current), rootMargin: LOAD_AHEAD },
     );
     observer.observe(end.current);
     return () => observer.disconnect();
@@ -69,7 +70,7 @@ export function WordSearch({
 
   // A new text starts at the top of its matches.
   useEffect(() => {
-    list.current?.scrollTo({ top: 0 });
+    viewportOf(list.current)?.scrollTo({ top: 0 });
   }, [sought]);
 
   const message = !answered
@@ -104,30 +105,33 @@ export function WordSearch({
       <p role="status" aria-live="polite" className="sr-only">
         {sought && answered && message}
       </p>
-      <CommandList
-        ref={list}
-        label="Các từ tìm thấy"
-        className={cn("scroll-fade overscroll-contain", listClassName)}
-      >
-        <CommandEmpty className="flex flex-col items-center gap-3 px-6 py-16 text-balance text-muted-foreground">
-          <BookA aria-hidden className="size-8 stroke-[1.25]" />
-          {sought ? message : "Gõ từ tiếng Anh để tìm kiếm và lưu vào sổ tay."}
-        </CommandEmpty>
-        {words.length > 0 && (
-          <CommandGroup heading={message} className="**:[[cmdk-group-items]]:space-y-2">
-            {words.map((word) => (
-              <WordCard
-                key={word.id}
-                word={word}
-                sought={sought}
-                action={action}
-                update={update}
-              />
-            ))}
-          </CommandGroup>
-        )}
-        {hasMore && <div ref={end} className="h-px" />}
-      </CommandList>
+      {/* Scrolls in place of the list, whose own scroll bar shadcn hides. */}
+      <FadeScrollArea className={listClassName}>
+        <CommandList
+          ref={list}
+          label="Các từ tìm thấy"
+          className="max-h-none overflow-visible"
+        >
+          <CommandEmpty className="flex flex-col items-center gap-3 px-6 py-16 text-balance text-muted-foreground">
+            <BookA aria-hidden className="size-8 stroke-[1.25]" />
+            {sought ? message : "Gõ từ tiếng Anh để tìm kiếm và lưu vào sổ tay."}
+          </CommandEmpty>
+          {words.length > 0 && (
+            <CommandGroup heading={message} className="lg:pr-3 **:[[cmdk-group-items]]:space-y-2">
+              {words.map((word) => (
+                <WordCard
+                  key={word.id}
+                  word={word}
+                  sought={sought}
+                  action={action}
+                  update={update}
+                />
+              ))}
+            </CommandGroup>
+          )}
+          {hasMore && <div ref={end} className="h-px" />}
+        </CommandList>
+      </FadeScrollArea>
     </Command>
   );
 }
