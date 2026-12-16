@@ -76,13 +76,6 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
     );
   }
 
-  const day = new Intl.DateTimeFormat("vi-VN", {
-    timeZone: learner.timezone,
-    day: "2-digit",
-    month: "2-digit",
-    year: "numeric",
-  });
-
   return (
     <div className="flex flex-col gap-4">
       <p className="text-sm text-muted-foreground">{total} người bạn</p>
@@ -94,12 +87,7 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
               className="flex min-w-0 flex-1 items-center gap-3 px-4 py-3 outline-none transition-colors hover:bg-muted/60 focus-visible:bg-muted"
             >
               <LearnerAvatar name={friend.name} image={friend.image} />
-              <span className="flex min-w-0 flex-1 flex-col">
-                <span className="truncate font-medium">{friend.name}</span>
-                <span className="text-sm text-muted-foreground">
-                  Bạn bè từ {day.format(friend.since)}
-                </span>
-              </span>
+              <span className="min-w-0 flex-1 truncate font-medium">{friend.name}</span>
               <ChevronRightIcon aria-hidden className="size-4 text-muted-foreground" />
             </Link>
             <UnfriendButton learnerId={friend.learnerId} name={friend.name} size="sm" />
