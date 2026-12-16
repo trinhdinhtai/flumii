@@ -15,6 +15,14 @@ import {
 
 type Action = (learnerId: string) => Promise<FriendActionResult>;
 
+/** The Relationship Status each action leaves, once it succeeds. */
+const STATUS_AFTER = new Map<Action, RelationshipStatus>([
+  [sendFriendRequestAction, "sent"],
+  [acceptFriendRequestAction, "friends"],
+  [declineFriendRequestAction, "none"],
+  [withdrawFriendRequestAction, "none"],
+]);
+
 /**
  * What the Learner looking can do about another Learner, by their
  * Relationship Status: Kết bạn, Chấp nhận or Từ chối, Huỷ lời mời, or
@@ -26,6 +34,7 @@ export function RelationshipButton({
   status,
   size = "default",
   canUnfriend = true,
+  onStatusChange,
 }: {
   learnerId: string;
   /** The other Learner's name, for screen readers. */
@@ -34,6 +43,8 @@ export function RelationshipButton({
   size?: "default" | "sm";
   /** Whether a friend comes with Huỷ kết bạn; a list kept short leaves it out. */
   canUnfriend?: boolean;
+  /** Told the new status once an action succeeds, for a list that keeps its own. */
+  onStatusChange?: (status: RelationshipStatus) => void;
 }) {
   const [pending, startTransition] = useTransition();
   const [running, setRunning] = useState<Action | null>(null);
@@ -45,6 +56,7 @@ export function RelationshipButton({
     startTransition(async () => {
       const result = await action(learnerId);
       setError(result.error);
+      if (!result.error) onStatusChange?.(STATUS_AFTER.get(action)!);
     });
   }
 
