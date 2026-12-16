@@ -12,6 +12,19 @@ export type Round = "choice" | "reverse" | "write" | "flip";
 /** How many Words a Learner picks Học for before a lesson starts. */
 export const LESSON_SIZE = 5;
 
+/** At most this many Words left over join the lesson rather than make a lesson of their own. */
+export const LESSON_TOP_UP = 2;
+
+/**
+ * How many Words the coming lesson takes, out of the `available` Words that
+ * could still go in it: LESSON_SIZE, or all of them when only up to
+ * LESSON_TOP_UP would be left over, so no lesson of one or two Words trails.
+ */
+export function lessonSize(available: number): number {
+  const leftOver = available - LESSON_SIZE;
+  return leftOver > 0 && leftOver <= LESSON_TOP_UP ? available : LESSON_SIZE;
+}
+
 /**
  * Ghi nhớ sâu: Quiz, Quiz ngược, then Viết lại. No round shows the Card
  * first: the Learner saw it when picking Học, and a lesson asks from there.
