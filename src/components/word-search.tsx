@@ -178,8 +178,8 @@ export function WordSearch({
           <ComboboxList
             aria-label="Các từ tìm thấy"
             className={cn(
-              "max-h-none min-w-0 p-2 data-empty:hidden",
-              beside ? "w-64 shrink-0 border-r" : "flex-1",
+              "flex max-h-none min-w-0 scroll-py-3 flex-col gap-2 bg-background p-3 data-empty:hidden",
+              beside ? "w-72 shrink-0 border-r" : "flex-1",
             )}
           >
             {(word: DictionaryWord) => (
@@ -199,8 +199,8 @@ export function WordSearch({
 }
 
 /**
- * A Word that matches: its term, part of speech and meaning, and marks at
- * the end when the Learner has learned or saved it.
+ * A Word that matches, as a card: its term, part of speech and meaning, and
+ * marks at the end when the Learner has learned or saved it.
  */
 function WordOption({
   word,
@@ -215,8 +215,8 @@ function WordOption({
     <ComboboxItem
       value={word}
       className={cn(
-        "min-h-13 cursor-pointer gap-3 rounded-lg px-3 py-2 hover:bg-muted/60",
-        current && "bg-accent hover:bg-accent",
+        "shrink-0 cursor-pointer rounded-xl bg-card px-3.5 py-2.5 ring-1 ring-foreground/10 transition-shadow hover:ring-foreground/25 data-highlighted:bg-card data-highlighted:ring-foreground/25",
+        current && "ring-2 ring-primary hover:ring-primary data-highlighted:ring-primary",
       )}
     >
       <span className="flex min-w-0 flex-1 flex-col gap-0.5">
@@ -247,14 +247,14 @@ function Mark({ icon: Icon, label }: { icon: typeof Bookmark; label: string }) {
   );
 }
 
-/** A term with the part of it the Learner typed set heavier. */
+/** A term with the part of it the Learner typed in amber. */
 function Matched({ term, sought }: { term: string; sought: string }) {
   const at = matchAt(term, sought);
   if (at < 0) return term;
   return (
     <>
       {term.slice(0, at)}
-      <span className="font-semibold">{term.slice(at, at + sought.length)}</span>
+      <span className="font-semibold text-primary!">{term.slice(at, at + sought.length)}</span>
       {term.slice(at + sought.length)}
     </>
   );

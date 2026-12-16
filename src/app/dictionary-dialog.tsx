@@ -130,7 +130,7 @@ function Dictionary({ onLeave }: { onLeave: () => void }) {
     <div
       className={cn(
         "flex min-h-0 flex-col max-lg:h-[82dvh]",
-        found.sought && "lg:h-[min(34rem,76dvh)]",
+        found.sought && "lg:h-[min(38rem,80dvh)]",
       )}
     >
       <ResponsiveDialogHeader className="shrink-0 px-4 pt-2 pb-3 lg:px-5 lg:pt-5">

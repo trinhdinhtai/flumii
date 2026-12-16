@@ -172,7 +172,7 @@ The same Quiet Desk with the lamp low. The `.dark` tokens in `globals.css` map r
 The app icon, the mascot and the confetti of a finished lesson keep their light-theme colors.
 
 ### Named Rules
-**The One Amber Rule.** Amber marks action, selection and focus, nothing else. Never use it for decoration, headings or large fills beyond a primary button.
+**The One Amber Rule.** Amber marks action, selection and focus, nothing else. Never use it for decoration, headings or large fills beyond a primary button. The one exception is text that points at itself: the letters typed, in each match of the Dictionary, and the Word underlined in its example.
 
 **The Paired Token Rule.** Every color token exists in both `:root` and `.dark`, and every one but the unset chart tokens is written in hex; and every text-on-ground pair reaches WCAG AA (4.5:1) in both themes. `src/app/palette.test.ts` checks both. Use tokens, never named Tailwind colors or white/black, so a component is right in both themes.
 
