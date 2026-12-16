@@ -1,6 +1,8 @@
 "use client";
 
+import { useEffect } from "react";
 import { debounce, parseAsString, useQueryStates } from "nuqs";
+import { DICTIONARY_SEARCH_ID } from "@/app/tu-vung-labels";
 import { WordSearch } from "@/components/word-search";
 
 /** How long after the last keystroke the address follows. */
@@ -18,8 +20,15 @@ export function DictionarySearch() {
     { shallow: false, scroll: false },
   );
 
+  // Come to look something up, the Learner can type at once.
+  const blank = tu === "";
+  useEffect(() => {
+    if (blank) document.getElementById(DICTIONARY_SEARCH_ID)?.focus();
+  }, [blank]);
+
   return (
     <WordSearch
+      id={DICTIONARY_SEARCH_ID}
       text={tu}
       onTextChange={(text) =>
         void setQuery(

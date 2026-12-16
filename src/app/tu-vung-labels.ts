@@ -91,6 +91,14 @@ export const MY_LISTS_PATH = "/tu-vung/so-tay";
 /** The Dictionary (Từ điển): /tu-vung/tu-dien. */
 export const DICTIONARY_PATH = "/tu-vung/tu-dien";
 
+/** The search box of the Từ điển page, for Ctrl K to find. */
+export const DICTIONARY_SEARCH_ID = "tra-tu";
+
+/** A Word in the Dictionary: /tu-vung/tu-dien?tu=book&loai=n. */
+export function dictionaryWordPath(word: { term: string; partOfSpeech: string }) {
+  return `${DICTIONARY_PATH}?${new URLSearchParams({ tu: word.term, loai: word.partOfSpeech })}`;
+}
+
 /** The path segment of "Đã lưu", which every Learner has. */
 export const SAVED_LIST_SLUG = "da-luu";
 
