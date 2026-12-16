@@ -80,8 +80,14 @@ export type FriendPage = {
 
 export type IncomingFriendRequest = LearnerSummary & { sentAt: Date };
 
-/** A Learner Friend Suggestions offer, with how many friends they share with the Learner. */
-export type FriendSuggestion = LearnerSummary & { mutualFriendCount: number };
+/**
+ * A Learner Friend Suggestions offer, with how many friends they share with
+ * the Learner and when they last studied, within ACTIVE_WITHIN_DAYS, or null.
+ */
+export type FriendSuggestion = LearnerSummary & {
+  mutualFriendCount: number;
+  lastStudiedAt: Date | null;
+};
 
 /** A Friend Request the Learner sent, still waiting, with who it went to. */
 export type OutgoingFriendRequest = LearnerSummary & { sentAt: Date };
@@ -504,6 +510,9 @@ export function friendships({ db, clock }: CoreDeps) {
           name: schema.user.name,
           image: schema.user.image,
           mutualFriendCount,
+          lastStudiedAt: sql<Date | null>`${active.lastStudiedAt}`.mapWith(
+            schema.studyTime.lastRecordedAt,
+          ),
         })
         .from(candidate)
         .innerJoin(schema.learner, eq(schema.learner.id, candidate.id))

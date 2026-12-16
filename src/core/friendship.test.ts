@@ -345,8 +345,8 @@ describe("Friend suggestions", () => {
     await befriend(core, hoa, binh);
 
     expect(await core.friendSuggestions(lan)).toEqual([
-      { learnerId: binh, name: "Bình", image: null, mutualFriendCount: 2 },
-      { learnerId: an, name: "An", image: null, mutualFriendCount: 1 },
+      { learnerId: binh, name: "Bình", image: null, mutualFriendCount: 2, lastStudiedAt: null },
+      { learnerId: an, name: "An", image: null, mutualFriendCount: 1, lastStudiedAt: null },
     ]);
   });
 
@@ -363,7 +363,11 @@ describe("Friend suggestions", () => {
     clock.set(new Date("2027-01-16T08:00:00Z"));
     await core.recordStudyTime(hoa, 60);
 
-    expect((await core.friendSuggestions(lan)).map((s) => s.learnerId)).toEqual([hoa, minh]);
+    const suggestions = await core.friendSuggestions(lan);
+    expect(suggestions.map((s) => [s.learnerId, s.lastStudiedAt])).toEqual([
+      [hoa, new Date("2027-01-16T08:00:00Z")],
+      [minh, new Date("2027-01-15T08:00:00Z")],
+    ]);
   });
 
   it("leaves out friends, pending requests, declines and nameless Learners", async () => {
