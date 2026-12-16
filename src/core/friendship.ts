@@ -1,5 +1,17 @@
-import { and, count, desc, eq, inArray, ne, notExists, notInArray, or, sql } from "drizzle-orm";
-import { alias } from "drizzle-orm/pg-core";
+import {
+  and,
+  count,
+  desc,
+  eq,
+  gte,
+  inArray,
+  ne,
+  notExists,
+  notInArray,
+  or,
+  sql,
+} from "drizzle-orm";
+import { alias, union, unionAll } from "drizzle-orm/pg-core";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { isUniqueViolation } from "./db-errors";
@@ -390,7 +402,50 @@ export function friendships({ db, clock }: CoreDeps) {
         })
         .from(f)
         .where(or(eq(f.learnerAId, learnerId), eq(f.learnerBId, learnerId)));
+
+      // Only two kinds of Learner can be suggested, so only they are looked
+      // at: friends of friends, once per friend in common…
       const theirs = alias(schema.friendship, "their_friendship");
+      const friendOfFriend = db.$with("friend_of_friend").as(
+        unionAll(
+          db
+            .select({ id: sql<string>`${theirs.learnerBId}`.as("fof_id") })
+            .from(theirs)
+            .where(inArray(theirs.learnerAId, myFriends)),
+          db
+            .select({ id: sql<string>`${theirs.learnerAId}`.as("fof_id") })
+            .from(theirs)
+            .where(inArray(theirs.learnerBId, myFriends)),
+        ),
+      );
+      const mutual = db.$with("mutual").as(
+        db
+          .select({
+            id: sql<string>`${friendOfFriend.id}`.as("mutual_id"),
+            count: sql<number>`count(*)::int`.as("mutual_count"),
+          })
+          .from(friendOfFriend)
+          .groupBy(friendOfFriend.id),
+      );
+      // …and Learners with Study Time lately.
+      const activeSince = new Date(clock.now().getTime() - ACTIVE_WITHIN_DAYS * 86_400_000);
+      const active = db.$with("active").as(
+        db
+          .select({
+            id: sql<string>`${schema.studyTime.learnerId}`.as("active_id"),
+            lastStudiedAt: sql<Date>`max(${schema.studyTime.lastRecordedAt})`.as("last_studied_at"),
+          })
+          .from(schema.studyTime)
+          .where(gte(schema.studyTime.lastRecordedAt, activeSince))
+          .groupBy(schema.studyTime.learnerId),
+      );
+      const candidate = db.$with("candidate").as(
+        union(
+          db.select({ id: sql<string>`${mutual.id}`.as("candidate_id") }).from(mutual),
+          db.select({ id: sql<string>`${active.id}`.as("candidate_id") }).from(active),
+        ),
+      );
+
       const r = schema.friendRequest;
       const d = schema.friendRequestDecline;
       const requestEitherWay = db
@@ -412,24 +467,20 @@ export function friendships({ db, clock }: CoreDeps) {
           ),
         );
 
-      // Everyone who could be suggested, with what ranks them.
-      const candidate = db
+      const mutualFriendCount = sql<number>`coalesce(${mutual.count}, 0)`;
+      const rows = await db
+        .with(friendOfFriend, mutual, active, candidate)
         .select({
           learnerId: schema.learner.id,
           name: schema.user.name,
           image: schema.user.image,
-          mutualFriendCount: sql<number>`(
-            select count(*)::int from ${schema.friendship} ${theirs}
-            where (${theirs.learnerAId} = ${schema.learner.id} and ${theirs.learnerBId} in ${myFriends})
-              or (${theirs.learnerBId} = ${schema.learner.id} and ${theirs.learnerAId} in ${myFriends})
-          )`.as("mutual_friend_count"),
-          lastStudiedAt: sql<Date | null>`(
-            select max(${schema.studyTime.lastRecordedAt}) from ${schema.studyTime}
-            where ${schema.studyTime.learnerId} = ${schema.learner.id}
-          )`.as("last_studied_at"),
+          mutualFriendCount,
         })
-        .from(schema.learner)
+        .from(candidate)
+        .innerJoin(schema.learner, eq(schema.learner.id, candidate.id))
         .innerJoin(schema.user, eq(schema.user.id, schema.learner.userId))
+        .leftJoin(mutual, eq(mutual.id, candidate.id))
+        .leftJoin(active, eq(active.id, candidate.id))
         .where(
           and(
             ne(schema.learner.id, learnerId),
@@ -439,27 +490,10 @@ export function friendships({ db, clock }: CoreDeps) {
             sql`btrim(${schema.user.name}) <> ''`,
           ),
         )
-        .as("candidate");
-
-      const activeSince = new Date(clock.now().getTime() - ACTIVE_WITHIN_DAYS * 86_400_000);
-      const rows = await db
-        .select({
-          learnerId: candidate.learnerId,
-          name: candidate.name,
-          image: candidate.image,
-          mutualFriendCount: candidate.mutualFriendCount,
-        })
-        .from(candidate)
-        .where(
-          or(
-            sql`${candidate.mutualFriendCount} > 0`,
-            sql`${candidate.lastStudiedAt} >= ${activeSince.toISOString()}`,
-          ),
-        )
         .orderBy(
-          desc(candidate.mutualFriendCount),
-          sql`${candidate.lastStudiedAt} desc nulls last`,
-          candidate.learnerId,
+          sql`${mutualFriendCount} desc`,
+          sql`${active.lastStudiedAt} desc nulls last`,
+          schema.learner.id,
         )
         .limit(SUGGESTION_LIMIT);
       return rows.map((row) => ({ ...row, name: learnerDisplayName(row.name) }));
