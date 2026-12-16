@@ -6,6 +6,7 @@ import { profilePath } from "@/app/nguoi-hoc/profile-path";
 import { LearnerAvatar } from "@/components/learner-avatar";
 import { RelationshipButton } from "@/components/relationship-button";
 import { Button } from "@/components/ui/button";
+import { timeAgo } from "@/lib/time-ago";
 import type { FriendSuggestion, RelationshipStatus } from "@/core";
 
 /**
@@ -44,9 +45,14 @@ export function FriendSuggestionList({
               <span className="flex min-w-0 flex-col">
                 <span className="truncate font-medium hover:underline">{suggestion.name}</span>
                 <span className="text-sm text-muted-foreground">
-                  {suggestion.mutualFriendCount > 0
-                    ? `${suggestion.mutualFriendCount} bạn chung`
-                    : "Mới học gần đây"}
+                  {suggestion.mutualFriendCount > 0 ? (
+                    `${suggestion.mutualFriendCount} bạn chung`
+                  ) : suggestion.lastStudiedAt ? (
+                    // The server and the browser may read the clock a minute apart.
+                    <time dateTime={suggestion.lastStudiedAt.toISOString()} suppressHydrationWarning>
+                      Học {timeAgo(suggestion.lastStudiedAt, new Date()).toLocaleLowerCase("vi")}
+                    </time>
+                  ) : null}
                 </span>
               </span>
             </Link>
