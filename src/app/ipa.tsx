@@ -1,9 +1,12 @@
 import type { Accent } from "@/core";
 
-/** The accents a Word is given in, as Learners read their names. */
-export const ACCENTS: { accent: Accent; label: string }[] = [
-  { accent: "uk", label: "Anh-Anh" },
-  { accent: "us", label: "Anh-Mỹ" },
+/**
+ * The accents a Word is given in, as Learners read their names, and `short`
+ * as dictionaries mark them, for where there is little room.
+ */
+export const ACCENTS: { accent: Accent; label: string; short: string }[] = [
+  { accent: "uk", label: "Anh-Anh", short: "UK" },
+  { accent: "us", label: "Anh-Mỹ", short: "US" },
 ];
 
 /** A Word's IPA in the accent the Learner chose in Cài đặt. */

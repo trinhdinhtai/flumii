@@ -187,10 +187,13 @@ const WordCard = memo(function WordCard({
         </span>
         <span {...OWN_EVENTS} className="flex flex-wrap items-center gap-x-5 text-muted-foreground empty:hidden">
           {ACCENTS.map(
-            ({ accent, label }) =>
+            ({ accent, label, short }) =>
               (accent === "uk" ? word.ipaUk || word.audioUk : word.ipaUs || word.audioUs) && (
                 <span key={accent} className="flex items-center gap-1.5">
-                  <span className="text-xs">{label}</span>
+                  <span aria-hidden className="text-xs font-medium">
+                    {short}
+                  </span>
+                  <span className="sr-only">{label}</span>
                   <Ipa word={word} accent={accent} />
                   <WordAudioButton word={word} accent={accent} className="size-7" />
                 </span>
