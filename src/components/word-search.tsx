@@ -16,6 +16,7 @@ import {
 } from "@/components/ui/command";
 import { matchAt, useLookUp } from "@/components/use-look-up";
 import { WordAudioButton } from "@/components/word-audio-button";
+import { WordExample } from "@/components/word-example";
 import { cn } from "@/lib/utils";
 
 type WordAction = (
@@ -127,8 +128,8 @@ export function WordSearch({
 }
 
 /**
- * A Word found: how it is written, said and what it means, and what to do
- * with it. Memoized, so a page more leaves the cards before it alone.
+ * A Word found: how it is written, said, what it means and an example, and
+ * what to do with it. Memoized, so a page more leaves the cards before it alone.
  */
 const WordCard = memo(function WordCard({
   word,
@@ -176,7 +177,17 @@ const WordCard = memo(function WordCard({
             </Badge>
           )}
         </span>
-        <span className="text-pretty text-muted-foreground">{word.meaning}</span>
+        <span className="text-pretty">{word.meaning}</span>
+        {word.example && (
+          <span lang="en" className="mt-1.5 text-pretty text-muted-foreground">
+            <WordExample word={word} />
+          </span>
+        )}
+        {word.exampleTranslation && (
+          <span className="text-xs text-pretty text-muted-foreground">
+            {word.exampleTranslation}
+          </span>
+        )}
       </span>
       {/* What happens in the buttons, and in the menu and dialogs they open, is not the list's. */}
       <span
