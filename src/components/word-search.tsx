@@ -1,21 +1,22 @@
 "use client";
 
 import { memo, useEffect, useRef, useState, type ReactNode } from "react";
-import { CircleCheck, Search, X } from "lucide-react";
+import { BookA, CircleCheck } from "lucide-react";
 import type { Accent, DictionaryWord } from "@/core";
 import { Ipa } from "@/app/ipa";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
-import { FadeScrollArea, viewportOf } from "@/components/fade-scroll-area";
 import { Badge } from "@/components/ui/badge";
 import {
-  InputGroup,
-  InputGroupAddon,
-  InputGroupButton,
-  InputGroupInput,
-} from "@/components/ui/input-group";
-import { Skeleton } from "@/components/ui/skeleton";
+  Command,
+  CommandEmpty,
+  CommandGroup,
+  CommandInput,
+  CommandItem,
+  CommandList,
+} from "@/components/ui/command";
 import { matchAt, useLookUp } from "@/components/use-look-up";
 import { WordAudioButton } from "@/components/word-audio-button";
+import { cn } from "@/lib/utils";
 
 type WordAction = (
   word: DictionaryWord,
@@ -27,24 +28,25 @@ const LOAD_AHEAD = "1500px";
 
 /**
  * The Dictionary's search box over a card for each Word that matches what
- * the Learner types, more of them as they scroll. It fills the height it is
- * given. `action` is what each card offers to do with its Word, given a way
- * to show the Word changed; it must stay the same function while what it
- * gives does, or every card is drawn again.
+ * the Learner types, more of them as they scroll: the inside of a command
+ * dialog. `action` is the button each card offers for its Word, which Enter
+ * presses too, given a way to show the Word changed; it must stay the same
+ * function while what it gives does, or every card is drawn again.
  */
 export function WordSearch({
   accent,
   action,
+  listClassName,
 }: {
   /** The accent of the IPA and audio, left out until it is known. */
   accent?: Accent;
   action: WordAction;
+  listClassName?: string;
 }) {
   const [text, setText] = useState("");
   const { sought, answered, failed, guessed, total, words, hasMore, loadMore, update } =
     useLookUp(text);
-  const input = useRef<HTMLInputElement>(null);
-  const list = useRef<HTMLUListElement>(null);
+  const list = useRef<HTMLDivElement>(null);
   const end = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -53,7 +55,7 @@ export function WordSearch({
       ([entry]) => {
         if (entry.isIntersecting) void loadMore();
       },
-      { root: viewportOf(end.current), rootMargin: LOAD_AHEAD },
+      { root: list.current, rootMargin: LOAD_AHEAD },
     );
     observer.observe(end.current);
     return () => observer.disconnect();
@@ -61,7 +63,7 @@ export function WordSearch({
 
   // A new text starts at the top of its matches.
   useEffect(() => {
-    viewportOf(list.current)?.scrollTo({ top: 0 });
+    list.current?.scrollTo({ top: 0 });
   }, [sought]);
 
   const message = !answered
@@ -75,90 +77,46 @@ export function WordSearch({
           : `Thư viện chưa có từ “${text.trim()}”.`;
 
   return (
-    <>
-      <div className="shrink-0 px-4 pb-4 lg:px-5">
-        <InputGroup className="h-11">
-          <InputGroupAddon>
-            <Search aria-hidden />
-          </InputGroupAddon>
-          <InputGroupInput
-            ref={input}
-            value={text}
-            onChange={(event) => setText(event.target.value)}
-            autoFocus
-            placeholder="Ví dụ: meeting"
-            aria-label="Tra từ tiếng Anh"
-            lang="en"
-            autoComplete="off"
-            autoCapitalize="none"
-            spellCheck={false}
-            className="text-base md:text-base"
-          />
-          {text !== "" && (
-            <InputGroupAddon align="inline-end">
-              <InputGroupButton
-                size="icon-sm"
-                aria-label="Xoá chữ đã gõ"
-                onClick={() => {
-                  setText("");
-                  input.current?.focus();
-                }}
-              >
-                <X aria-hidden />
-              </InputGroupButton>
-            </InputGroupAddon>
-          )}
-        </InputGroup>
-        {!sought && (
-          <p className="pt-3 text-muted-foreground">
-            Gõ từ tiếng Anh để tìm kiếm và lưu vào sổ tay.
-          </p>
-        )}
-      </div>
+    // The server finds and orders the Words, so cmdk does neither. Its vim
+    // keys would take Ctrl K.
+    <Command shouldFilter={false} vimBindings={false} label="Tra từ điển">
+      <CommandInput
+        value={text}
+        onValueChange={setText}
+        autoFocus
+        placeholder="Tra từ…"
+        lang="en"
+        autoCapitalize="none"
+      />
       <p role="status" aria-live="polite" className="sr-only">
         {sought && answered && message}
       </p>
-      {sought && (
-        <div className="flex min-h-0 flex-auto flex-col border-t bg-background">
-          {/* Read out by the status above. */}
-          <p
-            aria-hidden
-            className={
-              words.length > 0
-                ? "shrink-0 px-4 pt-3 pb-2 text-xs font-medium text-muted-foreground tabular-nums lg:px-5"
-                : "p-8 text-center text-balance text-muted-foreground"
-            }
-          >
-            {words.length > 0 && !answered ? "Đang tìm…" : message}
-          </p>
-          {words.length > 0 && (
-            <FadeScrollArea className="flex-auto">
-              <ul
-                ref={list}
-                aria-label="Các từ tìm thấy"
-                className="flex flex-col gap-2 px-4 pt-px pb-4 lg:px-5"
-              >
-                {words.map((word) => (
-                  <WordCard
-                    key={word.id}
-                    word={word}
-                    sought={sought}
-                    accent={accent}
-                    action={action}
-                    update={update}
-                  />
-                ))}
-              </ul>
-              {hasMore && (
-                <div ref={end} className="-mt-2 px-4 pb-4 lg:px-5">
-                  <Skeleton className="h-17 rounded-xl" />
-                </div>
-              )}
-            </FadeScrollArea>
-          )}
-        </div>
-      )}
-    </>
+      <CommandList
+        ref={list}
+        label="Các từ tìm thấy"
+        className={cn("scroll-fade overscroll-contain", listClassName)}
+      >
+        <CommandEmpty className="flex flex-col items-center gap-3 px-6 py-12 text-balance text-muted-foreground">
+          <BookA aria-hidden className="size-8 stroke-[1.25]" />
+          {sought ? message : "Gõ từ tiếng Anh để tìm kiếm và lưu vào sổ tay."}
+        </CommandEmpty>
+        {words.length > 0 && (
+          <CommandGroup heading={message} className="**:[[cmdk-group-items]]:space-y-2">
+            {words.map((word) => (
+              <WordCard
+                key={word.id}
+                word={word}
+                sought={sought}
+                accent={accent}
+                action={action}
+                update={update}
+              />
+            ))}
+          </CommandGroup>
+        )}
+        {hasMore && <div ref={end} className="h-px" />}
+      </CommandList>
+    </Command>
   );
 }
 
@@ -179,10 +137,16 @@ const WordCard = memo(function WordCard({
   action: WordAction;
   update: (word: DictionaryWord) => void;
 }) {
+  const actions = useRef<HTMLSpanElement>(null);
   return (
-    <li className="flex items-center gap-1 rounded-xl bg-card py-2.5 pr-2 pl-3.5 ring-1 ring-foreground/10">
-      <div className="flex min-w-0 flex-1 flex-col gap-0.5">
-        <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+    <CommandItem
+      value={word.id}
+      onSelect={() => actions.current?.querySelector<HTMLElement>("button:last-of-type")?.click()}
+      // The last is the tick shadcn puts in every item, which a card has no use for.
+      className="gap-1 bg-card py-2 pr-1 pl-3 ring-1 ring-foreground/10 ring-inset [&>svg:last-child]:hidden"
+    >
+      <span className="flex min-w-0 flex-1 flex-col gap-0.5">
+        <span className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
           <span lang="en" className="text-base leading-snug font-medium break-words">
             <Matched term={word.term} sought={sought} />
           </span>
@@ -205,14 +169,25 @@ const WordCard = memo(function WordCard({
               Đã học
             </Badge>
           )}
-        </div>
-        <p className="text-pretty text-muted-foreground">{word.meaning}</p>
-      </div>
-      {accent && (
-        <WordAudioButton word={word} accent={accent} className="text-muted-foreground" />
-      )}
-      {action(word, update)}
-    </li>
+        </span>
+        <span className="text-pretty text-muted-foreground">{word.meaning}</span>
+      </span>
+      {/* What happens in the buttons, and in the menu and dialogs they open, is not the list's. */}
+      <span
+        ref={actions}
+        className="flex shrink-0 items-center"
+        onClick={(event) => event.stopPropagation()}
+        onKeyDown={(event) => {
+          // Escape still closes the dialog.
+          if (event.key !== "Escape") event.stopPropagation();
+        }}
+      >
+        {accent && (
+          <WordAudioButton word={word} accent={accent} className="text-muted-foreground" />
+        )}
+        {action(word, update)}
+      </span>
+    </CommandItem>
   );
 });
 

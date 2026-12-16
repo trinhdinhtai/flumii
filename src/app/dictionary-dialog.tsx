@@ -10,16 +10,13 @@ import {
 } from "react";
 import { Search } from "lucide-react";
 import type { DictionaryWord } from "@/core";
-import {
-  ResponsiveDialog,
-  ResponsiveDialogContent,
-  ResponsiveDialogHeader,
-  ResponsiveDialogTitle,
-} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
+import { CommandDialog } from "@/components/ui/command";
+import { Drawer, DrawerContent, DrawerHeader, DrawerTitle } from "@/components/ui/drawer";
 import { Kbd } from "@/components/ui/kbd";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { WordSearch } from "@/components/word-search";
+import { useTouchLayout } from "@/hooks/use-touch-layout";
 import { SaveWordMenu } from "@/app/tu-vung/word-list-controls";
 import type { Notebook } from "./api/tu-dien/so-tay/route";
 
@@ -31,6 +28,7 @@ const OpenContext = createContext<() => void>(() => {});
  */
 export function DictionaryProvider({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState(false);
+  const touch = useTouchLayout();
 
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
@@ -47,12 +45,29 @@ export function DictionaryProvider({ children }: { children: ReactNode }) {
   return (
     <OpenContext value={() => setOpen(true)}>
       {children}
-      <ResponsiveDialog open={open} onOpenChange={setOpen}>
-        {/* Its padding is the frame the dialog draws inside itself; the parts bring their own. */}
-        <ResponsiveDialogContent flush className="gap-0 overflow-hidden p-[7px] sm:max-w-xl lg:top-[10dvh] lg:translate-y-0">
+      {touch ? (
+        <Drawer open={open} onOpenChange={setOpen} showSwipeHandle>
+          <DrawerContent>
+            <DrawerHeader className="pb-2">
+              <DrawerTitle>Tra từ điển</DrawerTitle>
+            </DrawerHeader>
+            {/* One height, so the box stays put above the keyboard. */}
+            <div className="flex h-[78dvh] min-h-0 flex-col px-2">
+              <Dictionary listClassName="max-h-none min-h-0 flex-1" />
+            </div>
+          </DrawerContent>
+        </Drawer>
+      ) : (
+        <CommandDialog
+          open={open}
+          onOpenChange={setOpen}
+          title="Tra từ điển"
+          description="Gõ từ tiếng Anh để tìm kiếm và lưu vào sổ tay."
+          className="sm:max-w-lg"
+        >
           <Dictionary />
-        </ResponsiveDialogContent>
-      </ResponsiveDialog>
+        </CommandDialog>
+      )}
     </OpenContext>
   );
 }
@@ -96,12 +111,8 @@ export function DictionaryButton({ compact = false }: { compact?: boolean }) {
   );
 }
 
-/**
- * The search, each Word it finds with a menu to save it to any Word List.
- * The dialog hangs from its top and is only as tall as what it shows; the
- * drawer keeps one height, so its box stays put above the keyboard.
- */
-function Dictionary() {
+/** The search, each Word it finds with a menu to save it to any Word List. */
+function Dictionary({ listClassName }: { listClassName?: string }) {
   const { notebook, reload } = useNotebook();
 
   const lists = notebook?.lists;
@@ -124,12 +135,7 @@ function Dictionary() {
   );
 
   return (
-    <div className="flex min-h-0 flex-col max-lg:h-[82dvh] lg:max-h-[min(40rem,80dvh)]">
-      <ResponsiveDialogHeader className="shrink-0 px-4 pt-2 pb-3 lg:px-5 lg:pt-5">
-        <ResponsiveDialogTitle>Tra từ điển</ResponsiveDialogTitle>
-      </ResponsiveDialogHeader>
-      <WordSearch accent={notebook?.accent} action={saveMenu} />
-    </div>
+    <WordSearch accent={notebook?.accent} action={saveMenu} listClassName={listClassName} />
   );
 }
 
