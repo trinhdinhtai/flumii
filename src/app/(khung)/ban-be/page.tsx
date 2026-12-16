@@ -143,15 +143,18 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
 }
 
 /**
- * Below a Learner's friends, a few Friend Suggestions: only friends of
- * friends, the rest left to Tìm bạn; nothing when there are none.
+ * Below a Learner's friends, Friend Suggestions when some are friends of
+ * friends: those first, the rest behind Xem thêm; nothing otherwise.
  */
 function MutualSuggestions({ suggestions }: { suggestions: FriendSuggestion[] }) {
-  const mutual = suggestions
-    .filter((suggestion) => suggestion.mutualFriendCount > 0)
-    .slice(0, FRIENDS_TAB_SUGGESTIONS);
-  if (mutual.length === 0) return null;
-  return <FriendSuggestionList suggestions={mutual} moreHref="/ban-be/tim-kiem" />;
+  const mutual = suggestions.filter((suggestion) => suggestion.mutualFriendCount > 0).length;
+  if (mutual === 0) return null;
+  return (
+    <FriendSuggestionList
+      suggestions={suggestions}
+      initialCount={Math.min(mutual, FRIENDS_TAB_SUGGESTIONS)}
+    />
+  );
 }
 
 /** Links to the other pages of the friend list, keeping its search. */

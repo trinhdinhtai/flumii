@@ -5,12 +5,13 @@ import Link from "next/link";
 import { profilePath } from "@/app/nguoi-hoc/profile-path";
 import { LearnerAvatar } from "@/components/learner-avatar";
 import { RelationshipButton } from "@/components/relationship-button";
+import { Button } from "@/components/ui/button";
 import type { FriendSuggestion, RelationshipStatus } from "@/core";
 
 /**
  * Friend Suggestions (Những người bạn có thể biết) under their heading,
- * each with why they are suggested and a Kết bạn button; with `moreHref`,
- * a Xem thêm link there for the rest.
+ * each with why they are suggested and a Kết bạn button. With
+ * `initialCount`, only that many show at first, and Xem thêm shows the rest.
  *
  * The list stays as it first came while it is shown: someone just invited
  * is no longer suggested once the page refreshes, but keeps their row,
@@ -18,12 +19,14 @@ import type { FriendSuggestion, RelationshipStatus } from "@/core";
  */
 export function FriendSuggestionList({
   suggestions,
-  moreHref,
+  initialCount,
 }: {
   suggestions: FriendSuggestion[];
-  moreHref?: string;
+  initialCount?: number;
 }) {
-  const [shown] = useState(suggestions);
+  const [all] = useState(suggestions);
+  const [expanded, setExpanded] = useState(false);
+  const shown = expanded || initialCount === undefined ? all : all.slice(0, initialCount);
   const [statuses, setStatuses] = useState<Record<string, RelationshipStatus>>({});
   return (
     <section aria-labelledby="co-the-biet" className="flex flex-col gap-3">
@@ -31,13 +34,10 @@ export function FriendSuggestionList({
         <h2 id="co-the-biet" className="font-medium">
           Những người bạn có thể biết
         </h2>
-        {moreHref && (
-          <Link
-            href={moreHref}
-            className="rounded-md text-sm text-muted-foreground outline-none hover:text-foreground hover:underline focus-visible:ring-3 focus-visible:ring-ring/50"
-          >
+        {shown.length < all.length && (
+          <Button variant="ghost" size="sm" onClick={() => setExpanded(true)}>
             Xem thêm
-          </Link>
+          </Button>
         )}
       </div>
       <ul className="flex flex-col divide-y rounded-xl bg-card ring-1 ring-foreground/10">
