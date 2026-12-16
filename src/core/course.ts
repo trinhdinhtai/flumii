@@ -19,6 +19,16 @@ export const LEVEL_SCALES = {
 
 export type LevelScale = keyof typeof LEVEL_SCALES;
 
+export type CefrLevel = (typeof LEVEL_SCALES.cefr)[number];
+
+/**
+ * The CEFR level of `level` on `scale`, whose levels run from A1 in the same
+ * order, or null for one that is not on it.
+ */
+export function cefrLevel(scale: LevelScale, level: string): CefrLevel | null {
+  return LEVEL_SCALES.cefr[(LEVEL_SCALES[scale] as readonly string[]).indexOf(level)] ?? null;
+}
+
 export type Course = {
   slug: string;
   title: string;

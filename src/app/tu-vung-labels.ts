@@ -1,10 +1,4 @@
-import { LEVEL_SCALES, type LevelScale } from "@/core";
-
-/**
- * The CEFR level of each level of the IELTS and TOEIC scales, which both
- * run A1 to C1 in scale order.
- */
-const SCALE_CEFR = ["A1", "A2", "B1", "B2", "C1"];
+import { cefrLevel, type LevelScale } from "@/core";
 
 /** A part of speech as Learners read it. */
 const PARTS_OF_SPEECH: Record<string, string> = {
@@ -33,7 +27,7 @@ export function partOfSpeechLabel(partOfSpeech: string) {
 export function levelLabel(scale: LevelScale, level: string) {
   if (scale === "cefr") return level;
   const range = level.replace("-", "–");
-  const cefr = SCALE_CEFR[(LEVEL_SCALES[scale] as readonly string[]).indexOf(level)];
+  const cefr = cefrLevel(scale, level);
   const label = scale === "ielts" ? `Band ${range}` : `${range} điểm`;
   return cefr ? `${label} (${cefr})` : label;
 }

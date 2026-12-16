@@ -204,8 +204,8 @@ export type {
   TranslationPreferences,
   TranslationResult,
 } from "./translation";
-export { CourseHasDecksError, LEVEL_SCALES } from "./course";
-export type { Course, CourseInput, LevelScale } from "./course";
+export { cefrLevel, CourseHasDecksError, LEVEL_SCALES } from "./course";
+export type { CefrLevel, Course, CourseInput, LevelScale } from "./course";
 export { BlankTitleError } from "./content-text";
 export { DeckTopicTakenError, LevelNotOnScaleError } from "./curated-deck";
 export { WordInDeckError } from "./deck-words";

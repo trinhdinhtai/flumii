@@ -131,6 +131,9 @@ export function WordSearch({
   );
 }
 
+/** A tag of two letters, as small as the EN and VI of LanguageLines. */
+const TAG = "h-4 w-6 px-0 text-[0.625rem] font-semibold tracking-wide text-muted-foreground";
+
 /**
  * For the buttons on a card: what happens in them, and in the menu and
  * dialogs they open, is not the list's. Escape still closes the dialog.
@@ -173,6 +176,12 @@ const WordCard = memo(function WordCard({
           <span className="text-xs text-muted-foreground">
             {partOfSpeechLabel(word.partOfSpeech)}
           </span>
+          {word.level && (
+            <Badge variant="outline" className={cn(TAG, "self-center")}>
+              <span className="sr-only">Trình độ </span>
+              {word.level}
+            </Badge>
+          )}
           {word.personal && (
             <Badge variant="secondary" className="self-center">
               Từ tự thêm
@@ -190,9 +199,9 @@ const WordCard = memo(function WordCard({
             ({ accent, label, short }) =>
               (accent === "uk" ? word.ipaUk || word.audioUk : word.ipaUs || word.audioUs) && (
                 <span key={accent} className="flex items-center gap-1.5">
-                  <span aria-hidden className="text-xs font-medium">
+                  <Badge variant="outline" aria-hidden className={TAG}>
                     {short}
-                  </span>
+                  </Badge>
                   <span className="sr-only">{label}</span>
                   <Ipa word={word} accent={accent} />
                   <WordAudioButton word={word} accent={accent} className="size-7" />

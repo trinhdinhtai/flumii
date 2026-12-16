@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { createTestCore, deckFile as deck, wordInput } from "./testing";
+import { courseFile, createTestCore, deckFile as deck, wordInput } from "./testing";
 
 const now = new Date("2026-12-16T01:00:00Z");
 
@@ -189,5 +189,39 @@ describe("Dictionary", () => {
       { term: "memo", learned: false, listIds: [] },
       { term: "memory", learned: false, listIds: [] },
     ]);
+  });
+
+  it("gives the lowest CEFR level of the published Decks that hold a Word, or none", async () => {
+    const test = await createTestCore({ now });
+    await test.core.importContent({
+      courses: [
+        courseFile("toeic"),
+        courseFile("ielts", { levelScale: "ielts" }),
+        courseFile("giao-tiep", { levelScale: "cefr" }),
+      ],
+      decks: [
+        deck("b1", ["memo", "agenda"], { level: "550-784" }),
+        deck("b2", ["memo", "minutes"], { course: "ielts", level: "5.5-6.5" }),
+        deck("a1", ["memo", "budget"], { course: "giao-tiep", level: "A1" }),
+      ],
+    });
+    const operator = await test.signInOperator();
+    await operator.hideCuratedDeck("a1");
+    const learner = await test.core.ensureLearner(await test.signUp("lan@example.com"));
+    const [saved] = await test.core.wordLists(learner.id);
+    await test.core.addPersonalWord(learner.id, saved.id, {
+      term: "onboarding",
+      partOfSpeech: "n",
+      meaning: "hội nhập",
+    });
+
+    async function levelOf(term: string) {
+      return (await test.core.lookUpWords(learner.id, term)).words[0].level;
+    }
+
+    expect(await levelOf("memo")).toBe("B1");
+    expect(await levelOf("minutes")).toBe("B2");
+    expect(await levelOf("budget")).toBeNull();
+    expect(await levelOf("onboarding")).toBeNull();
   });
 });

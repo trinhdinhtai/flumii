@@ -48,7 +48,7 @@ Kho dùng chung chứa mọi **Library Word**. Mỗi Word chuẩn chỉ có mộ
 
 ## Dictionary (Từ điển)
 
-Nơi **Learner** tra một từ tiếng Anh trong mọi **Library Word**, kể cả từ chưa nằm ở Curated Deck nào đã đăng, và trong **Personal Word** của chính mình, rồi lưu vào **Word List**. Lưu một Library Word là lưu chính Word đó, không tạo bản sao. Tra hay lưu không tạo **Card**. Thư viện chưa có từ đang tra thì Learner có thể nhờ AI soạn **Word Draft**, hoặc tự viết Personal Word.
+Nơi **Learner** tra một từ tiếng Anh trong mọi **Library Word**, kể cả từ chưa nằm ở Curated Deck nào đã đăng, và trong **Personal Word** của chính mình, rồi lưu vào **Word List**. Lưu một Library Word là lưu chính Word đó, không tạo bản sao. Tra hay lưu không tạo **Card**. Mỗi từ tìm thấy có kèm trình độ CEFR (A1, A2…): trình độ thấp nhất trong các **Curated Deck** đã đăng có từ đó; từ không nằm ở Deck nào đã đăng thì không có trình độ. Thư viện chưa có từ đang tra thì Learner có thể nhờ AI soạn **Word Draft**, hoặc tự viết Personal Word.
 
 ## Word Draft (Bản nháp từ)
 

@@ -1,7 +1,8 @@
-import { and, asc, eq, sql, type SQL } from "drizzle-orm";
+import { and, asc, eq, inArray, sql, type SQL } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
 import { tidyLine } from "./content-text";
+import { cefrLevel, type CefrLevel } from "./course";
 import { knowsWord } from "./known-word";
 import { libraryWordFields, visibleTo } from "./library-word";
 import { wordLists, type WordListWord } from "./word-list";
@@ -18,11 +19,16 @@ const MIN_GUESSED_LENGTH = 4;
 /** The longest text to guess for, well within what Postgres compares. */
 const MAX_GUESSED_LENGTH = 50;
 
-/**
- * A Word found in the Dictionary, with the ids of the Learner's Word Lists
- * that hold it, in the order wordLists gives them.
- */
-export type DictionaryWord = WordListWord & { listIds: string[] };
+/** A Word found in the Dictionary. */
+export type DictionaryWord = WordListWord & {
+  /** The ids of the Learner's Word Lists that hold it, in the order wordLists gives them. */
+  listIds: string[];
+  /**
+   * The lowest CEFR level of the published Curated Decks that hold it: the
+   * earliest a Learner would meet it. Null when none does.
+   */
+  level: CefrLevel | null;
+};
 
 /** What a look-up gives: one page of `words` out of `total`. */
 export type LookUp = {
@@ -47,6 +53,28 @@ export function dictionaries(deps: CoreDeps) {
   const { db } = deps;
   const { listsHoldingWords } = wordLists(deps);
   const term = sql`lower(${schema.word.term})`;
+
+  /** The level of each of `wordIds` that has one: see DictionaryWord. */
+  async function levelsOf(wordIds: string[]): Promise<Record<string, CefrLevel>> {
+    if (wordIds.length === 0) return {};
+    const rows = await db
+      .selectDistinct({
+        wordId: schema.deckWord.wordId,
+        scale: schema.course.levelScale,
+        level: schema.deck.level,
+      })
+      .from(schema.deckWord)
+      .innerJoin(schema.deck, eq(schema.deck.id, schema.deckWord.deckId))
+      .innerJoin(schema.course, eq(schema.course.id, schema.deck.courseId))
+      .where(and(inArray(schema.deckWord.wordId, wordIds), eq(schema.deck.state, "published")));
+    const levels: Record<string, CefrLevel> = {};
+    for (const { wordId, scale, level } of rows) {
+      const cefr = cefrLevel(scale, level);
+      // "A1" to "C2" are in order as they are spelled.
+      if (cefr && (!levels[wordId] || cefr < levels[wordId])) levels[wordId] = cefr;
+    }
+    return levels;
+  }
 
   /**
    * The Words the Learner can see that meet `condition`, by `rank`, then
@@ -79,15 +107,17 @@ export function dictionaries(deps: CoreDeps) {
       )
       .limit(limit)
       .offset(offset);
-    const holding = await listsHoldingWords(
-      learnerId,
-      rows.map((row) => row.word.id),
-    );
+    const ids = rows.map((row) => row.word.id);
+    const [holding, levels] = await Promise.all([
+      listsHoldingWords(learnerId, ids),
+      levelsOf(ids),
+    ]);
     return {
       words: rows.map(({ owner, word }) => ({
         ...word,
         personal: owner !== null,
         listIds: holding[word.id] ?? [],
+        level: levels[word.id] ?? null,
       })),
       total: rows[0]?.total ?? 0,
     };
