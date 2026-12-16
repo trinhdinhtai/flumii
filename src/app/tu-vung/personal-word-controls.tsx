@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState, useState, useTransition } from "react";
-import { EllipsisVertical, Pencil, Plus, Trash2 } from "lucide-react";
+import { BookA, BookmarkX, EllipsisVertical, Pencil, Plus, Trash2 } from "lucide-react";
 import {
   ResponsiveDialog,
   ResponsiveDialogClose,
@@ -12,6 +12,7 @@ import {
   ResponsiveDialogTitle,
 } from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
+import { ButtonGroup } from "@/components/ui/button-group";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -27,6 +28,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { useOpenDictionary } from "@/app/dictionary-dialog";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { DEFINITION_MAX_LENGTH, PARTS_OF_SPEECH, type PersonalWordInput } from "@/core";
 import {
@@ -50,15 +52,29 @@ type WordAction = (
 /** The Learner's own Word, to edit. */
 type PersonalWordValues = Required<PersonalWordInput> & { id: string };
 
-/** Thêm từ: writes a Personal Word into the list `listId`. */
-export function AddPersonalWordButton({ listId }: { listId: string }) {
+/**
+ * The two ways to add a Word: find one in the Dictionary, which saves it to
+ * any list, or write a Personal Word into the list `listId`.
+ */
+export function AddWordButtons({ listId }: { listId: string }) {
   const [open, setOpen] = useState(false);
+  const openDictionary = useOpenDictionary();
   return (
     <>
-      <Button variant="outline" onClick={() => setOpen(true)}>
-        <Plus aria-hidden />
-        Thêm từ
-      </Button>
+      {/* On the narrowest phones the labels need the room of the icons. */}
+      <ButtonGroup
+        aria-label="Thêm từ"
+        className="max-sm:w-full max-sm:*:flex-1 max-[400px]:[&_svg]:hidden"
+      >
+        <Button variant="outline" size="lg" onClick={openDictionary}>
+          <BookA aria-hidden />
+          Thêm từ từ điển
+        </Button>
+        <Button variant="outline" size="lg" onClick={() => setOpen(true)}>
+          <Plus aria-hidden />
+          Thêm từ của bạn
+        </Button>
+      </ButtonGroup>
       <ResponsiveDialog open={open} onOpenChange={setOpen}>
         <ResponsiveDialogContent className="sm:max-w-lg">
           {/* Mounted only while open, so each opening starts empty. */}
@@ -76,8 +92,17 @@ export function AddPersonalWordButton({ listId }: { listId: string }) {
   );
 }
 
-/** Sửa and Xoá for one of the Learner's own Personal Words. */
-export function PersonalWordMenu({ word }: { word: PersonalWordValues }) {
+/**
+ * What can be done with a Word in the list `listId`: taking it out, which
+ * keeps its Card, and for one of the Learner's own, Sửa and Xoá.
+ */
+export function WordMenu({
+  listId,
+  word,
+}: {
+  listId: string;
+  word: PersonalWordValues & { personal: boolean };
+}) {
   const [editing, setEditing] = useState(false);
   const [deleting, setDeleting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -98,15 +123,30 @@ export function PersonalWordMenu({ word }: { word: PersonalWordValues }) {
         >
           <EllipsisVertical aria-hidden />
         </DropdownMenuTrigger>
-        <DropdownMenuContent align="end">
-          <DropdownMenuItem onClick={() => setEditing(true)}>
-            <Pencil aria-hidden />
-            Sửa từ
+        <DropdownMenuContent align="end" className="w-auto">
+          {word.personal && (
+            <DropdownMenuItem onClick={() => setEditing(true)}>
+              <Pencil aria-hidden />
+              Sửa từ
+            </DropdownMenuItem>
+          )}
+          <DropdownMenuItem
+            disabled={pending}
+            onClick={() =>
+              startTransition(async () => {
+                await setWordSavedAction(word.id, listId, false);
+              })
+            }
+          >
+            <BookmarkX aria-hidden />
+            Bỏ khỏi danh sách
           </DropdownMenuItem>
-          <DropdownMenuItem variant="destructive" onClick={() => setDeleting(true)}>
-            <Trash2 aria-hidden />
-            Xoá từ
-          </DropdownMenuItem>
+          {word.personal && (
+            <DropdownMenuItem variant="destructive" onClick={() => setDeleting(true)}>
+              <Trash2 aria-hidden />
+              Xoá từ
+            </DropdownMenuItem>
+          )}
         </DropdownMenuContent>
       </DropdownMenu>
 
