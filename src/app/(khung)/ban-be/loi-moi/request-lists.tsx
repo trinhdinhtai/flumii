@@ -13,6 +13,7 @@ import {
   EmptyMedia,
   EmptyTitle,
 } from "@/components/ui/empty";
+import { useShownKey } from "@/hooks/use-shown-key";
 import { timeAgo } from "@/lib/time-ago";
 import type {
   IncomingFriendRequest,
@@ -28,9 +29,18 @@ type Request = IncomingFriendRequest | OutgoingFriendRequest;
  *
  * The lists stay as they first came while they are shown: a request just
  * answered leaves them once the page refreshes, but keeps its row, saying
- * what came of it, so the Learner sees their answer went through.
+ * what came of it, so the Learner sees their answer went through. Once
+ * they leave the page and come back, the lists are as the server has them.
  */
-export function RequestLists({
+export function RequestLists(props: {
+  received: IncomingFriendRequest[];
+  sent: OutgoingFriendRequest[];
+}) {
+  // Left for another page and back, the lists start again from the server.
+  return <KeptLists key={useShownKey()} {...props} />;
+}
+
+function KeptLists({
   received,
   sent,
 }: {

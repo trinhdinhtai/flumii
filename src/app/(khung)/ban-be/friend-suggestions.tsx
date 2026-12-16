@@ -6,6 +6,7 @@ import { profilePath } from "@/app/nguoi-hoc/profile-path";
 import { LearnerAvatar } from "@/components/learner-avatar";
 import { RelationshipButton } from "@/components/relationship-button";
 import { Button } from "@/components/ui/button";
+import { useShownKey } from "@/hooks/use-shown-key";
 import { timeAgo } from "@/lib/time-ago";
 import type { FriendSuggestion, RelationshipStatus } from "@/core";
 
@@ -16,9 +17,18 @@ import type { FriendSuggestion, RelationshipStatus } from "@/core";
  *
  * The list stays as it first came while it is shown: someone just invited
  * is no longer suggested once the page refreshes, but keeps their row,
- * with Huỷ lời mời, so the Learner sees the invitation went.
+ * with Huỷ lời mời, so the Learner sees the invitation went. Once they
+ * leave the page and come back, the list is as the server has it.
  */
-export function FriendSuggestionList({
+export function FriendSuggestionList(props: {
+  suggestions: FriendSuggestion[];
+  initialCount?: number;
+}) {
+  // Left for another page and back, the list starts again from the server.
+  return <KeptSuggestions key={useShownKey()} {...props} />;
+}
+
+function KeptSuggestions({
   suggestions,
   initialCount,
 }: {
