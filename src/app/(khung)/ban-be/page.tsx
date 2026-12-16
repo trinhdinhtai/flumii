@@ -15,10 +15,10 @@ import {
   EmptyTitle,
 } from "@/components/ui/empty";
 import { Pagination, PaginationContent, PaginationItem } from "@/components/ui/pagination";
-import { UnfriendButton } from "@/components/unfriend-button";
 import type { FriendSuggestion } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
+import { FriendMenu } from "./friend-menu";
 import { FriendSuggestionList } from "./friend-suggestions";
 
 export const metadata: Metadata = { title: "Bạn bè · Flumii" };
@@ -81,7 +81,7 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
       <p className="text-sm text-muted-foreground">{total} người bạn</p>
       <ul className="flex flex-col divide-y rounded-xl bg-card ring-1 ring-foreground/10">
         {friends.map((friend) => (
-          <li key={friend.learnerId} className="flex items-center gap-2 pr-4">
+          <li key={friend.learnerId} className="flex items-center gap-1 pr-2">
             <Link
               href={profilePath(friend.learnerId)}
               className="flex min-w-0 flex-1 items-center gap-3 px-4 py-3 outline-none transition-colors hover:bg-muted/60 focus-visible:bg-muted"
@@ -90,7 +90,7 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
               <span className="min-w-0 flex-1 truncate font-medium">{friend.name}</span>
               <ChevronRightIcon aria-hidden className="size-4 text-muted-foreground" />
             </Link>
-            <UnfriendButton learnerId={friend.learnerId} name={friend.name} size="sm" />
+            <FriendMenu learnerId={friend.learnerId} name={friend.name} />
           </li>
         ))}
       </ul>
