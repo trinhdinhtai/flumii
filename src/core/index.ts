@@ -270,13 +270,16 @@ export {
   SEARCH_LIMIT,
   SEARCH_MIN_LENGTH,
   SelfFriendRequestError,
+  SUGGESTION_LIMIT,
 } from "./friendship";
 export type {
   FoundLearner,
   Friend,
   FriendPage,
+  FriendSuggestion,
   IncomingFriendRequest,
   LearnerSearch,
+  OutgoingFriendRequest,
   RelationshipStatus,
 } from "./friendship";
 export type { Notification } from "./notification";

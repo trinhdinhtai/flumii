@@ -11,7 +11,6 @@ import {
   ResponsiveDialogFooter,
   ResponsiveDialogHeader,
   ResponsiveDialogTitle,
-  ResponsiveDialogTrigger,
 } from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
 
@@ -30,6 +29,38 @@ export function UnfriendButton({
   size?: "default" | "sm";
 }) {
   const [open, setOpen] = useState(false);
+  return (
+    <>
+      <Button
+        size={size}
+        variant="outline"
+        aria-label={`Huỷ kết bạn với ${name}`}
+        onClick={() => setOpen(true)}
+      >
+        <UserMinus aria-hidden />
+        Huỷ kết bạn
+      </Button>
+      <UnfriendDialog learnerId={learnerId} name={name} open={open} onOpenChange={setOpen} />
+    </>
+  );
+}
+
+/**
+ * The dialog that asks the Learner to confirm Huỷ kết bạn with `learnerId`,
+ * then ends their Friendship; open while `open`, for any control to show.
+ */
+export function UnfriendDialog({
+  learnerId,
+  name,
+  open,
+  onOpenChange,
+}: {
+  learnerId: string;
+  /** The friend's name, as the dialog says it. */
+  name: string;
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+}) {
   const [pending, startTransition] = useTransition();
   const [error, setError] = useState<string | null>(null);
 
@@ -39,16 +70,10 @@ export function UnfriendButton({
       open={open}
       onOpenChange={(next) => {
         if (pending) return;
-        setOpen(next);
+        onOpenChange(next);
         if (!next) setError(null);
       }}
     >
-      <ResponsiveDialogTrigger
-        render={<Button size={size} variant="outline" aria-label={`Huỷ kết bạn với ${name}`} />}
-      >
-        <UserMinus aria-hidden />
-        Huỷ kết bạn
-      </ResponsiveDialogTrigger>
       <ResponsiveDialogContent>
         <ResponsiveDialogHeader>
           <ResponsiveDialogTitle>Huỷ kết bạn với {name}?</ResponsiveDialogTitle>
@@ -64,7 +89,7 @@ export function UnfriendButton({
         )}
         <ResponsiveDialogFooter>
           <ResponsiveDialogClose disabled={pending} render={<Button variant="outline" />}>
-            Thôi
+            Bỏ qua
           </ResponsiveDialogClose>
           <Button
             variant="destructive"
@@ -73,7 +98,7 @@ export function UnfriendButton({
               startTransition(async () => {
                 const result = await removeFriendAction(learnerId);
                 setError(result.error);
-                if (!result.error) setOpen(false);
+                if (!result.error) onOpenChange(false);
               })
             }
           >

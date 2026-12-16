@@ -1,0 +1,1 @@
+CREATE INDEX "study_time_last_recorded_at_idx" ON "study_time" USING btree ("last_recorded_at");

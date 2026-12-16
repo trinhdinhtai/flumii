@@ -398,7 +398,11 @@ export const studyTime = pgTable(
     seconds: integer("seconds").notNull(),
     lastRecordedAt: timestamp("last_recorded_at", { withTimezone: true }).notNull(),
   },
-  (t) => [primaryKey({ columns: [t.learnerId, t.day] })],
+  (t) => [
+    primaryKey({ columns: [t.learnerId, t.day] }),
+    // Friend Suggestions look for Learners with Study Time lately.
+    index("study_time_last_recorded_at_idx").on(t.lastRecordedAt),
+  ],
 );
 
 /**

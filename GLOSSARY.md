@@ -24,6 +24,10 @@ Lời mời một chiều, từ người gửi tới người nhận, đang ch�
 
 Quan hệ giữa Learner đang xem và một Learner khác, nhìn từ phía người đang xem: **chưa là bạn**, **đã gửi lời mời**, **đang chờ mình chấp nhận** hoặc **đã là bạn**.
 
+## Friend Suggestion (Những người bạn có thể biết)
+
+Một **Learner** được gợi ý để kết bạn, hiện ở tab Tìm bạn khi chưa gõ gì. Người có nhiều bạn chung nhất đứng trước, sau đó tới người có **Study Time** gần đây nhất trong 30 ngày. Không bao giờ gợi ý chính mình, người đã là bạn, người chưa có tên, người đang có **Friend Request** qua lại với mình hay người mà một trong hai bên đã từ chối lời mời của bên kia.
+
 ## Profile (Hồ sơ)
 
 Trang công khai của một **Learner** với mọi Learner khác, kể cả khi chưa là bạn: ảnh đại diện, tên, ngày tham gia, **Last Active**, **Streak**, số **Word đã học**, Tổng **XP** và **Study Time**. Profile không bao giờ hiện email hay Word List, Card cụ thể. Learner tự sửa được tên của mình trên Profile (tối đa 50 ký tự, không để trống), và tải lên hoặc gỡ ảnh đại diện (ADR 0012). Learner không có tên thì hiện là "Người học Flumii" và không tìm được theo tên.

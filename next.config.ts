@@ -32,6 +32,8 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       { source: "/hoc/tu-vung/:course", destination: "/tu-vung/:course", permanent: true },
+      // Tìm bạn became the name box of the Bạn bè page; ?q= is passed on.
+      { source: "/ban-be/tim-kiem", destination: "/ban-be", permanent: true },
     ];
   },
   turbopack: {

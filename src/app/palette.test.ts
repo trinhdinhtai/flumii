@@ -45,6 +45,11 @@ const PAIRS: [text: string, ground: string][] = [
   ["sidebar-foreground", "sidebar"],
   ["sidebar-accent-foreground", "sidebar-accent"],
   ["destructive", "background"],
+  ["avatar-1-foreground", "avatar-1"],
+  ["avatar-2-foreground", "avatar-2"],
+  ["avatar-3-foreground", "avatar-3"],
+  ["avatar-4-foreground", "avatar-4"],
+  ["avatar-5-foreground", "avatar-5"],
 ];
 
 describe("the colour palette", () => {
