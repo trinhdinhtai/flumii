@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { MailOpen } from "lucide-react";
+import { lastActiveLabel } from "@/app/(khung)/nguoi-hoc/[id]/labels";
 import { profilePath } from "@/app/nguoi-hoc/profile-path";
 import { LearnerAvatar } from "@/components/learner-avatar";
 import { RelationshipButton } from "@/components/relationship-button";
@@ -14,7 +15,6 @@ import {
   EmptyTitle,
 } from "@/components/ui/empty";
 import { useShownKey } from "@/hooks/use-shown-key";
-import { timeAgo } from "@/lib/time-ago";
 import type {
   IncomingFriendRequest,
   OutgoingFriendRequest,
@@ -35,6 +35,8 @@ type Request = IncomingFriendRequest | OutgoingFriendRequest;
 export function RequestLists(props: {
   received: IncomingFriendRequest[];
   sent: OutgoingFriendRequest[];
+  /** The Learner's timezone, which counts days in when others were last active. */
+  timeZone: string;
 }) {
   // Left for another page and back, the lists start again from the server.
   return <KeptLists key={useShownKey()} {...props} />;
@@ -43,9 +45,11 @@ export function RequestLists(props: {
 function KeptLists({
   received,
   sent,
+  timeZone,
 }: {
   received: IncomingFriendRequest[];
   sent: OutgoingFriendRequest[];
+  timeZone: string;
 }) {
   const [lists] = useState({ received, sent });
 
@@ -71,6 +75,7 @@ function KeptLists({
         empty="Chưa có ai gửi lời mời cho bạn."
         requests={lists.received}
         status="received"
+        timeZone={timeZone}
       />
       <RequestSection
         id="loi-moi-da-gui"
@@ -78,6 +83,7 @@ function KeptLists({
         empty="Bạn không có lời mời nào đang chờ trả lời."
         requests={lists.sent}
         status="sent"
+        timeZone={timeZone}
       />
     </div>
   );
@@ -97,12 +103,14 @@ function RequestSection({
   empty,
   requests,
   status,
+  timeZone,
 }: {
   id: string;
   title: string;
   empty: string;
   requests: Request[];
   status: "received" | "sent";
+  timeZone: string;
 }) {
   const [answered, setAnswered] = useState<Record<string, RelationshipStatus>>({});
   const now = new Date();
@@ -132,8 +140,8 @@ function RequestSection({
                         outcome(status, after)
                       ) : (
                         // The server and the browser may read the clock a minute apart.
-                        <time dateTime={request.sentAt.toISOString()} suppressHydrationWarning>
-                          Gửi {timeAgo(request.sentAt, now).toLocaleLowerCase("vi")}
+                        <time dateTime={request.lastActiveAt.toISOString()} suppressHydrationWarning>
+                          {lastActiveLabel(request.lastActiveAt, now, timeZone)}
                         </time>
                       )}
                     </span>

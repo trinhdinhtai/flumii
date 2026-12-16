@@ -27,5 +27,5 @@ async function Requests() {
     core.incomingFriendRequests(learner.id),
     core.outgoingFriendRequests(learner.id),
   ]);
-  return <RequestLists received={received} sent={sent} />;
+  return <RequestLists received={received} sent={sent} timeZone={learner.timezone} />;
 }
