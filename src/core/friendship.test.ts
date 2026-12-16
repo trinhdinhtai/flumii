@@ -7,6 +7,7 @@ import {
   isSearchable,
   LearnerNotFoundError,
   SelfFriendRequestError,
+  SUGGESTION_LIMIT,
 } from "./friendship";
 import { createTestCore } from "./testing";
 
@@ -320,6 +321,80 @@ describe("Friend Requests waiting", () => {
 
     expect(await core.incomingFriendRequests(lan)).toEqual([]);
     expect(await core.incomingFriendRequestCount(lan)).toBe(0);
+  });
+});
+
+describe("Friend suggestions", () => {
+  /** Makes `one` and `other` friends. */
+  async function befriend(core: Awaited<ReturnType<typeof setUp>>["core"], one: string, other: string) {
+    await core.sendFriendRequest(one, other);
+    await core.acceptFriendRequest(other, one);
+  }
+
+  it("puts friends of friends first, most friends in common first", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    const hoa = await learner("hoa@example.com", "Hoa");
+    const an = await learner("an@example.com", "An");
+    const binh = await learner("binh@example.com", "Bình");
+    await befriend(core, lan, minh);
+    await befriend(core, lan, hoa);
+    await befriend(core, minh, an);
+    await befriend(core, minh, binh);
+    await befriend(core, hoa, binh);
+
+    expect(await core.friendSuggestions(lan)).toEqual([
+      { learnerId: binh, name: "Bình", image: null, mutualFriendCount: 2 },
+      { learnerId: an, name: "An", image: null, mutualFriendCount: 1 },
+    ]);
+  });
+
+  it("fills up with Learners who studied lately, the most recent first", async () => {
+    const { core, clock, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    const hoa = await learner("hoa@example.com", "Hoa");
+    const stale = await learner("an@example.com", "An");
+    await learner("binh@example.com", "Bình");
+    await core.recordStudyTime(stale, 60);
+    clock.set(new Date("2027-01-15T08:00:00Z"));
+    await core.recordStudyTime(minh, 60);
+    clock.set(new Date("2027-01-16T08:00:00Z"));
+    await core.recordStudyTime(hoa, 60);
+
+    expect((await core.friendSuggestions(lan)).map((s) => s.learnerId)).toEqual([hoa, minh]);
+  });
+
+  it("leaves out friends, pending requests, declines and nameless Learners", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const friend = await learner("friend@example.com", "Bạn");
+    const sent = await learner("sent@example.com", "Đã mời");
+    const received = await learner("received@example.com", "Mời mình");
+    const declined = await learner("declined@example.com", "Từ chối");
+    const nameless = await learner("nameless@example.com");
+    const active = await learner("active@example.com", "Chăm học");
+    await befriend(core, lan, friend);
+    await core.sendFriendRequest(lan, sent);
+    await core.sendFriendRequest(received, lan);
+    await core.sendFriendRequest(lan, declined);
+    await core.declineFriendRequest(declined, lan);
+    for (const id of [lan, friend, sent, received, declined, nameless, active]) {
+      await core.recordStudyTime(id, 60);
+    }
+
+    expect((await core.friendSuggestions(lan)).map((s) => s.learnerId)).toEqual([active]);
+  });
+
+  it("gives at most SUGGESTION_LIMIT Learners", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    for (let i = 0; i <= SUGGESTION_LIMIT; i++) {
+      await core.recordStudyTime(await learner(`hoc${i}@example.com`, `Học ${i}`), 60);
+    }
+
+    expect(await core.friendSuggestions(lan)).toHaveLength(SUGGESTION_LIMIT);
   });
 });
 

@@ -1,4 +1,5 @@
-import { and, count, desc, eq, inArray, ne, or, sql } from "drizzle-orm";
+import { and, count, desc, eq, inArray, ne, notExists, notInArray, or, sql } from "drizzle-orm";
+import { alias } from "drizzle-orm/pg-core";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { isUniqueViolation } from "./db-errors";
@@ -30,6 +31,12 @@ export function isSearchable(query: string): boolean {
 /** The most Learners a name search gives. */
 export const SEARCH_LIMIT = 20;
 
+/** The most Learners Friend Suggestions give. */
+export const SUGGESTION_LIMIT = 10;
+
+/** How recent Study Time must be for a Learner with no friend in common to be suggested. */
+const ACTIVE_WITHIN_DAYS = 30;
+
 /** How many friends a page of the friend list holds. */
 export const FRIENDS_PER_PAGE = 20;
 
@@ -55,6 +62,9 @@ export type FriendPage = {
 };
 
 export type IncomingFriendRequest = LearnerSummary & { sentAt: Date };
+
+/** A Learner Friend Suggestions offer, with how many friends they share with the Learner. */
+export type FriendSuggestion = LearnerSummary & { mutualFriendCount: number };
 
 /** A Learner a name search found, with how the searcher sees them. */
 export type FoundLearner = LearnerSummary & { status: RelationshipStatus };
@@ -350,6 +360,96 @@ export function friendships({ db, clock }: CoreDeps) {
         })),
         hasMore: rows.length > SEARCH_LIMIT,
       };
+    },
+
+    /**
+     * Learners `learnerId` may want to befriend: those sharing the most
+     * friends with them first, then, to fill the list, those with the most
+     * recent Study Time in the last ACTIVE_WITHIN_DAYS days. Never
+     * `learnerId`, a friend, a nameless Learner, anyone with a Friend
+     * Request waiting either way, or anyone either of them declined.
+     */
+    async friendSuggestions(learnerId: string): Promise<FriendSuggestion[]> {
+      const f = schema.friendship;
+      const myFriends = db
+        .select({
+          id: sql`case when ${f.learnerAId} = ${learnerId} then ${f.learnerBId} else ${f.learnerAId} end`,
+        })
+        .from(f)
+        .where(or(eq(f.learnerAId, learnerId), eq(f.learnerBId, learnerId)));
+      const theirs = alias(schema.friendship, "their_friendship");
+      const r = schema.friendRequest;
+      const d = schema.friendRequestDecline;
+      const requestEitherWay = db
+        .select({ one: sql`1` })
+        .from(r)
+        .where(
+          or(
+            and(eq(r.senderId, learnerId), eq(r.recipientId, schema.learner.id)),
+            and(eq(r.senderId, schema.learner.id), eq(r.recipientId, learnerId)),
+          ),
+        );
+      const declineEitherWay = db
+        .select({ one: sql`1` })
+        .from(d)
+        .where(
+          or(
+            and(eq(d.senderId, learnerId), eq(d.recipientId, schema.learner.id)),
+            and(eq(d.senderId, schema.learner.id), eq(d.recipientId, learnerId)),
+          ),
+        );
+
+      // Everyone who could be suggested, with what ranks them.
+      const candidate = db
+        .select({
+          learnerId: schema.learner.id,
+          name: schema.user.name,
+          image: schema.user.image,
+          mutualFriendCount: sql<number>`(
+            select count(*)::int from ${schema.friendship} ${theirs}
+            where (${theirs.learnerAId} = ${schema.learner.id} and ${theirs.learnerBId} in ${myFriends})
+              or (${theirs.learnerBId} = ${schema.learner.id} and ${theirs.learnerAId} in ${myFriends})
+          )`.as("mutual_friend_count"),
+          lastStudiedAt: sql<Date | null>`(
+            select max(${schema.studyTime.lastRecordedAt}) from ${schema.studyTime}
+            where ${schema.studyTime.learnerId} = ${schema.learner.id}
+          )`.as("last_studied_at"),
+        })
+        .from(schema.learner)
+        .innerJoin(schema.user, eq(schema.user.id, schema.learner.userId))
+        .where(
+          and(
+            ne(schema.learner.id, learnerId),
+            notInArray(schema.learner.id, myFriends),
+            notExists(requestEitherWay),
+            notExists(declineEitherWay),
+            sql`btrim(${schema.user.name}) <> ''`,
+          ),
+        )
+        .as("candidate");
+
+      const activeSince = new Date(clock.now().getTime() - ACTIVE_WITHIN_DAYS * 86_400_000);
+      const rows = await db
+        .select({
+          learnerId: candidate.learnerId,
+          name: candidate.name,
+          image: candidate.image,
+          mutualFriendCount: candidate.mutualFriendCount,
+        })
+        .from(candidate)
+        .where(
+          or(
+            sql`${candidate.mutualFriendCount} > 0`,
+            sql`${candidate.lastStudiedAt} >= ${activeSince.toISOString()}`,
+          ),
+        )
+        .orderBy(
+          desc(candidate.mutualFriendCount),
+          sql`${candidate.lastStudiedAt} desc nulls last`,
+          candidate.learnerId,
+        )
+        .limit(SUGGESTION_LIMIT);
+      return rows.map((row) => ({ ...row, name: learnerDisplayName(row.name) }));
     },
 
     /** The Friend Requests waiting for `learnerId` to answer, newest first. */
