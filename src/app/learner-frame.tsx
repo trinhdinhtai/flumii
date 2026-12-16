@@ -16,6 +16,7 @@ import { core } from "@/server/core";
 import { loadBell } from "@/server/notification-bell";
 import { requireLearner } from "@/server/session";
 import { FrameScroll } from "./frame-scroll";
+import { HeaderWordSearch, WordSearchLink } from "./header-word-search";
 import { FriendsNav, SidebarNav, TabBar } from "./learner-nav";
 import { profilePath } from "./nguoi-hoc/profile-path";
 import { LearnerSidebarProvider, SidebarToggle } from "./learner-sidebar";
@@ -77,6 +78,9 @@ export function LearnerFrame({
         <header className="sticky top-0 z-20 flex items-center justify-between border-b bg-card/95 px-4 pt-[max(0.625rem,env(safe-area-inset-top))] pb-2.5 backdrop-blur-sm md:hidden">
           <Brand />
           <div className="flex items-center gap-1.5">
+            <Suspense>
+              <WordSearchLink />
+            </Suspense>
             <Suspense fallback={<Skeleton className="size-9 rounded-lg" />}>
               <Notifications />
             </Suspense>
@@ -100,8 +104,12 @@ export function LearnerFrame({
               <SidebarToggle className="hidden md:-ml-2 md:inline-flex" />
               {/* A page's bar may wait on data; it streams in beside the button. */}
               <Suspense>{bar}</Suspense>
-              {/* Phones have the bell in the header instead. */}
-              <div className="ml-auto hidden md:-mr-2 md:block">
+              {/* Phones have these in the header instead. */}
+              <div className="ml-auto hidden shrink-0 items-center gap-2 md:-mr-2 md:flex">
+                <Suspense fallback={<Skeleton className="hidden h-9 w-64 rounded-lg lg:block" />}>
+                  <HeaderWordSearch />
+                  <WordSearchLink />
+                </Suspense>
                 <Suspense fallback={<Skeleton className="size-9 rounded-lg" />}>
                   <Notifications />
                 </Suspense>
