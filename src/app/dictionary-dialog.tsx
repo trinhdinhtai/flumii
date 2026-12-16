@@ -12,7 +12,13 @@ import { Search } from "lucide-react";
 import type { DictionaryWord, WordListSummary } from "@/core";
 import { Button } from "@/components/ui/button";
 import { CommandDialog } from "@/components/ui/command";
-import { Drawer, DrawerContent, DrawerHeader, DrawerTitle } from "@/components/ui/drawer";
+import {
+  Drawer,
+  DrawerContent,
+  DrawerHeader,
+  DrawerTitle,
+  DrawerVirtualKeyboardProvider,
+} from "@/components/ui/drawer";
 import { Kbd } from "@/components/ui/kbd";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { WordSearch } from "@/components/word-search";
@@ -52,15 +58,18 @@ export function DictionaryProvider({ children }: { children: ReactNode }) {
       {children}
       {touch ? (
         <Drawer open={open} onOpenChange={setOpen} showSwipeHandle>
-          <DrawerContent>
-            <DrawerHeader className="pb-2">
-              <DrawerTitle>Tra từ điển</DrawerTitle>
-            </DrawerHeader>
-            {/* One height, so the box stays put above the keyboard. */}
-            <div className="flex h-[78dvh] min-h-0 flex-col px-2">
-              <Dictionary listClassName="max-h-none min-h-0 flex-1" />
-            </div>
-          </DrawerContent>
+          {/* Else iOS scrolls the page to show the box, and the box with it off the top. */}
+          <DrawerVirtualKeyboardProvider>
+            <DrawerContent>
+              <DrawerHeader className="pb-2">
+                <DrawerTitle>Tra từ điển</DrawerTitle>
+              </DrawerHeader>
+              {/* One height, so the box stays put; over a keyboard the list gives way. */}
+              <div className="flex h-[78dvh] min-h-0 flex-col px-2">
+                <Dictionary listClassName="max-h-none min-h-0 flex-1" />
+              </div>
+            </DrawerContent>
+          </DrawerVirtualKeyboardProvider>
         </Drawer>
       ) : (
         <CommandDialog
