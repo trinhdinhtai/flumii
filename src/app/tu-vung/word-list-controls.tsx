@@ -275,6 +275,42 @@ export function RemoveWordButton({
   );
 }
 
+/** Saves a Word to the list `list` in one press, or takes it out again. */
+export function SaveToListButton({
+  word,
+  list,
+  saved,
+}: {
+  word: { id: string };
+  list: { id: string; name: string };
+  /** Whether the list holds the Word now. */
+  saved: boolean;
+}) {
+  const [optimistic, setOptimistic] = useOptimistic(saved);
+  const [, startTransition] = useTransition();
+  const [error, setError] = useState<string | null>(null);
+
+  function toggle() {
+    startTransition(async () => {
+      setOptimistic(!optimistic);
+      const result = await setWordSavedAction(word.id, list.id, !optimistic);
+      setError(result.error);
+    });
+  }
+
+  return (
+    <div className="flex flex-col gap-1">
+      <Button variant={optimistic ? "outline" : "default"} onClick={toggle}>
+        {optimistic ? <BookmarkCheck aria-hidden /> : <Bookmark aria-hidden />}
+        {optimistic ? `Bỏ khỏi “${list.name}”` : `Lưu vào “${list.name}”`}
+      </Button>
+      <p aria-live="polite" className="text-sm text-destructive empty:hidden">
+        {error}
+      </p>
+    </div>
+  );
+}
+
 /**
  * Saves a Word to the Learner's lists: a menu of every list, ticked where
  * the Word is, and a way to save it to a new list.
