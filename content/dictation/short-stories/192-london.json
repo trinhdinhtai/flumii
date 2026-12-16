@@ -1,0 +1,2252 @@
+{
+  "collection": "truyen-ngan",
+  "title": "London",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The city of London is one of the most famous cities in the world.",
+      "vietnamese": "Thành phố London là một trong những thành phố nổi tiếng nhất thế giới.",
+      "audio": "dictation/short-stories/192-london/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "famous",
+          "uk": "ˈfeɪməs",
+          "us": "ˈfeɪməs"
+        },
+        {
+          "word": "cities",
+          "uk": "ˈsɪtiz",
+          "us": "ˈsɪtiz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "world",
+          "uk": "wɜːld",
+          "us": "wɝːld"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "In previous centuries, London was the center of the British Empire.",
+      "vietnamese": "Trong các thế kỷ trước, London là trung tâm của Đế quốc Anh.",
+      "audio": "dictation/short-stories/192-london/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "center",
+          "spelling": "centre"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "previous",
+          "uk": "ˈpriːviəs",
+          "us": "ˈpriːviəs"
+        },
+        {
+          "word": "centuries",
+          "uk": "ˈsentʃəriz",
+          "us": "ˈsentʃəriz"
+        },
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "center",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "British",
+          "uk": "ˈbrɪtɪʃ",
+          "us": "ˈbrɪtɪʃ"
+        },
+        {
+          "word": "Empire",
+          "uk": "ˈempaɪə",
+          "us": "ˈempaɪər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Today, it is one of the most important cities of the emerging European Union.",
+      "vietnamese": "Ngày nay, đây là một trong những thành phố quan trọng nhất của Liên minh châu Âu đang hình thành.",
+      "audio": "dictation/short-stories/192-london/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it is",
+          "spelling": "it's"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "important",
+          "uk": "ɪmˈpɔːtnt",
+          "us": "ɪmˈpɔːrtnt"
+        },
+        {
+          "word": "cities",
+          "uk": "ˈsɪtiz",
+          "us": "ˈsɪtiz"
+        },
+        {
+          "word": "emerging",
+          "uk": "ɪˈmɜːdʒɪŋ",
+          "us": "ɪˈmɝːdʒɪŋ"
+        },
+        {
+          "word": "European",
+          "uk": "ˌjʊərəˈpiːən",
+          "us": "ˌjʊrəˈpiːən"
+        },
+        {
+          "word": "Union",
+          "uk": "ˈjuːniən",
+          "us": "ˈjuːniən"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "London is located in southeastern England, on the Thames River.",
+      "vietnamese": "London nằm ở đông nam nước Anh, bên sông Thames.",
+      "audio": "dictation/short-stories/192-london/04.mp3",
+      "pronunciations": [
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "located",
+          "uk": "ləʊˈkeɪtɪd",
+          "us": "ˈloʊkeɪtɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "southeastern",
+          "uk": "ˌsaʊθˈiːstən",
+          "us": "ˌsaʊθˈiːstərn"
+        },
+        {
+          "word": "England",
+          "uk": "ˈɪŋɡlənd",
+          "us": "ˈɪŋɡlənd"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Thames",
+          "uk": "temz",
+          "us": "temz"
+        },
+        {
+          "word": "River",
+          "uk": "ˈrɪvə",
+          "us": "ˈrɪvər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The greater London area contains about 12 million people, and the surrounding areas contain several million more.",
+      "vietnamese": "Vùng London mở rộng có khoảng 12 triệu người, và các vùng xung quanh còn có thêm vài triệu người nữa.",
+      "audio": "dictation/short-stories/192-london/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "12",
+          "spelling": "twelve"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "greater",
+          "uk": "ˈɡreɪtə",
+          "us": "ˈɡreɪtər"
+        },
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "contains",
+          "uk": "kənˈteɪnz",
+          "us": "kənˈteɪnz"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "million",
+          "uk": "ˈmɪljən",
+          "us": "ˈmɪljən"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "surrounding",
+          "uk": "səˈraʊndɪŋ",
+          "us": "səˈraʊndɪŋ"
+        },
+        {
+          "word": "areas",
+          "uk": "ˈeəriəz",
+          "us": "ˈeriəz"
+        },
+        {
+          "word": "contain",
+          "uk": "kənˈteɪn",
+          "us": "kənˈteɪn"
+        },
+        {
+          "word": "several",
+          "uk": "ˈsevrəl",
+          "us": "ˈsevrəl"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "London was the first city in the modern world to have reached a population of one million people.",
+      "vietnamese": "London là thành phố đầu tiên trong thế giới hiện đại đạt dân số một triệu người.",
+      "audio": "dictation/short-stories/192-london/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "modern",
+          "uk": "ˈmɒdn",
+          "us": "ˈmɑːdərn"
+        },
+        {
+          "word": "world",
+          "uk": "wɜːld",
+          "us": "wɝːld"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "reached",
+          "uk": "riːtʃt",
+          "us": "riːtʃt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "population",
+          "uk": "ˌpɒpjuˈleɪʃn",
+          "us": "ˌpɑːpjuˈleɪʃn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "million",
+          "uk": "ˈmɪljən",
+          "us": "ˈmɪljən"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "London is a very old city,",
+      "vietnamese": "London là một thành phố rất cổ,",
+      "audio": "dictation/short-stories/192-london/07.mp3",
+      "pronunciations": [
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "old",
+          "uk": "əʊld",
+          "us": "oʊld"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "and many of its neighborhoods maintain their distinct character.",
+      "vietnamese": "và nhiều khu dân cư ở đây vẫn giữ được nét riêng.",
+      "audio": "dictation/short-stories/192-london/08.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "neighborhoods",
+          "uk": "ˈneɪbəhʊdz",
+          "us": "ˈneɪbərhʊdz"
+        },
+        {
+          "word": "maintain",
+          "uk": "meɪnˈteɪn",
+          "us": "meɪnˈteɪn"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "distinct",
+          "uk": "dɪˈstɪŋkt",
+          "us": "dɪˈstɪŋkt"
+        },
+        {
+          "word": "character",
+          "uk": "ˈkærəktə",
+          "us": "ˈkærəktər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "One of the most famous parts of London is the East End,",
+      "vietnamese": "Một trong những khu nổi tiếng nhất của London là khu East End,",
+      "audio": "dictation/short-stories/192-london/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "famous",
+          "uk": "ˈfeɪməs",
+          "us": "ˈfeɪməs"
+        },
+        {
+          "word": "parts",
+          "uk": "pɑːts",
+          "us": "pɑːrts"
+        },
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "East",
+          "uk": "iːst",
+          "us": "iːst"
+        },
+        {
+          "word": "End",
+          "uk": "end",
+          "us": "end"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "where people speak with an accent known as \"Cockney\".",
+      "vietnamese": "nơi người dân nói với giọng gọi là giọng \"Cockney\".",
+      "audio": "dictation/short-stories/192-london/10.mp3",
+      "pronunciations": [
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "speak",
+          "uk": "spiːk",
+          "us": "spiːk"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "accent",
+          "uk": "ˈæksənt",
+          "us": "ˈæksent"
+        },
+        {
+          "word": "known",
+          "uk": "nəʊn",
+          "us": "noʊn"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "Cockney",
+          "uk": "ˈkɒkni",
+          "us": "ˈkɑːkni"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "One of the features of the Cockney accent is that the letter \"h\" is often not pronounced.",
+      "vietnamese": "Một đặc điểm của giọng Cockney là chữ \"h\" thường không được phát âm.",
+      "audio": "dictation/short-stories/192-london/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "features",
+          "uk": "ˈfiːtʃəz",
+          "us": "ˈfiːtʃərz"
+        },
+        {
+          "word": "Cockney",
+          "uk": "ˈkɒkni",
+          "us": "ˈkɑːkni"
+        },
+        {
+          "word": "accent",
+          "uk": "ˈæksənt",
+          "us": "ˈæksent"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "letter",
+          "uk": "ˈletə",
+          "us": "ˈletər"
+        },
+        {
+          "word": "h",
+          "uk": "eɪtʃ",
+          "us": "eɪtʃ"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "pronounced",
+          "uk": "prəˈnaʊnst",
+          "us": "prəˈnaʊnst"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "London's population is very cosmopolitan.",
+      "vietnamese": "Dân cư London rất đa dạng, mang tính quốc tế.",
+      "audio": "dictation/short-stories/192-london/12.mp3",
+      "pronunciations": [
+        {
+          "word": "London's",
+          "uk": "ˈlʌndənz",
+          "us": "ˈlʌndənz"
+        },
+        {
+          "word": "population",
+          "uk": "ˌpɒpjuˈleɪʃn",
+          "us": "ˌpɑːpjuˈleɪʃn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "cosmopolitan",
+          "uk": "ˌkɒzməˈpɒlɪtən",
+          "us": "ˌkɑːzməˈpɑːlɪtən"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The city contains, in addition to people of English background,",
+      "vietnamese": "Ngoài người gốc Anh, thành phố còn có",
+      "audio": "dictation/short-stories/192-london/13.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "contains",
+          "uk": "kənˈteɪnz",
+          "us": "kənˈteɪnz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "addition",
+          "uk": "əˈdɪʃn",
+          "us": "əˈdɪʃn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "English",
+          "uk": "ˈɪŋɡlɪʃ",
+          "us": "ˈɪŋɡlɪʃ"
+        },
+        {
+          "word": "background",
+          "uk": "ˈbækɡraʊnd",
+          "us": "ˈbækɡraʊnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "large communities of South Asian, Chinese, African, and Caribbean people.",
+      "vietnamese": "những cộng đồng lớn người Nam Á, người Hoa, người châu Phi và người vùng Caribe.",
+      "audio": "dictation/short-stories/192-london/14.mp3",
+      "pronunciations": [
+        {
+          "word": "large",
+          "uk": "lɑːdʒ",
+          "us": "lɑːrdʒ"
+        },
+        {
+          "word": "communities",
+          "uk": "kəˈmjuːnətiz",
+          "us": "kəˈmjuːnətiz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "South",
+          "uk": "saʊθ",
+          "us": "saʊθ"
+        },
+        {
+          "word": "Asian",
+          "uk": "ˈeɪʒn",
+          "us": "ˈeɪʒn"
+        },
+        {
+          "word": "Chinese",
+          "uk": "ˌtʃaɪˈniːz",
+          "us": "ˌtʃaɪˈniːz"
+        },
+        {
+          "word": "African",
+          "uk": "ˈæfrɪkən",
+          "us": "ˈæfrɪkən"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Caribbean",
+          "uk": "ˌkærɪˈbiːən",
+          "us": "ˌkærɪˈbiːən"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Most of these people have their origins in countries that belong to the British Commonwealth of Nations.",
+      "vietnamese": "Hầu hết những người này có gốc gác từ các nước thuộc Khối thịnh vượng chung Anh.",
+      "audio": "dictation/short-stories/192-london/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "origins",
+          "uk": "ˈɒrɪdʒɪnz",
+          "us": "ˈɔːrɪdʒɪnz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "countries",
+          "uk": "ˈkʌntriz",
+          "us": "ˈkʌntriz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "belong",
+          "uk": "bɪˈlɒŋ",
+          "us": "bɪˈlɔːŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "British",
+          "uk": "ˈbrɪtɪʃ",
+          "us": "ˈbrɪtɪʃ"
+        },
+        {
+          "word": "Commonwealth",
+          "uk": "ˈkɒmənwelθ",
+          "us": "ˈkɑːmənwelθ"
+        },
+        {
+          "word": "Nations",
+          "uk": "ˈneɪʃnz",
+          "us": "ˈneɪʃnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Many of the most famous buildings in London are located in a small central area.",
+      "vietnamese": "Nhiều tòa nhà nổi tiếng nhất London nằm trong một khu trung tâm nhỏ.",
+      "audio": "dictation/short-stories/192-london/16.mp3",
+      "pronunciations": [
+        {
+          "word": "Many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "famous",
+          "uk": "ˈfeɪməs",
+          "us": "ˈfeɪməs"
+        },
+        {
+          "word": "buildings",
+          "uk": "ˈbɪldɪŋz",
+          "us": "ˈbɪldɪŋz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "located",
+          "uk": "ləʊˈkeɪtɪd",
+          "us": "ˈloʊkeɪtɪd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "small",
+          "uk": "smɔːl",
+          "us": "smɑːl"
+        },
+        {
+          "word": "central",
+          "uk": "ˈsentrəl",
+          "us": "ˈsentrəl"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "This area contains several huge churches, including Westminster Abbey,",
+      "vietnamese": "Khu này có nhiều nhà thờ lớn, trong đó có Tu viện Westminster,",
+      "audio": "dictation/short-stories/192-london/17.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "contains",
+          "uk": "kənˈteɪnz",
+          "us": "kənˈteɪnz"
+        },
+        {
+          "word": "several",
+          "uk": "ˈsevrəl",
+          "us": "ˈsevrəl"
+        },
+        {
+          "word": "huge",
+          "uk": "hjuːdʒ",
+          "us": "hjuːdʒ"
+        },
+        {
+          "word": "churches",
+          "uk": "ˈtʃɜːtʃɪz",
+          "us": "ˈtʃɝːtʃɪz"
+        },
+        {
+          "word": "including",
+          "uk": "ɪnˈkluːdɪŋ",
+          "us": "ɪnˈkluːdɪŋ"
+        },
+        {
+          "word": "Westminster",
+          "uk": "ˈwestmɪnstə",
+          "us": "ˈwestmɪnstər"
+        },
+        {
+          "word": "Abbey",
+          "uk": "ˈæbi",
+          "us": "ˈæbi"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "where many famous people are buried.",
+      "vietnamese": "nơi an táng nhiều người nổi tiếng.",
+      "audio": "dictation/short-stories/192-london/18.mp3",
+      "pronunciations": [
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "famous",
+          "uk": "ˈfeɪməs",
+          "us": "ˈfeɪməs"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "buried",
+          "uk": "ˈberid",
+          "us": "ˈberid"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Another famous church is St. Paul's Cathedral,",
+      "vietnamese": "Một nhà thờ nổi tiếng khác là Nhà thờ chính tòa Thánh Paul,",
+      "audio": "dictation/short-stories/192-london/19.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "St",
+          "spelling": "saint"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "famous",
+          "uk": "ˈfeɪməs",
+          "us": "ˈfeɪməs"
+        },
+        {
+          "word": "church",
+          "uk": "tʃɜːtʃ",
+          "us": "tʃɝːtʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "St",
+          "uk": "sənt",
+          "us": "seɪnt"
+        },
+        {
+          "word": "Paul's",
+          "uk": "pɔːlz",
+          "us": "pɔːlz"
+        },
+        {
+          "word": "Cathedral",
+          "uk": "kəˈθiːdrəl",
+          "us": "kəˈθiːdrəl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "which was rebuilt after the original was destroyed by fire in the year 1665.",
+      "vietnamese": "được xây lại sau khi nhà thờ ban đầu bị lửa thiêu rụi vào năm 1665.",
+      "audio": "dictation/short-stories/192-london/20.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "rebuilt",
+          "uk": "ˌriːˈbɪlt",
+          "us": "ˌriːˈbɪlt"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "original",
+          "uk": "əˈrɪdʒənl",
+          "us": "əˈrɪdʒənl"
+        },
+        {
+          "word": "destroyed",
+          "uk": "dɪˈstrɔɪd",
+          "us": "dɪˈstrɔɪd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "fire",
+          "uk": "ˈfaɪə",
+          "us": "ˈfaɪər"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The Houses of Parliament are also found in central London.",
+      "vietnamese": "Tòa nhà Quốc hội cũng nằm ở trung tâm London.",
+      "audio": "dictation/short-stories/192-london/21.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Houses",
+          "uk": "ˈhaʊzɪz",
+          "us": "ˈhaʊzɪz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Parliament",
+          "uk": "ˈpɑːləmənt",
+          "us": "ˈpɑːrləmənt"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "central",
+          "uk": "ˈsentrəl",
+          "us": "ˈsentrəl"
+        },
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "These buildings are famous for their Gothic architecture",
+      "vietnamese": "Những tòa nhà này nổi tiếng với kiến trúc Gothic",
+      "audio": "dictation/short-stories/192-london/22.mp3",
+      "pronunciations": [
+        {
+          "word": "These",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "buildings",
+          "uk": "ˈbɪldɪŋz",
+          "us": "ˈbɪldɪŋz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "famous",
+          "uk": "ˈfeɪməs",
+          "us": "ˈfeɪməs"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "Gothic",
+          "uk": "ˈɡɒθɪk",
+          "us": "ˈɡɑːθɪk"
+        },
+        {
+          "word": "architecture",
+          "uk": "ˈɑːkɪtektʃə",
+          "us": "ˈɑːrkɪtektʃər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "and for the sound of the large clock, known as \"Big Ben\".",
+      "vietnamese": "và với tiếng chuông của chiếc đồng hồ lớn gọi là \"Big Ben\".",
+      "audio": "dictation/short-stories/192-london/23.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "large",
+          "uk": "lɑːdʒ",
+          "us": "lɑːrdʒ"
+        },
+        {
+          "word": "clock",
+          "uk": "klɒk",
+          "us": "klɑːk"
+        },
+        {
+          "word": "known",
+          "uk": "nəʊn",
+          "us": "noʊn"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "Big",
+          "uk": "bɪɡ",
+          "us": "bɪɡ"
+        },
+        {
+          "word": "Ben",
+          "uk": "ben",
+          "us": "ben"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The Tower of London, which was formerly used as a prison, is now a popular tourist attraction.",
+      "vietnamese": "Tháp London, trước đây từng được dùng làm nhà tù, nay là một điểm du lịch nổi tiếng.",
+      "audio": "dictation/short-stories/192-london/24.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Tower",
+          "uk": "ˈtaʊə",
+          "us": "ˈtaʊər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "formerly",
+          "uk": "ˈfɔːməli",
+          "us": "ˈfɔːrmərli"
+        },
+        {
+          "word": "used",
+          "uk": "juːzd",
+          "us": "juːzd"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "prison",
+          "uk": "ˈprɪzn",
+          "us": "ˈprɪzn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "popular",
+          "uk": "ˈpɒpjələ",
+          "us": "ˈpɑːpjəlɚ"
+        },
+        {
+          "word": "tourist",
+          "uk": "ˈtʊərɪst",
+          "us": "ˈtʊrɪst"
+        },
+        {
+          "word": "attraction",
+          "uk": "əˈtrækʃn",
+          "us": "əˈtrækʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Buckingham Palace, the residence of the royal family,",
+      "vietnamese": "Cung điện Buckingham, nơi ở của hoàng gia,",
+      "audio": "dictation/short-stories/192-london/25.mp3",
+      "pronunciations": [
+        {
+          "word": "Buckingham",
+          "uk": "ˈbʌkɪŋəm",
+          "us": "ˈbʌkɪŋəm"
+        },
+        {
+          "word": "Palace",
+          "uk": "ˈpæləs",
+          "us": "ˈpæləs"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "residence",
+          "uk": "ˈrezɪdəns",
+          "us": "ˈrezɪdəns"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "royal",
+          "uk": "ˈrɔɪəl",
+          "us": "ˈrɔɪəl"
+        },
+        {
+          "word": "family",
+          "uk": "ˈfæməli",
+          "us": "ˈfæməli"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "was first opened for public viewing during the 1990s.",
+      "vietnamese": "lần đầu tiên mở cửa cho công chúng tham quan vào những năm 1990.",
+      "audio": "dictation/short-stories/192-london/26.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "opened",
+          "uk": "ˈəʊpənd",
+          "us": "ˈoʊpənd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "public",
+          "uk": "ˈpʌblɪk",
+          "us": "ˈpʌblɪk"
+        },
+        {
+          "word": "viewing",
+          "uk": "ˈvjuːɪŋ",
+          "us": "ˈvjuːɪŋ"
+        },
+        {
+          "word": "during",
+          "uk": "ˈdjʊərɪŋ",
+          "us": "ˈdʊrɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "1990s",
+          "uk": "ˌnaɪnˈtiːn ˈnaɪntiz",
+          "us": "ˌnaɪnˈtiːn ˈnaɪntiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "London is also famous for its many impressive museums, art galleries, and theatres.",
+      "vietnamese": "London cũng nổi tiếng với nhiều bảo tàng, phòng tranh và nhà hát ấn tượng.",
+      "audio": "dictation/short-stories/192-london/27.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "theatres",
+          "spelling": "theaters"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "famous",
+          "uk": "ˈfeɪməs",
+          "us": "ˈfeɪməs"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "impressive",
+          "uk": "ɪmˈpresɪv",
+          "us": "ɪmˈpresɪv"
+        },
+        {
+          "word": "museums",
+          "uk": "mjuˈziːəmz",
+          "us": "mjuˈziːəmz"
+        },
+        {
+          "word": "art",
+          "uk": "ɑːt",
+          "us": "ɑːrt"
+        },
+        {
+          "word": "galleries",
+          "uk": "ˈɡæləriz",
+          "us": "ˈɡæləriz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "theatres",
+          "uk": "ˈθɪətəz",
+          "us": "ˈθiːətərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "For example, the British Museum contains priceless objects from all parts of the world.",
+      "vietnamese": "Ví dụ, Bảo tàng Anh lưu giữ những hiện vật vô giá từ khắp nơi trên thế giới.",
+      "audio": "dictation/short-stories/192-london/28.mp3",
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "example",
+          "uk": "ɪɡˈzɑːmpl",
+          "us": "ɪɡˈzæmpl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "British",
+          "uk": "ˈbrɪtɪʃ",
+          "us": "ˈbrɪtɪʃ"
+        },
+        {
+          "word": "Museum",
+          "uk": "mjuˈziːəm",
+          "us": "mjuˈziːəm"
+        },
+        {
+          "word": "contains",
+          "uk": "kənˈteɪnz",
+          "us": "kənˈteɪnz"
+        },
+        {
+          "word": "priceless",
+          "uk": "ˈpraɪsləs",
+          "us": "ˈpraɪsləs"
+        },
+        {
+          "word": "objects",
+          "uk": "ˈɒbdʒɪkts",
+          "us": "ˈɑːbdʒekts"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "parts",
+          "uk": "pɑːts",
+          "us": "pɑːrts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "world",
+          "uk": "wɜːld",
+          "us": "wɝːld"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The National Gallery holds a great collection of artistic masterpieces.",
+      "vietnamese": "Phòng trưng bày Quốc gia có một bộ sưu tập lớn những kiệt tác nghệ thuật.",
+      "audio": "dictation/short-stories/192-london/29.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "National",
+          "uk": "ˈnæʃnəl",
+          "us": "ˈnæʃnəl"
+        },
+        {
+          "word": "Gallery",
+          "uk": "ˈɡæləri",
+          "us": "ˈɡæləri"
+        },
+        {
+          "word": "holds",
+          "uk": "həʊldz",
+          "us": "hoʊldz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "collection",
+          "uk": "kəˈlekʃn",
+          "us": "kəˈlekʃn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "artistic",
+          "uk": "ɑːˈtɪstɪk",
+          "us": "ɑːrˈtɪstɪk"
+        },
+        {
+          "word": "masterpieces",
+          "uk": "ˈmɑːstəpiːsɪz",
+          "us": "ˈmæstərpiːsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The Globe Theatre has been rebuilt to appear as it did during the time of Shakespeare.",
+      "vietnamese": "Nhà hát Globe đã được xây lại để trông giống như thời Shakespeare.",
+      "audio": "dictation/short-stories/192-london/30.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Theatre",
+          "spelling": "theater"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Globe",
+          "uk": "ɡləʊb",
+          "us": "ɡloʊb"
+        },
+        {
+          "word": "Theatre",
+          "uk": "ˈθɪətə",
+          "us": "ˈθiːətər"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "rebuilt",
+          "uk": "ˌriːˈbɪlt",
+          "us": "ˌriːˈbɪlt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "appear",
+          "uk": "əˈpɪə",
+          "us": "əˈpɪr"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "during",
+          "uk": "ˈdjʊərɪŋ",
+          "us": "ˈdʊrɪŋ"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Shakespeare",
+          "uk": "ˈʃeɪkspɪə",
+          "us": "ˈʃeɪkspɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Despite its age, London remains a vibrant and busy city.",
+      "vietnamese": "Dù lâu đời, London vẫn là một thành phố sôi động và nhộn nhịp.",
+      "audio": "dictation/short-stories/192-london/31.mp3",
+      "pronunciations": [
+        {
+          "word": "Despite",
+          "uk": "dɪˈspaɪt",
+          "us": "dɪˈspaɪt"
+        },
+        {
+          "word": "its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "age",
+          "uk": "eɪdʒ",
+          "us": "eɪdʒ"
+        },
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "remains",
+          "uk": "rɪˈmeɪnz",
+          "us": "rɪˈmeɪnz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "vibrant",
+          "uk": "ˈvaɪbrənt",
+          "us": "ˈvaɪbrənt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "busy",
+          "uk": "ˈbɪzi",
+          "us": "ˈbɪzi"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Most of the cultural and financial institutions in England are located in London,",
+      "vietnamese": "Hầu hết các tổ chức văn hóa và tài chính của nước Anh đặt tại London,",
+      "audio": "dictation/short-stories/192-london/32.mp3",
+      "pronunciations": [
+        {
+          "word": "Most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "cultural",
+          "uk": "ˈkʌltʃərəl",
+          "us": "ˈkʌltʃərəl"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "financial",
+          "uk": "faɪˈnænʃl",
+          "us": "faɪˈnænʃl"
+        },
+        {
+          "word": "institutions",
+          "uk": "ˌɪnstɪˈtjuːʃnz",
+          "us": "ˌɪnstɪˈtuːʃnz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "England",
+          "uk": "ˈɪŋɡlənd",
+          "us": "ˈɪŋɡlənd"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "located",
+          "uk": "ləʊˈkeɪtɪd",
+          "us": "ˈloʊkeɪtɪd"
+        },
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "and the city attracts many young people from other parts of England and around the world.",
+      "vietnamese": "và thành phố thu hút nhiều người trẻ từ những nơi khác ở Anh và khắp thế giới.",
+      "audio": "dictation/short-stories/192-london/33.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "attracts",
+          "uk": "əˈtrækts",
+          "us": "əˈtrækts"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "young",
+          "uk": "jʌŋ",
+          "us": "jʌŋ"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "parts",
+          "uk": "pɑːts",
+          "us": "pɑːrts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "England",
+          "uk": "ˈɪŋɡlənd",
+          "us": "ˈɪŋɡlənd"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        },
+        {
+          "word": "world",
+          "uk": "wɜːld",
+          "us": "wɝːld"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Of course, London is popular with tourists who come to see the many attractions of this city.",
+      "vietnamese": "Dĩ nhiên, London rất được du khách yêu thích, họ đến để ngắm nhiều điểm hấp dẫn của thành phố này.",
+      "audio": "dictation/short-stories/192-london/34.mp3",
+      "pronunciations": [
+        {
+          "word": "Of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "popular",
+          "uk": "ˈpɒpjələ",
+          "us": "ˈpɑːpjəlɚ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "tourists",
+          "uk": "ˈtʊərɪsts",
+          "us": "ˈtʊrɪsts"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "attractions",
+          "uk": "əˈtrækʃnz",
+          "us": "əˈtrækʃnz"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        }
+      ]
+    }
+  ]
+}
