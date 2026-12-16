@@ -1,6 +1,17 @@
 import Link from "next/link";
 import { Fragment, type ReactNode } from "react";
-import { Bookmark, GraduationCap, Headphones, House, Library, type LucideIcon } from "lucide-react";
+import {
+  Bookmark,
+  ChartColumn,
+  GraduationCap,
+  Headphones,
+  House,
+  Languages,
+  Library,
+  Settings,
+  Users,
+  type LucideIcon,
+} from "lucide-react";
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -22,6 +33,14 @@ export const DICTATION: Crumb = { label: "Luyện chính tả", href: "/luyen-ch
 export const VOCABULARY: Crumb = { label: "Từ vựng", href: "/tu-vung", icon: Library };
 /** The Learner's own Word Lists, under Từ vựng. */
 export const MY_LISTS: Crumb = { label: "Sổ tay từ vựng", href: MY_LISTS_PATH, icon: Bookmark };
+export const FRIENDS: Crumb = { label: "Bạn bè", href: "/ban-be", icon: Users };
+export const TRANSLATION: Crumb = {
+  label: "Luyện dịch theo bài",
+  href: "/hoc/luyen-dich/theo-bai",
+  icon: Languages,
+};
+export const PROGRESS: Crumb = { label: "Tiến độ", href: "/hoc/tien-do", icon: ChartColumn };
+export const SETTINGS: Crumb = { label: "Cài đặt", href: "/hoc/cai-dat", icon: Settings };
 export function courseCrumb(course: { slug: string; title: string }): Crumb {
   return { label: course.title, href: `/tu-vung/${course.slug}`, icon: GraduationCap };
 }
