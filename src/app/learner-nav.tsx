@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Suspense, type ReactNode } from "react";
 import {
+  BookOpenText,
   ChartColumn,
   Headphones,
   House,
@@ -50,6 +51,13 @@ const ITEMS: NavItem[] = [
     short: "Chính tả",
     icon: Headphones,
     matches: (p) => p.startsWith("/luyen-chinh-ta"),
+  },
+  {
+    href: "/ngu-phap",
+    label: "Ngữ pháp",
+    short: "Ngữ pháp",
+    icon: BookOpenText,
+    matches: (p) => p.startsWith("/ngu-phap"),
   },
   {
     href: "/hoc/luyen-dich/theo-bai",
@@ -176,7 +184,7 @@ function TabBarItems({ pathname }: { pathname: string | null }) {
       aria-label="Điều hướng"
       className="fixed inset-x-0 bottom-0 z-20 border-t bg-card/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-sm md:hidden"
     >
-      <ul className="mx-auto grid max-w-lg grid-cols-4">
+      <ul className="mx-auto grid max-w-lg grid-cols-5">
         {ITEMS.filter((item) => !item.sidebarOnly).map((item) => {
           if (item.soon) {
             return (
