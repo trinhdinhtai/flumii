@@ -34,6 +34,7 @@ export function RelationshipButton({
   status,
   size = "default",
   canUnfriend = true,
+  quiet = false,
   onStatusChange,
 }: {
   learnerId: string;
@@ -43,6 +44,11 @@ export function RelationshipButton({
   size?: "default" | "sm";
   /** Whether a friend comes with Huỷ kết bạn; a list kept short leaves it out. */
   canUnfriend?: boolean;
+  /**
+   * Whether Kết bạn steps back to an outline button: in a list of many,
+   * where amber would mark every row (DESIGN.md, The One Amber Rule).
+   */
+  quiet?: boolean;
   /** Told the new status once an action succeeds, for a list that keeps its own. */
   onStatusChange?: (status: RelationshipStatus) => void;
 }) {
@@ -70,6 +76,7 @@ export function RelationshipButton({
         {status === "none" && (
           <Button
             size={size}
+            variant={quiet ? "outline" : "default"}
             disabled={pending}
             onClick={() => run(sendFriendRequestAction)}
             aria-label={`Kết bạn với ${name}`}

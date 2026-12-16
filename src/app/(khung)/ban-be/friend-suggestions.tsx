@@ -62,6 +62,7 @@ export function FriendSuggestionList({
               name={suggestion.name}
               status={statuses[suggestion.learnerId] ?? "none"}
               size="sm"
+              quiet
               onStatusChange={(status) =>
                 setStatuses((current) => ({ ...current, [suggestion.learnerId]: status }))
               }

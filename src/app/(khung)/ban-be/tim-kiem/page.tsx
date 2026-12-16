@@ -89,6 +89,7 @@ async function Results({ query }: { query: string }) {
               status={found.status}
               size="sm"
               canUnfriend={false}
+              quiet
             />
           </li>
         ))}
