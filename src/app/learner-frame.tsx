@@ -15,7 +15,8 @@ import {
 import { core } from "@/server/core";
 import { loadBell } from "@/server/notification-bell";
 import { requireLearner } from "@/server/session";
-import { SidebarNav, TabBar } from "./learner-nav";
+import { FrameScroll } from "./frame-scroll";
+import { FriendsNav, SidebarNav, TabBar } from "./learner-nav";
 import { profilePath } from "./nguoi-hoc/profile-path";
 import { LearnerSidebarProvider, SidebarToggle } from "./learner-sidebar";
 
@@ -51,6 +52,10 @@ export function LearnerFrame({
                   <DueBadge />
                 </Suspense>
               }
+            />
+          </SidebarGroup>
+          <SidebarGroup className="mt-auto px-3">
+            <FriendsNav
               requestBadge={
                 <Suspense>
                   <RequestBadge />
@@ -66,7 +71,8 @@ export function LearnerFrame({
         </SidebarFooter>
       </Sidebar>
 
-      <SidebarInset className="pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:pb-0 md:peer-data-[variant=inset]:shadow-none md:peer-data-[variant=inset]:ring-1 md:peer-data-[variant=inset]:ring-foreground/10">
+      {/* As tall as the screen less its margins from `md` up, where only FrameScroll scrolls. */}
+      <SidebarInset className="min-w-0 pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:h-[calc(100svh-(--spacing(4)))] md:overflow-hidden md:pb-0 md:peer-data-[variant=inset]:shadow-none md:peer-data-[variant=inset]:ring-1 md:peer-data-[variant=inset]:ring-foreground/10">
         {/* Stays at the top as the page scrolls, like the tab bar at the bottom. */}
         <header className="sticky top-0 z-20 flex items-center justify-between border-b bg-card/95 px-4 pt-[max(0.625rem,env(safe-area-inset-top))] pb-2.5 backdrop-blur-sm md:hidden">
           <Brand />
@@ -79,25 +85,33 @@ export function LearnerFrame({
             </Suspense>
           </div>
         </header>
-        {/*
-         * The panel's own bar: the button that brings a closed sidebar back,
-         * then whatever the page puts beside it. Phones have no button, so
-         * there the bar shows only when the page puts something in it.
-         */}
-        <div className="hidden min-w-0 items-center gap-3 px-4 pt-6 sm:px-6 has-data-thanh:flex md:flex md:px-8 md:pt-5">
-          <SidebarToggle className="hidden md:inline-flex" />
-          {/* A page's bar may wait on data; it streams in beside the button. */}
-          <Suspense>{bar}</Suspense>
-          {/* Phones have the bell in the header instead. */}
-          <div className="ml-auto hidden md:block">
-            <Suspense fallback={<Skeleton className="size-9 rounded-lg" />}>
-              <Notifications />
-            </Suspense>
+        <FrameScroll>
+          {/*
+           * The panel's own bar: the button that brings a closed sidebar back,
+           * then whatever the page puts beside it. Phones have no button, so
+           * there the bar shows only when the page puts something in it.
+           * From `md` up it stays as the page scrolls under it, with a rule as
+           * wide as the page. It is inside what scrolls, so the scrollbar
+           * takes the same room from both.
+           */}
+          <div className="hidden px-4 pt-6 sm:px-6 has-data-thanh:block md:sticky md:top-0 md:z-20 md:block md:bg-background md:px-10 md:pt-0">
+            <div className="flex min-w-0 items-center gap-3 md:border-b md:py-3">
+              {/* Out by its padding, so its icon lines up with the page. */}
+              <SidebarToggle className="hidden md:-ml-2 md:inline-flex" />
+              {/* A page's bar may wait on data; it streams in beside the button. */}
+              <Suspense>{bar}</Suspense>
+              {/* Phones have the bell in the header instead. */}
+              <div className="ml-auto hidden md:-mr-2 md:block">
+                <Suspense fallback={<Skeleton className="size-9 rounded-lg" />}>
+                  <Notifications />
+                </Suspense>
+              </div>
+            </div>
           </div>
-        </div>
-        <div className="flex w-full flex-1 flex-col px-4 py-6 sm:px-6 md:px-10 md:pt-4 md:pb-10">
-          {children}
-        </div>
+          <div className="flex w-full flex-1 flex-col px-4 py-6 sm:px-6 md:px-10 md:pb-10">
+            {children}
+          </div>
+        </FrameScroll>
       </SidebarInset>
       <TabBar />
     </LearnerSidebarProvider>

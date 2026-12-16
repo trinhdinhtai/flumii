@@ -30,10 +30,11 @@ type NavItem = {
   matches: (pathname: string) => boolean;
   /** Not finished yet: shown dimmed, not a link. */
   soon?: boolean;
-  /** Only in the sidebar: phones reach Bạn bè from the account menu, and have no room for Luyện dịch yet. */
+  /** Only in the sidebar: phones have no room for Luyện dịch yet. */
   sidebarOnly?: boolean;
 };
 
+/** The places to study. */
 const ITEMS: NavItem[] = [
   { href: "/", label: "Trang chủ", short: "Trang chủ", icon: House, matches: (p) => p === "/" },
   {
@@ -67,49 +68,61 @@ const ITEMS: NavItem[] = [
     matches: (p) => p.startsWith("/hoc/tien-do"),
     soon: true,
   },
-  {
-    href: "/ban-be",
-    label: "Bạn bè",
-    short: "Bạn bè",
-    icon: Users,
-    matches: (p) => p.startsWith("/ban-be"),
-    sidebarOnly: true,
-  },
 ];
+
+/** Not a place to study, so apart from them. Phones reach it from the account menu. */
+const FRIENDS: NavItem = {
+  href: "/ban-be",
+  label: "Bạn bè",
+  short: "Bạn bè",
+  icon: Users,
+  matches: (p) => p.startsWith("/ban-be"),
+};
 
 /*
  * Below a page with a dynamic param, such as a Deck, the pathname is only
  * known at request time. Until then the menus show no current place.
  */
 
-type Badges = {
-  /** On Từ vựng: how many Cards Ôn tập has due today. */
-  dueBadge?: ReactNode;
-  /** On Bạn bè: how many Friend Requests wait for an answer. */
-  requestBadge?: ReactNode;
-};
+/** Items of the sidebar, with the badge of each by its href. */
+type SidebarItems = { items: NavItem[]; badges: Record<string, ReactNode> };
 
-/** The Learner's places, as the menu of the desktop sidebar, with their badges. */
-export function SidebarNav(badges: Badges) {
+/** The places to study, as the menu of the desktop sidebar. */
+export function SidebarNav({ dueBadge }: {
+  /** On Từ vựng: how many Cards Ôn tập has due today. */
+  dueBadge: ReactNode;
+}) {
+  return <SidebarItemsMenu items={ITEMS} badges={{ "/tu-vung": dueBadge }} />;
+}
+
+/** Bạn bè, as a menu of its own at the foot of the desktop sidebar. */
+export function FriendsNav({ requestBadge }: {
+  /** How many Friend Requests wait for an answer. */
+  requestBadge: ReactNode;
+}) {
+  return <SidebarItemsMenu items={[FRIENDS]} badges={{ [FRIENDS.href]: requestBadge }} />;
+}
+
+function SidebarItemsMenu(props: SidebarItems) {
   return (
-    <Suspense fallback={<SidebarMenuItems pathname={null} {...badges} />}>
-      <CurrentSidebarMenuItems {...badges} />
+    <Suspense fallback={<SidebarMenuItems pathname={null} {...props} />}>
+      <CurrentSidebarMenuItems {...props} />
     </Suspense>
   );
 }
 
-function CurrentSidebarMenuItems(badges: Badges) {
-  return <SidebarMenuItems pathname={usePathname()} {...badges} />;
+function CurrentSidebarMenuItems(props: SidebarItems) {
+  return <SidebarMenuItems pathname={usePathname()} {...props} />;
 }
 
 function SidebarMenuItems({
   pathname,
-  dueBadge,
-  requestBadge,
-}: Badges & { pathname: string | null }) {
+  items,
+  badges,
+}: SidebarItems & { pathname: string | null }) {
   return (
     <SidebarMenu className="gap-1">
-      {ITEMS.map((item) => {
+      {items.map((item) => {
         if (item.soon) {
           return (
             <SidebarMenuItem key={item.href}>
@@ -136,8 +149,7 @@ function SidebarMenuItems({
               <item.icon aria-hidden />
               <span>{item.label}</span>
             </SidebarMenuButton>
-            {item.href === "/tu-vung" && dueBadge}
-            {item.href === "/ban-be" && requestBadge}
+            {badges[item.href]}
           </SidebarMenuItem>
         );
       })}
