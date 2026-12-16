@@ -31,9 +31,21 @@ export function FriendSuggestionList({
   const [statuses, setStatuses] = useState<Record<string, RelationshipStatus>>({});
   return (
     <section aria-labelledby="co-the-biet" className="flex flex-col gap-3">
-      <h2 id="co-the-biet" className="font-medium">
-        Những người bạn có thể biết
-      </h2>
+      <div className="flex items-center justify-between gap-2">
+        <h2 id="co-the-biet" className="font-medium">
+          Những người bạn có thể biết
+        </h2>
+        {shown.length < all.length && (
+          <Button
+            variant="ghost"
+            size="sm"
+            className="-my-1 -mr-2 shrink-0"
+            onClick={() => setExpanded(true)}
+          >
+            Xem thêm
+          </Button>
+        )}
+      </div>
       <ul className="flex flex-col divide-y rounded-xl bg-card ring-1 ring-foreground/10">
         {shown.map((suggestion) => (
           <li key={suggestion.learnerId} className="flex items-center gap-3 px-4 py-3">
@@ -69,11 +81,6 @@ export function FriendSuggestionList({
           </li>
         ))}
       </ul>
-      {shown.length < all.length && (
-        <Button variant="ghost" size="sm" className="self-start" onClick={() => setExpanded(true)}>
-          Xem thêm
-        </Button>
-      )}
     </section>
   );
 }

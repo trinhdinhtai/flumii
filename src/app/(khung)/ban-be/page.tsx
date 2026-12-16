@@ -43,7 +43,7 @@ type Props = PageProps<"/ban-be">;
  */
 export default function FriendsPage({ searchParams }: Props) {
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start lg:gap-x-8">
+    <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-x-8">
       <div className="flex min-w-0 flex-col gap-4">
         {/* The box reads the address, which only the request knows. */}
         <Suspense fallback={<Skeleton className="h-9 w-full rounded-lg" />}>
