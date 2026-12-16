@@ -517,6 +517,14 @@ describe("Curated Deck import", () => {
       ]);
     });
 
+    it("rejects a Course with the slug of a page of the app", async () => {
+      const { core } = await createTestCore({ now });
+
+      expect(
+        await problemsOf(core.importContent({ courses: [courseFile("tu-dien")], decks: [] })),
+      ).toEqual(['courses/tu-dien.json: slug: "tu-dien" is a page of the app']);
+    });
+
     it("rejects the same Word twice in a Deck, repeated Deck and Course slugs, and two Decks of one Course, level and Topic", async () => {
       const { core } = await createTestCore({ now });
 
