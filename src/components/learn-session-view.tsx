@@ -16,6 +16,7 @@ import {
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
+import { Kbd } from "@/components/ui/kbd";
 import { cn } from "@/lib/utils";
 import { useSwipe } from "@/hooks/use-swipe";
 import type { Accent, LessonResult, LibraryWord } from "@/core";
@@ -537,7 +538,10 @@ function WordStep({
         <Icon aria-hidden className="size-6" />
       </TooltipTrigger>
       <TooltipContent>
-        {label} <span className="pointer-coarse:hidden">({side === "back" ? "←" : "→"})</span>
+        {label}
+        <Kbd aria-hidden className="pointer-coarse:hidden">
+          {side === "back" ? "←" : "→"}
+        </Kbd>
       </TooltipContent>
     </Tooltip>
   );
