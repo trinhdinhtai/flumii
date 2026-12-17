@@ -5,13 +5,7 @@ import { ChevronRight, PenLine } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { PageSkeleton } from "@/components/loading";
 import { Skeleton } from "@/components/ui/skeleton";
-import {
-  isWritingLevel,
-  isWritingType,
-  WRITING_TOPICS,
-  WRITING_TYPES,
-  type WritingPromptToWrite,
-} from "@/core";
+import { isWritingLevel, WRITING_TOPICS, type WritingPromptToWrite } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import {
@@ -19,6 +13,7 @@ import {
   WRITING_TOPIC_NAMES,
   WRITING_TYPE_NAMES,
   writingPromptPath,
+  writingTypeFromParam,
 } from "@/app/hoc/luyen-viet/labels";
 import { WritingFilters } from "./writing-filters";
 
@@ -55,26 +50,15 @@ function first(value: string | string[] | undefined) {
 
 async function PromptList({ searchParams }: { searchParams: SearchParams }) {
   const [{ learner }, params] = await Promise.all([requireLearner(), searchParams]);
-  const level = first(params["trinh-do"]);
-  const type = first(params["dang-bai"]);
-  const prompts = await core.writingPromptsToWrite(learner.id, {
-    level: isWritingLevel(level) ? level : undefined,
-    type: isWritingType(type) ? type : undefined,
-  });
-
-  if (prompts.length === 0) {
-    return (
-      <div className="flex flex-col items-center gap-2 rounded-2xl px-6 py-12 text-center ring-1 ring-foreground/10">
-        <PenLine aria-hidden className="size-8 text-muted-foreground" />
-        <p className="font-medium">Chưa có đề viết nào ở đây</p>
-        <p className="max-w-sm text-sm text-muted-foreground">
-          Hãy chọn chế độ hoặc trình độ khác. Đề mới sẽ được thêm dần.
-        </p>
-      </div>
-    );
-  }
-
-  const writing = prompts.filter((prompt) => prompt.status === "writing");
+  const levelParam = first(params["trinh-do"]);
+  const level = isWritingLevel(levelParam) ? levelParam : undefined;
+  const type = writingTypeFromParam(first(params["dang-bai"]));
+  // Viết tiếp holds the Writings in progress in every mode and level, so none is lost behind the filters.
+  const [prompts, everyPrompt] = await Promise.all([
+    core.writingPromptsToWrite(learner.id, { level, type }),
+    core.writingPromptsToWrite(learner.id, {}),
+  ]);
+  const writing = everyPrompt.filter((prompt) => prompt.status === "writing");
 
   return (
     <div className="flex flex-col gap-10">
@@ -93,41 +77,44 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
         </section>
       )}
 
-      {/* By practice mode, then by topic, each in its fixed order; prompts by level within. */}
-      {WRITING_TYPES.map((type) => {
-        const ofType = prompts.filter((prompt) => prompt.type === type.key);
-        if (ofType.length === 0) return null;
-        const headingId = `che-do-${type.key}`;
-        return (
-          <section key={type.key} aria-labelledby={headingId} className="flex flex-col gap-5">
-            <h2 id={headingId} className="flex items-baseline gap-3 text-lg font-semibold tracking-tight">
-              {type.name}
-              <span className="text-sm font-normal text-muted-foreground tabular-nums">
-                {ofType.length} đề
-              </span>
-            </h2>
-            {WRITING_TOPICS.map((topic) => {
-              const ofTopic = ofType.filter((prompt) => prompt.topic === topic.key);
-              if (ofTopic.length === 0) return null;
-              const topicId = `${headingId}-${topic.key}`;
-              return (
-                <div key={topic.key} role="group" aria-labelledby={topicId} className="flex flex-col gap-2.5">
-                  <h3 id={topicId} className="text-sm font-medium text-muted-foreground">
-                    {topic.name}
-                  </h3>
-                  <ul className={PROMPT_GRID}>
-                    {ofTopic.map((prompt) => (
-                      <li key={prompt.id}>
-                        <PromptCard prompt={prompt} />
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              );
-            })}
-          </section>
-        );
-      })}
+      <section aria-labelledby="de-viet" className="flex flex-col gap-5">
+        <h2 id="de-viet" className="flex items-baseline gap-3 text-lg font-semibold tracking-tight">
+          {WRITING_TYPE_NAMES[type]}
+          <span className="text-sm font-normal text-muted-foreground tabular-nums">
+            {prompts.length} đề
+          </span>
+        </h2>
+        {prompts.length === 0 ? (
+          <div className="flex flex-col items-center gap-2 rounded-2xl px-6 py-12 text-center ring-1 ring-foreground/10">
+            <PenLine aria-hidden className="size-8 text-muted-foreground" />
+            <p className="font-medium">Chưa có đề viết nào ở đây</p>
+            <p className="max-w-sm text-sm text-muted-foreground">
+              Hãy chọn chế độ hoặc trình độ khác. Đề mới sẽ được thêm dần.
+            </p>
+          </div>
+        ) : (
+          // By topic in its fixed order; prompts by level within.
+          WRITING_TOPICS.map((topic) => {
+            const ofTopic = prompts.filter((prompt) => prompt.topic === topic.key);
+            if (ofTopic.length === 0) return null;
+            const topicId = `chu-de-${topic.key}`;
+            return (
+              <div key={topic.key} role="group" aria-labelledby={topicId} className="flex flex-col gap-2.5">
+                <h3 id={topicId} className="text-sm font-medium text-muted-foreground">
+                  {topic.name}
+                </h3>
+                <ul className={PROMPT_GRID}>
+                  {ofTopic.map((prompt) => (
+                    <li key={prompt.id}>
+                      <PromptCard prompt={prompt} />
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })
+        )}
+      </section>
     </div>
   );
 }

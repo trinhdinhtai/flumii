@@ -5,10 +5,11 @@ import { useTransition } from "react";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { WRITING_LEVELS, WRITING_TYPES } from "@/core";
+import { DEFAULT_WRITING_TYPE, writingTypeFromParam } from "@/app/hoc/luyen-viet/labels";
 
 const ALL = "all";
 
-const MODES = [{ value: ALL, label: "Tất cả" }, ...WRITING_TYPES.map((type) => ({ value: type.key, label: type.name }))];
+const MODES = WRITING_TYPES.map((type) => ({ value: type.key, label: type.name }));
 
 const LEVELS = [
   { value: ALL, label: "Mọi trình độ" },
@@ -17,8 +18,8 @@ const LEVELS = [
 
 /**
  * Picks the practice mode (Writing Type) and level of the Writing Prompt
- * list through the page's URL: the modes as a row of choices, as they are
- * the first thing to pick, the level beside them.
+ * list through the page's URL: the modes as a row of choices, one always
+ * chosen, as they are the first thing to pick, the level beside them.
  */
 export function WritingFilters() {
   const router = useRouter();
@@ -28,13 +29,14 @@ export function WritingFilters() {
 
   function choose(name: string, value: string | null | undefined) {
     const next = new URLSearchParams(searchParams);
-    if (!value || value === ALL) next.delete(name);
+    // The default mode is the page without one, so its URL stays plain.
+    if (!value || value === ALL || (name === "dang-bai" && value === DEFAULT_WRITING_TYPE)) next.delete(name);
     else next.set(name, value);
     const query = next.toString();
     startTransition(() => router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false }));
   }
 
-  const mode = searchParams.get("dang-bai") ?? ALL;
+  const mode = writingTypeFromParam(searchParams.get("dang-bai"));
 
   return (
     <div
