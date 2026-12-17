@@ -200,13 +200,15 @@ export function curatedDecks(deps: CoreDeps) {
      * Creates the Courses and Curated Decks of course and deck files that do
      * not exist yet; one whose slug exists, or whose Course has a Deck of
      * its level and Topic, is skipped, since content is edited in the app
-     * (ADR 0002). Imported Decks are published. Each Word
-     * is the Library Word with the same term and part of speech if there is
-     * one, as it is in the library; otherwise it is new.
+     * (ADR 0002). Imported Decks are published. Word files add their Words
+     * to the Word Library alone, in no Deck. Each Word, of a deck or word
+     * file, is the Library Word with the same term and part of speech if
+     * there is one, as it is in the library; otherwise it is new.
      */
     async importContent(files: {
       courses: Files;
       decks: Files;
+      words?: Files;
     }): Promise<ImportSummary> {
       const now = clock.now();
       const summary: ImportSummary = {
@@ -223,7 +225,7 @@ export function curatedDecks(deps: CoreDeps) {
             levelScale: schema.course.levelScale,
           })
           .from(schema.course);
-        const { courses, decks } = parseContentFiles(
+        const { courses, decks, words } = parseContentFiles(
           files,
           new Map(existing.map((c) => [c.slug, c.levelScale])),
         );
@@ -265,32 +267,41 @@ export function curatedDecks(deps: CoreDeps) {
           summary.decks.created++;
 
           for (const [position, content] of input.words.entries()) {
-            const term = normalizeTerm(content.term);
-            let word: { id: string } | null = await sameLibraryWord(
-              tx,
-              term,
-              content.partOfSpeech,
-            );
-            if (word) {
-              summary.words.reused++;
-            } else {
-              [word] = await tx
-                .insert(schema.word)
-                .values({
-                  ...content,
-                  term,
-                  definition: tidyLine(content.definition ?? ""),
-                  definitionTranslation: tidyLine(content.definitionTranslation ?? ""),
-                  createdAt: now,
-                  updatedAt: now,
-                })
-                .returning({ id: schema.word.id });
-              summary.words.created++;
-            }
+            const word = await libraryWordFor(content);
             await tx
               .insert(schema.deckWord)
               .values({ deckId: deck.id, wordId: word.id, position });
           }
+        }
+
+        for (const input of words) {
+          for (const content of input.words) await libraryWordFor(content);
+        }
+
+        /**
+         * The Library Word with the term and part of speech of `content`,
+         * left as it is, or else a new one made of `content`.
+         */
+        async function libraryWordFor(content: LibraryWordInput) {
+          const term = normalizeTerm(content.term);
+          const same = await sameLibraryWord(tx, term, content.partOfSpeech);
+          if (same) {
+            summary.words.reused++;
+            return same;
+          }
+          const [word] = await tx
+            .insert(schema.word)
+            .values({
+              ...content,
+              term,
+              definition: tidyLine(content.definition ?? ""),
+              definitionTranslation: tidyLine(content.definitionTranslation ?? ""),
+              createdAt: now,
+              updatedAt: now,
+            })
+            .returning({ id: schema.word.id });
+          summary.words.created++;
+          return word;
         }
       });
 

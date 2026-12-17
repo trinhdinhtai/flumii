@@ -1,0 +1,225 @@
+{
+  "slug": "function-words",
+  "words": [
+    {
+      "term": "a",
+      "partOfSpeech": "det",
+      "meaning": "một",
+      "ipaUk": "/eɪ/",
+      "ipaUs": "/eɪ/",
+      "example": "I have a dog.",
+      "exampleVi": "Tôi có một con chó.",
+      "definition": "used before a singular noun when you talk about one person or thing that is not a particular one",
+      "definitionVi": "dùng trước danh từ số ít khi nói về một người hoặc vật bất kỳ, không phải một cái cụ thể"
+    },
+    {
+      "term": "an",
+      "partOfSpeech": "det",
+      "meaning": "một",
+      "ipaUk": "/æn/",
+      "ipaUs": "/æn/",
+      "example": "She is eating an apple.",
+      "exampleVi": "Cô ấy đang ăn một quả táo.",
+      "definition": "the form of \"a\" used before a word that begins with a vowel sound",
+      "definitionVi": "dạng của \"a\" dùng trước từ bắt đầu bằng một nguyên âm"
+    },
+    {
+      "term": "the",
+      "partOfSpeech": "det",
+      "meaning": "cái, con, người (đã xác định)",
+      "ipaUk": "/ðiː/",
+      "ipaUs": "/ðiː/",
+      "example": "The book on the table is mine.",
+      "exampleVi": "Cuốn sách trên bàn là của tôi.",
+      "definition": "used before a noun when the listener already knows which person or thing you mean",
+      "definitionVi": "dùng trước danh từ khi người nghe đã biết người hoặc vật được nói tới là cái nào"
+    },
+    {
+      "term": "this",
+      "partOfSpeech": "det",
+      "meaning": "này",
+      "ipaUk": "/ðɪs/",
+      "ipaUs": "/ðɪs/",
+      "example": "This bag is very heavy.",
+      "exampleVi": "Cái túi này rất nặng.",
+      "definition": "used to talk about a person or thing that is near the speaker",
+      "definitionVi": "dùng để nói về một người hoặc vật ở gần người nói"
+    },
+    {
+      "term": "these",
+      "partOfSpeech": "det",
+      "meaning": "những … này",
+      "ipaUk": "/ðiːz/",
+      "ipaUs": "/ðiːz/",
+      "example": "These shoes are new.",
+      "exampleVi": "Những đôi giày này còn mới.",
+      "definition": "used to talk about people or things that are near the speaker; the plural of \"this\"",
+      "definitionVi": "dùng để nói về những người hoặc vật ở gần người nói; dạng số nhiều của \"this\""
+    },
+    {
+      "term": "those",
+      "partOfSpeech": "det",
+      "meaning": "những … kia, những … đó",
+      "ipaUk": "/ðəʊz/",
+      "ipaUs": "/ðoʊz/",
+      "example": "Those birds are flying south.",
+      "exampleVi": "Những con chim kia đang bay về phía nam.",
+      "definition": "used to talk about people or things that are not near the speaker; the plural of \"that\"",
+      "definitionVi": "dùng để nói về những người hoặc vật không ở gần người nói; dạng số nhiều của \"that\""
+    },
+    {
+      "term": "and",
+      "partOfSpeech": "conj",
+      "meaning": "và",
+      "ipaUk": "/ænd/",
+      "ipaUs": "/ænd/",
+      "example": "I like tea and coffee.",
+      "exampleVi": "Tôi thích trà và cà phê.",
+      "definition": "used to join two words, phrases or sentences that go together",
+      "definitionVi": "dùng để nối hai từ, cụm từ hoặc câu đi cùng với nhau"
+    },
+    {
+      "term": "or",
+      "partOfSpeech": "conj",
+      "meaning": "hoặc, hay",
+      "ipaUk": "/ɔː(r)/",
+      "ipaUs": "/ɔːr/",
+      "example": "Do you want tea or coffee?",
+      "exampleVi": "Bạn muốn uống trà hay cà phê?",
+      "definition": "used to join two or more choices or possibilities",
+      "definitionVi": "dùng để nối hai hay nhiều lựa chọn hoặc khả năng"
+    },
+    {
+      "term": "I",
+      "partOfSpeech": "pron",
+      "meaning": "tôi",
+      "ipaUk": "/aɪ/",
+      "ipaUs": "/aɪ/",
+      "example": "I live in Hanoi.",
+      "exampleVi": "Tôi sống ở Hà Nội.",
+      "definition": "used by a speaker or writer to refer to themselves as the subject of a verb",
+      "definitionVi": "được người nói hoặc người viết dùng để tự chỉ bản thân mình làm chủ ngữ"
+    },
+    {
+      "term": "you",
+      "partOfSpeech": "pron",
+      "meaning": "bạn, các bạn",
+      "ipaUk": "/juː/",
+      "ipaUs": "/juː/",
+      "example": "Are you a student?",
+      "exampleVi": "Bạn có phải là học sinh không?",
+      "definition": "used to refer to the person or people that you are speaking or writing to",
+      "definitionVi": "dùng để chỉ người hoặc những người mà mình đang nói hoặc viết cho"
+    },
+    {
+      "term": "he",
+      "partOfSpeech": "pron",
+      "meaning": "anh ấy, ông ấy",
+      "ipaUk": "/hiː/",
+      "ipaUs": "/hiː/",
+      "example": "He is my brother.",
+      "exampleVi": "Anh ấy là anh trai tôi.",
+      "definition": "used to refer to a man, boy or male animal that has already been mentioned",
+      "definitionVi": "dùng để chỉ một người đàn ông, cậu bé hoặc con vật đực đã được nhắc tới"
+    },
+    {
+      "term": "she",
+      "partOfSpeech": "pron",
+      "meaning": "cô ấy, bà ấy",
+      "ipaUk": "/ʃiː/",
+      "ipaUs": "/ʃiː/",
+      "example": "She works in a bank.",
+      "exampleVi": "Cô ấy làm việc ở một ngân hàng.",
+      "definition": "used to refer to a woman, girl or female animal that has already been mentioned",
+      "definitionVi": "dùng để chỉ một người phụ nữ, cô bé hoặc con vật cái đã được nhắc tới"
+    },
+    {
+      "term": "it",
+      "partOfSpeech": "pron",
+      "meaning": "nó",
+      "ipaUk": "/ɪt/",
+      "ipaUs": "/ɪt/",
+      "example": "I lost my phone, and I can't find it.",
+      "exampleVi": "Tôi làm mất điện thoại và không tìm thấy nó.",
+      "definition": "used to refer to a thing or animal that has already been mentioned",
+      "definitionVi": "dùng để chỉ một sự vật hoặc con vật đã được nhắc tới"
+    },
+    {
+      "term": "we",
+      "partOfSpeech": "pron",
+      "meaning": "chúng tôi, chúng ta",
+      "ipaUk": "/wiː/",
+      "ipaUs": "/wiː/",
+      "example": "We go to school together.",
+      "exampleVi": "Chúng tôi đi học cùng nhau.",
+      "definition": "used by a speaker to refer to themselves and one or more other people",
+      "definitionVi": "được người nói dùng để chỉ bản thân mình cùng một hoặc nhiều người khác"
+    },
+    {
+      "term": "they",
+      "partOfSpeech": "pron",
+      "meaning": "họ, chúng",
+      "ipaUk": "/ðeɪ/",
+      "ipaUs": "/ðeɪ/",
+      "example": "They are playing football.",
+      "exampleVi": "Họ đang chơi bóng đá.",
+      "definition": "used to refer to people, animals or things that have already been mentioned",
+      "definitionVi": "dùng để chỉ những người, con vật hoặc sự vật đã được nhắc tới"
+    },
+    {
+      "term": "my",
+      "partOfSpeech": "det",
+      "meaning": "của tôi",
+      "ipaUk": "/maɪ/",
+      "ipaUs": "/maɪ/",
+      "example": "This is my room.",
+      "exampleVi": "Đây là phòng của tôi.",
+      "definition": "belonging to the person who is speaking or writing",
+      "definitionVi": "thuộc về người đang nói hoặc đang viết"
+    },
+    {
+      "term": "not",
+      "partOfSpeech": "adv",
+      "meaning": "không",
+      "ipaUk": "/nɒt/",
+      "ipaUs": "/nɑːt/",
+      "example": "I am not hungry.",
+      "exampleVi": "Tôi không đói.",
+      "definition": "used to make a verb, sentence or word negative",
+      "definitionVi": "dùng để biến một động từ, câu hoặc từ thành phủ định"
+    },
+    {
+      "term": "no",
+      "partOfSpeech": "interj",
+      "meaning": "không",
+      "ipaUk": "/nəʊ/",
+      "ipaUs": "/noʊ/",
+      "example": "\"Are you tired?\" \"No, I'm fine.\"",
+      "exampleVi": "\"Bạn có mệt không?\" \"Không, tôi ổn.\"",
+      "definition": "used to give a negative answer or to refuse something",
+      "definitionVi": "dùng để trả lời phủ định hoặc để từ chối điều gì"
+    },
+    {
+      "term": "no",
+      "partOfSpeech": "det",
+      "meaning": "không có",
+      "ipaUk": "/nəʊ/",
+      "ipaUs": "/noʊ/",
+      "example": "There is no milk in the fridge.",
+      "exampleVi": "Trong tủ lạnh không có sữa.",
+      "definition": "not any; not one",
+      "definitionVi": "không có chút nào; không có một cái nào"
+    },
+    {
+      "term": "yes",
+      "partOfSpeech": "interj",
+      "meaning": "vâng, có",
+      "ipaUk": "/jes/",
+      "ipaUs": "/jes/",
+      "example": "\"Do you like music?\" \"Yes, I do.\"",
+      "exampleVi": "\"Bạn có thích âm nhạc không?\" \"Có, tôi thích.\"",
+      "definition": "used to give a positive answer or to agree with something",
+      "definitionVi": "dùng để trả lời khẳng định hoặc để đồng ý với điều gì"
+    }
+  ]
+}

@@ -600,6 +600,91 @@ describe("Curated Deck import", () => {
   });
 });
 
+/** A file of content/words holding `words`, given as deck file input. */
+function wordFile(slug: string, words: object[], extra: Record<string, unknown> = {}) {
+  return { source: `words/${slug}.json`, content: { slug, words: inDeckFile(words), ...extra } };
+}
+
+describe("Word file import", () => {
+  it("adds a word file's Words to the Word Library, in no Deck, where the Dictionary finds them", async () => {
+    const { core, signUp } = await createTestCore({ now });
+    const the = word("the", { partOfSpeech: "det", meaning: "cái, con, những" });
+
+    expect(
+      await core.importContent({ courses: [], decks: [], words: [wordFile("function-words", [the])] }),
+    ).toEqual({
+      courses: { created: 0, skipped: [] },
+      decks: { created: 0, skipped: [] },
+      words: { created: 1, reused: 0 },
+    });
+
+    const learner = await core.ensureLearner(await signUp("lan@example.com"));
+    const { words } = await core.lookUpWords(learner.id, "the");
+    expect(words).toMatchObject([{ term: "the", partOfSpeech: "det", meaning: "cái, con, những" }]);
+    expect(await core.listCuratedDecks()).toEqual([]);
+  });
+
+  it("keeps a Library Word as it is when a word file lists it again", async () => {
+    const { importDecks, core } = await createTestCore({ now });
+    await importDecks(meetings);
+
+    expect(
+      await core.importContent({
+        courses: [],
+        decks: [],
+        words: [wordFile("them", [word("agenda", { meaning: "nghị trình" }), word("memo")])],
+      }),
+    ).toMatchObject({ words: { created: 1, reused: 1 } });
+    const [agenda] = (await core.getCuratedDeck("hop-hanh"))!.words;
+    expect(agenda.meaning).toBe("nghĩa của agenda");
+  });
+
+  it("imports content/words: the function words left out of every Deck", async () => {
+    const { core, signUp } = await createTestCore({ now });
+
+    const { words } = await core.importContent({
+      courses: [],
+      decks: [],
+      words: await contentFiles("words"),
+    });
+
+    const learner = await core.ensureLearner(await signUp("lan@example.com"));
+    const exactly = async (term: string) =>
+      (await core.lookUpWords(learner.id, term)).words
+        .filter((w) => w.term === term)
+        .map((w) => w.partOfSpeech);
+    expect(await exactly("the")).toEqual(["det"]);
+    expect(await exactly("I")).toEqual(["pron"]);
+    expect((await exactly("no")).sort()).toEqual(["det", "interj"]);
+    expect(words).toEqual({ created: 20, reused: 0 });
+  });
+
+  it("rejects a word file with a bad slug, an unknown field or a Word listed twice, and imports nothing", async () => {
+    const { core, signUp } = await createTestCore({ now });
+
+    const error = await core
+      .importContent({
+        courses: [],
+        decks: [],
+        words: [
+          wordFile("Từ", [word("a"), word(" A ")], { level: "A1" }),
+          { source: "words/x.json", content: [] },
+        ],
+      })
+      .catch((e: unknown) => e);
+
+    expect(error).toBeInstanceOf(CuratedDeckValidationError);
+    expect((error as CuratedDeckValidationError).problems).toEqual([
+      "words/Từ.json: slug: must be lowercase letters, digits and dashes",
+      "words/Từ.json: level: unknown field",
+      'words/Từ.json: words[1]: "a (n)" is already in this file',
+      "words/x.json: must be an object",
+    ]);
+    const learner = await core.ensureLearner(await signUp("lan@example.com"));
+    expect((await core.lookUpWords(learner.id, "a")).words).toEqual([]);
+  });
+});
+
 /** The JSON files of a folder of content/, as scripts/import-decks.ts reads them. */
 async function contentFiles(folder: string): Promise<ContentFile[]> {
   const dir = path.join(process.cwd(), "content", folder);
