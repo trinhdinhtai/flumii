@@ -527,7 +527,8 @@ function WordStep({
             disabled={disabled}
             onClick={onClick}
             className={cn(
-              "absolute top-1/2 -translate-y-1/2 text-muted-foreground",
+              // Centred by margins: a transform would fight the press that nudges a Button down.
+              "absolute inset-y-0 my-auto text-muted-foreground",
               side === "back" ? "left-1" : "right-1",
             )}
           />
