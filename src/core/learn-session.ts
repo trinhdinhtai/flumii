@@ -262,6 +262,27 @@ export function learnSessions(deps: CoreDeps) {
     },
 
     /**
+     * Takes Biết rồi back, so the Learner can sort the Word again: the Card
+     * it made goes. A Card from a lesson, or one reviewed since, stays.
+     * Returns whether the Word is unsorted now.
+     */
+    async unmarkWordKnown(learnerId: string, wordId: string): Promise<boolean> {
+      return db.transaction(async (tx) => {
+        const [card] = await tx
+          .select({ id: schema.card.id, origin: schema.card.origin })
+          .from(schema.card)
+          .where(and(eq(schema.card.learnerId, learnerId), eq(schema.card.wordId, wordId)))
+          .for("update");
+        if (!card) return true;
+        if (card.origin !== "known") return false;
+        const reviews = await tx.$count(schema.reviewLog, eq(schema.reviewLog.cardId, card.id));
+        if (reviews > 1) return false;
+        await tx.delete(schema.card).where(eq(schema.card.id, card.id));
+        return true;
+      });
+    },
+
+    /**
      * Ends a lesson: each Word becomes the Learner's Card, its first review
      * rated Đã nhớ, or Quên rồi when it was missed, and
      * today becomes a Studied Day. Returns the XP (lá) the lesson earned: the
