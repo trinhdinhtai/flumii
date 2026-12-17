@@ -608,7 +608,7 @@ function wordFile(slug: string, words: object[], extra: Record<string, unknown> 
 describe("Word file import", () => {
   it("adds a word file's Words to the Word Library, in no Deck, where the Dictionary finds them", async () => {
     const { core, signUp } = await createTestCore({ now });
-    const the = word("the", { partOfSpeech: "det", meaning: "cái, con, những" });
+    const the = word("the", { partOfSpeech: "art", meaning: "cái, con, những" });
 
     expect(
       await core.importContent({ courses: [], decks: [], words: [wordFile("function-words", [the])] }),
@@ -620,7 +620,7 @@ describe("Word file import", () => {
 
     const learner = await core.ensureLearner(await signUp("lan@example.com"));
     const { words } = await core.lookUpWords(learner.id, "the");
-    expect(words).toMatchObject([{ term: "the", partOfSpeech: "det", meaning: "cái, con, những" }]);
+    expect(words).toMatchObject([{ term: "the", partOfSpeech: "art", meaning: "cái, con, những" }]);
     expect(await core.listCuratedDecks()).toEqual([]);
   });
 
@@ -653,7 +653,7 @@ describe("Word file import", () => {
       (await core.lookUpWords(learner.id, term)).words
         .filter((w) => w.term === term)
         .map((w) => w.partOfSpeech);
-    expect(await exactly("the")).toEqual(["det"]);
+    expect(await exactly("the")).toEqual(["art"]);
     expect(await exactly("I")).toEqual(["pron"]);
     expect((await exactly("no")).sort()).toEqual(["det", "interj"]);
     expect(words).toEqual({ created: 20, reused: 0 });
