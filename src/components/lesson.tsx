@@ -445,10 +445,11 @@ export function WordFace({
       </h1>
       {/* Both accents as dictionary rows: label, IPA, then the speaker; the Learner's own plays as the card shows. */}
       <div className="mx-auto grid w-fit grid-cols-[auto_auto_auto] items-center gap-x-3 gap-y-1">
-        {ACCENTS.map(({ accent: shown, label }) => (
+        {ACCENTS.map(({ accent: shown, label, short }) => (
           <div key={shown} className="contents">
-            <Badge variant="outline" className="h-6 justify-self-start px-2 text-xs text-muted-foreground">
-              {label}
+            <Badge variant="outline" className="h-6 w-9 justify-center px-2 text-xs text-muted-foreground">
+              <span aria-hidden>{short}</span>
+              <span className="sr-only">{label}</span>
             </Badge>
             <span className="text-left text-lg text-muted-foreground">
               <Ipa word={word} accent={shown} />
