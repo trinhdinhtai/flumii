@@ -14,10 +14,103 @@ export function exampleParts(english: string): ExamplePart[] | null {
   return pieces.map((text, i) => ({ text, bold: i % 2 === 1 })).filter((part) => part.text !== "");
 }
 
-/** What a lesson is about, as the path sums it up: the first sentence of its `explanation`, without its marks. */
+/** What a lesson is about, as the path sums it up: the first sentence of its `explanation`'s first paragraph, without its marks. */
 export function lessonSummary(explanation: string): string {
-  const paragraph = explanation.split(/\n\s*\n/)[0].replaceAll(MARK, "").replace(/\s+/g, " ").trim();
+  const first = explanationSections(explanation)
+    .flatMap(({ blocks }) => blocks)
+    .find((block) => block.kind === "paragraph");
+  if (!first) return "";
+  const paragraph = first.parts.map((part) => part.text).join("").replace(/\s+/g, " ").trim();
   return paragraph.split(/(?<=[.!?…])\s/)[0];
+}
+
+/**
+ * A piece of an explanation: a paragraph; a list, from lines starting
+ * "- "; a list whose every item reads "left → right", as a table of
+ * pairs ("I → **am**"); a formula, a sentence pattern, from lines starting "> ";
+ * or mistakes, from lines starting "✗ ", each a wrong sentence and, after
+ * " → ", the right one ("✗ She very tall. → She **is** very tall."). A
+ * mistake with no arrow has only its wrong sentence. Plain lines right
+ * under a mistake, with no blank line between, say why it is wrong.
+ */
+export type ExplanationBlock =
+  | { kind: "paragraph"; parts: ExamplePart[] }
+  | { kind: "list"; items: ExamplePart[][] }
+  | { kind: "pairs"; rows: { left: ExamplePart[]; right: ExamplePart[] }[] }
+  | { kind: "formula"; parts: ExamplePart[] }
+  | { kind: "mistakes"; rows: { wrong: ExamplePart[]; right: ExamplePart[] | null; why: ExamplePart[] | null }[] };
+
+type RunKind = "paragraph" | "list" | "formula" | "mistakes";
+/** What a line starts with to begin a block of each kind but a paragraph. */
+const PREFIXES: [string, RunKind][] = [
+  ["- ", "list"],
+  ["> ", "formula"],
+  ["✗ ", "mistakes"],
+];
+
+/** A step of an explanation: a "## " line's heading, or none before the first one, with its blocks. */
+export type ExplanationSection = { heading: string | null; blocks: ExplanationBlock[] };
+
+const PAIR = /^(.+?)\s+→\s+(.+)$/;
+
+/** `explanation` split into its steps and blocks. Lines of one kind, one after another, make one block. */
+export function explanationSections(explanation: string): ExplanationSection[] {
+  const sections: ExplanationSection[] = [{ heading: null, blocks: [] }];
+  // Typed by `as`: TypeScript does not follow `close` setting it back to null.
+  let run = null as { kind: RunKind; lines: string[]; notes: string[][] } | null;
+  const close = () => {
+    if (!run) return;
+    sections.at(-1)!.blocks.push(toBlock(run.kind, run.lines, run.notes));
+    run = null;
+  };
+  for (const raw of explanation.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (line === "") {
+      close();
+      continue;
+    }
+    if (line.startsWith("## ")) {
+      close();
+      sections.push({ heading: line.slice(3).replaceAll(MARK, "").trim(), blocks: [] });
+      continue;
+    }
+    const prefix = PREFIXES.find(([start]) => line.startsWith(start));
+    const kind = prefix?.[1] ?? "paragraph";
+    const text = prefix ? line.slice(prefix[0].length).trim() : line;
+    if (run?.kind === "mistakes" && !prefix) {
+      run.notes.at(-1)!.push(text);
+      continue;
+    }
+    if (run?.kind !== kind) {
+      close();
+      run = { kind, lines: [], notes: [] };
+    }
+    run.lines.push(text);
+    run.notes.push([]);
+  }
+  close();
+  return sections.filter((section) => section.heading !== null || section.blocks.length > 0);
+}
+
+function toBlock(kind: RunKind, lines: string[], notes: string[][]): ExplanationBlock {
+  if (kind === "mistakes") {
+    return {
+      kind,
+      rows: lines.map((line, i) => {
+        const pair = PAIR.exec(line);
+        const why = notes[i].length > 0 ? boldRuns(notes[i].join(" ")) : null;
+        return pair
+          ? { wrong: boldRuns(pair[1]), right: boldRuns(pair[2]), why }
+          : { wrong: boldRuns(line), right: null, why };
+      }),
+    };
+  }
+  if (kind !== "list") return { kind, parts: boldRuns(lines.join("\n")) };
+  const pairs = lines.map((line) => PAIR.exec(line));
+  if (lines.length > 1 && pairs.every(Boolean)) {
+    return { kind: "pairs", rows: pairs.map((pair) => ({ left: boldRuns(pair![1]), right: boldRuns(pair![2]) })) };
+  }
+  return { kind: "list", items: lines.map(boldRuns) };
 }
 
 /** `english` as it is said: without its `**` marks. */
