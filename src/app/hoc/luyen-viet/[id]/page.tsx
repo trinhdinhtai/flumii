@@ -42,8 +42,13 @@ async function Writing({ params }: PageProps<"/hoc/luyen-viet/[id]">) {
         >
           <X />
         </Link>
-        <p className="text-right text-sm text-muted-foreground">
-          {prompt.level} · {WRITING_TYPE_NAMES[prompt.type]} · {WRITING_TOPIC_NAMES[prompt.topic]}
+        <p className="flex flex-wrap items-center justify-end gap-x-3 gap-y-1 text-sm text-muted-foreground">
+          <Badge variant="secondary">
+            <span className="sr-only">Trình độ </span>
+            {prompt.level}
+          </Badge>
+          <span>{WRITING_TYPE_NAMES[prompt.type]}</span>
+          <span>{WRITING_TOPIC_NAMES[prompt.topic]}</span>
         </p>
       </header>
 

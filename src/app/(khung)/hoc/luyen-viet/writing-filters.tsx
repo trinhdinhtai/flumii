@@ -3,65 +3,78 @@
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useTransition } from "react";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { WRITING_LEVELS, WRITING_TYPES } from "@/core";
 
 const ALL = "all";
 
-const FILTERS = [
-  {
-    name: "trinh-do",
-    label: "Trình độ",
-    items: [
-      { value: ALL, label: "Mọi trình độ" },
-      ...WRITING_LEVELS.map((level) => ({ value: level, label: `Trình độ ${level}` })),
-    ],
-  },
-  {
-    name: "dang-bai",
-    label: "Dạng bài",
-    items: [
-      { value: ALL, label: "Mọi dạng bài" },
-      ...WRITING_TYPES.map((type) => ({ value: type.key, label: type.name })),
-    ],
-  },
+const MODES = [{ value: ALL, label: "Tất cả" }, ...WRITING_TYPES.map((type) => ({ value: type.key, label: type.name }))];
+
+const LEVELS = [
+  { value: ALL, label: "Mọi trình độ" },
+  ...WRITING_LEVELS.map((level) => ({ value: level, label: `Trình độ ${level}` })),
 ];
 
-/** Picks the level and Writing Type of the Writing Prompt list through the page's URL. */
+/**
+ * Picks the practice mode (Writing Type) and level of the Writing Prompt
+ * list through the page's URL: the modes as a row of choices, as they are
+ * the first thing to pick, the level beside them.
+ */
 export function WritingFilters() {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const [pending, startTransition] = useTransition();
 
-  function choose(name: string, value: string | null) {
+  function choose(name: string, value: string | null | undefined) {
     const next = new URLSearchParams(searchParams);
     if (!value || value === ALL) next.delete(name);
     else next.set(name, value);
     const query = next.toString();
-    startTransition(() => router.replace(query ? `${pathname}?${query}` : pathname));
+    startTransition(() => router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false }));
   }
 
+  const mode = searchParams.get("dang-bai") ?? ALL;
+
   return (
-    <div className="grid grid-cols-2 gap-3" aria-busy={pending}>
-      {FILTERS.map((filter) => (
-        <Select
-          key={filter.name}
-          items={filter.items}
-          value={searchParams.get(filter.name) ?? ALL}
-          onValueChange={(value) => choose(filter.name, value)}
+    <div
+      className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"
+      aria-busy={pending}
+    >
+      {/* On phones the modes scroll sideways rather than wrap. */}
+      <div className="-mx-4 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:px-0">
+        <ToggleGroup
+          variant="outline"
+          aria-label="Chế độ luyện"
+          value={[mode]}
+          onValueChange={(value) => {
+            // Choosing the mode already chosen leaves it chosen.
+            if (value[0]) choose("dang-bai", value[0]);
+          }}
         >
-          <SelectTrigger aria-label={`Lọc theo ${filter.label.toLowerCase()}`} className="w-full">
-            <SelectValue />
-          </SelectTrigger>
-          <SelectContent>
-            {filter.items.map((item) => (
-              <SelectItem key={item.value} value={item.value}>
-                {item.label}
-              </SelectItem>
-            ))}
-          </SelectContent>
-        </Select>
-      ))}
+          {MODES.map((item) => (
+            <ToggleGroupItem key={item.value} value={item.value} className="shrink-0 px-3">
+              {item.label}
+            </ToggleGroupItem>
+          ))}
+        </ToggleGroup>
+      </div>
+      <Select
+        items={LEVELS}
+        value={searchParams.get("trinh-do") ?? ALL}
+        onValueChange={(value) => choose("trinh-do", value)}
+      >
+        <SelectTrigger aria-label="Lọc theo trình độ" className="w-full sm:w-44">
+          <SelectValue />
+        </SelectTrigger>
+        <SelectContent>
+          {LEVELS.map((item) => (
+            <SelectItem key={item.value} value={item.value}>
+              {item.label}
+            </SelectItem>
+          ))}
+        </SelectContent>
+      </Select>
     </div>
   );
 }
