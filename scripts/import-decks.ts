@@ -1,7 +1,8 @@
 /**
- * Imports every course file in content/courses/ and Curated Deck file in
- * content/decks/, at any depth, into DATABASE_URL. Only creates Courses and Decks that do
- * not exist yet: see importContent in src/core/curated-deck.ts. Then makes
+ * Imports every course file in content/courses/, Curated Deck file in
+ * content/decks/ and word file in content/words/, at any depth, into
+ * DATABASE_URL. Only creates Courses, Decks and Library Words that do not
+ * exist yet: see importContent in src/core/curated-deck.ts. Then makes
  * the audio new Words are missing, when Word audio is set up.
  *
  *   pnpm db:import-decks
@@ -56,6 +57,7 @@ async function main() {
   const files = {
     courses: await readContentFiles("courses", problems),
     decks: await readContentFiles("decks", problems),
+    words: await readContentFiles("words", problems),
   };
   if (problems.length > 0) throw new CuratedDeckValidationError(problems);
 
@@ -69,7 +71,7 @@ async function main() {
     });
     const { courses, decks, words } = await core.importContent(files);
     console.log(
-      `Imported ${files.courses.length} course file(s) and ${files.decks.length} deck file(s).\n` +
+      `Imported ${files.courses.length} course file(s), ${files.decks.length} deck file(s) and ${files.words.length} word file(s).\n` +
         `  Courses: ${describeImported(courses)}\n` +
         `  Decks: ${describeImported(decks)}\n` +
         `  Words: ${words.created} created, ${words.reused} reused from the Word Library`,

@@ -33,7 +33,7 @@ Migration chạy trước khi build xong, nên một migration chỉ nên thêm 
 | `pnpm test` | Test lõi nghiệp vụ (PGlite, không cần database) |
 | `pnpm db:generate` | Sinh migration từ `src/db/schema.ts` |
 | `pnpm db:migrate` | Áp migration vào `DATABASE_URL_UNPOOLED`, không có thì vào `DATABASE_URL` |
-| `pnpm db:import-decks` | Import Course từ `content/courses/` và Curated Deck từ `content/decks/` vào `DATABASE_URL` |
+| `pnpm db:import-decks` | Import Course từ `content/courses/`, Curated Deck từ `content/decks/` và Library Word từ `content/words/` vào `DATABASE_URL` |
 | `pnpm db:convert-xp` | Quy đổi việc học trước khi có lá thành tổng lá cho mọi Learner trong `DATABASE_URL`; chạy một lần sau khi lá lên production (xem Deploy) |
 | `pnpm db:set-operator <email> [--off]` | Bật (hoặc tắt với `--off`) cờ Operator cho tài khoản có email đó; tài khoản cần đăng nhập ít nhất một lần |
 
@@ -88,6 +88,29 @@ Mỗi Curated Deck là một file JSON `content/decks/<course>/<cấp CEFR>/<ch�
 - Word nằm trong Word Library dùng chung (ADR 0003): Word có cùng từ (không phân biệt hoa thường, bỏ khoảng trắng thừa) và loại từ là một Word. Import dùng lại Library Word đã có, giữ nguyên nội dung của nó; trong một Deck không được lặp Word.
 - Import chỉ tạo Course và Deck mới (ADR 0002); Deck mới ở trạng thái đã đăng. Course hay Deck có `slug` đã tồn tại thì bị bỏ qua và được liệt kê trong kết quả; muốn sửa thì sửa trong ứng dụng.
 - File sai định dạng thì không import gì cả, script liệt kê từng lỗi kèm tên file và vị trí.
+
+Library Word không nằm trong Deck nào (ví dụ mạo từ, đại từ: Learner chỉ tra thấy chúng trong Từ điển) thì để trong `content/words/<tên>.json`. File chỉ có `slug` và `words`, mỗi Word viết như trong file Deck và bắt buộc có Definition:
+
+```json
+{
+  "slug": "function-words",
+  "words": [
+    {
+      "term": "the",
+      "partOfSpeech": "det",
+      "meaning": "…",
+      "ipaUk": "/ðə/",
+      "ipaUs": "/ðə/",
+      "example": "…",
+      "exampleVi": "…",
+      "definition": "…",
+      "definitionVi": "…"
+    }
+  ]
+}
+```
+
+`pnpm db:import-decks` nạp luôn các file này, cũng chỉ tạo Library Word chưa có.
 
 ## Cấu trúc
 
