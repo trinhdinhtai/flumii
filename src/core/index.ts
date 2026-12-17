@@ -399,3 +399,26 @@ export type {
   GrammarLessonToStudy,
   GrammarPathLevel,
 } from "./grammar";
+export {
+  isWordRange,
+  isWritingLevel,
+  isWritingTopic,
+  isWritingType,
+  WRITING_LEVELS,
+  WRITING_TOPICS,
+  WRITING_TYPES,
+  WritingPromptInputError,
+} from "./writing-prompt";
+export type {
+  WritingLevel,
+  WritingPrompt,
+  WritingPromptFilter,
+  WritingPromptInput,
+  WritingPromptProblem,
+  WritingPromptState,
+  WritingPromptSummary,
+  WritingTopic,
+  WritingTopicKey,
+  WritingType,
+  WritingTypeKey,
+} from "./writing-prompt";
