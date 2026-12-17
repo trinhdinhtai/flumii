@@ -1,6 +1,6 @@
 "use server";
 
-import { MAX_WRITING_LENGTH, WritingPromptNotFoundError } from "@/core";
+import { MAX_WRITING_LENGTH, WritingPromptNotFoundError, WritingTooLongError } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { isUuid } from "@/app/quan-ly/bai-doc/labels";
@@ -14,15 +14,15 @@ export async function saveWritingDraftAction(
   if (typeof promptId !== "string" || !isUuid(promptId) || typeof text !== "string") {
     return { error: "Yêu cầu không hợp lệ." };
   }
-  if (text.length > MAX_WRITING_LENGTH) {
-    return { error: `Bài viết dài quá ${MAX_WRITING_LENGTH.toLocaleString("vi-VN")} ký tự nên chưa được lưu.` };
-  }
   try {
     await core.saveWritingDraft(learner.id, promptId, text);
     return { error: null };
   } catch (error) {
     if (error instanceof WritingPromptNotFoundError) {
       return { error: "Đề này không còn để viết nữa nên bài chưa được lưu." };
+    }
+    if (error instanceof WritingTooLongError) {
+      return { error: `Bài viết dài quá ${MAX_WRITING_LENGTH.toLocaleString("vi-VN")} ký tự nên chưa được lưu.` };
     }
     throw error;
   }
