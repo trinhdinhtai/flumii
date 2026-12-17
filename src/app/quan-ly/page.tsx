@@ -81,6 +81,22 @@ export default function OperatorPage() {
         </Link>
       </section>
       <section className="flex flex-col gap-2">
+        <h2 className="text-xl font-semibold tracking-tight">Đề viết</h2>
+        <p className="text-muted-foreground">
+          Soạn và đăng đề để người học luyện viết theo dạng bài, chủ đề và trình độ.
+        </p>
+        <Link
+          href="/quan-ly/de-viet"
+          className={buttonVariants({
+            variant: "outline",
+            className: "mt-2 self-start",
+          })}
+        >
+          Quản lý đề viết
+          <ArrowRight />
+        </Link>
+      </section>
+      <section className="flex flex-col gap-2">
         <h2 className="text-xl font-semibold tracking-tight">Chủ đề bài đọc</h2>
         <p className="text-muted-foreground">
           Chủ đề của bài đọc trong Luyện dịch. Bộ từ dùng danh sách chủ đề từ

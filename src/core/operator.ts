@@ -14,6 +14,7 @@ import { libraryWordEditing } from "./library-word";
 import { passageEditing } from "./passage";
 import { passageGeneration } from "./passage-generation";
 import { topicEditing, topics } from "./topic";
+import { writingPromptEditing } from "./writing-prompt";
 
 /** Thrown when someone who is not an Operator asks for an Operator action. */
 export class NotOperatorError extends Error {
@@ -71,6 +72,7 @@ export function operators(deps: CoreDeps) {
         ...dictationGeneration(deps),
         ...songLessonEditing(deps),
         ...grammarLessonEditing(deps),
+        ...writingPromptEditing(deps),
       };
     },
   };

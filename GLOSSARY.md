@@ -290,13 +290,13 @@ _Tránh_: Accepted Translation (chỉ dùng cho Luyện dịch).
 
 ## Writing Type (Dạng bài viết)
 
-Nhóm các **Writing Prompt** cùng kiểu bài. Đây là danh sách cố định: Đoạn văn, Email/thư, Kể chuyện, Nêu ý kiến, IELTS Task 2, TOEIC email; **Operator** chỉ chọn, không thêm hay sửa. Mỗi dạng có cách soạn đề và cách nhận xét riêng, ví dụ email thì xét cả cách mở đầu và kết thư. Writing Type nói về kiểu bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
+Nhóm các **Writing Prompt** cùng kiểu bài, tức chế độ luyện viết. Đây là danh sách cố định: Dịch câu, Dịch đoạn, TOEIC Writing, IELTS Writing; **Operator** chỉ chọn, không thêm hay sửa. Mỗi dạng có cách soạn đề và cách nhận xét riêng, ví dụ đề TOEIC Writing viết email thì xét cả cách mở đầu và kết thư. Writing Type nói về kiểu bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
 
 _Tránh_: chủ đề.
 
 ## Writing Prompt (Đề viết)
 
-Một đề bài tiếng Anh kèm bản dịch tiếng Việt, để **Learner** viết theo trong Luyện viết. Mỗi đề có trình độ CEFR (A1–C1), thuộc một **Writing Type** và có số từ gợi ý theo trình độ; đề A1–B1 có thêm vài ý gợi ý bằng tiếng Việt và vài từ nên dùng. **Operator** soạn, duyệt và đăng; đề nháp thì Learner không thấy, đề đã ẩn thì không còn hiện trong danh sách đề nhưng Writing cũ vẫn xem được. Đề đã có Writing của ai đó thì không xoá được. Writing Prompt không gắn với **Course** hay **Vocabulary Topic**.
+Một đề bài tiếng Anh kèm bản dịch tiếng Việt, để **Learner** viết theo trong Luyện viết. Mỗi đề có trình độ CEFR (A1–C1), thuộc một **Writing Type**, nói về một chủ đề trong danh sách cố định (Du lịch, Ẩm thực, Văn phòng, Nhà cửa, Mua sắm, Trường học, Sức khoẻ, Thời tiết, Sở thích, Công nghệ, Giao thông, Lễ hội, Môi trường, Cảm xúc; Operator chỉ chọn) và có số từ gợi ý theo trình độ; đề A1–B1 có thêm vài ý gợi ý bằng tiếng Việt và vài từ nên dùng. **Operator** soạn, duyệt và đăng; đề nháp thì Learner không thấy, đề đã ẩn thì không còn hiện trong danh sách đề nhưng Writing cũ vẫn xem được. Đề đã có Writing của ai đó thì không xoá được. Writing Prompt không gắn với **Course**, và chủ đề của nó không phải **Topic** hay **Vocabulary Topic**.
 
 _Tránh_: Essay, Passage (chỉ dùng cho Luyện dịch).
 
