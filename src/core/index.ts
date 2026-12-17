@@ -422,3 +422,4 @@ export type {
   WritingType,
   WritingTypeKey,
 } from "./writing-prompt";
+export { countWords } from "./word-count";
