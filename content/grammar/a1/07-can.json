@@ -1,7 +1,7 @@
 {
   "title": "Can: có thể, biết làm",
   "level": "A1",
-  "explanation": "**Can** đứng trước động từ nguyên dạng để nói về khả năng (biết làm gì), sự cho phép và lời nhờ vả. Can giống nhau với mọi chủ ngữ: I can, she can, they can. Không thêm -s và không dùng to sau can.\n\nPhủ định là **cannot** hoặc **can't**. Câu hỏi đưa can lên đầu: **Can** you swim?\n\nKhi xin phép hoặc nhờ ai lịch sự hơn, có thể dùng **could**: Could you help me?",
+  "explanation": "**Can** đứng trước động từ để nói ai đó biết làm gì, được phép làm gì, hoặc để nhờ vả. Can giống nhau với mọi chủ ngữ.\n\n> Chủ ngữ + **can** + động từ nguyên dạng\n\n## Cấu trúc\n**Khẳng định:** động từ sau can giữ nguyên dạng.\n> I **can swim**.\n> She **can speak** French.\n\n**Phủ định:** **cannot**, viết tắt là **can't**.\n> We **can't park** here.\n\n**Câu hỏi:** đưa can lên đầu câu.\n> **Can** you **drive**? Yes, I **can**.\n> **Can** I **sit** here? No, you **can't**.\n\n## Cách dùng\n- khả năng, biết làm → He **can play** the guitar.\n- xin phép → **Can** I **use** your pen?\n- nhờ vả → **Can** you **help** me?\n- nhờ vả lịch sự hơn → **Could** you **open** the window?\n- không được phép → You **can't smoke** here.\n\n## Lỗi hay gặp\n✗ She cans swim. → She **can** swim.\nCan không thêm -s với he, she, it.\n✗ I can to speak English. → I **can speak** English.\nSau can không có to.\n✗ He can sings well. → He **can sing** well.\nĐộng từ sau can giữ nguyên dạng.\n✗ Do you can help me? → **Can** you help me?\nCan tự đứng lên đầu câu hỏi, không cần do.",
   "examples": [
     {
       "english": "I **can swim**, but I **can't dive**.",
@@ -22,6 +22,14 @@
     {
       "english": "**Can** you **help** me with this bag?",
       "vietnamese": "Bạn giúp tôi xách cái túi này được không?"
+    },
+    {
+      "english": "My grandmother **can't use** a smartphone.",
+      "vietnamese": "Bà tôi không biết dùng điện thoại thông minh."
+    },
+    {
+      "english": "**Could** you **say** that again, please?",
+      "vietnamese": "Bạn nói lại được không?"
     }
   ]
 }

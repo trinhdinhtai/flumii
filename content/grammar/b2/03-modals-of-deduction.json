@@ -1,7 +1,7 @@
 {
   "title": "Động từ khuyết thiếu chỉ suy đoán",
   "level": "B2",
-  "explanation": "Ta dùng động từ khuyết thiếu để suy đoán dựa trên những gì mình biết. Ở hiện tại: **must** (chắc chắn là), **might, may, could** (có thể là), **can't** (chắc chắn không phải): She **must be** at home; the lights are on.\n\nĐể suy đoán về quá khứ, dùng **modal + have + quá khứ phân từ**: **must have** done (chắc hẳn đã), **might have** done (có lẽ đã), **can't have** done (không thể nào đã).\n\nLưu ý rằng phủ định của \"chắc chắn\" là **can't**, không phải mustn't: He **can't be** hungry; he's just eaten.",
+  "explanation": "Ta dùng **must**, **might**, **may**, **could** và **can't** để suy đoán dựa trên những gì mình biết. Mức chắc chắn tuỳ vào từ được chọn, và thêm **have + quá khứ phân từ** để suy đoán về quá khứ.\n\n> Hiện tại: **must/might/can't** + động từ nguyên dạng\n> Quá khứ: **must/might/can't** + **have** + quá khứ phân từ\n\n## Cách dùng\nMức độ chắc chắn:\n- gần như chắc chắn đúng → **must**\n- có thể đúng → **might / may / could**\n- gần như chắc chắn sai → **can't / couldn't**\n\nHiện tại và quá khứ:\n- She **must be** at home. → chắc hẳn cô ấy đang ở nhà\n- She **must have left**. → chắc hẳn cô ấy đã đi rồi\n- He **might be** busy. → có lẽ anh ấy đang bận\n- He **might have forgotten**. → có lẽ anh ấy đã quên\n- It **can't be** true. → không thể nào là thật\n- They **can't have finished**. → không thể nào họ đã xong\n\nKhi suy đoán đang diễn ra, dùng **must be + V-ing**: He **must be working**; his light is on.\n\n## Lỗi hay gặp\n✗ He mustn't be hungry, he's just eaten. → He **can't be** hungry, he's just eaten.\nPhủ định của suy đoán chắc chắn là can't, không phải mustn't.\n✗ She must left already. → She **must have left** already.\nSuy đoán về quá khứ cần have + V3.\n✗ They might have went home. → They might have **gone** home.\nSau have là quá khứ phân từ.\n✗ He can be at work now, I'm not sure. → He **might be** at work now, I'm not sure.\nĐoán một khả năng cụ thể thì dùng might, may hoặc could.",
   "examples": [
     {
       "english": "She **must be** tired after such a long flight.",
@@ -22,6 +22,10 @@
     {
       "english": "They **can't have finished** already; they only started an hour ago.",
       "vietnamese": "Họ không thể làm xong rồi được, họ mới bắt đầu một tiếng trước."
+    },
+    {
+      "english": "She **might have missed** the train.",
+      "vietnamese": "Có lẽ cô ấy đã lỡ chuyến tàu."
     }
   ]
 }

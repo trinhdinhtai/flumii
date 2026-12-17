@@ -1,7 +1,7 @@
 {
   "title": "Danh từ đếm được, không đếm được và some, any, much, many",
   "level": "A2",
-  "explanation": "**Danh từ đếm được** có số ít và số nhiều: an apple, two apples. **Danh từ không đếm được** chỉ có một dạng và không đi với a, an: water, money, information, advice.\n\n**Some** dùng trong câu khẳng định và lời mời, lời đề nghị. **Any** dùng trong câu phủ định và câu hỏi.\n\n**Many** đi với danh từ đếm được số nhiều, **much** đi với danh từ không đếm được, thường trong câu phủ định và câu hỏi. **A lot of** dùng được cho cả hai: How **many** books? How **much** time?",
+  "explanation": "**Danh từ đếm được** có số ít và số nhiều: an apple, two apples. **Danh từ không đếm được** chỉ có một dạng, không đi với a, an và không thêm -s: water, money, advice. Từ chỉ số lượng đứng trước chúng thay đổi theo loại danh từ.\n\n> **many** + danh từ đếm được số nhiều / **much** + danh từ không đếm được\n\n## Cách dùng\nDanh từ không đếm được hay gặp: water, milk, rice, money, time, information, advice, news, homework, furniture, luggage.\n\nChọn từ chỉ số lượng:\n- câu khẳng định, lời mời, lời đề nghị → **some**: I have **some** friends here.\n- câu phủ định và câu hỏi → **any**: Do you have **any** questions?\n- danh từ đếm được số nhiều → **many**: How **many** books?\n- danh từ không đếm được → **much**: How **much** time?\n- cả hai loại → **a lot of**: **a lot of** people, **a lot of** water\n\nMuốn đếm danh từ không đếm được thì thêm từ chỉ đơn vị: **a glass of** water, **a piece of** advice, **two bottles of** milk.\n\n## Lỗi hay gặp\n✗ She gave me some advices. → She gave me some **advice**.\nAdvice không đếm được nên không thêm -s.\n✗ How much students are there? → How **many** students are there?\nStudents đếm được nên dùng many.\n✗ I don't have some money. → I don't have **any** money.\nCâu phủ định dùng any.\n✗ I need an information. → I need **some information**.\nInformation không đi với an. Muốn nói một mẩu tin thì dùng a piece of information.",
   "examples": [
     {
       "english": "I'd like **some** water, please.",
@@ -22,6 +22,14 @@
     {
       "english": "She gave me **a lot of** useful advice.",
       "vietnamese": "Cô ấy cho tôi rất nhiều lời khuyên hữu ích."
+    },
+    {
+      "english": "Can I have **a glass of** milk?",
+      "vietnamese": "Cho tôi một cốc sữa được không?"
+    },
+    {
+      "english": "Do you have **any** questions?",
+      "vietnamese": "Bạn có câu hỏi nào không?"
     }
   ]
 }

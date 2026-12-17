@@ -1,7 +1,7 @@
 {
   "title": "Đại từ nhân xưng và tính từ sở hữu",
   "level": "A1",
-  "explanation": "**Đại từ nhân xưng** đứng làm chủ ngữ của câu: I, you, he, she, it, we, they. Tiếng Anh dùng **it** cho đồ vật, con vật và thời tiết, và chỉ có một chữ **you** cho cả \"bạn\" lẫn \"các bạn\".\n\n**Tính từ sở hữu** đứng trước danh từ để nói nó là của ai: my (của tôi), your (của bạn), his (của anh ấy), her (của cô ấy), its (của nó), our (của chúng tôi), their (của họ).\n\nĐừng nhầm **its** (của nó) với **it's** (it is), và **their** (của họ) với **they're** (they are).",
+  "explanation": "**Đại từ nhân xưng** đứng làm chủ ngữ, thay cho tên người hay vật. **Tính từ sở hữu** đứng trước danh từ để nói vật đó là của ai.\n\n> **Đại từ** + động từ … / **Tính từ sở hữu** + danh từ\n\n## Cách dùng\nMỗi đại từ có một tính từ sở hữu đi cùng:\n- I → **my** (của tôi)\n- you → **your** (của bạn, của các bạn)\n- he → **his** (của anh ấy)\n- she → **her** (của cô ấy)\n- it → **its** (của nó)\n- we → **our** (của chúng tôi)\n- they → **their** (của họ)\n\nTiếng Việt có nhiều cách xưng hô, tiếng Anh thì gọn hơn:\n- mọi người nghe, một hay nhiều người → **you**\n- đồ vật, con vật, thời tiết → **it**\n- nhiều người hoặc nhiều vật → **they**\n\nTính từ sở hữu chọn theo người sở hữu, không theo vật được sở hữu: Lan and **her** brother (anh trai của Lan), Nam and **his** sister (chị của Nam).\n\n## Lỗi hay gặp\n✗ Lan loves his mother. → Lan loves **her** mother.\nLan là nữ nên dùng her, dù tiếng Việt chỉ nói \"mẹ của bạn ấy\".\n✗ The cat is eating it's food. → The cat is eating **its** food.\nIt's là it is. Của nó là its, không có dấu nháy.\n✗ Their are my friends. → **They** are my friends.\nTheir là của họ. Làm chủ ngữ thì dùng they.\n✗ Me name is Nam. → **My** name is Nam.\nTrước danh từ dùng tính từ sở hữu my, không dùng me.",
   "examples": [
     {
       "english": "**She** works in a bank.",
@@ -20,8 +20,16 @@
       "vietnamese": "Chị gái anh ấy sống ở Hà Nội."
     },
     {
-      "english": "The dog is eating **its** food.",
-      "vietnamese": "Con chó đang ăn thức ăn của nó."
+      "english": "The dog is eating **its** dinner.",
+      "vietnamese": "Con chó đang ăn bữa tối của nó."
+    },
+    {
+      "english": "**We** love **our** new teacher.",
+      "vietnamese": "Chúng tôi rất quý cô giáo mới của mình."
+    },
+    {
+      "english": "**They** visit **their** grandparents every Sunday.",
+      "vietnamese": "Chủ nhật nào họ cũng về thăm ông bà."
     }
   ]
 }

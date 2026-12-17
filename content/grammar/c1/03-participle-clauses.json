@@ -1,7 +1,7 @@
 {
   "title": "Mệnh đề phân từ",
   "level": "C1",
-  "explanation": "**Mệnh đề phân từ** rút gọn một mệnh đề phụ để câu gọn và trang trọng hơn, khi hai mệnh đề có cùng chủ ngữ. Dùng **V-ing** khi chủ ngữ tự làm hành động: **Feeling** tired, I went to bed early (= Because I felt tired…).\n\nDùng **quá khứ phân từ** khi nghĩa là bị động: **Built** in 1890, the house needs repairs (= The house, which was built in 1890…).\n\nDùng **having + quá khứ phân từ** khi hành động trong mệnh đề phân từ xảy ra trước: **Having finished** the report, she went home. Cẩn thận lỗi \"phân từ treo\": chủ ngữ của mệnh đề chính phải đúng là người, vật làm hành động trong mệnh đề phân từ.",
+  "explanation": "**Mệnh đề phân từ** rút gọn một mệnh đề phụ thành một cụm bắt đầu bằng phân từ, làm câu gọn và trang trọng hơn. Hai mệnh đề phải có cùng chủ ngữ.\n\n> **V-ing / V3 / Having V3** …, mệnh đề chính\n\n## Cấu trúc\n**Chủ động, cùng lúc:** dùng V-ing.\n> Because I felt tired, I went to bed. → **Feeling** tired, I went to bed.\n\n**Bị động:** dùng quá khứ phân từ.\n> The house, which was built in 1890, needs repairs. → **Built** in 1890, the house needs repairs.\n\n**Xảy ra trước:** dùng **having** + quá khứ phân từ.\n> After she had finished the report, she went home. → **Having finished** the report, she went home.\n\n**Phủ định:** **not** đứng trước phân từ.\n> **Not knowing** what to say, he stayed silent.\n\n## Cách dùng\nMệnh đề phân từ thay cho các mệnh đề:\n- nguyên nhân (because, as) → **Being** a doctor, she knew what to do.\n- thời gian (when, while, after) → **Walking** home, I met an old friend.\n- kết quả → The bus broke down, **leaving** us stranded.\n- mệnh đề quan hệ rút gọn → The man **sitting** over there is my boss.\n\n## Lỗi hay gặp\n✗ Walking down the street, the rain started. → Walking down the street, **I got caught** in the rain.\nNgười đi bộ là \"tôi\" chứ không phải cơn mưa, nên chủ ngữ của mệnh đề chính phải là I.\n✗ Finished my homework, I went out. → **Having finished** my homework, I went out.\nViệc xong trước và mang nghĩa chủ động thì dùng having + V3.\n✗ Writing in 1850, the novel is still popular. → **Written** in 1850, the novel is still popular.\nCuốn tiểu thuyết được viết ra, nên dùng quá khứ phân từ.\n✗ Don't knowing the answer, she guessed. → **Not knowing** the answer, she guessed.\nPhủ định của mệnh đề phân từ dùng not, không dùng don't.",
   "examples": [
     {
       "english": "**Walking** along the beach, we saw a group of dolphins.",
@@ -20,8 +20,12 @@
       "vietnamese": "Làm xong việc, cô ấy rời văn phòng."
     },
     {
-      "english": "**Given** the circumstances, we did our best.",
-      "vietnamese": "Trong hoàn cảnh đó, chúng tôi đã cố hết sức."
+      "english": "The woman **sitting** by the window is my aunt.",
+      "vietnamese": "Người phụ nữ ngồi cạnh cửa sổ là dì tôi."
+    },
+    {
+      "english": "The storm hit the coast, **leaving** thousands without power.",
+      "vietnamese": "Cơn bão đổ bộ vào bờ biển khiến hàng nghìn người mất điện."
     }
   ]
 }

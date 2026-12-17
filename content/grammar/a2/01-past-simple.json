@@ -1,7 +1,7 @@
 {
   "title": "Thì quá khứ đơn",
   "level": "A2",
-  "explanation": "**Thì quá khứ đơn** nói về việc đã xảy ra và đã kết thúc trong quá khứ, thường kèm thời gian cụ thể: yesterday, last week, in 2020, two days ago.\n\nĐộng từ có quy tắc thêm **-ed**: work → worked, stop → stopped, study → studied. Động từ bất quy tắc có dạng riêng, phải học thuộc: go → **went**, see → **saw**, buy → **bought**. Quá khứ của to be là **was** (I, he, she, it) và **were** (you, we, they).\n\nCâu phủ định và câu hỏi dùng **did** và động từ nguyên dạng: I **didn't go**. **Did** you **see** it?",
+  "explanation": "**Thì quá khứ đơn** nói về việc đã xảy ra và đã kết thúc trong quá khứ, thường kèm thời gian cụ thể như yesterday, last week, in 2020, two days ago.\n\n> Chủ ngữ + **động từ-ed** (hoặc dạng bất quy tắc)\n\n## Cấu trúc\n**Khẳng định:** động từ có quy tắc thêm -ed, động từ bất quy tắc dùng cột hai.\n> I **visited** my aunt.\n> She **went** to Japan.\n\n**Phủ định:** **didn't** + động từ nguyên dạng.\n> He **didn't call** me.\n\n**Câu hỏi:** **did** đứng đầu, động từ nguyên dạng.\n> **Did** you **see** the film? Yes, I **did**.\n\n**To be:** dùng **was** và **were**, không cần did.\n> I **was** tired. They **weren't** at home.\n\n## Cách dùng\nChọn was hay were theo chủ ngữ:\n- I, he, she, it → **was**\n- you, we, they → **were**\n\nCách thêm -ed:\n- phần lớn động từ → **-ed**: work → work**ed**\n- tận cùng e → **-d**: live → live**d**\n- phụ âm + y → **-ied**: study → stud**ied**\n- một âm tiết, phụ âm + nguyên âm + phụ âm → gấp đôi phụ âm: stop → stop**ped**\n\nMột số động từ bất quy tắc hay gặp:\n- go → **went**\n- see → **saw**\n- buy → **bought**\n- eat → **ate**\n- have → **had**\n\n## Lỗi hay gặp\n✗ Yesterday I go to the market. → Yesterday I **went** to the market.\nTiếng Việt không đổi động từ theo thời gian, nhưng tiếng Anh phải chia quá khứ.\n✗ I didn't went there. → I **didn't go** there.\nSau didn't, động từ trở về nguyên dạng.\n✗ Did you saw him? → Did you **see** him?\nĐã có did thì động từ nguyên dạng.\n✗ They was at school. → They **were** at school.\nThey đi với were.",
   "examples": [
     {
       "english": "I **visited** my grandparents last weekend.",
@@ -22,6 +22,14 @@
     {
       "english": "**Did** you **finish** your homework?",
       "vietnamese": "Bạn đã làm xong bài tập chưa?"
+    },
+    {
+      "english": "They **bought** a new car two months ago.",
+      "vietnamese": "Họ đã mua một chiếc ô tô mới hai tháng trước."
+    },
+    {
+      "english": "The film **was** boring, so we **left** early.",
+      "vietnamese": "Phim chán nên chúng tôi về sớm."
     }
   ]
 }
