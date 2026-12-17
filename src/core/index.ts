@@ -23,6 +23,7 @@ import type { DictationWriter } from "./dictation-writer";
 import { studyTimes } from "./study-time";
 import { topics } from "./topic";
 import { translations } from "./translation";
+import { writings } from "./writing";
 import { wordAudios, type WordAudio } from "./word-audio";
 import { wordDefinitions, type DefinitionWriter } from "./word-definition";
 import { personalWords } from "./personal-word";
@@ -81,6 +82,7 @@ export function createCore(deps: CoreDeps) {
     ...wordAudios(deps),
     ...wordDefinitions(deps),
     ...wordLists({ db, clock }),
+    ...writings({ db, clock }),
     ...personalWords({ db, clock }),
     ...xps({ db, clock }),
     ...xpConversions({ db, clock }),
@@ -423,3 +425,10 @@ export type {
   WritingTypeKey,
 } from "./writing-prompt";
 export { countWords } from "./word-count";
+export { MAX_WRITING_LENGTH, WritingPromptNotFoundError, WritingTooLongError } from "./writing";
+export type {
+  OpenedWritingPrompt,
+  WritingPromptsToWriteFilter,
+  WritingPromptToWrite,
+  WritingStatus,
+} from "./writing";
