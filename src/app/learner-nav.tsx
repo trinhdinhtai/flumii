@@ -11,6 +11,7 @@ import {
   Languages,
   Library,
   type LucideIcon,
+  PenLine,
   Users,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -31,7 +32,7 @@ type NavItem = {
   matches: (pathname: string) => boolean;
   /** Not finished yet: shown dimmed, not a link. */
   soon?: boolean;
-  /** Only in the sidebar: phones have no room for Luyện dịch yet. */
+  /** Only in the sidebar: the tab bar has room for five, and these are not ready. */
   sidebarOnly?: boolean;
 };
 
@@ -60,6 +61,13 @@ const ITEMS: NavItem[] = [
     matches: (p) => p.startsWith("/ngu-phap"),
   },
   {
+    href: "/hoc/luyen-viet",
+    label: "Luyện viết",
+    short: "Viết",
+    icon: PenLine,
+    matches: (p) => p.startsWith("/hoc/luyen-viet"),
+  },
+  {
     href: "/hoc/luyen-dich/theo-bai",
     label: "Luyện dịch",
     short: "Dịch",
@@ -75,6 +83,7 @@ const ITEMS: NavItem[] = [
     icon: ChartColumn,
     matches: (p) => p.startsWith("/hoc/tien-do"),
     soon: true,
+    sidebarOnly: true,
   },
 ];
 

@@ -9,6 +9,7 @@ import {
   House,
   Languages,
   Library,
+  PenLine,
   Settings,
   Users,
   type LucideIcon,
@@ -42,6 +43,7 @@ export const TRANSLATION: Crumb = {
   href: "/hoc/luyen-dich/theo-bai",
   icon: Languages,
 };
+export const WRITING: Crumb = { label: "Luyện viết", href: "/hoc/luyen-viet", icon: PenLine };
 export const PROGRESS: Crumb = { label: "Tiến độ", href: "/hoc/tien-do", icon: ChartColumn };
 export const SETTINGS: Crumb = { label: "Cài đặt", href: "/hoc/cai-dat", icon: Settings };
 export function courseCrumb(course: { slug: string; title: string }): Crumb {
