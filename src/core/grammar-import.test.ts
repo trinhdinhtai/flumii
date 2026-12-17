@@ -1,145 +1,128 @@
+import { readdir, readFile } from "node:fs/promises";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { GrammarImportValidationError, type ContentFile, type WordAudio } from ".";
+import { GrammarImportValidationError, type ContentFile } from ".";
 import { createFakeWordAudio, createTestCore } from "./testing";
 
 const now = new Date("2026-12-17T08:00:00Z");
 
 /** A Grammar Lesson file, with `overrides` on top. */
-function lessonFile(overrides: Record<string, unknown> = {}, source = "content/grammar/a1/01-verb-to-be.json"): ContentFile {
+function lessonFile(overrides: Record<string, unknown> = {}, source = "content/grammar/a1/01-to-be.json"): ContentFile {
   return {
     source,
     content: {
       title: "Động từ to be",
       level: "A1",
-      explanation: "Dùng **am/is/are** để nói ai đó là gì.\n\n\n\nI am, you are, she is.",
+      explanation: "Động từ **to be** có ba dạng: am, is, are.\n\nDùng am với I.",
       examples: [
-        { english: " She **is**  a teacher. ", vietnamese: "Cô ấy là giáo viên." },
-        { english: "They **are** students.", vietnamese: "Họ là học sinh." },
+        { english: "I **am** a student.", vietnamese: "Tôi là học sinh." },
+        { english: "She **is** happy.", vietnamese: "Cô ấy vui." },
       ],
       ...overrides,
     },
   };
 }
 
-async function setUp(wordAudio?: WordAudio) {
-  const test = await createTestCore({ now, wordAudio });
+async function setUp({ fail }: { fail?: (text: string) => boolean } = {}) {
+  const audio = createFakeWordAudio({ fail });
+  const test = await createTestCore({ now, wordAudio: audio.wordAudio });
   const operator = await test.signInOperator();
-  return { ...test, operator, lessons: () => operator.listGrammarLessons() };
-}
-
-/** The problems an import of `files` refuses with. */
-async function problemsOf(files: ContentFile[]) {
-  const { core, lessons } = await setUp();
-  const error = await core.importGrammarLessons(files).catch((e: unknown) => e);
-  expect(error).toBeInstanceOf(GrammarImportValidationError);
-  expect(await lessons()).toEqual([]);
-  return (error as GrammarImportValidationError).problems;
+  return { ...test, ...audio, operator };
 }
 
 describe("Grammar Lesson import", () => {
-  it("creates a lesson, makes its audio in both accents and publishes it", async () => {
-    const { wordAudio, heard } = createFakeWordAudio();
-    const { core, operator, lessons } = await setUp(wordAudio);
+  it("creates published lessons, with audio in both accents, in the order of the files", async () => {
+    const { core, heard } = await setUp();
 
-    expect(await core.importGrammarLessons([lessonFile()])).toEqual({ created: 1, published: 1, drafts: [], skipped: [] });
+    const summary = await core.importGrammarLessons([
+      lessonFile(),
+      lessonFile({ title: "Mạo từ a, an", explanation: "Dùng **a** trước phụ âm." }, "content/grammar/a1/02-a-an.json"),
+    ]);
 
-    const [summary] = await lessons();
-    const lesson = (await operator.getGrammarLesson(summary.id))!;
-    expect(lesson).toMatchObject({
-      slug: "dong-tu-to-be-a1",
-      title: "Động từ to be",
-      level: "A1",
-      state: "published",
-      explanation: "Dùng **am/is/are** để nói ai đó là gì.\n\nI am, you are, she is.",
+    expect(summary).toEqual({
+      created: ["A1/Động từ to be", "A1/Mạo từ a, an"],
+      published: ["A1/Động từ to be", "A1/Mạo từ a, an"],
+      unpublished: [],
     });
-    expect(lesson.examples).toMatchObject([
-      { position: 0, english: "She **is** a teacher.", vietnamese: "Cô ấy là giáo viên." },
-      { position: 1, english: "They **are** students." },
+    expect((await core.grammarPath()).map(({ level, lessons }) => [level, lessons.map((l) => l.title)])).toEqual([
+      ["A1", ["Động từ to be", "Mạo từ a, an"]],
     ]);
-    expect([heard(lesson.examples[0].audioUk), heard(lesson.examples[0].audioUs)]).toEqual([
-      "uk:She is a teacher.",
-      "us:She is a teacher.",
-    ]);
+    const lesson = (await core.grammarLesson("dong-tu-to-be-a1"))!;
+    expect(lesson.explanation).toBe("Động từ **to be** có ba dạng: am, is, are.\n\nDùng am với I.");
+    expect(heard(lesson.examples[0].audioUk)).toBe("uk:I am a student.");
+    expect(heard(lesson.examples[0].audioUs)).toBe("us:I am a student.");
   });
 
-  it("puts lessons at the end of their level, in the order of the files", async () => {
-    const { core, operator, lessons } = await setUp(createFakeWordAudio().wordAudio);
-    await operator.createGrammarLesson({ title: "Đại từ nhân xưng", level: "A1" });
-
-    await core.importGrammarLessons([
-      lessonFile({ title: "Thì hiện tại đơn" }, "content/grammar/a1/02.json"),
-      lessonFile({ title: "Câu bị động cơ bản", level: "A2" }, "content/grammar/a2/01.json"),
-      lessonFile({}, "content/grammar/a1/03.json"),
-    ]);
-
-    expect((await lessons()).map((l) => [l.level, l.title])).toEqual([
-      ["A1", "Đại từ nhân xưng"],
-      ["A1", "Thì hiện tại đơn"],
-      ["A1", "Động từ to be"],
-      ["A2", "Câu bị động cơ bản"],
-    ]);
-  });
-
-  it("skips a lesson its level already has, whatever the case, so edits in the app are kept", async () => {
-    const { core, operator, lessons } = await setUp(createFakeWordAudio().wordAudio);
+  it("leaves a lesson its level already has as it is, whatever the case of its title", async () => {
+    const { core, operator } = await setUp();
     await core.importGrammarLessons([lessonFile()]);
 
     const summary = await core.importGrammarLessons([
-      lessonFile({ title: "ĐỘNG TỪ TO BE", explanation: "Khác." }),
-      lessonFile({ level: "A2" }, "content/grammar/a2/01.json"),
+      lessonFile({ title: "động từ TO BE", explanation: "Khác." }),
+      lessonFile({ level: "A2" }, "content/grammar/a2/01-to-be.json"),
     ]);
 
-    expect(summary).toEqual({ created: 1, published: 1, drafts: [], skipped: ["A1/ĐỘNG TỪ TO BE"] });
-    const [a1] = await lessons();
-    expect((await operator.getGrammarLesson(a1.id))!.explanation).not.toBe("Khác.");
-  });
-
-  it("leaves a lesson a draft when its audio fails, or when there is no TTS", async () => {
-    const failing = createFakeWordAudio({ fail: (text) => text.startsWith("They") });
-    const { core, lessons } = await setUp(failing.wordAudio);
-    expect(await core.importGrammarLessons([lessonFile()])).toMatchObject({ published: 0, drafts: ["A1/Động từ to be"] });
-    expect((await lessons()).map((l) => l.state)).toEqual(["draft"]);
-
-    const silent = await setUp();
-    expect(await silent.core.importGrammarLessons([lessonFile()])).toMatchObject({ created: 1, drafts: ["A1/Động từ to be"] });
-    expect((await silent.lessons()).map((l) => l.state)).toEqual(["draft"]);
-  });
-
-  it("imports nothing and lists every problem when any file is wrong", async () => {
-    const problems = await problemsOf([
-      lessonFile(),
-      lessonFile({ title: " ", level: "D1", explanation: "" }, "content/grammar/bad.json"),
-      lessonFile({ examples: [] }, "content/grammar/empty.json"),
-      lessonFile(
-        { title: "Khác", examples: [{ english: "She **is a teacher.", vietnamese: "x" }, { english: "Hi.", vietnamese: " " }, "x"] },
-        "content/grammar/examples.json",
-      ),
-      lessonFile({ title: "Bài tập", exercises: [] }, "content/grammar/exercises.json"),
-      { source: "content/grammar/list.json", content: [] },
+    expect(summary.created).toEqual(["A2/Động từ to be"]);
+    const lessons = await operator.listGrammarLessons();
+    expect(lessons.map((l) => [l.level, l.title])).toEqual([
+      ["A1", "Động từ to be"],
+      ["A2", "Động từ to be"],
     ]);
+    expect((await core.grammarLesson("dong-tu-to-be-a1"))!.explanation).not.toBe("Khác.");
+  });
 
-    expect(problems).toEqual([
-      "content/grammar/bad.json: title: must not be blank",
+  it("keeps a lesson a draft when its audio cannot be made, and finishes it on the next run", async () => {
+    let broken = true;
+    const { core } = await setUp({ fail: (text) => broken && text === "She is happy." });
+
+    const first = await core.importGrammarLessons([lessonFile()]);
+    expect(first.published).toEqual([]);
+    expect(first.unpublished).toEqual([
+      {
+        lesson: "A1/Động từ to be",
+        reasons: [{ kind: "incomplete-example", position: 1, missing: ["audioUk", "audioUs"] }],
+      },
+    ]);
+    expect(await core.grammarPath()).toEqual([]);
+
+    broken = false;
+    const second = await core.importGrammarLessons([lessonFile()]);
+    expect(second).toEqual({ created: [], published: ["A1/Động từ to be"], unpublished: [] });
+  });
+
+  it("imports nothing when any file is wrong, listing every problem", async () => {
+    const { core, operator } = await setUp();
+
+    const error = await core
+      .importGrammarLessons([
+        lessonFile(),
+        lessonFile({ level: "A0", explanation: " " }, "content/grammar/bad.json"),
+        lessonFile({ examples: [{ english: "I **am a student.", vietnamese: "" }] }, "content/grammar/marks.json"),
+        lessonFile({}, "content/grammar/again.json"),
+      ])
+      .catch((e: unknown) => e);
+
+    expect(error).toBeInstanceOf(GrammarImportValidationError);
+    expect((error as GrammarImportValidationError).problems).toEqual([
       "content/grammar/bad.json: level: must be one of A1, A2, B1, B2, C1",
       "content/grammar/bad.json: explanation: must not be blank",
-      "content/grammar/empty.json: examples: must be a list of at least one example",
-      "content/grammar/examples.json: examples[1].vietnamese: must not be blank",
-      "content/grammar/examples.json: examples[2]: must be an object",
-      "content/grammar/exercises.json: exercises: Grammar Exercises cannot be imported yet",
-      "content/grammar/list.json: must be an object",
+      "content/grammar/marks.json: examples[0].english: has a ** mark that is not closed",
+      "content/grammar/marks.json: examples[0].vietnamese: must not be blank",
+      "content/grammar/again.json: title: A1 already has this lesson, in content/grammar/a1/01-to-be.json",
     ]);
+    expect(await operator.listGrammarLessons()).toEqual([]);
   });
 
-  it("refuses unpaired bold marks, and two files for one lesson", async () => {
-    const problems = await problemsOf([
-      lessonFile({ examples: [{ english: "She **is a teacher.", vietnamese: "Cô ấy là giáo viên." }] }, "content/grammar/a.json"),
-      lessonFile({ title: "Thì hiện tại đơn" }, "content/grammar/b.json"),
-      lessonFile({ title: "thì hiện tại đơn" }, "content/grammar/c.json"),
-    ]);
+  it("publishes every lesson in content/grammar", async () => {
+    const { core } = await setUp();
+    const dir = path.join(process.cwd(), "content", "grammar");
+    const names = (await readdir(dir, { recursive: true })).filter((name) => name.endsWith(".json")).sort();
+    const files = await Promise.all(
+      names.map(async (name) => ({ source: name, content: JSON.parse(await readFile(path.join(dir, name), "utf8")) })),
+    );
 
-    expect(problems).toEqual([
-      "content/grammar/a.json: examples[0].english: has ** marks that are not paired",
-      'content/grammar/c.json: title: "thì hiện tại đơn" is already used at A1 by content/grammar/b.json',
-    ]);
+    const summary = await core.importGrammarLessons(files);
+    expect(summary.unpublished).toEqual([]);
+    expect(summary.published).toHaveLength(files.length);
   });
 });

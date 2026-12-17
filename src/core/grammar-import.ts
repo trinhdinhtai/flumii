@@ -2,17 +2,8 @@ import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
 import { tidyTitle } from "./content-text";
 import type { ContentFile } from "./curated-deck-file";
-import {
-  checkExamples,
-  endOfLevel,
-  GRAMMAR_LEVELS,
-  GrammarExampleError,
-  grammarLessonEditing,
-  lessonSlug,
-  type GrammarExampleInput,
-  type GrammarLevel,
-} from "./grammar-lesson";
-import { tidyExplanation } from "./grammar-text";
+import { GRAMMAR_LEVELS, grammarLessonEditing, type GrammarLevel, type GrammarPublishBlocker } from "./grammar-lesson";
+import { exampleParts } from "./grammar-text";
 
 /** Thrown, with nothing imported, when any Grammar Lesson file is wrong. */
 export class GrammarImportValidationError extends Error {
@@ -22,18 +13,21 @@ export class GrammarImportValidationError extends Error {
   }
 }
 
-/**
- * What an import did: how many Grammar Lessons it created and published,
- * the ones it created but left as drafts, and the ones that already existed.
- */
-export type GrammarImportSummary = { created: number; published: number; drafts: string[]; skipped: string[] };
+/** What an import did, each lesson named "level/title". */
+export type GrammarImportSummary = {
+  /** Lessons it created. */
+  created: string[];
+  /** Lessons it published, new or left as drafts by an earlier run. */
+  published: string[];
+  /** Lessons that stay drafts, with why: most often audio that could not be made. */
+  unpublished: { lesson: string; reasons: GrammarPublishBlocker[] }[];
+};
 
 type LessonFile = {
-  source: string;
   title: string;
   level: GrammarLevel;
   explanation: string;
-  examples: GrammarExampleInput[];
+  examples: { english: string; vietnamese: string }[];
 };
 
 function isObject(value: unknown): value is Record<string, unknown> {
@@ -47,6 +41,7 @@ function isText(value: unknown): value is string {
 /** Checks each Grammar Lesson file, adding what is wrong with it to `problems`. */
 function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[] {
   const lessons: LessonFile[] = [];
+  const seen = new Map<string, string>();
   for (const { source, content } of files) {
     const problem = (path: string, message: string) => problems.push(`${source}: ${path ? `${path}: ` : ""}${message}`);
     if (!isObject(content)) {
@@ -58,115 +53,79 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
     if (!isText(title)) problem("title", "must not be blank");
     if (!GRAMMAR_LEVELS.includes(level as GrammarLevel)) problem("level", `must be one of ${GRAMMAR_LEVELS.join(", ")}`);
     if (!isText(explanation)) problem("explanation", "must not be blank");
-    // Create-only: exercises in a file would be lost for good once its lesson exists.
-    if ("exercises" in content) problem("exercises", "Grammar Exercises cannot be imported yet");
     if (!Array.isArray(examples) || examples.length === 0) {
       problem("examples", "must be a list of at least one example");
-      continue;
+    } else {
+      examples.forEach((example, i) => {
+        if (!isObject(example)) return problem(`examples[${i}]`, "must be an object");
+        if (!isText(example.english)) problem(`examples[${i}].english`, "must not be blank");
+        else if (!exampleParts(example.english)) problem(`examples[${i}].english`, "has a ** mark that is not closed");
+        if (!isText(example.vietnamese)) problem(`examples[${i}].vietnamese`, "must not be blank");
+      });
     }
-    examples.forEach((example: unknown, i) => {
-      const at = `examples[${i}]`;
-      if (!isObject(example)) return problem(at, "must be an object");
-      if (!isText(example.english)) problem(`${at}.english`, "must not be blank");
-      if (!isText(example.vietnamese)) problem(`${at}.vietnamese`, "must not be blank");
-    });
     if (problems.length > before) continue;
-
-    let checked: GrammarExampleInput[];
-    try {
-      checked = checkExamples(examples as GrammarExampleInput[]);
-    } catch (error) {
-      if (!(error instanceof GrammarExampleError)) throw error;
-      for (const i of error.positions) problem(`examples[${i}].english`, "has ** marks that are not paired");
+    const key = `${level}\n${tidyTitle(title as string).toLowerCase()}`;
+    const other = seen.get(key);
+    if (other) {
+      problem("title", `${level} already has this lesson, in ${other}`);
       continue;
     }
-    lessons.push({
-      source,
-      title: tidyTitle(title as string),
-      level: level as GrammarLevel,
-      explanation: tidyExplanation(explanation as string),
-      examples: checked,
-    });
-  }
-
-  // Two files for one lesson would leave which one counts to chance.
-  const seen = new Map<string, string>();
-  for (const { source, title, level } of lessons) {
-    const key = lessonKey(level, title);
-    const other = seen.get(key);
-    if (other) problems.push(`${source}: title: "${title}" is already used at ${level} by ${other}`);
-    else seen.set(key, source);
+    seen.set(key, source);
+    lessons.push(content as LessonFile);
   }
   return lessons;
 }
 
-/** Lowercased here, not by the database: under its "C" collation lower() leaves "Đ" as it is. */
-function lessonKey(level: string, title: string): string {
-  return `${level}\n${title.toLowerCase()}`;
-}
-
-/** Bringing Grammar Lessons in from content files, as a script does. */
+/** Importing Grammar Lessons from content files, for scripts. */
 export function grammarImport(deps: CoreDeps) {
-  const { db, clock } = deps;
-  const editing = grammarLessonEditing(deps);
+  const { db } = deps;
   return {
     /**
-     * Creates the Grammar Lessons of lesson files that do not exist yet,
-     * each at the end of its level in the order of `files`: one whose
-     * level already has a lesson of the same title, whatever its case, is
-     * skipped, since lessons are edited in the app. With TTS set up, each
-     * new lesson then gets its examples' audio and is published; one whose
-     * audio fails, or every one without TTS, is left a draft for an
-     * Operator to finish in the app. Throws GrammarImportValidationError,
-     * with nothing imported, when any file is wrong.
+     * Creates each Grammar Lesson of `files` that its level has no lesson
+     * of the same title yet, at the end of its level in the order of
+     * `files`. Then makes the audio of every one still a draft and
+     * publishes it, so a run left short of audio is finished by running
+     * again. Lessons already published or hidden are left as they are.
+     * Throws GrammarImportValidationError, with nothing imported, when any
+     * file is wrong.
      */
     async importGrammarLessons(files: ContentFile[]): Promise<GrammarImportSummary> {
       const problems: string[] = [];
       const lessons = parseLessonFiles(files, problems);
       if (problems.length > 0) throw new GrammarImportValidationError(problems);
 
-      const now = clock.now();
-      const skipped: string[] = [];
-      const created = await db.transaction(async (tx) => {
-        const existing = new Set(
-          (await tx.select({ level: schema.grammarLesson.level, title: schema.grammarLesson.title }).from(schema.grammarLesson)).map(
-            ({ level, title }) => lessonKey(level, title),
-          ),
-        );
-        const made: { id: string; name: string }[] = [];
-        for (const lesson of lessons) {
-          const name = `${lesson.level}/${lesson.title}`;
-          if (existing.has(lessonKey(lesson.level, lesson.title))) {
-            skipped.push(name);
-            continue;
-          }
-          const details = { title: lesson.title, level: lesson.level };
-          const [row] = await tx
-            .insert(schema.grammarLesson)
-            .values({
-              ...details,
-              slug: await lessonSlug(tx, details),
-              position: await endOfLevel(tx, lesson.level),
-              state: "draft",
-              source: "operator",
-              explanation: lesson.explanation,
-              createdAt: now,
+      const editing = grammarLessonEditing(deps);
+      const summary: GrammarImportSummary = { created: [], published: [], unpublished: [] };
+      // Lowercased here, not by the database: under its "C" collation lower()
+      // leaves "Đ" as it is.
+      const existing = new Map(
+        (
+          await db
+            .select({
+              id: schema.grammarLesson.id,
+              title: schema.grammarLesson.title,
+              level: schema.grammarLesson.level,
+              state: schema.grammarLesson.state,
             })
-            .returning({ id: schema.grammarLesson.id });
-          await tx
-            .insert(schema.grammarExample)
-            .values(lesson.examples.map((example, position) => ({ ...example, lessonId: row.id, position })));
-          made.push({ id: row.id, name });
-        }
-        return made;
-      });
+            .from(schema.grammarLesson)
+        ).map((row) => [`${row.level}\n${row.title.toLowerCase()}`, row]),
+      );
 
-      const summary: GrammarImportSummary = { created: created.length, published: 0, drafts: [], skipped };
-      for (const { id, name } of created) {
-        if (deps.wordAudio) await editing.generateGrammarAudio(id);
-        const result = deps.wordAudio ? await editing.publishGrammarLesson(id) : { published: false };
-        if (result.published) summary.published++;
-        else summary.drafts.push(name);
+      for (const lesson of lessons) {
+        const title = tidyTitle(lesson.title);
+        const name = `${lesson.level}/${title}`;
+        let found = existing.get(`${lesson.level}\n${title.toLowerCase()}`);
+        if (!found) {
+          const { id } = await editing.createGrammarLesson(lesson);
+          await editing.saveGrammarLesson(id, lesson);
+          summary.created.push(name);
+          found = { id, title, level: lesson.level, state: "draft" };
+        }
+        if (found.state !== "draft") continue;
+        if (deps.wordAudio) await editing.generateGrammarAudio(found.id);
+        const result = await editing.publishGrammarLesson(found.id);
+        if (result.published) summary.published.push(name);
+        else summary.unpublished.push({ lesson: name, reasons: result.reasons });
       }
       return summary;
     },

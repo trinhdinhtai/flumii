@@ -389,9 +389,9 @@ export type {
   GrammarPublishResult,
   GrammarLevel,
 } from "./grammar-lesson";
-export { exampleParts } from "./grammar-text";
 export { GrammarImportValidationError } from "./grammar-import";
 export type { GrammarImportSummary } from "./grammar-import";
+export { exampleParts } from "./grammar-text";
 export type { ExamplePart } from "./grammar-text";
 export type {
   GrammarExampleToStudy,
