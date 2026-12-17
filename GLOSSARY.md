@@ -38,7 +38,7 @@ Tin trong app báo cho một **Learner** về việc liên quan tới họ, ví 
 
 ## Operator (Người vận hành)
 
-Người soạn, duyệt và đăng nội dung dùng chung (**Library Word**, **Course**, **Curated Deck**, **Passage**, **Dictation Lesson**, **Grammar Lesson**) cho mọi **Learner**.
+Người soạn, duyệt và đăng nội dung dùng chung (**Library Word**, **Course**, **Curated Deck**, **Passage**, **Dictation Lesson**, **Grammar Lesson**, **Writing Prompt**) cho mọi **Learner**.
 
 _Tránh_: admin.
 
@@ -155,7 +155,7 @@ Mức nhớ của một Card theo khoảng cách ôn hiện tại: bậc 1 dư�
 
 ## Studied Day (Ngày đã học)
 
-Một ngày (theo múi giờ của Learner) mà Learner đạt ít nhất một điều kiện: đã ôn ít nhất 10 lượt Card; đã ôn ít nhất 1 lượt và hết Card đến hạn hôm đó; hoặc đã học xong ít nhất một bài **Learn Session**. Luyện dịch, **Dictation** và **Grammar Lesson** không tính.
+Một ngày (theo múi giờ của Learner) mà Learner đạt ít nhất một điều kiện: đã ôn ít nhất 10 lượt Card; đã ôn ít nhất 1 lượt và hết Card đến hạn hôm đó; hoặc đã học xong ít nhất một bài **Learn Session**. Luyện dịch, **Dictation**, **Grammar Lesson** và Luyện viết không tính.
 
 ## Streak (Chuỗi ngày học)
 
@@ -163,7 +163,7 @@ Số Studied Day liên tiếp kết thúc ở hôm nay, hoặc ở hôm qua nế
 
 ## XP (Lá)
 
-Điểm thưởng một **Learner** nhận khi xong một đơn vị học trọn vẹn: mỗi Card đã chấm trong **Daily Review** (dừng giữa lượt vẫn giữ XP của các Card đã chấm), một bài **Learn Session**, một **Dictation Run** hay **Grammar Run** hoàn thành, hoặc một **Passage** dịch xong. Trên giao diện gọi là "lá", vì linh vật con lười ăn lá. Số XP tương xứng với công sức của đơn vị đó. **Rating** không làm đổi số XP, nhưng câu Tự gõ đúng trong Dictation và **Grammar Exercise** trả lời đúng được thêm XP, vì app chấm chứ Learner không tự chấm; Rating đã hoàn tác thì không có XP. **Practice** và Word đánh dấu Biết rồi không có XP. Làm lại một Dictation Lesson, Grammar Lesson hay Passage đã hoàn thành trước đó thì chỉ được một nửa XP. XP đã nhận không bao giờ bị trừ, kể cả khi nội dung đã học bị xoá hay ẩn.
+Điểm thưởng một **Learner** nhận khi xong một đơn vị học trọn vẹn: mỗi Card đã chấm trong **Daily Review** (dừng giữa lượt vẫn giữ XP của các Card đã chấm), một bài **Learn Session**, một **Dictation Run** hay **Grammar Run** hoàn thành, một **Passage** dịch xong, hoặc một **Writing** hoàn thành. Trên giao diện gọi là "lá", vì linh vật con lười ăn lá. Số XP tương xứng với công sức của đơn vị đó. **Rating** không làm đổi số XP, nhưng câu Tự gõ đúng trong Dictation và **Grammar Exercise** trả lời đúng được thêm XP, vì app chấm chứ Learner không tự chấm; Rating đã hoàn tác thì không có XP. **Practice** và Word đánh dấu Biết rồi không có XP. Làm lại một Dictation Lesson, Grammar Lesson hay Passage đã hoàn thành trước đó, hay viết Writing mới cho một **Writing Prompt** đã hoàn thành, thì chỉ được một nửa XP; nộp lại trong cùng một Writing không có thêm XP. XP đã nhận không bao giờ bị trừ, kể cả khi nội dung đã học bị xoá hay ẩn.
 
 Mỗi Learner có hai con số:
 
@@ -176,7 +176,7 @@ _Tránh_: điểm, điểm kinh nghiệm.
 
 ## Study Time (Thời gian học)
 
-Tổng thời gian một **Learner** thực sự học trên các màn học toàn màn hình: **Daily Review**, **Learn Session**, **Practice**, học Word List, luyện dịch **Passage**, **Dictation** và **Grammar Lesson**. Chỉ những giây tab đang hiện và Learner có thao tác trong 60 giây gần nhất mới được tính; để màn học mở rồi bỏ đi thì không tính. Được lưu theo ngày, theo múi giờ của Learner, và chỉ có từ ngày tính năng ra mắt (ADR 0011).
+Tổng thời gian một **Learner** thực sự học trên các màn học toàn màn hình: **Daily Review**, **Learn Session**, **Practice**, học Word List, luyện dịch **Passage**, **Dictation**, **Grammar Lesson** và Luyện viết. Chỉ những giây tab đang hiện và Learner có thao tác trong 60 giây gần nhất mới được tính; để màn học mở rồi bỏ đi thì không tính. Được lưu theo ngày, theo múi giờ của Learner, và chỉ có từ ngày tính năng ra mắt (ADR 0011).
 
 ## Last Active (Hoạt động lần cuối)
 
@@ -287,3 +287,27 @@ Một lần một **Learner** làm một **Grammar Lesson** từ đầu. Grammar
 Một cách viết khác của cùng lời nói trong một **Dictation Line** mà vẫn được tính đúng, ví dụ *color* cho *colour* hay *10* cho *ten*. Cách nói khác, như *it is* cho *it's*, không phải Accepted Spelling vì nghe khác nhau.
 
 _Tránh_: Accepted Translation (chỉ dùng cho Luyện dịch).
+
+## Writing Type (Dạng bài viết)
+
+Nhóm các **Writing Prompt** cùng kiểu bài. Đây là danh sách cố định: Đoạn văn, Email/thư, Kể chuyện, Nêu ý kiến, IELTS Task 2, TOEIC email; **Operator** chỉ chọn, không thêm hay sửa. Mỗi dạng có cách soạn đề và cách nhận xét riêng, ví dụ email thì xét cả cách mở đầu và kết thư. Writing Type nói về kiểu bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
+
+_Tránh_: chủ đề.
+
+## Writing Prompt (Đề viết)
+
+Một đề bài tiếng Anh kèm bản dịch tiếng Việt, để **Learner** viết theo trong Luyện viết. Mỗi đề có trình độ CEFR (A1–C1), thuộc một **Writing Type** và có số từ gợi ý theo trình độ; đề A1–B1 có thêm vài ý gợi ý bằng tiếng Việt và vài từ nên dùng. **Operator** soạn, duyệt và đăng; đề nháp thì Learner không thấy, đề đã ẩn thì không còn hiện trong danh sách đề nhưng Writing cũ vẫn xem được. Đề đã có Writing của ai đó thì không xoá được. Writing Prompt không gắn với **Course** hay **Vocabulary Topic**.
+
+_Tránh_: Essay, Passage (chỉ dùng cho Luyện dịch).
+
+## Writing (Bài viết)
+
+Đoạn văn một **Learner** viết cho một **Writing Prompt**, riêng tư, chỉ Learner đó thấy. Một Learner có thể có nhiều Writing cho cùng một đề; Writing chưa nộp lần nào là bài **đang viết**, được giữ lại để viết tiếp. Learner nộp để AI chấm, chỉ khi bài dài từ một nửa mức thấp tới gấp đôi mức cao của số từ gợi ý, rồi có thể sửa và nộp lại nhiều lần trong cùng một Writing; mỗi lần nộp giữ cả bài lẫn **Writing Feedback**. Writing **hoàn thành** khi lần nộp đầu tiên được chấm xong. Mỗi Learner được AI chấm tối đa 10 lần nộp mỗi ngày, theo múi giờ của họ, tách riêng với lượt soạn **Word Draft**; lượt AI lỗi không tính, còn bài lạc đề hay không phải tiếng Anh vẫn tính vì AI đã chấm. Learner xoá được Writing của mình. Luyện viết không tạo **Card** và không tính vào **Studied Day**.
+
+_Tránh_: Essay, bài luận.
+
+## Writing Feedback (Nhận xét)
+
+Phần AI trả về cho một lần nộp **Writing**, bằng tiếng Việt: các chỗ sửa (đoạn sai, cách sửa, loại lỗi ngữ pháp, từ vựng, chính tả hay dấu câu, kèm giải thích ngắn), một nhận xét chung và một bản viết lại tự nhiên hơn mà vẫn giữ ý của Learner. Nhận xét theo trình độ của **Writing Prompt**: mọi lỗi sai đều được chỉ ra, nhưng giải thích đơn giản ở A1–A2, chỉ góp ý cách nói chưa tự nhiên từ B1 trở lên, và bản viết lại không dùng từ hay cấu trúc khó hơn trình độ của đề. Writing Feedback không có điểm số (ADR 0014).
+
+_Tránh_: điểm, band.
