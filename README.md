@@ -81,7 +81,7 @@ Mỗi Curated Deck là một file JSON `content/decks/<course>/<cấp CEFR>/<ch�
 ```
 
 - `slug` của Course và Deck chỉ gồm chữ thường, số và dấu gạch ngang.
-- `partOfSpeech` là một trong: `n`, `v`, `adj`, `adv`, `prep`, `conj`, `pron`, `det`, `num` (số từ), `interj` (thán từ), `phrase`, `phrasal verb`. Mỗi nghĩa là một Word riêng ("book" n và v là hai Word).
+- `partOfSpeech` là một trong: `n`, `v`, `adj`, `adv`, `prep`, `conj`, `pron`, `art` (mạo từ), `det` (từ hạn định), `num` (số từ), `interj` (thán từ), `phrase`, `phrasal verb`. Mỗi nghĩa là một Word riêng ("book" n và v là hai Word).
 - `ipaUk` và `ipaUs` là phiên âm IPA giọng Anh và giọng Mỹ; từ đọc giống nhau thì ghi giống nhau ở cả hai.
 - `exampleVi` là bản dịch tiếng Việt của câu ví dụ `example`.
 - `definition` và `definitionVi` là Definition tiếng Anh và tiếng Việt, không bắt buộc, mỗi trường tối đa 200 ký tự.

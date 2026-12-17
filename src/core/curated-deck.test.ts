@@ -453,7 +453,7 @@ describe("Curated Deck import", () => {
       expect(problems).toEqual([
         "hop-hanh.json: slug: must be lowercase letters, digits and dashes",
         `hop-hanh.json: topic: must be one of ${VOCABULARY_TOPICS.map((t) => t.key).join(", ")} (got "hop-hanh")`,
-        'hop-hanh.json: words[0].partOfSpeech: must be one of n, v, adj, adv, prep, conj, pron, det, num, interj, phrase, phrasal verb (got "noun")',
+        'hop-hanh.json: words[0].partOfSpeech: must be one of n, v, adj, adv, prep, conj, pron, art, det, num, interj, phrase, phrasal verb (got "noun")',
         "hop-hanh.json: words[1].term: must be a non-empty string",
         "hop-hanh.json: words[1].exmple: unknown field",
       ]);
@@ -608,7 +608,7 @@ function wordFile(slug: string, words: object[], extra: Record<string, unknown> 
 describe("Word file import", () => {
   it("adds a word file's Words to the Word Library, in no Deck, where the Dictionary finds them", async () => {
     const { core, signUp } = await createTestCore({ now });
-    const the = word("the", { partOfSpeech: "det", meaning: "cái, con, những" });
+    const the = word("the", { partOfSpeech: "art", meaning: "cái, con, những" });
 
     expect(
       await core.importContent({ courses: [], decks: [], words: [wordFile("function-words", [the])] }),
@@ -620,7 +620,7 @@ describe("Word file import", () => {
 
     const learner = await core.ensureLearner(await signUp("lan@example.com"));
     const { words } = await core.lookUpWords(learner.id, "the");
-    expect(words).toMatchObject([{ term: "the", partOfSpeech: "det", meaning: "cái, con, những" }]);
+    expect(words).toMatchObject([{ term: "the", partOfSpeech: "art", meaning: "cái, con, những" }]);
     expect(await core.listCuratedDecks()).toEqual([]);
   });
 
@@ -653,7 +653,7 @@ describe("Word file import", () => {
       (await core.lookUpWords(learner.id, term)).words
         .filter((w) => w.term === term)
         .map((w) => w.partOfSpeech);
-    expect(await exactly("the")).toEqual(["det"]);
+    expect(await exactly("the")).toEqual(["art"]);
     expect(await exactly("I")).toEqual(["pron"]);
     expect((await exactly("no")).sort()).toEqual(["det", "interj"]);
     expect(words).toEqual({ created: 20, reused: 0 });

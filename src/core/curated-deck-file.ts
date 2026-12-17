@@ -95,6 +95,7 @@ export const PARTS_OF_SPEECH = [
   "prep",
   "conj",
   "pron",
+  "art",
   "det",
   "num",
   "interj",

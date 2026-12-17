@@ -9,6 +9,7 @@ const PARTS_OF_SPEECH: Record<string, string> = {
   prep: "giới từ",
   conj: "liên từ",
   pron: "đại từ",
+  art: "mạo từ",
   det: "từ hạn định",
   num: "số từ",
   interj: "thán từ",
