@@ -925,3 +925,34 @@ export const writingPrompt = pgTable(
     check("writing_prompt_word_range", sql`0 < ${t.minWords} and ${t.minWords} <= ${t.maxWords}`),
   ],
 );
+
+/**
+ * A Writing: what a Learner writes for a Writing Prompt, seen by them
+ * alone. `draft` is the text not yet submitted, kept as they type.
+ * `completedAt` is set once the first submission is reviewed; until then
+ * the Writing is in progress, and a Learner has at most one such Writing
+ * per prompt. A prompt with Writings cannot be deleted.
+ */
+export const writing = pgTable(
+  "writing",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    promptId: uuid("prompt_id")
+      .notNull()
+      .references(() => writingPrompt.id),
+    draft: text("draft").notNull(),
+    startedAt: timestamp("started_at", { withTimezone: true }).notNull(),
+    savedAt: timestamp("saved_at", { withTimezone: true }).notNull(),
+    completedAt: timestamp("completed_at", { withTimezone: true }),
+  },
+  (t) => [
+    index("writing_learner_id_prompt_id_idx").on(t.learnerId, t.promptId),
+    index("writing_prompt_id_idx").on(t.promptId),
+    uniqueIndex("writing_in_progress_unique")
+      .on(t.learnerId, t.promptId)
+      .where(sql`${t.completedAt} is null`),
+  ],
+);
