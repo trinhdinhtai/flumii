@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { Plus } from "lucide-react";
+import { Plus, Sparkles } from "lucide-react";
 import { PageSkeleton } from "@/components/loading";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
@@ -36,10 +36,16 @@ export default function WritingPromptsPage({ searchParams }: PageProps<"/quan-ly
             Đề để người học luyện viết. Đề mới bắt đầu là bản nháp; người học chỉ thấy đề đã đăng.
           </p>
         </div>
-        <Link href="/quan-ly/de-viet/moi" className={buttonVariants()}>
-          <Plus />
-          Thêm đề viết
-        </Link>
+        <div className="flex flex-wrap gap-2">
+          <Link href="/quan-ly/de-viet/soan-bang-ai" className={buttonVariants({ variant: "outline" })}>
+            <Sparkles />
+            Soạn bằng AI
+          </Link>
+          <Link href="/quan-ly/de-viet/moi" className={buttonVariants()}>
+            <Plus />
+            Thêm đề viết
+          </Link>
+        </div>
       </section>
       <Suspense fallback={<PageSkeleton />}>
         <PromptList searchParams={searchParams} />

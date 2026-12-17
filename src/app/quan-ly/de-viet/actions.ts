@@ -3,8 +3,15 @@
 import { refresh } from "next/cache";
 import { redirect } from "next/navigation";
 import {
+  AiNotConfiguredError,
   isWordRange,
+  MAX_WRITING_PROMPTS_PER_RUN,
+  WritingPromptCountError,
+  WritingPromptGenerationError,
   WritingPromptInputError,
+  type WritingPromptBatch,
+  type WritingPromptBatchEstimate,
+  type WritingPromptDraftResult,
   type WritingPromptInput,
   type WritingPromptProblem,
 } from "@/core";
@@ -77,4 +84,62 @@ export async function deleteWritingPromptAction(id: string): Promise<void> {
   const operator = await requireOperator();
   await operator.deleteWritingPrompt(id);
   redirect("/quan-ly/de-viet");
+}
+
+/** The batch of Writing Prompts the form asks AI for, or null when it is incomplete. */
+function batchFrom(formData: FormData): WritingPromptBatch | null {
+  const type = formData.get("type");
+  const level = formData.get("level");
+  const topic = formData.get("topic");
+  const count = Number(formData.get("count"));
+  const idea = formData.get("idea");
+  if (!isWritingType(type) || !isWritingLevel(level) || !isWritingTopic(topic) || !Number.isInteger(count)) {
+    return null;
+  }
+  return { type, level, topic, count, idea: typeof idea === "string" ? idea : undefined };
+}
+
+const BATCH_ERROR = `Hãy chọn dạng bài, trình độ, chủ đề và số đề (1 đến ${MAX_WRITING_PROMPTS_PER_RUN}).`;
+
+export type EstimateWritingPromptsResult =
+  | { estimate: WritingPromptBatchEstimate; error?: undefined }
+  | { error: string; estimate?: undefined };
+
+/** What drafting the form's Writing Prompts would cost, worked out without AI. */
+export async function estimateWritingPromptsAction(formData: FormData): Promise<EstimateWritingPromptsResult> {
+  const operator = await requireOperator();
+  const batch = batchFrom(formData);
+  if (!batch) return { error: BATCH_ERROR };
+  try {
+    return { estimate: await operator.estimateWritingPromptBatch(batch) };
+  } catch (error) {
+    return { error: generationErrorMessage(error) };
+  }
+}
+
+export type GenerateWritingPromptsResult =
+  | { run: WritingPromptDraftResult; error?: undefined }
+  | { error: string; run?: undefined };
+
+/** Drafts the form's Writing Prompts with AI. */
+export async function generateWritingPromptsAction(formData: FormData): Promise<GenerateWritingPromptsResult> {
+  const operator = await requireOperator();
+  const batch = batchFrom(formData);
+  if (!batch) return { error: BATCH_ERROR };
+  try {
+    const run = await operator.generateWritingPrompts(batch);
+    refresh();
+    return { run };
+  } catch (error) {
+    return { error: generationErrorMessage(error) };
+  }
+}
+
+function generationErrorMessage(error: unknown): string {
+  if (error instanceof AiNotConfiguredError) return "Chưa cấu hình AI nên chưa soạn đề được.";
+  if (error instanceof WritingPromptCountError) return BATCH_ERROR;
+  if (error instanceof WritingPromptGenerationError) {
+    return "AI lỗi hoặc viết chưa đạt nên chưa tạo đề nào. Bạn hãy thử lại sau ít phút.";
+  }
+  throw error;
 }
