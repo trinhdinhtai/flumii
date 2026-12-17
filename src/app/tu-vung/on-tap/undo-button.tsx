@@ -3,6 +3,8 @@
 import { useEffect, useTransition } from "react";
 import { Undo2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Kbd, KbdGroup } from "@/components/ui/kbd";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { undoAction } from "./actions";
 import { useRoundXp } from "./round-xp";
 
@@ -31,16 +33,29 @@ export function UndoButton() {
   });
 
   return (
-    <Button
-      variant="ghost"
-      size="icon-lg"
-      aria-label="Hoàn tác lượt chấm vừa rồi"
-      title="Hoàn tác (Ctrl+Z)"
-      disabled={pending}
-      onClick={undo}
-      className="-mr-2"
-    >
-      <Undo2 />
-    </Button>
+    <Tooltip>
+      <TooltipTrigger
+        render={
+          <Button
+            variant="ghost"
+            size="icon-lg"
+            aria-label="Hoàn tác lượt chấm vừa rồi"
+            aria-keyshortcuts="Control+Z"
+            disabled={pending}
+            onClick={undo}
+            className="-mr-2"
+          />
+        }
+      >
+        <Undo2 />
+      </TooltipTrigger>
+      <TooltipContent side="bottom">
+        Hoàn tác
+        <KbdGroup aria-hidden className="pointer-coarse:hidden">
+          <Kbd>Ctrl</Kbd>
+          <Kbd>Z</Kbd>
+        </KbdGroup>
+      </TooltipContent>
+    </Tooltip>
   );
 }
