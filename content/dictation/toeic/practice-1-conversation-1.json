@@ -1,0 +1,890 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 1 - Hội thoại 1",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Grace",
+      "voice": "female",
+      "english": "Good morning, Jack.",
+      "vietnamese": "Chào buổi sáng, Jack.",
+      "audio": "dictation/toeic/practice-1-conversation-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "Jack",
+          "uk": "dʒæk",
+          "us": "dʒæk"
+        }
+      ]
+    },
+    {
+      "speaker": "Grace",
+      "voice": "female",
+      "english": "Can you do me a favor and photocopy these documents for me, please?",
+      "vietnamese": "Anh có thể giúp tôi photo những tài liệu này được không?",
+      "audio": "dictation/toeic/practice-1-conversation-1/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "favor",
+          "spelling": "favour"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "favor",
+          "uk": "ˈfeɪvə",
+          "us": "ˈfeɪvər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "photocopy",
+          "uk": "ˈfəʊtəʊkɒpi",
+          "us": "ˈfoʊtoʊkɑːpi"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "documents",
+          "uk": "ˈdɒkjumənts",
+          "us": "ˈdɑːkjumənts"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Grace",
+      "voice": "female",
+      "english": "I need them for the staff meeting tomorrow morning.",
+      "vietnamese": "Tôi cần chúng cho cuộc họp nhân viên sáng mai.",
+      "audio": "dictation/toeic/practice-1-conversation-1/03.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Grace",
+      "voice": "female",
+      "english": "There will be fifteen attendees.",
+      "vietnamese": "Sẽ có mười lăm người tham dự.",
+      "audio": "dictation/toeic/practice-1-conversation-1/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There will",
+          "spelling": "There'll"
+        },
+        {
+          "phrase": "fifteen",
+          "spelling": "15"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "fifteen",
+          "uk": "ˌfɪfˈtiːn",
+          "us": "ˌfɪfˈtiːn"
+        },
+        {
+          "word": "attendees",
+          "uk": "əˌtenˈdiːz",
+          "us": "əˌtenˈdiːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "Hi, Grace.",
+      "vietnamese": "Chào chị, Grace.",
+      "audio": "dictation/toeic/practice-1-conversation-1/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Grace",
+          "uk": "ɡreɪs",
+          "us": "ɡreɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "Unfortunately, the copy machine is out of order.",
+      "vietnamese": "Không may là máy photo đang bị hỏng.",
+      "audio": "dictation/toeic/practice-1-conversation-1/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Unfortunately",
+          "uk": "ʌnˈfɔːtʃənətli",
+          "us": "ʌnˈfɔːrtʃənətli"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "copy",
+          "uk": "ˈkɒpi",
+          "us": "ˈkɑːpi"
+        },
+        {
+          "word": "machine",
+          "uk": "məˈʃiːn",
+          "us": "məˈʃiːn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "The repairman is supposed to come this afternoon to take a look,",
+      "vietnamese": "Thợ sửa máy được cho là sẽ đến xem vào chiều nay,",
+      "audio": "dictation/toeic/practice-1-conversation-1/07.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "repairman",
+          "uk": "rɪˈpeəmæn",
+          "us": "rɪˈpermæn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "supposed",
+          "uk": "səˈpəʊzd",
+          "us": "səˈpoʊzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "but this is the second time it's broken down in the past two weeks,",
+      "vietnamese": "nhưng đây là lần thứ hai nó hỏng trong hai tuần qua,",
+      "audio": "dictation/toeic/practice-1-conversation-1/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "second",
+          "uk": "ˈsekənd",
+          "us": "ˈsekənd"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "broken",
+          "uk": "ˈbrəʊkən",
+          "us": "ˈbroʊkən"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "past",
+          "uk": "pɑːst",
+          "us": "pæst"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "weeks",
+          "uk": "wiːks",
+          "us": "wiːks"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "so it might not be fixable.",
+      "vietnamese": "nên có thể không sửa được.",
+      "audio": "dictation/toeic/practice-1-conversation-1/09.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "fixable",
+          "uk": "ˈfɪksəbl",
+          "us": "ˈfɪksəbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Grace",
+      "voice": "female",
+      "english": "Oh no. I need the copies by 7:30 AM to prepare the folders for the meeting.",
+      "vietnamese": "Ôi không. Tôi cần các bản photo trước 7 giờ 30 sáng để chuẩn bị các tập hồ sơ cho cuộc họp.",
+      "audio": "dictation/toeic/practice-1-conversation-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "copies",
+          "uk": "ˈkɒpiz",
+          "us": "ˈkɑːpiz"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "AM",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "prepare",
+          "uk": "prɪˈpeə",
+          "us": "prɪˈper"
+        },
+        {
+          "word": "folders",
+          "uk": "ˈfəʊldəz",
+          "us": "ˈfoʊldərz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Grace",
+      "voice": "female",
+      "english": "Could you run over to our branch in Marple?",
+      "vietnamese": "Anh có thể chạy qua chi nhánh của chúng ta ở Marple được không?",
+      "audio": "dictation/toeic/practice-1-conversation-1/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "run",
+          "uk": "rʌn",
+          "us": "rʌn"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "branch",
+          "uk": "brɑːntʃ",
+          "us": "bræntʃ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Marple",
+          "uk": "ˈmɑːpl",
+          "us": "ˈmɑːrpl"
+        }
+      ]
+    },
+    {
+      "speaker": "Grace",
+      "voice": "female",
+      "english": "It's only a 10-minute drive.",
+      "vietnamese": "Chỉ mất 10 phút lái xe thôi.",
+      "audio": "dictation/toeic/practice-1-conversation-1/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "10-minute",
+          "spelling": "ten minute"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "minute",
+          "uk": "ˈmɪnɪt",
+          "us": "ˈmɪnɪt"
+        },
+        {
+          "word": "drive",
+          "uk": "draɪv",
+          "us": "draɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Grace",
+      "voice": "female",
+      "english": "I just need to make sure I'm prepared for this meeting.",
+      "vietnamese": "Tôi chỉ cần chắc chắn là mình đã sẵn sàng cho cuộc họp này.",
+      "audio": "dictation/toeic/practice-1-conversation-1/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "prepared",
+          "uk": "prɪˈpeəd",
+          "us": "prɪˈperd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "Yeah, I can do that.",
+      "vietnamese": "Vâng, tôi làm được.",
+      "audio": "dictation/toeic/practice-1-conversation-1/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "I actually did my training at the Marple office, so I'm familiar with it.",
+      "vietnamese": "Thật ra tôi đã được đào tạo ở văn phòng Marple, nên tôi quen chỗ đó.",
+      "audio": "dictation/toeic/practice-1-conversation-1/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Marple",
+          "uk": "ˈmɑːpl",
+          "us": "ˈmɑːrpl"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "familiar",
+          "uk": "fəˈmɪliə",
+          "us": "fəˈmɪliər"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "I can leave right now.",
+      "vietnamese": "Tôi có thể đi ngay bây giờ.",
+      "audio": "dictation/toeic/practice-1-conversation-1/16.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "leave",
+          "uk": "liːv",
+          "us": "liːv"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "Are these all the documents you need?",
+      "vietnamese": "Đây là tất cả tài liệu chị cần phải không?",
+      "audio": "dictation/toeic/practice-1-conversation-1/17.mp3",
+      "pronunciations": [
+        {
+          "word": "Are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "documents",
+          "uk": "ˈdɒkjumənts",
+          "us": "ˈdɑːkjumənts"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        }
+      ]
+    }
+  ]
+}
