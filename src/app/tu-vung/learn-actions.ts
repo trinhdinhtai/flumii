@@ -18,6 +18,13 @@ export async function markWordKnownAction(wordId: string) {
   await core.markWordKnown(learner.id, wordId);
 }
 
+/** Takes Biết rồi back; false when the Card made by it has been reviewed since. */
+export async function unmarkWordKnownAction(wordId: string): Promise<boolean> {
+  checkWordId(wordId);
+  const { learner } = await requireLearner();
+  return core.unmarkWordKnown(learner.id, wordId);
+}
+
 /** Để sau: puts the Word at the end of the Learner's Learn Sessions. */
 export async function skipWordAction(wordId: string) {
   checkWordId(wordId);

@@ -1,9 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useTransition, type ReactNode } from "react";
+import { useEffect, useRef, useState, useTransition, type ReactNode } from "react";
 import {
   Check,
+  ChevronLeft,
+  ChevronRight,
   CircleCheck,
   Eye,
   PartyPopper,
@@ -13,7 +15,9 @@ import {
 } from "lucide-react";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button, buttonVariants } from "@/components/ui/button";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
+import { useSwipe } from "@/hooks/use-swipe";
 import type { Accent, LessonResult, LibraryWord } from "@/core";
 import {
   answer,
@@ -38,7 +42,12 @@ import {
   WordFace,
 } from "@/components/lesson";
 import { playFeedback } from "@/components/feedback-sound";
-import { finishLessonAction, markWordKnownAction, skipWordAction } from "@/app/tu-vung/learn-actions";
+import {
+  finishLessonAction,
+  markWordKnownAction,
+  skipWordAction,
+  unmarkWordKnownAction,
+} from "@/app/tu-vung/learn-actions";
 import { SaveWordMenu } from "@/app/tu-vung/word-list-controls";
 import { XpEarned } from "@/components/xp-earned";
 
@@ -56,6 +65,9 @@ const SOURCES = {
     allLearned: "Bạn đã học mọi từ của danh sách này.",
   },
 };
+
+/** How the Learner moved past a Word: Học, Để sau, Biết rồi, or Từ tiếp, which saves nothing. */
+type Choice = "pick" | "later" | "known" | "pass";
 
 /**
  * A Learn Session: the Learner sorts the Words of a Deck or a Word List into Học, Biết rồi
@@ -112,6 +124,8 @@ export function LearnSessionView({
   const [pending, startTransition] = useTransition();
   /** The Word whose meaning the Learner has uncovered; another Word starts covered. */
   const [revealedId, setRevealedId] = useState<string | null>(null);
+  /** The Words moved past this visit and how, latest last, for Từ trước to take back. */
+  const [history, setHistory] = useState<{ word: LibraryWord; choice: Choice }[]>([]);
 
   const text = SOURCES[source];
   const word = queue[0] as LibraryWord | undefined;
@@ -128,8 +142,46 @@ export function LearnSessionView({
     if (!word || !canPick || !revealed || pending) return;
     const next = [...picked, word];
     setQueue((q) => q.slice(1));
+    setHistory((h) => [...h, { word, choice: "pick" }]);
     if (next.length >= size) start(next);
     else setPicked(next);
+  }
+
+  /** Từ tiếp: shows the next Word, this one waiting at the end, with nothing saved. */
+  function pass() {
+    if (!word || queue.length < 2 || pending) return;
+    setQueue(([first, ...rest]) => [...rest, first]);
+    setHistory((h) => [...h, { word, choice: "pass" }]);
+  }
+
+  /** Từ trước: takes back how the Learner moved past the last Word and shows it again. */
+  function back() {
+    const last = history.at(-1);
+    if (!last || pending) return;
+    const { word: previous, choice } = last;
+    function show() {
+      setHistory((h) => h.slice(0, -1));
+      setQueue((q) => [previous, ...q.filter((w) => w.id !== previous.id)]);
+      // Học and Biết rồi waited for the meaning, so it stays uncovered.
+      if (choice === "pick" || choice === "known") setRevealedId(previous.id);
+    }
+    setError(null);
+    if (choice === "pick") {
+      setPicked((p) => p.filter((w) => w.id !== previous.id));
+      show();
+    } else if (choice === "known") {
+      startTransition(async () => {
+        try {
+          if (await unmarkWordKnownAction(previous.id)) show();
+          else {
+            setHistory((h) => h.slice(0, -1));
+            setError(`Từ “${previous.term}” đã vào lịch ôn tập nên không quay lại được.`);
+          }
+        } catch {
+          setError("Chưa quay lại được từ trước. Hãy thử lại.");
+        }
+      });
+    } else show();
   }
 
   /**
@@ -148,6 +200,7 @@ export function LearnSessionView({
           await markWordKnownAction(word.id);
           setQueue((q) => q.slice(1));
         }
+        setHistory((h) => [...h, { word, choice }]);
       } catch {
         setError("Chưa lưu được lựa chọn của bạn. Hãy thử lại.");
       }
@@ -163,6 +216,8 @@ export function LearnSessionView({
         const outcome = await finishLessonAction(results);
         setLesson(null);
         setPicked([]);
+        // The lesson made its Words Cards: there is no going back past it.
+        setHistory([]);
         if (outcome.ok) {
           setLeftToday((l) => l - results.length);
           setFinished({ results, xp: outcome.xp });
@@ -190,6 +245,40 @@ export function LearnSessionView({
       <TriangleAlert aria-hidden />
       <AlertDescription>{error}</AlertDescription>
     </Alert>
+  );
+
+  const canGoBack = history.length > 0 && !pending;
+  const canPass = queue.length > 1 && !pending;
+  // Swiping the Word left goes on to the next, right back to the last.
+  const swipe = useSwipe<HTMLElement>({
+    onLeft: canPass ? pass : undefined,
+    onRight: canGoBack ? back : undefined,
+  });
+
+  // ← and → move between Words while sorting, as a swipe does on a phone.
+  const keys = useRef({ back, pass });
+  useEffect(() => {
+    keys.current = { back, pass };
+  });
+  const sorting = lesson === null && finished === null && word !== undefined;
+  useEffect(() => {
+    if (!sorting) return;
+    function onKey(e: KeyboardEvent) {
+      if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      const target = e.target as HTMLElement | null;
+      if (target?.closest("input, textarea, select, [contenteditable], [role=menu]")) return;
+      if (e.key === "ArrowLeft") keys.current.back();
+      else if (e.key === "ArrowRight") keys.current.pass();
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [sorting]);
+
+  const backButton = history.length > 0 && (
+    <Button variant="ghost" disabled={pending} onClick={back}>
+      <ChevronLeft aria-hidden />
+      Từ trước
+    </Button>
   );
 
   function frame(progress: ReactNode, body: ReactNode) {
@@ -279,6 +368,7 @@ export function LearnSessionView({
           <Button size="lg" className="h-11 px-6" onClick={() => start(picked)}>
             Vào bài với {picked.length} từ
           </Button>
+          {backButton}
         </Message>
       ) : (
         <Message
@@ -289,6 +379,7 @@ export function LearnSessionView({
           <Link href={backHref} className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
             {text.back}
           </Link>
+          {backButton}
         </Message>
       ),
     );
@@ -316,12 +407,15 @@ export function LearnSessionView({
       <section
         aria-live="polite"
         aria-label="Từ cần phân loại"
-        className={cn(card, "flex-1 gap-0 overflow-hidden p-0 sm:p-0")}
+        className={cn(card, "flex-1 touch-pan-y gap-0 overflow-hidden p-0 sm:p-0")}
+        {...swipe}
       >
-        <div className="relative flex w-full flex-1 basis-0 flex-col items-center justify-center px-5 py-5 sm:px-8 sm:py-6">
+        <div className="relative flex w-full flex-1 basis-0 flex-col items-center justify-center px-12 py-5 sm:px-14 sm:py-6">
           <div className="absolute top-2 right-2">
             <SaveWordMenu word={word} lists={lists} holding={holding[word.id] ?? []} />
           </div>
+          <WordStep side="back" disabled={!canGoBack} onClick={back} />
+          <WordStep side="next" disabled={!canPass} onClick={pass} />
           <WordFace word={word} autoPlay />
         </div>
         {/*
@@ -409,6 +503,44 @@ export function LearnSessionView({
   );
 }
 
+
+/** Từ trước or Từ tiếp, at the left or right edge of the Word. */
+function WordStep({
+  side,
+  disabled,
+  onClick,
+}: {
+  side: "back" | "next";
+  disabled: boolean;
+  onClick: () => void;
+}) {
+  const label = side === "back" ? "Từ trước" : "Từ tiếp";
+  const Icon = side === "back" ? ChevronLeft : ChevronRight;
+  return (
+    <Tooltip>
+      <TooltipTrigger
+        render={
+          <Button
+            variant="ghost"
+            size="icon-lg"
+            aria-label={label}
+            disabled={disabled}
+            onClick={onClick}
+            className={cn(
+              "absolute top-1/2 -translate-y-1/2 text-muted-foreground",
+              side === "back" ? "left-1" : "right-1",
+            )}
+          />
+        }
+      >
+        <Icon aria-hidden className="size-6" />
+      </TooltipTrigger>
+      <TooltipContent>
+        {label} <span className="pointer-coarse:hidden">({side === "back" ? "←" : "→"})</span>
+      </TooltipContent>
+    </Tooltip>
+  );
+}
 
 /**
  * The Words picked for the coming lesson, each in one of its `size` slots
