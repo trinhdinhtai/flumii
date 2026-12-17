@@ -8,6 +8,7 @@ import {
   useState,
   type KeyboardEvent,
   type MouseEvent,
+  type ReactElement,
   type ReactNode,
   type RefObject,
 } from "react";
@@ -35,6 +36,7 @@ import { Popover, PopoverContent, PopoverTitle, PopoverTrigger } from "@/compone
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Textarea } from "@/components/ui/textarea";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
+import { Kbd, KbdGroup } from "@/components/ui/kbd";
 import type {
   Accent,
   DictationAnswer,
@@ -544,17 +546,17 @@ export function DictationView({
 
           {/* Within reach of a thumb, and in sight over a phone's keyboard. */}
           <div className="sticky bottom-0 -mx-4 -mb-6 flex gap-2 bg-background/95 px-4 pt-2 pb-4 backdrop-blur-sm sm:-mx-6 sm:px-6">
-            <Button
-              variant="outline"
-              className="size-12 bg-card hover:bg-muted dark:bg-card"
-              aria-label="Câu trước"
-              aria-keyshortcuts="Control+["
-              disabled={position === 0}
-              onMouseDown={keepFocus}
-              onClick={() => goTo(position - 1)}
-            >
-              <ChevronLeft />
-            </Button>
+            <LineStep label="Câu trước" shortcut="[">
+              <Button
+                variant="outline"
+                className="size-12 bg-card hover:bg-muted dark:bg-card"
+                aria-label="Câu trước"
+                aria-keyshortcuts="Control+["
+                disabled={position === 0}
+                onMouseDown={keepFocus}
+                onClick={() => goTo(position - 1)}
+              />
+            </LineStep>
             {!right ? (
               // Until the first listen, that is the one amber button.
               <Button
@@ -572,21 +574,48 @@ export function DictationView({
                 <KeyHint>Enter</KeyHint>
               </Button>
             )}
-            <Button
-              variant="outline"
-              className="size-12 bg-card hover:bg-muted dark:bg-card"
-              aria-label="Câu sau"
-              aria-keyshortcuts="Control+]"
-              disabled={!next}
-              onMouseDown={keepFocus}
-              onClick={() => goTo(position + 1)}
-            >
-              <ChevronRight />
-            </Button>
+            <LineStep label="Câu sau" shortcut="]">
+              <Button
+                variant="outline"
+                className="size-12 bg-card hover:bg-muted dark:bg-card"
+                aria-label="Câu sau"
+                aria-keyshortcuts="Control+]"
+                disabled={!next}
+                onMouseDown={keepFocus}
+                onClick={() => goTo(position + 1)}
+              />
+            </LineStep>
           </div>
         </TabsContent>
       </Tabs>
     </>
+  );
+}
+
+/** Câu trước or Câu sau, `button` without its icon, with its shortcut Ctrl `shortcut` on hover. */
+function LineStep({
+  label,
+  shortcut,
+  children: button,
+}: {
+  label: "Câu trước" | "Câu sau";
+  shortcut: string;
+  children: ReactElement;
+}) {
+  const Icon = label === "Câu trước" ? ChevronLeft : ChevronRight;
+  return (
+    <Tooltip>
+      <TooltipTrigger render={button}>
+        <Icon />
+      </TooltipTrigger>
+      <TooltipContent>
+        {label}
+        <KbdGroup aria-hidden className="pointer-coarse:hidden">
+          <Kbd>Ctrl</Kbd>
+          <Kbd>{shortcut}</Kbd>
+        </KbdGroup>
+      </TooltipContent>
+    </Tooltip>
   );
 }
 
