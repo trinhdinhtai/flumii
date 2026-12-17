@@ -1,0 +1,29 @@
+"use server";
+
+import { MAX_WRITING_LENGTH, WritingPromptNotFoundError } from "@/core";
+import { core } from "@/server/core";
+import { requireLearner } from "@/server/session";
+import { isUuid } from "@/app/quan-ly/bai-doc/labels";
+
+/** Keeps what the Learner wrote as their Writing in progress. Returns why when it is not kept. */
+export async function saveWritingDraftAction(
+  promptId: string,
+  text: string,
+): Promise<{ error: string | null }> {
+  const { learner } = await requireLearner();
+  if (typeof promptId !== "string" || !isUuid(promptId) || typeof text !== "string") {
+    return { error: "Yêu cầu không hợp lệ." };
+  }
+  if (text.length > MAX_WRITING_LENGTH) {
+    return { error: `Bài viết dài quá ${MAX_WRITING_LENGTH.toLocaleString("vi-VN")} ký tự nên chưa được lưu.` };
+  }
+  try {
+    await core.saveWritingDraft(learner.id, promptId, text);
+    return { error: null };
+  } catch (error) {
+    if (error instanceof WritingPromptNotFoundError) {
+      return { error: "Đề này không còn để viết nữa nên bài chưa được lưu." };
+    }
+    throw error;
+  }
+}
