@@ -639,6 +639,26 @@ describe("Word file import", () => {
     expect(agenda.meaning).toBe("nghĩa của agenda");
   });
 
+  it("imports content/words: the function words left out of every Deck", async () => {
+    const { core, signUp } = await createTestCore({ now });
+
+    const { words } = await core.importContent({
+      courses: [],
+      decks: [],
+      words: await contentFiles("words"),
+    });
+
+    const learner = await core.ensureLearner(await signUp("lan@example.com"));
+    const exactly = async (term: string) =>
+      (await core.lookUpWords(learner.id, term)).words
+        .filter((w) => w.term === term)
+        .map((w) => w.partOfSpeech);
+    expect(await exactly("the")).toEqual(["det"]);
+    expect(await exactly("I")).toEqual(["pron"]);
+    expect((await exactly("no")).sort()).toEqual(["det", "interj"]);
+    expect(words).toEqual({ created: 20, reused: 0 });
+  });
+
   it("rejects a word file with a bad slug, an unknown field or a Word listed twice, and imports nothing", async () => {
     const { core, signUp } = await createTestCore({ now });
 
