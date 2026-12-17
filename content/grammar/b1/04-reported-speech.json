@@ -1,0 +1,27 @@
+{
+  "title": "Câu gián tiếp",
+  "level": "B1",
+  "explanation": "**Câu gián tiếp** thuật lại lời người khác nói, không trích nguyên văn. Khi động từ thuật ở quá khứ (said, told), thì của câu thường lùi về quá khứ một bậc: hiện tại đơn → quá khứ đơn, hiện tại tiếp diễn → quá khứ tiếp diễn, will → would, can → could, quá khứ đơn → quá khứ hoàn thành.\n\nĐại từ, và từ chỉ thời gian, nơi chốn cũng đổi theo: I → he, she; today → that day; tomorrow → the next day; here → there.\n\n**Say** không cần tân ngữ, **tell** thì cần: She said (that)… / She told me (that)… Câu hỏi gián tiếp giữ trật tự câu khẳng định và dùng **if** hoặc **whether** cho câu hỏi có–không: He asked me **if** I was tired.",
+  "examples": [
+    {
+      "english": "She **said** that she **was** tired.",
+      "vietnamese": "Cô ấy nói rằng cô ấy mệt."
+    },
+    {
+      "english": "He **told** me he **would call** me later.",
+      "vietnamese": "Anh ấy bảo tôi là anh ấy sẽ gọi lại sau."
+    },
+    {
+      "english": "They **said** they **had finished** the project.",
+      "vietnamese": "Họ nói rằng họ đã hoàn thành dự án."
+    },
+    {
+      "english": "My boss **asked** me **if** I **could work** on Saturday.",
+      "vietnamese": "Sếp hỏi tôi có thể làm việc vào thứ Bảy không."
+    },
+    {
+      "english": "She **asked** where I **lived**.",
+      "vietnamese": "Cô ấy hỏi tôi sống ở đâu."
+    }
+  ]
+}

@@ -15,6 +15,7 @@
     "db:import-decks": "tsx scripts/import-decks.ts",
     "db:generate-audio": "tsx scripts/generate-word-audio.ts",
     "db:import-dictation": "tsx scripts/import-dictation.ts",
+    "db:import-grammar": "tsx scripts/import-grammar.ts",
     "db:set-operator": "tsx scripts/set-operator.ts",
     "db:convert-xp": "tsx scripts/convert-past-xp.ts",
     "definitions:fill": "tsx scripts/fill-definitions.ts"
