@@ -409,6 +409,7 @@ export {
   WRITING_LEVELS,
   WRITING_TOPICS,
   WRITING_TYPES,
+  WritingPromptHasWritingsError,
   WritingPromptInputError,
 } from "./writing-prompt";
 export type {

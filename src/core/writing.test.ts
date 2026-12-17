@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   MAX_WRITING_LENGTH,
   WritingTooLongError,
+  WritingPromptHasWritingsError,
   WritingPromptNotFoundError,
   type WritingPromptInput } from ".";
 import { createTestCore } from "./testing";
@@ -189,5 +190,18 @@ describe("A Learner's Writing", () => {
 
     await core.saveWritingDraft(minh.id, id, "Hi Tom!");
     expect((await core.openWritingPrompt(learnerId, id))?.draft).toBe("Dear Tom,");
+  });
+
+  it("keeps its Writing Prompt from being deleted", async () => {
+    const { core, operator, learnerId, publish } = await withLearner();
+    const id = await publish();
+    const unwritten = await publish({ english: "Nobody wrote this." });
+    await core.saveWritingDraft(learnerId, id, "Dear Tom,");
+
+    await expect(operator.deleteWritingPrompt(id)).rejects.toThrow(WritingPromptHasWritingsError);
+    expect(await operator.getWritingPrompt(id)).not.toBeNull();
+
+    await operator.deleteWritingPrompt(unwritten);
+    expect(await operator.getWritingPrompt(unwritten)).toBeNull();
   });
 });

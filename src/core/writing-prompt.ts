@@ -96,6 +96,14 @@ export class WritingPromptInputError extends Error {
   }
 }
 
+/** Thrown when a Writing Prompt has Writings, so it is kept. */
+export class WritingPromptHasWritingsError extends Error {
+  constructor() {
+    super("Learners have Writings for this Writing Prompt, so it stays");
+    this.name = "WritingPromptHasWritingsError";
+  }
+}
+
 /** Writing Prompt actions only an Operator may take. Reached through asOperator. */
 export function writingPromptEditing({ db, clock }: CoreDeps) {
   return {
@@ -173,9 +181,24 @@ export function writingPromptEditing({ db, clock }: CoreDeps) {
       if (hidden.length === 0) throw new Error("Only a published Writing Prompt can be hidden");
     },
 
-    /** Deletes the Writing Prompt `id`. */
+    /**
+     * Deletes the Writing Prompt `id`. Throws WritingPromptHasWritingsError
+     * when any Learner has a Writing for it, so no one's Writing is lost.
+     */
     async deleteWritingPrompt(id: string): Promise<void> {
-      await db.delete(schema.writingPrompt).where(eq(schema.writingPrompt.id, id));
+      await db.transaction(async (tx) => {
+        // Locks the prompt so no Writing for it is started while it is deleted.
+        const [prompt] = await tx
+          .select({ id: schema.writingPrompt.id })
+          .from(schema.writingPrompt)
+          .where(eq(schema.writingPrompt.id, id))
+          .for("update");
+        if (!prompt) return;
+        if ((await tx.$count(schema.writing, eq(schema.writing.promptId, id))) > 0) {
+          throw new WritingPromptHasWritingsError();
+        }
+        await tx.delete(schema.writingPrompt).where(eq(schema.writingPrompt.id, id));
+      });
     },
 
     /** Every Writing Prompt matching the filter, by level, then oldest first. */
