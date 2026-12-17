@@ -50,6 +50,31 @@ describe("Learn Session", () => {
         { rating: "easy", reviewedAt: morning, before: { scheduleStatus: "new" } },
       ]);
     });
+
+    it("can be taken back, putting the Word where it was in the session", async () => {
+      const { core, learner, termsLeft, wordId } = await setup();
+      const minutes = await wordId("minutes");
+      await core.markWordKnown(learner.id, minutes);
+
+      expect(await core.unmarkWordKnown(learner.id, minutes)).toBe(true);
+
+      expect(await termsLeft()).toEqual(["agenda", "minutes", "memo"]);
+      expect(await core.reviewHistory(learner.id, minutes)).toEqual([]);
+    });
+
+    it("cannot be taken back once the Card is reviewed, nor for a Card from a lesson", async () => {
+      const { core, clock, learner, wordId } = await setup();
+      const [agenda, minutes] = await Promise.all(["agenda", "minutes"].map((t) => wordId(t)));
+      await core.markWordKnown(learner.id, agenda);
+      await core.finishLesson(learner.id, [{ wordId: minutes, missed: false }]);
+      clock.set(new Date("2027-11-30T01:00:00Z"));
+      await core.rate(learner.id, agenda, "good");
+
+      expect(await core.unmarkWordKnown(learner.id, agenda)).toBe(false);
+      expect(await core.unmarkWordKnown(learner.id, minutes)).toBe(false);
+      expect(await core.reviewHistory(learner.id, agenda)).toHaveLength(2);
+      expect(await core.reviewHistory(learner.id, minutes)).toHaveLength(1);
+    });
   });
 
   describe("Để sau", () => {
