@@ -197,7 +197,10 @@ function ShortcutsDialog({
         >
           <Keyboard />
         </TooltipTrigger>
-        <TooltipContent side="bottom">{byKey ? "Phím tắt (?)" : "Phím tắt"}</TooltipContent>
+        <TooltipContent side="bottom">
+          Phím tắt
+          {byKey && <Kbd aria-hidden>?</Kbd>}
+        </TooltipContent>
       </Tooltip>
       <ResponsiveDialogContent className="sm:max-w-sm">
         <ResponsiveDialogHeader>

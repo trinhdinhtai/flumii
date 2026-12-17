@@ -5,6 +5,7 @@ import { PanelLeftClose, PanelLeftOpen } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SidebarProvider, useSidebar } from "@/components/ui/sidebar";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
+import { Kbd, KbdGroup } from "@/components/ui/kbd";
 import { cn } from "@/lib/utils";
 
 /** The cookie the shadcn sidebar keeps its state in. */
@@ -61,7 +62,13 @@ export function SidebarToggle({ className }: { className?: string }) {
       >
         <Icon aria-hidden className="size-5" />
       </TooltipTrigger>
-      <TooltipContent side="right">{label} (Ctrl B)</TooltipContent>
+      <TooltipContent side="right">
+        {label}
+        <KbdGroup aria-hidden>
+          <Kbd>Ctrl</Kbd>
+          <Kbd>B</Kbd>
+        </KbdGroup>
+      </TooltipContent>
     </Tooltip>
   );
 }
