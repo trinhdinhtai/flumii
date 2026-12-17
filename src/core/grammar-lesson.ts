@@ -320,7 +320,7 @@ function checkDetails(input: GrammarLessonDetails): GrammarLessonDetails {
 }
 
 /** `examples` tidied. Throws GrammarExampleError listing those whose marks are not paired. */
-function checkExamples(examples: readonly GrammarExampleInput[]): GrammarExampleInput[] {
+export function checkExamples(examples: readonly GrammarExampleInput[]): GrammarExampleInput[] {
   const tidied = examples.map(({ english, vietnamese }) => ({
     english: tidyLine(english),
     vietnamese: tidyLine(vietnamese),
@@ -354,7 +354,7 @@ async function requireDraft(db: Db, id: string) {
  * A slug for a lesson named `details`: its title and level, so the same
  * grammar point at two levels reads apart, as "thi-hien-tai-don-a1".
  */
-function lessonSlug(db: Db, details: GrammarLessonDetails) {
+export function lessonSlug(db: Db, details: GrammarLessonDetails) {
   return freeSlug(
     db,
     schema.grammarLesson,
@@ -365,7 +365,7 @@ function lessonSlug(db: Db, details: GrammarLessonDetails) {
 }
 
 /** The position after every lesson of `level`. */
-async function endOfLevel(db: Db, level: GrammarLevel): Promise<number> {
+export async function endOfLevel(db: Db, level: GrammarLevel): Promise<number> {
   const [row] = await db
     .select({ last: max(schema.grammarLesson.position) })
     .from(schema.grammarLesson)

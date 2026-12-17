@@ -12,6 +12,7 @@ import { dictationRuns } from "./dictation-run";
 import { dictionaries } from "./dictionary";
 import { friendships } from "./friendship";
 import { grammar } from "./grammar";
+import { grammarImport } from "./grammar-import";
 import { learnSessions } from "./learn-session";
 import { notifications } from "./notification";
 import { operators } from "./operator";
@@ -68,6 +69,7 @@ export function createCore(deps: CoreDeps) {
     ...dictionaries({ db, clock }),
     ...friendships({ db, clock }),
     ...grammar({ db }),
+    ...grammarImport(deps),
     ...learnSessions({ db, clock }),
     ...notifications({ db, clock }),
     ...profiles({ db, clock }),
@@ -388,6 +390,8 @@ export type {
   GrammarLevel,
 } from "./grammar-lesson";
 export { exampleParts } from "./grammar-text";
+export { GrammarImportValidationError } from "./grammar-import";
+export type { GrammarImportSummary } from "./grammar-import";
 export type { ExamplePart } from "./grammar-text";
 export type {
   GrammarExampleToStudy,
