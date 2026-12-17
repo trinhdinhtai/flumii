@@ -453,7 +453,7 @@ describe("Curated Deck import", () => {
       expect(problems).toEqual([
         "hop-hanh.json: slug: must be lowercase letters, digits and dashes",
         `hop-hanh.json: topic: must be one of ${VOCABULARY_TOPICS.map((t) => t.key).join(", ")} (got "hop-hanh")`,
-        'hop-hanh.json: words[0].partOfSpeech: must be one of n, v, adj, adv, prep, conj, pron, det, num, interj, phrase, phrasal verb (got "noun")',
+        'hop-hanh.json: words[0].partOfSpeech: must be one of n, v, adj, adv, prep, conj, pron, art, det, num, interj, phrase, phrasal verb (got "noun")',
         "hop-hanh.json: words[1].term: must be a non-empty string",
         "hop-hanh.json: words[1].exmple: unknown field",
       ]);
