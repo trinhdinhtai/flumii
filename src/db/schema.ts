@@ -885,3 +885,43 @@ export const grammarExample = pgTable(
   },
   (t) => [unique("grammar_example_lesson_id_position_unique").on(t.lessonId, t.position)],
 );
+
+/**
+ * A Writing Prompt: an English task with its Vietnamese translation, for
+ * Learners to write to. `type` is a Writing Type key from the fixed list
+ * in src/core/writing-prompt.ts. `ideas` and `usefulWords` may be empty.
+ */
+export const writingPrompt = pgTable(
+  "writing_prompt",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    level: text("level", { enum: ["A1", "A2", "B1", "B2", "C1"] }).notNull(),
+    type: text("type", {
+      enum: ["dich-cau", "dich-doan", "toeic-writing", "ielts-writing"],
+    }).notNull(),
+    /** A topic key from the fixed list in src/core/writing-prompt.ts. */
+    topic: text("topic", {
+      enum: [
+        "du-lich", "am-thuc", "van-phong", "nha-cua", "mua-sam", "truong-hoc", "suc-khoe",
+        "thoi-tiet", "so-thich", "cong-nghe", "giao-thong", "le-hoi", "moi-truong", "cam-xuc",
+      ],
+    }).notNull(),
+    english: text("english").notNull(),
+    vietnamese: text("vietnamese").notNull(),
+    minWords: integer("min_words").notNull(),
+    maxWords: integer("max_words").notNull(),
+    /** A few ideas to write about, in Vietnamese. */
+    ideas: jsonb("ideas").$type<string[]>().notNull(),
+    /** A few English words worth using. */
+    usefulWords: jsonb("useful_words").$type<string[]>().notNull(),
+    position: integer("position").notNull(),
+    state: text("state", { enum: ["draft", "published", "hidden"] }).notNull(),
+    source: text("source", { enum: ["ai", "operator"] }).notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+    publishedAt: timestamp("published_at", { withTimezone: true }),
+  },
+  (t) => [
+    index("writing_prompt_level_position_idx").on(t.level, t.position),
+    check("writing_prompt_word_range", sql`0 < ${t.minWords} and ${t.minWords} <= ${t.maxWords}`),
+  ],
+);
