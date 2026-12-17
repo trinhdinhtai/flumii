@@ -37,7 +37,6 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Kbd } from "@/components/ui/kbd";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import { Progress } from "@/components/ui/progress";
 import { playFeedback } from "@/components/feedback-sound";
 import { cn } from "@/lib/utils";
 import type { Accent, LessonResult, LibraryWord } from "@/core";
@@ -327,16 +326,30 @@ export function LessonProgress({ step, rounds }: { step: Step; rounds: readonly 
           })}
         </ol>
       )}
-      <Progress
-        value={step.done}
-        max={step.total}
+      {/* A mark for each Word of the round, as Luyện chính tả has for each line. */}
+      <div
+        role="progressbar"
+        aria-valuemin={0}
+        aria-valuemax={step.total}
+        aria-valuenow={step.done}
         aria-label={`${ROUND_NAMES[step.round]}: ${step.done}/${step.total} từ`}
-        className="flex-nowrap items-center"
+        className="flex items-center gap-3"
       >
-        <span className="order-last text-xs text-muted-foreground tabular-nums">
-          {step.done}/{step.total}
+        <ol aria-hidden className="flex flex-1 gap-1">
+          {Array.from({ length: step.total }, (_, i) => (
+            <li
+              key={i}
+              className={cn(
+                "h-1.5 flex-1 rounded-full transition-colors duration-200",
+                i < step.done ? "bg-primary" : i === step.done ? "bg-foreground/40" : "bg-foreground/10",
+              )}
+            />
+          ))}
+        </ol>
+        <span aria-hidden className="text-base font-medium tabular-nums">
+          {step.done + 1} / {step.total}
         </span>
-      </Progress>
+      </div>
     </div>
   );
 }
@@ -432,10 +445,11 @@ export function WordFace({
       </h1>
       {/* Both accents as dictionary rows: label, IPA, then the speaker; the Learner's own plays as the card shows. */}
       <div className="mx-auto grid w-fit grid-cols-[auto_auto_auto] items-center gap-x-3 gap-y-1">
-        {ACCENTS.map(({ accent: shown, label }) => (
+        {ACCENTS.map(({ accent: shown, label, short }) => (
           <div key={shown} className="contents">
-            <Badge variant="outline" className="h-6 justify-self-start px-2 text-xs text-muted-foreground">
-              {label}
+            <Badge variant="outline" className="h-6 w-9 justify-center px-2 text-xs text-muted-foreground">
+              <span aria-hidden>{short}</span>
+              <span className="sr-only">{label}</span>
             </Badge>
             <span className="text-left text-lg text-muted-foreground">
               <Ipa word={word} accent={shown} />
