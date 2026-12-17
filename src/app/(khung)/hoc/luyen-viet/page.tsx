@@ -4,10 +4,16 @@ import { Suspense } from "react";
 import { PenLine } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { PageSkeleton } from "@/components/loading";
-import { isWritingLevel, isWritingType, WRITING_TYPES, type WritingPromptToWrite } from "@/core";
+import {
+  isWritingLevel,
+  isWritingType,
+  WRITING_TOPICS,
+  WRITING_TYPES,
+  type WritingPromptToWrite,
+} from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { WRITING_STATUS_LABELS, WRITING_TOPIC_NAMES, writingPromptPath } from "@/app/hoc/luyen-viet/labels";
+import { WRITING_STATUS_LABELS, writingPromptPath } from "@/app/hoc/luyen-viet/labels";
 import { WritingFilters } from "./writing-filters";
 
 export const metadata: Metadata = { title: "Luyện viết · Flumii" };
@@ -50,25 +56,35 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
         </p>
       ) : (
         <div className="flex flex-col gap-8">
+          {/* By practice mode, then by topic, each in its fixed order; prompts by level within. */}
           {WRITING_TYPES.map((type) => {
             const ofType = prompts.filter((prompt) => prompt.type === type.key);
             if (ofType.length === 0) return null;
             const headingId = `che-do-${type.key}`;
             return (
-              <section key={type.key} aria-labelledby={headingId} className="flex flex-col gap-3">
+              <section key={type.key} aria-labelledby={headingId} className="flex flex-col gap-4">
                 <h2 id={headingId} className="flex items-baseline gap-2 text-lg font-semibold tracking-tight">
                   {type.name}
                   <span className="text-sm font-normal text-muted-foreground tabular-nums">
                     {ofType.length} đề
                   </span>
                 </h2>
-                <ul className="flex flex-col gap-3">
-                  {ofType.map((prompt) => (
-                    <li key={prompt.id}>
-                      <PromptLink prompt={prompt} />
-                    </li>
-                  ))}
-                </ul>
+                {WRITING_TOPICS.map((topic) => {
+                  const ofTopic = ofType.filter((prompt) => prompt.topic === topic.key);
+                  if (ofTopic.length === 0) return null;
+                  return (
+                    <div key={topic.key} className="flex flex-col gap-2">
+                      <h3 className="text-sm font-medium text-muted-foreground">{topic.name}</h3>
+                      <ul className="flex flex-col gap-3">
+                        {ofTopic.map((prompt) => (
+                          <li key={prompt.id}>
+                            <PromptLink prompt={prompt} />
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  );
+                })}
               </section>
             );
           })}
@@ -89,7 +105,7 @@ function PromptLink({ prompt }: { prompt: WritingPromptToWrite }) {
       </p>
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-sm text-muted-foreground">
         <span>
-          {prompt.level} · {WRITING_TOPIC_NAMES[prompt.topic]} ·{" "}
+          {prompt.level} ·{" "}
           <span className="tabular-nums">
             {prompt.minWords}–{prompt.maxWords} từ
           </span>
