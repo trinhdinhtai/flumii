@@ -37,7 +37,6 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Kbd } from "@/components/ui/kbd";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import { Progress } from "@/components/ui/progress";
 import { playFeedback } from "@/components/feedback-sound";
 import { cn } from "@/lib/utils";
 import type { Accent, LessonResult, LibraryWord } from "@/core";
@@ -327,16 +326,30 @@ export function LessonProgress({ step, rounds }: { step: Step; rounds: readonly 
           })}
         </ol>
       )}
-      <Progress
-        value={step.done}
-        max={step.total}
+      {/* A mark for each Word of the round, as Luyện chính tả has for each line. */}
+      <div
+        role="progressbar"
+        aria-valuemin={0}
+        aria-valuemax={step.total}
+        aria-valuenow={step.done}
         aria-label={`${ROUND_NAMES[step.round]}: ${step.done}/${step.total} từ`}
-        className="flex-nowrap items-center"
+        className="flex items-center gap-3"
       >
-        <span className="order-last text-xs text-muted-foreground tabular-nums">
-          {step.done}/{step.total}
+        <ol aria-hidden className="flex flex-1 gap-1">
+          {Array.from({ length: step.total }, (_, i) => (
+            <li
+              key={i}
+              className={cn(
+                "h-1.5 flex-1 rounded-full transition-colors duration-200",
+                i < step.done ? "bg-primary" : i === step.done ? "bg-foreground/40" : "bg-foreground/10",
+              )}
+            />
+          ))}
+        </ol>
+        <span aria-hidden className="text-base font-medium tabular-nums">
+          {step.done + 1} / {step.total}
         </span>
-      </Progress>
+      </div>
     </div>
   );
 }
