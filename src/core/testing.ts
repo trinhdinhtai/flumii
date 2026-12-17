@@ -20,6 +20,7 @@ import { NARRATOR, type DictationWriter, type WrittenDictationLesson } from "./d
 import type { PassageWriter, SentencePair } from "./passage-writer";
 import type { WordAudio } from "./word-audio";
 import type { DefinitionWriter } from "./word-definition";
+import type { WritingPromptRequest, WritingPromptWriter, WrittenWritingPrompt } from "./writing-prompt-writer";
 
 /** A clock tests can move forward. */
 export type TestClock = Clock & { set(date: Date): void };
@@ -42,6 +43,7 @@ export async function createTestCore({
   now,
   passageWriter,
   dictationWriter,
+  writingPromptWriter,
   wordAudio,
   definitionWriter,
   avatarStore,
@@ -49,6 +51,7 @@ export async function createTestCore({
   now: Date;
   passageWriter?: PassageWriter;
   dictationWriter?: DictationWriter;
+  writingPromptWriter?: WritingPromptWriter;
   wordAudio?: WordAudio;
   definitionWriter?: DefinitionWriter;
   avatarStore?: AvatarStore;
@@ -105,6 +108,7 @@ export async function createTestCore({
     clock,
     passageWriter,
     dictationWriter,
+    writingPromptWriter,
     wordAudio,
     definitionWriter,
     avatarStore,
@@ -317,6 +321,45 @@ export function createFakeDictationWriter({
     },
   };
   return writer;
+}
+
+/**
+ * A WritingPromptWriter that answers without AI. By default it writes the
+ * prompts asked for: "Prompt 1 about du-lich." and so on, with two ideas
+ * and two useful words when hints are asked for and none otherwise.
+ * `write` changes that, returning an Error to make the call fail. Every
+ * call is kept in `calls`. Each Writing Prompt is expected to cost 0.002
+ * USD; a call costs 0.005.
+ */
+export function createFakeWritingPromptWriter({
+  write = (brief) => fakeWritingPrompts(brief),
+}: {
+  write?: (brief: WritingPromptRequest, attempt: number) => WrittenWritingPrompt[] | Error;
+} = {}) {
+  const calls: WritingPromptRequest[] = [];
+  const writer: WritingPromptWriter & { calls: typeof calls } = {
+    calls,
+    estimateCost: (_brief, count) => 0.002 * count,
+    async writePrompts(brief) {
+      calls.push(brief);
+      const result = write(brief, calls.length);
+      if (result instanceof Error) throw result;
+      return { result, costUsd: 0.005 };
+    },
+  };
+  return writer;
+}
+
+/** The Writing Prompts createFakeWritingPromptWriter writes by default for `brief`. */
+export function fakeWritingPrompts(
+  brief: Pick<WritingPromptRequest, "count" | "topic" | "hints">,
+): WrittenWritingPrompt[] {
+  return Array.from({ length: brief.count }, (_, i) => ({
+    english: `Prompt ${i + 1} about ${brief.topic}.`,
+    vietnamese: `Đề ${i + 1} về ${brief.topic}.`,
+    ideas: brief.hints ? [`Ý ${i + 1}a`, `Ý ${i + 1}b`] : [],
+    usefulWords: brief.hints ? ["travel", "weekend"] : [],
+  }));
 }
 
 /** The Dictation Lesson createFakeDictationWriter writes by default for `brief`. */
