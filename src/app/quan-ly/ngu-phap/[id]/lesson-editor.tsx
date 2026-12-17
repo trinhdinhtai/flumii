@@ -118,7 +118,7 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
           rows={8}
           value={explanation}
           disabled={pending}
-          placeholder="Giải thích bằng tiếng Việt. Để một dòng trống giữa hai đoạn; viết **chữ** để tô đậm."
+          placeholder="Giải thích bằng tiếng Việt. Để một dòng trống giữa hai đoạn; viết **chữ** để tô đậm. Dòng ## mở một phần mới, dòng - thành danh sách (I → am thành bảng), dòng > thành mẫu câu, dòng ✗ câu sai → câu đúng thành lỗi hay mắc, dòng viết liền ngay dưới nó là lý do."
           onChange={(event) => {
             setExplanation(event.target.value);
             change();

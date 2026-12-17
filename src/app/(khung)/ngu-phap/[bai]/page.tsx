@@ -3,16 +3,20 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { BoldText } from "@/components/bold-text";
 import { PageSkeleton } from "@/components/loading";
 import { Badge } from "@/components/ui/badge";
-import { WordAudioButton } from "@/components/word-audio-button";
+import { buttonVariants } from "@/components/ui/button";
+import { Separator } from "@/components/ui/separator";
 import type { GrammarPathLevel } from "@/core";
-import { boldRuns } from "@/core/grammar-text";
+import { explanationSections, type ExplanationSection } from "@/core/grammar-text";
 import { cn } from "@/lib/utils";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { LEVEL_NAMES } from "../labels";
+import { ExampleList } from "./example-list";
+import { ExplanationBlocks } from "./explanation-blocks";
+import { LessonContents } from "./lesson-contents";
+import { LessonStep } from "./lesson-step";
 
 type Props = PageProps<"/ngu-phap/[bai]">;
 
@@ -23,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default function GrammarLessonPage({ params }: Props) {
   return (
-    <div className="flex w-full max-w-2xl flex-col gap-10">
+    <div className="w-full max-w-5xl">
       {/* The way back is the breadcrumb in the frame's bar (@thanh). */}
       <Suspense fallback={<PageSkeleton />}>
         <Lesson params={params} />
@@ -32,79 +36,103 @@ export default function GrammarLessonPage({ params }: Props) {
   );
 }
 
+const EXAMPLES_ID = "vi-du";
+const DEFINITION_ID = "dinh-nghia";
+
 async function Lesson({ params }: { params: Props["params"] }) {
   const [{ learner }, { bai }] = await Promise.all([requireLearner(), params]);
   const [lesson, path] = await Promise.all([core.grammarLesson(bai), core.grammarPath()]);
   if (!lesson) notFound();
   const place = placeIn(path, bai);
+  const { intro, steps } = splitIntro(explanationSections(lesson.explanation));
+  const contents = [
+    ...(intro.length > 0 ? [{ id: DEFINITION_ID, title: "Định nghĩa" }] : []),
+    ...steps.map((step, i) => ({ id: stepId(i), title: step.heading!, number: i + 1 })),
+    { id: EXAMPLES_ID, title: "Câu ví dụ", number: steps.length + 1 },
+  ];
 
   return (
-    <>
-      <header className="flex flex-col gap-3">
-        <div className="flex items-center gap-2 text-sm text-muted-foreground">
-          <Badge variant="secondary">
-            <span className="sr-only">Trình độ </span>
-            {lesson.level}
-          </Badge>
-          <span>{LEVEL_NAMES[lesson.level]}</span>
-          {place && (
-            <span className="ml-auto tabular-nums">
-              Bài {place.number}/{place.count}
+    <div className="grid gap-12 lg:grid-cols-[minmax(0,42rem)_12rem] lg:gap-16 xl:grid-cols-[minmax(0,44rem)_13rem] xl:gap-20">
+      <article className="flex min-w-0 flex-col gap-10">
+        <header className="flex flex-col gap-4 border-b pb-8">
+          <h1 className="text-3xl font-semibold tracking-tight text-balance md:text-4xl">{lesson.title}</h1>
+          <div className="flex h-5 items-center gap-3 text-sm text-muted-foreground">
+            <span className="flex items-center gap-2">
+              <Badge variant="secondary">
+                <span className="sr-only">Trình độ </span>
+                {lesson.level}
+              </Badge>
+              {LEVEL_NAMES[lesson.level]}
             </span>
-          )}
-        </div>
-        <h1 className="text-2xl font-semibold tracking-tight text-balance md:text-3xl">{lesson.title}</h1>
-      </header>
+            {place && (
+              <>
+                <Separator orientation="vertical" />
+                <span className="tabular-nums">
+                  Bài {place.number}/{place.count}
+                </span>
+              </>
+            )}
+          </div>
+        </header>
 
-      <section aria-labelledby="giai-thich" className="flex flex-col gap-4">
-        <h2 id="giai-thich" className="text-base font-semibold tracking-tight">
-          Giải thích
-        </h2>
-        <div className="flex max-w-prose flex-col gap-4 text-base leading-7">
-          {lesson.explanation.split("\n\n").map((paragraph, i) => (
-            <p key={i} className="whitespace-pre-line text-pretty">
-              <BoldText parts={boldRuns(paragraph)} />
-            </p>
+        {intro.length > 0 && (
+          <section
+            id={DEFINITION_ID}
+            aria-labelledby={`${DEFINITION_ID}-tieu-de`}
+            className="flex scroll-mt-20 flex-col gap-6 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 md:p-7"
+          >
+            <h2 id={`${DEFINITION_ID}-tieu-de`} className="text-sm font-medium text-muted-foreground">
+              Định nghĩa
+            </h2>
+            <ExplanationBlocks blocks={intro} flat />
+          </section>
+        )}
+
+        <div className="flex flex-col">
+          {steps.map((step, i) => (
+            <LessonStep key={i} id={stepId(i)} number={i + 1} title={step.heading!}>
+              <ExplanationBlocks blocks={step.blocks} />
+            </LessonStep>
           ))}
+          <ExampleList
+            id={EXAMPLES_ID}
+            number={steps.length + 1}
+            examples={lesson.examples}
+            accent={learner.accent}
+          />
         </div>
-      </section>
 
-      <section aria-labelledby="vi-du" className="flex flex-col gap-4">
-        <div className="flex items-baseline justify-between gap-3">
-          <h2 id="vi-du" className="text-base font-semibold tracking-tight">
-            Câu ví dụ
-          </h2>
-          <p className="text-sm text-muted-foreground tabular-nums">{lesson.examples.length} câu</p>
+        <div className="pt-4">
+          <LessonEnd place={place} />
         </div>
-        <ol className="flex flex-col divide-y divide-border rounded-2xl bg-card ring-1 ring-foreground/10">
-          {lesson.examples.map((example, i) => (
-            <li key={i} className="flex items-start gap-3 px-4 py-4 md:gap-4 md:px-5">
-              <span aria-hidden className="w-4 shrink-0 pt-0.5 text-right text-sm text-muted-foreground tabular-nums">
-                {i + 1}
-              </span>
-              <div className="flex min-w-0 flex-1 flex-col gap-1.5">
-                <p className="text-base leading-relaxed md:text-lg" lang="en">
-                  <BoldText parts={example.parts} marked />
-                </p>
-                <p className="text-sm text-muted-foreground">{example.vietnamese}</p>
-              </div>
-              <WordAudioButton word={example} accent={learner.accent} className="-my-1 shrink-0" />
-            </li>
-          ))}
-        </ol>
-      </section>
+      </article>
 
-      {place && (place.previous || place.next) && (
-        <nav aria-label="Bài khác" className="grid gap-3 border-t pt-6 sm:grid-cols-2">
-          {place.previous && <SiblingLink lesson={place.previous} direction="previous" />}
-          {place.next && <SiblingLink lesson={place.next} direction="next" />}
-        </nav>
-      )}
-    </>
+      <aside className="hidden lg:block">
+        <div className="sticky top-20">
+          <LessonContents items={contents} />
+        </div>
+      </aside>
+    </div>
   );
 }
 
+function stepId(i: number) {
+  return `buoc-${i + 1}`;
+}
+
+/**
+ * What the explanation says before its first heading, read as the Định
+ * nghĩa card under the header, and its steps, each numbered. With no heading at all, the
+ * whole explanation is that opening and only the examples are a step.
+ */
+function splitIntro(sections: ExplanationSection[]) {
+  const [first, ...rest] = sections;
+  if (first?.heading === null) return { intro: first.blocks, steps: rest };
+  return { intro: [], steps: sections };
+}
+
 type Sibling = { slug: string; title: string };
+type Place = ReturnType<typeof placeIn>;
 
 /** Where the lesson `slug` sits on the path: its number in its level, and the lessons either side of it. */
 function placeIn(path: GrammarPathLevel[], slug: string) {
@@ -120,28 +148,37 @@ function placeIn(path: GrammarPathLevel[], slug: string) {
   };
 }
 
-function SiblingLink({ lesson, direction }: { lesson: Sibling; direction: "previous" | "next" }) {
-  const next = direction === "next";
-  const Arrow = next ? ArrowRight : ArrowLeft;
+/** Where to go once the lesson is read: the next lesson is the one action, or the path when this is the last. */
+function LessonEnd({ place }: { place: Place }) {
+  const next = place?.next;
+  const previous = place?.previous;
   return (
-    <Link
-      href={`/ngu-phap/${lesson.slug}`}
-      className={cn(
-        "group flex items-center gap-3 rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow] duration-200 ease-out hover:ring-primary/40 focus-visible:ring-3 focus-visible:ring-ring/50",
-        next ? "flex-row-reverse text-right sm:col-start-2" : "",
+    <nav aria-label="Bài khác" className="flex flex-col gap-6 border-t pt-8">
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex min-w-0 flex-col gap-1">
+          <p className="text-sm text-muted-foreground">{next ? "Bài tiếp theo" : "Bạn đã tới bài cuối"}</p>
+          <p className="font-medium text-pretty">{next ? next.title : "Xem lại lộ trình để chọn bài muốn ôn."}</p>
+        </div>
+        <Link
+          href={next ? `/ngu-phap/${next.slug}` : "/ngu-phap"}
+          className={cn(buttonVariants({ size: "lg", variant: next ? "default" : "outline" }), "group h-11 shrink-0 px-5")}
+        >
+          {next ? "Học bài tiếp" : "Về lộ trình"}
+          <ArrowRight
+            aria-hidden
+            className="transition-transform duration-200 ease-out group-hover:translate-x-0.5 motion-reduce:transition-none"
+          />
+        </Link>
+      </div>
+      {previous && (
+        <Link
+          href={`/ngu-phap/${previous.slug}`}
+          className="group -mx-2 flex items-center gap-2 self-start rounded-lg px-2 py-1 text-sm text-muted-foreground outline-none transition-colors duration-200 ease-out hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50"
+        >
+          <ArrowLeft aria-hidden className="size-4 transition-transform duration-200 ease-out group-hover:-translate-x-0.5" />
+          <span className="min-w-0 truncate">Bài trước: {previous.title}</span>
+        </Link>
       )}
-    >
-      <Arrow
-        aria-hidden
-        className={cn(
-          "size-4 shrink-0 transition-transform duration-200 ease-out",
-          next ? "text-primary group-hover:translate-x-0.5" : "text-muted-foreground group-hover:-translate-x-0.5",
-        )}
-      />
-      <span className="flex min-w-0 flex-1 flex-col gap-0.5">
-        <span className="text-sm text-muted-foreground">{next ? "Bài tiếp" : "Bài trước"}</span>
-        <span className="font-medium text-pretty">{lesson.title}</span>
-      </span>
-    </Link>
+    </nav>
   );
 }
