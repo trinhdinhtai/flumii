@@ -1,3 +1,5 @@
+import { readdir, readFile } from "node:fs/promises";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { GrammarImportValidationError, type ContentFile } from ".";
 import { createFakeWordAudio, createTestCore } from "./testing";
@@ -109,5 +111,18 @@ describe("Grammar Lesson import", () => {
       "content/grammar/again.json: title: A1 already has this lesson, in content/grammar/a1/01-to-be.json",
     ]);
     expect(await operator.listGrammarLessons()).toEqual([]);
+  });
+
+  it("publishes every lesson in content/grammar", async () => {
+    const { core } = await setUp();
+    const dir = path.join(process.cwd(), "content", "grammar");
+    const names = (await readdir(dir, { recursive: true })).filter((name) => name.endsWith(".json")).sort();
+    const files = await Promise.all(
+      names.map(async (name) => ({ source: name, content: JSON.parse(await readFile(path.join(dir, name), "utf8")) })),
+    );
+
+    const summary = await core.importGrammarLessons(files);
+    expect(summary.unpublished).toEqual([]);
+    expect(summary.published).toHaveLength(files.length);
   });
 });
