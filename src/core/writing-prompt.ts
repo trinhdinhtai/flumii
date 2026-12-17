@@ -105,19 +105,8 @@ export function writingPromptEditing({ db, clock }: CoreDeps) {
      */
     async createWritingPrompt(input: WritingPromptInput): Promise<string> {
       const prompt = checkPrompt(input);
-      return db.transaction(async (tx) => {
-        const [created] = await tx
-          .insert(schema.writingPrompt)
-          .values({
-            ...prompt,
-            position: await endOfLevel(tx, prompt.level),
-            state: "draft",
-            source: "operator",
-            createdAt: clock.now(),
-          })
-          .returning({ id: schema.writingPrompt.id });
-        return created.id;
-      });
+      const [id] = await insertDraftWritingPrompts(db, clock.now(), [prompt], "operator");
+      return id;
     },
 
     /**
@@ -243,8 +232,39 @@ export function isWordRange(low: number, high: number): boolean {
   return Number.isInteger(low) && Number.isInteger(high) && low > 0 && low <= high;
 }
 
+/**
+ * Saves `prompts`, already checked, as drafts at the end of their level, in
+ * one go: all are saved or none. Returns their ids in order.
+ */
+export async function insertDraftWritingPrompts(
+  db: Db,
+  now: Date,
+  prompts: CheckedWritingPrompt[],
+  source: "ai" | "operator",
+): Promise<string[]> {
+  return db.transaction(async (tx) => {
+    const ids: string[] = [];
+    for (const prompt of prompts) {
+      const [created] = await tx
+        .insert(schema.writingPrompt)
+        .values({
+          ...prompt,
+          position: await endOfLevel(tx, prompt.level),
+          state: "draft",
+          source,
+          createdAt: now,
+        })
+        .returning({ id: schema.writingPrompt.id });
+      ids.push(created.id);
+    }
+    return ids;
+  });
+}
+
+export type CheckedWritingPrompt = ReturnType<typeof checkPrompt>;
+
 /** `input` tidied. Throws WritingPromptInputError listing what is wrong with it. */
-function checkPrompt(input: WritingPromptInput) {
+export function checkPrompt(input: WritingPromptInput) {
   if (!isWritingLevel(input.level)) throw new Error(`No writing level "${input.level}"`);
   if (!isWritingType(input.type)) throw new Error(`No Writing Type "${input.type}"`);
   if (!isWritingTopic(input.topic)) throw new Error(`No writing topic "${input.topic}"`);

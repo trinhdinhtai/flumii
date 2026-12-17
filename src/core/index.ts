@@ -20,6 +20,7 @@ import { profiles } from "./profile";
 import { progresses } from "./progress";
 import type { PassageWriter } from "./passage-writer";
 import type { DictationWriter } from "./dictation-writer";
+import type { WritingPromptWriter } from "./writing-prompt-writer";
 import { studyTimes } from "./study-time";
 import { topics } from "./topic";
 import { translations } from "./translation";
@@ -41,6 +42,8 @@ export type CoreDeps = {
   passageWriter?: PassageWriter;
   /** Writes Dictation Lessons with AI; missing when no AI is set up. */
   dictationWriter?: DictationWriter;
+  /** Writes Writing Prompts with AI; missing when no AI is set up. */
+  writingPromptWriter?: WritingPromptWriter;
   /** Speaks and stores Word audio; missing when no TTS is set up. */
   wordAudio?: WordAudio;
   /** Writes Word Definitions with AI; missing when no AI is set up. */
@@ -422,3 +425,19 @@ export type {
   WritingType,
   WritingTypeKey,
 } from "./writing-prompt";
+export {
+  MAX_WRITING_PROMPTS_PER_RUN,
+  WritingPromptCountError,
+  WritingPromptGenerationError,
+} from "./writing-prompt-generation";
+export type {
+  WritingPromptBatch,
+  WritingPromptBatchEstimate,
+  WritingPromptDraftResult,
+} from "./writing-prompt-generation";
+export type {
+  WritingPromptBrief,
+  WritingPromptRequest,
+  WritingPromptWriter,
+  WrittenWritingPrompt,
+} from "./writing-prompt-writer";
