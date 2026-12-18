@@ -76,7 +76,7 @@ export function ModePicker({
             >
               <Icon aria-hidden />
               {item.label}
-              <span className="font-normal tabular-nums opacity-70">
+              <span className="font-normal tabular-nums">
                 <span className="sr-only">, </span>
                 {count}
                 <span className="sr-only"> đề</span>

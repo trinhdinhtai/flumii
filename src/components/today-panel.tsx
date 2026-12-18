@@ -182,14 +182,14 @@ export function ActionRow({
       <span className="min-w-0 flex-1 truncate">
         <span className="font-medium">{title}</span>
         {detail && (
-          <span className={primary ? "opacity-80" : "text-muted-foreground"}>
+          <span className={primary ? undefined : "text-muted-foreground"}>
             {" · "}
             {detail}
           </span>
         )}
       </span>
       <span
-        className={cn("shrink-0 tabular-nums", primary ? "opacity-80" : "text-muted-foreground")}
+        className={cn("shrink-0 tabular-nums", !primary && "text-muted-foreground")}
       >
         {count}
       </span>
