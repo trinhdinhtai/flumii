@@ -93,7 +93,12 @@ export function PageTrail({ trail }: { trail: Crumb[] }) {
                 ) : (
                   <BreadcrumbLink
                     render={<Link href={crumb.href} />}
-                    className="inline-flex min-w-0 items-center gap-1.5"
+                    // Padding cancelled by margin: a 24px-plus target (WCAG 2.5.8)
+                    // without moving the trail, the icon-only step on phones included.
+                    className={cn(
+                      "-my-2 inline-flex min-w-0 items-center gap-1.5 rounded-md py-2",
+                      crumb.icon && "max-sm:-mx-1 max-sm:px-1"
+                    )}
                   >
                     {content}
                   </BreadcrumbLink>
