@@ -20,6 +20,7 @@ import { NARRATOR, type DictationWriter, type WrittenDictationLesson } from "./d
 import type { PassageWriter, SentencePair } from "./passage-writer";
 import type { WordAudio } from "./word-audio";
 import type { DefinitionWriter } from "./word-definition";
+import type { WordDraft, WordDraftRequest, WordWriter } from "./word-writer";
 import type { WritingPromptRequest, WritingPromptWriter, WrittenWritingPrompt } from "./writing-prompt-writer";
 
 /** A clock tests can move forward. */
@@ -46,6 +47,7 @@ export async function createTestCore({
   writingPromptWriter,
   wordAudio,
   definitionWriter,
+  wordWriter,
   avatarStore,
 }: {
   now: Date;
@@ -54,6 +56,7 @@ export async function createTestCore({
   writingPromptWriter?: WritingPromptWriter;
   wordAudio?: WordAudio;
   definitionWriter?: DefinitionWriter;
+  wordWriter?: WordWriter;
   avatarStore?: AvatarStore;
 }) {
   defaultTopics = 0;
@@ -111,6 +114,7 @@ export async function createTestCore({
     writingPromptWriter,
     wordAudio,
     definitionWriter,
+    wordWriter,
     avatarStore,
   });
 
@@ -348,6 +352,44 @@ export function createFakeWritingPromptWriter({
     },
   };
   return writer;
+}
+
+/**
+ * A WordWriter without AI. By default it drafts `term` as a noun and a verb,
+ * leaving out the parts of speech in `skip`; `write` changes what it gives
+ * on each call, or makes the call fail. `calls` lists what it was asked.
+ */
+export function createFakeWordWriter({
+  write = (request) => fakeWordDrafts(request.term, ["n", "v"].filter((p) => !request.skip.includes(p))),
+}: {
+  write?: (request: WordDraftRequest, attempt: number) => WordDraft[] | Error;
+} = {}) {
+  const calls: WordDraftRequest[] = [];
+  const writer: WordWriter & { calls: typeof calls } = {
+    calls,
+    async writeDrafts(request) {
+      calls.push(request);
+      const result = write(request, calls.length);
+      if (result instanceof Error) throw result;
+      return { result, costUsd: 0.0012 };
+    },
+  };
+  return writer;
+}
+
+/** A whole Word Draft of `term` for each of `partsOfSpeech`. */
+export function fakeWordDrafts(term: string, partsOfSpeech: string[]): WordDraft[] {
+  return partsOfSpeech.map((partOfSpeech) => ({
+    term,
+    partOfSpeech,
+    meaning: `nghĩa ${partOfSpeech} của ${term}`,
+    ipaUk: `/${term}-uk/`,
+    ipaUs: `/${term}-us/`,
+    example: `An example with ${term}.`,
+    exampleTranslation: `Một ví dụ với ${term}.`,
+    definition: `what ${term} means as ${partOfSpeech}`,
+    definitionTranslation: `nghĩa của ${term} khi là ${partOfSpeech}`,
+  }));
 }
 
 /** The Writing Prompts createFakeWritingPromptWriter writes by default for `brief`. */

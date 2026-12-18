@@ -925,3 +925,19 @@ export const writingPrompt = pgTable(
     check("writing_prompt_word_range", sql`0 < ${t.minWords} and ${t.minWords} <= ${t.maxWords}`),
   ],
 );
+
+/**
+ * How many times a Learner had AI draft Words on a date in their timezone,
+ * counting one reserved before each AI call and handed back when it fails.
+ */
+export const wordDraftUse = pgTable(
+  "word_draft_use",
+  {
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    day: date("day").notNull(),
+    count: integer("count").notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.learnerId, t.day] })],
+);
