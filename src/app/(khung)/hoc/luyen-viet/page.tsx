@@ -283,10 +283,11 @@ function QuickStart({
   const topicWritten =
     latest?.type === "dich-cau" ? sentencesWritten(prompts, latest.topic, latest.level) : undefined;
   return (
-    <section className="flex flex-col gap-5 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 sm:p-6">
+    <section className="@container flex flex-col gap-5 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 sm:p-6">
       <PageHeader />
       {(latest || sentences > 0) && (
-        <div className="grid gap-2 sm:grid-cols-2">
+        // Side by side only where each row has room for its title, by the card's own width.
+        <div className="grid gap-2 @2xl:grid-cols-2">
           {sentences > 0 && (
             <ActionRow
               href={sentencePath(RANDOM_SENTENCES, undefined, level)}
