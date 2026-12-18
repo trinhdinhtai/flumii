@@ -1,6 +1,6 @@
 /**
- * Makes the British and American audio every Library Word in DATABASE_URL
- * is missing (ADR 0006). Safe to run again: Words with audio are skipped,
+ * Makes the British and American audio every Word in DATABASE_URL, Library
+ * or Personal, is missing (ADR 0006). Safe to run again: Words with audio are skipped,
  * and ones that failed are tried again.
  *
  *   pnpm db:generate-audio

@@ -5,6 +5,7 @@ import { tidyLine } from "./content-text";
 import type { LibraryWord } from "./curated-deck";
 import { DEFINITION_MAX_LENGTH, normalizeTerm, PARTS_OF_SPEECH } from "./curated-deck-file";
 import { libraryWordFields, sameLibraryWord } from "./library-word";
+import { audioKeptFor } from "./word-audio";
 import { ownList, UUID, WordListNotFoundError } from "./word-list";
 
 /**
@@ -159,6 +160,8 @@ export function personalWords({ db, clock }: CoreDeps) {
 
     /**
      * Changes the Learner's Personal Word `wordId`, tidied; its Card stays.
+     * A new term, beyond its case, loses its audio until generateWordAudio
+     * makes it again.
      * Throws WordExistsError when the library or the Learner has the new
      * term and part of speech already.
      */
@@ -170,7 +173,7 @@ export function personalWords({ db, clock }: CoreDeps) {
         if (found) throw found;
         await tx
           .update(schema.word)
-          .set({ ...word, updatedAt: clock.now() })
+          .set({ ...word, ...audioKeptFor(word.term), updatedAt: clock.now() })
           .where(eq(schema.word.id, id));
       }),
 

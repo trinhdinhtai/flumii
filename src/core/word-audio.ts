@@ -3,7 +3,6 @@ import { and, eq, inArray, isNotNull, isNull, or, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { DictationVoice } from "./dictation-lesson";
 import { writtenWords } from "./dictation-text";
-import { isLibraryWord } from "./library-word";
 import type { Accent, CoreDeps } from ".";
 
 /** Says English aloud with TTS. */
@@ -35,6 +34,18 @@ export const ACCENTS = ["uk", "us"] as const satisfies Accent[];
 const COLUMN = { uk: "audioUk", us: "audioUs" } as const;
 
 /**
+ * The audio columns a Word edited to `term` keeps: none when the term is
+ * new, beyond its case, as a new term needs new audio (ADR 0006).
+ */
+export function audioKeptFor(term: string) {
+  const termChanged = sql`lower(${schema.word.term}) <> ${term.toLowerCase()}`;
+  return {
+    audioUk: sql`case when ${termChanged} then null else ${schema.word.audioUk} end`,
+    audioUs: sql`case when ${termChanged} then null else ${schema.word.audioUs} end`,
+  };
+}
+
+/**
  * Where the audio of `term` in `accent` is stored. Words with the same
  * term, whatever its case, share one file.
  */
@@ -43,7 +54,10 @@ function audioKey(term: string, accent: Accent): string {
   return `words/${accent}/${hash}.mp3`;
 }
 
-/** The audio of `term` in `accent` a Library Word has already, or null. */
+/**
+ * The audio of `term` in `accent` a Word, Library or Personal, has already,
+ * or null. It is the same file either way (ADR 0006).
+ */
 async function sharedAudio(db: CoreDeps["db"], term: string, accent: Accent) {
   const column = schema.word[COLUMN[accent]];
   const [other] = await db
@@ -53,7 +67,6 @@ async function sharedAudio(db: CoreDeps["db"], term: string, accent: Accent) {
       and(
         eq(sql`lower(${schema.word.term})`, term.toLowerCase()),
         isNotNull(column),
-        isLibraryWord,
       ),
     )
     .limit(1);
@@ -63,8 +76,8 @@ async function sharedAudio(db: CoreDeps["db"], term: string, accent: Accent) {
 /**
  * Gives every word of the Dictation Lines of `lessonId`, or of every
  * Dictation Lesson, that has a pronunciation its audio in both accents,
- * said on its own like a Word: in the same file a Library Word with that
- * term has, or one made with TTS. One that fails is logged and left for
+ * said on its own like a Word: in the same file a Word with that term has,
+ * or one made with TTS. One that fails is logged and left for
  * the next run; it never stops the rest.
  */
 export async function generateDictationWordAudio(
@@ -153,8 +166,8 @@ export function wordAudios({ db, wordAudio }: CoreDeps) {
     },
 
     /**
-     * Speaks and stores the audio the Library Words `wordIds`, or else
-     * every Library Word, are missing, and says how many files it made and
+     * Speaks and stores the audio the Words `wordIds`, or else every Word,
+     * Library and Personal, are missing, and says how many files it made and
      * how many it could not. One that fails is logged and left null, so the
      * next run tries it again; it never stops the rest.
      */
@@ -172,8 +185,6 @@ export function wordAudios({ db, wordAudio }: CoreDeps) {
         .where(
           and(
             or(isNull(schema.word.audioUk), isNull(schema.word.audioUs)),
-            // Personal Words have no audio for now.
-            isLibraryWord,
             wordIds === undefined ? undefined : inArray(schema.word.id, wordIds),
           ),
         );
@@ -187,15 +198,15 @@ export function wordAudios({ db, wordAudio }: CoreDeps) {
                 audioKey(word.term, accent),
                 await wordAudio.synthesizer.speak(word.term, accent),
               ));
-            // Skipped when an Operator changed the term meanwhile: that term
-            // needs its own audio.
+            // Skipped when the term changed meanwhile, beyond its case: that
+            // term needs its own audio.
             await db
               .update(schema.word)
               .set({ [COLUMN[accent]]: url })
               .where(
                 and(
                   eq(schema.word.id, word.id),
-                  eq(schema.word.term, word.term),
+                  eq(sql`lower(${schema.word.term})`, word.term.toLowerCase()),
                   isNull(schema.word[COLUMN[accent]]),
                 ),
               );

@@ -101,3 +101,92 @@ describe("Word audio", () => {
     expect(heard(spoken.audioUs)).toBe("us:schedule");
   });
 });
+
+describe("Personal Word audio", () => {
+  /** A Learner with their "Đã lưu" list, on a core with Word audio faked. */
+  async function withLearner(fake = createFakeWordAudio()) {
+    const test = await setup(fake);
+    const learner = await test.core.ensureLearner(await test.signUp("lan@example.com"));
+    const [saved] = await test.core.wordLists(learner.id);
+    /** The Word `term` in the Learner's "Đã lưu". */
+    const word = async (term: string) =>
+      (await test.core.wordList(learner.id, saved.id))!.words.find((w) => w.term === term)!;
+    const add = (term: string, partOfSpeech = "n") =>
+      test.core.addPersonalWord(learner.id, saved.id, { term, partOfSpeech, meaning: `nghĩa của ${term}` });
+    return { ...test, learner, saved: saved.id, word, add };
+  }
+
+  it("speaks a Personal Word in a British and an American accent", async () => {
+    const { core, add, word, heard } = await withLearner();
+    const id = await add("ambergris");
+
+    expect(await core.generateWordAudio([id])).toEqual({ made: 2, failed: 0 });
+
+    const ambergris = await word("ambergris");
+    expect(heard(ambergris.audioUk)).toBe("uk:ambergris");
+    expect(heard(ambergris.audioUs)).toBe("us:ambergris");
+  });
+
+  it("uses the audio a Library Word with the same term has, without speaking it again", async () => {
+    const { core, add, word, words, spoken } = await withLearner();
+    await core.generateWordAudio();
+    const [agenda] = await words();
+    const id = await add("Agenda", "v");
+
+    expect(await core.generateWordAudio([id])).toEqual({ made: 2, failed: 0 });
+
+    const mine = await word("Agenda");
+    expect(mine.audioUk).toBe(agenda.audioUk);
+    expect(mine.audioUs).toBe(agenda.audioUs);
+    expect(spoken.filter((s) => s.endsWith("agenda"))).toHaveLength(2);
+  });
+
+  it("lets a Library Word use the audio a Personal Word with the same term has", async () => {
+    const { core, add, word, importDecks, spoken } = await withLearner();
+    await core.generateWordAudio([await add("onboarding")]);
+    await importDecks(deckFile("nhan-su", ["onboarding"]));
+
+    await core.generateWordAudio();
+
+    const [library] = (await core.getCuratedDeck("nhan-su"))!.words;
+    expect(library.audioUk).toBe((await word("onboarding")).audioUk);
+    expect(spoken.filter((s) => s.endsWith("onboarding"))).toHaveLength(2);
+  });
+
+  it("speaks a Personal Word again when the Learner changes its term, and only then", async () => {
+    const { core, learner, add, word, heard } = await withLearner();
+    const kickoff = await add("kickoff");
+    const onboarding = await add("onboarding");
+    await core.generateWordAudio();
+    const before = await word("kickoff");
+
+    await core.editPersonalWord(learner.id, kickoff, { term: "Kickoff", partOfSpeech: "n", meaning: "buổi khởi động" });
+    await core.editPersonalWord(learner.id, onboarding, { term: "induction", partOfSpeech: "n", meaning: "hội nhập" });
+
+    const recased = await word("Kickoff");
+    expect(recased.audioUk).toBe(before.audioUk);
+    expect(recased.audioUs).toBe(before.audioUs);
+    const renamed = await word("induction");
+    expect(renamed.audioUk).toBeNull();
+    expect(renamed.audioUs).toBeNull();
+
+    await core.generateWordAudio([onboarding]);
+    expect(heard((await word("induction")).audioUs)).toBe("us:induction");
+  });
+
+  it("keeps a Personal Word without audio when TTS fails, and makes it in a later run", async () => {
+    let down = true;
+    const { core, add, word, heard } = await withLearner(
+      createFakeWordAudio({ fail: (term) => down && term === "ambergris" }),
+    );
+
+    const id = await add("ambergris");
+    expect(await core.generateWordAudio([id])).toEqual({ made: 0, failed: 2 });
+    expect(await word("ambergris")).toMatchObject({ term: "ambergris", audioUk: null, audioUs: null });
+
+    down = false;
+    // With "agenda" and "minutes" of the Deck, also still without audio.
+    expect(await core.generateWordAudio()).toEqual({ made: 6, failed: 0 });
+    expect(heard((await word("ambergris")).audioUk)).toBe("uk:ambergris");
+  });
+});

@@ -7,7 +7,6 @@ import {
   WordNotFoundError,
 } from ".";
 import {
-  createFakeWordAudio,
   createTestCore,
   deckFile as deck,
   wordInput,
@@ -324,16 +323,5 @@ describe("Personal Words", () => {
       const work = await core.wordList(learner.id, (await core.wordLists(learner.id))[1].id);
       expect(work!.words).toMatchObject([{ personal: true, learned: false }]);
     });
-  });
-
-  it("gets no audio made", async () => {
-    const { wordAudio, spoken } = createFakeWordAudio();
-    const test = await createTestCore({ now, wordAudio });
-    const learner = await test.core.ensureLearner(await test.signUp("lan@example.com"));
-    const [saved] = await test.core.wordLists(learner.id);
-    await test.core.addPersonalWord(learner.id, saved.id, personal("onboarding"));
-
-    expect(await test.core.generateWordAudio()).toEqual({ made: 0, failed: 0 });
-    expect(spoken).toEqual([]);
   });
 });
