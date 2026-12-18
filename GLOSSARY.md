@@ -292,6 +292,8 @@ _Tránh_: Accepted Translation (chỉ dùng cho Luyện dịch).
 
 Nhóm các **Writing Prompt** cùng kiểu bài, tức chế độ luyện viết. Đây là danh sách cố định: Dịch câu, Dịch đoạn, TOEIC Writing, IELTS Writing; **Operator** chỉ chọn, không thêm hay sửa. Mỗi dạng có cách soạn đề và cách nhận xét riêng, ví dụ đề TOEIC Writing viết email thì xét cả cách mở đầu và kết thư. Writing Type nói về kiểu bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
 
+Dịch câu khác ba dạng còn lại ở cách Learner chọn và làm: mỗi đề Dịch câu là một câu, Learner thấy câu tiếng Việt và viết câu tiếng Anh; câu tiếng Anh của đề là bản tham khảo, Learner không thấy khi đang viết. Learner không chọn từng câu mà chọn một chủ đề (và có thể một trình độ), rồi viết lần lượt các câu của chủ đề đó trên cùng một màn. Mỗi câu vẫn là một Writing Prompt và mỗi bài dịch vẫn là một **Writing**.
+
 _Tránh_: chủ đề.
 
 ## Writing Prompt (Đề viết)
