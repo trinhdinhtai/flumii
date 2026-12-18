@@ -7,7 +7,7 @@ import { PageSkeleton } from "@/components/loading";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
-import type { GrammarPathLevel } from "@/core";
+import type { GrammarLessonInPath, GrammarPathLevel } from "@/core";
 import { explanationSections, type ExplanationSection } from "@/core/grammar-text";
 import { cn } from "@/lib/utils";
 import { core } from "@/server/core";
@@ -37,6 +37,7 @@ export default function GrammarLessonPage({ params }: Props) {
 }
 
 const EXAMPLES_ID = "vi-du";
+const EXERCISES_ID = "bai-tap";
 const DEFINITION_ID = "dinh-nghia";
 
 async function Lesson({ params }: { params: Props["params"] }) {
@@ -49,6 +50,7 @@ async function Lesson({ params }: { params: Props["params"] }) {
     ...(intro.length > 0 ? [{ id: DEFINITION_ID, title: "Định nghĩa" }] : []),
     ...steps.map((step, i) => ({ id: stepId(i), title: step.heading!, number: i + 1 })),
     { id: EXAMPLES_ID, title: "Câu ví dụ", number: steps.length + 1 },
+    ...(lesson.exerciseCount > 0 ? [{ id: EXERCISES_ID, title: "Bài tập", number: steps.length + 2 }] : []),
   ];
 
   return (
@@ -99,7 +101,13 @@ async function Lesson({ params }: { params: Props["params"] }) {
             number={steps.length + 1}
             examples={lesson.examples}
             accent={learner.accent}
+            last={lesson.exerciseCount === 0}
           />
+          {lesson.exerciseCount > 0 && (
+            <LessonStep id={EXERCISES_ID} number={steps.length + 2} title="Bài tập" last>
+              <Exercises slug={lesson.slug} count={lesson.exerciseCount} standing={place?.lesson ?? null} />
+            </LessonStep>
+          )}
         </div>
 
         <div className="pt-4">
@@ -141,11 +149,54 @@ function placeIn(path: GrammarPathLevel[], slug: string) {
   const level = path.find(({ lessons }) => lessons.some((lesson) => lesson.slug === slug));
   if (at === -1 || !level) return null;
   return {
+    lesson: all[at],
     number: level.lessons.findIndex((lesson) => lesson.slug === slug) + 1,
     count: level.lessons.length,
     previous: all[at - 1] as Sibling | undefined,
     next: all[at + 1] as Sibling | undefined,
   };
+}
+
+/**
+ * The way into the lesson's exercises: to begin them, pick them up where
+ * they were left, or do them again, with the best score so far.
+ */
+function Exercises({
+  slug,
+  count,
+  standing,
+}: {
+  slug: string;
+  count: number;
+  standing: Pick<GrammarLessonInPath, "status" | "best"> | null;
+}) {
+  const status = standing?.status ?? "not-started";
+  const best = standing?.best ?? null;
+  const action = { "not-started": "Làm bài tập", "in-progress": "Làm tiếp", completed: "Làm lại" }[status];
+  return (
+    <div className="flex flex-col gap-4 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 sm:flex-row sm:items-center sm:justify-between md:p-6">
+      <div className="flex min-w-0 flex-col gap-1">
+        <p className="font-medium tabular-nums">{count} câu trắc nghiệm</p>
+        <p className="text-sm text-muted-foreground text-pretty tabular-nums">
+          {best
+            ? `Điểm cao nhất của bạn: đúng ${best.right}/${best.total} câu.`
+            : status === "in-progress"
+              ? "Bạn đang làm dở, làm tiếp từ câu đang dừng."
+              : "Mỗi câu trả lời một lần, có đáp án và giải thích ngay."}
+        </p>
+      </div>
+      <Link
+        href={`/ngu-phap/${slug}/lam-bai`}
+        className={cn(buttonVariants({ size: "lg" }), "group h-11 shrink-0 px-5")}
+      >
+        {action}
+        <ArrowRight
+          aria-hidden
+          className="transition-transform duration-200 ease-out group-hover:translate-x-0.5 motion-reduce:transition-none"
+        />
+      </Link>
+    </div>
+  );
 }
 
 /** Where to go once the lesson is read: the next lesson is the one action, or the path when this is the last. */

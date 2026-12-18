@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { BoldText } from "@/components/bold-text";
 import { GrammarPathSkeleton } from "@/components/loading";
 import { buttonVariants } from "@/components/ui/button";
@@ -81,7 +81,8 @@ async function GrammarPath() {
                 level,
                 name: LEVEL_NAMES[level],
                 count: lessons.length,
-                done: DONE,
+                // Done again or not, a lesson completed once stays done.
+                done: lessons.filter(({ best }) => best !== null).length,
               }))}
             />
           </aside>
@@ -95,13 +96,6 @@ async function GrammarPath() {
     </>
   );
 }
-
-/**
- * How many lessons of a level the Learner has completed: none yet, as
- * Grammar Exercises and Grammar Runs (ADR 0013) are not built, so no lesson
- * can be completed.
- */
-const DONE = 0;
 
 /** The path's line through one row: from the node's middle when `from`, to it when `to`, else right through. */
 function Rail({ from = false, to = false, top }: { from?: boolean; to?: boolean; top: string }) {
@@ -177,8 +171,14 @@ function LevelPart({
  */
 function LessonStop({ lesson, number, end }: { lesson: GrammarLessonInPath; number: number; end: boolean }) {
   const describedBy =
-    [lesson.formula && `${lesson.slug}-cau-truc`, lesson.summary && `${lesson.slug}-mo-ta`].filter(Boolean).join(" ") ||
-    undefined;
+    [
+      lesson.status !== "not-started" && `${lesson.slug}-trang-thai`,
+      lesson.formula && `${lesson.slug}-cau-truc`,
+      lesson.summary && `${lesson.slug}-mo-ta`,
+    ]
+      .filter(Boolean)
+      .join(" ") || undefined;
+  const completed = lesson.best !== null;
   return (
     <Link
       href={`/ngu-phap/${lesson.slug}`}
@@ -190,8 +190,15 @@ function LessonStop({ lesson, number, end }: { lesson: GrammarLessonInPath; numb
     >
       <span aria-hidden className="relative flex justify-center pt-4">
         <Rail to={end} top="1.875rem" />
-        <span className="relative flex size-7 items-center justify-center rounded-full bg-background text-xs font-medium text-muted-foreground tabular-nums ring-1 ring-foreground/15">
-          {number}
+        <span
+          className={cn(
+            "relative flex size-7 items-center justify-center rounded-full text-xs font-medium tabular-nums",
+            completed
+              ? "bg-primary text-primary-foreground"
+              : "bg-background text-muted-foreground ring-1 ring-foreground/15",
+          )}
+        >
+          {completed ? <Check className="size-3.5" /> : number}
         </span>
       </span>
       <span className="-ml-4 my-0.5 flex min-w-0 items-center gap-4 rounded-xl px-4 py-3.5 ring-foreground/10 transition-[background-color,box-shadow] duration-200 ease-out group-hover:bg-card group-hover:ring-1">
@@ -200,6 +207,17 @@ function LessonStop({ lesson, number, end }: { lesson: GrammarLessonInPath; numb
             <span className="sr-only">Bài {number}: </span>
             {lesson.title}
           </span>
+          {lesson.status !== "not-started" && (
+            <span id={`${lesson.slug}-trang-thai`} className="text-sm font-medium text-primary tabular-nums">
+              {lesson.status === "in-progress" ? "Đang làm" : "Hoàn thành"}
+              {lesson.best && (
+                <span className="font-normal text-muted-foreground">
+                  {" "}
+                  · điểm cao nhất {lesson.best.right}/{lesson.best.total}
+                </span>
+              )}
+            </span>
+          )}
           {lesson.formula && (
             <span
               id={`${lesson.slug}-cau-truc`}

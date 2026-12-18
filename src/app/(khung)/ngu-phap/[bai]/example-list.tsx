@@ -10,7 +10,8 @@ import { cn } from "@/lib/utils";
 import { LessonStep } from "./lesson-step";
 
 /**
- * The examples of a Grammar Lesson, the last step, each with its audio.
+ * The examples of a Grammar Lesson, each with its audio: the last step
+ * unless exercises follow.
  * Their meanings start blurred, so a Learner reads each sentence and
  * guesses first; a tap on one shows it, Hiện nghĩa shows every one.
  */
@@ -19,11 +20,13 @@ export function ExampleList({
   number,
   examples,
   accent,
+  last = true,
 }: {
   id: string;
   number: number;
   examples: GrammarExampleToStudy[];
   accent: Accent;
+  last?: boolean;
 }) {
   const [showAll, setShowAll] = useState(false);
   const [shown, setShown] = useState<ReadonlySet<number>>(new Set());
@@ -34,7 +37,7 @@ export function ExampleList({
       id={id}
       number={number}
       title="Câu ví dụ"
-      last
+      last={last}
       side={
         <div className="flex items-center gap-2.5">
           <Switch id={switchId} checked={showAll} onCheckedChange={setShowAll} />
