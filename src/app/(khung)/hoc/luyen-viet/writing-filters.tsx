@@ -4,6 +4,7 @@ import { WRITING_TYPE_ICONS } from "@/app/hoc/luyen-viet/type-icons";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useTransition } from "react";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { FadeScrollArea } from "@/components/fade-scroll-area";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { WRITING_LEVELS, WRITING_TYPES, type WritingLevel, type WritingTypeKey } from "@/core";
 import { WRITING_FILTER_COOKIES } from "@/app/hoc/luyen-viet/labels";
@@ -50,9 +51,12 @@ export function ModePicker({
   const { choose, pending } = useChoose();
 
   return (
-    // On phones the modes scroll sideways rather than wrap. `relative` keeps
-    // the sr-only counts, which are absolute, inside the scroller.
-    <div aria-busy={pending} className="relative -mx-4 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:px-0">
+    // On phones the modes scroll sideways rather than wrap, the edge with
+    // more past it fading.
+    <FadeScrollArea orientation="horizontal" aria-busy={pending} className="-mx-4 sm:mx-0">
+      {/* The row's rule, inside the scroller: the chosen tab's underline sits on
+          it without spilling below, which would scroll the row up and down. */}
+      <div className="mx-4 w-fit min-w-[calc(100%-2rem)] border-b border-foreground/10 sm:mx-0 sm:min-w-full">
       <ToggleGroup
         spacing={1}
         aria-label="Chế độ luyện"
@@ -72,12 +76,10 @@ export function ModePicker({
               // A mode without prompts here cannot be picked, unless it is the one shown.
               disabled={count === 0 && item.value !== mode}
               // Tabs: the chosen mode underlined in amber, on the row's own rule.
-              className="-mb-px h-11 shrink-0 rounded-none border-b-2 border-transparent px-2 text-muted-foreground sm:px-3 hover:bg-transparent hover:text-foreground aria-pressed:border-primary aria-pressed:bg-transparent aria-pressed:text-foreground"
+              className="-mb-px h-11 shrink-0 rounded-none border-b-2 border-transparent px-3 text-muted-foreground hover:bg-transparent hover:text-foreground aria-pressed:border-primary aria-pressed:bg-transparent aria-pressed:text-foreground"
             >
-              {/* On phones the four tabs fit one row: no icons, and "TOEIC" for "TOEIC Writing". */}
-              <Icon aria-hidden className="max-sm:hidden" />
-              {item.label.replace(/ Writing$/, "")}
-              {item.label.endsWith(" Writing") && <span className="-ml-1 max-sm:sr-only">&nbsp;Writing</span>}
+              <Icon aria-hidden />
+              {item.label}
               <span className="font-normal tabular-nums">
                 <span className="sr-only">, </span>
                 {count}
@@ -87,7 +89,8 @@ export function ModePicker({
           );
         })}
       </ToggleGroup>
-    </div>
+      </div>
+    </FadeScrollArea>
   );
 }
 

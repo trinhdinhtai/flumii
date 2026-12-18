@@ -99,9 +99,7 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
         <div className="flex min-w-0 flex-col gap-8">
           <QuickStart latest={latest} prompts={everyPrompt} level={level} sentences={sentences} />
           <section aria-labelledby="chon-chu-de" className="@container flex min-w-0 flex-col gap-6">
-            <div className="border-b border-foreground/10">
-              <ModePicker mode={type} counts={counts} />
-            </div>
+            <ModePicker mode={type} counts={counts} />
             <div className="flex items-center justify-between gap-3">
               <h2 id="chon-chu-de" className="text-lg font-semibold tracking-tight">
                 Chọn chủ đề
