@@ -50,8 +50,9 @@ export function ModePicker({
   const { choose, pending } = useChoose();
 
   return (
-    // On phones the modes scroll sideways rather than wrap.
-    <div aria-busy={pending} className="-mx-4 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:px-0">
+    // On phones the modes scroll sideways rather than wrap. `relative` keeps
+    // the sr-only counts, which are absolute, inside the scroller.
+    <div aria-busy={pending} className="relative -mx-4 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:px-0">
       <ToggleGroup
         spacing={1}
         aria-label="Chế độ luyện"
