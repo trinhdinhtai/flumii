@@ -55,7 +55,11 @@ export function WritingFilters() {
           }}
         >
           {MODES.map((item) => (
-            <ToggleGroupItem key={item.value} value={item.value} className="shrink-0 px-3">
+            <ToggleGroupItem
+              key={item.value}
+              value={item.value}
+              className="shrink-0 px-3 aria-pressed:border-primary/40 aria-pressed:bg-sidebar-accent aria-pressed:text-sidebar-accent-foreground"
+            >
               {item.label}
             </ToggleGroupItem>
           ))}

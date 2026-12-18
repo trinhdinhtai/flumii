@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { ChevronRight, PenLine } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { buttonVariants } from "@/components/ui/button";
 import { PageSkeleton } from "@/components/loading";
 import { Skeleton } from "@/components/ui/skeleton";
 import { isWritingLevel, WRITING_TOPICS, type WritingPromptToWrite } from "@/core";
@@ -15,6 +16,7 @@ import {
   writingPromptPath,
   writingTypeFromParam,
 } from "@/app/hoc/luyen-viet/labels";
+import { WordMeter } from "@/app/hoc/luyen-viet/word-meter";
 import { WritingFilters } from "./writing-filters";
 
 export const metadata: Metadata = { title: "Luyện viết · Flumii" };
@@ -29,10 +31,7 @@ export default function WritingPromptsPage({ searchParams }: PageProps<"/hoc/luy
     <div className="@container flex w-full flex-col gap-6">
       <header className="flex flex-col gap-2">
         <h1 className="text-2xl font-semibold tracking-tight">Luyện viết</h1>
-        <p className="max-w-prose text-muted-foreground">
-          Chọn chế độ luyện và một đề vừa sức, rồi viết bài bằng tiếng Anh. Bài đang viết được tự lưu
-          để bạn viết tiếp lúc khác.
-        </p>
+        <p className="text-muted-foreground">Chọn một đề rồi viết bài bằng tiếng Anh.</p>
       </header>
       <Suspense fallback={<Skeleton className="h-9 w-full max-w-xl" />}>
         <WritingFilters />
@@ -68,9 +67,9 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
             Viết tiếp
           </h2>
           <ul className={PROMPT_GRID}>
-            {writing.map((prompt) => (
+            {writing.map((prompt, i) => (
               <li key={prompt.id}>
-                <PromptCard prompt={prompt} detail={WRITING_TYPE_NAMES[prompt.type]} />
+                <ContinueCard prompt={prompt} first={i === 0} />
               </li>
             ))}
           </ul>
@@ -121,11 +120,9 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
 
 /**
  * A Writing Prompt as a card that opens it: its level, the English task,
- * the suggested word range and where the Learner is with it. `detail`
- * comes first in the line under the task, for when the card stands
- * outside its mode and topic.
+ * the suggested word range and where the Learner is with it.
  */
-function PromptCard({ prompt, detail }: { prompt: WritingPromptToWrite; detail?: string }) {
+function PromptCard({ prompt }: { prompt: WritingPromptToWrite }) {
   const inProgress = prompt.status === "writing";
   return (
     <Link
@@ -141,8 +138,6 @@ function PromptCard({ prompt, detail }: { prompt: WritingPromptToWrite; detail?:
           {prompt.english}
         </span>
         <span className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted-foreground">
-          {detail && <span>{detail}</span>}
-          {detail && <span>{WRITING_TOPIC_NAMES[prompt.topic]}</span>}
           <span className="tabular-nums">
             {prompt.minWords}–{prompt.maxWords} từ
           </span>
@@ -152,7 +147,7 @@ function PromptCard({ prompt, detail }: { prompt: WritingPromptToWrite; detail?:
               {WRITING_STATUS_LABELS.writing}
             </span>
           ) : (
-            <span>{WRITING_STATUS_LABELS["not-started"]}</span>
+            <span className="text-muted-foreground/80">{WRITING_STATUS_LABELS["not-started"]}</span>
           )}
         </span>
       </span>
@@ -161,5 +156,40 @@ function PromptCard({ prompt, detail }: { prompt: WritingPromptToWrite; detail?:
         className="mt-1 size-4 shrink-0 text-muted-foreground transition-transform duration-200 ease-out group-hover:translate-x-0.5"
       />
     </Link>
+  );
+}
+
+/**
+ * A Writing in progress as a card to go back to it: the task, its mode
+ * and topic, how far the Writing is, and Viết tiếp. Only the `first`
+ * card's action is amber, so the screen keeps one focus.
+ */
+function ContinueCard({ prompt, first }: { prompt: WritingPromptToWrite; first: boolean }) {
+  return (
+    <div className="flex h-full flex-col gap-3 rounded-2xl bg-card p-4 ring-1 ring-foreground/10">
+      <div className="flex items-start gap-3">
+        <Badge variant="secondary" className="mt-0.5 shrink-0">
+          <span className="sr-only">Trình độ </span>
+          {prompt.level}
+        </Badge>
+        <div className="flex min-w-0 flex-1 flex-col gap-1">
+          <p lang="en" className="line-clamp-2 font-medium text-pretty">
+            {prompt.english}
+          </p>
+          <p className="flex flex-wrap gap-x-3 text-sm text-muted-foreground">
+            <span>{WRITING_TYPE_NAMES[prompt.type]}</span>
+            <span>{WRITING_TOPIC_NAMES[prompt.topic]}</span>
+          </p>
+        </div>
+      </div>
+      <WordMeter words={prompt.words} minWords={prompt.minWords} maxWords={prompt.maxWords} />
+      <Link
+        href={writingPromptPath(prompt.id)}
+        className={buttonVariants({ variant: first ? "default" : "outline", className: "self-end" })}
+      >
+        <PenLine aria-hidden />
+        Viết tiếp
+      </Link>
+    </div>
   );
 }
