@@ -53,7 +53,7 @@ async function Lesson({ params }: { params: Params }) {
           <Badge variant={draft ? "outline" : "secondary"}>{GRAMMAR_STATE_LABELS[lesson.state]}</Badge>
         </div>
         <p className="text-muted-foreground">
-          {lesson.level} · {lesson.examples.length} câu ví dụ
+          {lesson.level} · {lesson.examples.length} câu ví dụ · {lesson.exercises.length} câu bài tập
         </p>
       </section>
       {draft ? (

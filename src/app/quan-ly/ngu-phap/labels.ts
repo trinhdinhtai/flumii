@@ -2,6 +2,7 @@ import {
   GRAMMAR_LEVELS,
   type GrammarAudioFailure,
   type GrammarExamplePart,
+  type GrammarExerciseProblem,
   type GrammarExerciseText,
   type GrammarLessonState,
   type GrammarLevel,
@@ -51,4 +52,21 @@ export function grammarBlockerMessage(blocker: GrammarPublishBlocker): string {
 /** A Grammar Example's audio that could not be made, as the Operator reads it. */
 export function grammarAudioFailureMessage({ position, accent }: GrammarAudioFailure): string {
   return `Câu ví dụ ${position + 1}, ${ACCENT_LABELS[accent]}`;
+}
+
+const EXERCISE_PROBLEM_LABELS: Record<GrammarExerciseProblem, string> = {
+  "option-count": "phải có đúng 4 lựa chọn",
+  answer: "chưa chọn đáp án đúng",
+  "same-options": "có hai lựa chọn giống nhau, nên không chỉ một đáp án đúng",
+};
+
+/** Why a Grammar Exercise could not be saved, as the Operator reads it. */
+export function grammarExerciseProblemMessage({
+  position,
+  problem,
+}: {
+  position: number;
+  problem: GrammarExerciseProblem;
+}): string {
+  return `Câu bài tập ${position + 1} ${EXERCISE_PROBLEM_LABELS[problem]}.`;
 }
