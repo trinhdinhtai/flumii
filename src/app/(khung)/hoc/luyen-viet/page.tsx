@@ -8,6 +8,7 @@ import { PageSkeleton, TOPIC_GRID } from "@/components/loading";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ActionRow } from "@/components/today-panel";
 import {
+  WRITING_LEVELS,
   WRITING_TOPICS,
   WRITING_TYPES,
   type WritingLevel,
@@ -158,42 +159,56 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
             )}
           </section>
         </div>
-        <WritingProgress prompts={everyPrompt} />
+        <WritingProgress type={type} level={level} prompts={everyPrompt} />
       </div>
     </div>
   );
 }
 
 /**
- * The Learner's own progress across every level: how many prompts they
- * have written to, how many words, and how far each mode is.
+ * The Learner's progress in the chosen mode, across every level: how many
+ * of its prompts they have written to, how many words, and how far each
+ * level is, the chosen one marked.
  */
-function WritingProgress({ prompts }: { prompts: WritingPromptToWrite[] }) {
-  const written = prompts.filter((prompt) => prompt.status === "writing");
+function WritingProgress({
+  type,
+  level,
+  prompts,
+}: {
+  type: WritingTypeKey;
+  level: WritingLevel;
+  /** Every prompt to write, of every mode and level. */
+  prompts: WritingPromptToWrite[];
+}) {
+  const ofType = prompts.filter((prompt) => prompt.type === type);
+  const written = ofType.filter((prompt) => prompt.status === "writing");
   const words = written.reduce((sum, prompt) => sum + prompt.words, 0);
-  const modes = WRITING_TYPES.map((type) => {
-    const ofType = prompts.filter((prompt) => prompt.type === type.key);
+  const unit = type === "dich-cau" ? "câu" : "đề";
+  const levels = WRITING_LEVELS.map((key) => {
+    const atLevel = ofType.filter((prompt) => prompt.level === key);
     return {
-      key: type.key,
-      count: ofType.length,
-      written: ofType.filter((prompt) => prompt.status === "writing").length,
+      key,
+      count: atLevel.length,
+      written: atLevel.filter((prompt) => prompt.status === "writing").length,
     };
-  }).filter((mode) => mode.count > 0);
+  }).filter((row) => row.count > 0);
+  const Icon = WRITING_TYPE_ICONS[type];
 
   return (
     <aside
       aria-labelledby="tien-do"
       className="flex flex-col gap-5 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 lg:sticky lg:top-6"
     >
-      <h2 id="tien-do" className="font-semibold tracking-tight">
-        Tiến độ của bạn
+      <h2 id="tien-do" className="flex items-center gap-2 font-semibold tracking-tight">
+        <Icon aria-hidden className="size-4 text-muted-foreground" />
+        Tiến độ {WRITING_TYPE_NAMES[type]}
       </h2>
       <dl className="grid grid-cols-2 gap-3">
         <div className="flex flex-col gap-0.5">
-          <dt className="text-sm text-muted-foreground">Đề đã viết</dt>
+          <dt className="text-sm text-muted-foreground">{unit === "câu" ? "Câu đã viết" : "Đề đã viết"}</dt>
           <dd className="text-2xl font-semibold tabular-nums">
             {written.length}
-            <span className="text-base font-normal text-muted-foreground">/{prompts.length}</span>
+            <span className="text-base font-normal text-muted-foreground">/{ofType.length}</span>
           </dd>
         </div>
         <div className="flex flex-col gap-0.5">
@@ -201,35 +216,36 @@ function WritingProgress({ prompts }: { prompts: WritingPromptToWrite[] }) {
           <dd className="text-2xl font-semibold tabular-nums">{words.toLocaleString("vi-VN")}</dd>
         </div>
       </dl>
-      <ul aria-label="Theo chế độ luyện" className="flex flex-col gap-3.5">
-        {modes.map((mode) => {
-          const Icon = WRITING_TYPE_ICONS[mode.key];
-          return (
-            <li key={mode.key} className="flex flex-col gap-1.5">
+      {levels.length > 0 && (
+        <ul aria-label="Theo trình độ" className="flex flex-col gap-3.5">
+          {levels.map((row) => (
+            <li key={row.key} className="flex flex-col gap-1.5">
               <p className="flex items-center gap-2 text-sm">
-                <Icon aria-hidden className="size-4 text-muted-foreground" />
-                <span className="flex-1 font-medium">{WRITING_TYPE_NAMES[mode.key]}</span>
+                <span className={cn("flex-1", row.key === level ? "font-semibold" : "font-medium text-muted-foreground")}>
+                  Trình độ {row.key}
+                  {row.key === level && <span className="sr-only"> (đang chọn)</span>}
+                </span>
                 <span className="text-muted-foreground tabular-nums">
-                  Đã viết {mode.written}/{mode.count} {mode.key === "dich-cau" ? "câu" : "đề"}
+                  Đã viết {row.written}/{row.count} {unit}
                 </span>
               </p>
               <div
                 role="meter"
-                aria-label={`${WRITING_TYPE_NAMES[mode.key]}: đã viết`}
+                aria-label={`Trình độ ${row.key}: đã viết`}
                 aria-valuemin={0}
-                aria-valuemax={mode.count}
-                aria-valuenow={mode.written}
+                aria-valuemax={row.count}
+                aria-valuenow={row.written}
                 className="h-1.5 overflow-hidden rounded-full bg-muted"
               >
                 <div
                   className="h-full rounded-full bg-foreground"
-                  style={{ width: `${(mode.written / mode.count) * 100}%` }}
+                  style={{ width: `${(row.written / row.count) * 100}%` }}
                 />
               </div>
             </li>
-          );
-        })}
-      </ul>
+          ))}
+        </ul>
+      )}
     </aside>
   );
 }
