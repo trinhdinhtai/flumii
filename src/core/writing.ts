@@ -17,6 +17,8 @@ export type WritingStatus = "not-started" | "writing";
 
 /** A published Writing Prompt as a Learner picks one to write. */
 export type WritingPromptToWrite = Omit<WritingPromptSummary, "state"> & {
+  /** The prompt in Vietnamese, to help pick one. */
+  vietnamese: string;
   status: WritingStatus;
   /** How many words the Learner's Writing in progress has; 0 without one. */
   words: number;
@@ -82,6 +84,7 @@ export function writings({ db, clock }: CoreDeps) {
           type: prompt.type,
           topic: prompt.topic,
           english: prompt.english,
+          vietnamese: prompt.vietnamese,
           minWords: prompt.minWords,
           maxWords: prompt.maxWords,
           draft: schema.writing.draft,

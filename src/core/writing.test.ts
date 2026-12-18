@@ -51,6 +51,7 @@ describe("Writing Prompts to write", () => {
         type: "toeic-writing",
         topic: "du-lich",
         english: anEmail.english,
+        vietnamese: anEmail.vietnamese,
         minWords: 50,
         maxWords: 80,
         status: "not-started",
