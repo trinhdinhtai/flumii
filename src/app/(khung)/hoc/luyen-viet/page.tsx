@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { cookies } from "next/headers";
 import { Suspense, type ReactNode } from "react";
 import { ChevronRight, PenLine, Shuffle } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
@@ -7,7 +8,6 @@ import { buttonVariants } from "@/components/ui/button";
 import { PageSkeleton, TOPIC_GRID } from "@/components/loading";
 import { Skeleton } from "@/components/ui/skeleton";
 import {
-  isWritingLevel,
   WRITING_TOPICS,
   WRITING_TYPES,
   type WritingPromptToWrite,
@@ -24,6 +24,8 @@ import {
   RANDOM_SENTENCES,
   sentencePath,
   writingPromptPath,
+  WRITING_FILTER_COOKIES,
+  writingLevelFromParam,
   writingTypeFromParam,
 } from "@/app/hoc/luyen-viet/labels";
 import { WRITING_TOPIC_ICONS } from "@/app/hoc/luyen-viet/topic-icons";
@@ -65,10 +67,14 @@ function first(value: string | string[] | undefined) {
 }
 
 async function PromptList({ searchParams }: { searchParams: SearchParams }) {
-  const [{ learner }, params] = await Promise.all([requireLearner(), searchParams]);
-  const levelParam = first(params["trinh-do"]);
-  const level = isWritingLevel(levelParam) ? levelParam : undefined;
-  const type = writingTypeFromParam(first(params["dang-bai"]));
+  const [{ learner }, params, cookieStore] = await Promise.all([requireLearner(), searchParams, cookies()]);
+  // The URL's mode and level, else the Learner's last choice, else the defaults.
+  const level = writingLevelFromParam(
+    first(params["trinh-do"]) ?? cookieStore.get(WRITING_FILTER_COOKIES["trinh-do"])?.value,
+  );
+  const type = writingTypeFromParam(
+    first(params["dang-bai"]) ?? cookieStore.get(WRITING_FILTER_COOKIES["dang-bai"])?.value,
+  );
   const everyPrompt = await core.writingPromptsToWrite(learner.id, {});
   // Viết tiếp holds the Writing last saved, in any mode and level; the others show in the list.
   const latest = everyPrompt
@@ -77,7 +83,7 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
       (found, prompt) => (!found || prompt.savedAt! > found.savedAt! ? prompt : found),
       undefined,
     );
-  const atLevel = everyPrompt.filter((prompt) => !level || prompt.level === level);
+  const atLevel = everyPrompt.filter((prompt) => prompt.level === level);
   const prompts = atLevel.filter((prompt) => prompt.type === type);
   // Câu ngẫu nhiên needs Dịch câu sentences at the chosen level.
   const sentences = atLevel.filter((prompt) => prompt.type === "dich-cau").length;
@@ -87,18 +93,15 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
 
   return (
     <div className="flex w-full flex-col gap-6">
-      <PageHeader />
       {/* Left: what to write, by topic. Right: the Learner's progress; under the list on phones. */}
       <div className="grid items-start gap-x-8 gap-y-8 lg:grid-cols-[minmax(0,1fr)_18rem] xl:grid-cols-[minmax(0,1fr)_20rem]">
         <div className="flex min-w-0 flex-col gap-8">
-          {(latest || sentences > 0) && (
-            <QuickStart latest={latest} prompts={everyPrompt} level={level} sentences={sentences} />
-          )}
+          <QuickStart latest={latest} prompts={everyPrompt} level={level} sentences={sentences} />
           <section aria-label="Đề viết" className="@container flex min-w-0 flex-col gap-6">
-            <div className="flex flex-col gap-3 border-b border-foreground/10 sm:flex-row sm:items-end sm:justify-between">
-              <ModePicker counts={counts} />
-              <div className="pb-3 sm:pb-2">
-                <LevelFilter />
+            <div className="flex flex-col gap-3 border-b border-foreground/10 xl:flex-row xl:items-end xl:justify-between">
+              <ModePicker mode={type} counts={counts} />
+              <div className="pb-3 xl:pb-2">
+                <LevelFilter level={level} />
               </div>
             </div>
             {prompts.length === 0 ? (
@@ -229,8 +232,8 @@ function WritingProgress({ prompts }: { prompts: WritingPromptToWrite[] }) {
 }
 
 /**
- * The head of the list: the Writing the Learner was last on, with Viết
- * tiếp, and Câu ngẫu nhiên.
+ * The head of the list: the page's title, then the Writing the Learner
+ * was last on, with Viết tiếp, and Câu ngẫu nhiên.
  */
 function QuickStart({
   latest,
@@ -251,52 +254,52 @@ function QuickStart({
     : undefined;
 
   return (
-    <section
-      aria-labelledby="bat-dau"
-      className="flex flex-col gap-5 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 sm:p-6"
-    >
-      <div className="contents">
-        <h2 id="bat-dau" className="text-sm font-medium text-muted-foreground">
-          {latest ? "Viết tiếp" : "Bắt đầu nhanh"}
-        </h2>
-        {latest ? (
-          latest.type === "dich-cau" ? (
-            <LatestTopic topic={latest.topic} {...sentencesWritten(prompts, latest.topic)} />
+    <section className="flex flex-col gap-6 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 sm:p-6">
+      <PageHeader />
+      {(latest || sentences > 0) && (
+        <div aria-labelledby="bat-dau" role="group" className="flex flex-col gap-4 border-t border-foreground/10 pt-5 lg:flex-row lg:items-center lg:gap-8">
+          <h2 id="bat-dau" className="sr-only">
+            {latest ? "Viết tiếp" : "Bắt đầu nhanh"}
+          </h2>
+          {latest ? (
+            latest.type === "dich-cau" ? (
+              <LatestTopic topic={latest.topic} {...sentencesWritten(prompts, latest.topic)} />
+            ) : (
+              <LatestPrompt prompt={latest} />
+            )
           ) : (
-            <LatestPrompt prompt={latest} />
-          )
-        ) : (
-          <div className="flex items-center gap-4">
-            <span aria-hidden className="grid size-12 shrink-0 place-items-center rounded-xl bg-muted text-foreground/70">
-              <Shuffle className="size-5" />
-            </span>
-            <div className="flex min-w-0 flex-col gap-0.5">
-              <p className="text-lg font-semibold tracking-tight">Câu ngẫu nhiên</p>
-              <p className="text-sm text-muted-foreground">
-                Dịch câu từ mọi chủ đề, {level ? `trình độ ${level}` : "mọi trình độ"}
-              </p>
+            <div className="flex shrink-0 items-center gap-4">
+              <span aria-hidden className="grid size-12 shrink-0 place-items-center rounded-xl bg-muted text-foreground/70">
+                <Shuffle className="size-5" />
+              </span>
+              <div className="flex min-w-0 flex-col gap-0.5">
+                <p className="text-lg font-semibold tracking-tight">Câu ngẫu nhiên</p>
+                <p className="text-sm text-muted-foreground">
+                  Dịch câu từ mọi chủ đề, {level ? `trình độ ${level}` : "mọi trình độ"}
+                </p>
+              </div>
             </div>
+          )}
+          <div className="flex flex-wrap gap-2 lg:ml-auto">
+            {continueHref && (
+              <Link href={continueHref} className={buttonVariants({ size: "lg" })}>
+                <PenLine aria-hidden />
+                Viết tiếp
+              </Link>
+            )}
+            {sentences > 0 && (
+              <Link
+                href={sentencePath(RANDOM_SENTENCES, undefined, level)}
+                // Amber only when Viết tiếp is not there to take it.
+                className={buttonVariants({ size: "lg", variant: latest ? "outline" : "default" })}
+              >
+                <Shuffle aria-hidden />
+                Câu ngẫu nhiên - {level}
+              </Link>
+            )}
           </div>
-        )}
-        <div className="flex flex-wrap gap-2">
-          {continueHref && (
-            <Link href={continueHref} className={buttonVariants({ size: "lg" })}>
-              <PenLine aria-hidden />
-              Viết tiếp
-            </Link>
-          )}
-          {sentences > 0 && (
-            <Link
-              href={sentencePath(RANDOM_SENTENCES, undefined, level)}
-              // Amber only when Viết tiếp is not there to take it.
-              className={buttonVariants({ size: "lg", variant: latest ? "outline" : "default" })}
-            >
-              <Shuffle aria-hidden />
-              Câu ngẫu nhiên{level ? ` ${level}` : ""}
-            </Link>
-          )}
         </div>
-      </div>
+      )}
     </section>
   );
 }
@@ -304,12 +307,12 @@ function QuickStart({
 /** The Dịch câu topic the Learner was last on: how many of its sentences they wrote. */
 function LatestTopic({ topic, count, written }: { topic: WritingTopicKey; count: number; written: number }) {
   return (
-    <div className="flex flex-col gap-4">
-      <div className="flex items-center gap-4">
+    <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-8 gap-y-3">
+      <div className="flex shrink-0 items-center gap-4">
         <TopicIconTile topic={topic} className="size-12 rounded-xl" />
         <div className="flex min-w-0 flex-col gap-0.5">
           <p className="text-lg font-semibold tracking-tight">{WRITING_TOPIC_NAMES[topic]}</p>
-          <p className="text-sm text-muted-foreground">{WRITING_TYPE_NAMES["dich-cau"]}</p>
+          <p className="text-sm text-muted-foreground">Viết tiếp {WRITING_TYPE_NAMES["dich-cau"]}</p>
         </div>
       </div>
       <Progress value={written} max={count} label="Số câu đã viết">
@@ -322,8 +325,8 @@ function LatestTopic({ topic, count, written }: { topic: WritingTopicKey; count:
 /** The Writing the Learner was last on: its task and how long it is. */
 function LatestPrompt({ prompt }: { prompt: WritingPromptToWrite }) {
   return (
-    <div className="flex flex-col gap-4">
-      <div className="flex items-start gap-4">
+    <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-8 gap-y-3">
+      <div className="flex min-w-0 basis-72 items-start gap-4">
         <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-muted text-sm font-semibold">
           <span className="sr-only">Trình độ </span>
           {prompt.level}
@@ -338,7 +341,7 @@ function LatestPrompt({ prompt }: { prompt: WritingPromptToWrite }) {
           </p>
         </div>
       </div>
-      <WordMeter words={prompt.words} minWords={prompt.minWords} maxWords={prompt.maxWords} className="max-w-md" />
+      <WordMeter words={prompt.words} minWords={prompt.minWords} maxWords={prompt.maxWords} className="max-w-xs min-w-40 flex-1" />
     </div>
   );
 }
@@ -356,7 +359,7 @@ function Progress({
   children: ReactNode;
 }) {
   return (
-    <div className="flex max-w-md flex-col gap-1.5">
+    <div className="flex max-w-xs min-w-40 flex-1 flex-col gap-1.5">
       <div
         role="meter"
         aria-label={label}

@@ -1,4 +1,11 @@
-import { isWritingType, type WritingStatus, type WritingTopicKey, type WritingTypeKey } from "@/core";
+import {
+  isWritingLevel,
+  isWritingType,
+  type WritingLevel,
+  type WritingStatus,
+  type WritingTopicKey,
+  type WritingTypeKey,
+} from "@/core";
 
 export { WRITING_TOPIC_NAMES, WRITING_TYPE_NAMES } from "@/app/quan-ly/de-viet/labels";
 
@@ -35,6 +42,20 @@ export function sentencePath(topic: WritingTopicKey | typeof RANDOM_SENTENCES, i
 
 /** The practice mode Luyện viết opens on: the lightest, quickest to start. */
 export const DEFAULT_WRITING_TYPE = "dich-cau" satisfies WritingTypeKey;
+
+/**
+ * The cookies that keep the Learner's last choice of mode and level on
+ * Luyện viết, so the list opens on it; named after the search params.
+ */
+export const WRITING_FILTER_COOKIES = { "dang-bai": "luyen-viet-dang-bai", "trinh-do": "luyen-viet-trinh-do" };
+
+/** The level the list shows when the Learner has never picked one: the easiest. */
+export const DEFAULT_WRITING_LEVEL = "A1" satisfies WritingLevel;
+
+/** The level the `trinh-do` search param picks, the default one when it picks none. */
+export function writingLevelFromParam(value: string | null | undefined): WritingLevel {
+  return isWritingLevel(value) ? value : DEFAULT_WRITING_LEVEL;
+}
 
 /** The Writing Type the `dang-bai` search param picks, the default one when it picks none. */
 export function writingTypeFromParam(value: string | null | undefined): WritingTypeKey {
