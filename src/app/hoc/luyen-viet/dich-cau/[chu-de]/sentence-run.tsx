@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowLeft, ArrowRight, Check, Shuffle, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, PenLine, Shuffle, X } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
@@ -10,14 +10,15 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { countWords, MAX_WRITING_LENGTH, type WritingLevel, type WritingSentence, type WritingTopicKey } from "@/core";
 import { cn } from "@/lib/utils";
-import { WRITING_PATH, WRITING_TOPIC_NAMES } from "../../labels";
+import { RANDOM_SENTENCES, sentencePath, WRITING_PATH, WRITING_TOPIC_NAMES } from "../../labels";
 import { WRITING_TOPIC_ICONS } from "../../topic-icons";
 import { SAVE_LABELS, useDraft, uses } from "../../use-draft";
 
 /**
  * The Dịch câu sentences of a topic, written one after another on one
  * screen: the Vietnamese sentence, the Learner's English, kept as they
- * type, and a row of steps to see which are written and jump to one.
+ * type, and a row of steps to see which are written and jump to one. Xong
+ * ends on what the Learner wrote, rather than dropping them on the list.
  */
 export function SentenceRun({
   topic,
@@ -34,6 +35,7 @@ export function SentenceRun({
   start: number;
 }) {
   const [index, setIndex] = useState(start);
+  const [finished, setFinished] = useState(false);
   /** What the Learner has written for each sentence, by id, as they type. */
   const [texts, setTexts] = useState(() => new Map(sentences.map((s) => [s.id, s.draft])));
   const sentence = sentences[index];
@@ -41,6 +43,28 @@ export function SentenceRun({
   const written = sentences.filter((s) => texts.get(s.id)?.trim()).length;
   const listHref = level ? `${WRITING_PATH}?trinh-do=${level}` : WRITING_PATH;
   const TopicIcon = topic ? WRITING_TOPIC_ICONS[topic] : Shuffle;
+
+  if (finished) {
+    const firstLeft = sentences.findIndex((s) => !texts.get(s.id)?.trim());
+    return (
+      <RunSummary
+        title={title}
+        sentences={sentences}
+        texts={texts}
+        listHref={listHref}
+        // A random run's next is ten more; a topic's is the list, to pick another.
+        moreHref={topic === null ? sentencePath(RANDOM_SENTENCES, undefined, level) : undefined}
+        onWriteLeft={
+          firstLeft === -1
+            ? undefined
+            : () => {
+                setIndex(firstLeft);
+                setFinished(false);
+              }
+        }
+      />
+    );
+  }
 
   return (
     <>
@@ -92,7 +116,7 @@ export function SentenceRun({
         showTopic={topic === null}
         draft={texts.get(sentence.id) ?? ""}
         onChange={(text) => setTexts((old) => new Map(old).set(sentence.id, text))}
-        onNext={() => !last && setIndex(index + 1)}
+        onNext={() => (last ? setFinished(true) : setIndex(index + 1))}
       />
 
       <div className="flex items-center justify-between gap-3">
@@ -101,10 +125,11 @@ export function SentenceRun({
           Câu trước
         </Button>
         {last ? (
-          <Link href={listHref} className={buttonVariants()}>
+          // Leaving the editor saves the last sentence, as moving to another does.
+          <Button onClick={() => setFinished(true)}>
             <Check aria-hidden />
             Xong
-          </Link>
+          </Button>
         ) : (
           <Button onClick={() => setIndex(index + 1)}>
             Câu tiếp
@@ -113,6 +138,91 @@ export function SentenceRun({
         )}
       </div>
     </>
+  );
+}
+
+/**
+ * The end of a run: how many sentences the Learner wrote, and each
+ * Vietnamese sentence over their English, to read back what they made.
+ */
+function RunSummary({
+  title,
+  sentences,
+  texts,
+  listHref,
+  moreHref,
+  onWriteLeft,
+}: {
+  title: string;
+  sentences: WritingSentence[];
+  texts: Map<string, string>;
+  listHref: string;
+  /** Another run of the same kind, when there is one to start. */
+  moreHref: string | undefined;
+  /** Back to the first sentence left unwritten, when one is. */
+  onWriteLeft: (() => void) | undefined;
+}) {
+  const written = sentences.filter((s) => texts.get(s.id)?.trim()).length;
+  const left = sentences.length - written;
+
+  return (
+    <section aria-labelledby="tong-ket" className="flex flex-col gap-6">
+      <header className="flex flex-col items-center gap-3 pt-6 text-center">
+        <span
+          aria-hidden
+          className="grid size-14 place-items-center rounded-2xl bg-muted text-foreground motion-safe:animate-celebrate"
+        >
+          <Check className="size-7" />
+        </span>
+        <h1 id="tong-ket" className="text-2xl font-semibold tracking-tight text-balance">
+          {left === 0 ? "Bạn đã viết hết các câu" : `Còn ${left} câu chưa viết`}
+        </h1>
+        <p className="text-muted-foreground tabular-nums">
+          {title}: đã viết {written}/{sentences.length} câu
+        </p>
+      </header>
+
+      <ol aria-label="Các câu bạn đã viết" className="flex flex-col divide-y divide-foreground/10 rounded-2xl bg-card ring-1 ring-foreground/10">
+        {sentences.map((s, i) => {
+          const english = texts.get(s.id)?.trim();
+          return (
+            <li key={s.id} className="flex gap-3 px-4 py-3.5">
+              <span className="w-5 shrink-0 pt-0.5 text-sm text-muted-foreground tabular-nums">{i + 1}</span>
+              <span className="flex min-w-0 flex-col gap-1">
+                <span lang="vi" className="text-sm text-muted-foreground text-pretty">
+                  {s.vietnamese}
+                </span>
+                {english ? (
+                  <span lang="en" className="font-medium text-pretty">
+                    {english}
+                  </span>
+                ) : (
+                  <span className="text-sm text-muted-foreground italic">Chưa viết</span>
+                )}
+              </span>
+            </li>
+          );
+        })}
+      </ol>
+
+      <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+        <Link href={listHref} className={buttonVariants({ variant: "outline" })}>
+          Về danh sách
+        </Link>
+        {onWriteLeft ? (
+          <Button onClick={onWriteLeft}>
+            <PenLine aria-hidden />
+            Viết nốt {left} câu
+          </Button>
+        ) : moreHref ? (
+          // A fresh page: the server draws ten new sentences.
+          <a href={moreHref} className={buttonVariants()}>
+            <Shuffle aria-hidden />
+            Thêm câu ngẫu nhiên
+          </a>
+        ) : null}
+      </div>
+    </section>
   );
 }
 
