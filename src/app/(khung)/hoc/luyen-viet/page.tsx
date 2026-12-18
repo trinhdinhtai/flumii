@@ -368,7 +368,7 @@ function TopicCard({
       </span>
       <ChevronRight
         aria-hidden
-        className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 ease-out group-hover:translate-x-0.5"
+        className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 ease-out motion-safe:group-hover:translate-x-0.5"
       />
     </Link>
   );
@@ -412,7 +412,7 @@ function PromptRow({ prompt }: { prompt: WritingPromptToWrite }) {
       </span>
       <ChevronRight
         aria-hidden
-        className="mt-1 size-4 shrink-0 text-muted-foreground transition-transform duration-200 ease-out group-hover:translate-x-0.5"
+        className="mt-1 size-4 shrink-0 text-muted-foreground transition-transform duration-200 ease-out motion-safe:group-hover:translate-x-0.5"
       />
     </Link>
   );
