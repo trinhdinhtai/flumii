@@ -189,6 +189,35 @@
   }
 }
 
+/*
+ * The browser's own scroll bar drawn as ScrollArea's (src/components/ui/scroll-area.tsx):
+ * a 10px track with no fill and no arrows, and a pill thumb in the border
+ * colour, kept 2px clear of every edge. Browsers without the WebKit scroll
+ * bar parts get a thin bar in the same colour.
+ */
+@utility scrollbar-desk {
+  &::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  &::-webkit-scrollbar-track,
+  &::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+  &::-webkit-scrollbar-button {
+    display: none;
+  }
+  &::-webkit-scrollbar-thumb {
+    border: 2px solid transparent;
+    border-radius: 9999px;
+    background: var(--border) padding-box;
+  }
+  @supports not selector(::-webkit-scrollbar) {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+  }
+}
+
 /* Loading placeholders stay still for people who ask for less motion. */
 @media (prefers-reduced-motion: reduce) {
   [data-slot="skeleton"] {
