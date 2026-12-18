@@ -153,7 +153,7 @@ function CardStates({ progress }: { progress: LearnerProgress }) {
  * Cards are due, and the Deck the Learner is part way through. The one
  * to do first today is primary; both share one shape so they stack evenly.
  */
-function ActionRow({
+export function ActionRow({
   href,
   primary,
   icon: Icon,

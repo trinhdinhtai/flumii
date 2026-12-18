@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { cookies } from "next/headers";
-import { Suspense, type ReactNode } from "react";
+import { Suspense } from "react";
 import { ChevronRight, PenLine, Shuffle } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
-import { buttonVariants } from "@/components/ui/button";
 import { PageSkeleton, TOPIC_GRID } from "@/components/loading";
 import { Skeleton } from "@/components/ui/skeleton";
+import { ActionRow } from "@/components/today-panel";
 import {
   WRITING_TOPICS,
   WRITING_TYPES,
+  type WritingLevel,
   type WritingPromptToWrite,
   type WritingTopicKey,
   type WritingTypeKey,
@@ -30,7 +31,6 @@ import {
 } from "@/app/hoc/luyen-viet/labels";
 import { WRITING_TOPIC_ICONS } from "@/app/hoc/luyen-viet/topic-icons";
 import { WRITING_TYPE_ICONS } from "@/app/hoc/luyen-viet/type-icons";
-import { WordMeter } from "@/app/hoc/luyen-viet/word-meter";
 import { LevelFilter, ModePicker } from "./writing-filters";
 
 export const metadata: Metadata = { title: "Luyện viết · Flumii" };
@@ -98,15 +98,15 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
         <div className="flex min-w-0 flex-col gap-8">
           <QuickStart latest={latest} prompts={everyPrompt} level={level} sentences={sentences} />
           <section aria-labelledby="chon-chu-de" className="@container flex min-w-0 flex-col gap-6">
-            <div className="flex flex-col gap-3 border-b border-foreground/10 xl:flex-row xl:items-end xl:justify-between">
+            <div className="border-b border-foreground/10">
               <ModePicker mode={type} counts={counts} />
-              <div className="pb-3 xl:pb-2">
-                <LevelFilter level={level} />
-              </div>
             </div>
-            <h2 id="chon-chu-de" className="-mb-2 text-lg font-semibold tracking-tight">
-              Chọn chủ đề
-            </h2>
+            <div className="flex items-center justify-between gap-3">
+              <h2 id="chon-chu-de" className="text-lg font-semibold tracking-tight">
+                Chọn chủ đề
+              </h2>
+              <LevelFilter level={level} />
+            </div>
             {prompts.length === 0 ? (
               <div className="flex flex-col items-center gap-2 rounded-2xl px-6 py-12 text-center ring-1 ring-foreground/10">
                 <PenLine aria-hidden className="size-8 text-muted-foreground" />
@@ -235,8 +235,8 @@ function WritingProgress({ prompts }: { prompts: WritingPromptToWrite[] }) {
 }
 
 /**
- * The head of the list: the page's title, then the Writing the Learner
- * was last on, with Viết tiếp, and Câu ngẫu nhiên.
+ * The head of the list, as Từ vựng's: the page's title, then Câu ngẫu
+ * nhiên at the chosen level and Viết tiếp for the Writing last saved.
  */
 function QuickStart({
   latest,
@@ -246,138 +246,47 @@ function QuickStart({
 }: {
   latest: WritingPromptToWrite | undefined;
   prompts: WritingPromptToWrite[];
-  level: string | undefined;
+  level: WritingLevel;
   /** How many Dịch câu sentences there are at the chosen level. */
   sentences: number;
 }) {
-  const continueHref = latest
-    ? latest.type === "dich-cau"
-      ? sentencePath(latest.topic)
-      : writingPromptPath(latest.id)
-    : undefined;
-
+  const topicWritten = latest?.type === "dich-cau" ? sentencesWritten(prompts, latest.topic) : undefined;
   return (
-    <section className="flex flex-col gap-6 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 sm:p-6">
+    <section className="flex flex-col gap-5 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 sm:p-6">
       <PageHeader />
       {(latest || sentences > 0) && (
-        <div aria-labelledby="bat-dau" role="group" className="flex flex-col gap-4 border-t border-foreground/10 pt-5 lg:flex-row lg:items-center lg:gap-8">
-          <h2 id="bat-dau" className="sr-only">
-            {latest ? "Viết tiếp" : "Bắt đầu nhanh"}
-          </h2>
-          {latest ? (
-            latest.type === "dich-cau" ? (
-              <LatestTopic topic={latest.topic} {...sentencesWritten(prompts, latest.topic)} />
-            ) : (
-              <LatestPrompt prompt={latest} />
-            )
-          ) : (
-            <div className="flex shrink-0 items-center gap-4">
-              <span aria-hidden className="grid size-12 shrink-0 place-items-center rounded-xl bg-muted text-foreground/70">
-                <Shuffle className="size-5" />
-              </span>
-              <div className="flex min-w-0 flex-col gap-0.5">
-                <p className="text-lg font-semibold tracking-tight">Câu ngẫu nhiên</p>
-                <p className="text-sm text-muted-foreground">
-                  Dịch câu từ mọi chủ đề, {level ? `trình độ ${level}` : "mọi trình độ"}
-                </p>
-              </div>
-            </div>
+        <div className="grid gap-2 sm:grid-cols-2">
+          {sentences > 0 && (
+            <ActionRow
+              href={sentencePath(RANDOM_SENTENCES, undefined, level)}
+              // Amber only when Viết tiếp is not there to take it.
+              primary={!latest}
+              icon={Shuffle}
+              title={`Câu ngẫu nhiên - ${level}`}
+              count={`${sentences} câu`}
+            />
           )}
-          <div className="flex flex-wrap gap-2 lg:ml-auto">
-            {continueHref && (
-              <Link href={continueHref} className={buttonVariants({ size: "lg" })}>
-                <PenLine aria-hidden />
-                Viết tiếp
-              </Link>
-            )}
-            {sentences > 0 && (
-              <Link
-                href={sentencePath(RANDOM_SENTENCES, undefined, level)}
-                // Amber only when Viết tiếp is not there to take it.
-                className={buttonVariants({ size: "lg", variant: latest ? "outline" : "default" })}
-              >
-                <Shuffle aria-hidden />
-                Câu ngẫu nhiên - {level}
-              </Link>
-            )}
-          </div>
+          {latest &&
+            (latest.type === "dich-cau" ? (
+              <ActionRow
+                href={sentencePath(latest.topic)}
+                primary
+                icon={PenLine}
+                title={`Viết tiếp: ${WRITING_TOPIC_NAMES[latest.topic]}`}
+                count={`${topicWritten!.written}/${topicWritten!.count} câu`}
+              />
+            ) : (
+              <ActionRow
+                href={writingPromptPath(latest.id)}
+                primary
+                icon={PenLine}
+                title={`Viết tiếp: ${WRITING_TYPE_NAMES[latest.type]}`}
+                count={`${latest.words}/${latest.minWords}–${latest.maxWords} từ`}
+              />
+            ))}
         </div>
       )}
     </section>
-  );
-}
-
-/** The Dịch câu topic the Learner was last on: how many of its sentences they wrote. */
-function LatestTopic({ topic, count, written }: { topic: WritingTopicKey; count: number; written: number }) {
-  return (
-    <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-8 gap-y-3">
-      <div className="flex shrink-0 items-center gap-4">
-        <TopicIconTile topic={topic} className="size-12 rounded-xl" />
-        <div className="flex min-w-0 flex-col gap-0.5">
-          <p className="text-lg font-semibold tracking-tight">{WRITING_TOPIC_NAMES[topic]}</p>
-          <p className="text-sm text-muted-foreground">Viết tiếp {WRITING_TYPE_NAMES["dich-cau"]}</p>
-        </div>
-      </div>
-      <Progress value={written} max={count} label="Số câu đã viết">
-        <span className="font-medium text-foreground">{written}</span> / {count} câu đã viết
-      </Progress>
-    </div>
-  );
-}
-
-/** The Writing the Learner was last on: its task and how long it is. */
-function LatestPrompt({ prompt }: { prompt: WritingPromptToWrite }) {
-  return (
-    <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-8 gap-y-3">
-      <div className="flex min-w-0 basis-72 items-start gap-4">
-        <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-muted text-sm font-semibold">
-          <span className="sr-only">Trình độ </span>
-          {prompt.level}
-        </span>
-        <div className="flex min-w-0 flex-col gap-0.5">
-          <p lang="en" className="line-clamp-2 text-lg font-semibold tracking-tight text-pretty">
-            {prompt.english}
-          </p>
-          <p className="flex flex-wrap gap-x-3 text-sm text-muted-foreground">
-            <span>{WRITING_TYPE_NAMES[prompt.type]}</span>
-            <span>{WRITING_TOPIC_NAMES[prompt.topic]}</span>
-          </p>
-        </div>
-      </div>
-      <WordMeter words={prompt.words} minWords={prompt.minWords} maxWords={prompt.maxWords} className="max-w-xs min-w-40 flex-1" />
-    </div>
-  );
-}
-
-/** A thin bar of `value` out of `max`, with what it means under it. */
-function Progress({
-  value,
-  max,
-  label,
-  children,
-}: {
-  value: number;
-  max: number;
-  label: string;
-  children: ReactNode;
-}) {
-  return (
-    <div className="flex max-w-xs min-w-40 flex-1 flex-col gap-1.5">
-      <div
-        role="meter"
-        aria-label={label}
-        aria-valuemin={0}
-        aria-valuemax={max}
-        aria-valuenow={value}
-        className="h-1.5 overflow-hidden rounded-full bg-muted"
-      >
-        <div
-          className="h-full rounded-full bg-foreground"
-          style={{ width: `${max > 0 ? (value / max) * 100 : 0}%` }}
-        />
-      </div>
-      <p className="text-sm text-muted-foreground tabular-nums">{children}</p>
-    </div>
   );
 }
 
