@@ -2,7 +2,7 @@
 
 import { WRITING_TYPE_ICONS } from "@/app/hoc/luyen-viet/type-icons";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { createContext, type ReactNode, useContext, useTransition } from "react";
+import { createContext, type ReactNode, useContext, useEffect, useRef, useTransition } from "react";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { FadeScrollArea } from "@/components/fade-scroll-area";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
@@ -73,6 +73,21 @@ export function ModePicker({
   counts: Record<WritingTypeKey, number>;
 }) {
   const { choose, pending } = useChoose();
+  const row = useRef<HTMLDivElement>(null);
+
+  // On phones the chosen mode may sit past the edge, say TOEIC or IELTS:
+  // bring it into the row's view, sideways only, without moving the page.
+  useEffect(() => {
+    const viewport = row.current?.closest<HTMLElement>("[data-slot=scroll-area-viewport]");
+    const chosen = row.current?.querySelector<HTMLElement>("[aria-pressed=true]");
+    if (!viewport || !chosen) return;
+    // The viewport is positioned, so offsetLeft is from its start.
+    const left = chosen.offsetLeft;
+    const right = left + chosen.offsetWidth;
+    if (left < viewport.scrollLeft) viewport.scrollLeft = left - 16;
+    else if (right > viewport.scrollLeft + viewport.clientWidth)
+      viewport.scrollLeft = right - viewport.clientWidth + 16;
+  }, [mode]);
 
   return (
     // On phones the modes scroll sideways rather than wrap, the edge with
@@ -80,7 +95,7 @@ export function ModePicker({
     <FadeScrollArea orientation="horizontal" aria-busy={pending} className="-mx-4 sm:mx-0">
       {/* The row's rule, inside the scroller: the chosen tab's underline sits on
           it without spilling below, which would scroll the row up and down. */}
-      <div className="mx-4 w-fit min-w-[calc(100%-2rem)] border-b border-foreground/10 sm:mx-0 sm:min-w-full">
+      <div ref={row} className="mx-4 w-fit min-w-[calc(100%-2rem)] border-b border-foreground/10 sm:mx-0 sm:min-w-full">
       <ToggleGroup
         spacing={1}
         aria-label="Chế độ luyện"

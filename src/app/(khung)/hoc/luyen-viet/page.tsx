@@ -117,7 +117,7 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
                   // Every mode can be picked: one without prompts at this level says so here.
                   <div className="flex flex-col items-center gap-2 rounded-2xl px-6 py-12 text-center ring-1 ring-foreground/10">
                     <PenLine aria-hidden className="size-8 text-muted-foreground" />
-                    <p className="font-medium">
+                    <p className="font-medium text-balance">
                       Chưa có đề {WRITING_TYPE_NAMES[type]} ở trình độ {level}
                     </p>
                     <p className="max-w-sm text-sm text-muted-foreground">
@@ -409,7 +409,7 @@ function PromptRow({ prompt }: { prompt: WritingPromptToWrite }) {
           <span lang="en" className="line-clamp-2 font-medium text-pretty">
             {prompt.english}
           </span>
-          <span className="line-clamp-1 text-sm text-muted-foreground">{prompt.vietnamese}</span>
+          <span className="line-clamp-2 text-sm text-muted-foreground">{prompt.vietnamese}</span>
         </span>
         <span className="flex shrink-0 items-center gap-x-3 pt-1 text-sm text-muted-foreground @2xl:w-44 @2xl:justify-end @2xl:pt-0.5">
           <span className="tabular-nums">

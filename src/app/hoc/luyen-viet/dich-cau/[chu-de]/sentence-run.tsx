@@ -72,7 +72,8 @@ export function SentenceRun({
               aria-label={`Câu ${i + 1}${done ? ", đã viết" : ""}`}
               aria-current={i === index ? "step" : undefined}
               className={cn(
-                "h-1.5 flex-1 rounded-full outline-none transition-colors duration-200 focus-visible:ring-3 focus-visible:ring-ring/50",
+                // A 6px bar, but a 26px target above and below it (WCAG 2.5.8).
+                "relative h-1.5 flex-1 rounded-full outline-none after:absolute after:inset-x-0 after:-inset-y-2.5 after:content-[''] transition-colors duration-200 focus-visible:ring-3 focus-visible:ring-ring/50",
                 done ? "bg-foreground" : "bg-muted",
                 i === index && "ring-2 ring-primary ring-offset-2 ring-offset-background",
               )}
