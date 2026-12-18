@@ -3,10 +3,10 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { PageSkeleton } from "@/components/loading";
 import { StudyClock } from "@/components/study-clock";
-import { isWritingLevel, isWritingTopic } from "@/core";
+import { isWritingLevel, isWritingTopic, type WritingTopicKey } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { WRITING_TOPIC_NAMES } from "../../labels";
+import { RANDOM_SENTENCE_COUNT, RANDOM_SENTENCES, WRITING_TOPIC_NAMES } from "../../labels";
 import { SentenceRun } from "./sentence-run";
 
 export const metadata: Metadata = { title: "Dịch câu · Flumii" };
@@ -32,10 +32,13 @@ async function Run({ params, searchParams }: PageProps<"/hoc/luyen-viet/dich-cau
     searchParams,
     requireLearner(),
   ]);
-  if (!isWritingTopic(topic)) notFound();
+  const random = topic === RANDOM_SENTENCES;
+  if (!random && !isWritingTopic(topic)) notFound();
   const levelParam = first(query["trinh-do"]);
   const level = isWritingLevel(levelParam) ? levelParam : undefined;
-  const sentences = await core.writingSentences(learner.id, { topic, level });
+  const sentences = random
+    ? await core.randomWritingSentences(learner.id, { count: RANDOM_SENTENCE_COUNT, level })
+    : await core.writingSentences(learner.id, { topic: topic as WritingTopicKey, level });
   if (sentences.length === 0) notFound();
 
   // Opens on the sentence asked for, else the first not yet written.
@@ -45,8 +48,8 @@ async function Run({ params, searchParams }: PageProps<"/hoc/luyen-viet/dich-cau
 
   return (
     <SentenceRun
-      topic={topic}
-      topicName={WRITING_TOPIC_NAMES[topic]}
+      topic={random ? null : (topic as WritingTopicKey)}
+      title={random ? (level ? `Ngẫu nhiên ${level}` : "Ngẫu nhiên") : WRITING_TOPIC_NAMES[topic as WritingTopicKey]}
       level={level}
       sentences={sentences}
       start={start}

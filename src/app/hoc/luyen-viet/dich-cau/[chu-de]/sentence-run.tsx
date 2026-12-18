@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowLeft, ArrowRight, Check, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, Shuffle, X } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
@@ -10,7 +10,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { countWords, MAX_WRITING_LENGTH, type WritingLevel, type WritingSentence, type WritingTopicKey } from "@/core";
 import { cn } from "@/lib/utils";
-import { WRITING_PATH } from "../../labels";
+import { WRITING_PATH, WRITING_TOPIC_NAMES } from "../../labels";
 import { WRITING_TOPIC_ICONS } from "../../topic-icons";
 import { SAVE_LABELS, useDraft, uses } from "../../use-draft";
 
@@ -21,13 +21,14 @@ import { SAVE_LABELS, useDraft, uses } from "../../use-draft";
  */
 export function SentenceRun({
   topic,
-  topicName,
+  title,
   level,
   sentences,
   start,
 }: {
-  topic: WritingTopicKey;
-  topicName: string;
+  /** The topic whose sentences these are; null for random ones of every topic. */
+  topic: WritingTopicKey | null;
+  title: string;
   level: WritingLevel | undefined;
   sentences: WritingSentence[];
   start: number;
@@ -39,7 +40,7 @@ export function SentenceRun({
   const last = index === sentences.length - 1;
   const written = sentences.filter((s) => texts.get(s.id)?.trim()).length;
   const listHref = level ? `${WRITING_PATH}?trinh-do=${level}` : WRITING_PATH;
-  const TopicIcon = WRITING_TOPIC_ICONS[topic];
+  const TopicIcon = topic ? WRITING_TOPIC_ICONS[topic] : Shuffle;
 
   return (
     <>
@@ -53,7 +54,7 @@ export function SentenceRun({
         </Link>
         <p className="flex items-center gap-2 text-sm text-muted-foreground">
           <TopicIcon aria-hidden className="size-4" />
-          <span className="font-medium text-foreground">{topicName}</span>
+          <span className="font-medium text-foreground">{title}</span>
           <span className="tabular-nums">
             Đã viết {written}/{sentences.length} câu
           </span>
@@ -86,6 +87,8 @@ export function SentenceRun({
         sentence={sentence}
         position={index + 1}
         count={sentences.length}
+        // A random run mixes topics, so each sentence tells its own.
+        showTopic={topic === null}
         draft={texts.get(sentence.id) ?? ""}
         onChange={(text) => setTexts((old) => new Map(old).set(sentence.id, text))}
         onNext={() => !last && setIndex(index + 1)}
@@ -116,6 +119,7 @@ function SentenceEditor({
   sentence,
   position,
   count,
+  showTopic,
   draft,
   onChange,
   onNext,
@@ -123,6 +127,7 @@ function SentenceEditor({
   sentence: WritingSentence;
   position: number;
   count: number;
+  showTopic: boolean;
   draft: string;
   onChange: (text: string) => void;
   onNext: () => void;
@@ -139,6 +144,7 @@ function SentenceEditor({
             {sentence.level}
           </Badge>
           Câu {position}/{count}
+          {showTopic && <span>{WRITING_TOPIC_NAMES[sentence.topic]}</span>}
         </p>
         <h1 lang="vi" className="text-xl font-medium text-pretty">
           {sentence.vietnamese}

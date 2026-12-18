@@ -15,11 +15,17 @@ export function writingPromptPath(id: string) {
   return `${WRITING_PATH}/${id}`;
 }
 
+/** The URL slug, in place of a topic, of a run of random Dịch câu sentences. */
+export const RANDOM_SENTENCES = "ngau-nhien";
+
+/** How many sentences a random run has. */
+export const RANDOM_SENTENCE_COUNT = 10;
+
 /**
  * The page to translate the Dịch câu sentences of `topic`, at `level` or
  * all, opening on the sentence `id` when given.
  */
-export function sentencePath(topic: WritingTopicKey, id?: string, level?: string) {
+export function sentencePath(topic: WritingTopicKey | typeof RANDOM_SENTENCES, id?: string, level?: string) {
   const query = new URLSearchParams();
   if (level) query.set("trinh-do", level);
   if (id) query.set("cau", id);
