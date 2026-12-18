@@ -220,3 +220,46 @@ describe("A Learner's Writing", () => {
     expect(await operator.getWritingPrompt(unwritten)).toBeNull();
   });
 });
+
+describe("Dịch câu sentences of a topic", () => {
+  it("are the published Dịch câu prompts of a topic, by level, without their English", async () => {
+    const { core, operator, learnerId, publish } = await withLearner();
+    const sentence = { type: "dich-cau", topic: "du-lich", minWords: 5, maxWords: 12, ideas: [], usefulWords: [] } as const;
+    const b1 = await publish({ ...sentence, level: "B1", english: "The flight was delayed.", vietnamese: "Chuyến bay bị hoãn." });
+    const a2 = await publish({ ...sentence, english: "We booked a hotel.", vietnamese: "Chúng tôi đã đặt khách sạn." });
+    await publish({ ...sentence, topic: "am-thuc", english: "I like pho.", vietnamese: "Tôi thích phở." });
+    await publish({ type: "toeic-writing", topic: "du-lich" });
+    await operator.createWritingPrompt({ ...anEmail, ...sentence, english: "A draft.", vietnamese: "Nháp." });
+    await core.saveWritingDraft(learnerId, a2, "We booked a hotel");
+
+    expect(await core.writingSentences(learnerId, { topic: "du-lich" })).toEqual([
+      {
+        id: a2,
+        level: "A2",
+        vietnamese: "Chúng tôi đã đặt khách sạn.",
+        minWords: 5,
+        maxWords: 12,
+        ideas: [],
+        usefulWords: [],
+        draft: "We booked a hotel",
+      },
+      expect.objectContaining({ id: b1, vietnamese: "Chuyến bay bị hoãn.", draft: "" }),
+    ]);
+    expect(JSON.stringify(await core.writingSentences(learnerId, { topic: "du-lich" }))).not.toContain(
+      "booked a hotel.",
+    );
+  });
+
+  it("are filtered by level, and show only the Learner's own Writings", async () => {
+    const { core, signUp, learnerId, publish } = await withLearner();
+    const sentence = { type: "dich-cau", topic: "du-lich" } as const;
+    const a2 = await publish(sentence);
+    await publish({ ...sentence, level: "B1" });
+    await core.saveWritingDraft(learnerId, a2, "Dear Tom,");
+    const minh = await core.ensureLearner(await signUp("minh@example.com"));
+
+    expect(await core.writingSentences(minh.id, { topic: "du-lich", level: "A2" })).toEqual([
+      expect.objectContaining({ id: a2, draft: "" }),
+    ]);
+  });
+});

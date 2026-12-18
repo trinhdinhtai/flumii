@@ -430,6 +430,8 @@ export { MAX_WRITING_LENGTH, WritingPromptNotFoundError, WritingTooLongError } f
 export type {
   OpenedWritingPrompt,
   WritingPromptsToWriteFilter,
+  WritingSentence,
+  WritingSentencesFilter,
   WritingPromptToWrite,
   WritingStatus,
 } from "./writing";

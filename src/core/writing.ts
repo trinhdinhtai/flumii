@@ -6,6 +6,7 @@ import type {
   WritingLevel,
   WritingPrompt,
   WritingPromptSummary,
+  WritingTopicKey,
   WritingTypeKey,
 } from "./writing-prompt";
 
@@ -34,6 +35,25 @@ export type WritingPromptsToWriteFilter = {
 export type OpenedWritingPrompt = Omit<WritingPrompt, "state"> & {
   /** What the Learner wrote and has not submitted; "" before they write. */
   draft: string;
+};
+
+/**
+ * A Dịch câu prompt as a Learner translates it: the Vietnamese sentence and
+ * their translation in progress. Its English, the reference answer, is left
+ * out so it never reaches the page while they write.
+ */
+export type WritingSentence = Pick<
+  WritingPrompt,
+  "id" | "level" | "vietnamese" | "minWords" | "maxWords" | "ideas" | "usefulWords"
+> & {
+  /** What the Learner wrote and has not submitted; "" before they write. */
+  draft: string;
+};
+
+/** Which sentences to translate: a topic's, at one level or all. */
+export type WritingSentencesFilter = {
+  topic: WritingTopicKey;
+  level?: WritingLevel;
 };
 
 /** Thrown when a Learner may not write to a Writing Prompt: there is none, or it is not published. */
@@ -169,6 +189,40 @@ export function writings({ db, clock }: CoreDeps) {
           targetWhere: isNull(schema.writing.completedAt),
           set: { draft: text, savedAt: now },
         });
+    },
+
+    /**
+     * The published Dịch câu prompts of a topic, by level, then oldest
+     * first, each with the Learner's translation in progress.
+     */
+    async writingSentences(
+      learnerId: string,
+      filter: WritingSentencesFilter,
+    ): Promise<WritingSentence[]> {
+      const prompt = schema.writingPrompt;
+      const rows = await db
+        .select({
+          id: prompt.id,
+          level: prompt.level,
+          vietnamese: prompt.vietnamese,
+          minWords: prompt.minWords,
+          maxWords: prompt.maxWords,
+          ideas: prompt.ideas,
+          usefulWords: prompt.usefulWords,
+          draft: schema.writing.draft,
+        })
+        .from(prompt)
+        .leftJoin(schema.writing, inProgress(learnerId, prompt.id))
+        .where(
+          and(
+            eq(prompt.state, "published"),
+            eq(prompt.type, "dich-cau"),
+            eq(prompt.topic, filter.topic),
+            filter.level ? eq(prompt.level, filter.level) : undefined,
+          ),
+        )
+        .orderBy(asc(prompt.level), asc(prompt.position));
+      return rows.map((row) => ({ ...row, draft: row.draft ?? "" }));
     },
   };
 }
