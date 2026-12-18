@@ -26,6 +26,7 @@ export const LEVEL_NAMES: Record<GrammarLevel, string> = {
   B1: "Trung cấp",
   B2: "Trung cao cấp",
   C1: "Cao cấp",
+  C2: "Thành thạo",
 };
 
 /** The icons Grammar Lesson cards show, by what their title is about. */
