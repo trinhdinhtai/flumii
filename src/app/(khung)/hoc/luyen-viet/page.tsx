@@ -210,7 +210,7 @@ function WritingProgress({ prompts }: { prompts: WritingPromptToWrite[] }) {
                 <Icon aria-hidden className="size-4 text-muted-foreground" />
                 <span className="flex-1 font-medium">{WRITING_TYPE_NAMES[mode.key]}</span>
                 <span className="text-muted-foreground tabular-nums">
-                  {mode.written}/{mode.count}
+                  Đã viết {mode.written}/{mode.count} {mode.key === "dich-cau" ? "câu" : "đề"}
                 </span>
               </p>
               <div
