@@ -56,6 +56,7 @@ describe("Writing Prompts to write", () => {
         maxWords: 80,
         status: "not-started",
         words: 0,
+        savedAt: null,
       },
       expect.objectContaining({ id: b1, level: "B1" }),
     ]);
@@ -110,6 +111,21 @@ describe("Writing to a Writing Prompt", () => {
     );
     expect(await core.writingPromptsToWrite(learnerId, {})).toEqual([
       expect.objectContaining({ id, status: "writing" }),
+    ]);
+  });
+
+  it("tells when each Writing in progress was last saved", async () => {
+    const { core, clock, learnerId, publish } = await withLearner();
+    const first = await publish();
+    const second = await publish({ english: "Write about your home." });
+    clock.set(new Date("2026-03-01T08:00:00Z"));
+    await core.saveWritingDraft(learnerId, second, "My home");
+    clock.set(new Date("2026-03-02T08:00:00Z"));
+    await core.saveWritingDraft(learnerId, first, "Dear Tom,");
+
+    expect(await core.writingPromptsToWrite(learnerId, {})).toEqual([
+      expect.objectContaining({ id: first, savedAt: new Date("2026-03-02T08:00:00Z") }),
+      expect.objectContaining({ id: second, savedAt: new Date("2026-03-01T08:00:00Z") }),
     ]);
   });
 

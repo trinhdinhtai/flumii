@@ -23,6 +23,8 @@ export type WritingPromptToWrite = Omit<WritingPromptSummary, "state"> & {
   status: WritingStatus;
   /** How many words the Learner's Writing in progress has; 0 without one. */
   words: number;
+  /** When the Writing in progress was last saved; null without one. */
+  savedAt: Date | null;
 };
 
 /** Which Writing Prompts to list; a missing field matches any value. */
@@ -108,6 +110,7 @@ export function writings({ db, clock }: CoreDeps) {
           minWords: prompt.minWords,
           maxWords: prompt.maxWords,
           draft: schema.writing.draft,
+          savedAt: schema.writing.savedAt,
         })
         .from(prompt)
         .leftJoin(schema.writing, inProgress(learnerId, prompt.id))
