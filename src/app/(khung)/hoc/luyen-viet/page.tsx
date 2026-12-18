@@ -67,51 +67,38 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
   const level = isWritingLevel(levelParam) ? levelParam : undefined;
   const type = writingTypeFromParam(first(params["dang-bai"]));
   const everyPrompt = await core.writingPromptsToWrite(learner.id, {});
-  // Viết tiếp holds the Writings in progress in every mode and level, so none is lost behind the filters.
-  const writing = everyPrompt.filter((prompt) => prompt.status === "writing");
+  // Viết tiếp holds the Writing last saved, in any mode and level; the others show in the list.
+  const latest = everyPrompt
+    .filter((prompt) => prompt.savedAt)
+    .reduce<WritingPromptToWrite | undefined>(
+      (found, prompt) => (!found || prompt.savedAt! > found.savedAt! ? prompt : found),
+      undefined,
+    );
   const atLevel = everyPrompt.filter((prompt) => !level || prompt.level === level);
   const prompts = atLevel.filter((prompt) => prompt.type === type);
   const counts = Object.fromEntries(
     WRITING_TYPES.map((t) => [t.key, atLevel.filter((prompt) => prompt.type === t.key).length]),
   ) as Record<WritingTypeKey, number>;
 
-  // A Dịch câu topic with sentences under way is one card, not one per sentence.
-  const writingTopics = WRITING_TOPICS.filter((topic) =>
-    writing.some((prompt) => prompt.type === "dich-cau" && prompt.topic === topic.key),
-  );
-  const writingOthers = writing.filter((prompt) => prompt.type !== "dich-cau");
-
   return (
     <div className="flex flex-col gap-6">
       <ModePicker counts={counts} />
       <div className="flex flex-col gap-10">
-        {writing.length > 0 && (
+        {latest && (
           <section aria-labelledby="dang-viet" className="flex flex-col gap-3">
             <h2 id="dang-viet" className="text-lg font-semibold tracking-tight">
               Viết tiếp
             </h2>
-            <ul className={PROMPT_GRID}>
-              {writingTopics.map((topic, i) => {
-                const sentences = everyPrompt.filter(
-                  (prompt) => prompt.type === "dich-cau" && prompt.topic === topic.key,
-                );
-                return (
-                  <li key={topic.key}>
-                    <TopicContinueCard
-                      topic={topic.key}
-                      count={sentences.length}
-                      written={sentences.filter((prompt) => prompt.status === "writing").length}
-                      first={i === 0}
-                    />
-                  </li>
-                );
-              })}
-              {writingOthers.map((prompt, i) => (
-                <li key={prompt.id}>
-                  <ContinueCard prompt={prompt} first={writingTopics.length === 0 && i === 0} />
-                </li>
-              ))}
-            </ul>
+            <div className={PROMPT_GRID}>
+              {latest.type === "dich-cau" ? (
+                <TopicContinueCard
+                  topic={latest.topic}
+                  {...sentencesWritten(everyPrompt, latest.topic)}
+                />
+              ) : (
+                <ContinueCard prompt={latest} />
+              )}
+            </div>
           </section>
         )}
 
@@ -177,6 +164,15 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
   );
 }
 
+/** How many Dịch câu sentences `topic` has, at every level, and how many are under way. */
+function sentencesWritten(prompts: WritingPromptToWrite[], topic: WritingTopicKey) {
+  const sentences = prompts.filter((prompt) => prompt.type === "dich-cau" && prompt.topic === topic);
+  return {
+    count: sentences.length,
+    written: sentences.filter((prompt) => prompt.status === "writing").length,
+  };
+}
+
 /** A topic's icon on a quiet tile, as Từ vựng shows its topics. */
 function TopicIconTile({ topic, className }: { topic: WritingTopicKey; className?: string }) {
   const Icon = WRITING_TOPIC_ICONS[topic];
@@ -233,18 +229,16 @@ function TopicCard({
 
 /**
  * A Dịch câu topic with sentences under way, as a card to go back to it:
- * how many of its sentences are written, and Viết tiếp, amber when `first`.
+ * how many of its sentences are written, and Viết tiếp.
  */
 function TopicContinueCard({
   topic,
   count,
   written,
-  first,
 }: {
   topic: WritingTopicKey;
   count: number;
   written: number;
-  first: boolean;
 }) {
   return (
     <div className="flex h-full flex-col gap-3 rounded-2xl bg-card p-4 ring-1 ring-foreground/10">
@@ -272,7 +266,7 @@ function TopicContinueCard({
       </div>
       <Link
         href={sentencePath(topic)}
-        className={buttonVariants({ variant: first ? "default" : "outline", className: "mt-auto self-end" })}
+        className={buttonVariants({ className: "mt-auto self-end" })}
       >
         <PenLine aria-hidden />
         Viết tiếp
@@ -327,10 +321,9 @@ function PromptRow({ prompt }: { prompt: WritingPromptToWrite }) {
 
 /**
  * A Writing in progress as a card to go back to it: the task, its mode
- * and topic, how far the Writing is, and Viết tiếp. Only the `first`
- * card's action is amber, so the screen keeps one focus.
+ * and topic, how far the Writing is, and Viết tiếp.
  */
-function ContinueCard({ prompt, first }: { prompt: WritingPromptToWrite; first: boolean }) {
+function ContinueCard({ prompt }: { prompt: WritingPromptToWrite }) {
   return (
     <div className="flex h-full flex-col gap-3 rounded-2xl bg-card p-4 ring-1 ring-foreground/10">
       <div className="flex items-start gap-3">
@@ -351,7 +344,7 @@ function ContinueCard({ prompt, first }: { prompt: WritingPromptToWrite; first: 
       <WordMeter words={prompt.words} minWords={prompt.minWords} maxWords={prompt.maxWords} />
       <Link
         href={writingPromptPath(prompt.id)}
-        className={buttonVariants({ variant: first ? "default" : "outline", className: "self-end" })}
+        className={buttonVariants({ className: "self-end" })}
       >
         <PenLine aria-hidden />
         Viết tiếp
