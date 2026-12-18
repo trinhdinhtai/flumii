@@ -209,11 +209,14 @@ async function withPublished(details?: GrammarLessonDetails & Partial<GrammarLes
   return test;
 }
 
+const notStarted = { status: "not-started", best: null } as const;
+
 describe("Studying grammar", () => {
   it("shows only published lessons, by level up to C2, then in the Operator's order", async () => {
     const { wordAudio } = createFakeWordAudio();
-    const { core, signInOperator } = await createTestCore({ now, wordAudio });
+    const { core, signInOperator, signUp } = await createTestCore({ now, wordAudio });
     const operator = await signInOperator();
+    const learnerId = (await core.ensureLearner(await signUp("learner@example.com"))).id;
     const publish = async (title: string, level: GrammarLessonDetails["level"]) => {
       const { id } = await operator.createGrammarLesson({ title, level });
       await operator.saveGrammarLesson(id, { ...complete, title, level });
@@ -227,30 +230,31 @@ describe("Studying grammar", () => {
     await operator.createGrammarLesson({ title: "Bản nháp", level: "A1" });
     await publish("Động từ to be", "A1");
 
-    expect(await core.grammarPath()).toEqual([
+    expect(await core.grammarPath(learnerId)).toEqual([
       {
         level: "A1",
         lessons: [
-          { slug: "thi-hien-tai-don-a1", title: "Thì hiện tại đơn", summary: "Dùng cho thói quen.", formula: null },
-          { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Dùng cho thói quen.", formula: null },
+          { slug: "thi-hien-tai-don-a1", title: "Thì hiện tại đơn", summary: "Dùng cho thói quen.", formula: null, ...notStarted },
+          { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Dùng cho thói quen.", formula: null, ...notStarted },
         ],
       },
-      { level: "A2", lessons: [{ slug: "cau-bi-dong-a2", title: "Câu bị động", summary: "Dùng cho thói quen.", formula: null }] },
-      { level: "C1", lessons: [{ slug: "dao-ngu-c1", title: "Đảo ngữ", summary: "Dùng cho thói quen.", formula: null }] },
-      { level: "C2", lessons: [{ slug: "gia-dinh-cach-c2", title: "Giả định cách", summary: "Dùng cho thói quen.", formula: null }] },
+      { level: "A2", lessons: [{ slug: "cau-bi-dong-a2", title: "Câu bị động", summary: "Dùng cho thói quen.", formula: null, ...notStarted }] },
+      { level: "C1", lessons: [{ slug: "dao-ngu-c1", title: "Đảo ngữ", summary: "Dùng cho thói quen.", formula: null, ...notStarted }] },
+      { level: "C2", lessons: [{ slug: "gia-dinh-cach-c2", title: "Giả định cách", summary: "Dùng cho thói quen.", formula: null, ...notStarted }] },
     ]);
   });
 
   it("sums a lesson up in the path by the first sentence of its explanation, without its marks", async () => {
-    const { core } = await withPublished({
+    const { core, signUp } = await withPublished({
       title: "Động từ to be",
       level: "A1",
       explanation: "Động từ **to be** nghĩa là \"là, ở\". Nó có ba dạng.\n\nI → **am**",
       examples: [example("I **am** here."), example("She **is** here.")],
     });
-    const [{ lessons }] = await core.grammarPath();
+    const learnerId = (await core.ensureLearner(await signUp("learner@example.com"))).id;
+    const [{ lessons }] = await core.grammarPath(learnerId);
     expect(lessons).toEqual([
-      { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Động từ to be nghĩa là \"là, ở\".", formula: null },
+      { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Động từ to be nghĩa là \"là, ở\".", formula: null, ...notStarted },
     ]);
   });
 

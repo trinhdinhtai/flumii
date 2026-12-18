@@ -13,6 +13,7 @@ import { dictionaries } from "./dictionary";
 import { friendships } from "./friendship";
 import { grammar } from "./grammar";
 import { grammarImport } from "./grammar-import";
+import { grammarRuns } from "./grammar-run";
 import { learnSessions } from "./learn-session";
 import { notifications } from "./notification";
 import { operators } from "./operator";
@@ -78,6 +79,7 @@ export function createCore(deps: CoreDeps) {
     ...friendships({ db, clock }),
     ...grammar({ db }),
     ...grammarImport(deps),
+    ...grammarRuns({ db, clock }),
     ...learnSessions({ db, clock }),
     ...notifications({ db, clock }),
     ...profiles({ db, clock }),
@@ -425,6 +427,17 @@ export type {
   GrammarLessonToStudy,
   GrammarPathLevel,
 } from "./grammar";
+export { GrammarExerciseAnsweredError } from "./grammar-run";
+export type {
+  GrammarAnswer,
+  GrammarAnswered,
+  GrammarAnswerResult,
+  GrammarExerciseToDo,
+  GrammarLessonStatus,
+  GrammarRunToDo,
+  GrammarScore,
+  GrammarStanding,
+} from "./grammar-run";
 export {
   isWordRange,
   isWritingLevel,

@@ -2,10 +2,11 @@ import { and, asc, eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
 import type { GrammarLevel } from "./grammar-lesson";
+import { readGrammarStandings, type GrammarStanding } from "./grammar-run";
 import { boldRuns, lessonFormula, lessonSummary, type ExamplePart } from "./grammar-text";
 
-/** A published Grammar Lesson as the path lists it. */
-export type GrammarLessonInPath = {
+/** A published Grammar Lesson as the path lists it, with how the Learner stands with it. */
+export type GrammarLessonInPath = GrammarStanding & {
   slug: string;
   title: string;
   /** The first sentence of its explanation, as plain text. */
@@ -39,10 +40,15 @@ const published = eq(schema.grammarLesson.state, "published");
 /** Grammar for Learners: only published Grammar Lessons. */
 export function grammar({ db }: Pick<CoreDeps, "db">) {
   return {
-    /** The levels that have published Grammar Lessons, easiest first, each with its lessons in order. */
-    async grammarPath(): Promise<GrammarPathLevel[]> {
+    /**
+     * The levels that have published Grammar Lessons, easiest first, each
+     * with its lessons in order and how the Learner stands with each.
+     */
+    async grammarPath(learnerId: string): Promise<GrammarPathLevel[]> {
+      const standings = await readGrammarStandings(db, learnerId);
       const rows = await db
         .select({
+          id: schema.grammarLesson.id,
           slug: schema.grammarLesson.slug,
           title: schema.grammarLesson.title,
           level: schema.grammarLesson.level,
@@ -52,9 +58,14 @@ export function grammar({ db }: Pick<CoreDeps, "db">) {
         .where(published)
         .orderBy(asc(schema.grammarLesson.level), asc(schema.grammarLesson.position));
       const path: GrammarPathLevel[] = [];
-      for (const { level, explanation, ...lesson } of rows) {
+      for (const { id, level, explanation, ...lesson } of rows) {
         if (path.at(-1)?.level !== level) path.push({ level, lessons: [] });
-        path.at(-1)!.lessons.push({ ...lesson, summary: lessonSummary(explanation), formula: lessonFormula(explanation) });
+        path.at(-1)!.lessons.push({
+          ...lesson,
+          summary: lessonSummary(explanation),
+          formula: lessonFormula(explanation),
+          ...(standings.get(id) ?? { status: "not-started", best: null }),
+        });
       }
       return path;
     },

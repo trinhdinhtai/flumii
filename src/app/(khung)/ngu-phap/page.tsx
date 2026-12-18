@@ -37,8 +37,8 @@ function levelId(level: string) {
  * follows the reading; narrower ones show them as a map above it.
  */
 async function GrammarPath() {
-  await requireLearner();
-  const path = await core.grammarPath();
+  const { learner } = await requireLearner();
+  const path = await core.grammarPath(learner.id);
   const count = path.reduce((sum, { lessons }) => sum + lessons.length, 0);
   const first = path[0]?.lessons[0];
 

@@ -41,7 +41,7 @@ const DEFINITION_ID = "dinh-nghia";
 
 async function Lesson({ params }: { params: Props["params"] }) {
   const [{ learner }, { bai }] = await Promise.all([requireLearner(), params]);
-  const [lesson, path] = await Promise.all([core.grammarLesson(bai), core.grammarPath()]);
+  const [lesson, path] = await Promise.all([core.grammarLesson(bai), core.grammarPath(learner.id)]);
   if (!lesson) notFound();
   const place = placeIn(path, bai);
   const { intro, steps } = splitIntro(explanationSections(lesson.explanation));
