@@ -102,6 +102,23 @@ function stateFor(error: unknown): PersonalWordFormState {
   throw error;
 }
 
+/** How long saving a Personal Word waits for its audio before answering, in ms. */
+const AUDIO_WAIT_MS = 3000;
+
+/**
+ * Makes the Word's missing audio, waiting up to AUDIO_WAIT_MS so the page
+ * the Learner sees next usually has it. Audio that takes longer is finished
+ * once the Learner has the answer; the Word works without it.
+ */
+async function makeAudioSoon(wordId: string) {
+  const audio = core.generateWordAudio([wordId]);
+  after(() => audio);
+  await Promise.race([
+    audio.catch(() => undefined),
+    new Promise((resolve) => setTimeout(resolve, AUDIO_WAIT_MS)),
+  ]);
+}
+
 /** Writes a Personal Word into the Learner's list `listId`. */
 export async function addPersonalWordAction(
   listId: string,
@@ -117,8 +134,7 @@ export async function addPersonalWordAction(
   } catch (error) {
     return { ...stateFor(error), values: input };
   }
-  // Made once the Learner has the answer; the Word works without it.
-  after(() => core.generateWordAudio([wordId]));
+  await makeAudioSoon(wordId);
   refresh();
   return { error: null };
 }
@@ -137,8 +153,8 @@ export async function editPersonalWordAction(
   } catch (error) {
     return { ...stateFor(error), values: input };
   }
-  // A new term lost its audio; it is made again once the Learner has the answer.
-  after(() => core.generateWordAudio([wordId]));
+  // A new term lost its audio; it is made again.
+  await makeAudioSoon(wordId);
   refresh();
   return { error: null };
 }
