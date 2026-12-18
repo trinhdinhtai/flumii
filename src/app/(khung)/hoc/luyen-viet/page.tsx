@@ -78,23 +78,35 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
     );
   const atLevel = everyPrompt.filter((prompt) => !level || prompt.level === level);
   const prompts = atLevel.filter((prompt) => prompt.type === type);
+  // Câu ngẫu nhiên needs Dịch câu sentences at the chosen level.
+  const sentences = atLevel.filter((prompt) => prompt.type === "dich-cau").length;
   const counts = Object.fromEntries(
     WRITING_TYPES.map((t) => [t.key, atLevel.filter((prompt) => prompt.type === t.key).length]),
   ) as Record<WritingTypeKey, number>;
 
   return (
     <div className="flex w-full flex-col gap-6">
-      {/* The page's head, with Viết tiếp beside it on wide screens. */}
+      {/* The page's head, with Viết tiếp and Câu ngẫu nhiên beside it on wide screens. */}
       <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between lg:gap-8">
         <PageHeader />
-        {latest && (
-          <section aria-label="Viết tiếp" className="lg:w-[26rem]">
-            {latest.type === "dich-cau" ? (
-              <TopicContinueCard topic={latest.topic} {...sentencesWritten(everyPrompt, latest.topic)} />
-            ) : (
-              <ContinueCard prompt={latest} />
+        {(latest || sentences > 0) && (
+          <div className="flex flex-col gap-2 lg:w-[26rem]">
+            {latest && (
+              <section aria-label="Viết tiếp">
+                {latest.type === "dich-cau" ? (
+                  <TopicContinueCard topic={latest.topic} {...sentencesWritten(everyPrompt, latest.topic)} />
+                ) : (
+                  <ContinueCard prompt={latest} />
+                )}
+              </section>
             )}
-          </section>
+            {sentences > 0 && (
+              <section aria-label="Câu ngẫu nhiên">
+                {/* Amber only when Viết tiếp is not there to take it. */}
+                <RandomCard level={level} primary={!latest} />
+              </section>
+            )}
+          </div>
         )}
       </div>
       <div className="grid items-start gap-x-8 gap-y-10 lg:grid-cols-[minmax(0,1fr)_17rem]">
@@ -118,9 +130,6 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
               </div>
             ) : type === "dich-cau" ? (
               <ul className={TOPIC_GRID}>
-                <li>
-                  <RandomCard level={level} />
-                </li>
                 {WRITING_TOPICS.map((topic) => {
                   const ofTopic = prompts.filter((prompt) => prompt.topic === topic.key);
                   if (ofTopic.length === 0) return null;
@@ -262,26 +271,21 @@ function TopicIconTile({ topic, className }: { topic: WritingTopicKey; className
 }
 
 /** A run of up to RANDOM_SENTENCE_COUNT random Dịch câu sentences of every topic, at the chosen level. */
-function RandomCard({ level }: { level: string | undefined }) {
+function RandomCard({ level, primary }: { level: string | undefined; primary: boolean }) {
   return (
-    <Link
+    <ActionStrip
       href={sentencePath(RANDOM_SENTENCES, undefined, level)}
-      className="group flex h-full items-center gap-3 rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow] duration-200 ease-out hover:ring-primary/40 focus-visible:ring-3 focus-visible:ring-ring/50"
-    >
-      <span aria-hidden className="grid size-10 shrink-0 place-items-center rounded-xl bg-muted text-foreground/70">
-        <Shuffle className="size-4" />
-      </span>
-      <span className="flex min-w-0 flex-1 flex-col gap-0.5">
-        <span className="font-semibold tracking-tight">Câu ngẫu nhiên</span>
-        <span className="text-sm text-muted-foreground">
-          Mọi chủ đề, {level ? `trình độ ${level}` : "mọi trình độ"}
+      lead={
+        <span aria-hidden className="grid size-10 shrink-0 place-items-center rounded-xl bg-muted text-foreground/70">
+          <Shuffle className="size-4" />
         </span>
-      </span>
-      <ChevronRight
-        aria-hidden
-        className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 ease-out group-hover:translate-x-0.5"
-      />
-    </Link>
+      }
+      title="Câu ngẫu nhiên"
+      detail={`Dịch câu, mọi chủ đề, ${level ? `trình độ ${level}` : "mọi trình độ"}`}
+      action="Luyện"
+      icon={<Shuffle aria-hidden />}
+      primary={primary}
+    />
   );
 }
 
@@ -329,7 +333,7 @@ function TopicCard({
 /** A Dịch câu topic with sentences under way, to go back to it. */
 function TopicContinueCard({ topic, count, written }: { topic: WritingTopicKey; count: number; written: number }) {
   return (
-    <ContinueStrip
+    <ActionStrip
       href={sentencePath(topic)}
       lead={<TopicIconTile topic={topic} className="size-10 rounded-xl" />}
       title={WRITING_TOPIC_NAMES[topic]}
@@ -385,7 +389,7 @@ function PromptRow({ prompt }: { prompt: WritingPromptToWrite }) {
 /** A Writing in progress, to go back to it. */
 function ContinueCard({ prompt }: { prompt: WritingPromptToWrite }) {
   return (
-    <ContinueStrip
+    <ActionStrip
       href={writingPromptPath(prompt.id)}
       lead={
         <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-muted text-xs font-semibold">
@@ -399,17 +403,24 @@ function ContinueCard({ prompt }: { prompt: WritingPromptToWrite }) {
   );
 }
 
-/** One row that takes the Learner back to what they were writing. */
-function ContinueStrip({
+/** One row at the head of the page that takes the Learner straight to writing. */
+function ActionStrip({
   href,
   lead,
   title,
   detail,
+  action = "Viết tiếp",
+  icon = <PenLine aria-hidden />,
+  primary = true,
 }: {
   href: string;
   lead: ReactNode;
   title: ReactNode;
   detail: string;
+  action?: string;
+  icon?: ReactNode;
+  /** Whether its action is the page's amber one. */
+  primary?: boolean;
 }) {
   return (
     <Link
@@ -421,9 +432,15 @@ function ContinueStrip({
         <span className="truncate font-medium">{title}</span>
         <span className="truncate text-sm text-muted-foreground tabular-nums">{detail}</span>
       </span>
-      <span className={buttonVariants({ size: "sm", className: "shrink-0" })}>
-        <PenLine aria-hidden />
-        Viết tiếp
+      <span
+        className={buttonVariants({
+          size: "sm",
+          variant: primary ? "default" : "outline",
+          className: "w-24 shrink-0",
+        })}
+      >
+        {icon}
+        {action}
       </span>
     </Link>
   );
