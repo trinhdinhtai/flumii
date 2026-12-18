@@ -17,6 +17,14 @@ export const WRITING_STATUS_LABELS: Record<WritingStatus, string> = {
   writing: "Đang viết",
 };
 
+/** What each mode asks of the Learner, in a line under the list's heading. */
+export const WRITING_TYPE_DESCRIPTIONS: Record<WritingTypeKey, string> = {
+  "dich-cau": "Dịch lần lượt từng câu tiếng Việt sang tiếng Anh, theo chủ đề.",
+  "dich-doan": "Dịch một đoạn văn tiếng Việt sang tiếng Anh.",
+  "toeic-writing": "Viết email và đoạn văn ngắn như phần thi viết TOEIC.",
+  "ielts-writing": "Viết bài luận như phần thi viết IELTS.",
+};
+
 /** The page to write to the Writing Prompt `id`. */
 export function writingPromptPath(id: string) {
   return `${WRITING_PATH}/${id}`;

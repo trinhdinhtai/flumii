@@ -24,7 +24,9 @@ import {
   WRITING_TOPIC_NAMES,
   WRITING_TYPE_NAMES,
   RANDOM_SENTENCES,
+  RANDOM_SENTENCE_COUNT,
   sentencePath,
+  WRITING_TYPE_DESCRIPTIONS,
   writingPromptPath,
   WRITING_FILTER_COOKIES,
   writingLevelFromParam,
@@ -58,7 +60,7 @@ function PageHeader() {
   return (
     <header className="flex flex-col gap-2">
       <h1 className="text-2xl font-semibold tracking-tight">Luyện viết</h1>
-      <p className="text-muted-foreground">Chọn một đề rồi viết bài bằng tiếng Anh.</p>
+      <p className="text-pretty text-muted-foreground">Viết tiếng Anh, từ dịch từng câu tới bài thi TOEIC, IELTS.</p>
     </header>
   );
 }
@@ -100,11 +102,15 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
           <QuickStart latest={latest} prompts={everyPrompt} level={level} sentences={sentences} />
           <section aria-labelledby="chon-chu-de" className="@container flex min-w-0 flex-col gap-6">
             <ModePicker mode={type} counts={counts} />
-            <div className="flex items-center justify-between gap-3">
-              <h2 id="chon-chu-de" className="text-lg font-semibold tracking-tight">
-                Chọn chủ đề
-              </h2>
-              <LevelFilter level={level} />
+            <div className="flex flex-col gap-1">
+              <div className="flex items-center justify-between gap-3">
+                {/* Dịch câu is practised by topic; the other modes by đề. */}
+                <h2 id="chon-chu-de" className="text-lg font-semibold tracking-tight">
+                  {type === "dich-cau" ? "Chọn chủ đề" : "Chọn đề"}
+                </h2>
+                <LevelFilter level={level} />
+              </div>
+              <p className="text-sm text-pretty text-muted-foreground">{WRITING_TYPE_DESCRIPTIONS[type]}</p>
             </div>
             {prompts.length === 0 ? (
               <div className="flex flex-col items-center gap-2 rounded-2xl px-6 py-12 text-center ring-1 ring-foreground/10">
@@ -197,10 +203,14 @@ function WritingProgress({
       aria-labelledby="tien-do"
       className="flex flex-col gap-5 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 lg:sticky lg:top-6"
     >
-      <h2 id="tien-do" className="flex items-center gap-2 font-semibold tracking-tight">
-        <Icon aria-hidden className="size-4 text-muted-foreground" />
-        Tiến độ {WRITING_TYPE_NAMES[type]}
-      </h2>
+      <div className="flex flex-col gap-0.5">
+        <h2 id="tien-do" className="flex items-center gap-2 font-semibold tracking-tight">
+          <Icon aria-hidden className="size-4 text-muted-foreground" />
+          Tiến độ {WRITING_TYPE_NAMES[type]}
+        </h2>
+        {/* The list counts at the chosen level; this panel counts every level, so it says so. */}
+        <p className="text-sm text-muted-foreground">Ở mọi trình độ</p>
+      </div>
       <dl className="grid grid-cols-2 gap-3">
         <div className="flex flex-col gap-0.5">
           <dt className="text-sm text-muted-foreground">{unit === "câu" ? "Câu đã viết" : "Đề đã viết"}</dt>
@@ -277,7 +287,8 @@ function QuickStart({
               primary={!latest}
               icon={Shuffle}
               title={`Câu ngẫu nhiên - ${level}`}
-              count={`${sentences} câu`}
+              // A run holds at most RANDOM_SENTENCE_COUNT of them.
+              count={`${Math.min(sentences, RANDOM_SENTENCE_COUNT)} câu`}
             />
           )}
           {latest &&

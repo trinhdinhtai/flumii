@@ -83,7 +83,7 @@ export function ModePicker({
               <span className="font-normal tabular-nums">
                 <span className="sr-only">, </span>
                 {count}
-                <span className="sr-only"> đề</span>
+                <span className="sr-only">{item.value === "dich-cau" ? " câu" : " đề"}</span>
               </span>
             </ToggleGroupItem>
           );
