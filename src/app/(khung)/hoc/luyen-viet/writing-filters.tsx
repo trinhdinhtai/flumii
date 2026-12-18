@@ -1,5 +1,6 @@
 "use client";
 
+import { WRITING_TYPE_ICONS } from "@/app/hoc/luyen-viet/type-icons";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useTransition } from "react";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -62,6 +63,7 @@ export function ModePicker({
       >
         {MODES.map((item) => {
           const count = counts[item.value];
+          const Icon = WRITING_TYPE_ICONS[item.value];
           return (
             <ToggleGroupItem
               key={item.value}
@@ -70,6 +72,7 @@ export function ModePicker({
               disabled={count === 0 && item.value !== mode}
               className="shrink-0 px-3 aria-pressed:border-primary/40 aria-pressed:bg-sidebar-accent aria-pressed:text-sidebar-accent-foreground"
             >
+              <Icon aria-hidden />
               {item.label}
               <span className="font-normal tabular-nums opacity-70">
                 <span className="sr-only">, </span>
