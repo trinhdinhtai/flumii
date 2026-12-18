@@ -97,13 +97,16 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
       <div className="grid items-start gap-x-8 gap-y-8 lg:grid-cols-[minmax(0,1fr)_18rem] xl:grid-cols-[minmax(0,1fr)_20rem]">
         <div className="flex min-w-0 flex-col gap-8">
           <QuickStart latest={latest} prompts={everyPrompt} level={level} sentences={sentences} />
-          <section aria-label="Đề viết" className="@container flex min-w-0 flex-col gap-6">
+          <section aria-labelledby="chon-chu-de" className="@container flex min-w-0 flex-col gap-6">
             <div className="flex flex-col gap-3 border-b border-foreground/10 xl:flex-row xl:items-end xl:justify-between">
               <ModePicker mode={type} counts={counts} />
               <div className="pb-3 xl:pb-2">
                 <LevelFilter level={level} />
               </div>
             </div>
+            <h2 id="chon-chu-de" className="-mb-2 text-lg font-semibold tracking-tight">
+              Chọn chủ đề
+            </h2>
             {prompts.length === 0 ? (
               <div className="flex flex-col items-center gap-2 rounded-2xl px-6 py-12 text-center ring-1 ring-foreground/10">
                 <PenLine aria-hidden className="size-8 text-muted-foreground" />
