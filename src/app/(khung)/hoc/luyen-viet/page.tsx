@@ -85,32 +85,32 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
   ) as Record<WritingTypeKey, number>;
 
   return (
-    <div className="flex w-full flex-col gap-6">
-      {/* The page's head, with Viết tiếp and Câu ngẫu nhiên beside it on wide screens. */}
-      <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between lg:gap-8">
+    // Phones: the head, the quick starts, the list, then the progress. Wide screens: the head and
+    // the list on the left; the quick starts and the progress in one column on the right, from the top.
+    <div className="grid w-full gap-x-8 gap-y-6 [grid-template-areas:'head'_'start'_'list'_'progress'] lg:grid-cols-[minmax(0,1fr)_18rem] xl:grid-cols-[minmax(0,1fr)_20rem] xl:gap-x-10 lg:grid-rows-[auto_auto_1fr] lg:[grid-template-areas:'head_start'_'list_start'_'list_progress']">
+      <div className="[grid-area:head]">
         <PageHeader />
-        {(latest || sentences > 0) && (
-          <div className="flex flex-col gap-2 lg:w-[26rem]">
-            {latest && (
-              <section aria-label="Viết tiếp">
-                {latest.type === "dich-cau" ? (
-                  <TopicContinueCard topic={latest.topic} {...sentencesWritten(everyPrompt, latest.topic)} />
-                ) : (
-                  <ContinueCard prompt={latest} />
-                )}
-              </section>
-            )}
-            {sentences > 0 && (
-              <section aria-label="Câu ngẫu nhiên">
-                {/* Amber only when Viết tiếp is not there to take it. */}
-                <RandomCard level={level} primary={!latest} />
-              </section>
-            )}
-          </div>
-        )}
       </div>
-      <div className="grid items-start gap-x-8 gap-y-10 lg:grid-cols-[minmax(0,1fr)_17rem]">
-      <div className="@container flex min-w-0 flex-col gap-6">
+      {(latest || sentences > 0) && (
+        <div className="flex flex-col gap-3 [grid-area:start]">
+          {latest && (
+            <section aria-label="Viết tiếp">
+              {latest.type === "dich-cau" ? (
+                <TopicContinueCard topic={latest.topic} {...sentencesWritten(everyPrompt, latest.topic)} />
+              ) : (
+                <ContinueCard prompt={latest} />
+              )}
+            </section>
+          )}
+          {sentences > 0 && (
+            <section aria-label="Câu ngẫu nhiên">
+              {/* Amber only when Viết tiếp is not there to take it. */}
+              <RandomCard level={level} primary={!latest} />
+            </section>
+          )}
+        </div>
+      )}
+      <div className="@container flex min-w-0 flex-col gap-6 [grid-area:list] lg:pt-2">
         <ModePicker counts={counts} />
         <div className="flex flex-col gap-10">
           <section aria-labelledby="de-viet" className="flex flex-col gap-5">
@@ -173,7 +173,6 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
         </div>
       </div>
       <WritingProgress prompts={everyPrompt} />
-      </div>
     </div>
   );
 }
@@ -197,7 +196,7 @@ function WritingProgress({ prompts }: { prompts: WritingPromptToWrite[] }) {
   return (
     <aside
       aria-labelledby="tien-do"
-      className="flex flex-col gap-5 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 lg:sticky lg:top-6"
+      className="flex flex-col gap-5 self-start rounded-2xl bg-card p-5 ring-1 ring-foreground/10 [grid-area:progress]"
     >
       <h2 id="tien-do" className="font-semibold tracking-tight">
         Tiến độ của bạn
@@ -281,7 +280,7 @@ function RandomCard({ level, primary }: { level: string | undefined; primary: bo
         </span>
       }
       title="Câu ngẫu nhiên"
-      detail={`Dịch câu, mọi chủ đề, ${level ? `trình độ ${level}` : "mọi trình độ"}`}
+      detail={`Mọi chủ đề, ${level ? `trình độ ${level}` : "mọi trình độ"}`}
       action="Luyện"
       icon={<Shuffle aria-hidden />}
       primary={primary}
@@ -425,7 +424,7 @@ function ActionStrip({
   return (
     <Link
       href={href}
-      className="group flex items-center gap-3 rounded-2xl bg-card p-3 ring-1 ring-foreground/10 outline-none transition-[box-shadow] duration-200 ease-out hover:ring-primary/40 focus-visible:ring-3 focus-visible:ring-ring/50"
+      className="group flex flex-wrap items-center gap-3 rounded-2xl bg-card p-3 ring-1 ring-foreground/10 outline-none lg:p-4 transition-[box-shadow] duration-200 ease-out hover:ring-primary/40 focus-visible:ring-3 focus-visible:ring-ring/50"
     >
       {lead}
       <span className="flex min-w-0 flex-1 flex-col">
@@ -436,7 +435,7 @@ function ActionStrip({
         className={buttonVariants({
           size: "sm",
           variant: primary ? "default" : "outline",
-          className: "w-24 shrink-0",
+          className: "w-24 shrink-0 lg:w-full",
         })}
       >
         {icon}
