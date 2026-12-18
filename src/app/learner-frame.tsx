@@ -73,8 +73,8 @@ export function LearnerFrame({
           </SidebarFooter>
         </Sidebar>
 
-        {/* As tall as the screen less its margins from `md` up, where only FrameScroll scrolls. */}
-        <SidebarInset className="min-w-0 pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:h-[calc(100svh-(--spacing(4)))] md:overflow-hidden md:pb-0 md:peer-data-[variant=inset]:shadow-none md:peer-data-[variant=inset]:ring-1 md:peer-data-[variant=inset]:ring-foreground/10">
+        {/* As tall as the screen less its margins from `md` up, where only FrameScroll scrolls: clipped, not hidden, so a link to an anchor near the end cannot scroll the frame itself. */}
+        <SidebarInset className="min-w-0 pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:h-[calc(100svh-(--spacing(4)))] md:overflow-clip md:pb-0 md:peer-data-[variant=inset]:shadow-none md:peer-data-[variant=inset]:ring-1 md:peer-data-[variant=inset]:ring-foreground/10">
           {/* Stays at the top as the page scrolls, like the tab bar at the bottom. */}
           <header className="sticky top-0 z-20 flex items-center justify-between border-b bg-card/95 px-4 pt-[max(0.625rem,env(safe-area-inset-top))] pb-2.5 backdrop-blur-sm md:hidden">
             <Brand />

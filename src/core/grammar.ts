@@ -2,7 +2,7 @@ import { and, asc, eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
 import type { GrammarLevel } from "./grammar-lesson";
-import { boldRuns, lessonSummary, type ExamplePart } from "./grammar-text";
+import { boldRuns, lessonFormula, lessonSummary, type ExamplePart } from "./grammar-text";
 
 /** A published Grammar Lesson as the path lists it. */
 export type GrammarLessonInPath = {
@@ -10,6 +10,8 @@ export type GrammarLessonInPath = {
   title: string;
   /** The first sentence of its explanation, as plain text. */
   summary: string;
+  /** The first line of its explanation's first formula, the pattern it teaches; null when it has none. */
+  formula: ExamplePart[] | null;
 };
 
 /** The published Grammar Lessons of one level, in the order an Operator set. */
@@ -52,7 +54,7 @@ export function grammar({ db }: Pick<CoreDeps, "db">) {
       const path: GrammarPathLevel[] = [];
       for (const { level, explanation, ...lesson } of rows) {
         if (path.at(-1)?.level !== level) path.push({ level, lessons: [] });
-        path.at(-1)!.lessons.push({ ...lesson, summary: lessonSummary(explanation) });
+        path.at(-1)!.lessons.push({ ...lesson, summary: lessonSummary(explanation), formula: lessonFormula(explanation) });
       }
       return path;
     },

@@ -104,7 +104,7 @@ describe("Grammar Lesson import", () => {
 
     expect(error).toBeInstanceOf(GrammarImportValidationError);
     expect((error as GrammarImportValidationError).problems).toEqual([
-      "content/grammar/bad.json: level: must be one of A1, A2, B1, B2, C1",
+      "content/grammar/bad.json: level: must be one of A1, A2, B1, B2, C1, C2",
       "content/grammar/bad.json: explanation: must not be blank",
       "content/grammar/marks.json: examples[0].english: has a ** mark that is not closed",
       "content/grammar/marks.json: examples[0].vietnamese: must not be blank",

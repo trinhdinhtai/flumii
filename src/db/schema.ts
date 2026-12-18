@@ -852,7 +852,7 @@ export const grammarLesson = pgTable(
     slug: text("slug").notNull().unique(),
     /** The grammar point, such as "Câu bị động cơ bản". */
     title: text("title").notNull(),
-    level: text("level", { enum: ["A1", "A2", "B1", "B2", "C1"] }).notNull(),
+    level: text("level", { enum: ["A1", "A2", "B1", "B2", "C1", "C2"] }).notNull(),
     position: integer("position").notNull(),
     state: text("state", { enum: ["draft", "published", "hidden"] }).notNull(),
     source: text("source", { enum: ["ai", "operator"] }).notNull(),

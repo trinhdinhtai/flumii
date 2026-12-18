@@ -209,7 +209,7 @@ async function withPublished(details?: GrammarLessonDetails & Partial<GrammarLes
 }
 
 describe("Studying grammar", () => {
-  it("shows only published lessons, by level, then in the Operator's order", async () => {
+  it("shows only published lessons, by level up to C2, then in the Operator's order", async () => {
     const { wordAudio } = createFakeWordAudio();
     const { core, signInOperator } = await createTestCore({ now, wordAudio });
     const operator = await signInOperator();
@@ -219,7 +219,9 @@ describe("Studying grammar", () => {
       await operator.generateGrammarAudio(id);
       await operator.publishGrammarLesson(id);
     };
+    await publish("Giả định cách", "C2");
     await publish("Câu bị động", "A2");
+    await publish("Đảo ngữ", "C1");
     await publish("Thì hiện tại đơn", "A1");
     await operator.createGrammarLesson({ title: "Bản nháp", level: "A1" });
     await publish("Động từ to be", "A1");
@@ -228,11 +230,13 @@ describe("Studying grammar", () => {
       {
         level: "A1",
         lessons: [
-          { slug: "thi-hien-tai-don-a1", title: "Thì hiện tại đơn", summary: "Dùng cho thói quen." },
-          { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Dùng cho thói quen." },
+          { slug: "thi-hien-tai-don-a1", title: "Thì hiện tại đơn", summary: "Dùng cho thói quen.", formula: null },
+          { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Dùng cho thói quen.", formula: null },
         ],
       },
-      { level: "A2", lessons: [{ slug: "cau-bi-dong-a2", title: "Câu bị động", summary: "Dùng cho thói quen." }] },
+      { level: "A2", lessons: [{ slug: "cau-bi-dong-a2", title: "Câu bị động", summary: "Dùng cho thói quen.", formula: null }] },
+      { level: "C1", lessons: [{ slug: "dao-ngu-c1", title: "Đảo ngữ", summary: "Dùng cho thói quen.", formula: null }] },
+      { level: "C2", lessons: [{ slug: "gia-dinh-cach-c2", title: "Giả định cách", summary: "Dùng cho thói quen.", formula: null }] },
     ]);
   });
 
@@ -245,7 +249,7 @@ describe("Studying grammar", () => {
     });
     const [{ lessons }] = await core.grammarPath();
     expect(lessons).toEqual([
-      { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Động từ to be nghĩa là \"là, ở\"." },
+      { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Động từ to be nghĩa là \"là, ở\".", formula: null },
     ]);
   });
 

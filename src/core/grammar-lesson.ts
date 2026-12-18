@@ -8,7 +8,7 @@ import { exampleParts, spokenExample, tidyExplanation } from "./grammar-text";
 import { ACCENTS } from "./word-audio";
 
 /** The CEFR levels a Grammar Lesson may be at, easiest first. */
-export const GRAMMAR_LEVELS = ["A1", "A2", "B1", "B2", "C1"] as const;
+export const GRAMMAR_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
 export type GrammarLevel = (typeof GRAMMAR_LEVELS)[number];
 
 export type GrammarLessonState = "draft" | "published" | "hidden";
