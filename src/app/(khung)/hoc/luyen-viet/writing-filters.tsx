@@ -72,10 +72,12 @@ export function ModePicker({
               // A mode without prompts here cannot be picked, unless it is the one shown.
               disabled={count === 0 && item.value !== mode}
               // Tabs: the chosen mode underlined in amber, on the row's own rule.
-              className="-mb-px h-11 shrink-0 rounded-none border-b-2 border-transparent px-3 text-muted-foreground hover:bg-transparent hover:text-foreground aria-pressed:border-primary aria-pressed:bg-transparent aria-pressed:text-foreground"
+              className="-mb-px h-11 shrink-0 rounded-none border-b-2 border-transparent px-2 text-muted-foreground sm:px-3 hover:bg-transparent hover:text-foreground aria-pressed:border-primary aria-pressed:bg-transparent aria-pressed:text-foreground"
             >
-              <Icon aria-hidden />
-              {item.label}
+              {/* On phones the four tabs fit one row: no icons, and "TOEIC" for "TOEIC Writing". */}
+              <Icon aria-hidden className="max-sm:hidden" />
+              {item.label.replace(/ Writing$/, "")}
+              {item.label.endsWith(" Writing") && <span className="-ml-1 max-sm:sr-only">&nbsp;Writing</span>}
               <span className="font-normal tabular-nums">
                 <span className="sr-only">, </span>
                 {count}
@@ -98,7 +100,7 @@ export function LevelFilter({ level }: { level: WritingLevel }) {
       value={level}
       onValueChange={(value) => value && choose("trinh-do", value)}
     >
-      <SelectTrigger aria-label="Lọc theo trình độ" aria-busy={pending} className="w-40 sm:w-44">
+      <SelectTrigger aria-label="Lọc theo trình độ" aria-busy={pending} className="w-40 max-sm:data-[size=default]:h-11 sm:w-44">
         <SelectValue />
       </SelectTrigger>
       <SelectContent>
