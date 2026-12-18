@@ -30,6 +30,7 @@ import {
   DrawerTitle,
   DrawerTrigger,
 } from "@/components/ui/drawer";
+import { FadeScrollArea } from "@/components/fade-scroll-area";
 import { useTouchLayout } from "@/hooks/use-touch-layout";
 import { cn } from "@/lib/utils";
 
@@ -78,7 +79,9 @@ export function ResponsiveDialogTrigger(
 
 /**
  * The box itself. `className` is for the dialog only, such as its width;
- * the drawer spans the screen and its body scrolls when it is too tall.
+ * the drawer spans the screen. Content that may be too tall for a phone
+ * goes in a ResponsiveDialogBody, which scrolls while the header and the
+ * footer stay put.
  */
 export function ResponsiveDialogContent({
   className,
@@ -91,7 +94,8 @@ export function ResponsiveDialogContent({
   if (kind === "drawer") {
     return (
       <DrawerContent>
-        <div className="mx-auto flex min-h-0 w-full max-w-lg flex-col gap-4 overflow-y-auto p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+        {/* Does not scroll itself: a ResponsiveDialogBody does, between the header and footer. */}
+        <div className="mx-auto flex min-h-0 w-full max-w-lg flex-1 flex-col gap-4 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
           {children}
         </div>
       </DrawerContent>
@@ -99,6 +103,24 @@ export function ResponsiveDialogContent({
   }
   const Content = kind === "alert" ? AlertDialogContent : DialogContent;
   return <Content className={className}>{children}</Content>;
+}
+
+/**
+ * What lies between the header and the footer. In a drawer it scrolls when
+ * it is too tall, with the shadcn scroll bar and ends that fade while more
+ * is hidden; the header and footer stay put.
+ */
+export function ResponsiveDialogBody({ className, children }: { className?: string; children: ReactNode }) {
+  const kind = use(KindContext);
+  const body = <div className={cn("flex flex-col gap-4", className)}>{children}</div>;
+  if (kind !== "drawer") return body;
+  return (
+    // Out to the drawer's edges, so the scroll bar sits there; the room
+    // above and below keeps the fields' focus rings in view.
+    <FadeScrollArea className="-mx-4 min-h-0 flex-1">
+      <div className="px-4 py-1">{body}</div>
+    </FadeScrollArea>
+  );
 }
 
 export function ResponsiveDialogHeader({ className, ...props }: ComponentProps<"div">) {
