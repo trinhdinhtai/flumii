@@ -54,6 +54,7 @@ describe("Writing Prompts to write", () => {
         minWords: 50,
         maxWords: 80,
         status: "not-started",
+        words: 0,
       },
       expect.objectContaining({ id: b1, level: "B1" }),
     ]);
@@ -108,6 +109,19 @@ describe("Writing to a Writing Prompt", () => {
     );
     expect(await core.writingPromptsToWrite(learnerId, {})).toEqual([
       expect.objectContaining({ id, status: "writing" }),
+    ]);
+  });
+
+  it("tells how many words the Writing in progress has, and none before the Learner writes", async () => {
+    const { core, learnerId, publish } = await withLearner();
+    const written = await publish();
+    const unwritten = await publish({ english: "Nobody wrote this." });
+
+    await core.saveWritingDraft(learnerId, written, "Dear Tom, last weekend I went - to Da Lat.");
+
+    expect(await core.writingPromptsToWrite(learnerId, {})).toEqual([
+      expect.objectContaining({ id: written, status: "writing", words: 9 }),
+      expect.objectContaining({ id: unwritten, status: "not-started", words: 0 }),
     ]);
   });
 

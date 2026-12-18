@@ -1,6 +1,7 @@
-import { and, asc, eq, exists, isNull, or, sql } from "drizzle-orm";
+import { and, asc, eq, isNull, or, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
+import { countWords } from "./word-count";
 import type {
   WritingLevel,
   WritingPrompt,
@@ -17,6 +18,8 @@ export type WritingStatus = "not-started" | "writing";
 /** A published Writing Prompt as a Learner picks one to write. */
 export type WritingPromptToWrite = Omit<WritingPromptSummary, "state"> & {
   status: WritingStatus;
+  /** How many words the Learner's Writing in progress has; 0 without one. */
+  words: number;
 };
 
 /** Which Writing Prompts to list; a missing field matches any value. */
@@ -81,9 +84,10 @@ export function writings({ db, clock }: CoreDeps) {
           english: prompt.english,
           minWords: prompt.minWords,
           maxWords: prompt.maxWords,
-          writing: exists(db.select().from(schema.writing).where(inProgress(learnerId, prompt.id))),
+          draft: schema.writing.draft,
         })
         .from(prompt)
+        .leftJoin(schema.writing, inProgress(learnerId, prompt.id))
         .where(
           and(
             eq(prompt.state, "published"),
@@ -92,9 +96,10 @@ export function writings({ db, clock }: CoreDeps) {
           ),
         )
         .orderBy(asc(prompt.level), asc(prompt.position));
-      return rows.map(({ writing, ...row }) => ({
+      return rows.map(({ draft, ...row }) => ({
         ...row,
-        status: writing ? "writing" : "not-started",
+        status: draft === null ? "not-started" : "writing",
+        words: draft === null ? 0 : countWords(draft),
       }));
     },
 
