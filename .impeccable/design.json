@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T00:00:00Z",
+  "generatedAt": "2026-12-18T00:00:00Z",
   "title": "Design System: Flumii",
   "extensions": {
     "colorMeta": {
-      "teal": { "role": "primary", "displayName": "Desk Teal", "tonalRamp": ["#032a2f", "#064249", "#0a5c66", "#0d7480", "#3a909a", "#7bb7be", "#bcdcdf", "#e4f1f2"] },
-      "teal-deep": { "role": "primary", "displayName": "Deep Teal" },
-      "teal-tint": { "role": "primary", "displayName": "Teal Wash" },
-      "frost": { "role": "neutral", "displayName": "Frost" },
-      "paper": { "role": "neutral", "displayName": "Paper" },
-      "slate-ink": { "role": "neutral", "displayName": "Slate Ink", "tonalRamp": ["#111c21", "#1f3038", "#3a4b53", "#55666e", "#7d8b91", "#a9b4b9", "#dde3e6", "#f7f9fa"] },
-      "slate-muted": { "role": "neutral", "displayName": "Slate Muted" },
-      "mist": { "role": "neutral", "displayName": "Mist" },
-      "hairline": { "role": "neutral", "displayName": "Hairline" },
+      "amber": { "role": "primary", "displayName": "Desk Amber", "canonical": "#906309", "tonalRamp": ["#2b1a03", "#4a3005", "#6b4807", "#906309", "#b88a2a", "#d9b263", "#f0d9a8", "#f7eedb"] },
+      "amber-deep": { "role": "primary", "displayName": "Deep Amber", "canonical": "#6b4807" },
+      "amber-tint": { "role": "primary", "displayName": "Amber Wash", "canonical": "#f7eedb" },
+      "frost": { "role": "neutral", "displayName": "Frost", "canonical": "#f7f9fa" },
+      "paper": { "role": "neutral", "displayName": "Paper", "canonical": "#ffffff" },
+      "slate-ink": { "role": "neutral", "displayName": "Slate Ink", "canonical": "#1f3038", "tonalRamp": ["#111c21", "#1f3038", "#3a4b53", "#55666e", "#7d8b91", "#a9b4b9", "#dde3e6", "#f7f9fa"] },
+      "slate-muted": { "role": "neutral", "displayName": "Slate Muted", "canonical": "#55666e" },
+      "mist": { "role": "neutral", "displayName": "Mist", "canonical": "#ecf0f2" },
+      "hairline": { "role": "neutral", "displayName": "Hairline", "canonical": "#dde3e6" },
       "destructive": { "role": "error", "displayName": "Destructive", "canonical": "#c81e1e" },
       "night-slate": { "role": "neutral", "theme": "dark", "displayName": "Night Slate", "canonical": "#0f1a1f" },
       "night-paper": { "role": "neutral", "theme": "dark", "displayName": "Night Paper", "canonical": "#17242a" },
@@ -21,18 +21,19 @@
       "night-mist": { "role": "neutral", "theme": "dark", "displayName": "Night Mist", "canonical": "#223239" },
       "night-hairline": { "role": "neutral", "theme": "dark", "displayName": "Night Hairline", "canonical": "#2a3a41" },
       "night-stroke": { "role": "neutral", "theme": "dark", "displayName": "Night Stroke", "canonical": "#34464e" },
-      "night-teal": { "role": "primary", "theme": "dark", "displayName": "Night Teal", "canonical": "#3fb6c2" },
-      "night-teal-ink": { "role": "primary", "theme": "dark", "displayName": "Night Teal Ink", "canonical": "#0b1a1f" },
-      "night-teal-wash": { "role": "primary", "theme": "dark", "displayName": "Night Teal Wash", "canonical": "#123b41" },
-      "night-teal-deep": { "role": "primary", "theme": "dark", "displayName": "Night Teal Deep", "canonical": "#8bdbe3" },
+      "night-amber": { "role": "primary", "theme": "dark", "displayName": "Night Amber", "canonical": "#f2b12e", "tonalRamp": ["#2b1a03", "#3a2a0b", "#6e4c0c", "#a8740f", "#f2b12e", "#f5c45f", "#f7d48a", "#fbeccb"] },
+      "night-amber-ink": { "role": "primary", "theme": "dark", "displayName": "Night Amber Ink", "canonical": "#2b1a03" },
+      "night-amber-wash": { "role": "primary", "theme": "dark", "displayName": "Night Amber Wash", "canonical": "#3a2a0b" },
+      "night-amber-deep": { "role": "primary", "theme": "dark", "displayName": "Night Amber Deep", "canonical": "#f7d48a" },
       "night-destructive": { "role": "error", "theme": "dark", "displayName": "Night Destructive", "canonical": "#f87171" }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "Landing hero only." },
+      "display": { "displayName": "Display", "purpose": "The landing hero only." },
       "headline": { "displayName": "Headline", "purpose": "Page titles inside the app." },
-      "title": { "displayName": "Title", "purpose": "Card titles and section names." },
-      "body": { "displayName": "Body", "purpose": "Most UI text and descriptions." },
-      "label": { "displayName": "Label", "purpose": "Badges, meta and counts." }
+      "title": { "displayName": "Title", "purpose": "Card titles, section names." },
+      "body": { "displayName": "Body", "purpose": "The workhorse; most UI text and descriptions." },
+      "label": { "displayName": "Label", "purpose": "Badges, meta and counts." },
+      "term": { "displayName": "Term", "purpose": "The English Word on lesson and review cards, nothing else." }
     },
     "shadows": [],
     "motion": [
@@ -48,9 +49,9 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "The one teal action on a screen.",
+      "description": "The one amber action on a screen.",
       "html": "<button class=\"ds-btn-primary\">Bắt đầu học</button>",
-      "css": ".ds-btn-primary { height: 32px; padding: 0 10px; border: 1px solid transparent; border-radius: 10px; background: #0d7480; color: #fff; font: 500 0.875rem/1 'Be Vietnam Pro', sans-serif; cursor: pointer; transition: all .15s; } .ds-btn-primary:hover { background: color-mix(in srgb, #0d7480 80%, transparent); } .ds-btn-primary:focus-visible { outline: none; border-color: #0d7480; box-shadow: 0 0 0 3px color-mix(in srgb, #0d7480 50%, transparent); } .ds-btn-primary:active { transform: translateY(1px); }"
+      "css": ".ds-btn-primary { height: 32px; padding: 0 10px; border: 1px solid transparent; border-radius: 10px; background: #906309; color: #fff; font: 500 0.875rem/1 'Be Vietnam Pro', sans-serif; cursor: pointer; transition: all .15s; } .ds-btn-primary:hover { background: color-mix(in srgb, #906309 80%, transparent); } .ds-btn-primary:focus-visible { outline: none; border-color: #906309; box-shadow: 0 0 0 3px color-mix(in srgb, #906309 50%, transparent); } .ds-btn-primary:active { transform: translateY(1px); }"
     },
     {
       "name": "Outline Button",
@@ -58,7 +59,7 @@
       "refersTo": "button-outline",
       "description": "Secondary action beside a primary one.",
       "html": "<button class=\"ds-btn-outline\">Bỏ qua</button>",
-      "css": ".ds-btn-outline { height: 32px; padding: 0 10px; border: 1px solid #dde3e6; border-radius: 10px; background: #f7f9fa; color: #1f3038; font: 500 0.875rem/1 'Be Vietnam Pro', sans-serif; cursor: pointer; transition: all .15s; } .ds-btn-outline:hover { background: #ecf0f2; } .ds-btn-outline:focus-visible { outline: none; border-color: #0d7480; box-shadow: 0 0 0 3px color-mix(in srgb, #0d7480 50%, transparent); } .ds-btn-outline:active { transform: translateY(1px); }"
+      "css": ".ds-btn-outline { height: 32px; padding: 0 10px; border: 1px solid #dde3e6; border-radius: 10px; background: #f7f9fa; color: #1f3038; font: 500 0.875rem/1 'Be Vietnam Pro', sans-serif; cursor: pointer; transition: all .15s; } .ds-btn-outline:hover { background: #ecf0f2; } .ds-btn-outline:focus-visible { outline: none; border-color: #906309; box-shadow: 0 0 0 3px color-mix(in srgb, #906309 50%, transparent); } .ds-btn-outline:active { transform: translateY(1px); }"
     },
     {
       "name": "Ghost Button",
@@ -66,15 +67,15 @@
       "refersTo": "button-ghost-hover",
       "description": "Header and navigation actions.",
       "html": "<button class=\"ds-btn-ghost\">Cài đặt</button>",
-      "css": ".ds-btn-ghost { height: 32px; padding: 0 10px; border: 1px solid transparent; border-radius: 10px; background: transparent; color: #1f3038; font: 500 0.875rem/1 'Be Vietnam Pro', sans-serif; cursor: pointer; transition: all .15s; } .ds-btn-ghost:hover { background: #ecf0f2; } .ds-btn-ghost:focus-visible { outline: none; border-color: #0d7480; box-shadow: 0 0 0 3px color-mix(in srgb, #0d7480 50%, transparent); }"
+      "css": ".ds-btn-ghost { height: 32px; padding: 0 10px; border: 1px solid transparent; border-radius: 10px; background: transparent; color: #1f3038; font: 500 0.875rem/1 'Be Vietnam Pro', sans-serif; cursor: pointer; transition: all .15s; } .ds-btn-ghost:hover { background: #ecf0f2; } .ds-btn-ghost:focus-visible { outline: none; border-color: #906309; box-shadow: 0 0 0 3px color-mix(in srgb, #906309 50%, transparent); }"
     },
     {
       "name": "Text Input",
       "kind": "input",
       "refersTo": "input",
-      "description": "Single-line field with hairline stroke and teal focus.",
+      "description": "Single-line field with hairline stroke and amber focus.",
       "html": "<input class=\"ds-input\" placeholder=\"Nhập email của bạn\" />",
-      "css": ".ds-input { height: 32px; width: 240px; padding: 4px 10px; border: 1px solid #dde3e6; border-radius: 10px; background: transparent; color: #1f3038; font: 400 0.875rem/1.43 'Be Vietnam Pro', sans-serif; transition: border-color .15s, box-shadow .15s; } .ds-input::placeholder { color: #55666e; } .ds-input:focus-visible { outline: none; border-color: #0d7480; box-shadow: 0 0 0 3px color-mix(in srgb, #0d7480 50%, transparent); }"
+      "css": ".ds-input { height: 32px; width: 240px; padding: 4px 10px; border: 1px solid #dde3e6; border-radius: 10px; background: transparent; color: #1f3038; font: 400 0.875rem/1.43 'Be Vietnam Pro', sans-serif; transition: border-color .15s, box-shadow .15s; } .ds-input::placeholder { color: #55666e; } .ds-input:focus-visible { outline: none; border-color: #906309; box-shadow: 0 0 0 3px color-mix(in srgb, #906309 50%, transparent); }"
     },
     {
       "name": "Badge",
@@ -82,7 +83,7 @@
       "refersTo": "badge",
       "description": "Pill label for levels and counts.",
       "html": "<span class=\"ds-badge\">550-784</span> <span class=\"ds-badge ds-badge-secondary\">Nháp</span>",
-      "css": ".ds-badge { display: inline-flex; align-items: center; height: 20px; padding: 2px 8px; border-radius: 26px; background: #0d7480; color: #fff; font: 500 0.75rem/1 'Be Vietnam Pro', sans-serif; } .ds-badge-secondary { background: #ecf0f2; color: #1f3038; }"
+      "css": ".ds-badge { display: inline-flex; align-items: center; height: 20px; padding: 2px 8px; border-radius: 26px; background: #906309; color: #fff; font: 500 0.75rem/1 'Be Vietnam Pro', sans-serif; } .ds-badge-secondary { background: #ecf0f2; color: #1f3038; }"
     },
     {
       "name": "Card",
@@ -96,31 +97,39 @@
       "name": "Sidebar Nav Item",
       "kind": "nav",
       "refersTo": "nav-item-active",
-      "description": "Sidebar link; the current page is a teal wash.",
-      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-item ds-nav-active\" href=\"#\">Học</a><a class=\"ds-nav-item\" href=\"#\">Từ vựng</a><a class=\"ds-nav-item\" href=\"#\">Tiến độ</a></nav>",
-      "css": ".ds-nav { display: flex; flex-direction: column; gap: 2px; width: 220px; padding: 12px; background: #fff; border-right: 1px solid #dde3e6; font-family: 'Be Vietnam Pro', sans-serif; } .ds-nav-item { padding: 8px 10px; border-radius: 8px; color: #1f3038; font-size: .875rem; text-decoration: none; } .ds-nav-item:hover { background: #ecf0f2; } .ds-nav-active, .ds-nav-active:hover { background: #e4f1f2; color: #0a5c66; font-weight: 500; }"
+      "description": "Sidebar link; the current page is an amber wash with deep-amber text.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-item ds-nav-active\" href=\"#\">Học</a><a class=\"ds-nav-item\" href=\"#\">Từ vựng</a><a class=\"ds-nav-item\" href=\"#\">Ngữ pháp</a></nav>",
+      "css": ".ds-nav { display: flex; flex-direction: column; gap: 2px; width: 220px; padding: 12px; background: #fff; border-right: 1px solid #dde3e6; font-family: 'Be Vietnam Pro', sans-serif; } .ds-nav-item { padding: 8px 10px; border-radius: 8px; color: #1f3038; font-size: .875rem; text-decoration: none; } .ds-nav-item:hover { background: #ecf0f2; } .ds-nav-item:focus-visible { outline: none; box-shadow: 0 0 0 3px color-mix(in srgb, #906309 50%, transparent); } .ds-nav-active, .ds-nav-active:hover { background: #f7eedb; color: #6b4807; font-weight: 500; }"
+    },
+    {
+      "name": "Term",
+      "kind": "custom",
+      "refersTo": "term",
+      "description": "The English Word being learned, large on a card, in the one display face.",
+      "html": "<div class=\"ds-term-card\"><div class=\"ds-term\">deadline</div><div class=\"ds-term-ipa\">/ˈded.laɪn/</div></div>",
+      "css": ".ds-term-card { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 280px; padding: 24px 16px; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px rgba(31,48,56,.1); color: #1f3038; } .ds-term { font: 700 3rem/1 'Bricolage Grotesque', sans-serif; letter-spacing: -0.02em; } .ds-term-ipa { font: 400 .875rem/1.43 'Be Vietnam Pro', sans-serif; color: #55666e; }"
     }
   ],
   "narrative": {
     "northStar": "The Quiet Desk",
-    "overview": "Flumii is a clear, bright desk where the Learner sits down, does today's part and leaves. The ground is a cool frost white, the ink is a deep slate, and one teal does every bit of pointing: the next action, the current page, the focus ring. Nothing else competes for attention. Density is moderate and calm: small type, compact controls, generous page margins.\n\nThe system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than replaced. Its personality comes from restraint and from the language: every word on screen is Vietnamese, set in Be Vietnam Pro so diacritics sit cleanly at every weight. Depth is flat; surfaces separate by tone and hairlines, never by shadow. The brown otter of the logo is the only warm note, and it lives in the brand mark, not in the interface.",
+    "overview": "Flumii is a clear, bright desk where the Learner sits down, does today's part and leaves. The ground is a cool frost white, the ink is a deep slate, and one amber does every bit of pointing: the next action, the current page, the focus ring. Nothing else competes for attention. Density is moderate and calm: small type, compact controls, generous page margins.\n\nThe system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than replaced. Its personality comes from restraint and from the language: every word on screen is Vietnamese, set in Be Vietnam Pro so diacritics sit cleanly at every weight. Depth is flat; surfaces separate by tone and hairlines, never by shadow. The mascot, a golden-brown sloth, lives in the brand mark and the app icon (`src/app/icon.svg`: the same drawing, cropped to the face and saying \"Hi!\" in a Desk Amber bubble, on a pale yellow tile), not in the working interface.",
     "keyCharacteristics": [
       "Cool frost ground, white paper surfaces, slate ink.",
-      "One teal accent for action, selection and focus.",
+      "One amber accent for action, selection and focus.",
       "Flat: hairline rings and tonal steps instead of shadows.",
       "Compact controls (32px), gently rounded (10px).",
-      "Be Vietnam Pro at 400/500/600 only.",
+      "Be Vietnam Pro at 400/500/600 for the interface; the English Word being learned alone in Bricolage Grotesque.",
       "A light theme and a dark one (the desk at night), chosen per device: Sáng, Tối or Theo thiết bị."
     ],
     "rules": [
-      { "name": "The One Teal Rule", "body": "Teal marks action, selection and focus, nothing else. Never use it for decoration, headings or large fills beyond a primary button.", "section": "colors" },
+      { "name": "The One Amber Rule", "body": "Amber marks action, selection and focus, nothing else. Never use it for decoration, headings or large fills beyond a primary button. The one exception is text that points at itself: the letters typed, in each match of the Dictionary, and the Word underlined in its example.", "section": "colors" },
       { "name": "The Paired Token Rule", "body": "Every color token exists in both `:root` and `.dark`, and every one but the unset chart tokens is written in hex; and every text-on-ground pair reaches WCAG AA (4.5:1) in both themes. `src/app/palette.test.ts` checks both. Use tokens, never named Tailwind colors or white/black, so a component is right in both themes.", "section": "colors" },
-      { "name": "The Night Depth Rule", "body": "In the dark theme, depth is still tone plus hairline: surfaces lift by being one step lighter, never by a shadow or a glow.", "section": "elevation" },
-      { "name": "The Three Weights Rule", "body": "Only 400, 500 and 600 are loaded. Never use 700 or above; emphasis comes from 600 at most.", "section": "typography" },
-      { "name": "The No-Shadow Rule", "body": "Depth is tone plus hairline. If something needs to stand out, make it white on frost or give it the teal, never a drop shadow.", "section": "elevation" }
+      { "name": "The Night Depth Rule", "body": "In the dark theme, depth is still tone plus hairline: surfaces lift by being one step lighter, never by a shadow or a glow.", "section": "colors" },
+      { "name": "The Three Weights Rule", "body": "Be Vietnam Pro loads only 400, 500 and 600. Never use 700 or above in it; emphasis comes from 600 at most. The Term face at 700 is the single exception.", "section": "typography" },
+      { "name": "The No-Shadow Rule", "body": "Depth is tone plus hairline. If something needs to stand out, make it white on frost or give it the amber, never a drop shadow.", "section": "elevation" }
     ],
     "dos": [
-      "Do keep one teal action as the visual focus of each screen.",
+      "Do keep one amber action as the visual focus of each screen.",
       "Do separate surfaces with white-on-frost and a 1px ring or hairline.",
       "Do use the shadcn components in `src/components/ui`, added through the shadcn CLI.",
       "Do write every visible word, aria-label and URL path in Vietnamese.",
@@ -129,11 +138,12 @@
     ],
     "donts": [
       "Don't add drop shadows.",
-      "Don't use teal for decoration, headings or large background fills.",
-      "Don't use font weights above 600 or a second typeface.",
+      "Don't use amber for decoration, headings or large background fills.",
+      "Don't use font weights above 600 or a second typeface, except Bricolage Grotesque for the Word being learned and Google Sans Code for the sign-in code.",
       "Don't use native `<select>` or other unstyled form controls.",
       "Don't design against the chart tokens; they are unbranded defaults.",
-      "Don't hard-code white, black or named Tailwind colors; they break in the dark theme."
+      "Don't hard-code white, black or named Tailwind colors; they break in the dark theme.",
+      "Don't join facts with a middle dot \"·\" in on-screen text. Separate them by layout instead: a line of their own, a label under a figure, a vertical `Separator`, or a breadcrumb above a heading. Browser tab titles are the one exception."
     ]
   }
 }
