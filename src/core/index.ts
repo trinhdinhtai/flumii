@@ -160,10 +160,12 @@ export { AiNotConfiguredError } from "./ai-writing";
 export {
   MAX_DRAFTED_TERM_LENGTH,
   MAX_WORD_DRAFTS,
+  WORD_DRAFTS_PER_DAY,
   WordDraftFailedError,
+  WordDraftLimitError,
   WordDraftTermError,
 } from "./word-drafting";
-export type { WordDrafts } from "./word-drafting";
+export type { DraftedWords, WordDraftAllowance, WordDrafts } from "./word-drafting";
 export type { WordDraft, WordDraftRequest, WordWriter } from "./word-writer";
 export {
   MAX_PASSAGES_PER_RUN,

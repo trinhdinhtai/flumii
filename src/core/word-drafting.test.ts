@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 import {
   AiNotConfiguredError,
+  WORD_DRAFTS_PER_DAY,
   WordDraftFailedError,
+  WordDraftLimitError,
   WordDraftTermError,
   type WordDraft,
   type WordWriter,
@@ -152,6 +154,94 @@ describe("Drafting Words with AI", () => {
 
     expect(core.canDraftWords).toBe(false);
     await expect(core.draftWords(learner.id, "ambergris")).rejects.toThrow(AiNotConfiguredError);
+    await core.addPersonalWord(learner.id, saved, { term: "ambergris", partOfSpeech: "n", meaning: "long diên hương" });
+    expect((await core.wordList(learner.id, saved))!.words).toHaveLength(1);
+  });
+});
+
+describe("The daily limit on AI drafting", () => {
+  /** Has AI draft Words `times` times for the Learner. */
+  async function draftTimes(core: Awaited<ReturnType<typeof setup>>["core"], learnerId: string, times: number) {
+    for (let i = 0; i < times; i++) await core.draftWords(learnerId, `word${i}`);
+  }
+
+  it("counts each request down from 30 a day", async () => {
+    const { core, learner } = await setup();
+
+    expect(await core.wordDraftAllowance(learner.id)).toEqual({
+      remaining: WORD_DRAFTS_PER_DAY,
+      resetsAt: new Date("2026-12-18T17:00:00Z"),
+    });
+    expect((await core.draftWords(learner.id, "ambergris")).remaining).toBe(29);
+    expect((await core.wordDraftAllowance(learner.id)).remaining).toBe(29);
+  });
+
+  it("counts a request once, even when AI is asked twice", async () => {
+    const writer = createFakeWordWriter({
+      write: (request, attempt) => (attempt === 1 ? [] : fakeWordDrafts(request.term, ["n"])),
+    });
+    const { core, learner } = await setup(writer);
+
+    expect((await core.draftWords(learner.id, "ambergris")).remaining).toBe(29);
+  });
+
+  it("refuses the 31st request of the day without asking AI, saying when tries come back", async () => {
+    const writer = createFakeWordWriter();
+    const { core, learner } = await setup(writer);
+    await draftTimes(core, learner.id, WORD_DRAFTS_PER_DAY);
+
+    const refused = core.draftWords(learner.id, "ambergris");
+
+    await expect(refused).rejects.toThrow(WordDraftLimitError);
+    await expect(refused).rejects.toMatchObject({ resetsAt: new Date("2026-12-18T17:00:00Z") });
+    expect(writer.calls).toHaveLength(WORD_DRAFTS_PER_DAY);
+    expect((await core.wordDraftAllowance(learner.id)).remaining).toBe(0);
+  });
+
+  it("gives the tries back when the Learner's new day starts, in their timezone", async () => {
+    const { core, clock, learner, setTimezone } = await setup();
+    await setTimezone(learner.id, "America/New_York");
+    await draftTimes(core, learner.id, WORD_DRAFTS_PER_DAY);
+
+    // 22:00 on 17 December in New York.
+    expect((await core.wordDraftAllowance(learner.id)).resetsAt).toEqual(new Date("2026-12-18T05:00:00Z"));
+    clock.set(new Date("2026-12-18T05:00:00Z"));
+
+    expect((await core.wordDraftAllowance(learner.id)).remaining).toBe(WORD_DRAFTS_PER_DAY);
+    expect((await core.draftWords(learner.id, "ambergris")).remaining).toBe(29);
+  });
+
+  it("does not count a request that fails", async () => {
+    const writer = createFakeWordWriter({ write: () => new Error("AI is down") });
+    const { core, learner } = await setup(writer);
+
+    await expect(core.draftWords(learner.id, "ambergris")).rejects.toThrow(WordDraftFailedError);
+    await expect(core.draftWords(learner.id, " ")).rejects.toThrow(WordDraftTermError);
+
+    expect((await core.wordDraftAllowance(learner.id)).remaining).toBe(WORD_DRAFTS_PER_DAY);
+  });
+
+  it("lets no more than 30 requests through when they come at once", async () => {
+    const writer = createFakeWordWriter();
+    const { core, learner } = await setup(writer);
+    await draftTimes(core, learner.id, WORD_DRAFTS_PER_DAY - 2);
+
+    const results = await Promise.allSettled(
+      Array.from({ length: 5 }, (_, i) => core.draftWords(learner.id, `at-once${i}`)),
+    );
+
+    expect(results.filter((r) => r.status === "fulfilled")).toHaveLength(2);
+    expect(results.filter((r) => r.status === "rejected").map((r) => r.reason)).toEqual(
+      Array(3).fill(expect.any(WordDraftLimitError)),
+    );
+  });
+
+  it("counts each Learner's tries apart, and still lets one with none left write a Word", async () => {
+    const { core, learner, saved, signUp } = await setup();
+    const other = await core.ensureLearner(await signUp("minh@example.com"));
+    await draftTimes(core, learner.id, WORD_DRAFTS_PER_DAY);
+
+    expect((await core.wordDraftAllowance(other.id)).remaining).toBe(WORD_DRAFTS_PER_DAY);
     await core.addPersonalWord(learner.id, saved, { term: "ambergris", partOfSpeech: "n", meaning: "long diên hương" });
     expect((await core.wordList(learner.id, saved))!.words).toHaveLength(1);
   });

@@ -1,10 +1,11 @@
-import { and, eq, isNull, or, sql } from "drizzle-orm";
+import { and, eq, gt, isNull, or, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { AiNotConfiguredError, tryTwice } from "./ai-writing";
 import { tidyLine } from "./content-text";
 import { DEFINITION_MAX_LENGTH, normalizeTerm, PARTS_OF_SPEECH } from "./curated-deck-file";
 import type { Written } from "./passage-writer";
+import { localDate, startOfNextDay } from "./time";
 import type { WordDraft, WordWriter } from "./word-writer";
 
 /** The most Word Drafts one request gives: one per part of speech. */
@@ -21,6 +22,23 @@ export class WordDraftTermError extends Error {
   }
 }
 
+/** How many times a Learner may have AI draft Words a day, in their timezone. */
+export const WORD_DRAFTS_PER_DAY = 30;
+
+/** Thrown when the Learner has had AI draft Words WORD_DRAFTS_PER_DAY times today. */
+export class WordDraftLimitError extends Error {
+  constructor(
+    /** When the Learner's next day starts, and with it new tries. */
+    readonly resetsAt: Date,
+  ) {
+    super(`A Learner has AI draft Words at most ${WORD_DRAFTS_PER_DAY} times a day`);
+    this.name = "WordDraftLimitError";
+  }
+}
+
+/** How many more times the Learner may have AI draft Words today, and when that starts again. */
+export type WordDraftAllowance = { remaining: number; resetsAt: Date };
+
 /** Thrown when AI failed or gave no usable Word Draft, even when asked twice. */
 export class WordDraftFailedError extends Error {
   constructor() {
@@ -31,6 +49,9 @@ export class WordDraftFailedError extends Error {
 
 /** What drafting a term gave: the Word Drafts and what the AI calls cost, in USD. */
 export type WordDrafts = { drafts: WordDraft[]; costUsd: number };
+
+/** WordDrafts and how many more times the Learner may have AI draft Words today. */
+export type DraftedWords = WordDrafts & { remaining: number };
 
 const FIELDS = [
   "meaning",
@@ -115,23 +136,83 @@ export async function writeWordDrafts(
   return { drafts, costUsd: Math.round(costUsd * 1e6) / 1e6 };
 }
 
-export function wordDrafting({ db, wordWriter }: CoreDeps) {
+export function wordDrafting({ db, clock, wordWriter }: CoreDeps) {
+  const use = schema.wordDraftUse;
+
+  /** The Learner's date and when their next one starts, now. */
+  async function today(learnerId: string) {
+    const [learner] = await db
+      .select({ timezone: schema.learner.timezone })
+      .from(schema.learner)
+      .where(eq(schema.learner.id, learnerId));
+    if (!learner) throw new Error(`No Learner "${learnerId}"`);
+    const now = clock.now();
+    return { day: localDate(now, learner.timezone), resetsAt: startOfNextDay(now, learner.timezone) };
+  }
+
+  /**
+   * Takes one of the Learner's tries on `day`, in one statement so tries made
+   * at once cannot pass the limit. Returns how many are left, or null when
+   * none was.
+   */
+  async function reserve(learnerId: string, day: string): Promise<number | null> {
+    const [row] = await db
+      .insert(use)
+      .values({ learnerId, day, count: 1 })
+      .onConflictDoUpdate({
+        target: [use.learnerId, use.day],
+        set: { count: sql`${use.count} + 1` },
+        setWhere: sql`${use.count} < ${WORD_DRAFTS_PER_DAY}`,
+      })
+      .returning({ count: use.count });
+    return row ? WORD_DRAFTS_PER_DAY - row.count : null;
+  }
+
+  /** Hands back a try taken on `day`. */
+  async function handBack(learnerId: string, day: string) {
+    await db
+      .update(use)
+      .set({ count: sql`${use.count} - 1` })
+      .where(and(eq(use.learnerId, learnerId), eq(use.day, day), gt(use.count, 0)));
+  }
+
   return {
     /** Whether AI is set up to write Word Drafts. */
     canDraftWords: wordWriter !== undefined,
+
+    /** How many more times the Learner may have AI draft Words today. */
+    async wordDraftAllowance(learnerId: string): Promise<WordDraftAllowance> {
+      const { day, resetsAt } = await today(learnerId);
+      const [row] = await db
+        .select({ count: use.count })
+        .from(use)
+        .where(and(eq(use.learnerId, learnerId), eq(use.day, day)));
+      return { remaining: Math.max(0, WORD_DRAFTS_PER_DAY - (row?.count ?? 0)), resetsAt };
+    },
 
     /**
      * Word Drafts of `term` written by AI for the Learner to choose from,
      * edit and save as a Personal Word: one per part of speech the library
      * and the Learner do not have yet, for its most common sense. Nothing is
-     * saved. Throws WordDraftTermError for a blank or too long term,
-     * AiNotConfiguredError without AI and WordDraftFailedError when the AI
-     * gives nothing usable.
+     * saved. Each call takes one of the Learner's WORD_DRAFTS_PER_DAY tries
+     * of the day, handed back when it fails.
+     *
+     * Throws WordDraftTermError for a blank or too long term,
+     * AiNotConfiguredError without AI, WordDraftLimitError when no try is
+     * left today and WordDraftFailedError when the AI gives nothing usable.
      */
-    async draftWords(learnerId: string, term: string): Promise<WordDrafts> {
+    async draftWords(learnerId: string, term: string): Promise<DraftedWords> {
       const sought = draftedTerm(term);
       if (!wordWriter) throw new AiNotConfiguredError();
-      return writeWordDrafts(db, wordWriter, learnerId, sought);
+      const { day, resetsAt } = await today(learnerId);
+      const remaining = await reserve(learnerId, day);
+      if (remaining === null) throw new WordDraftLimitError(resetsAt);
+      try {
+        return { ...(await writeWordDrafts(db, wordWriter, learnerId, sought)), remaining };
+      } catch (error) {
+        await handBack(learnerId, day);
+        throw error;
+      }
     },
   };
 }
