@@ -59,36 +59,6 @@ async function Writing({ params }: PageProps<"/hoc/luyen-viet/[id]">) {
           </h1>
           <p className="whitespace-pre-line text-muted-foreground">{prompt.vietnamese}</p>
         </div>
-        <p className="text-sm">
-          Số từ gợi ý:{" "}
-          <span className="font-medium tabular-nums">
-            {prompt.minWords}–{prompt.maxWords} từ
-          </span>
-        </p>
-        {prompt.ideas.length > 0 && (
-          <div className="flex flex-col gap-1.5">
-            <h2 className="text-sm font-semibold">Ý gợi ý</h2>
-            <ul className="list-disc pl-5 text-sm text-muted-foreground">
-              {prompt.ideas.map((idea, i) => (
-                <li key={i}>{idea}</li>
-              ))}
-            </ul>
-          </div>
-        )}
-        {prompt.usefulWords.length > 0 && (
-          <div className="flex flex-col gap-1.5">
-            <h2 className="text-sm font-semibold">Từ nên dùng</h2>
-            <ul className="flex flex-wrap gap-1.5">
-              {prompt.usefulWords.map((word, i) => (
-                <li key={i}>
-                  <Badge variant="outline" lang="en">
-                    {word}
-                  </Badge>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
       </section>
 
       <WritingEditor
@@ -96,6 +66,8 @@ async function Writing({ params }: PageProps<"/hoc/luyen-viet/[id]">) {
         draft={prompt.draft}
         minWords={prompt.minWords}
         maxWords={prompt.maxWords}
+        ideas={prompt.ideas}
+        usefulWords={prompt.usefulWords}
       />
     </>
   );
