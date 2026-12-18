@@ -1,6 +1,7 @@
 "use server";
 
 import { refresh } from "next/cache";
+import { after } from "next/server";
 import {
   AiNotConfiguredError,
   DEFINITION_MAX_LENGTH,
@@ -110,11 +111,14 @@ export async function addPersonalWordAction(
   checkId(listId);
   const { learner } = await requireLearner();
   const input = inputFrom(formData);
+  let wordId: string;
   try {
-    await core.addPersonalWord(learner.id, listId, input);
+    wordId = await core.addPersonalWord(learner.id, listId, input);
   } catch (error) {
     return { ...stateFor(error), values: input };
   }
+  // Made once the Learner has the answer; the Word works without it.
+  after(() => core.generateWordAudio([wordId]));
   refresh();
   return { error: null };
 }
@@ -133,6 +137,8 @@ export async function editPersonalWordAction(
   } catch (error) {
     return { ...stateFor(error), values: input };
   }
+  // A new term lost its audio; it is made again once the Learner has the answer.
+  after(() => core.generateWordAudio([wordId]));
   refresh();
   return { error: null };
 }

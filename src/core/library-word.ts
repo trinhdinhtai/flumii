@@ -3,6 +3,7 @@ import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
 import { isUniqueViolation } from "./db-errors";
+import { audioKeptFor } from "./word-audio";
 import {
   decksListingWord,
   type CuratedDeckSummary,
@@ -189,14 +190,11 @@ export function libraryWordEditing(deps: CoreDeps) {
       const same = () => sameLibraryWord(db, word.term, word.partOfSpeech, id);
       const clash = await same();
       if (clash) throw new LibraryWordExistsError(clash);
-      // A new term needs new audio; a change of case alone does not.
-      const termChanged = sql`lower(${schema.word.term}) <> ${word.term.toLowerCase()}`;
       const updated = await db
         .update(schema.word)
         .set({
           ...word,
-          audioUk: sql`case when ${termChanged} then null else ${schema.word.audioUk} end`,
-          audioUs: sql`case when ${termChanged} then null else ${schema.word.audioUs} end`,
+          ...audioKeptFor(word.term),
           updatedAt: clock.now(),
         })
         .where(and(eq(schema.word.id, id), isLibraryWord))
