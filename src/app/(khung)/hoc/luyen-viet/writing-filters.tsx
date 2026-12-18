@@ -53,7 +53,7 @@ export function ModePicker({
     // On phones the modes scroll sideways rather than wrap.
     <div aria-busy={pending} className="-mx-4 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:px-0">
       <ToggleGroup
-        variant="outline"
+        spacing={1}
         aria-label="Chế độ luyện"
         value={[mode]}
         onValueChange={(value) => {
@@ -70,7 +70,8 @@ export function ModePicker({
               value={item.value}
               // A mode without prompts here cannot be picked, unless it is the one shown.
               disabled={count === 0 && item.value !== mode}
-              className="shrink-0 px-3 aria-pressed:border-primary/40 aria-pressed:bg-sidebar-accent aria-pressed:text-sidebar-accent-foreground"
+              // Tabs: the chosen mode underlined in amber, on the row's own rule.
+              className="-mb-px h-11 shrink-0 rounded-none border-b-2 border-transparent px-3 text-muted-foreground hover:bg-transparent hover:text-foreground aria-pressed:border-primary aria-pressed:bg-transparent aria-pressed:text-foreground"
             >
               <Icon aria-hidden />
               {item.label}

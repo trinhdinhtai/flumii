@@ -27,7 +27,7 @@ import {
   writingTypeFromParam,
 } from "@/app/hoc/luyen-viet/labels";
 import { WRITING_TOPIC_ICONS } from "@/app/hoc/luyen-viet/topic-icons";
-import { WRITING_TYPE_ICONS } from "@/app/hoc/luyen-viet/type-icons";
+import { WordMeter } from "@/app/hoc/luyen-viet/word-meter";
 import { LevelFilter, ModePicker } from "./writing-filters";
 
 export const metadata: Metadata = { title: "Luyện viết · Flumii" };
@@ -85,123 +85,147 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
   ) as Record<WritingTypeKey, number>;
 
   return (
-    // Phones: the head, the quick starts, the list, then the progress. Wide screens: the head and
-    // the list on the left; the quick starts and the progress in one column on the right, from the top.
-    <div className="grid w-full gap-x-8 gap-y-6 [grid-template-areas:'head'_'start'_'list'_'progress'] lg:grid-cols-[minmax(0,1fr)_18rem] xl:grid-cols-[minmax(0,1fr)_20rem] xl:gap-x-10 lg:grid-rows-[auto_auto_1fr] lg:[grid-template-areas:'head_start'_'list_start'_'list_progress']">
-      <div className="[grid-area:head]">
-        <PageHeader />
-      </div>
+    <div className="flex w-full flex-col gap-8">
+      <PageHeader />
       {(latest || sentences > 0) && (
-        <div className="flex flex-col gap-3 [grid-area:start]">
-          {latest && (
-            <section aria-label="Viết tiếp">
-              {latest.type === "dich-cau" ? (
-                <TopicContinueCard topic={latest.topic} {...sentencesWritten(everyPrompt, latest.topic)} />
-              ) : (
-                <ContinueCard prompt={latest} />
-              )}
-            </section>
-          )}
-          {sentences > 0 && (
-            <section aria-label="Câu ngẫu nhiên">
-              {/* Amber only when Viết tiếp is not there to take it. */}
-              <RandomCard level={level} primary={!latest} />
-            </section>
-          )}
-        </div>
+        <QuickStart latest={latest} prompts={everyPrompt} level={level} sentences={sentences} />
       )}
-      <div className="@container flex min-w-0 flex-col gap-6 [grid-area:list] lg:pt-2">
-        <ModePicker counts={counts} />
-        <div className="flex flex-col gap-10">
-          <section aria-labelledby="de-viet" className="flex flex-col gap-5">
-            <div className="flex items-center justify-between gap-3">
-              <h2 id="de-viet" className="text-lg font-semibold tracking-tight">
-                Chọn chủ đề
-              </h2>
-              <LevelFilter />
-            </div>
-            {prompts.length === 0 ? (
-              <div className="flex flex-col items-center gap-2 rounded-2xl px-6 py-12 text-center ring-1 ring-foreground/10">
-                <PenLine aria-hidden className="size-8 text-muted-foreground" />
-                <p className="font-medium">Chưa có đề viết nào ở đây</p>
-                <p className="max-w-sm text-sm text-muted-foreground">
-                  Hãy chọn chế độ hoặc trình độ khác. Đề mới sẽ được thêm dần.
-                </p>
-              </div>
-            ) : type === "dich-cau" ? (
-              <ul className={TOPIC_GRID}>
-                {WRITING_TOPICS.map((topic) => {
-                  const ofTopic = prompts.filter((prompt) => prompt.topic === topic.key);
-                  if (ofTopic.length === 0) return null;
-                  return (
-                    <li key={topic.key}>
-                      <TopicCard
-                        topic={topic.key}
-                        count={ofTopic.length}
-                        written={ofTopic.filter((prompt) => prompt.status === "writing").length}
-                        level={level}
-                      />
-                    </li>
-                  );
-                })}
-              </ul>
-            ) : (
-              // By topic in its fixed order; prompts by level within.
-              WRITING_TOPICS.map((topic) => {
-                const ofTopic = prompts.filter((prompt) => prompt.topic === topic.key);
-                if (ofTopic.length === 0) return null;
-                const topicId = `chu-de-${topic.key}`;
-                return (
-                  <div key={topic.key} role="group" aria-labelledby={topicId} className="flex flex-col gap-2.5">
-                    <h3 id={topicId} className="flex items-center gap-2.5 text-sm font-medium">
-                      <TopicIconTile topic={topic.key} className="size-7 rounded-lg" />
-                      {topic.name}
-                      <span className="font-normal text-muted-foreground tabular-nums">{ofTopic.length}</span>
-                    </h3>
-                    <ul className="divide-y divide-foreground/10 overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10">
-                      {ofTopic.map((prompt) => (
-                        <li key={prompt.id}>
-                          <PromptRow prompt={prompt} />
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                );
-              })
-            )}
-          </section>
+      <section aria-label="Đề viết" className="@container flex min-w-0 flex-col gap-6">
+        <div className="flex flex-col gap-3 border-b border-foreground/10 sm:flex-row sm:items-end sm:justify-between">
+          <ModePicker counts={counts} />
+          <div className="pb-3 sm:pb-2">
+            <LevelFilter />
+          </div>
         </div>
-      </div>
-      <WritingProgress prompts={everyPrompt} />
+        {prompts.length === 0 ? (
+          <div className="flex flex-col items-center gap-2 rounded-2xl px-6 py-12 text-center ring-1 ring-foreground/10">
+            <PenLine aria-hidden className="size-8 text-muted-foreground" />
+            <p className="font-medium">Chưa có đề viết nào ở đây</p>
+            <p className="max-w-sm text-sm text-muted-foreground">
+              Hãy chọn chế độ hoặc trình độ khác. Đề mới sẽ được thêm dần.
+            </p>
+          </div>
+        ) : type === "dich-cau" ? (
+          <ul aria-label="Chủ đề" className={TOPIC_GRID}>
+            {WRITING_TOPICS.map((topic) => {
+              const ofTopic = prompts.filter((prompt) => prompt.topic === topic.key);
+              if (ofTopic.length === 0) return null;
+              return (
+                <li key={topic.key}>
+                  <TopicCard
+                    topic={topic.key}
+                    count={ofTopic.length}
+                    written={ofTopic.filter((prompt) => prompt.status === "writing").length}
+                    level={level}
+                  />
+                </li>
+              );
+            })}
+          </ul>
+        ) : (
+          // By topic in its fixed order; prompts by level within.
+          WRITING_TOPICS.map((topic) => {
+            const ofTopic = prompts.filter((prompt) => prompt.topic === topic.key);
+            if (ofTopic.length === 0) return null;
+            const topicId = `chu-de-${topic.key}`;
+            return (
+              <div key={topic.key} role="group" aria-labelledby={topicId} className="flex flex-col gap-2.5">
+                <h3 id={topicId} className="flex items-center gap-2.5 text-sm font-medium">
+                  <TopicIconTile topic={topic.key} className="size-7 rounded-lg" />
+                  {topic.name}
+                  <span className="font-normal text-muted-foreground tabular-nums">{ofTopic.length}</span>
+                </h3>
+                <ul className="divide-y divide-foreground/10 overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10">
+                  {ofTopic.map((prompt) => (
+                    <li key={prompt.id}>
+                      <PromptRow prompt={prompt} />
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })
+        )}
+      </section>
     </div>
   );
 }
 
 /**
- * The Learner's own progress across every level: how many prompts they
- * have written to, how many words, and how far each mode is.
+ * The head of the list: the Writing the Learner was last on, with Viết
+ * tiếp, and Câu ngẫu nhiên; beside them, what they have written so far.
  */
-function WritingProgress({ prompts }: { prompts: WritingPromptToWrite[] }) {
+function QuickStart({
+  latest,
+  prompts,
+  level,
+  sentences,
+}: {
+  latest: WritingPromptToWrite | undefined;
+  prompts: WritingPromptToWrite[];
+  level: string | undefined;
+  /** How many Dịch câu sentences there are at the chosen level. */
+  sentences: number;
+}) {
   const written = prompts.filter((prompt) => prompt.status === "writing");
   const words = written.reduce((sum, prompt) => sum + prompt.words, 0);
-  const modes = WRITING_TYPES.map((type) => {
-    const ofType = prompts.filter((prompt) => prompt.type === type.key);
-    return {
-      key: type.key,
-      count: ofType.length,
-      written: ofType.filter((prompt) => prompt.status === "writing").length,
-    };
-  }).filter((mode) => mode.count > 0);
+  const continueHref = latest
+    ? latest.type === "dich-cau"
+      ? sentencePath(latest.topic)
+      : writingPromptPath(latest.id)
+    : undefined;
 
   return (
-    <aside
-      aria-labelledby="tien-do"
-      className="flex flex-col gap-5 self-start rounded-2xl bg-card p-5 ring-1 ring-foreground/10 [grid-area:progress]"
+    <section
+      aria-labelledby="bat-dau"
+      className="grid overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10 md:grid-cols-[minmax(0,1fr)_14rem]"
     >
-      <h2 id="tien-do" className="font-semibold tracking-tight">
-        Tiến độ của bạn
-      </h2>
-      <dl className="grid grid-cols-2 gap-3">
+      <div className="flex min-w-0 flex-col gap-5 p-5 sm:p-6">
+        <h2 id="bat-dau" className="text-sm font-medium text-muted-foreground">
+          {latest ? "Viết tiếp" : "Bắt đầu nhanh"}
+        </h2>
+        {latest ? (
+          latest.type === "dich-cau" ? (
+            <LatestTopic topic={latest.topic} {...sentencesWritten(prompts, latest.topic)} />
+          ) : (
+            <LatestPrompt prompt={latest} />
+          )
+        ) : (
+          <div className="flex items-center gap-4">
+            <span aria-hidden className="grid size-12 shrink-0 place-items-center rounded-xl bg-muted text-foreground/70">
+              <Shuffle className="size-5" />
+            </span>
+            <div className="flex min-w-0 flex-col gap-0.5">
+              <p className="text-lg font-semibold tracking-tight">Câu ngẫu nhiên</p>
+              <p className="text-sm text-muted-foreground">
+                Dịch câu từ mọi chủ đề, {level ? `trình độ ${level}` : "mọi trình độ"}
+              </p>
+            </div>
+          </div>
+        )}
+        <div className="flex flex-wrap gap-2">
+          {continueHref && (
+            <Link href={continueHref} className={buttonVariants({ size: "lg" })}>
+              <PenLine aria-hidden />
+              Viết tiếp
+            </Link>
+          )}
+          {sentences > 0 && (
+            <Link
+              href={sentencePath(RANDOM_SENTENCES, undefined, level)}
+              // Amber only when Viết tiếp is not there to take it.
+              className={buttonVariants({ size: "lg", variant: latest ? "outline" : "default" })}
+            >
+              <Shuffle aria-hidden />
+              Câu ngẫu nhiên{level ? ` ${level}` : ""}
+            </Link>
+          )}
+        </div>
+      </div>
+      <dl
+        aria-label="Bạn đã viết"
+        className="grid grid-cols-2 gap-4 border-t border-foreground/10 p-5 sm:p-6 md:grid-cols-1 md:content-center md:border-t-0 md:border-l"
+      >
         <div className="flex flex-col gap-0.5">
           <dt className="text-sm text-muted-foreground">Đề đã viết</dt>
           <dd className="text-2xl font-semibold tabular-nums">
@@ -214,36 +238,81 @@ function WritingProgress({ prompts }: { prompts: WritingPromptToWrite[] }) {
           <dd className="text-2xl font-semibold tabular-nums">{words.toLocaleString("vi-VN")}</dd>
         </div>
       </dl>
-      <ul aria-label="Theo chế độ luyện" className="flex flex-col gap-3.5">
-        {modes.map((mode) => {
-          const Icon = WRITING_TYPE_ICONS[mode.key];
-          return (
-            <li key={mode.key} className="flex flex-col gap-1.5">
-              <p className="flex items-center gap-2 text-sm">
-                <Icon aria-hidden className="size-4 text-muted-foreground" />
-                <span className="flex-1 font-medium">{WRITING_TYPE_NAMES[mode.key]}</span>
-                <span className="text-muted-foreground tabular-nums">
-                  {mode.written}/{mode.count}
-                </span>
-              </p>
-              <div
-                role="meter"
-                aria-label={`${WRITING_TYPE_NAMES[mode.key]}: đã viết`}
-                aria-valuemin={0}
-                aria-valuemax={mode.count}
-                aria-valuenow={mode.written}
-                className="h-1.5 overflow-hidden rounded-full bg-muted"
-              >
-                <div
-                  className="h-full rounded-full bg-foreground"
-                  style={{ width: `${(mode.written / mode.count) * 100}%` }}
-                />
-              </div>
-            </li>
-          );
-        })}
-      </ul>
-    </aside>
+    </section>
+  );
+}
+
+/** The Dịch câu topic the Learner was last on: how many of its sentences they wrote. */
+function LatestTopic({ topic, count, written }: { topic: WritingTopicKey; count: number; written: number }) {
+  return (
+    <div className="flex flex-col gap-4">
+      <div className="flex items-center gap-4">
+        <TopicIconTile topic={topic} className="size-12 rounded-xl" />
+        <div className="flex min-w-0 flex-col gap-0.5">
+          <p className="text-lg font-semibold tracking-tight">{WRITING_TOPIC_NAMES[topic]}</p>
+          <p className="text-sm text-muted-foreground">{WRITING_TYPE_NAMES["dich-cau"]}</p>
+        </div>
+      </div>
+      <Progress value={written} max={count} label="Số câu đã viết">
+        <span className="font-medium text-foreground">{written}</span> / {count} câu đã viết
+      </Progress>
+    </div>
+  );
+}
+
+/** The Writing the Learner was last on: its task and how long it is. */
+function LatestPrompt({ prompt }: { prompt: WritingPromptToWrite }) {
+  return (
+    <div className="flex flex-col gap-4">
+      <div className="flex items-start gap-4">
+        <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-muted text-sm font-semibold">
+          <span className="sr-only">Trình độ </span>
+          {prompt.level}
+        </span>
+        <div className="flex min-w-0 flex-col gap-0.5">
+          <p lang="en" className="line-clamp-2 text-lg font-semibold tracking-tight text-pretty">
+            {prompt.english}
+          </p>
+          <p className="flex flex-wrap gap-x-3 text-sm text-muted-foreground">
+            <span>{WRITING_TYPE_NAMES[prompt.type]}</span>
+            <span>{WRITING_TOPIC_NAMES[prompt.topic]}</span>
+          </p>
+        </div>
+      </div>
+      <WordMeter words={prompt.words} minWords={prompt.minWords} maxWords={prompt.maxWords} className="max-w-md" />
+    </div>
+  );
+}
+
+/** A thin bar of `value` out of `max`, with what it means under it. */
+function Progress({
+  value,
+  max,
+  label,
+  children,
+}: {
+  value: number;
+  max: number;
+  label: string;
+  children: ReactNode;
+}) {
+  return (
+    <div className="flex max-w-md flex-col gap-1.5">
+      <div
+        role="meter"
+        aria-label={label}
+        aria-valuemin={0}
+        aria-valuemax={max}
+        aria-valuenow={value}
+        className="h-1.5 overflow-hidden rounded-full bg-muted"
+      >
+        <div
+          className="h-full rounded-full bg-foreground"
+          style={{ width: `${max > 0 ? (value / max) * 100 : 0}%` }}
+        />
+      </div>
+      <p className="text-sm text-muted-foreground tabular-nums">{children}</p>
+    </div>
   );
 }
 
@@ -269,25 +338,6 @@ function TopicIconTile({ topic, className }: { topic: WritingTopicKey; className
   );
 }
 
-/** A run of up to RANDOM_SENTENCE_COUNT random Dịch câu sentences of every topic, at the chosen level. */
-function RandomCard({ level, primary }: { level: string | undefined; primary: boolean }) {
-  return (
-    <ActionStrip
-      href={sentencePath(RANDOM_SENTENCES, undefined, level)}
-      lead={
-        <span aria-hidden className="grid size-10 shrink-0 place-items-center rounded-xl bg-muted text-foreground/70">
-          <Shuffle className="size-4" />
-        </span>
-      }
-      title="Câu ngẫu nhiên"
-      detail={`Mọi chủ đề, ${level ? `trình độ ${level}` : "mọi trình độ"}`}
-      action="Luyện"
-      icon={<Shuffle aria-hidden />}
-      primary={primary}
-    />
-  );
-}
-
 /**
  * A Dịch câu topic as a card that opens its sentences, one after another:
  * how many there are at the chosen level and how many the Learner wrote.
@@ -309,16 +359,21 @@ function TopicCard({
       className="group flex h-full items-center gap-3 rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow] duration-200 ease-out hover:ring-primary/40 focus-visible:ring-3 focus-visible:ring-ring/50"
     >
       <TopicIconTile topic={topic} className="size-10 rounded-xl" />
-      <span className="flex min-w-0 flex-1 flex-col gap-0.5">
-        <span className="font-semibold tracking-tight">{WRITING_TOPIC_NAMES[topic]}</span>
-        <span className="flex flex-wrap gap-x-3 text-sm text-muted-foreground tabular-nums">
-          <span>{count} câu</span>
-          {written > 0 && (
-            <span className="inline-flex items-center gap-1 font-medium text-foreground">
-              <PenLine aria-hidden className="size-3.5" />
-              Đã viết {written}
-            </span>
-          )}
+      <span className="flex min-w-0 flex-1 flex-col gap-2">
+        <span className="flex items-baseline justify-between gap-2">
+          <span className="font-semibold tracking-tight">{WRITING_TOPIC_NAMES[topic]}</span>
+          <span className="text-sm text-muted-foreground tabular-nums">
+            {written > 0 ? `${written}/${count}` : `${count} câu`}
+          </span>
+        </span>
+        <span aria-hidden className="h-1 overflow-hidden rounded-full bg-muted">
+          <span
+            className="block h-full rounded-full bg-foreground"
+            style={{ width: `${(written / count) * 100}%` }}
+          />
+        </span>
+        <span className="sr-only">
+          {count} câu, đã viết {written}
         </span>
       </span>
       <ChevronRight
@@ -326,18 +381,6 @@ function TopicCard({
         className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 ease-out group-hover:translate-x-0.5"
       />
     </Link>
-  );
-}
-
-/** A Dịch câu topic with sentences under way, to go back to it. */
-function TopicContinueCard({ topic, count, written }: { topic: WritingTopicKey; count: number; written: number }) {
-  return (
-    <ActionStrip
-      href={sentencePath(topic)}
-      lead={<TopicIconTile topic={topic} className="size-10 rounded-xl" />}
-      title={WRITING_TOPIC_NAMES[topic]}
-      detail={`${WRITING_TYPE_NAMES["dich-cau"]}, đã viết ${written}/${count} câu`}
-    />
   );
 }
 
@@ -381,66 +424,6 @@ function PromptRow({ prompt }: { prompt: WritingPromptToWrite }) {
         aria-hidden
         className="mt-1 size-4 shrink-0 text-muted-foreground transition-transform duration-200 ease-out group-hover:translate-x-0.5"
       />
-    </Link>
-  );
-}
-
-/** A Writing in progress, to go back to it. */
-function ContinueCard({ prompt }: { prompt: WritingPromptToWrite }) {
-  return (
-    <ActionStrip
-      href={writingPromptPath(prompt.id)}
-      lead={
-        <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-muted text-xs font-semibold">
-          <span className="sr-only">Trình độ </span>
-          {prompt.level}
-        </span>
-      }
-      title={<span lang="en">{prompt.english}</span>}
-      detail={`${WRITING_TYPE_NAMES[prompt.type]}, ${prompt.words}/${prompt.minWords}–${prompt.maxWords} từ`}
-    />
-  );
-}
-
-/** One row at the head of the page that takes the Learner straight to writing. */
-function ActionStrip({
-  href,
-  lead,
-  title,
-  detail,
-  action = "Viết tiếp",
-  icon = <PenLine aria-hidden />,
-  primary = true,
-}: {
-  href: string;
-  lead: ReactNode;
-  title: ReactNode;
-  detail: string;
-  action?: string;
-  icon?: ReactNode;
-  /** Whether its action is the page's amber one. */
-  primary?: boolean;
-}) {
-  return (
-    <Link
-      href={href}
-      className="group flex flex-wrap items-center gap-3 rounded-2xl bg-card p-3 ring-1 ring-foreground/10 outline-none lg:p-4 transition-[box-shadow] duration-200 ease-out hover:ring-primary/40 focus-visible:ring-3 focus-visible:ring-ring/50"
-    >
-      {lead}
-      <span className="flex min-w-0 flex-1 flex-col">
-        <span className="truncate font-medium">{title}</span>
-        <span className="truncate text-sm text-muted-foreground tabular-nums">{detail}</span>
-      </span>
-      <span
-        className={buttonVariants({
-          size: "sm",
-          variant: primary ? "default" : "outline",
-          className: "w-24 shrink-0 lg:w-full",
-        })}
-      >
-        {icon}
-        {action}
-      </span>
     </Link>
   );
 }
