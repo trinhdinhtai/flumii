@@ -1,9 +1,17 @@
 "use client";
 
-import { useActionState, useEffect, useRef, useState, useTransition } from "react";
+import {
+  useActionState,
+  useEffect,
+  useOptimistic,
+  useRef,
+  useState,
+  useTransition,
+} from "react";
 import {
   BookA,
   BookmarkX,
+  CopyPlus,
   EllipsisVertical,
   LoaderCircle,
   Pencil,
@@ -25,8 +33,12 @@ import { Button } from "@/components/ui/button";
 import { ButtonGroup } from "@/components/ui/button-group";
 import {
   DropdownMenu,
+  DropdownMenuCheckboxItem,
   DropdownMenuContent,
   DropdownMenuItem,
+  DropdownMenuSub,
+  DropdownMenuSubContent,
+  DropdownMenuSubTrigger,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Input } from "@/components/ui/input";
@@ -163,20 +175,41 @@ export function NewWordDialog({
 }
 
 /**
- * What can be done with a Word in the list `listId`: taking it out, which
- * keeps its Card, and for one of the Learner's own, Sửa and Xoá.
+ * What can be done with a Word in the list `listId`: adding it to the
+ * Learner's other lists, taking it out, which keeps its Card, and for one
+ * of the Learner's own, Sửa and Xoá.
  */
 export function WordMenu({
   listId,
   word,
+  otherLists,
+  holding,
 }: {
   listId: string;
   word: PersonalWordValues & { personal: boolean };
+  /** The Learner's lists besides `listId`. */
+  otherLists: { id: string; name: string }[];
+  /** The ids of the lists that hold the Word now. */
+  holding: string[];
 }) {
   const [editing, setEditing] = useState(false);
   const [deleting, setDeleting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
+  const [notice, setNotice] = useState<string | null>(null);
+  const [held, setHeld] = useOptimistic(
+    holding,
+    (current: string[], change: { listId: string; saved: boolean }) =>
+      change.saved ? [...current, change.listId] : current.filter((id) => id !== change.listId),
+  );
+
+  function toggle(otherId: string, saved: boolean) {
+    startTransition(async () => {
+      setHeld({ listId: otherId, saved });
+      const result = await setWordSavedAction(word.id, otherId, saved);
+      setNotice(result.error);
+    });
+  }
 
   return (
     <>
@@ -199,6 +232,26 @@ export function WordMenu({
               <Pencil aria-hidden />
               Sửa từ
             </DropdownMenuItem>
+          )}
+          {otherLists.length > 0 && (
+            <DropdownMenuSub>
+              <DropdownMenuSubTrigger>
+                <CopyPlus aria-hidden />
+                Thêm vào danh sách
+              </DropdownMenuSubTrigger>
+              <DropdownMenuSubContent className="w-56">
+                {otherLists.map((list) => (
+                  <DropdownMenuCheckboxItem
+                    key={list.id}
+                    checked={held.includes(list.id)}
+                    onCheckedChange={(checked) => toggle(list.id, checked)}
+                    closeOnClick={false}
+                  >
+                    <span className="truncate">{list.name}</span>
+                  </DropdownMenuCheckboxItem>
+                ))}
+              </DropdownMenuSubContent>
+            </DropdownMenuSub>
           )}
           <DropdownMenuItem
             disabled={pending}
@@ -265,6 +318,18 @@ export function WordMenu({
             >
               Xoá từ
             </Button>
+          </ResponsiveDialogFooter>
+        </ResponsiveDialogContent>
+      </ResponsiveDialog>
+
+      <ResponsiveDialog alert open={notice !== null} onOpenChange={(open) => !open && setNotice(null)}>
+        <ResponsiveDialogContent>
+          <ResponsiveDialogHeader>
+            <ResponsiveDialogTitle>Thêm vào danh sách</ResponsiveDialogTitle>
+            <ResponsiveDialogDescription>{notice}</ResponsiveDialogDescription>
+          </ResponsiveDialogHeader>
+          <ResponsiveDialogFooter>
+            <ResponsiveDialogClose render={<Button />}>Đã hiểu</ResponsiveDialogClose>
           </ResponsiveDialogFooter>
         </ResponsiveDialogContent>
       </ResponsiveDialog>

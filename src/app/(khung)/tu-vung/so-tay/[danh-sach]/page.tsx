@@ -11,6 +11,7 @@ import {
   EmptyTitle,
 } from "@/components/ui/empty";
 import { Progress, ProgressLabel } from "@/components/ui/progress";
+import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import {
   SAVED_LIST_SLUG,
@@ -48,6 +49,16 @@ async function WordListWords({ params }: { params: Props["params"] }) {
   // Đã lưu has one address, /tu-vung/so-tay/da-luu, not its id as well.
   if (list.saved && segment !== SAVED_LIST_SLUG) redirect(wordListPath(list));
   const learned = list.words.filter((w) => w.learned).length;
+  const [lists, holding] = await Promise.all([
+    core.wordLists(learner.id),
+    core.listsHoldingWords(
+      learner.id,
+      list.words.map((w) => w.id),
+    ),
+  ]);
+  const otherLists = lists
+    .filter((l) => l.id !== list.id)
+    .map(({ id, name, saved }) => ({ id, name, saved }));
 
   const total = list.words.length;
   const Icon = list.saved ? Bookmark : List;
@@ -65,7 +76,10 @@ async function WordListWords({ params }: { params: Props["params"] }) {
           <h1 className="min-w-0 flex-1 text-2xl font-semibold tracking-tight break-words text-balance">
             {list.name}
           </h1>
-          {!list.saved && <WordListMenu list={list} />}
+          <WordListMenu
+            list={{ ...list, wordCount: list.words.length }}
+            otherLists={otherLists}
+          />
         </div>
         {total > 0 && (
           <>
@@ -124,7 +138,13 @@ async function WordListWords({ params }: { params: Props["params"] }) {
           </EmptyContent>
         </Empty>
       ) : (
-        <WordListView listId={list.id} words={list.words} accent={learner.accent} />
+        <WordListView
+          listId={list.id}
+          words={list.words}
+          accent={learner.accent}
+          otherLists={otherLists}
+          holding={holding}
+        />
       )}
     </>
   );

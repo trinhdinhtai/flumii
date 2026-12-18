@@ -30,10 +30,16 @@ export function WordListView({
   listId,
   words,
   accent,
+  otherLists,
+  holding,
 }: {
   listId: string;
   words: WordListWord[];
   accent: Accent;
+  /** The Learner's other lists, to add a Word to. */
+  otherLists: { id: string; name: string }[];
+  /** For each Word, the ids of the Learner's lists that hold it. */
+  holding: Record<string, string[]>;
 }) {
   const [text, setText] = useState("");
   const [filter, setFilter] = useState(FILTERS[0]);
@@ -95,7 +101,14 @@ export function WordListView({
       ) : (
         <ol className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
           {shown.map((word) => (
-            <WordRow key={word.id} listId={listId} word={word} accent={accent} />
+            <WordRow
+              key={word.id}
+              listId={listId}
+              word={word}
+              accent={accent}
+              otherLists={otherLists}
+              holding={holding[word.id] ?? []}
+            />
           ))}
         </ol>
       )}
@@ -111,10 +124,14 @@ function WordRow({
   listId,
   word,
   accent,
+  otherLists,
+  holding,
 }: {
   listId: string;
   word: WordListWord;
   accent: Accent;
+  otherLists: { id: string; name: string }[];
+  holding: string[];
 }) {
   return (
     <li className="flex items-start gap-2 py-2.5 pr-2 pl-2">
@@ -152,7 +169,7 @@ function WordRow({
           )}
         </div>
       </div>
-      <WordMenu listId={listId} word={word} />
+      <WordMenu listId={listId} word={word} otherLists={otherLists} holding={holding} />
     </li>
   );
 }
