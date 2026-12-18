@@ -17,7 +17,7 @@ export const metadata: Metadata = { title: "Viết bài · Flumii" };
 
 export default function WritingPage(props: PageProps<"/hoc/luyen-viet/[id]">) {
   return (
-    <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-6 px-4 pt-4 pb-6 sm:px-6">
+    <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-6 px-4 pt-4 pb-6 sm:px-6 lg:max-w-6xl">
       <StudyClock />
       <Suspense fallback={<PageSkeleton />}>
         <Writing {...props} />
@@ -52,15 +52,6 @@ async function Writing({ params }: PageProps<"/hoc/luyen-viet/[id]">) {
         </p>
       </header>
 
-      <section className="flex flex-col gap-4 rounded-2xl bg-card p-4 ring-1 ring-foreground/10 sm:p-5">
-        <div className="flex flex-col gap-2">
-          <h1 lang="en" className="text-xl font-medium whitespace-pre-line">
-            {prompt.english}
-          </h1>
-          <p className="whitespace-pre-line text-muted-foreground">{prompt.vietnamese}</p>
-        </div>
-      </section>
-
       <WritingEditor
         promptId={prompt.id}
         draft={prompt.draft}
@@ -68,6 +59,16 @@ async function Writing({ params }: PageProps<"/hoc/luyen-viet/[id]">) {
         maxWords={prompt.maxWords}
         ideas={prompt.ideas}
         usefulWords={prompt.usefulWords}
+        task={
+          <section className="flex flex-col gap-4 rounded-2xl bg-card p-4 ring-1 ring-foreground/10 sm:p-5">
+            <div className="flex flex-col gap-2">
+              <h1 lang="en" className="text-xl font-medium whitespace-pre-line">
+                {prompt.english}
+              </h1>
+              <p className="whitespace-pre-line text-muted-foreground">{prompt.vietnamese}</p>
+            </div>
+          </section>
+        }
       />
     </>
   );
