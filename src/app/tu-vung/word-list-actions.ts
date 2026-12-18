@@ -108,6 +108,28 @@ export async function setWordSavedAction(
   return { error: null };
 }
 
+export type CopyWordsState = WordListFormState & {
+  /** Set once copied: how many Words were not in the other list yet. */
+  added?: number;
+};
+
+/** Adds every Word of the list `fromListId` to the list `toListId`. */
+export async function copyWordsToListAction(
+  fromListId: string,
+  toListId: string,
+): Promise<CopyWordsState> {
+  checkId(fromListId);
+  checkId(toListId);
+  const { learner } = await requireLearner();
+  try {
+    const added = await core.copyWordsToList(learner.id, fromListId, toListId);
+    refresh();
+    return { error: null, added };
+  } catch (error) {
+    return { error: listErrorMessage(error) };
+  }
+}
+
 export type SaveToNewListState = WordListFormState & {
   /** Set once saved: whether the Word went to Đã lưu for want of room. */
   fellBack?: boolean;
