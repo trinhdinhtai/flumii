@@ -35,7 +35,7 @@ export function LearnerFrame({
   bar?: ReactNode;
 }) {
   return (
-    <DictionaryProvider>
+    <DictionaryProvider canDraftWords={core.canDraftWords}>
       <LearnerSidebarProvider>
         {/*
          * Inset: the sidebar sits flat on the white frame, and the page is a

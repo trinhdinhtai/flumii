@@ -8,8 +8,8 @@ import {
   type KeyboardEvent,
   type ReactNode,
 } from "react";
-import { BookA, Volume2 } from "lucide-react";
-import type { DictionaryWord } from "@/core";
+import { BookA, PenLine, Sparkles, Volume2 } from "lucide-react";
+import { MAX_DRAFTED_TERM_LENGTH, type DictionaryWord } from "@/core";
 import { ACCENTS } from "@/app/ipa";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { FadeScrollArea, viewportOf } from "@/components/fade-scroll-area";
@@ -42,13 +42,20 @@ const LOAD_AHEAD = "1500px";
  * dialog. `action` is the button each card offers for its Word, which Enter
  * presses too, given a way to show the Word changed; it must stay the same
  * function while what it gives does, or every card is drawn again.
+ *
+ * With `onAddWord`, the Learner who does not find what they need can write
+ * the term as their own Word, or with `canDraft` have AI draft it.
  */
 export function WordSearch({
   action,
   listClassName,
+  onAddWord,
+  canDraft = false,
 }: {
   action: WordAction;
   listClassName?: string;
+  onAddWord?: (term: string, draft: boolean) => void;
+  canDraft?: boolean;
 }) {
   const [text, setText] = useState("");
   const { sought, answered, failed, guessed, total, words, hasMore, loadMore, update } =
@@ -83,6 +90,12 @@ export function WordSearch({
           ? `${total.toLocaleString("vi-VN")} kết quả`
           : `Thư viện chưa có từ “${text.trim()}”.`;
 
+  // Not while a look-up is on its way or failed, nor for a term too long to draft.
+  const offer =
+    onAddWord && sought && answered && !failed && text.trim().length <= MAX_DRAFTED_TERM_LENGTH
+      ? onAddWord
+      : undefined;
+
   return (
     // The server finds and orders the Words, so cmdk does neither. Its vim
     // keys would take Ctrl K.
@@ -115,6 +128,7 @@ export function WordSearch({
           <CommandEmpty className="flex flex-col items-center gap-3 px-6 py-16 text-balance text-muted-foreground">
             <BookA aria-hidden className="size-8 stroke-[1.25]" />
             {sought ? message : "Gõ từ tiếng Anh để tìm kiếm và lưu vào sổ tay."}
+            {offer && <AddWordOffer term={text.trim()} canDraft={canDraft} onAddWord={offer} />}
           </CommandEmpty>
           {words.length > 0 && (
             <CommandGroup heading={message} className="lg:pr-3 **:[[cmdk-group-items]]:space-y-2">
@@ -130,6 +144,12 @@ export function WordSearch({
             </CommandGroup>
           )}
           {hasMore && <div ref={end} className="h-px" />}
+          {offer && words.length > 0 && !hasMore && (
+            <div className="flex flex-col items-center gap-3 px-6 pt-4 pb-6 text-sm text-balance text-muted-foreground">
+              Không thấy từ hay nghĩa bạn cần?
+              <AddWordOffer term={text.trim()} canDraft={canDraft} onAddWord={offer} />
+            </div>
+          )}
         </CommandList>
       </FadeScrollArea>
     </Command>
@@ -287,5 +307,34 @@ function Matched({ term, sought }: { term: string; sought: string }) {
       <span className="font-semibold text-primary">{term.slice(at, at + sought.length)}</span>
       {term.slice(at + sought.length)}
     </>
+  );
+}
+
+/** The ways to add `term` the Dictionary does not have: drafted by AI, or written by hand. */
+function AddWordOffer({
+  term,
+  canDraft,
+  onAddWord,
+}: {
+  term: string;
+  canDraft: boolean;
+  onAddWord: (term: string, draft: boolean) => void;
+}) {
+  return (
+    <span onKeyDown={keepKeys} className="flex flex-wrap justify-center gap-2">
+      {canDraft && (
+        <Button size="sm" onClick={() => onAddWord(term, true)}>
+          <Sparkles aria-hidden />
+          {/* One piece of text, or the button's gap splits it around the term. */}
+          <span>
+            Soạn “<span lang="en">{term}</span>” bằng AI
+          </span>
+        </Button>
+      )}
+      <Button size="sm" variant="outline" onClick={() => onAddWord(term, false)}>
+        <PenLine aria-hidden />
+        Tự viết từ này
+      </Button>
+    </span>
   );
 }
