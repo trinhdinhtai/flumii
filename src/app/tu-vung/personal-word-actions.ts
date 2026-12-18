@@ -2,7 +2,14 @@
 
 import { refresh } from "next/cache";
 import {
+  AiNotConfiguredError,
   DEFINITION_MAX_LENGTH,
+  MAX_DRAFTED_TERM_LENGTH,
+  WordDraftFailedError,
+  WordDraftLimitError,
+  WordDraftTermError,
+  WORD_DRAFTS_PER_DAY,
+  type WordDraft,
   PersonalWordInputError,
   PersonalWordNotFoundError,
   WordExistsError,
@@ -141,4 +148,49 @@ export async function deletePersonalWordAction(wordId: string): Promise<Personal
   }
   refresh();
   return { error: null };
+}
+
+/** What having AI draft a term gave: Word Drafts, or why not, and the tries left today. */
+export type WordDraftResult =
+  | { drafts: WordDraft[]; remaining: number; error?: never }
+  | { error: string; remaining?: number; drafts?: never };
+
+/**
+ * Word Drafts of `term` written by AI for the Learner to pick from, taking
+ * one of their tries of the day; nothing is saved.
+ */
+export async function draftWordsAction(term: string): Promise<WordDraftResult> {
+  if (typeof term !== "string") throw new Error("Invalid term");
+  const { learner } = await requireLearner();
+  try {
+    const { drafts, remaining } = await core.draftWords(learner.id, term);
+    return { drafts, remaining };
+  } catch (error) {
+    if (error instanceof WordDraftTermError) {
+      return { error: `Hãy nhập từ cần soạn, tối đa ${MAX_DRAFTED_TERM_LENGTH} ký tự.` };
+    }
+    if (error instanceof WordDraftLimitError) {
+      const when = new Intl.DateTimeFormat("vi-VN", {
+        timeZone: learner.timezone,
+        hour: "2-digit",
+        minute: "2-digit",
+      }).format(error.resetsAt);
+      return {
+        error: `Bạn đã dùng hết ${WORD_DRAFTS_PER_DAY} lượt AI soạn từ hôm nay. Có lượt mới lúc ${when}; bạn vẫn tự điền được.`,
+        remaining: 0,
+      };
+    }
+    if (error instanceof AiNotConfiguredError) {
+      return { error: "AI soạn từ chưa được bật. Bạn vẫn tự điền được." };
+    }
+    if (!(error instanceof WordDraftFailedError)) console.error(error);
+    return { error: "AI chưa soạn được từ này và lượt này không bị tính. Hãy thử lại hoặc tự điền." };
+  }
+}
+
+/** How many more times the Learner may have AI draft Words today; null without AI. */
+export async function wordDraftAllowanceAction(): Promise<number | null> {
+  if (!core.canDraftWords) return null;
+  const { learner } = await requireLearner();
+  return (await core.wordDraftAllowance(learner.id)).remaining;
 }

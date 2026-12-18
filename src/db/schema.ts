@@ -956,3 +956,19 @@ export const writing = pgTable(
       .where(sql`${t.completedAt} is null`),
   ],
 );
+
+/**
+ * How many times a Learner had AI draft Words on a date in their timezone,
+ * counting one reserved before each AI call and handed back when it fails.
+ */
+export const wordDraftUse = pgTable(
+  "word_draft_use",
+  {
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    day: date("day").notNull(),
+    count: integer("count").notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.learnerId, t.day] })],
+);

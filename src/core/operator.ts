@@ -15,6 +15,7 @@ import { passageEditing } from "./passage";
 import { passageGeneration } from "./passage-generation";
 import { topicEditing, topics } from "./topic";
 import { writingPromptEditing } from "./writing-prompt";
+import { writingPromptGeneration } from "./writing-prompt-generation";
 
 /** Thrown when someone who is not an Operator asks for an Operator action. */
 export class NotOperatorError extends Error {
@@ -73,6 +74,7 @@ export function operators(deps: CoreDeps) {
         ...songLessonEditing(deps),
         ...grammarLessonEditing(deps),
         ...writingPromptEditing(deps),
+        ...writingPromptGeneration(deps),
       };
     },
   };

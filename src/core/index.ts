@@ -20,12 +20,15 @@ import { profiles } from "./profile";
 import { progresses } from "./progress";
 import type { PassageWriter } from "./passage-writer";
 import type { DictationWriter } from "./dictation-writer";
+import type { WritingPromptWriter } from "./writing-prompt-writer";
 import { studyTimes } from "./study-time";
 import { topics } from "./topic";
 import { translations } from "./translation";
 import { writings } from "./writing";
 import { wordAudios, type WordAudio } from "./word-audio";
 import { wordDefinitions, type DefinitionWriter } from "./word-definition";
+import { wordDrafting } from "./word-drafting";
+import type { WordWriter } from "./word-writer";
 import { personalWords } from "./personal-word";
 import { wordLists } from "./word-list";
 import { xps } from "./xp";
@@ -42,10 +45,14 @@ export type CoreDeps = {
   passageWriter?: PassageWriter;
   /** Writes Dictation Lessons with AI; missing when no AI is set up. */
   dictationWriter?: DictationWriter;
+  /** Writes Writing Prompts with AI; missing when no AI is set up. */
+  writingPromptWriter?: WritingPromptWriter;
   /** Speaks and stores Word audio; missing when no TTS is set up. */
   wordAudio?: WordAudio;
   /** Writes Word Definitions with AI; missing when no AI is set up. */
   definitionWriter?: DefinitionWriter;
+  /** Writes Word Drafts for Learners with AI; missing when no AI is set up. */
+  wordWriter?: WordWriter;
   /** Keeps uploaded avatars; missing when R2 is not set up. */
   avatarStore?: AvatarStore;
 };
@@ -81,6 +88,7 @@ export function createCore(deps: CoreDeps) {
     ...translations(deps),
     ...wordAudios(deps),
     ...wordDefinitions(deps),
+    ...wordDrafting(deps),
     ...wordLists({ db, clock }),
     ...writings({ db, clock }),
     ...personalWords({ db, clock }),
@@ -151,6 +159,16 @@ export type {
 } from "./learn-session";
 export { LENGTHS, LEVELS, PassageNotDraftError } from "./passage";
 export { AiNotConfiguredError } from "./ai-writing";
+export {
+  MAX_DRAFTED_TERM_LENGTH,
+  MAX_WORD_DRAFTS,
+  WORD_DRAFTS_PER_DAY,
+  WordDraftFailedError,
+  WordDraftLimitError,
+  WordDraftTermError,
+} from "./word-drafting";
+export type { DraftedWords, WordDraftAllowance, WordDrafts } from "./word-drafting";
+export type { WordDraft, WordDraftRequest, WordWriter } from "./word-writer";
 export {
   MAX_PASSAGES_PER_RUN,
   PassageCountError,
@@ -436,3 +454,19 @@ export type {
   WritingPromptToWrite,
   WritingStatus,
 } from "./writing";
+export {
+  MAX_WRITING_PROMPTS_PER_RUN,
+  WritingPromptCountError,
+  WritingPromptGenerationError,
+} from "./writing-prompt-generation";
+export type {
+  WritingPromptBatch,
+  WritingPromptBatchEstimate,
+  WritingPromptDraftResult,
+} from "./writing-prompt-generation";
+export type {
+  WritingPromptBrief,
+  WritingPromptRequest,
+  WritingPromptWriter,
+  WrittenWritingPrompt,
+} from "./writing-prompt-writer";

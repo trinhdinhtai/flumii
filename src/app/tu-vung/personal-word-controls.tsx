@@ -1,7 +1,16 @@
 "use client";
 
-import { useActionState, useState, useTransition } from "react";
-import { BookA, BookmarkX, EllipsisVertical, Pencil, Plus, Trash2 } from "lucide-react";
+import { useActionState, useEffect, useRef, useState, useTransition } from "react";
+import {
+  BookA,
+  BookmarkX,
+  EllipsisVertical,
+  LoaderCircle,
+  Pencil,
+  Plus,
+  Sparkles,
+  Trash2,
+} from "lucide-react";
 import {
   ResponsiveDialog,
   ResponsiveDialogClose,
@@ -28,13 +37,22 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { useOpenDictionary } from "@/app/dictionary-dialog";
+import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
+import { useDictionary } from "@/app/dictionary-context";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
-import { DEFINITION_MAX_LENGTH, PARTS_OF_SPEECH, type PersonalWordInput } from "@/core";
+import {
+  DEFINITION_MAX_LENGTH,
+  PARTS_OF_SPEECH,
+  type PersonalWordInput,
+  type WordDraft,
+  type WordListSummary,
+} from "@/core";
 import {
   addPersonalWordAction,
   deletePersonalWordAction,
+  draftWordsAction,
   editPersonalWordAction,
+  wordDraftAllowanceAction,
   type PersonalWordFormState,
 } from "./personal-word-actions";
 import { setWordSavedAction } from "./word-list-actions";
@@ -58,7 +76,7 @@ type PersonalWordValues = Required<PersonalWordInput> & { id: string };
  */
 export function AddWordButtons({ listId }: { listId: string }) {
   const [open, setOpen] = useState(false);
-  const openDictionary = useOpenDictionary();
+  const { openDictionary, canDraftWords } = useDictionary();
   return (
     <>
       {/* On the narrowest phones the labels need the room of the icons. */}
@@ -84,11 +102,61 @@ export function AddWordButtons({ listId }: { listId: string }) {
             submitLabel="Thêm từ"
             action={(previous, formData) => addPersonalWordAction(listId, previous, formData)}
             saveExistingTo={listId}
+            canDraft={canDraftWords}
             onDone={() => setOpen(false)}
           />
         </ResponsiveDialogContent>
       </ResponsiveDialog>
     </>
+  );
+}
+
+/**
+ * The form to write a Personal Word `term` into a list the Learner picks
+ * from `lists`, "Đã lưu" first: opened from the Dictionary. With `draft`,
+ * AI drafts the term as it opens.
+ */
+export function NewWordDialog({
+  open,
+  onOpenChange,
+  term,
+  draft,
+  lists,
+  canDraft,
+}: {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  term: string;
+  draft: boolean;
+  lists: WordListSummary[] | null;
+  canDraft: boolean;
+}) {
+  return (
+    <ResponsiveDialog open={open} onOpenChange={onOpenChange}>
+      <ResponsiveDialogContent className="sm:max-w-lg">
+        {/* Waits for the lists, which say where the Word goes. */}
+        {lists ? (
+          <PersonalWordForm
+            title="Thêm từ mới"
+            description="Thêm một từ thư viện chưa có. Chỉ bạn thấy từ này."
+            submitLabel="Thêm từ"
+            action={(previous, formData) =>
+              addPersonalWordAction(String(formData.get("listId")), previous, formData)
+            }
+            lists={lists}
+            initialTerm={term}
+            canDraft={canDraft}
+            draftOnOpen={draft && canDraft}
+            onDone={() => onOpenChange(false)}
+          />
+        ) : (
+          <ResponsiveDialogHeader>
+            <ResponsiveDialogTitle>Thêm từ mới</ResponsiveDialogTitle>
+            <ResponsiveDialogDescription>Đang tải danh sách của bạn…</ResponsiveDialogDescription>
+          </ResponsiveDialogHeader>
+        )}
+      </ResponsiveDialogContent>
+    </ResponsiveDialog>
   );
 }
 
@@ -204,7 +272,9 @@ export function WordMenu({
 
 /**
  * The fields of a Personal Word, sent with `action`. When the Word exists
- * already and `saveExistingTo` is given, offers to save that one there.
+ * already and `saveExistingTo` is given, or a list is picked from `lists`,
+ * offers to save that one there. With `canDraft`, AI can fill the fields in
+ * from the term.
  */
 function PersonalWordForm({
   title,
@@ -213,6 +283,10 @@ function PersonalWordForm({
   word,
   action,
   saveExistingTo,
+  lists,
+  initialTerm,
+  canDraft = false,
+  draftOnOpen = false,
   onDone,
 }: {
   title: string;
@@ -221,21 +295,40 @@ function PersonalWordForm({
   word?: PersonalWordValues;
   action: WordAction;
   saveExistingTo?: string;
+  /** The lists to pick from, sent as `listId`; "Đã lưu" is picked first. */
+  lists?: WordListSummary[];
+  initialTerm?: string;
+  canDraft?: boolean;
+  draftOnOpen?: boolean;
   onDone: () => void;
 }) {
+  // A draft picked since the last send fills the fields in.
+  const [filled, setFilled] = useState<WordDraft | null>(null);
+  const [fills, setFills] = useState(0);
   const [state, formAction, pending] = useActionState(
     async (previous: PersonalWordFormState, formData: FormData) => {
       const next = await action(previous, formData);
       if (!next.error) onDone();
+      else setFilled(null);
       return next;
     },
     { error: null },
   );
+  const [listId, setListId] = useState(
+    () => (lists?.find((list) => list.saved) ?? lists?.[0])?.id ?? "",
+  );
   const [saveError, setSaveError] = useState<string | null>(null);
   const [saving, startSaving] = useTransition();
+  const termInput = useRef<HTMLInputElement>(null);
+  const drafter = useWordDrafter(canDraft, draftOnOpen, termInput, (draft) => {
+    setFilled(draft);
+    setFills((n) => n + 1);
+  });
   const existing = state.existing;
+  const saveTo = lists ? listId : saveExistingTo;
   // React empties the form after each send; an error shows what was sent again.
-  const values = state.values ?? word;
+  const values: PersonalWordInput | undefined =
+    filled ?? state.values ?? word ?? (initialTerm ? { term: initialTerm, partOfSpeech: "", meaning: "" } : undefined);
 
   function saveExisting(wordId: string, listId: string) {
     startSaving(async () => {
@@ -252,14 +345,49 @@ function PersonalWordForm({
         <ResponsiveDialogDescription>{description}</ResponsiveDialogDescription>
       </ResponsiveDialogHeader>
 
+      {lists && (
+        <div className="flex flex-col gap-2">
+          <Label htmlFor="personal-word-listId">Lưu vào</Label>
+          <Select
+            name="listId"
+            items={lists.map((list) => ({ value: list.id, label: list.name }))}
+            value={listId}
+            onValueChange={(value) => setListId(String(value))}
+            required
+          >
+            <SelectTrigger id="personal-word-listId" className="w-full">
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent>
+              {lists.map((list) => (
+                <SelectItem key={list.id} value={list.id}>
+                  {list.name}
+                </SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+        </div>
+      )}
+
+      {/* A new set of fields for each draft picked, as they keep what is typed. */}
+      <div key={fills} className="contents">
       <div className="grid gap-4 sm:grid-cols-2">
-        <Field label="Từ" name="term" word={values} required autoFocus lang="en" placeholder="Ví dụ: onboarding" />
+        <Field
+          label="Từ"
+          name="term"
+          word={values}
+          required
+          autoFocus={!draftOnOpen}
+          lang="en"
+          placeholder="Ví dụ: onboarding"
+          ref={termInput}
+        />
         <div className="flex flex-col gap-2">
           <Label htmlFor="personal-word-partOfSpeech">Loại từ</Label>
           <Select
             name="partOfSpeech"
             items={PART_OF_SPEECH_ITEMS}
-            defaultValue={word?.partOfSpeech ?? null}
+            defaultValue={values?.partOfSpeech || null}
             required
           >
             <SelectTrigger id="personal-word-partOfSpeech" className="w-full">
@@ -275,6 +403,9 @@ function PersonalWordForm({
           </Select>
         </div>
       </div>
+      {canDraft && (
+        <WordDrafter drafter={drafter} picked={filled} />
+      )}
       <Field label="Nghĩa" name="meaning" word={values} required placeholder="Ví dụ: sự hội nhập nhân viên mới" />
       <div className="grid gap-4 sm:grid-cols-2">
         <Field label="IPA Anh (không bắt buộc)" name="ipaUk" word={values} />
@@ -295,10 +426,11 @@ function PersonalWordForm({
         word={values}
         maxLength={DEFINITION_MAX_LENGTH}
       />
+      </div>
 
       <div aria-live="polite" className="flex min-h-5 flex-col items-start gap-2 text-sm">
         {state.error && <p className="text-destructive">{state.error}</p>}
-        {existing && saveExistingTo && (
+        {existing && saveTo && (
           <div className="flex w-full flex-col items-start gap-2 rounded-lg bg-muted p-3">
             <p>
               <span lang="en" className="font-medium">
@@ -313,7 +445,7 @@ function PersonalWordForm({
               type="button"
               size="sm"
               disabled={saving}
-              onClick={() => saveExisting(existing.id, saveExistingTo)}
+              onClick={() => saveExisting(existing.id, saveTo)}
             >
               Lưu từ này vào danh sách
             </Button>
@@ -346,6 +478,136 @@ function Field({
     <div className="flex flex-col gap-2">
       <Label htmlFor={id}>{label}</Label>
       <Input id={id} name={name} defaultValue={word?.[name]} {...props} />
+    </div>
+  );
+}
+
+/** The fewest tries left at which the Learner is told how many. */
+const FEW_DRAFTS_LEFT = 5;
+
+/**
+ * Having AI draft the term in `termInput`: on a click, or once as the form
+ * opens with `draftOnOpen`. Never two at once. A single draft fills the
+ * form in by itself; of several, the first does, and the Learner may pick
+ * another.
+ */
+function useWordDrafter(
+  canDraft: boolean,
+  draftOnOpen: boolean,
+  termInput: React.RefObject<HTMLInputElement | null>,
+  fill: (draft: WordDraft) => void,
+) {
+  const [drafts, setDrafts] = useState<WordDraft[]>([]);
+  const [error, setError] = useState<string | null>(null);
+  const [remaining, setRemaining] = useState<number | null>(null);
+  const [drafting, startDrafting] = useTransition();
+  const busy = useRef(false);
+
+  // Only calls state setters and refs, so the first one serves for the opening draft.
+  const draft = () => {
+    const term = termInput.current?.value.trim() ?? "";
+    if (busy.current) return;
+    if (!term) {
+      setError("Hãy nhập từ cần soạn trước.");
+      termInput.current?.focus();
+      return;
+    }
+    busy.current = true;
+    setError(null);
+    startDrafting(async () => {
+      try {
+        const result = await draftWordsAction(term).catch(() => ({
+          error: "Chưa kết nối được tới AI. Hãy kiểm tra mạng rồi thử lại, hoặc tự điền.",
+          remaining: undefined,
+          drafts: undefined,
+        }));
+        if (result.remaining !== undefined) setRemaining(result.remaining);
+        if (result.drafts) {
+          setDrafts(result.drafts);
+          fill(result.drafts[0]);
+        } else {
+          setError(result.error);
+        }
+      } finally {
+        busy.current = false;
+      }
+    });
+  };
+
+  useEffect(() => {
+    if (!canDraft) return;
+    let live = true;
+    void wordDraftAllowanceAction()
+      .then((left) => {
+        if (live && left !== null) setRemaining((known) => known ?? left);
+      })
+      .catch(() => {});
+    // The Learner asked for it in the Dictionary, which opened this form.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (draftOnOpen) draft();
+    return () => {
+      live = false;
+    };
+    // Once, as the form opens.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  return { drafts, error, remaining, drafting, draft, pick: fill };
+}
+
+/**
+ * The button to have AI draft the term, the drafts to pick from when there
+ * are several, and how it went.
+ */
+function WordDrafter({
+  drafter: { drafts, error, remaining, drafting, draft, pick },
+  picked,
+}: {
+  drafter: ReturnType<typeof useWordDrafter>;
+  picked: WordDraft | null;
+}) {
+  const none = remaining === 0;
+  return (
+    <div className="flex flex-col items-start gap-2">
+      <Button type="button" variant="outline" size="sm" onClick={draft} disabled={drafting || none}>
+        {drafting ? (
+          <LoaderCircle aria-hidden className="motion-safe:animate-spin" />
+        ) : (
+          <Sparkles aria-hidden />
+        )}
+        {drafting ? "AI đang soạn…" : "Soạn bằng AI"}
+      </Button>
+      {drafts.length > 1 && (
+        <ToggleGroup
+          variant="outline"
+          size="sm"
+          aria-label="Chọn bản nháp của AI"
+          value={picked ? [picked.partOfSpeech] : []}
+          onValueChange={(value) => {
+            const chosen = drafts.find((d) => d.partOfSpeech === value[0]);
+            if (chosen) pick(chosen);
+          }}
+          className="flex-wrap"
+        >
+          {drafts.map((d) => (
+            <ToggleGroupItem key={d.partOfSpeech} value={d.partOfSpeech} className="h-auto py-1">
+              <span className="font-medium">{partOfSpeechLabel(d.partOfSpeech)}</span>
+              <span className="text-muted-foreground">· {d.meaning}</span>
+            </ToggleGroupItem>
+          ))}
+        </ToggleGroup>
+      )}
+      <div aria-live="polite" className="text-sm empty:hidden">
+        {error && <p className="text-destructive">{error}</p>}
+        {!error && drafts.length > 0 && (
+          <p className="text-muted-foreground">AI có thể sai: hãy kiểm tra các ô trước khi lưu.</p>
+        )}
+        {!error && remaining !== null && remaining <= FEW_DRAFTS_LEFT && (
+          <p className="text-muted-foreground">
+            {none ? "Bạn đã hết lượt AI soạn từ hôm nay." : `Còn ${remaining} lượt AI soạn từ hôm nay.`}
+          </p>
+        )}
+      </div>
     </div>
   );
 }
