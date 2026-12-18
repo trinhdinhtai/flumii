@@ -30,6 +30,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import {
   Select,
@@ -415,16 +416,16 @@ function PersonalWordForm({
           <Field label="IPA Anh (không bắt buộc)" name="ipaUk" word={values} />
           <Field label="IPA Mỹ (không bắt buộc)" name="ipaUs" word={values} />
         </div>
-        <Field label="Câu ví dụ (không bắt buộc)" name="example" word={values} lang="en" />
-        <Field label="Dịch câu ví dụ (không bắt buộc)" name="exampleTranslation" word={values} />
-        <Field
+        <TextField label="Câu ví dụ (không bắt buộc)" name="example" word={values} lang="en" />
+        <TextField label="Dịch câu ví dụ (không bắt buộc)" name="exampleTranslation" word={values} />
+        <TextField
           label="Định nghĩa tiếng Anh (không bắt buộc)"
           name="definition"
           word={values}
           lang="en"
           maxLength={DEFINITION_MAX_LENGTH}
         />
-        <Field
+        <TextField
           label="Định nghĩa tiếng Việt (không bắt buộc)"
           name="definitionTranslation"
           word={values}
@@ -615,6 +616,43 @@ function WordDrafter({
           </p>
         )}
       </div>
+    </div>
+  );
+}
+
+/**
+ * A Field for a sentence, which grows to show it all. It stays one line
+ * of text, as every field is tidied into one: Enter sends the form, as in
+ * the other fields, unless a Vietnamese keyboard is still composing a letter.
+ */
+function TextField({
+  label,
+  name,
+  word,
+  ...props
+}: {
+  label: string;
+  name: keyof PersonalWordInput;
+  word?: PersonalWordInput;
+} & Omit<React.ComponentProps<typeof Textarea>, "name" | "id" | "defaultValue">) {
+  const id = `personal-word-${name}`;
+  return (
+    <div className="flex flex-col gap-2">
+      <Label htmlFor={id}>{label}</Label>
+      <Textarea
+        id={id}
+        name={name}
+        defaultValue={word?.[name]}
+        rows={1}
+        // As tall as an Input while it holds one line.
+        className="min-h-8 resize-none py-[3px] leading-6"
+        onKeyDown={(event) => {
+          if (event.key !== "Enter" || event.nativeEvent.isComposing) return;
+          event.preventDefault();
+          event.currentTarget.form?.requestSubmit();
+        }}
+        {...props}
+      />
     </div>
   );
 }
