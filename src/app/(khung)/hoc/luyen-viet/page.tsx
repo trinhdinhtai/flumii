@@ -22,8 +22,9 @@ import {
   writingPromptPath,
   writingTypeFromParam,
 } from "@/app/hoc/luyen-viet/labels";
+import { WRITING_TOPIC_ICONS } from "@/app/hoc/luyen-viet/topic-icons";
 import { WordMeter } from "@/app/hoc/luyen-viet/word-meter";
-import { ModePicker, PromptFilters } from "./writing-filters";
+import { LevelFilter, ModePicker } from "./writing-filters";
 
 export const metadata: Metadata = { title: "Luyện viết · Flumii" };
 
@@ -66,16 +67,7 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
   // Viết tiếp holds the Writings in progress in every mode and level, so none is lost behind the filters.
   const writing = everyPrompt.filter((prompt) => prompt.status === "writing");
   const atLevel = everyPrompt.filter((prompt) => !level || prompt.level === level);
-  const ofType = atLevel.filter((prompt) => prompt.type === type);
-  // The topics this mode has prompts for at the level, in their fixed order.
-  const topics = WRITING_TOPICS.map((topic) => ({
-    key: topic.key,
-    name: topic.name,
-    count: ofType.filter((prompt) => prompt.topic === topic.key).length,
-  })).filter((topic) => topic.count > 0);
-  const topicParam = first(params["chu-de"]);
-  const chosenTopic = topics.some((t) => t.key === topicParam) ? topicParam : undefined;
-  const prompts = chosenTopic ? ofType.filter((prompt) => prompt.topic === chosenTopic) : ofType;
+  const prompts = atLevel.filter((prompt) => prompt.type === type);
   const counts = Object.fromEntries(
     WRITING_TYPES.map((t) => [t.key, atLevel.filter((prompt) => prompt.type === t.key).length]),
   ) as Record<WritingTypeKey, number>;
@@ -100,14 +92,11 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
       )}
 
       <section aria-labelledby="de-viet" className="flex flex-col gap-5">
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <h2 id="de-viet" className="flex items-baseline gap-3 text-lg font-semibold tracking-tight">
-            {WRITING_TYPE_NAMES[type]}
-            <span className="text-sm font-normal text-muted-foreground tabular-nums">
-              {prompts.length} đề
-            </span>
+        <div className="flex items-center justify-between gap-3">
+          <h2 id="de-viet" className="text-lg font-semibold tracking-tight">
+            Chọn chủ đề
           </h2>
-          <PromptFilters topics={topics} />
+          <LevelFilter />
         </div>
         {prompts.length === 0 ? (
           <div className="flex flex-col items-center gap-2 rounded-2xl px-6 py-12 text-center ring-1 ring-foreground/10">
@@ -123,11 +112,18 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
             const ofTopic = prompts.filter((prompt) => prompt.topic === topic.key);
             if (ofTopic.length === 0) return null;
             const topicId = `chu-de-${topic.key}`;
+            const TopicIcon = WRITING_TOPIC_ICONS[topic.key];
             return (
               <div key={topic.key} role="group" aria-labelledby={topicId} className="flex flex-col gap-2.5">
-                <h3 id={topicId} className="flex items-baseline gap-2 text-sm font-medium text-muted-foreground">
+                <h3 id={topicId} className="flex items-center gap-2.5 text-sm font-medium">
+                  <span
+                    aria-hidden
+                    className="grid size-7 shrink-0 place-items-center rounded-lg bg-muted text-foreground/70"
+                  >
+                    <TopicIcon className="size-4" />
+                  </span>
                   {topic.name}
-                  <span className="font-normal tabular-nums">{ofTopic.length}</span>
+                  <span className="font-normal text-muted-foreground tabular-nums">{ofTopic.length}</span>
                 </h3>
                 <ul className="divide-y divide-foreground/10 overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10">
                   {ofTopic.map((prompt) => (
