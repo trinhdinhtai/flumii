@@ -3,7 +3,6 @@ import Link from "next/link";
 import { cookies } from "next/headers";
 import { Suspense } from "react";
 import { ChevronRight, PenLine, Shuffle } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
 import { PageSkeleton, TOPIC_GRID } from "@/components/loading";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ActionRow } from "@/components/today-panel";
@@ -395,8 +394,8 @@ function TopicCard({
 }
 
 /**
- * A Writing Prompt as a row that opens it: its level, the English task with
- * its Vietnamese under it, the suggested word range and where the Learner
+ * A Writing Prompt as a row that opens it: the English task with its
+ * Vietnamese under it (its level is the list's, so it goes unsaid), the suggested word range and where the Learner
  * is with it.
  */
 function PromptRow({ prompt }: { prompt: WritingPromptToWrite }) {
@@ -405,10 +404,6 @@ function PromptRow({ prompt }: { prompt: WritingPromptToWrite }) {
       href={writingPromptPath(prompt.id)}
       className="group flex items-start gap-3 px-4 py-3.5 outline-none transition-colors duration-150 ease-out hover:bg-muted/50 focus-visible:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:ring-inset"
     >
-      <Badge variant="secondary" className="mt-0.5 shrink-0">
-        <span className="sr-only">Trình độ </span>
-        {prompt.level}
-      </Badge>
       <span className="flex min-w-0 flex-1 flex-col gap-0.5 @2xl:flex-row @2xl:items-start @2xl:gap-6">
         <span className="flex min-w-0 flex-1 flex-col gap-0.5">
           <span lang="en" className="line-clamp-2 font-medium text-pretty">

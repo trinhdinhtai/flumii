@@ -182,10 +182,8 @@ export function ActionRow({
       <span className="min-w-0 flex-1 truncate">
         <span className="font-medium">{title}</span>
         {detail && (
-          <span className={primary ? undefined : "text-muted-foreground"}>
-            {" · "}
-            {detail}
-          </span>
+          // Set apart by space, not a middle dot (DESIGN.md).
+          <span className={cn("ms-2", !primary && "text-muted-foreground")}>{detail}</span>
         )}
       </span>
       <span
