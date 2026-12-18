@@ -277,6 +277,34 @@ export function wordLists({ db, clock }: CoreDeps) {
       return { listId, fellBack };
     },
 
+    /**
+     * Adds every Word of the Learner's list `fromListId` to their list
+     * `toListId`, keeping their order, and returns how many were not there
+     * yet. Words already in `toListId` stay as they were. Throws
+     * WordListNotFoundError when the Learner lacks either list.
+     */
+    async copyWordsToList(learnerId: string, fromListId: string, toListId: string): Promise<number> {
+      const [from, to] = await Promise.all([
+        ownList(db, learnerId, fromListId),
+        ownList(db, learnerId, toListId),
+      ]);
+      if (!from || !to) throw new WordListNotFoundError();
+      if (from.id === to.id) return 0;
+      const words = await db
+        .select({ wordId: schema.wordListWord.wordId })
+        .from(schema.wordListWord)
+        .where(eq(schema.wordListWord.listId, from.id))
+        .orderBy(asc(schema.wordListWord.seq));
+      if (words.length === 0) return 0;
+      const now = clock.now();
+      const added = await db
+        .insert(schema.wordListWord)
+        .values(words.map(({ wordId }) => ({ listId: to.id, wordId, savedAt: now })))
+        .onConflictDoNothing()
+        .returning({ wordId: schema.wordListWord.wordId });
+      return added.length;
+    },
+
     /** Takes the Word out of the Learner's list `listId`; its Card stays. */
     async removeWordFromList(learnerId: string, listId: string, wordId: string): Promise<void> {
       const list = await ownList(db, learnerId, listId);

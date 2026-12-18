@@ -179,6 +179,48 @@ describe("Word Lists", () => {
     });
   });
 
+  describe("copying Words to another list", () => {
+    it("adds the Words the other list lacks, in their order, and counts them", async () => {
+      const { core, learner, wordId } = await setup();
+      const [saved] = await core.wordLists(learner.id);
+      const work = await core.createWordList(learner.id, "Công việc");
+      await core.saveWord(learner.id, await wordId("agenda"));
+      await core.saveWord(learner.id, await wordId("minutes"));
+      await core.saveWord(learner.id, await wordId("memo"));
+      await core.saveWord(learner.id, await wordId("minutes"), work);
+
+      const added = await core.copyWordsToList(learner.id, saved.id, work);
+
+      expect(added).toBe(2);
+      const terms = (await core.wordList(learner.id, work))!.words.map((w) => w.term);
+      expect(terms).toEqual(["memo", "agenda", "minutes"]);
+      expect((await core.wordList(learner.id, saved.id))!.words).toHaveLength(3);
+    });
+
+    it("adds nothing to the list itself", async () => {
+      const { core, learner, wordId } = await setup();
+      const [saved] = await core.wordLists(learner.id);
+      await core.saveWord(learner.id, await wordId("agenda"));
+
+      expect(await core.copyWordsToList(learner.id, saved.id, saved.id)).toBe(0);
+    });
+
+    it("refuses a list that is not the Learner's", async () => {
+      const { core, learner, signUp, wordId } = await setup();
+      const other = await core.ensureLearner(await signUp("minh@example.com"));
+      const [saved] = await core.wordLists(learner.id);
+      const theirs = await core.createWordList(other.id, "Của Minh");
+      await core.saveWord(other.id, await wordId("agenda"), theirs);
+
+      await expect(core.copyWordsToList(learner.id, theirs, saved.id)).rejects.toThrow(
+        WordListNotFoundError,
+      );
+      await expect(core.copyWordsToList(learner.id, saved.id, theirs)).rejects.toThrow(
+        WordListNotFoundError,
+      );
+    });
+  });
+
   describe("renaming and deleting", () => {
     it("renames a list", async () => {
       const { core, learner, listNames } = await setup();
