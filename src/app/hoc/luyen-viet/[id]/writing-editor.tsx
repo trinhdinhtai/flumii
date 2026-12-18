@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { Check, ChevronDown, Lightbulb } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -8,23 +8,8 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { countWords, MAX_WRITING_LENGTH } from "@/core";
 import { cn } from "@/lib/utils";
-import { saveWritingDraftAction } from "../actions";
+import { SAVE_LABELS, useDraft, uses } from "../use-draft";
 import { WordMeter } from "../word-meter";
-
-/** How long after the last keystroke the Writing is saved. */
-const SAVE_AFTER_MS = 800;
-
-type SaveState = "saved" | "unsaved" | "saving" | "failed";
-
-/**
- * Whether `text` uses the English `word`: a word starting with it, so
- * "visited" uses "visit", or the whole phrase for one of several words.
- * Case is ignored.
- */
-function uses(text: string, word: string): boolean {
-  const escaped = word.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+");
-  return escaped !== "" && new RegExp(`(^|[^\\p{L}])${escaped}`, "iu").test(text);
-}
 
 /**
  * The Learner's Writing in progress: the prompt's ideas and useful words,
@@ -52,57 +37,7 @@ export function WritingEditor({
 }) {
   /** On phones the hints fold away, to leave the text in sight above the keyboard. */
   const [hintsOpen, setHintsOpen] = useState(false);
-  const [text, setText] = useState(draft);
-  const [state, setState] = useState<SaveState>("saved");
-  const [error, setError] = useState<string | null>(null);
-  /** The latest text, and the last one kept, for saving outside a render. */
-  const latest = useRef(draft);
-  const kept = useRef(draft);
-
-  async function save() {
-    const saving = latest.current;
-    if (saving === kept.current) return;
-    setState("saving");
-    try {
-      const result = await saveWritingDraftAction(promptId, saving);
-      if (result.error) {
-        setError(result.error);
-        setState("failed");
-        return;
-      }
-      kept.current = saving;
-      setError(null);
-      setState(latest.current === saving ? "saved" : "unsaved");
-    } catch {
-      setError("Chưa lưu được bài. Kiểm tra kết nối rồi viết tiếp, bài sẽ được lưu lại.");
-      setState("failed");
-    }
-  }
-  const saveRef = useRef(save);
-  useEffect(() => {
-    saveRef.current = save;
-  });
-
-  useEffect(() => {
-    if (text === kept.current) return;
-    const timer = window.setTimeout(() => void saveRef.current(), SAVE_AFTER_MS);
-    return () => window.clearTimeout(timer);
-  }, [text]);
-
-  // Leaving the page or hiding the tab keeps what was typed since the last save.
-  useEffect(() => {
-    const flush = () => void saveRef.current();
-    const onVisibility = () => {
-      if (document.visibilityState === "hidden") flush();
-    };
-    document.addEventListener("visibilitychange", onVisibility);
-    window.addEventListener("pagehide", flush);
-    return () => {
-      document.removeEventListener("visibilitychange", onVisibility);
-      window.removeEventListener("pagehide", flush);
-      flush();
-    };
-  }, []);
+  const { text, setText, state, error } = useDraft(promptId, draft);
 
   const words = countWords(text);
   const hasHints = ideas.length > 0 || usefulWords.length > 0;
@@ -189,11 +124,7 @@ export function WritingEditor({
           lang="en"
           value={text}
           maxLength={MAX_WRITING_LENGTH}
-          onChange={(event) => {
-            latest.current = event.target.value;
-            setText(event.target.value);
-            setState("unsaved");
-          }}
+          onChange={(event) => setText(event.target.value)}
           placeholder="Viết bài bằng tiếng Anh ở đây…"
           autoCapitalize="sentences"
           spellCheck={false}
@@ -209,10 +140,3 @@ export function WritingEditor({
     </div>
   );
 }
-
-const SAVE_LABELS: Record<SaveState, string> = {
-  saved: "Đã lưu",
-  unsaved: "Chưa lưu",
-  saving: "Đang lưu…",
-  failed: "Chưa lưu được",
-};
