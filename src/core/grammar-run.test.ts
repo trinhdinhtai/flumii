@@ -51,6 +51,7 @@ describe("Doing a Grammar Lesson's exercises", () => {
 
     const run = await core.startGrammarRun(learnerId, slug);
 
+    expect((await core.grammarLesson(slug))!.exerciseCount).toBe(3);
     expect(run!.exercises.map(({ prompt, options, answered }) => ({ prompt, options: [...options].sort(), answered }))).toEqual([
       { prompt: "She ___ a teacher.", options: ["am", "are", "be", "is"], answered: null },
       { prompt: "They ___ here.", options: ["am", "are", "be", "is"], answered: null },

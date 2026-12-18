@@ -1,4 +1,4 @@
-import { and, asc, eq } from "drizzle-orm";
+import { and, asc, count, eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
 import type { GrammarLevel } from "./grammar-lesson";
@@ -33,6 +33,8 @@ export type GrammarLessonToStudy = {
   level: GrammarLevel;
   explanation: string;
   examples: GrammarExampleToStudy[];
+  /** How many Grammar Exercises it has, to do in a Grammar Run. */
+  exerciseCount: number;
 };
 
 const published = eq(schema.grammarLesson.state, "published");
@@ -93,6 +95,10 @@ export function grammar({ db }: Pick<CoreDeps, "db">) {
         .from(schema.grammarExample)
         .where(eq(schema.grammarExample.lessonId, lesson.id))
         .orderBy(asc(schema.grammarExample.position));
+      const [{ exerciseCount }] = await db
+        .select({ exerciseCount: count() })
+        .from(schema.grammarExercise)
+        .where(eq(schema.grammarExercise.lessonId, lesson.id));
       const { slug: found, title, level, explanation } = lesson;
       return {
         slug: found,
@@ -103,6 +109,7 @@ export function grammar({ db }: Pick<CoreDeps, "db">) {
           parts: boldRuns(english),
           ...example,
         })),
+        exerciseCount,
       };
     },
   };
