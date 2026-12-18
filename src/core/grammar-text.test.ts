@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { explanationSections, lessonSummary } from "./grammar-text";
+import { explanationSections, lessonFormula, lessonSummary } from "./grammar-text";
 
 const plain = (text: string) => [{ text, bold: false }];
 
@@ -105,5 +105,14 @@ describe("A Grammar Lesson's explanation", () => {
   it("is summed up by the first sentence of its first paragraph, past any heading", () => {
     expect(lessonSummary("## Khi nào dùng\n- mục\n\nDùng **to be** để nói. Câu hai.")).toBe("Dùng to be để nói.");
     expect(lessonSummary("- chỉ có danh sách")).toBe("");
+  });
+
+  it("shows on the path by the first line of its first formula, with its bold words", () => {
+    expect(lessonFormula("Mở đầu.\n\n## Cấu trúc\n> Chủ ngữ + **can** + động từ\n> Phủ định: **can't**\n\n> Sau")).toEqual([
+      { text: "Chủ ngữ + ", bold: false },
+      { text: "can", bold: true },
+      { text: " + động từ", bold: false },
+    ]);
+    expect(lessonFormula("Không có công thức.")).toBeNull();
   });
 });

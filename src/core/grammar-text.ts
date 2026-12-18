@@ -24,6 +24,13 @@ export function lessonSummary(explanation: string): string {
   return paragraph.split(/(?<=[.!?…])\s/)[0];
 }
 
+/** The sentence pattern a lesson teaches, as the path shows it: the first line of its `explanation`'s first formula, or null when it has none. */
+export function lessonFormula(explanation: string): ExamplePart[] | null {
+  const line = explanation.split(/\r?\n/).find((text) => text.startsWith("> "));
+  const pattern = line?.slice(2).trim();
+  return pattern ? boldRuns(pattern) : null;
+}
+
 /**
  * A piece of an explanation: a paragraph; a list, from lines starting
  * "- "; a list whose every item reads "left → right", as a table of

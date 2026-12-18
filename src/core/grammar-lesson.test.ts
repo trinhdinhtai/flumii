@@ -228,11 +228,11 @@ describe("Studying grammar", () => {
       {
         level: "A1",
         lessons: [
-          { slug: "thi-hien-tai-don-a1", title: "Thì hiện tại đơn", summary: "Dùng cho thói quen." },
-          { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Dùng cho thói quen." },
+          { slug: "thi-hien-tai-don-a1", title: "Thì hiện tại đơn", summary: "Dùng cho thói quen.", formula: null },
+          { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Dùng cho thói quen.", formula: null },
         ],
       },
-      { level: "A2", lessons: [{ slug: "cau-bi-dong-a2", title: "Câu bị động", summary: "Dùng cho thói quen." }] },
+      { level: "A2", lessons: [{ slug: "cau-bi-dong-a2", title: "Câu bị động", summary: "Dùng cho thói quen.", formula: null }] },
     ]);
   });
 
@@ -245,7 +245,7 @@ describe("Studying grammar", () => {
     });
     const [{ lessons }] = await core.grammarPath();
     expect(lessons).toEqual([
-      { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Động từ to be nghĩa là \"là, ở\"." },
+      { slug: "dong-tu-to-be-a1", title: "Động từ to be", summary: "Động từ to be nghĩa là \"là, ở\".", formula: null },
     ]);
   });
 
