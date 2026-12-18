@@ -2,16 +2,39 @@
 
 import { WRITING_TYPE_ICONS } from "@/app/hoc/luyen-viet/type-icons";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useTransition } from "react";
+import { createContext, type ReactNode, useContext, useTransition } from "react";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { FadeScrollArea } from "@/components/fade-scroll-area";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { WRITING_LEVELS, WRITING_TYPES, type WritingLevel, type WritingTypeKey } from "@/core";
 import { WRITING_FILTER_COOKIES } from "@/app/hoc/luyen-viet/labels";
+import { cn } from "@/lib/utils";
 
 const MODES = WRITING_TYPES.map((type) => ({ value: type.key as WritingTypeKey, label: type.name }));
 
 const LEVELS = WRITING_LEVELS.map((level) => ({ value: level, label: `Trình độ ${level}` }));
+
+/** The list's one transition, so picking a mode or a level dims the list it changes. */
+const ChoiceTransition = createContext<ReturnType<typeof useTransition> | null>(null);
+
+/** Holds the transition the mode and level pickers below it share with the list. */
+export function WritingChoices({ children }: { children: ReactNode }) {
+  const transition = useTransition();
+  return <ChoiceTransition value={transition}>{children}</ChoiceTransition>;
+}
+
+/** The list the pickers change: dimmed, and busy for screen readers, until the new one is in. */
+export function ChoiceResults({ children }: { children: ReactNode }) {
+  const [pending] = useContext(ChoiceTransition) ?? [false];
+  return (
+    <div
+      aria-busy={pending}
+      className={cn("flex flex-col gap-6 transition-opacity duration-200", pending && "opacity-50")}
+    >
+      {children}
+    </div>
+  );
+}
 
 /**
  * Sets the search param `name` of the page's URL, and keeps it as the
@@ -21,7 +44,8 @@ function useChoose() {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  const [pending, startTransition] = useTransition();
+  const own = useTransition();
+  const [pending, startTransition] = useContext(ChoiceTransition) ?? own;
 
   function choose(name: keyof typeof WRITING_FILTER_COOKIES, value: string) {
     // A year, so the list opens on it the next time too; the page reads it when the URL has none.
@@ -73,8 +97,6 @@ export function ModePicker({
             <ToggleGroupItem
               key={item.value}
               value={item.value}
-              // A mode without prompts here cannot be picked, unless it is the one shown.
-              disabled={count === 0 && item.value !== mode}
               // Tabs: the chosen mode underlined in amber, on the row's own rule.
               className="-mb-px h-11 shrink-0 rounded-none border-b-2 border-transparent px-3 text-muted-foreground hover:bg-transparent hover:text-foreground aria-pressed:border-primary aria-pressed:bg-transparent aria-pressed:text-foreground"
             >

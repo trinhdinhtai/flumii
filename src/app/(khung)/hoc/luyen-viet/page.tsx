@@ -34,7 +34,7 @@ import {
 } from "@/app/hoc/luyen-viet/labels";
 import { WRITING_TOPIC_ICONS } from "@/app/hoc/luyen-viet/topic-icons";
 import { WRITING_TYPE_ICONS } from "@/app/hoc/luyen-viet/type-icons";
-import { LevelFilter, ModePicker } from "./writing-filters";
+import { ChoiceResults, LevelFilter, ModePicker, WritingChoices } from "./writing-filters";
 
 export const metadata: Metadata = { title: "Luyện viết · Flumii" };
 
@@ -101,66 +101,73 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
         <div className="flex min-w-0 flex-col gap-8">
           <QuickStart latest={latest} prompts={everyPrompt} level={level} sentences={sentences} />
           <section aria-labelledby="chon-chu-de" className="@container flex min-w-0 flex-col gap-6">
-            <ModePicker mode={type} counts={counts} />
-            <div className="flex flex-col gap-1">
-              <div className="flex items-center justify-between gap-3">
-                {/* Dịch câu is practised by topic; the other modes by đề. */}
-                <h2 id="chon-chu-de" className="text-lg font-semibold tracking-tight">
-                  {type === "dich-cau" ? "Chọn chủ đề" : "Chọn đề"}
-                </h2>
-                <LevelFilter level={level} />
+            <WritingChoices>
+              <ModePicker mode={type} counts={counts} />
+              <div className="flex flex-col gap-1">
+                <div className="flex items-center justify-between gap-3">
+                  {/* Dịch câu is practised by topic; the other modes by đề. */}
+                  <h2 id="chon-chu-de" className="text-lg font-semibold tracking-tight">
+                    {type === "dich-cau" ? "Chọn chủ đề" : "Chọn đề"}
+                  </h2>
+                  <LevelFilter level={level} />
+                </div>
+                <p className="text-sm text-pretty text-muted-foreground">{WRITING_TYPE_DESCRIPTIONS[type]}</p>
               </div>
-              <p className="text-sm text-pretty text-muted-foreground">{WRITING_TYPE_DESCRIPTIONS[type]}</p>
-            </div>
-            {prompts.length === 0 ? (
-              <div className="flex flex-col items-center gap-2 rounded-2xl px-6 py-12 text-center ring-1 ring-foreground/10">
-                <PenLine aria-hidden className="size-8 text-muted-foreground" />
-                <p className="font-medium">Chưa có đề viết nào ở đây</p>
-                <p className="max-w-sm text-sm text-muted-foreground">
-                  Hãy chọn chế độ hoặc trình độ khác. Đề mới sẽ được thêm dần.
-                </p>
-              </div>
-            ) : type === "dich-cau" ? (
-              <ul aria-label="Chủ đề" className={TOPIC_GRID}>
-                {WRITING_TOPICS.map((topic) => {
-                  const ofTopic = prompts.filter((prompt) => prompt.topic === topic.key);
-                  if (ofTopic.length === 0) return null;
-                  return (
-                    <li key={topic.key}>
-                      <TopicCard
-                        topic={topic.key}
-                        count={ofTopic.length}
-                        written={ofTopic.filter((prompt) => prompt.status === "writing").length}
-                        level={level}
-                      />
-                    </li>
-                  );
-                })}
-              </ul>
-            ) : (
-              // By topic in its fixed order; prompts by level within.
-              WRITING_TOPICS.map((topic) => {
-                const ofTopic = prompts.filter((prompt) => prompt.topic === topic.key);
-                if (ofTopic.length === 0) return null;
-                const topicId = `chu-de-${topic.key}`;
-                return (
-                  <div key={topic.key} role="group" aria-labelledby={topicId} className="flex flex-col gap-2.5">
-                    <h3 id={topicId} className="flex items-center gap-2.5 text-sm font-medium">
-                      <TopicIconTile topic={topic.key} className="size-7 rounded-lg" />
-                      {topic.name}
-                      <span className="font-normal text-muted-foreground tabular-nums">{ofTopic.length}</span>
-                    </h3>
-                    <ul className="divide-y divide-foreground/10 overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10">
-                      {ofTopic.map((prompt) => (
-                        <li key={prompt.id}>
-                          <PromptRow prompt={prompt} />
-                        </li>
-                      ))}
-                    </ul>
+              <ChoiceResults>
+                {prompts.length === 0 ? (
+                  // Every mode can be picked: one without prompts at this level says so here.
+                  <div className="flex flex-col items-center gap-2 rounded-2xl px-6 py-12 text-center ring-1 ring-foreground/10">
+                    <PenLine aria-hidden className="size-8 text-muted-foreground" />
+                    <p className="font-medium">
+                      Chưa có đề {WRITING_TYPE_NAMES[type]} ở trình độ {level}
+                    </p>
+                    <p className="max-w-sm text-sm text-muted-foreground">
+                      Hãy chọn trình độ khác. Đề mới sẽ được thêm dần.
+                    </p>
                   </div>
-                );
-              })
-            )}
+                ) : type === "dich-cau" ? (
+                  <ul aria-label="Chủ đề" className={TOPIC_GRID}>
+                    {WRITING_TOPICS.map((topic) => {
+                      const ofTopic = prompts.filter((prompt) => prompt.topic === topic.key);
+                      if (ofTopic.length === 0) return null;
+                      return (
+                        <li key={topic.key}>
+                          <TopicCard
+                            topic={topic.key}
+                            count={ofTopic.length}
+                            written={ofTopic.filter((prompt) => prompt.status === "writing").length}
+                            level={level}
+                          />
+                        </li>
+                      );
+                    })}
+                  </ul>
+                ) : (
+                  // By topic in its fixed order; prompts by level within.
+                  WRITING_TOPICS.map((topic) => {
+                    const ofTopic = prompts.filter((prompt) => prompt.topic === topic.key);
+                    if (ofTopic.length === 0) return null;
+                    const topicId = `chu-de-${topic.key}`;
+                    return (
+                      <div key={topic.key} role="group" aria-labelledby={topicId} className="flex flex-col gap-2.5">
+                        <h3 id={topicId} className="flex items-center gap-2.5 text-sm font-medium">
+                          <TopicIconTile topic={topic.key} className="size-7 rounded-lg" />
+                          {topic.name}
+                          <span className="font-normal text-muted-foreground tabular-nums">{ofTopic.length}</span>
+                        </h3>
+                        <ul className="divide-y divide-foreground/10 overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10">
+                          {ofTopic.map((prompt) => (
+                            <li key={prompt.id}>
+                              <PromptRow prompt={prompt} />
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    );
+                  })
+                )}
+              </ChoiceResults>
+            </WritingChoices>
           </section>
         </div>
         <WritingProgress type={type} level={level} prompts={everyPrompt} />
@@ -274,7 +281,8 @@ function QuickStart({
   /** How many Dịch câu sentences there are at the chosen level. */
   sentences: number;
 }) {
-  const topicWritten = latest?.type === "dich-cau" ? sentencesWritten(prompts, latest.topic) : undefined;
+  const topicWritten =
+    latest?.type === "dich-cau" ? sentencesWritten(prompts, latest.topic, latest.level) : undefined;
   return (
     <section className="flex flex-col gap-5 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 sm:p-6">
       <PageHeader />
@@ -294,10 +302,11 @@ function QuickStart({
           {latest &&
             (latest.type === "dich-cau" ? (
               <ActionRow
-                href={sentencePath(latest.topic)}
+                // The run the sentence under way is in: its topic at its level, opened on it.
+                href={sentencePath(latest.topic, latest.id, latest.level)}
                 primary
                 icon={PenLine}
-                title={`Viết tiếp: ${WRITING_TOPIC_NAMES[latest.topic]}`}
+                title={`Viết tiếp: ${WRITING_TOPIC_NAMES[latest.topic]} - ${latest.level}`}
                 count={`${topicWritten!.written}/${topicWritten!.count} câu`}
               />
             ) : (
@@ -315,9 +324,11 @@ function QuickStart({
   );
 }
 
-/** How many Dịch câu sentences `topic` has, at every level, and how many are under way. */
-function sentencesWritten(prompts: WritingPromptToWrite[], topic: WritingTopicKey) {
-  const sentences = prompts.filter((prompt) => prompt.type === "dich-cau" && prompt.topic === topic);
+/** How many Dịch câu sentences `topic` has at `level`, and how many are under way. */
+function sentencesWritten(prompts: WritingPromptToWrite[], topic: WritingTopicKey, level: WritingLevel) {
+  const sentences = prompts.filter(
+    (prompt) => prompt.type === "dich-cau" && prompt.topic === topic && prompt.level === level,
+  );
   return {
     count: sentences.length,
     written: sentences.filter((prompt) => prompt.status === "writing").length,
