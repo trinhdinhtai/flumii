@@ -252,6 +252,7 @@ describe("Dịch câu sentences of a topic", () => {
       {
         id: a2,
         level: "A2",
+        topic: "du-lich",
         vietnamese: "Chúng tôi đã đặt khách sạn.",
         minWords: 5,
         maxWords: 12,
@@ -276,6 +277,37 @@ describe("Dịch câu sentences of a topic", () => {
 
     expect(await core.writingSentences(minh.id, { topic: "du-lich", level: "A2" })).toEqual([
       expect.objectContaining({ id: a2, draft: "" }),
+    ]);
+  });
+});
+
+describe("Random Dịch câu sentences", () => {
+  it("are published Dịch câu prompts of any topic, those not yet written first", async () => {
+    const { core, operator, learnerId, publish } = await withLearner();
+    const sentence = { type: "dich-cau", topic: "du-lich", minWords: 5, maxWords: 12, ideas: [], usefulWords: [] } as const;
+    const written = await publish({ ...sentence, english: "We booked a hotel." });
+    const travel = await publish({ ...sentence, english: "The flight was late." });
+    const food = await publish({ ...sentence, topic: "am-thuc", english: "I like pho." });
+    await publish({ type: "toeic-writing", topic: "du-lich" });
+    await operator.createWritingPrompt({ ...anEmail, ...sentence, english: "A draft." });
+    await core.saveWritingDraft(learnerId, written, "We booked a hotel");
+
+    const some = await core.randomWritingSentences(learnerId, { count: 2 });
+    expect(some.map((s) => s.id).sort()).toEqual([travel, food].sort());
+
+    const all = await core.randomWritingSentences(learnerId, { count: 10 });
+    expect(all).toHaveLength(3);
+    expect(all[2]).toEqual(expect.objectContaining({ id: written, draft: "We booked a hotel" }));
+    expect(JSON.stringify(all)).not.toContain("booked a hotel.");
+  });
+
+  it("are filtered by level", async () => {
+    const { core, learnerId, publish } = await withLearner();
+    const a2 = await publish({ type: "dich-cau", topic: "du-lich" });
+    await publish({ type: "dich-cau", topic: "am-thuc", level: "B1" });
+
+    expect(await core.randomWritingSentences(learnerId, { count: 10, level: "A2" })).toEqual([
+      expect.objectContaining({ id: a2 }),
     ]);
   });
 });

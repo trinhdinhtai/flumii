@@ -46,7 +46,7 @@ export type OpenedWritingPrompt = Omit<WritingPrompt, "state"> & {
  */
 export type WritingSentence = Pick<
   WritingPrompt,
-  "id" | "level" | "vietnamese" | "minWords" | "maxWords" | "ideas" | "usefulWords"
+  "id" | "level" | "topic" | "vietnamese" | "minWords" | "maxWords" | "ideas" | "usefulWords"
 > & {
   /** What the Learner wrote and has not submitted; "" before they write. */
   draft: string;
@@ -55,6 +55,12 @@ export type WritingSentence = Pick<
 /** Which sentences to translate: a topic's, at one level or all. */
 export type WritingSentencesFilter = {
   topic: WritingTopicKey;
+  level?: WritingLevel;
+};
+
+/** How many random sentences to give, and at which level or all. */
+export type RandomWritingSentencesFilter = {
+  count: number;
   level?: WritingLevel;
 };
 
@@ -80,6 +86,16 @@ export class WritingTooLongError extends Error {
   }
 }
 
+/** A published Dịch câu prompt. */
+function sentenceToWrite() {
+  return and(eq(schema.writingPrompt.state, "published"), eq(schema.writingPrompt.type, "dich-cau"));
+}
+
+/** A sentence's row with "" for a Writing not started. */
+function withDraft<T extends { draft: string | null }>(row: T): T & { draft: string } {
+  return { ...row, draft: row.draft ?? "" };
+}
+
 export function writings({ db, clock }: CoreDeps) {
   /** The Learner's Writing in progress for `promptId`. */
   const inProgress = (learnerId: string, promptId: string | typeof schema.writingPrompt.id) =>
@@ -88,6 +104,26 @@ export function writings({ db, clock }: CoreDeps) {
       eq(schema.writing.promptId, promptId),
       isNull(schema.writing.completedAt),
     );
+
+  /** A Dịch câu prompt's fields as a Learner translates it, with their Writing in progress. */
+  function selectSentences(learnerId: string) {
+    const prompt = schema.writingPrompt;
+    return db
+      .select({
+        id: prompt.id,
+        level: prompt.level,
+        topic: prompt.topic,
+        vietnamese: prompt.vietnamese,
+        minWords: prompt.minWords,
+        maxWords: prompt.maxWords,
+        ideas: prompt.ideas,
+        usefulWords: prompt.usefulWords,
+        draft: schema.writing.draft,
+      })
+      .from(prompt)
+      .leftJoin(schema.writing, inProgress(learnerId, prompt.id))
+      .$dynamic();
+  }
 
   return {
     /**
@@ -203,29 +239,32 @@ export function writings({ db, clock }: CoreDeps) {
       filter: WritingSentencesFilter,
     ): Promise<WritingSentence[]> {
       const prompt = schema.writingPrompt;
-      const rows = await db
-        .select({
-          id: prompt.id,
-          level: prompt.level,
-          vietnamese: prompt.vietnamese,
-          minWords: prompt.minWords,
-          maxWords: prompt.maxWords,
-          ideas: prompt.ideas,
-          usefulWords: prompt.usefulWords,
-          draft: schema.writing.draft,
-        })
-        .from(prompt)
-        .leftJoin(schema.writing, inProgress(learnerId, prompt.id))
+      const rows = await selectSentences(learnerId)
         .where(
           and(
-            eq(prompt.state, "published"),
-            eq(prompt.type, "dich-cau"),
+            sentenceToWrite(),
             eq(prompt.topic, filter.topic),
             filter.level ? eq(prompt.level, filter.level) : undefined,
           ),
         )
         .orderBy(asc(prompt.level), asc(prompt.position));
-      return rows.map((row) => ({ ...row, draft: row.draft ?? "" }));
+      return rows.map(withDraft);
+    },
+
+    /**
+     * Up to `count` published Dịch câu prompts of any topic, in random
+     * order, those the Learner has not written yet first.
+     */
+    async randomWritingSentences(
+      learnerId: string,
+      filter: RandomWritingSentencesFilter,
+    ): Promise<WritingSentence[]> {
+      const prompt = schema.writingPrompt;
+      const rows = await selectSentences(learnerId)
+        .where(and(sentenceToWrite(), filter.level ? eq(prompt.level, filter.level) : undefined))
+        .orderBy(sql`${schema.writing.draft} is not null`, sql`random()`)
+        .limit(filter.count);
+      return rows.map(withDraft);
     },
   };
 }

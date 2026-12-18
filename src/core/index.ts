@@ -429,6 +429,7 @@ export { countWords } from "./word-count";
 export { MAX_WRITING_LENGTH, WritingPromptNotFoundError, WritingTooLongError } from "./writing";
 export type {
   OpenedWritingPrompt,
+  RandomWritingSentencesFilter,
   WritingPromptsToWriteFilter,
   WritingSentence,
   WritingSentencesFilter,
