@@ -23,10 +23,31 @@ export type GrammarExampleInput = {
   vietnamese: string;
 };
 
+/** How many options a multiple choice Grammar Exercise has. */
+export const CHOICE_OPTIONS = 4;
+
+/**
+ * A Grammar Exercise as an Operator writes it. Only multiple choice for
+ * now: its options, `answer` the index of the right one.
+ */
+export type GrammarExerciseInput = {
+  kind: "choice";
+  prompt: string;
+  options: readonly string[];
+  answer: number;
+  /** Why the answer is right, in Vietnamese, shown once answered. */
+  explanation: string;
+};
+
+/** A Grammar Exercise as an Operator reads it. */
+export type GrammarExercise = GrammarExerciseInput & { position: number; options: string[] };
+
 /** Everything an Operator writes for a Grammar Lesson, saved in one go. */
 export type GrammarLessonInput = GrammarLessonDetails & {
   explanation: string;
   examples: readonly GrammarExampleInput[];
+  /** Its Grammar Exercises in order; none when left out. */
+  exercises?: readonly GrammarExerciseInput[];
 };
 
 /** An example sentence as an Operator reads it, with its audio URLs, null until made. */
@@ -53,6 +74,7 @@ export type GrammarLesson = {
   state: GrammarLessonState;
   explanation: string;
   examples: GrammarExample[];
+  exercises: GrammarExercise[];
 };
 
 const EXAMPLE_PARTS = ["english", "vietnamese", "audioUk", "audioUs"] as const;
@@ -63,7 +85,11 @@ export type GrammarExamplePart = (typeof EXAMPLE_PARTS)[number];
 export type GrammarPublishBlocker =
   | { kind: "no-explanation" }
   | { kind: "no-examples" }
-  | { kind: "incomplete-example"; position: number; missing: GrammarExamplePart[] };
+  | { kind: "incomplete-example"; position: number; missing: GrammarExamplePart[] }
+  | { kind: "incomplete-exercise"; position: number; missing: GrammarExerciseText[] };
+
+/** A text of a Grammar Exercise a published Grammar Lesson needs: "options" when any option is blank. */
+export type GrammarExerciseText = "prompt" | "options" | "explanation";
 
 export type GrammarPublishResult =
   | { published: true }
@@ -80,6 +106,21 @@ export class GrammarExampleError extends Error {
   constructor(public readonly positions: number[]) {
     super(`The bold marks of example sentences ${positions.join(", ")} are not paired`);
     this.name = "GrammarExampleError";
+  }
+}
+
+/**
+ * What is wrong with how a Grammar Exercise is made: a multiple choice one
+ * without four options, with an answer that is not one of them, or with
+ * two options alike, so that more than one would be right.
+ */
+export type GrammarExerciseProblem = "option-count" | "answer" | "same-options";
+
+/** Thrown when Grammar Exercises are not made as their kind needs. */
+export class GrammarExerciseError extends Error {
+  constructor(public readonly problems: { position: number; problem: GrammarExerciseProblem }[]) {
+    super(`Grammar Exercises ${problems.map((p) => `${p.position} (${p.problem})`).join(", ")} are not made right`);
+    this.name = "GrammarExerciseError";
   }
 }
 
@@ -120,11 +161,13 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
      * while it says the same words, wherever it moves; one that says
      * other words has none. A new level puts the lesson at its end, and a
      * new title or level gives it a new slug. Throws GrammarExampleError
-     * when an example's `**` marks are not paired.
+     * when an example's `**` marks are not paired, and GrammarExerciseError
+     * when an exercise is not made as its kind needs.
      */
     async saveGrammarLesson(id: string, input: GrammarLessonInput): Promise<void> {
       const details = checkDetails(input);
       const examples = checkExamples(input.examples);
+      const exercises = checkExercises(input.exercises ?? []);
       await db.transaction(async (tx) => {
         const old = await requireDraft(tx, id);
         const moved = old.level !== details.level;
@@ -151,15 +194,31 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
           ]),
         );
         await tx.delete(schema.grammarExample).where(eq(schema.grammarExample.lessonId, id));
-        if (examples.length === 0) return;
-        await tx.insert(schema.grammarExample).values(
-          examples.map((example, position) => ({
-            ...example,
-            ...heard.get(spokenExample(example.english)),
-            lessonId: id,
-            position,
-          })),
-        );
+        if (examples.length > 0) {
+          await tx.insert(schema.grammarExample).values(
+            examples.map((example, position) => ({
+              ...example,
+              ...heard.get(spokenExample(example.english)),
+              lessonId: id,
+              position,
+            })),
+          );
+        }
+
+        // A draft has no Grammar Runs, so its exercises can be written anew.
+        await tx.delete(schema.grammarExercise).where(eq(schema.grammarExercise.lessonId, id));
+        if (exercises.length > 0) {
+          await tx.insert(schema.grammarExercise).values(
+            exercises.map(({ kind, prompt, options, answer, explanation }, position) => ({
+              lessonId: id,
+              position,
+              kind,
+              prompt,
+              data: { kind, options, answer },
+              explanation,
+            })),
+          );
+        }
       });
     },
 
@@ -244,7 +303,7 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
         if (!row) throw new Error(`No Grammar Lesson "${id}"`);
         if (row.state === "published") return { published: true };
 
-        const reasons = publishBlockers(row.explanation, await readExamples(tx, id));
+        const reasons = publishBlockers(row.explanation, await readExamples(tx, id), await readExercises(tx, id));
         if (reasons.length > 0) return { published: false, reasons };
         await tx
           .update(schema.grammarLesson)
@@ -286,7 +345,7 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
         .from(schema.grammarLesson)
         .where(eq(schema.grammarLesson.id, id));
       if (!row) return null;
-      return { ...row, examples: await readExamples(db, id) };
+      return { ...row, examples: await readExamples(db, id), exercises: await readExercises(db, id) };
     },
   };
 }
@@ -302,8 +361,12 @@ function audioKey(spoken: string, accent: Accent): string {
   return `grammar/${accent}/${hash}.mp3`;
 }
 
-/** Why a Grammar Lesson with `explanation` and `examples` cannot be published yet. */
-function publishBlockers(explanation: string, examples: GrammarExample[]): GrammarPublishBlocker[] {
+/** Why a Grammar Lesson with `explanation`, `examples` and `exercises` cannot be published yet. */
+function publishBlockers(
+  explanation: string,
+  examples: GrammarExample[],
+  exercises: GrammarExercise[],
+): GrammarPublishBlocker[] {
   const reasons: GrammarPublishBlocker[] = [];
   if (!explanation) reasons.push({ kind: "no-explanation" });
   if (examples.length === 0) reasons.push({ kind: "no-examples" });
@@ -311,7 +374,41 @@ function publishBlockers(explanation: string, examples: GrammarExample[]): Gramm
     const missing = EXAMPLE_PARTS.filter((part) => !example[part]);
     if (missing.length > 0) reasons.push({ kind: "incomplete-example", position: example.position, missing });
   }
+  for (const exercise of exercises) {
+    const missing: GrammarExerciseText[] = [];
+    if (!exercise.prompt) missing.push("prompt");
+    if (exercise.options.some((option) => !option)) missing.push("options");
+    if (!exercise.explanation) missing.push("explanation");
+    if (missing.length > 0) reasons.push({ kind: "incomplete-exercise", position: exercise.position, missing });
+  }
   return reasons;
+}
+
+/**
+ * `exercises` tidied. Blank text is kept, as it only stops publishing.
+ * Throws GrammarExerciseError listing every exercise not made as its kind needs.
+ */
+function checkExercises(exercises: readonly GrammarExerciseInput[]): Omit<GrammarExercise, "position">[] {
+  const problems: { position: number; problem: GrammarExerciseProblem }[] = [];
+  const tidied = exercises.map((exercise, position) => {
+    if (exercise.kind !== "choice") throw new Error(`No Grammar Exercise kind "${exercise.kind}"`);
+    const options = exercise.options.map(tidyLine);
+    // Lowercased here: the same words in another case would be two right answers.
+    const said = options.filter(Boolean).map((option) => option.toLowerCase());
+    if (options.length !== CHOICE_OPTIONS) problems.push({ position, problem: "option-count" });
+    else if (!Number.isInteger(exercise.answer) || exercise.answer < 0 || exercise.answer >= options.length) {
+      problems.push({ position, problem: "answer" });
+    } else if (new Set(said).size !== said.length) problems.push({ position, problem: "same-options" });
+    return {
+      kind: exercise.kind,
+      prompt: tidyLine(exercise.prompt),
+      options,
+      answer: exercise.answer,
+      explanation: tidyLine(exercise.explanation),
+    };
+  });
+  if (problems.length > 0) throw new GrammarExerciseError(problems);
+  return tidied;
 }
 
 function checkDetails(input: GrammarLessonDetails): GrammarLessonDetails {
@@ -385,4 +482,25 @@ async function readExamples(db: Db, lessonId: string): Promise<GrammarExample[]>
     .from(schema.grammarExample)
     .where(eq(schema.grammarExample.lessonId, lessonId))
     .orderBy(asc(schema.grammarExample.position));
+}
+
+async function readExercises(db: Db, lessonId: string): Promise<GrammarExercise[]> {
+  const rows = await db
+    .select({
+      position: schema.grammarExercise.position,
+      prompt: schema.grammarExercise.prompt,
+      data: schema.grammarExercise.data,
+      explanation: schema.grammarExercise.explanation,
+    })
+    .from(schema.grammarExercise)
+    .where(eq(schema.grammarExercise.lessonId, lessonId))
+    .orderBy(asc(schema.grammarExercise.position));
+  return rows.map(({ position, prompt, data, explanation }) => ({
+    position,
+    kind: data.kind,
+    prompt,
+    options: data.options,
+    answer: data.answer,
+    explanation,
+  }));
 }

@@ -390,12 +390,18 @@ export type { SongLessonInput } from "./song-lesson";
 export { songLineClips, songStartProblems } from "./song-timing";
 export type { SongLineClip, SongStartProblem } from "./song-timing";
 export {
+  CHOICE_OPTIONS,
   GRAMMAR_LEVELS,
   GrammarExampleError,
+  GrammarExerciseError,
   GrammarLessonNotDraftError,
 } from "./grammar-lesson";
 export type {
   GrammarExample,
+  GrammarExercise,
+  GrammarExerciseInput,
+  GrammarExerciseProblem,
+  GrammarExerciseText,
   GrammarExampleInput,
   GrammarLesson,
   GrammarLessonDetails,

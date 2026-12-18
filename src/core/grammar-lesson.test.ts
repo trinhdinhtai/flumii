@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   GrammarExampleError,
+  GrammarExerciseError,
   GrammarLessonNotDraftError,
   NotOperatorError,
   TtsNotConfiguredError,
@@ -287,3 +288,78 @@ describe("Studying grammar", () => {
     expect(await core.grammarLesson("khong-co-bai-nay")).toBeNull();
   });
 });
+
+describe("Writing a Grammar Lesson's exercises", () => {
+  it("saves multiple choice exercises, tidied, in the order given", async () => {
+    const { operator, id } = await withDraft();
+
+    await operator.saveGrammarLesson(id, {
+      ...blank,
+      exercises: [
+        choice("She ___ a teacher.", [" is ", "am", "are", "be"], 0, " Chủ ngữ số ít  dùng is. "),
+        choice("They ___ here.", ["is", "am", "are", "be"], 2),
+      ],
+    });
+
+    expect((await operator.getGrammarLesson(id))!.exercises).toEqual([
+      {
+        position: 0,
+        kind: "choice",
+        prompt: "She ___ a teacher.",
+        options: ["is", "am", "are", "be"],
+        answer: 0,
+        explanation: "Chủ ngữ số ít dùng is.",
+      },
+      {
+        position: 1,
+        kind: "choice",
+        prompt: "They ___ here.",
+        options: ["is", "am", "are", "be"],
+        answer: 2,
+        explanation: "Giải thích.",
+      },
+    ]);
+  });
+
+  it("refuses an exercise without four options or without exactly one right answer", async () => {
+    const { operator, id } = await withDraft();
+
+    await expect(
+      operator.saveGrammarLesson(id, {
+        ...blank,
+        exercises: [
+          choice("Fine.", ["a", "b", "c", "d"], 3),
+          choice("Three options.", ["a", "b", "c"], 0),
+          choice("No right answer.", ["a", "b", "c", "d"], 4),
+          choice("Two alike.", ["is", "Is ", "am", "are"], 0),
+        ],
+      }),
+    ).rejects.toThrow(
+      new GrammarExerciseError([
+        { position: 1, problem: "option-count" },
+        { position: 2, problem: "answer" },
+        { position: 3, problem: "same-options" },
+      ]),
+    );
+    expect((await operator.getGrammarLesson(id))!.exercises).toEqual([]);
+  });
+
+  it("refuses to publish while an exercise is missing its prompt, an option or its explanation", async () => {
+    const { wordAudio } = createFakeWordAudio();
+    const { operator, id } = await withDraft(undefined, wordAudio);
+    await operator.saveGrammarLesson(id, {
+      ...complete,
+      exercises: [choice("She ___ here.", ["is", "am", "are", "be"], 0), choice("", ["is", "", "are", "be"], 0, "")],
+    });
+    await operator.generateGrammarAudio(id);
+
+    expect(await operator.publishGrammarLesson(id)).toEqual({
+      published: false,
+      reasons: [{ kind: "incomplete-exercise", position: 1, missing: ["prompt", "options", "explanation"] }],
+    });
+  });
+});
+
+function choice(prompt: string, options: string[], answer: number, explanation = "Giải thích.") {
+  return { kind: "choice", prompt, options, answer, explanation } as const;
+}
