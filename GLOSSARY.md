@@ -292,6 +292,8 @@ _Tránh_: Accepted Translation (chỉ dùng cho Luyện dịch).
 
 Nhóm các **Writing Prompt** cùng kiểu bài, tức chế độ luyện viết. Đây là danh sách cố định: Dịch câu, Dịch đoạn, TOEIC Writing, IELTS Writing; **Operator** chỉ chọn, không thêm hay sửa. Mỗi dạng có cách soạn đề và cách nhận xét riêng, ví dụ đề TOEIC Writing viết email thì xét cả cách mở đầu và kết thư. Writing Type nói về kiểu bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
 
+Dịch câu khác ba dạng còn lại ở cách Learner chọn và làm: mỗi đề Dịch câu là một câu, Learner thấy câu tiếng Việt và viết câu tiếng Anh; câu tiếng Anh của đề là bản tham khảo, Learner không thấy khi đang viết. Learner không chọn từng câu mà chọn một chủ đề (và có thể một trình độ), rồi viết lần lượt các câu của chủ đề đó trên cùng một màn. Mỗi câu vẫn là một Writing Prompt và mỗi bài dịch vẫn là một **Writing**. Câu tiếng Anh của đề là đáp án mẫu đầu tiên, và một câu nộp được chấm Đúng hay Sai (ADR 0015).
+
 _Tránh_: chủ đề.
 
 ## Writing Prompt (Đề viết)
@@ -308,6 +310,6 @@ _Tránh_: Essay, bài luận.
 
 ## Writing Feedback (Nhận xét)
 
-Phần AI trả về cho một lần nộp **Writing**, bằng tiếng Việt: các chỗ sửa (đoạn sai, cách sửa, loại lỗi ngữ pháp, từ vựng, chính tả hay dấu câu, kèm giải thích ngắn), một nhận xét chung và một bản viết lại tự nhiên hơn mà vẫn giữ ý của Learner. Nhận xét theo trình độ của **Writing Prompt**: mọi lỗi sai đều được chỉ ra, nhưng giải thích đơn giản ở A1–A2, chỉ góp ý cách nói chưa tự nhiên từ B1 trở lên, và bản viết lại không dùng từ hay cấu trúc khó hơn trình độ của đề. Writing Feedback không có điểm số (ADR 0014).
+Phần AI trả về cho một lần nộp **Writing**, bằng tiếng Việt: các chỗ sửa (đoạn sai, cách sửa, loại lỗi ngữ pháp, từ vựng, chính tả hay dấu câu, kèm giải thích ngắn), một nhận xét chung và một bản viết lại tự nhiên hơn mà vẫn giữ ý của Learner. Nhận xét theo trình độ của **Writing Prompt**: mọi lỗi sai đều được chỉ ra, nhưng giải thích đơn giản ở A1–A2, chỉ góp ý cách nói chưa tự nhiên từ B1 trở lên, và bản viết lại không dùng từ hay cấu trúc khó hơn trình độ của đề. Writing Feedback không có điểm số (ADR 0014), trừ Dịch câu: mỗi lần nộp một câu Dịch câu có thêm kết quả Đúng hoặc Sai, so với đáp án mẫu trước rồi mới hỏi AI (ADR 0015).
 
 _Tránh_: điểm, band.

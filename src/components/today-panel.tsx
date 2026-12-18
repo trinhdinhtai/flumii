@@ -153,7 +153,7 @@ function CardStates({ progress }: { progress: LearnerProgress }) {
  * Cards are due, and the Deck the Learner is part way through. The one
  * to do first today is primary; both share one shape so they stack evenly.
  */
-function ActionRow({
+export function ActionRow({
   href,
   primary,
   icon: Icon,
@@ -182,14 +182,12 @@ function ActionRow({
       <span className="min-w-0 flex-1 truncate">
         <span className="font-medium">{title}</span>
         {detail && (
-          <span className={primary ? "opacity-80" : "text-muted-foreground"}>
-            {" · "}
-            {detail}
-          </span>
+          // Set apart by space, not a middle dot (DESIGN.md).
+          <span className={cn("ms-2", !primary && "text-muted-foreground")}>{detail}</span>
         )}
       </span>
       <span
-        className={cn("shrink-0 tabular-nums", primary ? "opacity-80" : "text-muted-foreground")}
+        className={cn("shrink-0 tabular-nums", !primary && "text-muted-foreground")}
       >
         {count}
       </span>

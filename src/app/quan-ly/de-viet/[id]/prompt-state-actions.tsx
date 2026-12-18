@@ -67,7 +67,8 @@ export function DeletePromptButton({ promptId }: { promptId: string }) {
     setError(null);
     startTransition(async () => {
       try {
-        await deleteWritingPromptAction(promptId);
+        const { error } = await deleteWritingPromptAction(promptId);
+        setError(error);
       } catch (thrown) {
         // Leaving the page after deleting is not a failure.
         unstable_rethrow(thrown);

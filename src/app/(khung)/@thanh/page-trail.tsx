@@ -9,6 +9,7 @@ import {
   House,
   Languages,
   Library,
+  PenLine,
   Settings,
   Users,
   type LucideIcon,
@@ -42,6 +43,7 @@ export const TRANSLATION: Crumb = {
   href: "/hoc/luyen-dich/theo-bai",
   icon: Languages,
 };
+export const WRITING: Crumb = { label: "Luyện viết", href: "/hoc/luyen-viet", icon: PenLine };
 export const PROGRESS: Crumb = { label: "Tiến độ", href: "/hoc/tien-do", icon: ChartColumn };
 export const SETTINGS: Crumb = { label: "Cài đặt", href: "/hoc/cai-dat", icon: Settings };
 export function courseCrumb(course: { slug: string; title: string }): Crumb {
@@ -91,7 +93,12 @@ export function PageTrail({ trail }: { trail: Crumb[] }) {
                 ) : (
                   <BreadcrumbLink
                     render={<Link href={crumb.href} />}
-                    className="inline-flex min-w-0 items-center gap-1.5"
+                    // Padding cancelled by margin: a 24px-plus target (WCAG 2.5.8)
+                    // without moving the trail, the icon-only step on phones included.
+                    className={cn(
+                      "-my-2 inline-flex min-w-0 items-center gap-1.5 rounded-md py-2",
+                      crumb.icon && "max-sm:-mx-1 max-sm:px-1"
+                    )}
                   >
                     {content}
                   </BreadcrumbLink>

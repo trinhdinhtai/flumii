@@ -8,6 +8,7 @@ import {
   MAX_WRITING_PROMPTS_PER_RUN,
   WritingPromptCountError,
   WritingPromptGenerationError,
+  WritingPromptHasWritingsError,
   WritingPromptInputError,
   type WritingPromptBatch,
   type WritingPromptBatchEstimate,
@@ -79,10 +80,20 @@ export async function hideWritingPromptAction(id: string): Promise<void> {
   refresh();
 }
 
-/** Deletes the Writing Prompt `id`, then goes back to the list. */
-export async function deleteWritingPromptAction(id: string): Promise<void> {
+/**
+ * Deletes the Writing Prompt `id`, then goes back to the list. Returns why
+ * when it is kept.
+ */
+export async function deleteWritingPromptAction(id: string): Promise<{ error: string }> {
   const operator = await requireOperator();
-  await operator.deleteWritingPrompt(id);
+  try {
+    await operator.deleteWritingPrompt(id);
+  } catch (error) {
+    if (error instanceof WritingPromptHasWritingsError) {
+      return { error: "Đã có người học viết bài cho đề này nên không xoá được. Bạn có thể ẩn đề." };
+    }
+    throw error;
+  }
   redirect("/quan-ly/de-viet");
 }
 

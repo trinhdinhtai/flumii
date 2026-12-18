@@ -24,6 +24,7 @@ import type { WritingPromptWriter } from "./writing-prompt-writer";
 import { studyTimes } from "./study-time";
 import { topics } from "./topic";
 import { translations } from "./translation";
+import { writings } from "./writing";
 import { wordAudios, type WordAudio } from "./word-audio";
 import { wordDefinitions, type DefinitionWriter } from "./word-definition";
 import { wordDrafting } from "./word-drafting";
@@ -89,6 +90,7 @@ export function createCore(deps: CoreDeps) {
     ...wordDefinitions(deps),
     ...wordDrafting(deps),
     ...wordLists({ db, clock }),
+    ...writings({ db, clock }),
     ...personalWords({ db, clock }),
     ...xps({ db, clock }),
     ...xpConversions({ db, clock }),
@@ -425,6 +427,7 @@ export {
   WRITING_LEVELS,
   WRITING_TOPICS,
   WRITING_TYPES,
+  WritingPromptHasWritingsError,
   WritingPromptInputError,
 } from "./writing-prompt";
 export type {
@@ -440,6 +443,17 @@ export type {
   WritingType,
   WritingTypeKey,
 } from "./writing-prompt";
+export { countWords } from "./word-count";
+export { MAX_WRITING_LENGTH, WritingPromptNotFoundError, WritingTooLongError } from "./writing";
+export type {
+  OpenedWritingPrompt,
+  RandomWritingSentencesFilter,
+  WritingPromptsToWriteFilter,
+  WritingSentence,
+  WritingSentencesFilter,
+  WritingPromptToWrite,
+  WritingStatus,
+} from "./writing";
 export {
   MAX_WRITING_PROMPTS_PER_RUN,
   WritingPromptCountError,
