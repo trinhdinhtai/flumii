@@ -1,4 +1,4 @@
-import { isWritingType, type WritingStatus, type WritingTypeKey } from "@/core";
+import { isWritingType, type WritingStatus, type WritingTopicKey, type WritingTypeKey } from "@/core";
 
 export { WRITING_TOPIC_NAMES, WRITING_TYPE_NAMES } from "@/app/quan-ly/de-viet/labels";
 
@@ -13,6 +13,18 @@ export const WRITING_STATUS_LABELS: Record<WritingStatus, string> = {
 /** The page to write to the Writing Prompt `id`. */
 export function writingPromptPath(id: string) {
   return `${WRITING_PATH}/${id}`;
+}
+
+/**
+ * The page to translate the Dịch câu sentences of `topic`, at `level` or
+ * all, opening on the sentence `id` when given.
+ */
+export function sentencePath(topic: WritingTopicKey, id?: string, level?: string) {
+  const query = new URLSearchParams();
+  if (level) query.set("trinh-do", level);
+  if (id) query.set("cau", id);
+  const search = query.toString();
+  return `${WRITING_PATH}/dich-cau/${topic}${search ? `?${search}` : ""}`;
 }
 
 /** The practice mode Luyện viết opens on: the lightest, quickest to start. */

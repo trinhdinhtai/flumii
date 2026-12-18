@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
 import { X } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
@@ -10,7 +10,7 @@ import { StudyClock } from "@/components/study-clock";
 import { isUuid } from "@/app/quan-ly/bai-doc/labels";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { WRITING_PATH, WRITING_TOPIC_NAMES, WRITING_TYPE_NAMES } from "../labels";
+import { sentencePath, WRITING_PATH, WRITING_TOPIC_NAMES, WRITING_TYPE_NAMES } from "../labels";
 import { WritingEditor } from "./writing-editor";
 
 export const metadata: Metadata = { title: "Viết bài · Flumii" };
@@ -31,6 +31,8 @@ async function Writing({ params }: PageProps<"/hoc/luyen-viet/[id]">) {
   if (!isUuid(id)) notFound();
   const prompt = await core.openWritingPrompt(learner.id, id);
   if (!prompt) notFound();
+  // Dịch câu is written by topic, a sentence at a time, without its English in sight.
+  if (prompt.type === "dich-cau") redirect(sentencePath(prompt.topic, prompt.id));
 
   return (
     <>
