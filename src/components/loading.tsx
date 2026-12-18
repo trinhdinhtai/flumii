@@ -56,6 +56,43 @@ export function PageSkeleton() {
   );
 }
 
+/** Ngữ pháp: its heading and action, the levels (a column on wide screens, a row on narrow ones), then a level's lessons as numbered steps. */
+export function GrammarPathSkeleton() {
+  return (
+    <Loading className="gap-10">
+      <div className="flex flex-col gap-6">
+        <div className="flex flex-col gap-3">
+          <Skeleton className="h-9 w-40" />
+          <Skeleton className="h-5 w-[28rem] max-w-full" />
+        </div>
+        <Skeleton className="h-11 w-44 rounded-lg" />
+      </div>
+      <div className="flex flex-col gap-10 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-12 xl:gap-16">
+        <div className="-mx-1 flex gap-1 overflow-hidden px-1 lg:mx-0 lg:flex-col lg:px-0 lg:pt-2">
+          {Array.from({ length: 6 }, (_, i) => (
+            <Skeleton key={i} className="h-12 w-40 shrink-0 rounded-xl lg:w-full" />
+          ))}
+        </div>
+        <div className="flex max-w-3xl flex-col gap-2">
+          <div className="flex items-center gap-4 py-2 md:gap-6">
+            <Skeleton className="size-12 rounded-xl" />
+            <Skeleton className="h-7 w-32" />
+          </div>
+          {Array.from({ length: 5 }, (_, i) => (
+            <div key={i} className="grid grid-cols-[3rem_minmax(0,1fr)] gap-x-4 md:gap-x-6">
+              <Skeleton className="mx-auto mt-4 size-7 rounded-full" />
+              <div className="flex flex-col gap-2 py-3.5">
+                <Skeleton className="h-4 w-2/5" />
+                <Skeleton className="h-3 w-4/5" />
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </Loading>
+  );
+}
+
 /** A ProgressHeader: the ring beside the title and figures. */
 function ProgressHeaderSkeleton() {
   return (
