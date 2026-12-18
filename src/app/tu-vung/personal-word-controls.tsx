@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import {
   ResponsiveDialog,
+  ResponsiveDialogBody,
   ResponsiveDialogClose,
   ResponsiveDialogContent,
   ResponsiveDialogDescription,
@@ -29,6 +30,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import {
   Select,
@@ -339,120 +341,126 @@ function PersonalWordForm({
   }
 
   return (
-    <form action={formAction} className="flex flex-col gap-4">
+    <form action={formAction} className="flex min-h-0 flex-1 flex-col gap-4">
       <ResponsiveDialogHeader>
         <ResponsiveDialogTitle>{title}</ResponsiveDialogTitle>
         <ResponsiveDialogDescription>{description}</ResponsiveDialogDescription>
       </ResponsiveDialogHeader>
 
-      {lists && (
-        <div className="flex flex-col gap-2">
-          <Label htmlFor="personal-word-listId">Lưu vào</Label>
-          <Select
-            name="listId"
-            items={lists.map((list) => ({ value: list.id, label: list.name }))}
-            value={listId}
-            onValueChange={(value) => setListId(String(value))}
-            required
-          >
-            <SelectTrigger id="personal-word-listId" className="w-full">
-              <SelectValue />
-            </SelectTrigger>
-            <SelectContent>
-              {lists.map((list) => (
-                <SelectItem key={list.id} value={list.id}>
-                  {list.name}
-                </SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
-        </div>
-      )}
+      {/* The fields scroll on a phone; the title and the button stay put. */}
+      <ResponsiveDialogBody>
 
-      {/* A new set of fields for each draft picked, as they keep what is typed. */}
-      <div key={fills} className="contents">
-      <div className="grid gap-4 sm:grid-cols-2">
-        <Field
-          label="Từ"
-          name="term"
-          word={values}
-          required
-          autoFocus={!draftOnOpen}
-          lang="en"
-          placeholder="Ví dụ: onboarding"
-          ref={termInput}
-        />
-        <div className="flex flex-col gap-2">
-          <Label htmlFor="personal-word-partOfSpeech">Loại từ</Label>
-          <Select
-            name="partOfSpeech"
-            items={PART_OF_SPEECH_ITEMS}
-            defaultValue={values?.partOfSpeech || null}
-            required
-          >
-            <SelectTrigger id="personal-word-partOfSpeech" className="w-full">
-              <SelectValue placeholder="Chọn loại từ" />
-            </SelectTrigger>
-            <SelectContent>
-              {PART_OF_SPEECH_ITEMS.map((item) => (
-                <SelectItem key={item.value} value={item.value}>
-                  {item.label}
-                </SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
-        </div>
-      </div>
-      {canDraft && (
-        <WordDrafter drafter={drafter} picked={filled} />
-      )}
-      <Field label="Nghĩa" name="meaning" word={values} required placeholder="Ví dụ: sự hội nhập nhân viên mới" />
-      <div className="grid gap-4 sm:grid-cols-2">
-        <Field label="IPA Anh (không bắt buộc)" name="ipaUk" word={values} />
-        <Field label="IPA Mỹ (không bắt buộc)" name="ipaUs" word={values} />
-      </div>
-      <Field label="Câu ví dụ (không bắt buộc)" name="example" word={values} lang="en" />
-      <Field label="Dịch câu ví dụ (không bắt buộc)" name="exampleTranslation" word={values} />
-      <Field
-        label="Định nghĩa tiếng Anh (không bắt buộc)"
-        name="definition"
-        word={values}
-        lang="en"
-        maxLength={DEFINITION_MAX_LENGTH}
-      />
-      <Field
-        label="Định nghĩa tiếng Việt (không bắt buộc)"
-        name="definitionTranslation"
-        word={values}
-        maxLength={DEFINITION_MAX_LENGTH}
-      />
-      </div>
-
-      <div aria-live="polite" className="flex min-h-5 flex-col items-start gap-2 text-sm">
-        {state.error && <p className="text-destructive">{state.error}</p>}
-        {existing && saveTo && (
-          <div className="flex w-full flex-col items-start gap-2 rounded-lg bg-muted p-3">
-            <p>
-              <span lang="en" className="font-medium">
-                {existing.term}
-              </span>{" "}
-              <span className="text-muted-foreground italic">
-                {partOfSpeechLabel(existing.partOfSpeech)}
-              </span>{" "}
-              · {existing.meaning}
-            </p>
-            <Button
-              type="button"
-              size="sm"
-              disabled={saving}
-              onClick={() => saveExisting(existing.id, saveTo)}
+        {lists && (
+          <div className="flex flex-col gap-2">
+            <Label htmlFor="personal-word-listId">Lưu vào</Label>
+            <Select
+              name="listId"
+              items={lists.map((list) => ({ value: list.id, label: list.name }))}
+              value={listId}
+              onValueChange={(value) => setListId(String(value))}
+              required
             >
-              Lưu từ này vào danh sách
-            </Button>
-            {saveError && <p className="text-destructive">{saveError}</p>}
+              <SelectTrigger id="personal-word-listId" className="w-full">
+                <SelectValue />
+              </SelectTrigger>
+              <SelectContent>
+                {lists.map((list) => (
+                  <SelectItem key={list.id} value={list.id}>
+                    {list.name}
+                  </SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
           </div>
         )}
-      </div>
+
+        {/* A new set of fields for each draft picked, as they keep what is typed. */}
+        <div key={fills} className="contents">
+        <div className="grid gap-4 sm:grid-cols-2">
+          <Field
+            label="Từ"
+            name="term"
+            word={values}
+            required
+            autoFocus={!draftOnOpen}
+            lang="en"
+            placeholder="Ví dụ: onboarding"
+            ref={termInput}
+          />
+          <div className="flex flex-col gap-2">
+            <Label htmlFor="personal-word-partOfSpeech">Loại từ</Label>
+            <Select
+              name="partOfSpeech"
+              items={PART_OF_SPEECH_ITEMS}
+              defaultValue={values?.partOfSpeech || null}
+              required
+            >
+              <SelectTrigger id="personal-word-partOfSpeech" className="w-full">
+                <SelectValue placeholder="Chọn loại từ" />
+              </SelectTrigger>
+              <SelectContent>
+                {PART_OF_SPEECH_ITEMS.map((item) => (
+                  <SelectItem key={item.value} value={item.value}>
+                    {item.label}
+                  </SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
+          </div>
+        </div>
+        {canDraft && (
+          <WordDrafter drafter={drafter} picked={filled} />
+        )}
+        <Field label="Nghĩa" name="meaning" word={values} required placeholder="Ví dụ: sự hội nhập nhân viên mới" />
+        <div className="grid gap-4 sm:grid-cols-2">
+          <Field label="IPA Anh (không bắt buộc)" name="ipaUk" word={values} />
+          <Field label="IPA Mỹ (không bắt buộc)" name="ipaUs" word={values} />
+        </div>
+        <TextField label="Câu ví dụ (không bắt buộc)" name="example" word={values} lang="en" />
+        <TextField label="Dịch câu ví dụ (không bắt buộc)" name="exampleTranslation" word={values} />
+        <TextField
+          label="Định nghĩa tiếng Anh (không bắt buộc)"
+          name="definition"
+          word={values}
+          lang="en"
+          maxLength={DEFINITION_MAX_LENGTH}
+        />
+        <TextField
+          label="Định nghĩa tiếng Việt (không bắt buộc)"
+          name="definitionTranslation"
+          word={values}
+          maxLength={DEFINITION_MAX_LENGTH}
+        />
+        </div>
+
+        {/* Always there, so a screen reader hears what appears; empty, it takes no room. */}
+        <div aria-live="polite" className="flex flex-col items-start gap-2 text-sm empty:-mt-4">
+          {state.error && <p className="text-destructive">{state.error}</p>}
+          {existing && saveTo && (
+            <div className="flex w-full flex-col items-start gap-2 rounded-lg bg-muted p-3">
+              <p>
+                <span lang="en" className="font-medium">
+                  {existing.term}
+                </span>{" "}
+                <span className="text-muted-foreground italic">
+                  {partOfSpeechLabel(existing.partOfSpeech)}
+                </span>{" "}
+                · {existing.meaning}
+              </p>
+              <Button
+                type="button"
+                size="sm"
+                disabled={saving}
+                onClick={() => saveExisting(existing.id, saveTo)}
+              >
+                Lưu từ này vào danh sách
+              </Button>
+              {saveError && <p className="text-destructive">{saveError}</p>}
+            </div>
+          )}
+        </div>
+
+      </ResponsiveDialogBody>
 
       <ResponsiveDialogFooter>
         <Button type="submit" disabled={pending}>
@@ -608,6 +616,43 @@ function WordDrafter({
           </p>
         )}
       </div>
+    </div>
+  );
+}
+
+/**
+ * A Field for a sentence, which grows to show it all. It stays one line
+ * of text, as every field is tidied into one: Enter sends the form, as in
+ * the other fields, unless a Vietnamese keyboard is still composing a letter.
+ */
+function TextField({
+  label,
+  name,
+  word,
+  ...props
+}: {
+  label: string;
+  name: keyof PersonalWordInput;
+  word?: PersonalWordInput;
+} & Omit<React.ComponentProps<typeof Textarea>, "name" | "id" | "defaultValue">) {
+  const id = `personal-word-${name}`;
+  return (
+    <div className="flex flex-col gap-2">
+      <Label htmlFor={id}>{label}</Label>
+      <Textarea
+        id={id}
+        name={name}
+        defaultValue={word?.[name]}
+        rows={1}
+        // As tall as an Input while it holds one line.
+        className="min-h-8 resize-none py-[3px] leading-6"
+        onKeyDown={(event) => {
+          if (event.key !== "Enter" || event.nativeEvent.isComposing) return;
+          event.preventDefault();
+          event.currentTarget.form?.requestSubmit();
+        }}
+        {...props}
+      />
     </div>
   );
 }
