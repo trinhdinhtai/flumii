@@ -108,7 +108,8 @@ export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: {
 
 /** `exercise` with how it went, when `answered` is of its kind. */
 function withAnswer(exercise: GrammarExerciseToDo, answered: GrammarAnswered): GrammarExerciseToDo {
-  if (exercise.kind === "gap" && "given" in answered) return { ...exercise, answered };
+  if (exercise.kind === "order" && "orders" in answered) return { ...exercise, answered };
+  if (exercise.kind === "gap" && "answers" in answered) return { ...exercise, answered };
   if (exercise.kind === "choice" && "chosen" in answered) return { ...exercise, answered };
   return exercise;
 }
@@ -151,9 +152,10 @@ function ExerciseView({
         </h1>
       </div>
 
-      {exercise.kind === "choice" ? (
+      {exercise.kind === "choice" && (
         <ChoiceOptions exercise={exercise} pending={pending} onAnswer={(option) => onAnswer({ kind: "choice", option })} />
-      ) : (
+      )}
+      {exercise.kind === "gap" && (
         <GapField exercise={exercise} pending={pending} onAnswer={(text) => onAnswer({ kind: "gap", text })} />
       )}
 
