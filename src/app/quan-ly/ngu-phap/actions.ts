@@ -98,3 +98,17 @@ export async function publishGrammarLessonAction(id: string): Promise<{ reasons:
   refresh();
   return { reasons: [] };
 }
+
+/** Hides the published Grammar Lesson `id` from Learners until it is published again. */
+export async function hideGrammarLessonAction(id: string): Promise<void> {
+  const operator = await requireOperator();
+  await operator.hideGrammarLesson(id);
+  refresh();
+}
+
+/** Moves the Grammar Lesson `id` one place up or down in its level. */
+export async function moveGrammarLessonAction(id: string, direction: "up" | "down"): Promise<void> {
+  const operator = await requireOperator();
+  await operator.moveGrammarLesson(id, direction);
+  refresh();
+}
