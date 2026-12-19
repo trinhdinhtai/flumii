@@ -711,7 +711,14 @@ function WordDrafter({
   const none = remaining === 0;
   return (
     <div className="flex flex-col items-start gap-2">
-      <Button type="button" variant="outline" size="sm" onClick={draft} disabled={drafting || none}>
+      <Button
+        type="button"
+        variant="outline"
+        size="lg"
+        onClick={draft}
+        disabled={drafting || none}
+        className="w-full"
+      >
         {drafting ? (
           <LoaderCircle aria-hidden className="motion-safe:animate-spin" />
         ) : (
