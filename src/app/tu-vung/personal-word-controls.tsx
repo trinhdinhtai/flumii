@@ -125,9 +125,13 @@ type PersonalWordValues = Required<PersonalWordInput> & { id: string };
 
 /**
  * The two ways to add a Word: find one in the Dictionary, which saves it to
- * any list, or write a Personal Word into the list `listId`.
+ * any list, or write a Personal Word into the list `listId`, or into one the
+ * Learner picks from `lists` where no list is open.
  */
-export function AddWordButtons({ listId }: { listId: string }) {
+export function AddWordButtons(
+  props: { listId: string; lists?: never } | { listId?: never; lists: WordListSummary[] },
+) {
+  const { listId, lists } = props;
   const [open, setOpen] = useState(false);
   const { openDictionary, canDraftWords } = useDictionary();
   return (
@@ -152,8 +156,11 @@ export function AddWordButtons({ listId }: { listId: string }) {
         title="Thêm từ mới"
         description="Thêm một từ thư viện chưa có."
         submitLabel="Thêm từ"
-        action={(previous, formData) => addPersonalWordAction(listId, previous, formData)}
+        action={(previous, formData) =>
+          addPersonalWordAction(listId ?? String(formData.get("listId")), previous, formData)
+        }
         saveExistingTo={listId}
+        lists={lists}
         canDraft={canDraftWords}
       />
     </>
