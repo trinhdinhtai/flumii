@@ -84,6 +84,26 @@ const REQUIRED = {
 } as const;
 type RequiredField = keyof typeof REQUIRED;
 
+const FIELDS = [
+  "term",
+  "partOfSpeech",
+  "meaning",
+  "ipaUk",
+  "ipaUs",
+  "example",
+  "exampleTranslation",
+  "definition",
+  "definitionTranslation",
+] as const satisfies (keyof PersonalWordInput)[];
+
+/** What stands in the form's fields now. */
+function fieldsOf(form: HTMLFormElement) {
+  const data = new FormData(form);
+  return Object.fromEntries(
+    FIELDS.map((name) => [name, String(data.get(name) ?? "")]),
+  ) as Required<PersonalWordInput>;
+}
+
 type WordAction = (
   previous: PersonalWordFormState,
   formData: FormData,
@@ -439,7 +459,9 @@ function PersonalWordForm({
   onDone: () => void;
 }) {
   // A draft picked since the last send fills the fields in.
-  const [filled, setFilled] = useState<WordDraft | null>(null);
+  const [filled, setFilled] = useState<PersonalWordInput | null>(null);
+  // The part of speech of the draft picked: there is one draft for each.
+  const [picked, setPicked] = useState<string | null>(null);
   const [fills, setFills] = useState(0);
   const [state, formAction, pending] = useActionState(
     async (previous: PersonalWordFormState, formData: FormData) => {
@@ -460,13 +482,52 @@ function PersonalWordForm({
   const [saveError, setSaveError] = useState<string | null>(null);
   const [saving, startSaving] = useTransition();
   const termInput = useRef<HTMLInputElement>(null);
-  const drafter = useWordDrafter(canDraft, draftOnOpen, termInput, (draft) => {
-    setFilled(draft);
-    setPartOfSpeech(draft.partOfSpeech);
+  const form = useRef<HTMLFormElement>(null);
+  // The fields the Learner wrote in, which a draft must not write over.
+  const typed = useRef(new Set<string>());
+  // The drafts left for another, as the Learner had changed them.
+  const changed = useRef(new Map<string, PersonalWordInput>());
+  const draftedTerm = useRef<string | null>(null);
+  const drafter = useWordDrafter(canDraft, draftOnOpen, termInput, takeDrafts);
+
+  function fill(next: PersonalWordInput) {
+    setFilled(next);
+    setPartOfSpeech(next.partOfSpeech);
     setFills((n) => n + 1);
     setMissing([]);
     onWritten();
-  });
+  }
+
+  /**
+   * Fills in the draft for the part of speech picked, else the first, around
+   * what the Learner wrote; but what they wrote for another term goes.
+   * Only calls state setters and refs, as useWordDrafter needs.
+   */
+  function takeDrafts(drafts: WordDraft[]) {
+    if (!form.current) return;
+    const now = fieldsOf(form.current);
+    const draft = drafts.find((d) => d.partOfSpeech === now.partOfSpeech) ?? drafts[0];
+    const term = draft.term.toLowerCase();
+    if (draftedTerm.current !== null && draftedTerm.current !== term) typed.current.clear();
+    draftedTerm.current = term;
+    changed.current.clear();
+    const next: PersonalWordInput = { ...draft };
+    for (const name of FIELDS) {
+      if (name !== "term" && name !== "partOfSpeech" && typed.current.has(name) && now[name]) {
+        next[name] = now[name];
+      }
+    }
+    setPicked(draft.partOfSpeech);
+    fill(next);
+  }
+
+  /** Changes to another draft; coming back finds this one as it was left. */
+  function pickDraft(draft: WordDraft) {
+    if (form.current && picked) changed.current.set(picked, fieldsOf(form.current));
+    setPicked(draft.partOfSpeech);
+    fill(changed.current.get(draft.partOfSpeech) ?? draft);
+  }
+
   const existing = state.existing;
   const saveTo = lists ? listId : saveExistingTo;
   // React empties the form after each send; an error shows what was sent again.
@@ -497,13 +558,16 @@ function PersonalWordForm({
 
   return (
     <form
+      ref={form}
       action={formAction}
       // What is missing is said here, in Vietnamese; the browser says it in its own language.
       noValidate
       onSubmit={checkRequired}
       onInput={(event) => {
+        const { name } = event.target as HTMLInputElement;
+        typed.current.add(name);
         onWritten();
-        present((event.target as HTMLInputElement).name);
+        present(name);
       }}
       className="flex min-h-0 flex-1 flex-col gap-4"
     >
@@ -585,7 +649,7 @@ function PersonalWordForm({
           </div>
         </div>
         {canDraft && (
-          <WordDrafter drafter={drafter} picked={filled} />
+          <WordDrafter drafter={drafter} picked={picked} onPick={pickDraft} />
         )}
         <Field
           label="Nghĩa"
@@ -705,15 +769,14 @@ const FEW_DRAFTS_LEFT = 5;
 
 /**
  * Having AI draft the term in `termInput`: on a click, or once as the form
- * opens with `draftOnOpen`. Never two at once. A single draft fills the
- * form in by itself; of several, the first does, and the Learner may pick
- * another.
+ * opens with `draftOnOpen`. Never two at once. `onDrafts` gets what came,
+ * one draft or more.
  */
 function useWordDrafter(
   canDraft: boolean,
   draftOnOpen: boolean,
   termInput: React.RefObject<HTMLInputElement | null>,
-  fill: (draft: WordDraft) => void,
+  onDrafts: (drafts: WordDraft[]) => void,
 ) {
   const [drafts, setDrafts] = useState<WordDraft[]>([]);
   const [error, setError] = useState<string | null>(null);
@@ -742,7 +805,7 @@ function useWordDrafter(
         if (result.remaining !== undefined) setRemaining(result.remaining);
         if (result.drafts) {
           setDrafts(result.drafts);
-          fill(result.drafts[0]);
+          onDrafts(result.drafts);
         } else {
           setError(result.error);
         }
@@ -770,7 +833,7 @@ function useWordDrafter(
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  return { drafts, error, remaining, drafting, draft, pick: fill };
+  return { drafts, error, remaining, drafting, draft };
 }
 
 /**
@@ -778,11 +841,14 @@ function useWordDrafter(
  * are several, and how it went.
  */
 function WordDrafter({
-  drafter: { drafts, error, remaining, drafting, draft, pick },
+  drafter: { drafts, error, remaining, drafting, draft },
   picked,
+  onPick,
 }: {
   drafter: ReturnType<typeof useWordDrafter>;
-  picked: WordDraft | null;
+  /** The part of speech of the draft in the form. */
+  picked: string | null;
+  onPick: (draft: WordDraft) => void;
 }) {
   const none = remaining === 0;
   return (
@@ -807,10 +873,10 @@ function WordDrafter({
           variant="outline"
           size="sm"
           aria-label="Chọn bản nháp của AI"
-          value={picked ? [picked.partOfSpeech] : []}
+          value={picked ? [picked] : []}
           onValueChange={(value) => {
             const chosen = drafts.find((d) => d.partOfSpeech === value[0]);
-            if (chosen) pick(chosen);
+            if (chosen) onPick(chosen);
           }}
           className="flex-wrap"
         >
