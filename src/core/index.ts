@@ -13,6 +13,7 @@ import { dictionaries } from "./dictionary";
 import { friendships } from "./friendship";
 import { grammar } from "./grammar";
 import { grammarImport } from "./grammar-import";
+import { grammarRuns } from "./grammar-run";
 import { learnSessions } from "./learn-session";
 import { notifications } from "./notification";
 import { operators } from "./operator";
@@ -78,6 +79,7 @@ export function createCore(deps: CoreDeps) {
     ...friendships({ db, clock }),
     ...grammar({ db }),
     ...grammarImport(deps),
+    ...grammarRuns({ db, clock }),
     ...learnSessions({ db, clock }),
     ...notifications({ db, clock }),
     ...profiles({ db, clock }),
@@ -390,12 +392,18 @@ export type { SongLessonInput } from "./song-lesson";
 export { songLineClips, songStartProblems } from "./song-timing";
 export type { SongLineClip, SongStartProblem } from "./song-timing";
 export {
+  CHOICE_OPTIONS,
   GRAMMAR_LEVELS,
   GrammarExampleError,
+  GrammarExerciseError,
   GrammarLessonNotDraftError,
 } from "./grammar-lesson";
 export type {
   GrammarExample,
+  GrammarExercise,
+  GrammarExerciseInput,
+  GrammarExerciseProblem,
+  GrammarExerciseText,
   GrammarExampleInput,
   GrammarLesson,
   GrammarLessonDetails,
@@ -419,6 +427,17 @@ export type {
   GrammarLessonToStudy,
   GrammarPathLevel,
 } from "./grammar";
+export { GrammarExerciseAnsweredError } from "./grammar-run";
+export type {
+  GrammarAnswer,
+  GrammarAnswered,
+  GrammarAnswerResult,
+  GrammarExerciseToDo,
+  GrammarLessonStatus,
+  GrammarRunToDo,
+  GrammarScore,
+  GrammarStanding,
+} from "./grammar-run";
 export {
   isWordRange,
   isWritingLevel,

@@ -2,6 +2,8 @@ import {
   GRAMMAR_LEVELS,
   type GrammarAudioFailure,
   type GrammarExamplePart,
+  type GrammarExerciseProblem,
+  type GrammarExerciseText,
   type GrammarLessonState,
   type GrammarLevel,
   type GrammarPublishBlocker,
@@ -27,6 +29,12 @@ const EXAMPLE_PART_LABELS: Record<GrammarExamplePart, string> = {
   audioUs: `audio ${ACCENT_LABELS.us}`,
 };
 
+const EXERCISE_TEXT_LABELS: Record<GrammarExerciseText, string> = {
+  prompt: "đề",
+  options: "lựa chọn",
+  explanation: "lời giải thích",
+};
+
 /** Why a Grammar Lesson cannot be published yet, in words the Operator reads. */
 export function grammarBlockerMessage(blocker: GrammarPublishBlocker): string {
   switch (blocker.kind) {
@@ -36,10 +44,29 @@ export function grammarBlockerMessage(blocker: GrammarPublishBlocker): string {
       return "Bài chưa có câu ví dụ nào.";
     case "incomplete-example":
       return `Câu ví dụ ${blocker.position + 1} còn thiếu ${blocker.missing.map((part) => EXAMPLE_PART_LABELS[part]).join(", ")}.`;
+    case "incomplete-exercise":
+      return `Câu bài tập ${blocker.position + 1} còn thiếu ${blocker.missing.map((text) => EXERCISE_TEXT_LABELS[text]).join(", ")}.`;
   }
 }
 
 /** A Grammar Example's audio that could not be made, as the Operator reads it. */
 export function grammarAudioFailureMessage({ position, accent }: GrammarAudioFailure): string {
   return `Câu ví dụ ${position + 1}, ${ACCENT_LABELS[accent]}`;
+}
+
+const EXERCISE_PROBLEM_LABELS: Record<GrammarExerciseProblem, string> = {
+  "option-count": "phải có đúng 4 lựa chọn",
+  answer: "chưa chọn đáp án đúng",
+  "same-options": "có hai lựa chọn giống nhau, nên không chỉ một đáp án đúng",
+};
+
+/** Why a Grammar Exercise could not be saved, as the Operator reads it. */
+export function grammarExerciseProblemMessage({
+  position,
+  problem,
+}: {
+  position: number;
+  problem: GrammarExerciseProblem;
+}): string {
+  return `Câu bài tập ${position + 1} ${EXERCISE_PROBLEM_LABELS[problem]}.`;
 }

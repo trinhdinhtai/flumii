@@ -12,6 +12,7 @@ import { LineAudio } from "../../luyen-chinh-ta/[bo]/[bai]/lesson-publishing";
 import { saveGrammarLessonAction, type SaveState } from "../actions";
 import { GrammarLevelField } from "../grammar-level-field";
 import { BoldPreview } from "./bold-preview";
+import { ExerciseEditor, exerciseRow, type ExerciseRow } from "./exercise-editor";
 
 /** An example being written; `key` keeps its row while examples move. */
 type Row = Pick<GrammarExample, "english" | "vietnamese"> &
@@ -21,7 +22,7 @@ let nextKey = 0;
 
 /**
  * Everything of a draft Grammar Lesson, saved with one button: its grammar
- * point, level, explanation and examples. An example's audio shows until
+ * point, level, explanation, examples and exercises. An example's audio shows until
  * its words change; saving then drops it.
  */
 export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
@@ -29,6 +30,7 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
   const [level, setLevel] = useState<GrammarLevel>(lesson.level);
   const [explanation, setExplanation] = useState(lesson.explanation);
   const [rows, setRows] = useState<Row[]>(() => lesson.examples.map((e) => ({ ...e, key: nextKey++ })));
+  const [exercises, setExercises] = useState<ExerciseRow[]>(() => lesson.exercises.map(exerciseRow));
   const [dirty, setDirty] = useState(false);
   const [state, setState] = useState<SaveState>({ error: null });
   const [pending, startTransition] = useTransition();
@@ -44,6 +46,7 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
       setLevel(lesson.level);
       setExplanation(lesson.explanation);
       setRows(lesson.examples.map((e) => ({ ...e, key: nextKey++ })));
+      setExercises(lesson.exercises.map(exerciseRow));
     }
   }
 
@@ -72,6 +75,13 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
         level,
         explanation,
         examples: rows.map(({ english, vietnamese }) => ({ english, vietnamese })),
+        exercises: exercises.map(({ kind, prompt, options, answer, explanation }) => ({
+          kind,
+          prompt,
+          options,
+          answer,
+          explanation,
+        })),
       });
       setState(next);
       if (next.saved) setDirty(false);
@@ -211,6 +221,15 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
           Thêm câu ví dụ
         </Button>
       </section>
+
+      <ExerciseEditor
+        rows={exercises}
+        disabled={pending}
+        onChange={(next) => {
+          setExercises(next);
+          change();
+        }}
+      />
 
       <div className="sticky bottom-0 flex flex-wrap items-center gap-3 border-t bg-background py-3">
         <Button type="submit" disabled={!dirty || pending}>

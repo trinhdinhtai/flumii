@@ -887,6 +887,88 @@ export const grammarExample = pgTable(
 );
 
 /**
+ * What a Grammar Exercise holds beyond its prompt, by its kind: for a
+ * multiple choice one, its four options and which of them is right. Gap
+ * and word-order exercises will add their own.
+ */
+export type GrammarExerciseDataRow = { kind: "choice"; options: string[]; answer: number };
+
+/**
+ * A Grammar Exercise of a Grammar Lesson, in order: its prompt, what its
+ * kind needs in `data`, and the short explanation in Vietnamese a Learner
+ * reads once they have answered it.
+ */
+export const grammarExercise = pgTable(
+  "grammar_exercise",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    lessonId: uuid("lesson_id")
+      .notNull()
+      .references(() => grammarLesson.id, { onDelete: "cascade" }),
+    position: integer("position").notNull(),
+    kind: text("kind", { enum: ["choice"] }).notNull(),
+    prompt: text("prompt").notNull(),
+    data: jsonb("data").$type<GrammarExerciseDataRow>().notNull(),
+    explanation: text("explanation").notNull(),
+  },
+  (t) => [unique("grammar_exercise_lesson_id_position_unique").on(t.lessonId, t.position)],
+);
+
+/**
+ * A Grammar Run: one go of a Learner at a Grammar Lesson from its start.
+ * `shuffles` keeps, by Grammar Exercise id, the order its options are shown
+ * in, so a run picked up again shows them the same. It is completed once
+ * every exercise is answered, and keeps its score: how many were right of
+ * how many there were. A Learner has at most one run of a lesson not
+ * completed.
+ */
+export const grammarRun = pgTable(
+  "grammar_run",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    lessonId: uuid("lesson_id")
+      .notNull()
+      .references(() => grammarLesson.id, { onDelete: "cascade" }),
+    shuffles: jsonb("shuffles").$type<Record<string, number[]>>().notNull(),
+    startedAt: timestamp("started_at", { withTimezone: true }).notNull(),
+    completedAt: timestamp("completed_at", { withTimezone: true }),
+    /** How many exercises were answered right; null until completed. */
+    rightCount: integer("right_count"),
+    /** How many exercises the run had; null until completed. */
+    exerciseCount: integer("exercise_count"),
+  },
+  (t) => [
+    index("grammar_run_learner_id_lesson_id_idx").on(t.learnerId, t.lessonId),
+    uniqueIndex("grammar_run_unfinished_unique")
+      .on(t.learnerId, t.lessonId)
+      .where(sql`${t.completedAt} is null`),
+  ],
+);
+
+/** What a Learner answered to a Grammar Exercise, by its kind: the option chosen, as the exercise numbers them. */
+export type GrammarAnswerRow = { kind: "choice"; option: number };
+
+/** A Learner's answer to a Grammar Exercise in a Grammar Run. Each exercise is answered once in a run. */
+export const grammarAnswer = pgTable(
+  "grammar_answer",
+  {
+    runId: uuid("run_id")
+      .notNull()
+      .references(() => grammarRun.id, { onDelete: "cascade" }),
+    exerciseId: uuid("exercise_id")
+      .notNull()
+      .references(() => grammarExercise.id, { onDelete: "cascade" }),
+    answer: jsonb("answer").$type<GrammarAnswerRow>().notNull(),
+    right: boolean("right").notNull(),
+    answeredAt: timestamp("answered_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.runId, t.exerciseId] })],
+);
+
+/**
  * A Writing Prompt: an English task with its Vietnamese translation, for
  * Learners to write to. `type` is a Writing Type key from the fixed list
  * in src/core/writing-prompt.ts. `ideas` and `usefulWords` may be empty.

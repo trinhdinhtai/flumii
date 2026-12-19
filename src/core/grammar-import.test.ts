@@ -27,12 +27,13 @@ async function setUp({ fail }: { fail?: (text: string) => boolean } = {}) {
   const audio = createFakeWordAudio({ fail });
   const test = await createTestCore({ now, wordAudio: audio.wordAudio });
   const operator = await test.signInOperator();
-  return { ...test, ...audio, operator };
+  const learnerId = (await test.core.ensureLearner(await test.signUp("learner@example.com"))).id;
+  return { ...test, ...audio, operator, learnerId };
 }
 
 describe("Grammar Lesson import", () => {
   it("creates published lessons, with audio in both accents, in the order of the files", async () => {
-    const { core, heard } = await setUp();
+    const { core, heard, learnerId } = await setUp();
 
     const summary = await core.importGrammarLessons([
       lessonFile(),
@@ -44,7 +45,7 @@ describe("Grammar Lesson import", () => {
       published: ["A1/Động từ to be", "A1/Mạo từ a, an"],
       unpublished: [],
     });
-    expect((await core.grammarPath()).map(({ level, lessons }) => [level, lessons.map((l) => l.title)])).toEqual([
+    expect((await core.grammarPath(learnerId)).map(({ level, lessons }) => [level, lessons.map((l) => l.title)])).toEqual([
       ["A1", ["Động từ to be", "Mạo từ a, an"]],
     ]);
     const lesson = (await core.grammarLesson("dong-tu-to-be-a1"))!;
@@ -73,7 +74,7 @@ describe("Grammar Lesson import", () => {
 
   it("keeps a lesson a draft when its audio cannot be made, and finishes it on the next run", async () => {
     let broken = true;
-    const { core } = await setUp({ fail: (text) => broken && text === "She is happy." });
+    const { core, learnerId } = await setUp({ fail: (text) => broken && text === "She is happy." });
 
     const first = await core.importGrammarLessons([lessonFile()]);
     expect(first.published).toEqual([]);
@@ -83,7 +84,7 @@ describe("Grammar Lesson import", () => {
         reasons: [{ kind: "incomplete-example", position: 1, missing: ["audioUk", "audioUs"] }],
       },
     ]);
-    expect(await core.grammarPath()).toEqual([]);
+    expect(await core.grammarPath(learnerId)).toEqual([]);
 
     broken = false;
     const second = await core.importGrammarLessons([lessonFile()]);

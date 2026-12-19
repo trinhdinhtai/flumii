@@ -5,12 +5,18 @@ import { redirect } from "next/navigation";
 import {
   BlankTitleError,
   GrammarExampleError,
+  GrammarExerciseError,
   GrammarLessonNotDraftError,
   TtsNotConfiguredError,
   type GrammarLessonInput,
 } from "@/core";
 import { requireOperator } from "@/server/session";
-import { grammarAudioFailureMessage, grammarBlockerMessage, isGrammarLevel } from "./labels";
+import {
+  grammarAudioFailureMessage,
+  grammarBlockerMessage,
+  grammarExerciseProblemMessage,
+  isGrammarLevel,
+} from "./labels";
 
 export type FormState = { error: string | null };
 
@@ -50,6 +56,9 @@ export async function saveGrammarLessonAction(id: string, input: GrammarLessonIn
       return {
         error: `Câu ví dụ ${which} có dấu ** chưa đóng. Mỗi phần tô đậm cần ** ở cả đầu và cuối, ví dụ: She **is reading** a book.`,
       };
+    }
+    if (error instanceof GrammarExerciseError) {
+      return { error: error.problems.map(grammarExerciseProblemMessage).join(" ") };
     }
     if (error instanceof GrammarLessonNotDraftError) {
       return { error: "Bài đã đăng nên không sửa ở đây được nữa." };
