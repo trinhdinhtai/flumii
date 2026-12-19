@@ -362,8 +362,66 @@ describe("Writing a Grammar Lesson's exercises", () => {
       reasons: [{ kind: "incomplete-exercise", position: 1, missing: ["prompt", "options", "explanation"] }],
     });
   });
+
+  it("saves gap exercises with their accepted answers, tidied, blanks and repeats left out", async () => {
+    const { operator, id } = await withDraft();
+
+    await operator.saveGrammarLesson(id, {
+      ...blank,
+      exercises: [gap(" She  ___ like coffee. ", [" don't ", "", "do not", "Don't", "do  not"], " Phủ định dùng do not. ")],
+    });
+
+    expect((await operator.getGrammarLesson(id))!.exercises).toEqual([
+      {
+        position: 0,
+        kind: "gap",
+        prompt: "She ___ like coffee.",
+        answers: ["don't", "do not"],
+        explanation: "Phủ định dùng do not.",
+      },
+    ]);
+  });
+
+  it("refuses a gap exercise without exactly one gap or without an accepted answer", async () => {
+    const { operator, id } = await withDraft();
+
+    await expect(
+      operator.saveGrammarLesson(id, {
+        ...blank,
+        exercises: [
+          gap("She ___ here.", ["is"]),
+          gap("She is here.", ["is"]),
+          gap("She ___ here ___.", ["is"]),
+          gap("She ___ here.", ["", "  ", "-"]),
+        ],
+      }),
+    ).rejects.toThrow(
+      new GrammarExerciseError([
+        { position: 1, problem: "gap-count" },
+        { position: 2, problem: "gap-count" },
+        { position: 3, problem: "no-answers" },
+      ]),
+    );
+    expect((await operator.getGrammarLesson(id))!.exercises).toEqual([]);
+  });
+
+  it("refuses to publish while a gap exercise is missing its explanation", async () => {
+    const { wordAudio } = createFakeWordAudio();
+    const { operator, id } = await withDraft(undefined, wordAudio);
+    await operator.saveGrammarLesson(id, { ...complete, exercises: [gap("She ___ here.", ["is"], "")] });
+    await operator.generateGrammarAudio(id);
+
+    expect(await operator.publishGrammarLesson(id)).toEqual({
+      published: false,
+      reasons: [{ kind: "incomplete-exercise", position: 0, missing: ["explanation"] }],
+    });
+  });
 });
 
 function choice(prompt: string, options: string[], answer: number, explanation = "Giải thích.") {
   return { kind: "choice", prompt, options, answer, explanation } as const;
+}
+
+function gap(prompt: string, answers: string[], explanation = "Giải thích.") {
+  return { kind: "gap", prompt, answers, explanation } as const;
 }

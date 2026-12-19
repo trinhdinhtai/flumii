@@ -42,7 +42,9 @@ export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: {
         return;
       }
       const { completed, ...answered } = saved.result;
-      setExercises((all) => all.map((other) => (other.id === exercise.id ? { ...other, answered } : other)));
+      setExercises((all) =>
+        all.map((other) => (other.id === exercise.id ? ({ ...other, answered } as GrammarExerciseToDo) : other)),
+      );
       if (completed) setScore(completed);
     });
   };
@@ -75,7 +77,8 @@ export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: {
       >
         <Progress value={((at + Number(!!exercise.answered)) / total) * 100} aria-label="Tiến độ bài tập" />
       </SessionHeader>
-      <ExerciseView
+      {/* Gap exercises are not shown yet. */}
+      {exercise.kind === "choice" && <ExerciseView
         key={exercise.id}
         exercise={exercise}
         number={at + 1}
@@ -85,7 +88,7 @@ export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: {
         last={at === total - 1}
         onAnswer={answer}
         onNext={next}
-      />
+      />}
     </>
   );
 }
@@ -101,7 +104,7 @@ function ExerciseView({
   onAnswer,
   onNext,
 }: {
-  exercise: GrammarExerciseToDo;
+  exercise: Extract<GrammarExerciseToDo, { kind: "choice" }>;
   number: number;
   total: number;
   pending: boolean;

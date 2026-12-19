@@ -40,7 +40,7 @@ async function answerAll(core: TestCore, learnerId: string, run: GrammarRunToDo,
   for (const [i, text] of texts.entries()) {
     await core.answerGrammarExercise(learnerId, run.runId, run.exercises[i].id, {
       kind: "choice",
-      option: run.exercises[i].options.indexOf(text),
+      option: optionsOf(run, i).indexOf(text),
     });
   }
 }
@@ -155,3 +155,10 @@ describe("Ordering Grammar Lessons", () => {
     expect(await titles()).toEqual([["A1", ["Bài một", "Bài ba", "Bài hai"]]]);
   });
 });
+
+/** The options of the multiple choice exercise `number` (from 0) of `run`, as it shows them. */
+function optionsOf(run: GrammarRunToDo, number: number): string[] {
+  const exercise = run.exercises[number];
+  if (exercise.kind !== "choice") throw new Error(`Exercise ${number} is not multiple choice`);
+  return exercise.options;
+}

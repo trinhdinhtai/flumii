@@ -146,3 +146,47 @@ export function tidyExplanation(text: string): string {
 export function boldRuns(text: string): ExamplePart[] {
   return exampleParts(text) ?? [{ text, bold: false }];
 }
+
+/** A gap in the prompt of a gap Grammar Exercise: two underscores or more, as in "She ___ here." */
+const GAP = /_{2,}/g;
+
+/** How many gaps the prompt of a gap Grammar Exercise has. */
+export function gapCount(prompt: string): number {
+  return prompt.match(GAP)?.length ?? 0;
+}
+
+/** The text of `prompt` before and after its first gap; null when it has none. */
+export function gapParts(prompt: string): { before: string; after: string } | null {
+  const gap = new RegExp(GAP.source).exec(prompt);
+  if (!gap) return null;
+  return { before: prompt.slice(0, gap.index), after: prompt.slice(gap.index + gap[0].length) };
+}
+
+/**
+ * `text` as a gap Grammar Exercise compares answers: lowercase, curly
+ * apostrophes made straight, spaces collapsed, with no punctuation at its
+ * end. Two answers alike in this form are one answer.
+ */
+export function gapAnswerKey(text: string): string {
+  return text
+    .normalize("NFC")
+    .toLowerCase()
+    .replace(/[\u2018\u2019\u02bc]/g, "'")
+    .replace(/[\s.,!?;:…]+$/u, "")
+    .trim()
+    .replace(/\s+/g, " ");
+}
+
+/** Whether `given` is one of the `accepted` answers of a gap Grammar Exercise, as gapAnswerKey compares them. */
+export function gapAnswerMatches(given: string, accepted: readonly string[]): boolean {
+  const key = gapAnswerKey(given);
+  return key !== "" && accepted.some((answer) => gapAnswerKey(answer) === key);
+}
+
+/** The longest answer a Learner may type in a gap: a word or a short phrase, with room to spare. */
+export const GAP_ANSWER_MAX = 200;
+
+/** Whether `text` gives nothing to grade in a gap: it has no letter or digit. */
+export function isGapAnswerBlank(text: string): boolean {
+  return !/[\p{L}\p{N}]/u.test(text);
+}

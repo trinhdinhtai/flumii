@@ -888,10 +888,13 @@ export const grammarExample = pgTable(
 
 /**
  * What a Grammar Exercise holds beyond its prompt, by its kind: for a
- * multiple choice one, its four options and which of them is right. Gap
- * and word-order exercises will add their own.
+ * multiple choice one, its four options and which of them is right; for a
+ * gap one, the answers accepted in its gap. Word-order exercises will add
+ * their own.
  */
-export type GrammarExerciseDataRow = { kind: "choice"; options: string[]; answer: number };
+export type GrammarExerciseDataRow =
+  | { kind: "choice"; options: string[]; answer: number }
+  | { kind: "gap"; answers: string[] };
 
 /**
  * A Grammar Exercise of a Grammar Lesson, in order: its prompt, what its
@@ -906,7 +909,7 @@ export const grammarExercise = pgTable(
       .notNull()
       .references(() => grammarLesson.id, { onDelete: "cascade" }),
     position: integer("position").notNull(),
-    kind: text("kind", { enum: ["choice"] }).notNull(),
+    kind: text("kind", { enum: ["choice", "gap"] }).notNull(),
     prompt: text("prompt").notNull(),
     data: jsonb("data").$type<GrammarExerciseDataRow>().notNull(),
     explanation: text("explanation").notNull(),
@@ -948,8 +951,11 @@ export const grammarRun = pgTable(
   ],
 );
 
-/** What a Learner answered to a Grammar Exercise, by its kind: the option chosen, as the exercise numbers them. */
-export type GrammarAnswerRow = { kind: "choice"; option: number };
+/**
+ * What a Learner answered to a Grammar Exercise, by its kind: the option
+ * chosen, as the exercise numbers them, or what they typed in the gap.
+ */
+export type GrammarAnswerRow = { kind: "choice"; option: number } | { kind: "gap"; text: string };
 
 /** A Learner's answer to a Grammar Exercise in a Grammar Run. Each exercise is answered once in a run. */
 export const grammarAnswer = pgTable(

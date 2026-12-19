@@ -1,13 +1,20 @@
 import { randomInt } from "node:crypto";
 import { and, asc, count, eq, isNull, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
+import type { GrammarAnswerRow } from "@/db/schema";
 import type { CoreDeps, Db } from ".";
+import { tidyLine } from "./content-text";
+import { gapAnswerMatches, isGapAnswerBlank } from "./grammar-text";
 
-/** What a Learner answers to a multiple choice Grammar Exercise: the option chosen, as shown to them, from 0. */
-export type GrammarAnswer = { kind: "choice"; option: number };
+/**
+ * What a Learner answers to a Grammar Exercise: to a multiple choice one,
+ * the option chosen, as shown to them, from 0; to a gap one, what they
+ * typed in the gap.
+ */
+export type GrammarAnswer = { kind: "choice"; option: number } | { kind: "gap"; text: string };
 
-/** How an answered Grammar Exercise went, its options numbered as shown to the Learner. */
-export type GrammarAnswered = {
+/** How an answered multiple choice Grammar Exercise went, its options numbered as shown to the Learner. */
+export type GrammarChoiceAnswered = {
   chosen: number;
   right: boolean;
   /** The right option. */
@@ -16,15 +23,28 @@ export type GrammarAnswered = {
   explanation: string;
 };
 
-/** A Grammar Exercise in a Learner's Grammar Run, its options in the order the run shows them. */
-export type GrammarExerciseToDo = {
-  id: string;
-  kind: "choice";
-  prompt: string;
-  options: string[];
-  /** How it went; null until answered. */
-  answered: GrammarAnswered | null;
+/** How an answered gap Grammar Exercise went. */
+export type GrammarGapAnswered = {
+  /** What the Learner typed, tidied. */
+  given: string;
+  right: boolean;
+  /** Every answer accepted in the gap, the main one first. */
+  answers: string[];
+  /** Why it is right, in Vietnamese. */
+  explanation: string;
 };
+
+/** How an answered Grammar Exercise went. */
+export type GrammarAnswered = GrammarChoiceAnswered | GrammarGapAnswered;
+
+/**
+ * A Grammar Exercise in a Learner's Grammar Run: a multiple choice one with
+ * its options in the order the run shows them, or a gap one, its prompt alone.
+ */
+export type GrammarExerciseToDo = { id: string; prompt: string } & (
+  | { kind: "choice"; options: string[]; /** How it went; null until answered. */ answered: GrammarChoiceAnswered | null }
+  | { kind: "gap"; /** How it went; null until answered. */ answered: GrammarGapAnswered | null }
+);
 
 /** A Learner's Grammar Run not completed yet, with every exercise of the lesson in order. */
 export type GrammarRunToDo = { runId: string; exercises: GrammarExerciseToDo[] };
@@ -67,7 +87,9 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         .values({
           learnerId,
           lessonId: lesson.id,
-          shuffles: Object.fromEntries(exercises.map(({ id, data }) => [id, shuffled(data.options.length)])),
+          shuffles: Object.fromEntries(
+            exercises.flatMap(({ id, data }) => (data.kind === "choice" ? [[id, shuffled(data.options.length)]] : [])),
+          ),
           startedAt: clock.now(),
         })
         .onConflictDoNothing();
@@ -84,15 +106,26 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
 
       return {
         runId: run.id,
-        exercises: exercises.map((exercise) => {
-          const order = orderOf(run.shuffles, exercise);
-          const answer = answers.get(exercise.id);
+        exercises: exercises.map((exercise): GrammarExerciseToDo => {
+          const { id, prompt, data, explanation } = exercise;
+          const answer = answers.get(id);
+          if (data.kind === "gap") {
+            const given = answer?.answer.kind === "gap" ? answer.answer.text : null;
+            return {
+              id,
+              kind: "gap",
+              prompt,
+              answered: given === null ? null : { given, right: answer!.right, answers: data.answers, explanation },
+            };
+          }
+          const order = orderOf(run.shuffles, id, data.options.length);
+          const option = answer?.answer.kind === "choice" ? answer.answer.option : null;
           return {
-            id: exercise.id,
-            kind: exercise.kind,
-            prompt: exercise.prompt,
-            options: order.map((i) => exercise.data.options[i]),
-            answered: answer ? answered(order, exercise, answer.answer.option, answer.right) : null,
+            id,
+            kind: "choice",
+            prompt,
+            options: order.map((i) => data.options[i]),
+            answered: option === null ? null : choiceAnswered(order, data.answer, explanation, option, answer!.right),
           };
         }),
       };
@@ -130,22 +163,37 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         const exercises = await readExercises(tx, run.lessonId);
         const exercise = exercises.find(({ id }) => id === exerciseId);
         if (!exercise) throw new Error(`No Grammar Exercise "${exerciseId}" in this Grammar Run`);
-        const order = orderOf(run.shuffles, exercise);
-        if (!Number.isInteger(answer.option) || answer.option < 0 || answer.option >= order.length) {
-          throw new Error(`No option ${answer.option} in this Grammar Exercise`);
+        const { data, explanation } = exercise;
+        let saving: { answer: GrammarAnswerRow; right: boolean };
+        let result: GrammarAnswered;
+        if (data.kind === "gap") {
+          if (answer.kind !== "gap") throw new GrammarAnswerKindError(answer.kind, data.kind);
+          const given = tidyLine(answer.text);
+          if (isGapAnswerBlank(given)) throw new Error("A gap Grammar Exercise cannot be answered blank");
+          const right = gapAnswerMatches(given, data.answers);
+          saving = { answer: { kind: "gap", text: given }, right };
+          result = { given, right, answers: data.answers, explanation };
+        } else {
+          if (answer.kind !== "choice") throw new GrammarAnswerKindError(answer.kind, data.kind);
+          const shown = answer.option;
+          const order = orderOf(run.shuffles, exerciseId, data.options.length);
+          if (!Number.isInteger(shown) || shown < 0 || shown >= order.length) {
+            throw new Error(`No option ${shown} in this Grammar Exercise`);
+          }
+          const option = order[shown];
+          const right = option === data.answer;
+          saving = { answer: { kind: "choice", option }, right };
+          result = choiceAnswered(order, data.answer, explanation, option, right);
         }
 
-        const option = order[answer.option];
-        const right = option === exercise.data.answer;
         const now = clock.now();
         const saved = await tx
           .insert(schema.grammarAnswer)
-          .values({ runId, exerciseId, answer: { kind: "choice", option }, right, answeredAt: now })
+          .values({ runId, exerciseId, ...saving, answeredAt: now })
           .onConflictDoNothing()
           .returning({ runId: schema.grammarAnswer.runId });
         if (saved.length === 0) throw new GrammarExerciseAnsweredError();
 
-        const result = answered(order, exercise, option, right);
         const [{ done, rights }] = await tx
           .select({
             done: count(),
@@ -163,8 +211,6 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
     },
   };
 }
-
-type Exercise = Awaited<ReturnType<typeof readExercises>>[number];
 
 function readExercises(db: Db, lessonId: string) {
   return db
@@ -198,26 +244,36 @@ function shuffled(n: number): number[] {
   return order;
 }
 
+/** Thrown when an answer is not of the kind its Grammar Exercise is. */
+class GrammarAnswerKindError extends Error {
+  constructor(answer: string, exercise: string) {
+    super(`A ${answer} answer is not of the kind of this ${exercise} Grammar Exercise`);
+  }
+}
+
 /**
- * The order a run shows the options of `exercise` in, as indexes into
- * them. One the run kept no order for, or one that no longer fits it,
- * shows them as written.
+ * The order a run shows the `n` options of the multiple choice exercise
+ * `exerciseId` in, as indexes into them. One the run kept no order for,
+ * or one that no longer fits it, shows them as written.
  */
-function orderOf(shuffles: Record<string, number[]>, exercise: Exercise): number[] {
-  const kept = shuffles[exercise.id];
-  const n = exercise.data.options.length;
+function orderOf(shuffles: Record<string, number[]>, exerciseId: string, n: number): number[] {
+  const kept = shuffles[exerciseId];
   if (kept?.length === n && new Set(kept).size === n && kept.every((i) => i >= 0 && i < n)) return kept;
   return Array.from({ length: n }, (_, i) => i);
 }
 
-/** How `exercise` went with `option`, as written, chosen; numbered as `order` shows them. */
-function answered(order: number[], exercise: Exercise, option: number, right: boolean): GrammarAnswered {
-  return {
-    chosen: order.indexOf(option),
-    right,
-    answer: order.indexOf(exercise.data.answer),
-    explanation: exercise.explanation,
-  };
+/**
+ * How a multiple choice exercise, its right option `answer`, went with
+ * `option` chosen, both as written; numbered as `order` shows them.
+ */
+function choiceAnswered(
+  order: number[],
+  answer: number,
+  explanation: string,
+  option: number,
+  right: boolean,
+): GrammarChoiceAnswered {
+  return { chosen: order.indexOf(option), right, answer: order.indexOf(answer), explanation };
 }
 
 /** Where a Learner is with a Grammar Lesson: not begun, a run with an answer not completed, or completed at least once. */

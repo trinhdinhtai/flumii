@@ -12,7 +12,7 @@ import { LineAudio } from "../../luyen-chinh-ta/[bo]/[bai]/lesson-publishing";
 import { saveGrammarLessonAction, type SaveState } from "../actions";
 import { GrammarLevelField } from "../grammar-level-field";
 import { BoldPreview } from "./bold-preview";
-import { ExerciseEditor, exerciseRow, type ExerciseRow } from "./exercise-editor";
+import { ExerciseEditor, exerciseInput, exerciseRow, type ExerciseRow } from "./exercise-editor";
 
 /** An example being written; `key` keeps its row while examples move. */
 type Row = Pick<GrammarExample, "english" | "vietnamese"> &
@@ -75,13 +75,7 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
         level,
         explanation,
         examples: rows.map(({ english, vietnamese }) => ({ english, vietnamese })),
-        exercises: exercises.map(({ kind, prompt, options, answer, explanation }) => ({
-          kind,
-          prompt,
-          options,
-          answer,
-          explanation,
-        })),
+        exercises: exercises.map(exerciseInput),
       });
       setState(next);
       if (next.saved) setDirty(false);
