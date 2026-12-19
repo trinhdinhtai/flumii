@@ -58,6 +58,8 @@ const EXERCISE_PROBLEM_LABELS: Record<GrammarExerciseProblem, string> = {
   "option-count": "phải có đúng 4 lựa chọn",
   answer: "chưa chọn đáp án đúng",
   "same-options": "có hai lựa chọn giống nhau, nên không chỉ một đáp án đúng",
+  "gap-count": "phải có đúng một chỗ trống, viết bằng ___",
+  "no-answers": "chưa có đáp án nào",
 };
 
 /** Why a Grammar Exercise could not be saved, as the Operator reads it. */

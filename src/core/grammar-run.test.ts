@@ -14,6 +14,10 @@ function choice(prompt: string, options: string[], answer: number, explanation: 
   return { kind: "choice", prompt, options, answer, explanation };
 }
 
+function gap(prompt: string, answers: string[], explanation: string): GrammarExerciseInput {
+  return { kind: "gap", prompt, answers, explanation };
+}
+
 /** A published Grammar Lesson with `exercises`, and a signed-in Learner. */
 async function withLesson(exercises = EXERCISES, title = "Động từ to be") {
   const { wordAudio } = createFakeWordAudio();
@@ -42,7 +46,13 @@ async function publish(operator: Operator, title: string, exercises: GrammarExer
 
 /** Where the option `text` of the exercise `number` (from 0) is shown in `run`. */
 function shownAt(run: GrammarRunToDo, number: number, text: string) {
-  return run.exercises[number].options.indexOf(text);
+  return optionsOf(run, number).indexOf(text);
+}
+/** The options of the multiple choice exercise `number` (from 0) of `run`, as it shows them. */
+function optionsOf(run: GrammarRunToDo, number: number): string[] {
+  const exercise = run.exercises[number];
+  if (exercise.kind !== "choice") throw new Error(`Exercise ${number} is not multiple choice`);
+  return exercise.options;
 }
 
 describe("Doing a Grammar Lesson's exercises", () => {
@@ -52,7 +62,7 @@ describe("Doing a Grammar Lesson's exercises", () => {
     const run = await core.startGrammarRun(learnerId, slug);
 
     expect((await core.grammarLesson(slug))!.exerciseCount).toBe(3);
-    expect(run!.exercises.map(({ prompt, options, answered }) => ({ prompt, options: [...options].sort(), answered }))).toEqual([
+    expect(run!.exercises.map(({ prompt, answered }, i) => ({ prompt, options: [...optionsOf(run!, i)].sort(), answered }))).toEqual([
       { prompt: "She ___ a teacher.", options: ["am", "are", "be", "is"], answered: null },
       { prompt: "They ___ here.", options: ["am", "are", "be", "is"], answered: null },
       { prompt: "I ___ tired.", options: ["am", "are", "be", "is"], answered: null },
@@ -64,7 +74,7 @@ describe("Doing a Grammar Lesson's exercises", () => {
     const orders = new Set<string>();
     for (let i = 0; i < 20; i++) {
       const learnerId = (await core.ensureLearner(await signUp(`l${i}@example.com`))).id;
-      orders.add((await core.startGrammarRun(learnerId, slug))!.exercises[0].options.join());
+      orders.add(optionsOf((await core.startGrammarRun(learnerId, slug))!, 0).join());
     }
 
     expect(orders.size).toBeGreaterThan(1);
@@ -81,7 +91,7 @@ describe("Doing a Grammar Lesson's exercises", () => {
     const picked = (await core.startGrammarRun(learnerId, slug))!;
 
     expect(picked.runId).toBe(begun.runId);
-    expect(picked.exercises.map(({ options }) => options)).toEqual(begun.exercises.map(({ options }) => options));
+    expect(picked.exercises.map((_, i) => optionsOf(picked, i))).toEqual(begun.exercises.map((_, i) => optionsOf(begun, i)));
     expect(picked.exercises.map(({ answered }) => answered)).toEqual([
       { chosen: shownAt(begun, 0, "am"), right: false, answer: shownAt(begun, 0, "is"), explanation: "Chủ ngữ số ít dùng is." },
       null,
@@ -165,6 +175,82 @@ describe("Doing a Grammar Lesson's exercises", () => {
 
     expect(await core.startGrammarRun(learnerId, draft)).toBeNull();
     expect(await core.startGrammarRun(learnerId, empty)).toBeNull();
+  });
+});
+
+describe("Answering a gap Grammar Exercise", () => {
+  const GAP = gap("She ___ like coffee.", ["don't", "do not"], "Phủ định với she dùng doesn't.");
+
+  it("shows the gap exercise with its prompt alone, not answered", async () => {
+    const { core, slug, learnerId } = await withLesson([GAP]);
+
+    expect((await core.startGrammarRun(learnerId, slug))!.exercises).toEqual([
+      { id: expect.any(String), kind: "gap", prompt: "She ___ like coffee.", answered: null },
+    ]);
+  });
+
+  it("marks right any accepted answer, whatever its letter case, extra spaces or punctuation at its end", async () => {
+    const { core, slug, signUp } = await withLesson([GAP]);
+    const typed = ["don't", "DON'T", "  do   not ", "Do not.", "don’t!", "do not ?"];
+
+    const results = [];
+    for (const [i, text] of typed.entries()) {
+      const learnerId = (await core.ensureLearner(await signUp(`l${i}@example.com`))).id;
+      const run = (await core.startGrammarRun(learnerId, slug))!;
+      results.push((await core.answerGrammarExercise(learnerId, run.runId, run.exercises[0].id, { kind: "gap", text }))!.right);
+    }
+
+    expect(results).toEqual(typed.map(() => true));
+  });
+
+  it("marks wrong any other answer, and tells the accepted answers and why, kept when picked up again", async () => {
+    const { core, slug, learnerId } = await withLesson([GAP, ...EXERCISES]);
+    const run = (await core.startGrammarRun(learnerId, slug))!;
+
+    const result = await core.answerGrammarExercise(learnerId, run.runId, run.exercises[0].id, {
+      kind: "gap",
+      text: " doesn't  ",
+    });
+
+    const answered = {
+      given: "doesn't",
+      right: false,
+      answers: ["don't", "do not"],
+      explanation: "Phủ định với she dùng doesn't.",
+    };
+    expect(result).toEqual({ ...answered, completed: null });
+    expect((await core.startGrammarRun(learnerId, slug))!.exercises[0].answered).toEqual(answered);
+  });
+
+  it("does not take a blank answer or one to a multiple choice exercise", async () => {
+    const { core, slug, learnerId } = await withLesson([GAP, ...EXERCISES]);
+    const run = (await core.startGrammarRun(learnerId, slug))!;
+
+    await expect(
+      core.answerGrammarExercise(learnerId, run.runId, run.exercises[0].id, { kind: "gap", text: "  . " }),
+    ).rejects.toThrow(/blank/);
+    await expect(
+      core.answerGrammarExercise(learnerId, run.runId, run.exercises[1].id, { kind: "gap", text: "is" }),
+    ).rejects.toThrow(/kind/);
+    expect((await core.startGrammarRun(learnerId, slug))!.exercises.map(({ answered }) => answered)).toEqual([
+      null,
+      null,
+      null,
+      null,
+    ]);
+  });
+
+  it("counts a gap exercise in the Grammar Run's score like any other", async () => {
+    const { core, slug, learnerId } = await withLesson([GAP, EXERCISES[0]]);
+    const run = (await core.startGrammarRun(learnerId, slug))!;
+
+    await core.answerGrammarExercise(learnerId, run.runId, run.exercises[0].id, { kind: "gap", text: "Don't" });
+    const last = await core.answerGrammarExercise(learnerId, run.runId, run.exercises[1].id, {
+      kind: "choice",
+      option: shownAt(run, 1, "am"),
+    });
+
+    expect(last!.completed).toEqual({ right: 1, total: 2 });
   });
 });
 

@@ -400,9 +400,11 @@ export {
   GrammarLessonNotDraftError,
 } from "./grammar-lesson";
 export type {
+  GrammarChoiceInput,
   GrammarExample,
   GrammarExercise,
   GrammarExerciseInput,
+  GrammarGapInput,
   GrammarExerciseProblem,
   GrammarExerciseText,
   GrammarExampleInput,
@@ -420,7 +422,7 @@ export type {
 } from "./grammar-lesson";
 export { GrammarImportValidationError } from "./grammar-import";
 export type { GrammarImportSummary } from "./grammar-import";
-export { exampleParts } from "./grammar-text";
+export { GAP_ANSWER_MAX, exampleParts, gapAnswerKey, gapParts, isGapAnswerBlank } from "./grammar-text";
 export type { ExamplePart } from "./grammar-text";
 export type {
   GrammarExampleToStudy,
@@ -433,6 +435,8 @@ export type {
   GrammarAnswer,
   GrammarAnswered,
   GrammarAnswerResult,
+  GrammarChoiceAnswered,
+  GrammarGapAnswered,
   GrammarExerciseToDo,
   GrammarLessonStatus,
   GrammarRunToDo,

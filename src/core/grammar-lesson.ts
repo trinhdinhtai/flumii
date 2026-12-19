@@ -4,7 +4,7 @@ import * as schema from "@/db/schema";
 import type { Accent, CoreDeps, Db } from ".";
 import { freeSlug, tidyLine, tidyTitle } from "./content-text";
 import { TtsNotConfiguredError } from "./dictation-line-audio";
-import { exampleParts, spokenExample, tidyExplanation } from "./grammar-text";
+import { exampleParts, gapAnswerKey, gapCount, isGapAnswerBlank, spokenExample, tidyExplanation } from "./grammar-text";
 import { ACCENTS } from "./word-audio";
 
 /** The CEFR levels a Grammar Lesson may be at, easiest first. */
@@ -26,21 +26,30 @@ export type GrammarExampleInput = {
 /** How many options a multiple choice Grammar Exercise has. */
 export const CHOICE_OPTIONS = 4;
 
-/**
- * A Grammar Exercise as an Operator writes it. Only multiple choice for
- * now: its options, `answer` the index of the right one.
- */
-export type GrammarExerciseInput = {
-  kind: "choice";
+type ExerciseBase = {
   prompt: string;
-  options: readonly string[];
-  answer: number;
   /** Why the answer is right, in Vietnamese, shown once answered. */
   explanation: string;
 };
 
+/** A multiple choice Grammar Exercise as an Operator writes it: its options, `answer` the index of the right one. */
+export type GrammarChoiceInput = ExerciseBase & { kind: "choice"; options: readonly string[]; answer: number };
+
+/**
+ * A gap Grammar Exercise as an Operator writes it: a prompt with exactly
+ * one gap, written as `___`, and every answer accepted in it, as
+ * "don't" and "do not". The first is the one shown as the answer.
+ */
+export type GrammarGapInput = ExerciseBase & { kind: "gap"; answers: readonly string[] };
+
+/** A Grammar Exercise as an Operator writes it, multiple choice or gap. */
+export type GrammarExerciseInput = GrammarChoiceInput | GrammarGapInput;
+
 /** A Grammar Exercise as an Operator reads it. */
-export type GrammarExercise = GrammarExerciseInput & { position: number; options: string[] };
+export type GrammarExercise = { position: number } & (
+  | (GrammarChoiceInput & { options: string[] })
+  | (GrammarGapInput & { answers: string[] })
+);
 
 /** Everything an Operator writes for a Grammar Lesson, saved in one go. */
 export type GrammarLessonInput = GrammarLessonDetails & {
@@ -112,9 +121,11 @@ export class GrammarExampleError extends Error {
 /**
  * What is wrong with how a Grammar Exercise is made: a multiple choice one
  * without four options, with an answer that is not one of them, or with
- * two options alike, so that more than one would be right.
+ * two options alike, so that more than one would be right; a gap one
+ * whose prompt, once written, has no gap or more than one, or with no
+ * answer accepted.
  */
-export type GrammarExerciseProblem = "option-count" | "answer" | "same-options";
+export type GrammarExerciseProblem = "option-count" | "answer" | "same-options" | "gap-count" | "no-answers";
 
 /** Thrown when Grammar Exercises are not made as their kind needs. */
 export class GrammarExerciseError extends Error {
@@ -209,13 +220,16 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
         await tx.delete(schema.grammarExercise).where(eq(schema.grammarExercise.lessonId, id));
         if (exercises.length > 0) {
           await tx.insert(schema.grammarExercise).values(
-            exercises.map(({ kind, prompt, options, answer, explanation }, position) => ({
+            exercises.map((exercise, position) => ({
               lessonId: id,
               position,
-              kind,
-              prompt,
-              data: { kind, options, answer },
-              explanation,
+              kind: exercise.kind,
+              prompt: exercise.prompt,
+              data:
+                exercise.kind === "choice"
+                  ? { kind: exercise.kind, options: exercise.options, answer: exercise.answer }
+                  : { kind: exercise.kind, answers: exercise.answers },
+              explanation: exercise.explanation,
             })),
           );
         }
@@ -426,7 +440,7 @@ function publishBlockers(
   for (const exercise of exercises) {
     const missing: GrammarExerciseText[] = [];
     if (!exercise.prompt) missing.push("prompt");
-    if (exercise.options.some((option) => !option)) missing.push("options");
+    if (exercise.kind === "choice" && exercise.options.some((option) => !option)) missing.push("options");
     if (!exercise.explanation) missing.push("explanation");
     if (missing.length > 0) reasons.push({ kind: "incomplete-exercise", position: exercise.position, missing });
   }
@@ -437,10 +451,24 @@ function publishBlockers(
  * `exercises` tidied. Blank text is kept, as it only stops publishing.
  * Throws GrammarExerciseError listing every exercise not made as its kind needs.
  */
-function checkExercises(exercises: readonly GrammarExerciseInput[]): Omit<GrammarExercise, "position">[] {
+function checkExercises(exercises: readonly GrammarExerciseInput[]): GrammarExerciseDraft[] {
   const problems: { position: number; problem: GrammarExerciseProblem }[] = [];
-  const tidied = exercises.map((exercise, position) => {
-    if (exercise.kind !== "choice") throw new Error(`No Grammar Exercise kind "${exercise.kind}"`);
+  const tidied = exercises.map((exercise, position): GrammarExerciseDraft => {
+    if (exercise.kind === "gap") {
+      const prompt = tidyLine(exercise.prompt);
+      // Alike as the Grammar Run compares them, two answers are one; the first written is kept.
+      const keys = new Set<string>();
+      const answers = exercise.answers.map(tidyLine).filter((answer) => {
+        const key = gapAnswerKey(answer);
+        if (isGapAnswerBlank(answer) || keys.has(key)) return false;
+        keys.add(key);
+        return true;
+      });
+      if (prompt && gapCount(prompt) !== 1) problems.push({ position, problem: "gap-count" });
+      else if (answers.length === 0) problems.push({ position, problem: "no-answers" });
+      return { kind: "gap", prompt, answers, explanation: tidyLine(exercise.explanation) };
+    }
+    if (exercise.kind !== "choice") throw new Error(`No Grammar Exercise kind "${(exercise as { kind: string }).kind}"`);
     const options = exercise.options.map(tidyLine);
     // Lowercased here: the same words in another case would be two right answers.
     const said = options.filter(Boolean).map((option) => option.toLowerCase());
@@ -544,12 +572,13 @@ async function readExercises(db: Db, lessonId: string): Promise<GrammarExercise[
     .from(schema.grammarExercise)
     .where(eq(schema.grammarExercise.lessonId, lessonId))
     .orderBy(asc(schema.grammarExercise.position));
-  return rows.map(({ position, prompt, data, explanation }) => ({
-    position,
-    kind: data.kind,
-    prompt,
-    options: data.options,
-    answer: data.answer,
-    explanation,
-  }));
+  return rows.map(({ position, prompt, data, explanation }) =>
+    data.kind === "choice"
+      ? { position, kind: data.kind, prompt, options: data.options, answer: data.answer, explanation }
+      : { position, kind: data.kind, prompt, answers: data.answers, explanation },
+  );
 }
+
+/** A Grammar Exercise checked and tidied, before it has a position. */
+type GrammarExerciseDraft = Unpositioned<GrammarExercise>;
+type Unpositioned<E> = E extends unknown ? Omit<E, "position"> : never;
