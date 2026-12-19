@@ -52,7 +52,7 @@ Nơi **Learner** tra một từ tiếng Anh trong mọi **Library Word**, kể c
 
 ## Word Draft (Bản nháp từ)
 
-Nội dung AI soạn cho một từ tiếng Anh khi Learner yêu cầu, gồm đủ các phần của một **Word**, cho một loại từ và nghĩa phổ biến nhất của loại từ đó. Một từ có nhiều loại từ thì có nhiều Word Draft để Learner chọn. Word Draft chưa phải Word: nó chỉ thành **Personal Word** khi Learner lưu, sau khi xem và sửa nếu muốn. Mỗi Learner nhờ AI soạn được tối đa 30 lượt mỗi ngày, theo múi giờ của họ; lượt AI lỗi không tính. Tra trong thư viện thì không giới hạn.
+Nội dung AI soạn cho một từ tiếng Anh khi Learner yêu cầu, gồm đủ các phần của một **Word**, cho một loại từ và nghĩa phổ biến nhất của loại từ đó. Một từ có nhiều loại từ thì có nhiều Word Draft để Learner chọn. Word Draft chưa phải Word: nó chỉ thành **Personal Word** khi Learner lưu, sau khi xem và sửa nếu muốn. Mỗi Learner nhờ AI soạn được tối đa 30 lượt mỗi ngày, theo múi giờ của họ; lượt AI lỗi không tính, lượt nhờ soạn một từ không có trong tiếng Anh cũng không tính. Tra trong thư viện thì không giới hạn.
 
 ## Course (Khoá học)
 

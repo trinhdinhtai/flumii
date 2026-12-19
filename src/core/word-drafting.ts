@@ -4,7 +4,6 @@ import type { CoreDeps, Db } from ".";
 import { AiNotConfiguredError, tryTwice } from "./ai-writing";
 import { tidyLine } from "./content-text";
 import { DEFINITION_MAX_LENGTH, normalizeTerm, PARTS_OF_SPEECH } from "./curated-deck-file";
-import type { Written } from "./passage-writer";
 import { localDate, startOfNextDay } from "./time";
 import type { WordDraft, WordWriter } from "./word-writer";
 
@@ -47,6 +46,20 @@ export class WordDraftFailedError extends Error {
   }
 }
 
+/** Thrown when AI answered that it has no Word Draft to write for the term. */
+export class WordDraftNoneError extends Error {
+  constructor(
+    /**
+     * The parts of speech the library or the Learner has already: AI found no
+     * other. Empty when it knows no such English word at all.
+     */
+    readonly has: string[],
+  ) {
+    super("AI has no Word Draft to write for the term");
+    this.name = "WordDraftNoneError";
+  }
+}
+
 /** What drafting a term gave: the Word Drafts and what the AI calls cost, in USD. */
 export type WordDrafts = { drafts: WordDraft[]; costUsd: number };
 
@@ -69,7 +82,7 @@ const FIELDS = [
  * Each takes `term` as the Learner typed it, unless the AI only changed its
  * case, as for a name.
  */
-function checkedDrafts(drafts: WordDraft[], term: string, skip: string[]): WordDraft[] | null {
+function checkedDrafts(drafts: WordDraft[] | null, term: string, skip: string[]): WordDraft[] | null {
   const kept = new Map<string, WordDraft>();
   for (const draft of Array.isArray(drafts) ? drafts : []) {
     const text = (value: unknown) => (typeof value === "string" ? tidyLine(value) : "");
@@ -114,7 +127,8 @@ export function draftedTerm(term: string): string {
 /**
  * Asks AI for Word Drafts of `term`, without the parts of speech the
  * library or the Learner has already. Tried once more when the AI fails or
- * gives nothing usable.
+ * gives nothing usable; when its last answer is that there is nothing to
+ * write, throws WordDraftNoneError.
  */
 export async function writeWordDrafts(
   db: Db,
@@ -124,15 +138,18 @@ export async function writeWordDrafts(
 ): Promise<WordDrafts> {
   const skip = await partsOfSpeechOf(db, learnerId, term);
   let costUsd = 0;
-  const spent = <T>(written: Written<T>) => {
-    costUsd += written.costUsd;
-    return written.result;
-  };
+  let none = false;
   const drafts = await tryTwice(
-    async () => spent(await writer.writeDrafts({ term, skip, max: MAX_WORD_DRAFTS })),
+    async () => {
+      none = false;
+      const written = await writer.writeDrafts({ term, skip, max: MAX_WORD_DRAFTS });
+      costUsd += written.costUsd;
+      none = written.result?.length === 0;
+      return written.result;
+    },
     (written) => checkedDrafts(written, term, skip),
   );
-  if (!drafts) throw new WordDraftFailedError();
+  if (!drafts) throw none ? new WordDraftNoneError(skip) : new WordDraftFailedError();
   return { drafts, costUsd: Math.round(costUsd * 1e6) / 1e6 };
 }
 
@@ -199,7 +216,8 @@ export function wordDrafting({ db, clock, wordWriter }: CoreDeps) {
      *
      * Throws WordDraftTermError for a blank or too long term,
      * AiNotConfiguredError without AI, WordDraftLimitError when no try is
-     * left today and WordDraftFailedError when the AI gives nothing usable.
+     * left today, WordDraftNoneError when the AI has nothing to write for the
+     * term and WordDraftFailedError when it gives nothing usable.
      */
     async draftWords(learnerId: string, term: string): Promise<DraftedWords> {
       const sought = draftedTerm(term);

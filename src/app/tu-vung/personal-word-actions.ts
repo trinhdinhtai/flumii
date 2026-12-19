@@ -8,6 +8,7 @@ import {
   MAX_DRAFTED_TERM_LENGTH,
   WordDraftFailedError,
   WordDraftLimitError,
+  WordDraftNoneError,
   WordDraftTermError,
   WORD_DRAFTS_PER_DAY,
   type WordDraft,
@@ -204,6 +205,14 @@ export async function draftWordsAction(term: string): Promise<WordDraftResult> {
     }
     if (error instanceof AiNotConfiguredError) {
       return { error: "AI soạn từ chưa được bật. Bạn vẫn tự điền được." };
+    }
+    if (error instanceof WordDraftNoneError) {
+      return {
+        error:
+          error.has.length > 0
+            ? "Từ điển đã có từ này. Hãy tra lại trong từ điển, hoặc tự điền nếu bạn cần loại từ khác."
+            : "Không tìm thấy từ này trong tiếng Anh. Hãy kiểm tra lại chính tả, hoặc tự điền nếu bạn chắc từ đúng.",
+      };
     }
     if (!(error instanceof WordDraftFailedError)) console.error(error);
     return { error: "AI chưa soạn được từ này và lượt này không bị tính. Hãy thử lại hoặc tự điền." };

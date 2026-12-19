@@ -167,6 +167,7 @@ export {
   WORD_DRAFTS_PER_DAY,
   WordDraftFailedError,
   WordDraftLimitError,
+  WordDraftNoneError,
   WordDraftTermError,
 } from "./word-drafting";
 export type { DraftedWords, WordDraftAllowance, WordDrafts } from "./word-drafting";
