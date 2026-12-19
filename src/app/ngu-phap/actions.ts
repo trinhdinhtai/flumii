@@ -15,7 +15,8 @@ export type AnswerGrammarExerciseState = { ok: true; result: GrammarAnswerResult
 
 /**
  * Answers one Grammar Exercise of the Learner's Grammar Run: with the
- * option chosen, as shown, or with what they typed in its gap.
+ * option chosen, as shown; with what they typed in its gap; or with its
+ * pieces in the order they put them, as shown.
  */
 export async function answerGrammarExerciseAction(
   runId: string,
@@ -39,11 +40,17 @@ export async function answerGrammarExerciseAction(
   }
 }
 
+/** More pieces than any word order exercise has: a sentence of a few dozen words at most. */
+const ORDER_PIECES_MAX = 100;
+
 /** Whether `answer`, sent by the browser, is shaped as a Grammar Exercise answer. */
 function isAnswer(answer: unknown): answer is GrammarAnswer {
   if (typeof answer !== "object" || answer === null) return false;
-  const { kind, option, text } = answer as Record<string, unknown>;
+  const { kind, option, text, pieces } = answer as Record<string, unknown>;
   if (kind === "choice") return Number.isInteger(option);
+  if (kind === "order") {
+    return Array.isArray(pieces) && pieces.length <= ORDER_PIECES_MAX && pieces.every((i) => Number.isInteger(i));
+  }
   if (kind === "gap") return typeof text === "string" && text.length <= GAP_ANSWER_MAX;
   return false;
 }
