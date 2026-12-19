@@ -158,19 +158,27 @@ function NameForm({
 }
 
 /** The button that makes a new Word List, disabled once the Learner has them all. */
-export function CreateWordListButton({ full, max }: { full: boolean; max: number }) {
+export function CreateWordListButton({
+  full,
+  describedBy,
+}: {
+  full: boolean;
+  /** The id of what says why the button is off, when `full`. */
+  describedBy?: string;
+}) {
   const [open, setOpen] = useState(false);
   return (
-    <div className="flex flex-col items-start gap-1">
-      <Button onClick={() => setOpen(true)} disabled={full}>
+    <>
+      <Button
+        variant="outline"
+        size="lg"
+        onClick={() => setOpen(true)}
+        disabled={full}
+        aria-describedby={full ? describedBy : undefined}
+      >
         <Plus aria-hidden />
         Tạo danh sách
       </Button>
-      {full && (
-        <p className="text-sm text-muted-foreground">
-          Bạn đã có đủ {max} danh sách. Hãy xoá bớt một danh sách để tạo thêm.
-        </p>
-      )}
       <NameDialog
         open={open}
         onOpenChange={setOpen}
@@ -178,7 +186,7 @@ export function CreateWordListButton({ full, max }: { full: boolean; max: number
         submitLabel="Tạo danh sách"
         action={createWordListAction}
       />
-    </div>
+    </>
   );
 }
 

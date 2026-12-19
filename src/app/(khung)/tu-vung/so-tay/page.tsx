@@ -32,15 +32,26 @@ async function WordLists() {
   const { learner } = await requireLearner();
   const lists = await core.wordLists(learner.id);
   const own = lists.length - 1;
+  const full = own >= MAX_WORD_LISTS;
 
   return (
     <>
-      <AddWordButtons lists={lists} />
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <CreateWordListButton full={own >= MAX_WORD_LISTS} max={MAX_WORD_LISTS} />
-        <p className="text-sm text-muted-foreground tabular-nums">
-          {own}/{MAX_WORD_LISTS} danh sách
-        </p>
+      {/* Adding Words is what the page is for, so it is the amber action. */}
+      <div className="flex flex-col gap-2">
+        <div className="flex flex-wrap items-center gap-3">
+          <AddWordButtons primary lists={lists} />
+          <div className="flex items-center gap-3 max-sm:w-full max-sm:justify-between sm:ml-auto">
+            <p className="text-sm text-muted-foreground tabular-nums">
+              {own}/{MAX_WORD_LISTS} danh sách
+            </p>
+            <CreateWordListButton full={full} describedBy="du-danh-sach" />
+          </div>
+        </div>
+        {full && (
+          <p id="du-danh-sach" className="text-sm text-muted-foreground sm:text-right">
+            Bạn đã có đủ {MAX_WORD_LISTS} danh sách. Hãy xoá bớt một danh sách để tạo thêm.
+          </p>
+        )}
       </div>
       <ul className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
         {lists.map((list) => {
