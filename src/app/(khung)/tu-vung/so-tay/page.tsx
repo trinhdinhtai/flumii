@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { cache, Suspense } from "react";
 import { Bookmark, ChevronRight, CircleCheck, List } from "lucide-react";
@@ -9,13 +8,6 @@ import { requireLearner } from "@/server/session";
 import { wordListPath } from "@/app/tu-vung-labels";
 import { CreateWordListButton } from "@/app/tu-vung/word-list-controls";
 import { AddWordButtons } from "@/app/tu-vung/personal-word-controls";
-import {
-  Empty,
-  EmptyContent,
-  EmptyDescription,
-  EmptyHeader,
-  EmptyTitle,
-} from "@/components/ui/empty";
 import { AddWordButtonsSkeleton, WordListsSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = { title: "Sổ tay từ vựng · Flumii" };
@@ -26,15 +18,9 @@ const learnerLists = cache(async () => {
   return core.wordLists(learner.id);
 });
 
-/** Whether none of the Learner's lists holds a Word yet. */
-function isEmpty(lists: WordListSummary[]) {
-  return lists.every((list) => list.wordCount === 0);
-}
-
 /**
  * Sổ tay từ vựng: adding Words heads the page, as what it is for, then the
- * Word Lists as cards with how far the Learner has learned each. Until a
- * list holds a Word, the page says how to begin in place of the buttons.
+ * Word Lists as cards with how far the Learner has learned each.
  */
 export default function MyListsPage() {
   return (
@@ -56,9 +42,7 @@ export default function MyListsPage() {
 }
 
 async function HeaderButtons() {
-  const lists = await learnerLists();
-  // An empty notebook offers them in its welcome instead.
-  return isEmpty(lists) ? null : <AddWordButtons primary lists={lists} />;
+  return <AddWordButtons primary lists={await learnerLists()} />;
 }
 
 async function WordLists() {
@@ -67,49 +51,21 @@ async function WordLists() {
   const own = lists.length - 1;
 
   return (
-    <>
-      {isEmpty(lists) && <Welcome lists={lists} />}
-      <section aria-labelledby="danh-sach-cua-ban" className="flex flex-col gap-4">
-        <h2 id="danh-sach-cua-ban" className="font-semibold">
-          Danh sách của bạn
-        </h2>
-        <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {lists.map((list) => (
-            <li key={list.id}>
-              <WordListCard list={list} />
-            </li>
-          ))}
-          <li>
-            <CreateWordListButton own={own} max={MAX_WORD_LISTS} />
+    <section aria-labelledby="danh-sach-cua-ban" className="flex flex-col gap-4">
+      <h2 id="danh-sach-cua-ban" className="font-semibold">
+        Danh sách của bạn
+      </h2>
+      <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        {lists.map((list) => (
+          <li key={list.id}>
+            <WordListCard list={list} />
           </li>
-        </ul>
-      </section>
-    </>
-  );
-}
-
-/** What a Learner with no Word saved yet sees first: the two ways to begin. */
-function Welcome({ lists }: { lists: WordListSummary[] }) {
-  return (
-    <Empty className="gap-5 rounded-2xl bg-card px-6 py-10 ring-1 ring-foreground/10">
-      <Image
-        src="/mascot-chao.svg"
-        alt=""
-        aria-hidden
-        width={113}
-        height={134}
-        className="h-auto w-24"
-      />
-      <EmptyHeader>
-        <EmptyTitle className="text-lg">Bắt đầu sổ tay của bạn</EmptyTitle>
-        <EmptyDescription className="text-pretty">
-          Tìm và lưu từ có sẵn trong từ điển, hoặc tự viết từ thư viện chưa có.
-        </EmptyDescription>
-      </EmptyHeader>
-      <EmptyContent className="max-w-none">
-        <AddWordButtons primary lists={lists} />
-      </EmptyContent>
-    </Empty>
+        ))}
+        <li>
+          <CreateWordListButton own={own} max={MAX_WORD_LISTS} />
+        </li>
+      </ul>
+    </section>
   );
 }
 
