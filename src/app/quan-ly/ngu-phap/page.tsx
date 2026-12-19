@@ -9,6 +9,7 @@ import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../operator-shell";
 import { CreateGrammarLessonForm } from "./create-lesson-form";
 import { GRAMMAR_STATE_LABELS } from "./labels";
+import { LessonOrderControls } from "./lesson-order-controls";
 
 export const metadata: Metadata = {
   title: "Ngữ pháp · Quản lý nội dung · Flumii",
@@ -22,7 +23,7 @@ export default function GrammarLessonsPage() {
         <h1 className="text-2xl font-semibold tracking-tight">Ngữ pháp</h1>
         <p className="text-muted-foreground">
           Mỗi bài dạy một điểm ngữ pháp ở một trình độ. Người học thấy các bài đã đăng theo thứ tự dưới đây;
-          bài mới đứng cuối trình độ của nó và bắt đầu là bản nháp.
+          bài mới đứng cuối trình độ của nó và bắt đầu là bản nháp. Dùng mũi tên để đổi thứ tự trong một trình độ.
         </p>
       </section>
       <Suspense fallback={<PageSkeleton />}>
@@ -50,11 +51,11 @@ async function LessonList() {
           {level}
         </h2>
         <ul className="flex flex-col divide-y rounded-xl ring-1 ring-foreground/10">
-          {ofLevel.map((lesson) => (
-            <li key={lesson.id}>
+          {ofLevel.map((lesson, i) => (
+            <li key={lesson.id} className="flex items-center">
               <Link
                 href={`/quan-ly/ngu-phap/${lesson.id}`}
-                className="flex items-center gap-4 rounded-xl px-4 py-3 outline-none transition-colors hover:bg-muted/60 focus-visible:ring-3 focus-visible:ring-ring/50"
+                className="flex flex-1 items-center gap-4 rounded-xl px-4 py-3 outline-none transition-colors hover:bg-muted/60 focus-visible:ring-3 focus-visible:ring-ring/50"
               >
                 <span className="flex-1 font-medium">{lesson.title}</span>
                 <span className="text-sm text-muted-foreground tabular-nums">{lesson.exampleCount} câu ví dụ</span>
@@ -63,6 +64,7 @@ async function LessonList() {
                 </Badge>
                 <ChevronRight aria-hidden className="size-4 shrink-0 text-muted-foreground" />
               </Link>
+              <LessonOrderControls lesson={lesson} first={i === 0} last={i === ofLevel.length - 1} />
             </li>
           ))}
         </ul>

@@ -314,6 +314,55 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
       });
     },
 
+    /**
+     * Hides the published Grammar Lesson `id` from Learners until it is
+     * published again. It keeps its place in its level, and Learners keep
+     * their Grammar Runs of it.
+     */
+    async hideGrammarLesson(id: string): Promise<void> {
+      const hidden = await db
+        .update(schema.grammarLesson)
+        .set({ state: "hidden" })
+        .where(and(eq(schema.grammarLesson.id, id), eq(schema.grammarLesson.state, "published")))
+        .returning({ id: schema.grammarLesson.id });
+      if (hidden.length === 0) throw new Error("Only a published Grammar Lesson can be hidden");
+    },
+
+    /**
+     * Swaps the Grammar Lesson `id` with the one before (`up`) or after it
+     * (`down`) in its level, whatever their states. Nothing happens at
+     * either end of the level.
+     */
+    async moveGrammarLesson(id: string, direction: "up" | "down"): Promise<void> {
+      await db.transaction(async (tx) => {
+        const [moving] = await tx
+          .select({ level: schema.grammarLesson.level })
+          .from(schema.grammarLesson)
+          .where(eq(schema.grammarLesson.id, id));
+        if (!moving) throw new Error(`No Grammar Lesson "${id}"`);
+        // Locks the level so two moves at once cannot give two lessons one place.
+        const locked = await tx
+          .select({ id: schema.grammarLesson.id, position: schema.grammarLesson.position })
+          .from(schema.grammarLesson)
+          .where(eq(schema.grammarLesson.level, moving.level))
+          .for("update");
+        // Sorted once locked: rows a concurrent move changed come back in their old order.
+        const level = locked.toSorted((a, b) => a.position - b.position);
+        const at = level.findIndex((lesson) => lesson.id === id);
+        const neighbour = level[direction === "up" ? at - 1 : at + 1];
+        if (at === -1 || !neighbour) return;
+
+        await tx
+          .update(schema.grammarLesson)
+          .set({ position: neighbour.position })
+          .where(eq(schema.grammarLesson.id, id));
+        await tx
+          .update(schema.grammarLesson)
+          .set({ position: level[at].position })
+          .where(eq(schema.grammarLesson.id, neighbour.id));
+      });
+    },
+
     /** Every Grammar Lesson, by level, then in the order an Operator set. */
     async listGrammarLessons(): Promise<GrammarLessonSummary[]> {
       return db

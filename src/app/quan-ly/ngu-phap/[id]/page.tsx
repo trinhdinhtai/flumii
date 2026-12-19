@@ -11,7 +11,11 @@ import { isUuid } from "../../bai-doc/labels";
 import { OperatorShell } from "../../operator-shell";
 import { GRAMMAR_STATE_LABELS } from "../labels";
 import { GrammarLessonEditor } from "./lesson-editor";
-import { GenerateGrammarAudioButton, PublishGrammarLessonButton } from "./lesson-publishing";
+import {
+  GenerateGrammarAudioButton,
+  HideGrammarLessonButton,
+  PublishGrammarLessonButton,
+} from "./lesson-publishing";
 
 export const metadata: Metadata = {
   title: "Soạn bài ngữ pháp · Quản lý nội dung · Flumii",
@@ -65,17 +69,30 @@ async function Lesson({ params }: { params: Params }) {
         </>
       ) : (
         <>
-          <p className="text-muted-foreground">
-            Bài đã đăng. Sửa bài đã đăng, ẩn bài và đổi thứ tự sẽ có ở bản sau.
-          </p>
-          {lesson.state === "published" && (
-            <Link
-              href={`/ngu-phap/${lesson.slug}`}
-              className={buttonVariants({ variant: "outline", className: "self-start" })}
-            >
-              Xem như người học
-              <ArrowRight />
-            </Link>
+          {lesson.state === "published" ? (
+            <>
+              <p className="text-muted-foreground">
+                Bài đã đăng. Sửa bài đã đăng sẽ có ở bản sau; đổi thứ tự bài ở trang danh sách.
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <Link
+                  href={`/ngu-phap/${lesson.slug}`}
+                  className={buttonVariants({ variant: "outline" })}
+                >
+                  Xem như người học
+                  <ArrowRight />
+                </Link>
+                <HideGrammarLessonButton lessonId={lesson.id} />
+              </div>
+            </>
+          ) : (
+            <>
+              <p className="text-muted-foreground">
+                Bài đã ẩn: người học không thấy bài này. Hiện lại thì bài quay về đúng chỗ trong lộ trình, kèm kết quả
+                cũ của người học.
+              </p>
+              <PublishGrammarLessonButton lessonId={lesson.id} again />
+            </>
           )}
         </>
       )}

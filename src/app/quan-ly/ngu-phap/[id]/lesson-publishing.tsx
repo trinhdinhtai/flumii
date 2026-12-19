@@ -1,9 +1,25 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { AudioLines, Send } from "lucide-react";
+import { AudioLines, Eye, EyeOff, Send } from "lucide-react";
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+  AlertDialogTrigger,
+} from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
-import { generateGrammarAudioAction, publishGrammarLessonAction, type AudioState } from "../actions";
+import {
+  generateGrammarAudioAction,
+  hideGrammarLessonAction,
+  publishGrammarLessonAction,
+  type AudioState,
+} from "../actions";
 
 /** Makes every audio file the saved draft is missing, then says how it went. */
 export function GenerateGrammarAudioButton({
@@ -62,8 +78,11 @@ export function GenerateGrammarAudioButton({
   );
 }
 
-/** Publishes the saved draft, or lists everything that still stops it. */
-export function PublishGrammarLessonButton({ lessonId }: { lessonId: string }) {
+/**
+ * Publishes the saved draft, or a hidden lesson again, or lists everything
+ * that still stops it.
+ */
+export function PublishGrammarLessonButton({ lessonId, again = false }: { lessonId: string; again?: boolean }) {
   const [reasons, setReasons] = useState<string[]>([]);
   const [pending, startTransition] = useTransition();
 
@@ -74,8 +93,17 @@ export function PublishGrammarLessonButton({ lessonId }: { lessonId: string }) {
         className="self-start"
         onClick={() => startTransition(async () => setReasons((await publishGrammarLessonAction(lessonId)).reasons))}
       >
-        <Send />
-        Đăng bài
+        {again ? (
+          <>
+            <Eye />
+            Hiện lại bài
+          </>
+        ) : (
+          <>
+            <Send />
+            Đăng bài
+          </>
+        )}
       </Button>
       {reasons.length > 0 && (
         <div role="alert" className="text-sm text-destructive">
@@ -88,5 +116,36 @@ export function PublishGrammarLessonButton({ lessonId }: { lessonId: string }) {
         </div>
       )}
     </div>
+  );
+}
+
+/** Hides the published lesson from Learners once the Operator confirms. */
+export function HideGrammarLessonButton({ lessonId }: { lessonId: string }) {
+  const [pending, startTransition] = useTransition();
+
+  return (
+    <AlertDialog>
+      <AlertDialogTrigger render={<Button variant="outline" className="self-start" />}>
+        <EyeOff />
+        Ẩn bài
+      </AlertDialogTrigger>
+      <AlertDialogContent>
+        <AlertDialogHeader>
+          <AlertDialogTitle>Ẩn bài này?</AlertDialogTitle>
+          <AlertDialogDescription>
+            Người học sẽ không thấy và không mở được bài cho tới khi bạn hiện lại. Kết quả họ đã làm vẫn được giữ.
+          </AlertDialogDescription>
+        </AlertDialogHeader>
+        <AlertDialogFooter>
+          <AlertDialogCancel>Huỷ</AlertDialogCancel>
+          <AlertDialogAction
+            disabled={pending}
+            onClick={() => startTransition(() => hideGrammarLessonAction(lessonId))}
+          >
+            Ẩn bài
+          </AlertDialogAction>
+        </AlertDialogFooter>
+      </AlertDialogContent>
+    </AlertDialog>
   );
 }
