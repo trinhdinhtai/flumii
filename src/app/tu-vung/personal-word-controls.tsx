@@ -474,11 +474,14 @@ function PersonalWordForm({
   // The part of speech of the draft picked: there is one draft for each.
   const [picked, setPicked] = useState<string | null>(null);
   const [fills, setFills] = useState(0);
+  // Whether the word was changed since it was refused: the refusal was of another one.
+  const [outdated, setOutdated] = useState(false);
   const [state, formAction, pending] = useActionState(
     async (previous: PersonalWordFormState, formData: FormData) => {
       const next = await action(previous, formData);
       if (!next.error) onDone();
       else setFilled(null);
+      setOutdated(false);
       return next;
     },
     { error: null },
@@ -506,6 +509,7 @@ function PersonalWordForm({
     setPartOfSpeech(next.partOfSpeech);
     setFills((n) => n + 1);
     setMissing([]);
+    setOutdated(true);
     onWritten();
   }
 
@@ -539,14 +543,21 @@ function PersonalWordForm({
     fill(changed.current.get(draft.partOfSpeech) ?? draft);
   }
 
-  const existing = state.existing;
+  const refused = outdated ? null : state.error;
+  const existing = outdated ? undefined : state.existing;
   const saveTo = lists ? listId : saveExistingTo;
   // React empties the form after each send; an error shows what was sent again.
   const values: PersonalWordInput | undefined =
     filled ?? state.values ?? word ?? (initialTerm ? { term: initialTerm, partOfSpeech: "", meaning: "" } : undefined);
 
   const errorOf = (name: RequiredField) => (missing.includes(name) ? REQUIRED[name] : undefined);
-  const present = (name: string) => setMissing((names) => names.filter((n) => n !== name));
+
+  /** The Learner changed the field `name`: what was said of it no longer holds. */
+  function changeField(name: string) {
+    setMissing((names) => names.filter((n) => n !== name));
+    if (name === "term" || name === "partOfSpeech") setOutdated(true);
+    onWritten();
+  }
 
   function checkRequired(event: React.SubmitEvent<HTMLFormElement>) {
     const sent = new FormData(event.currentTarget);
@@ -577,8 +588,7 @@ function PersonalWordForm({
       onInput={(event) => {
         const { name } = event.target as HTMLInputElement;
         typed.current.add(name);
-        onWritten();
-        present(name);
+        changeField(name);
       }}
       className="flex min-h-0 flex-1 flex-col gap-4"
     >
@@ -637,8 +647,7 @@ function PersonalWordForm({
               value={partOfSpeech}
               onValueChange={(value) => {
                 setPartOfSpeech(value);
-                onWritten();
-                present("partOfSpeech");
+                changeField("partOfSpeech");
               }}
               required
             >
@@ -696,7 +705,7 @@ function PersonalWordForm({
       {/* Always there, so a screen reader hears what appears; empty, it takes no room.
           Below what scrolls, so it is seen wherever the fields stand. */}
       <div aria-live="polite" className="flex flex-col items-start gap-2 text-sm empty:-mt-4">
-        {state.error && <p className="text-destructive">{state.error}</p>}
+        {refused && <p className="text-destructive">{refused}</p>}
         {existing && saveTo && (
           <div className="flex w-full flex-col items-start gap-2 rounded-lg bg-muted p-3">
             <p>
