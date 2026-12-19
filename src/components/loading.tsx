@@ -57,27 +57,40 @@ export function PageSkeleton() {
 }
 
 /**
- * Sổ tay từ vựng below its heading: the row of buttons, then the Word Lists
- * as rows with their icon, name and count.
+ * The two add-word buttons beside Sổ tay từ vựng's heading. Silent: the
+ * Word Lists below say "Đang tải…" for the page.
+ */
+export function AddWordButtonsSkeleton() {
+  return (
+    <div aria-hidden className="flex gap-2 max-sm:w-full max-sm:*:flex-1">
+      <Skeleton className="h-9 w-36" />
+      <Skeleton className="h-9 w-36" />
+    </div>
+  );
+}
+
+/**
+ * Sổ tay từ vựng's Word Lists: their heading, then the lists as cards with
+ * their icon, name, count and bar, two abreast from sm up.
  */
 export function WordListsSkeleton() {
   return (
-    <Loading>
-      <div className="flex flex-wrap items-center gap-3">
-        <Skeleton className="h-9 w-80 max-sm:w-full" />
-        <div className="flex items-center gap-3 max-sm:w-full max-sm:justify-between sm:ml-auto">
-          <Skeleton className="h-4 w-24" />
-          <Skeleton className="h-9 w-36" />
-        </div>
-      </div>
-      <div className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
-        {Array.from({ length: 3 }, (_, i) => (
-          <div key={i} className="flex items-center gap-3 px-5 py-4">
-            <Skeleton className="size-10 rounded-xl" />
-            <div className="flex flex-1 flex-col gap-2">
-              <Skeleton className="h-4 w-2/5" />
-              <Skeleton className="h-3 w-12" />
+    <Loading className="gap-4">
+      <Skeleton className="h-5 w-36" />
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        {Array.from({ length: 2 }, (_, i) => (
+          <div
+            key={i}
+            className="flex flex-col gap-4 rounded-2xl bg-card p-4 ring-1 ring-foreground/10"
+          >
+            <div className="flex items-start gap-3">
+              <Skeleton className="size-10 rounded-xl" />
+              <div className="flex flex-1 flex-col gap-2 pt-0.5">
+                <Skeleton className="h-4 w-3/5" />
+                <Skeleton className="h-3 w-16" />
+              </div>
             </div>
+            <Skeleton className="h-1.5 w-full rounded-full" />
           </div>
         ))}
       </div>
