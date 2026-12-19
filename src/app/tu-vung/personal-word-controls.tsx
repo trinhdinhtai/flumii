@@ -30,7 +30,7 @@ import {
   ResponsiveDialogTitle,
 } from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
-import { ButtonGroup, ButtonGroupSeparator } from "@/components/ui/button-group";
+import { ButtonGroup } from "@/components/ui/button-group";
 import {
   DropdownMenu,
   DropdownMenuCheckboxItem,
@@ -127,7 +127,8 @@ type PersonalWordValues = Required<PersonalWordInput> & { id: string };
  * The two ways to add a Word: find one in the Dictionary, which saves it to
  * any list, or write a Personal Word into the list `listId`, or into one the
  * Learner picks from `lists` where no list is open. `primary` where adding
- * is the screen's one amber action.
+ * is the screen's main action: the Dictionary, which most Words come from,
+ * is then its one amber button, and the two stand apart.
  */
 export function AddWordButtons(
   props: { primary?: boolean } & (
@@ -138,25 +139,31 @@ export function AddWordButtons(
   const { listId, lists, primary = false } = props;
   const [open, setOpen] = useState(false);
   const { openDictionary, canDraftWords } = useDictionary();
-  const variant = primary ? "default" : "outline";
+  const buttons = (
+    <>
+      <Button variant={primary ? "default" : "outline"} size="lg" onClick={openDictionary}>
+        <BookA aria-hidden />
+        Thêm từ từ điển
+      </Button>
+      <Button variant="outline" size="lg" onClick={() => setOpen(true)}>
+        <Plus aria-hidden />
+        Thêm từ của bạn
+      </Button>
+    </>
+  );
+  // On the narrowest phones the labels need the room of the icons.
+  const fit = "max-sm:w-full max-sm:*:flex-1 max-[400px]:[&_svg]:hidden";
   return (
     <>
-      {/* On the narrowest phones the labels need the room of the icons. */}
-      <ButtonGroup
-        aria-label="Thêm từ"
-        className="max-sm:w-full max-sm:[&>button]:flex-1 max-[400px]:[&_svg]:hidden"
-      >
-        <Button variant={variant} size="lg" onClick={openDictionary}>
-          <BookA aria-hidden />
-          Thêm từ từ điển
-        </Button>
-        {/* Two amber halves need a seam; outline ones have their borders. */}
-        {primary && <ButtonGroupSeparator className="bg-primary-foreground/25" />}
-        <Button variant={variant} size="lg" onClick={() => setOpen(true)}>
-          <Plus aria-hidden />
-          Thêm từ của bạn
-        </Button>
-      </ButtonGroup>
+      {primary ? (
+        <div role="group" aria-label="Thêm từ" className={`flex gap-2 ${fit}`}>
+          {buttons}
+        </div>
+      ) : (
+        <ButtonGroup aria-label="Thêm từ" className={fit}>
+          {buttons}
+        </ButtonGroup>
+      )}
       <PersonalWordDialog
         open={open}
         onOpenChange={setOpen}
