@@ -107,20 +107,16 @@ export function AddWordButtons({ listId }: { listId: string }) {
           Thêm từ của bạn
         </Button>
       </ButtonGroup>
-      <ResponsiveDialog open={open} onOpenChange={setOpen}>
-        <ResponsiveDialogContent className="sm:max-w-lg">
-          {/* Mounted only while open, so each opening starts empty. */}
-          <PersonalWordForm
-            title="Thêm từ mới"
-            description="Thêm một từ thư viện chưa có. Chỉ bạn thấy từ này."
-            submitLabel="Thêm từ"
-            action={(previous, formData) => addPersonalWordAction(listId, previous, formData)}
-            saveExistingTo={listId}
-            canDraft={canDraftWords}
-            onDone={() => setOpen(false)}
-          />
-        </ResponsiveDialogContent>
-      </ResponsiveDialog>
+      <PersonalWordDialog
+        open={open}
+        onOpenChange={setOpen}
+        title="Thêm từ mới"
+        description="Thêm một từ thư viện chưa có. Chỉ bạn thấy từ này."
+        submitLabel="Thêm từ"
+        action={(previous, formData) => addPersonalWordAction(listId, previous, formData)}
+        saveExistingTo={listId}
+        canDraft={canDraftWords}
+      />
     </>
   );
 }
@@ -146,29 +142,94 @@ export function NewWordDialog({
   canDraft: boolean;
 }) {
   return (
-    <ResponsiveDialog open={open} onOpenChange={onOpenChange}>
+    <PersonalWordDialog
+      open={open}
+      onOpenChange={onOpenChange}
+      // Waits for the lists, which say where the Word goes.
+      loading={lists ? undefined : "Đang tải danh sách của bạn…"}
+      title="Thêm từ mới"
+      description="Thêm một từ thư viện chưa có. Chỉ bạn thấy từ này."
+      submitLabel="Thêm từ"
+      action={(previous, formData) =>
+        addPersonalWordAction(String(formData.get("listId")), previous, formData)
+      }
+      lists={lists ?? undefined}
+      initialTerm={term}
+      canDraft={canDraft}
+      draftOnOpen={draft && canDraft}
+    />
+  );
+}
+
+/**
+ * PersonalWordForm in a dialog. Once something is written in it, by the
+ * Learner or by AI, closing asks first: a swipe or a click outside is
+ * easily an accident, and a draft costs one of the day's tries.
+ */
+function PersonalWordDialog({
+  open,
+  onOpenChange,
+  loading,
+  ...form
+}: {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  /** Shown in place of the form while what it needs is on its way. */
+  loading?: string;
+} & Omit<React.ComponentProps<typeof PersonalWordForm>, "onWritten" | "onDone">) {
+  const [written, setWritten] = useState(false);
+  const [asking, setAsking] = useState(false);
+
+  function close() {
+    setWritten(false);
+    setAsking(false);
+    onOpenChange(false);
+  }
+
+  return (
+    <ResponsiveDialog
+      open={open}
+      onOpenChange={(next, details) => {
+        if (next) return onOpenChange(true);
+        if (!written) return close();
+        details.cancel();
+        // After this event, else the Escape that asks also closes the question.
+        setTimeout(() => setAsking(true));
+      }}
+    >
       <ResponsiveDialogContent className="sm:max-w-lg">
-        {/* Waits for the lists, which say where the Word goes. */}
-        {lists ? (
-          <PersonalWordForm
-            title="Thêm từ mới"
-            description="Thêm một từ thư viện chưa có. Chỉ bạn thấy từ này."
-            submitLabel="Thêm từ"
-            action={(previous, formData) =>
-              addPersonalWordAction(String(formData.get("listId")), previous, formData)
-            }
-            lists={lists}
-            initialTerm={term}
-            canDraft={canDraft}
-            draftOnOpen={draft && canDraft}
-            onDone={() => onOpenChange(false)}
-          />
-        ) : (
+        {/* Mounted only while open, so each opening starts afresh. */}
+        {loading ? (
           <ResponsiveDialogHeader>
-            <ResponsiveDialogTitle>Thêm từ mới</ResponsiveDialogTitle>
-            <ResponsiveDialogDescription>Đang tải danh sách của bạn…</ResponsiveDialogDescription>
+            <ResponsiveDialogTitle>{form.title}</ResponsiveDialogTitle>
+            <ResponsiveDialogDescription>{loading}</ResponsiveDialogDescription>
           </ResponsiveDialogHeader>
+        ) : (
+          <PersonalWordForm {...form} onWritten={() => setWritten(true)} onDone={close} />
         )}
+
+        <ResponsiveDialog alert open={asking} onOpenChange={setAsking}>
+          <ResponsiveDialogContent>
+            <ResponsiveDialogHeader>
+              <ResponsiveDialogTitle>
+                {form.word ? "Bỏ những gì vừa sửa?" : "Bỏ từ đang soạn?"}
+              </ResponsiveDialogTitle>
+              <ResponsiveDialogDescription>
+                {form.word
+                  ? "Từ sẽ giữ nguyên như trước khi sửa."
+                  : "Những gì bạn đã nhập sẽ mất."}
+              </ResponsiveDialogDescription>
+            </ResponsiveDialogHeader>
+            <ResponsiveDialogFooter>
+              <ResponsiveDialogClose render={<Button variant="outline" />}>
+                {form.word ? "Sửa tiếp" : "Soạn tiếp"}
+              </ResponsiveDialogClose>
+              <Button variant="destructive" onClick={close}>
+                Bỏ
+              </Button>
+            </ResponsiveDialogFooter>
+          </ResponsiveDialogContent>
+        </ResponsiveDialog>
       </ResponsiveDialogContent>
     </ResponsiveDialog>
   );
@@ -273,18 +334,15 @@ export function WordMenu({
         </DropdownMenuContent>
       </DropdownMenu>
 
-      <ResponsiveDialog open={editing} onOpenChange={setEditing}>
-        <ResponsiveDialogContent className="sm:max-w-lg">
-          <PersonalWordForm
-            title="Sửa từ"
-            description="Tiến độ học và lịch ôn tập của từ vẫn giữ nguyên."
-            submitLabel="Lưu"
-            word={word}
-            action={(previous, formData) => editPersonalWordAction(word.id, previous, formData)}
-            onDone={() => setEditing(false)}
-          />
-        </ResponsiveDialogContent>
-      </ResponsiveDialog>
+      <PersonalWordDialog
+        open={editing}
+        onOpenChange={setEditing}
+        title="Sửa từ"
+        description="Tiến độ học và lịch ôn tập của từ vẫn giữ nguyên."
+        submitLabel="Lưu"
+        word={word}
+        action={(previous, formData) => editPersonalWordAction(word.id, previous, formData)}
+      />
 
       <ResponsiveDialog
         alert
@@ -354,6 +412,7 @@ function PersonalWordForm({
   initialTerm,
   canDraft = false,
   draftOnOpen = false,
+  onWritten,
   onDone,
 }: {
   title: string;
@@ -367,6 +426,8 @@ function PersonalWordForm({
   initialTerm?: string;
   canDraft?: boolean;
   draftOnOpen?: boolean;
+  /** Something was typed, picked or drafted. */
+  onWritten: () => void;
   onDone: () => void;
 }) {
   // A draft picked since the last send fills the fields in.
@@ -393,6 +454,7 @@ function PersonalWordForm({
     setFilled(draft);
     setPartOfSpeech(draft.partOfSpeech);
     setFills((n) => n + 1);
+    onWritten();
   });
   const existing = state.existing;
   const saveTo = lists ? listId : saveExistingTo;
@@ -409,7 +471,7 @@ function PersonalWordForm({
   }
 
   return (
-    <form action={formAction} className="flex min-h-0 flex-1 flex-col gap-4">
+    <form action={formAction} onInput={onWritten} className="flex min-h-0 flex-1 flex-col gap-4">
       <ResponsiveDialogHeader>
         <ResponsiveDialogTitle>{title}</ResponsiveDialogTitle>
         <ResponsiveDialogDescription>{description}</ResponsiveDialogDescription>
@@ -461,7 +523,10 @@ function PersonalWordForm({
               name="partOfSpeech"
               items={PART_OF_SPEECH_ITEMS}
               value={partOfSpeech}
-              onValueChange={setPartOfSpeech}
+              onValueChange={(value) => {
+                setPartOfSpeech(value);
+                onWritten();
+              }}
               required
             >
               <SelectTrigger id="personal-word-partOfSpeech" className="w-full">

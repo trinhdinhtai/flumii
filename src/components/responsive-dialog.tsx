@@ -43,7 +43,8 @@ const KindContext = createContext<Kind>("dialog");
  * A dialog that on phones and upright tablets rises from the bottom as a
  * drawer instead, within reach of a thumb, as Chọn kiểu học does. With
  * `alert` it is an alert dialog on larger screens, for confirmations that
- * a click outside should not put away.
+ * a click outside should not put away. `onOpenChange` may call
+ * `details.cancel()` to stay open, which also puts a swiped drawer back.
  */
 export function ResponsiveDialog({
   alert = false,
@@ -53,7 +54,7 @@ export function ResponsiveDialog({
 }: {
   alert?: boolean;
   open?: boolean;
-  onOpenChange?: (open: boolean) => void;
+  onOpenChange?: (open: boolean, details: { cancel: () => void }) => void;
   children: ReactNode;
 }) {
   const touch = useTouchLayout();
