@@ -321,17 +321,18 @@ function AddWordOffer({
   onAddWord: (term: string, draft: boolean) => void;
 }) {
   return (
-    <span onKeyDown={keepKeys} className="flex flex-wrap justify-center gap-2">
+    // The full width: one above the other, or side by side where there is room.
+    <span onKeyDown={keepKeys} className="flex w-full flex-col gap-2 sm:flex-row sm:*:min-w-0 sm:*:flex-1">
       {canDraft && (
-        <Button size="sm" onClick={() => onAddWord(term, true)}>
+        <Button size="lg" onClick={() => onAddWord(term, true)}>
           <Sparkles aria-hidden />
           {/* One piece of text, or the button's gap splits it around the term. */}
-          <span>
+          <span className="truncate">
             Soạn “<span lang="en">{term}</span>” bằng AI
           </span>
         </Button>
       )}
-      <Button size="sm" variant="outline" onClick={() => onAddWord(term, false)}>
+      <Button size="lg" variant="outline" onClick={() => onAddWord(term, false)}>
         <PenLine aria-hidden />
         Tự viết từ này
       </Button>
