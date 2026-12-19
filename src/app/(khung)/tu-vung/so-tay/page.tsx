@@ -8,7 +8,7 @@ import { requireLearner } from "@/server/session";
 import { wordListPath } from "@/app/tu-vung-labels";
 import { CreateWordListButton } from "@/app/tu-vung/word-list-controls";
 import { AddWordButtons } from "@/app/tu-vung/personal-word-controls";
-import { TopicsSkeleton } from "@/components/loading";
+import { WordListsSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = { title: "Sổ tay từ vựng · Flumii" };
 
@@ -21,7 +21,7 @@ export default function MyListsPage() {
           Lưu từ vào danh sách của riêng bạn.
         </p>
       </header>
-      <Suspense fallback={<TopicsSkeleton />}>
+      <Suspense fallback={<WordListsSkeleton />}>
         <WordLists />
       </Suspense>
     </div>

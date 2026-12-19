@@ -56,6 +56,35 @@ export function PageSkeleton() {
   );
 }
 
+/**
+ * Sổ tay từ vựng below its heading: the row of buttons, then the Word Lists
+ * as rows with their icon, name and count.
+ */
+export function WordListsSkeleton() {
+  return (
+    <Loading>
+      <div className="flex flex-wrap items-center gap-3">
+        <Skeleton className="h-9 w-80 max-sm:w-full" />
+        <div className="flex items-center gap-3 max-sm:w-full max-sm:justify-between sm:ml-auto">
+          <Skeleton className="h-4 w-24" />
+          <Skeleton className="h-9 w-36" />
+        </div>
+      </div>
+      <div className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
+        {Array.from({ length: 3 }, (_, i) => (
+          <div key={i} className="flex items-center gap-3 px-5 py-4">
+            <Skeleton className="size-10 rounded-xl" />
+            <div className="flex flex-1 flex-col gap-2">
+              <Skeleton className="h-4 w-2/5" />
+              <Skeleton className="h-3 w-12" />
+            </div>
+          </div>
+        ))}
+      </div>
+    </Loading>
+  );
+}
+
 /** Ngữ pháp: its heading and action, the levels (a column on wide screens, a row on narrow ones), then a level's lessons as numbered steps. */
 export function GrammarPathSkeleton() {
   return (
