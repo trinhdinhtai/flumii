@@ -111,7 +111,7 @@ export function AddWordButtons({ listId }: { listId: string }) {
         open={open}
         onOpenChange={setOpen}
         title="Thêm từ mới"
-        description="Thêm một từ thư viện chưa có. Chỉ bạn thấy từ này."
+        description="Thêm một từ thư viện chưa có."
         submitLabel="Thêm từ"
         action={(previous, formData) => addPersonalWordAction(listId, previous, formData)}
         saveExistingTo={listId}
@@ -148,7 +148,7 @@ export function NewWordDialog({
       // Waits for the lists, which say where the Word goes.
       loading={lists ? undefined : "Đang tải danh sách của bạn…"}
       title="Thêm từ mới"
-      description="Thêm một từ thư viện chưa có. Chỉ bạn thấy từ này."
+      description="Thêm một từ thư viện chưa có."
       submitLabel="Thêm từ"
       action={(previous, formData) =>
         addPersonalWordAction(String(formData.get("listId")), previous, formData)
