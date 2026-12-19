@@ -143,7 +143,7 @@ describe("Doing a Grammar Lesson's exercises", () => {
       );
     }
 
-    expect(results.map((result) => result!.completed)).toEqual([null, null, { right: 1, total: 3 }]);
+    expect(results.map((result) => result!.completed)).toEqual([null, null, { right: 1, total: 3, xp: 7 }]);
   });
 
   it("begins a new Grammar Run when the lesson is done again", async () => {
@@ -250,7 +250,7 @@ describe("Answering a gap Grammar Exercise", () => {
       option: shownAt(run, 1, "am"),
     });
 
-    expect(last!.completed).toEqual({ right: 1, total: 2 });
+    expect(last!.completed).toEqual({ right: 1, total: 2, xp: 5 });
   });
 });
 
@@ -309,14 +309,49 @@ describe("Grammar Runs on the path, done again", () => {
   });
 });
 
-type TestCore =Awaited<ReturnType<typeof withLesson>>["core"];
+describe("Earning lá for a Grammar Run", () => {
+  it("earns 2 lá for each exercise answered and 1 more for each right, once, when the run is completed", async () => {
+    const { core, slug, learnerId } = await withLesson();
+    const run = (await core.startGrammarRun(learnerId, slug))!;
 
-/** Answers every exercise of `run` with the option `texts[i]`. */
+    const results = await answerAll(core, learnerId, run, ["is", "are", "is"]);
+
+    expect(results.map((result) => result!.completed?.xp ?? null)).toEqual([null, null, 8]);
+    expect(await core.xp(learnerId)).toEqual({ today: 8, week: 8, total: 8 });
+  });
+
+  it("earns half, rounded down, for doing a completed lesson again", async () => {
+    const { core, slug, learnerId } = await withLesson();
+    await answerAll(core, learnerId, (await core.startGrammarRun(learnerId, slug))!, ["is", "are", "am"]);
+
+    const again = await answerAll(core, learnerId, (await core.startGrammarRun(learnerId, slug))!, ["is", "are", "am"]);
+
+    expect(again.at(-1)!.completed).toEqual({ right: 3, total: 3, xp: 4 });
+    expect((await core.xp(learnerId)).total).toBe(9 + 4);
+  });
+
+  it("changes neither the Streak nor the Studied Days", async () => {
+    const { core, slug, learnerId } = await withLesson();
+    const before = await core.progress(learnerId);
+
+    await answerAll(core, learnerId, (await core.startGrammarRun(learnerId, slug))!, ["is", "are", "am"]);
+
+    expect(await core.progress(learnerId)).toEqual(before);
+  });
+});
+
+type TestCore = Awaited<ReturnType<typeof withLesson>>["core"];
+
+/** Answers every exercise of `run` with the option `texts[i]`, and tells how each went. */
 async function answerAll(core: TestCore, learnerId: string, run: GrammarRunToDo, texts: string[]) {
+  const results = [];
   for (const [i, text] of texts.entries()) {
-    await core.answerGrammarExercise(learnerId, run.runId, run.exercises[i].id, {
-      kind: "choice",
-      option: shownAt(run, i, text),
-    });
+    results.push(
+      await core.answerGrammarExercise(learnerId, run.runId, run.exercises[i].id, {
+        kind: "choice",
+        option: shownAt(run, i, text),
+      }),
+    );
   }
+  return results;
 }
