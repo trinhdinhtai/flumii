@@ -8,6 +8,7 @@ import { Message, SessionHeader } from "@/components/lesson";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
+import { XpEarned } from "@/components/xp-earned";
 import {
   GAP_ANSWER_MAX,
   gapAnswerKey,
@@ -19,7 +20,7 @@ import {
   type GrammarGapAnswered,
   type GrammarExerciseToDo,
   type GrammarRunToDo,
-  type GrammarScore,
+  type GrammarRunCompleted,
 } from "@/core";
 import { cn } from "@/lib/utils";
 import { answerGrammarExerciseAction } from "../../actions";
@@ -40,7 +41,7 @@ export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: {
   const firstLeft = exercises.findIndex(({ answered }) => !answered);
   // Where the Learner is: the first exercise not answered, until they go on from one they just answered.
   const [at, setAt] = useState(firstLeft === -1 ? exercises.length : firstLeft);
-  const [score, setScore] = useState<GrammarScore | null>(null);
+  const [completedRun, setCompletedRun] = useState<GrammarRunCompleted | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
   const [redoing, startRedo] = useTransition();
@@ -59,20 +60,21 @@ export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: {
       }
       const { completed, ...answered } = saved.result;
       setExercises((all) => all.map((other) => (other.id === exercise.id ? withAnswer(other, answered) : other)));
-      if (completed) setScore(completed);
+      if (completed) setCompletedRun(completed);
     });
   };
   const next = () => setAt((i) => i + 1);
 
   if (!exercise) {
     // Every exercise answered: its score, from the last answer or, picked up again, from the answers.
-    const right = score?.right ?? exercises.filter(({ answered }) => answered?.right).length;
+    const right = completedRun?.right ?? exercises.filter(({ answered }) => answered?.right).length;
     return (
       <>
         <SessionHeader backHref={lessonHref} exitLabel="Thoát bài tập" deckName={lesson.title} modeName="Bài tập" />
         <Summary
           right={right}
-          total={score?.total ?? total}
+          total={completedRun?.total ?? total}
+          xp={completedRun?.xp ?? 0}
           lessonHref={lessonHref}
           redoing={redoing}
           onRedo={() => startRedo(() => router.refresh())}
@@ -354,16 +356,19 @@ function shownAnswer({ given, right, answers }: GrammarGapAnswered): string {
   return (right && answers.find((answer) => gapAnswerKey(answer) === key)) || answers[0];
 }
 
-/** How the run went: right of all, with no pass mark, and what to do next. */
+/** How the run went: right of all, with no pass mark, the lá it earned, and what to do next. */
 function Summary({
   right,
   total,
+  xp,
   lessonHref,
   redoing,
   onRedo,
 }: {
   right: number;
   total: number;
+  /** The lá completing the run earned: 0 when it was completed before this visit. */
+  xp: number;
   lessonHref: string;
   redoing: boolean;
   onRedo: () => void;
@@ -378,6 +383,7 @@ function Summary({
         description={`Bạn trả lời đúng ${right}/${total} câu.`}
         celebrate
       >
+        <XpEarned xp={xp} />
         <div className="flex w-full max-w-xs flex-col gap-2">
           <Link href={lessonHref} className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
             Về bài học
