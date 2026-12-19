@@ -76,6 +76,14 @@ const PART_OF_SPEECH_ITEMS = PARTS_OF_SPEECH.map((value) => ({
   label: partOfSpeechLabel(value),
 }));
 
+/** What a Personal Word needs, in the order of the form, and what to say without it. */
+const REQUIRED = {
+  term: "Hãy nhập từ.",
+  partOfSpeech: "Hãy chọn loại từ.",
+  meaning: "Hãy nhập nghĩa.",
+} as const;
+type RequiredField = keyof typeof REQUIRED;
+
 type WordAction = (
   previous: PersonalWordFormState,
   formData: FormData,
@@ -447,6 +455,8 @@ function PersonalWordForm({
   );
   // Kept here, as a Select's default value may not change once it is shown.
   const [partOfSpeech, setPartOfSpeech] = useState<string | null>(word?.partOfSpeech || null);
+  // What was left empty at the last send and still is.
+  const [missing, setMissing] = useState<RequiredField[]>([]);
   const [saveError, setSaveError] = useState<string | null>(null);
   const [saving, startSaving] = useTransition();
   const termInput = useRef<HTMLInputElement>(null);
@@ -454,6 +464,7 @@ function PersonalWordForm({
     setFilled(draft);
     setPartOfSpeech(draft.partOfSpeech);
     setFills((n) => n + 1);
+    setMissing([]);
     onWritten();
   });
   const existing = state.existing;
@@ -461,6 +472,20 @@ function PersonalWordForm({
   // React empties the form after each send; an error shows what was sent again.
   const values: PersonalWordInput | undefined =
     filled ?? state.values ?? word ?? (initialTerm ? { term: initialTerm, partOfSpeech: "", meaning: "" } : undefined);
+
+  const errorOf = (name: RequiredField) => (missing.includes(name) ? REQUIRED[name] : undefined);
+  const present = (name: string) => setMissing((names) => names.filter((n) => n !== name));
+
+  function checkRequired(event: React.SubmitEvent<HTMLFormElement>) {
+    const sent = new FormData(event.currentTarget);
+    const empty = (Object.keys(REQUIRED) as RequiredField[]).filter(
+      (name) => !String(sent.get(name) ?? "").trim(),
+    );
+    setMissing(empty);
+    // Enter in a field may send again while the first is on its way.
+    if (pending || empty.length > 0) event.preventDefault();
+    if (empty.length > 0) document.getElementById(`personal-word-${empty[0]}`)?.focus();
+  }
 
   function saveExisting(wordId: string, listId: string) {
     startSaving(async () => {
@@ -471,7 +496,17 @@ function PersonalWordForm({
   }
 
   return (
-    <form action={formAction} onInput={onWritten} className="flex min-h-0 flex-1 flex-col gap-4">
+    <form
+      action={formAction}
+      // What is missing is said here, in Vietnamese; the browser says it in its own language.
+      noValidate
+      onSubmit={checkRequired}
+      onInput={(event) => {
+        onWritten();
+        present((event.target as HTMLInputElement).name);
+      }}
+      className="flex min-h-0 flex-1 flex-col gap-4"
+    >
       <ResponsiveDialogHeader>
         <ResponsiveDialogTitle>{title}</ResponsiveDialogTitle>
         <ResponsiveDialogDescription>{description}</ResponsiveDialogDescription>
@@ -516,6 +551,7 @@ function PersonalWordForm({
             lang="en"
             placeholder="Ví dụ: onboarding"
             ref={termInput}
+            error={errorOf("term")}
           />
           <div className="flex flex-col gap-2">
             <Label htmlFor="personal-word-partOfSpeech">Loại từ</Label>
@@ -526,10 +562,15 @@ function PersonalWordForm({
               onValueChange={(value) => {
                 setPartOfSpeech(value);
                 onWritten();
+                present("partOfSpeech");
               }}
               required
             >
-              <SelectTrigger id="personal-word-partOfSpeech" className="w-full">
+              <SelectTrigger
+                id="personal-word-partOfSpeech"
+                className="w-full"
+                {...errorProps("partOfSpeech", errorOf("partOfSpeech"))}
+              >
                 <SelectValue placeholder="Chọn loại từ" />
               </SelectTrigger>
               <SelectContent>
@@ -540,12 +581,20 @@ function PersonalWordForm({
                 ))}
               </SelectContent>
             </Select>
+            <FieldError name="partOfSpeech" error={errorOf("partOfSpeech")} />
           </div>
         </div>
         {canDraft && (
           <WordDrafter drafter={drafter} picked={filled} />
         )}
-        <Field label="Nghĩa" name="meaning" word={values} required placeholder="Ví dụ: sự hội nhập nhân viên mới" />
+        <Field
+          label="Nghĩa"
+          name="meaning"
+          word={values}
+          required
+          placeholder="Ví dụ: sự hội nhập nhân viên mới"
+          error={errorOf("meaning")}
+        />
         <div className="grid gap-4 sm:grid-cols-2">
           <Field label="IPA Anh (không bắt buộc)" name="ipaUk" word={values} />
           <Field label="IPA Mỹ (không bắt buộc)" name="ipaUs" word={values} />
@@ -566,39 +615,41 @@ function PersonalWordForm({
           maxLength={DEFINITION_MAX_LENGTH}
         />
         </div>
-
-        {/* Always there, so a screen reader hears what appears; empty, it takes no room. */}
-        <div aria-live="polite" className="flex flex-col items-start gap-2 text-sm empty:-mt-4">
-          {state.error && <p className="text-destructive">{state.error}</p>}
-          {existing && saveTo && (
-            <div className="flex w-full flex-col items-start gap-2 rounded-lg bg-muted p-3">
-              <p>
-                <span lang="en" className="font-medium">
-                  {existing.term}
-                </span>{" "}
-                <span className="text-muted-foreground italic">
-                  {partOfSpeechLabel(existing.partOfSpeech)}
-                </span>{" "}
-                · {existing.meaning}
-              </p>
-              <Button
-                type="button"
-                size="sm"
-                disabled={saving}
-                onClick={() => saveExisting(existing.id, saveTo)}
-              >
-                Lưu từ này vào danh sách
-              </Button>
-              {saveError && <p className="text-destructive">{saveError}</p>}
-            </div>
-          )}
-        </div>
-
       </ResponsiveDialogBody>
 
+      {/* Always there, so a screen reader hears what appears; empty, it takes no room.
+          Below what scrolls, so it is seen wherever the fields stand. */}
+      <div aria-live="polite" className="flex flex-col items-start gap-2 text-sm empty:-mt-4">
+        {state.error && <p className="text-destructive">{state.error}</p>}
+        {existing && saveTo && (
+          <div className="flex w-full flex-col items-start gap-2 rounded-lg bg-muted p-3">
+            <p>
+              <span lang="en" className="font-medium">
+                {existing.term}
+              </span>{" "}
+              <span className="text-muted-foreground italic">
+                {partOfSpeechLabel(existing.partOfSpeech)}
+              </span>{" "}
+              · {existing.meaning}
+            </p>
+            <Button
+              type="button"
+              size="sm"
+              disabled={saving}
+              onClick={() => saveExisting(existing.id, saveTo)}
+            >
+              Lưu từ này vào danh sách
+            </Button>
+            {saveError && <p className="text-destructive">{saveError}</p>}
+          </div>
+        )}
+      </div>
+
       <ResponsiveDialogFooter>
-        <Button type="submit" disabled={pending}>
-          {submitLabel}
+        {/* Focusable while it waits, so focus is not lost when the word is refused. */}
+        <Button type="submit" disabled={pending} focusableWhenDisabled>
+          {pending && <LoaderCircle aria-hidden className="motion-safe:animate-spin" />}
+          {pending ? "Đang lưu…" : submitLabel}
         </Button>
       </ResponsiveDialogFooter>
     </form>
@@ -609,18 +660,43 @@ function Field({
   label,
   name,
   word,
+  error,
   ...props
 }: {
   label: string;
   name: keyof PersonalWordInput;
   word?: PersonalWordInput;
+  error?: string;
 } & Omit<React.ComponentProps<typeof Input>, "name" | "id" | "defaultValue">) {
   const id = `personal-word-${name}`;
   return (
     <div className="flex flex-col gap-2">
       <Label htmlFor={id}>{label}</Label>
-      <Input id={id} name={name} defaultValue={word?.[name]} {...props} />
+      <Input
+        id={id}
+        name={name}
+        defaultValue={word?.[name]}
+        {...errorProps(name, error)}
+        {...props}
+      />
+      <FieldError name={name} error={error} />
     </div>
+  );
+}
+
+/** Marks a field as wrong and ties it to its FieldError, read out as it takes focus. */
+function errorProps(name: string, error: string | undefined) {
+  return error
+    ? { "aria-invalid": true, "aria-describedby": `personal-word-${name}-error` }
+    : undefined;
+}
+
+function FieldError({ name, error }: { name: string; error: string | undefined }) {
+  if (!error) return null;
+  return (
+    <p id={`personal-word-${name}-error`} className="text-sm text-destructive">
+      {error}
+    </p>
   );
 }
 
