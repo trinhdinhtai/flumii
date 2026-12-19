@@ -384,11 +384,14 @@ function PersonalWordForm({
   const [listId, setListId] = useState(
     () => (lists?.find((list) => list.saved) ?? lists?.[0])?.id ?? "",
   );
+  // Kept here, as a Select's default value may not change once it is shown.
+  const [partOfSpeech, setPartOfSpeech] = useState<string | null>(word?.partOfSpeech || null);
   const [saveError, setSaveError] = useState<string | null>(null);
   const [saving, startSaving] = useTransition();
   const termInput = useRef<HTMLInputElement>(null);
   const drafter = useWordDrafter(canDraft, draftOnOpen, termInput, (draft) => {
     setFilled(draft);
+    setPartOfSpeech(draft.partOfSpeech);
     setFills((n) => n + 1);
   });
   const existing = state.existing;
@@ -457,7 +460,8 @@ function PersonalWordForm({
             <Select
               name="partOfSpeech"
               items={PART_OF_SPEECH_ITEMS}
-              defaultValue={values?.partOfSpeech || null}
+              value={partOfSpeech}
+              onValueChange={setPartOfSpeech}
               required
             >
               <SelectTrigger id="personal-word-partOfSpeech" className="w-full">
