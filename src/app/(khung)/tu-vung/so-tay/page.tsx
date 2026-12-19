@@ -7,6 +7,7 @@ import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { wordListPath } from "@/app/tu-vung-labels";
 import { CreateWordListButton } from "@/app/tu-vung/word-list-controls";
+import { AddWordButtons } from "@/app/tu-vung/personal-word-controls";
 import { TopicsSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = { title: "Sổ tay từ vựng · Flumii" };
@@ -17,8 +18,7 @@ export default function MyListsPage() {
       <header className="flex flex-col gap-2">
         <h1 className="text-2xl font-semibold tracking-tight">Sổ tay từ vựng</h1>
         <p className="text-muted-foreground">
-          Lưu từ từ các bộ từ vào “Đã lưu” hoặc vào danh sách của riêng bạn.
-          Bỏ từ khỏi danh sách không làm mất tiến độ học.
+          Lưu từ vào danh sách của riêng bạn.
         </p>
       </header>
       <Suspense fallback={<TopicsSkeleton />}>
@@ -35,6 +35,7 @@ async function WordLists() {
 
   return (
     <>
+      <AddWordButtons lists={lists} />
       <div className="flex flex-wrap items-start justify-between gap-3">
         <CreateWordListButton full={own >= MAX_WORD_LISTS} max={MAX_WORD_LISTS} />
         <p className="text-sm text-muted-foreground tabular-nums">
