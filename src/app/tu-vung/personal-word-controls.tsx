@@ -104,6 +104,17 @@ function fieldsOf(form: HTMLFormElement) {
   ) as Required<PersonalWordInput>;
 }
 
+/** In a drawer, as tall as a thumb needs; in a dialog, as every field is. */
+const TOUCH_TRIGGER = "w-full max-lg:text-base max-lg:data-[size=default]:h-11";
+
+/** For what a phone's keyboard would "correct": an English word, its sound. */
+const AS_TYPED = {
+  autoCapitalize: "none",
+  autoCorrect: "off",
+  autoComplete: "off",
+  spellCheck: false,
+} as const;
+
 type WordAction = (
   previous: PersonalWordFormState,
   formData: FormData,
@@ -589,12 +600,12 @@ function PersonalWordForm({
               onValueChange={(value) => setListId(String(value))}
               required
             >
-              <SelectTrigger id="personal-word-listId" className="w-full">
+              <SelectTrigger id="personal-word-listId" className={TOUCH_TRIGGER}>
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
                 {lists.map((list) => (
-                  <SelectItem key={list.id} value={list.id}>
+                  <SelectItem key={list.id} value={list.id} className="max-lg:min-h-11">
                     {list.name}
                   </SelectItem>
                 ))}
@@ -613,6 +624,7 @@ function PersonalWordForm({
             required
             autoFocus={!draftOnOpen}
             lang="en"
+            {...AS_TYPED}
             placeholder="Ví dụ: onboarding"
             ref={termInput}
             error={errorOf("term")}
@@ -632,14 +644,14 @@ function PersonalWordForm({
             >
               <SelectTrigger
                 id="personal-word-partOfSpeech"
-                className="w-full"
+                className={TOUCH_TRIGGER}
                 {...errorProps("partOfSpeech", errorOf("partOfSpeech"))}
               >
                 <SelectValue placeholder="Chọn loại từ" />
               </SelectTrigger>
               <SelectContent>
                 {PART_OF_SPEECH_ITEMS.map((item) => (
-                  <SelectItem key={item.value} value={item.value}>
+                  <SelectItem key={item.value} value={item.value} className="max-lg:min-h-11">
                     {item.label}
                   </SelectItem>
                 ))}
@@ -660,8 +672,8 @@ function PersonalWordForm({
           error={errorOf("meaning")}
         />
         <div className="grid gap-4 sm:grid-cols-2">
-          <Field label="IPA Anh (không bắt buộc)" name="ipaUk" word={values} />
-          <Field label="IPA Mỹ (không bắt buộc)" name="ipaUs" word={values} />
+          <Field label="IPA Anh (không bắt buộc)" name="ipaUk" word={values} {...AS_TYPED} />
+          <Field label="IPA Mỹ (không bắt buộc)" name="ipaUs" word={values} {...AS_TYPED} />
         </div>
         <TextField label="Câu ví dụ (không bắt buộc)" name="example" word={values} lang="en" />
         <TextField label="Dịch câu ví dụ (không bắt buộc)" name="exampleTranslation" word={values} />
@@ -693,9 +705,9 @@ function PersonalWordForm({
               </span>{" "}
               <span className="text-muted-foreground italic">
                 {partOfSpeechLabel(existing.partOfSpeech)}
-              </span>{" "}
-              · {existing.meaning}
+              </span>
             </p>
+            <p>{existing.meaning}</p>
             <Button
               type="button"
               size="sm"
@@ -740,6 +752,7 @@ function Field({
         id={id}
         name={name}
         defaultValue={word?.[name]}
+        className="max-lg:h-11"
         {...errorProps(name, error)}
         {...props}
       />
@@ -859,7 +872,7 @@ function WordDrafter({
         size="lg"
         onClick={draft}
         disabled={drafting || none}
-        className="w-full"
+        className="w-full max-lg:h-11"
       >
         {drafting ? (
           <LoaderCircle aria-hidden className="motion-safe:animate-spin" />
@@ -881,9 +894,9 @@ function WordDrafter({
           className="flex-wrap"
         >
           {drafts.map((d) => (
-            <ToggleGroupItem key={d.partOfSpeech} value={d.partOfSpeech} className="h-auto py-1">
+            <ToggleGroupItem key={d.partOfSpeech} value={d.partOfSpeech} className="h-auto py-1 max-lg:min-h-11">
               <span className="font-medium">{partOfSpeechLabel(d.partOfSpeech)}</span>
-              <span className="text-muted-foreground">· {d.meaning}</span>
+              <span className="text-muted-foreground">{d.meaning}</span>
             </ToggleGroupItem>
           ))}
         </ToggleGroup>
@@ -928,7 +941,7 @@ function TextField({
         defaultValue={word?.[name]}
         rows={1}
         // As tall as an Input while it holds one line.
-        className="min-h-8 resize-none py-[3px] leading-6"
+        className="min-h-8 resize-none py-[3px] leading-6 max-lg:min-h-11 max-lg:py-[9px]"
         onKeyDown={(event) => {
           if (event.key !== "Enter" || event.nativeEvent.isComposing) return;
           event.preventDefault();
