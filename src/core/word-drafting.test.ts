@@ -3,6 +3,7 @@ import {
   AiNotConfiguredError,
   WORD_DRAFTS_PER_DAY,
   WordDraftFailedError,
+  WordDraftNoneError,
   WordDraftLimitError,
   WordDraftTermError,
   type WordDraft,
@@ -132,13 +133,44 @@ describe("Drafting Words with AI", () => {
 
   it.each([
     ["fails twice", () => new Error("AI is down")],
-    ["gives nothing usable twice", () => [] as WordDraft[]],
+    ["gives nothing usable twice", () => [draft("ambergris", "n", { example: "" })]],
+    ["gives no readable answer twice", () => null],
   ])("is an error when AI %s", async (_, write) => {
     const writer = createFakeWordWriter({ write });
     const { core, learner } = await setup(writer);
 
     await expect(core.draftWords(learner.id, "ambergris")).rejects.toThrow(WordDraftFailedError);
     expect(writer.calls).toHaveLength(2);
+  });
+
+  it("says so when AI knows no such word, asked twice, and takes no try", async () => {
+    const writer = createFakeWordWriter({ write: () => [] });
+    const { core, learner } = await setup(writer);
+
+    const refused = core.draftWords(learner.id, "zzzzzz");
+
+    await expect(refused).rejects.toThrow(WordDraftNoneError);
+    await expect(refused).rejects.toMatchObject({ has: [] });
+    expect(writer.calls).toHaveLength(2);
+    expect((await core.wordDraftAllowance(learner.id)).remaining).toBe(WORD_DRAFTS_PER_DAY);
+  });
+
+  it("tells a word with no part of speech left to draft from one AI does not know", async () => {
+    const { core, learner } = await setup(createFakeWordWriter({ write: () => [] }));
+
+    const refused = core.draftWords(learner.id, "agenda");
+
+    await expect(refused).rejects.toThrow(WordDraftNoneError);
+    await expect(refused).rejects.toMatchObject({ has: ["n"] });
+  });
+
+  it("does not take one empty answer before a failure for an unknown word", async () => {
+    const writer = createFakeWordWriter({
+      write: (_, attempt) => (attempt === 1 ? [] : new Error("AI is down")),
+    });
+    const { core, learner } = await setup(writer);
+
+    await expect(core.draftWords(learner.id, "ambergris")).rejects.toThrow(WordDraftFailedError);
   });
 
   it.each(["", "   ", "a".repeat(51)])("refuses the term %j without asking AI", async (term) => {

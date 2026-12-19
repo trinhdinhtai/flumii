@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, use, type ComponentProps, type ReactNode } from "react";
+import { createContext, use, useState, type ComponentProps, type ReactNode } from "react";
 import {
   AlertDialog,
   AlertDialogCancel,
@@ -43,7 +43,11 @@ const KindContext = createContext<Kind>("dialog");
  * A dialog that on phones and upright tablets rises from the bottom as a
  * drawer instead, within reach of a thumb, as Chọn kiểu học does. With
  * `alert` it is an alert dialog on larger screens, for confirmations that
- * a click outside should not put away.
+ * a click outside should not put away. `onOpenChange` may call
+ * `details.cancel()` to stay open, which also puts a swiped drawer back.
+ *
+ * With `open` given it stays what it opened as: turning a tablet would else
+ * swap the drawer for a dialog, and what was typed in it would be lost.
  */
 export function ResponsiveDialog({
   alert = false,
@@ -53,10 +57,12 @@ export function ResponsiveDialog({
 }: {
   alert?: boolean;
   open?: boolean;
-  onOpenChange?: (open: boolean) => void;
+  onOpenChange?: (open: boolean, details: { cancel: () => void }) => void;
   children: ReactNode;
 }) {
-  const touch = useTouchLayout();
+  const touchNow = useTouchLayout();
+  const [touch, setTouch] = useState(touchNow);
+  if (!open && touch !== touchNow) setTouch(touchNow);
   const kind: Kind = touch ? "drawer" : alert ? "alert" : "dialog";
   const Root = { dialog: Dialog, alert: AlertDialog, drawer: Drawer }[kind];
   return (
@@ -79,8 +85,8 @@ export function ResponsiveDialogTrigger(
 
 /**
  * The box itself. `className` is for the dialog only, such as its width;
- * the drawer spans the screen. Content that may be too tall for a phone
- * goes in a ResponsiveDialogBody, which scrolls while the header and the
+ * the drawer spans the screen. Content that may be too tall for a phone or
+ * a low laptop screen goes in a ResponsiveDialogBody, which scrolls while the header and the
  * footer stay put.
  */
 export function ResponsiveDialogContent({
@@ -101,24 +107,26 @@ export function ResponsiveDialogContent({
       </DrawerContent>
     );
   }
-  const Content = kind === "alert" ? AlertDialogContent : DialogContent;
-  return <Content className={className}>{children}</Content>;
+  if (kind === "alert") return <AlertDialogContent className={className}>{children}</AlertDialogContent>;
+  return (
+    // Never taller than the screen: a ResponsiveDialogBody scrolls instead.
+    <DialogContent className={cn("flex max-h-[calc(100dvh-2rem)] flex-col", className)}>
+      {children}
+    </DialogContent>
+  );
 }
 
 /**
- * What lies between the header and the footer. In a drawer it scrolls when
- * it is too tall, with the shadcn scroll bar and ends that fade while more
- * is hidden; the header and footer stay put.
+ * What lies between the header and the footer. It scrolls when it is too
+ * tall, with the shadcn scroll bar and ends that fade while more is hidden;
+ * the header and footer stay put.
  */
 export function ResponsiveDialogBody({ className, children }: { className?: string; children: ReactNode }) {
-  const kind = use(KindContext);
-  const body = <div className={cn("flex flex-col gap-4", className)}>{children}</div>;
-  if (kind !== "drawer") return body;
   return (
-    // Out to the drawer's edges, so the scroll bar sits there; the room
-    // above and below keeps the fields' focus rings in view.
+    // Out towards the edges, so the scroll bar sits there; the room above
+    // and below keeps the fields' focus rings in view.
     <FadeScrollArea className="-mx-4 min-h-0 flex-1">
-      <div className="px-4 py-1">{body}</div>
+      <div className={cn("flex flex-col gap-4 px-4 py-1", className)}>{children}</div>
     </FadeScrollArea>
   );
 }

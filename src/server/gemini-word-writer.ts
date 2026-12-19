@@ -70,9 +70,12 @@ export function createGeminiWordWriter(apiKey: string): WordWriter {
         },
         read: (json) => {
           const drafts = (json as { drafts?: unknown } | null)?.drafts;
-          return Array.isArray(drafts) ? drafts.filter(isDraft) : null;
+          if (!Array.isArray(drafts)) return null;
+          const whole = drafts.filter(isDraft);
+          // Only an answer with no entries says there is no such word.
+          return whole.length === 0 && drafts.length > 0 ? null : whole;
         },
-        fallback: [],
+        fallback: null,
       });
     },
   };

@@ -362,7 +362,7 @@ export function createFakeWritingPromptWriter({
 export function createFakeWordWriter({
   write = (request) => fakeWordDrafts(request.term, ["n", "v"].filter((p) => !request.skip.includes(p))),
 }: {
-  write?: (request: WordDraftRequest, attempt: number) => WordDraft[] | Error;
+  write?: (request: WordDraftRequest, attempt: number) => WordDraft[] | null | Error;
 } = {}) {
   const calls: WordDraftRequest[] = [];
   const writer: WordWriter & { calls: typeof calls } = {

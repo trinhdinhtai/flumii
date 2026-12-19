@@ -31,6 +31,10 @@ export type WordDraftRequest = {
  * the writer only talks to the AI.
  */
 export type WordWriter = {
-  /** The Word Drafts `request` asks for, unchecked, and what they cost. */
-  writeDrafts(request: WordDraftRequest): Promise<Written<WordDraft[]>>;
+  /**
+   * The Word Drafts `request` asks for, unchecked, and what they cost: none
+   * when the AI says there is nothing to write, as for a term that is not
+   * English, and null when its answer cannot be read.
+   */
+  writeDrafts(request: WordDraftRequest): Promise<Written<WordDraft[] | null>>;
 };

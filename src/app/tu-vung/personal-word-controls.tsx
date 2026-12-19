@@ -76,6 +76,45 @@ const PART_OF_SPEECH_ITEMS = PARTS_OF_SPEECH.map((value) => ({
   label: partOfSpeechLabel(value),
 }));
 
+/** What a Personal Word needs, in the order of the form, and what to say without it. */
+const REQUIRED = {
+  term: "Hãy nhập từ.",
+  partOfSpeech: "Hãy chọn loại từ.",
+  meaning: "Hãy nhập nghĩa.",
+} as const;
+type RequiredField = keyof typeof REQUIRED;
+
+const FIELDS = [
+  "term",
+  "partOfSpeech",
+  "meaning",
+  "ipaUk",
+  "ipaUs",
+  "example",
+  "exampleTranslation",
+  "definition",
+  "definitionTranslation",
+] as const satisfies (keyof PersonalWordInput)[];
+
+/** What stands in the form's fields now. */
+function fieldsOf(form: HTMLFormElement) {
+  const data = new FormData(form);
+  return Object.fromEntries(
+    FIELDS.map((name) => [name, String(data.get(name) ?? "")]),
+  ) as Required<PersonalWordInput>;
+}
+
+/** In a drawer, as tall as a thumb needs; in a dialog, as every field is. */
+const TOUCH_TRIGGER = "w-full max-lg:text-base max-lg:data-[size=default]:h-11";
+
+/** For what a phone's keyboard would "correct": an English word, its sound. */
+const AS_TYPED = {
+  autoCapitalize: "none",
+  autoCorrect: "off",
+  autoComplete: "off",
+  spellCheck: false,
+} as const;
+
 type WordAction = (
   previous: PersonalWordFormState,
   formData: FormData,
@@ -107,20 +146,16 @@ export function AddWordButtons({ listId }: { listId: string }) {
           Thêm từ của bạn
         </Button>
       </ButtonGroup>
-      <ResponsiveDialog open={open} onOpenChange={setOpen}>
-        <ResponsiveDialogContent className="sm:max-w-lg">
-          {/* Mounted only while open, so each opening starts empty. */}
-          <PersonalWordForm
-            title="Thêm từ mới"
-            description="Thêm một từ thư viện chưa có. Chỉ bạn thấy từ này."
-            submitLabel="Thêm từ"
-            action={(previous, formData) => addPersonalWordAction(listId, previous, formData)}
-            saveExistingTo={listId}
-            canDraft={canDraftWords}
-            onDone={() => setOpen(false)}
-          />
-        </ResponsiveDialogContent>
-      </ResponsiveDialog>
+      <PersonalWordDialog
+        open={open}
+        onOpenChange={setOpen}
+        title="Thêm từ mới"
+        description="Thêm một từ thư viện chưa có."
+        submitLabel="Thêm từ"
+        action={(previous, formData) => addPersonalWordAction(listId, previous, formData)}
+        saveExistingTo={listId}
+        canDraft={canDraftWords}
+      />
     </>
   );
 }
@@ -146,29 +181,94 @@ export function NewWordDialog({
   canDraft: boolean;
 }) {
   return (
-    <ResponsiveDialog open={open} onOpenChange={onOpenChange}>
+    <PersonalWordDialog
+      open={open}
+      onOpenChange={onOpenChange}
+      // Waits for the lists, which say where the Word goes.
+      loading={lists ? undefined : "Đang tải danh sách của bạn…"}
+      title="Thêm từ mới"
+      description="Thêm một từ thư viện chưa có."
+      submitLabel="Thêm từ"
+      action={(previous, formData) =>
+        addPersonalWordAction(String(formData.get("listId")), previous, formData)
+      }
+      lists={lists ?? undefined}
+      initialTerm={term}
+      canDraft={canDraft}
+      draftOnOpen={draft && canDraft}
+    />
+  );
+}
+
+/**
+ * PersonalWordForm in a dialog. Once something is written in it, by the
+ * Learner or by AI, closing asks first: a swipe or a click outside is
+ * easily an accident, and a draft costs one of the day's tries.
+ */
+function PersonalWordDialog({
+  open,
+  onOpenChange,
+  loading,
+  ...form
+}: {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  /** Shown in place of the form while what it needs is on its way. */
+  loading?: string;
+} & Omit<React.ComponentProps<typeof PersonalWordForm>, "onWritten" | "onDone">) {
+  const [written, setWritten] = useState(false);
+  const [asking, setAsking] = useState(false);
+
+  function close() {
+    setWritten(false);
+    setAsking(false);
+    onOpenChange(false);
+  }
+
+  return (
+    <ResponsiveDialog
+      open={open}
+      onOpenChange={(next, details) => {
+        if (next) return onOpenChange(true);
+        if (!written) return close();
+        details.cancel();
+        // After this event, else the Escape that asks also closes the question.
+        setTimeout(() => setAsking(true));
+      }}
+    >
       <ResponsiveDialogContent className="sm:max-w-lg">
-        {/* Waits for the lists, which say where the Word goes. */}
-        {lists ? (
-          <PersonalWordForm
-            title="Thêm từ mới"
-            description="Thêm một từ thư viện chưa có. Chỉ bạn thấy từ này."
-            submitLabel="Thêm từ"
-            action={(previous, formData) =>
-              addPersonalWordAction(String(formData.get("listId")), previous, formData)
-            }
-            lists={lists}
-            initialTerm={term}
-            canDraft={canDraft}
-            draftOnOpen={draft && canDraft}
-            onDone={() => onOpenChange(false)}
-          />
-        ) : (
+        {/* Mounted only while open, so each opening starts afresh. */}
+        {loading ? (
           <ResponsiveDialogHeader>
-            <ResponsiveDialogTitle>Thêm từ mới</ResponsiveDialogTitle>
-            <ResponsiveDialogDescription>Đang tải danh sách của bạn…</ResponsiveDialogDescription>
+            <ResponsiveDialogTitle>{form.title}</ResponsiveDialogTitle>
+            <ResponsiveDialogDescription>{loading}</ResponsiveDialogDescription>
           </ResponsiveDialogHeader>
+        ) : (
+          <PersonalWordForm {...form} onWritten={() => setWritten(true)} onDone={close} />
         )}
+
+        <ResponsiveDialog alert open={asking} onOpenChange={setAsking}>
+          <ResponsiveDialogContent>
+            <ResponsiveDialogHeader>
+              <ResponsiveDialogTitle>
+                {form.word ? "Bỏ những gì vừa sửa?" : "Bỏ từ đang soạn?"}
+              </ResponsiveDialogTitle>
+              <ResponsiveDialogDescription>
+                {form.word
+                  ? "Từ sẽ giữ nguyên như trước khi sửa."
+                  : "Những gì bạn đã nhập sẽ mất."}
+              </ResponsiveDialogDescription>
+            </ResponsiveDialogHeader>
+            <ResponsiveDialogFooter>
+              <ResponsiveDialogClose render={<Button variant="outline" />}>
+                {form.word ? "Sửa tiếp" : "Soạn tiếp"}
+              </ResponsiveDialogClose>
+              <Button variant="destructive" onClick={close}>
+                Bỏ
+              </Button>
+            </ResponsiveDialogFooter>
+          </ResponsiveDialogContent>
+        </ResponsiveDialog>
       </ResponsiveDialogContent>
     </ResponsiveDialog>
   );
@@ -273,18 +373,15 @@ export function WordMenu({
         </DropdownMenuContent>
       </DropdownMenu>
 
-      <ResponsiveDialog open={editing} onOpenChange={setEditing}>
-        <ResponsiveDialogContent className="sm:max-w-lg">
-          <PersonalWordForm
-            title="Sửa từ"
-            description="Tiến độ học và lịch ôn tập của từ vẫn giữ nguyên."
-            submitLabel="Lưu"
-            word={word}
-            action={(previous, formData) => editPersonalWordAction(word.id, previous, formData)}
-            onDone={() => setEditing(false)}
-          />
-        </ResponsiveDialogContent>
-      </ResponsiveDialog>
+      <PersonalWordDialog
+        open={editing}
+        onOpenChange={setEditing}
+        title="Sửa từ"
+        description="Tiến độ học và lịch ôn tập của từ vẫn giữ nguyên."
+        submitLabel="Lưu"
+        word={word}
+        action={(previous, formData) => editPersonalWordAction(word.id, previous, formData)}
+      />
 
       <ResponsiveDialog
         alert
@@ -354,6 +451,7 @@ function PersonalWordForm({
   initialTerm,
   canDraft = false,
   draftOnOpen = false,
+  onWritten,
   onDone,
 }: {
   title: string;
@@ -367,16 +465,23 @@ function PersonalWordForm({
   initialTerm?: string;
   canDraft?: boolean;
   draftOnOpen?: boolean;
+  /** Something was typed, picked or drafted. */
+  onWritten: () => void;
   onDone: () => void;
 }) {
   // A draft picked since the last send fills the fields in.
-  const [filled, setFilled] = useState<WordDraft | null>(null);
+  const [filled, setFilled] = useState<PersonalWordInput | null>(null);
+  // The part of speech of the draft picked: there is one draft for each.
+  const [picked, setPicked] = useState<string | null>(null);
   const [fills, setFills] = useState(0);
+  // Whether the word was changed since it was refused: the refusal was of another one.
+  const [outdated, setOutdated] = useState(false);
   const [state, formAction, pending] = useActionState(
     async (previous: PersonalWordFormState, formData: FormData) => {
       const next = await action(previous, formData);
       if (!next.error) onDone();
       else setFilled(null);
+      setOutdated(false);
       return next;
     },
     { error: null },
@@ -384,18 +489,86 @@ function PersonalWordForm({
   const [listId, setListId] = useState(
     () => (lists?.find((list) => list.saved) ?? lists?.[0])?.id ?? "",
   );
+  // Kept here, as a Select's default value may not change once it is shown.
+  const [partOfSpeech, setPartOfSpeech] = useState<string | null>(word?.partOfSpeech || null);
+  // What was left empty at the last send and still is.
+  const [missing, setMissing] = useState<RequiredField[]>([]);
   const [saveError, setSaveError] = useState<string | null>(null);
   const [saving, startSaving] = useTransition();
   const termInput = useRef<HTMLInputElement>(null);
-  const drafter = useWordDrafter(canDraft, draftOnOpen, termInput, (draft) => {
-    setFilled(draft);
+  const form = useRef<HTMLFormElement>(null);
+  // The fields the Learner wrote in, which a draft must not write over.
+  const typed = useRef(new Set<string>());
+  // The drafts left for another, as the Learner had changed them.
+  const changed = useRef(new Map<string, PersonalWordInput>());
+  const draftedTerm = useRef<string | null>(null);
+  const drafter = useWordDrafter(canDraft, draftOnOpen, termInput, takeDrafts);
+
+  function fill(next: PersonalWordInput) {
+    setFilled(next);
+    setPartOfSpeech(next.partOfSpeech);
     setFills((n) => n + 1);
-  });
-  const existing = state.existing;
+    setMissing([]);
+    setOutdated(true);
+    onWritten();
+  }
+
+  /**
+   * Fills in the draft for the part of speech picked, else the first, around
+   * what the Learner wrote; but what they wrote for another term goes.
+   * Only calls state setters and refs, as useWordDrafter needs.
+   */
+  function takeDrafts(drafts: WordDraft[]) {
+    if (!form.current) return;
+    const now = fieldsOf(form.current);
+    const draft = drafts.find((d) => d.partOfSpeech === now.partOfSpeech) ?? drafts[0];
+    const term = draft.term.toLowerCase();
+    if (draftedTerm.current !== null && draftedTerm.current !== term) typed.current.clear();
+    draftedTerm.current = term;
+    changed.current.clear();
+    const next: PersonalWordInput = { ...draft };
+    for (const name of FIELDS) {
+      if (name !== "term" && name !== "partOfSpeech" && typed.current.has(name) && now[name]) {
+        next[name] = now[name];
+      }
+    }
+    setPicked(draft.partOfSpeech);
+    fill(next);
+  }
+
+  /** Changes to another draft; coming back finds this one as it was left. */
+  function pickDraft(draft: WordDraft) {
+    if (form.current && picked) changed.current.set(picked, fieldsOf(form.current));
+    setPicked(draft.partOfSpeech);
+    fill(changed.current.get(draft.partOfSpeech) ?? draft);
+  }
+
+  const refused = outdated ? null : state.error;
+  const existing = outdated ? undefined : state.existing;
   const saveTo = lists ? listId : saveExistingTo;
   // React empties the form after each send; an error shows what was sent again.
   const values: PersonalWordInput | undefined =
     filled ?? state.values ?? word ?? (initialTerm ? { term: initialTerm, partOfSpeech: "", meaning: "" } : undefined);
+
+  const errorOf = (name: RequiredField) => (missing.includes(name) ? REQUIRED[name] : undefined);
+
+  /** The Learner changed the field `name`: what was said of it no longer holds. */
+  function changeField(name: string) {
+    setMissing((names) => names.filter((n) => n !== name));
+    if (name === "term" || name === "partOfSpeech") setOutdated(true);
+    onWritten();
+  }
+
+  function checkRequired(event: React.SubmitEvent<HTMLFormElement>) {
+    const sent = new FormData(event.currentTarget);
+    const empty = (Object.keys(REQUIRED) as RequiredField[]).filter(
+      (name) => !String(sent.get(name) ?? "").trim(),
+    );
+    setMissing(empty);
+    // Enter in a field may send again while the first is on its way.
+    if (pending || empty.length > 0) event.preventDefault();
+    if (empty.length > 0) document.getElementById(`personal-word-${empty[0]}`)?.focus();
+  }
 
   function saveExisting(wordId: string, listId: string) {
     startSaving(async () => {
@@ -406,7 +579,19 @@ function PersonalWordForm({
   }
 
   return (
-    <form action={formAction} className="flex min-h-0 flex-1 flex-col gap-4">
+    <form
+      ref={form}
+      action={formAction}
+      // What is missing is said here, in Vietnamese; the browser says it in its own language.
+      noValidate
+      onSubmit={checkRequired}
+      onInput={(event) => {
+        const { name } = event.target as HTMLInputElement;
+        typed.current.add(name);
+        changeField(name);
+      }}
+      className="flex min-h-0 flex-1 flex-col gap-4"
+    >
       <ResponsiveDialogHeader>
         <ResponsiveDialogTitle>{title}</ResponsiveDialogTitle>
         <ResponsiveDialogDescription>{description}</ResponsiveDialogDescription>
@@ -425,12 +610,12 @@ function PersonalWordForm({
               onValueChange={(value) => setListId(String(value))}
               required
             >
-              <SelectTrigger id="personal-word-listId" className="w-full">
+              <SelectTrigger id="personal-word-listId" className={TOUCH_TRIGGER}>
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
                 {lists.map((list) => (
-                  <SelectItem key={list.id} value={list.id}>
+                  <SelectItem key={list.id} value={list.id} className="max-lg:min-h-11">
                     {list.name}
                   </SelectItem>
                 ))}
@@ -449,37 +634,55 @@ function PersonalWordForm({
             required
             autoFocus={!draftOnOpen}
             lang="en"
+            {...AS_TYPED}
             placeholder="Ví dụ: onboarding"
             ref={termInput}
+            error={errorOf("term")}
           />
           <div className="flex flex-col gap-2">
             <Label htmlFor="personal-word-partOfSpeech">Loại từ</Label>
             <Select
               name="partOfSpeech"
               items={PART_OF_SPEECH_ITEMS}
-              defaultValue={values?.partOfSpeech || null}
+              value={partOfSpeech}
+              onValueChange={(value) => {
+                setPartOfSpeech(value);
+                changeField("partOfSpeech");
+              }}
               required
             >
-              <SelectTrigger id="personal-word-partOfSpeech" className="w-full">
+              <SelectTrigger
+                id="personal-word-partOfSpeech"
+                className={TOUCH_TRIGGER}
+                {...errorProps("partOfSpeech", errorOf("partOfSpeech"))}
+              >
                 <SelectValue placeholder="Chọn loại từ" />
               </SelectTrigger>
               <SelectContent>
                 {PART_OF_SPEECH_ITEMS.map((item) => (
-                  <SelectItem key={item.value} value={item.value}>
+                  <SelectItem key={item.value} value={item.value} className="max-lg:min-h-11">
                     {item.label}
                   </SelectItem>
                 ))}
               </SelectContent>
             </Select>
+            <FieldError name="partOfSpeech" error={errorOf("partOfSpeech")} />
           </div>
         </div>
         {canDraft && (
-          <WordDrafter drafter={drafter} picked={filled} />
+          <WordDrafter drafter={drafter} picked={picked} onPick={pickDraft} />
         )}
-        <Field label="Nghĩa" name="meaning" word={values} required placeholder="Ví dụ: sự hội nhập nhân viên mới" />
+        <Field
+          label="Nghĩa"
+          name="meaning"
+          word={values}
+          required
+          placeholder="Ví dụ: sự hội nhập nhân viên mới"
+          error={errorOf("meaning")}
+        />
         <div className="grid gap-4 sm:grid-cols-2">
-          <Field label="IPA Anh (không bắt buộc)" name="ipaUk" word={values} />
-          <Field label="IPA Mỹ (không bắt buộc)" name="ipaUs" word={values} />
+          <Field label="IPA Anh (không bắt buộc)" name="ipaUk" word={values} {...AS_TYPED} />
+          <Field label="IPA Mỹ (không bắt buộc)" name="ipaUs" word={values} {...AS_TYPED} />
         </div>
         <TextField label="Câu ví dụ (không bắt buộc)" name="example" word={values} lang="en" />
         <TextField label="Dịch câu ví dụ (không bắt buộc)" name="exampleTranslation" word={values} />
@@ -497,39 +700,41 @@ function PersonalWordForm({
           maxLength={DEFINITION_MAX_LENGTH}
         />
         </div>
-
-        {/* Always there, so a screen reader hears what appears; empty, it takes no room. */}
-        <div aria-live="polite" className="flex flex-col items-start gap-2 text-sm empty:-mt-4">
-          {state.error && <p className="text-destructive">{state.error}</p>}
-          {existing && saveTo && (
-            <div className="flex w-full flex-col items-start gap-2 rounded-lg bg-muted p-3">
-              <p>
-                <span lang="en" className="font-medium">
-                  {existing.term}
-                </span>{" "}
-                <span className="text-muted-foreground italic">
-                  {partOfSpeechLabel(existing.partOfSpeech)}
-                </span>{" "}
-                · {existing.meaning}
-              </p>
-              <Button
-                type="button"
-                size="sm"
-                disabled={saving}
-                onClick={() => saveExisting(existing.id, saveTo)}
-              >
-                Lưu từ này vào danh sách
-              </Button>
-              {saveError && <p className="text-destructive">{saveError}</p>}
-            </div>
-          )}
-        </div>
-
       </ResponsiveDialogBody>
 
+      {/* Always there, so a screen reader hears what appears; empty, it takes no room.
+          Below what scrolls, so it is seen wherever the fields stand. */}
+      <div aria-live="polite" className="flex flex-col items-start gap-2 text-sm empty:-mt-4">
+        {refused && <p className="text-destructive">{refused}</p>}
+        {existing && saveTo && (
+          <div className="flex w-full flex-col items-start gap-2 rounded-lg bg-muted p-3">
+            <p>
+              <span lang="en" className="font-medium">
+                {existing.term}
+              </span>{" "}
+              <span className="text-muted-foreground italic">
+                {partOfSpeechLabel(existing.partOfSpeech)}
+              </span>
+            </p>
+            <p>{existing.meaning}</p>
+            <Button
+              type="button"
+              size="sm"
+              disabled={saving}
+              onClick={() => saveExisting(existing.id, saveTo)}
+            >
+              Lưu từ này vào danh sách
+            </Button>
+            {saveError && <p className="text-destructive">{saveError}</p>}
+          </div>
+        )}
+      </div>
+
       <ResponsiveDialogFooter>
-        <Button type="submit" disabled={pending}>
-          {submitLabel}
+        {/* Focusable while it waits, so focus is not lost when the word is refused. */}
+        <Button type="submit" disabled={pending} focusableWhenDisabled>
+          {pending && <LoaderCircle aria-hidden className="motion-safe:animate-spin" />}
+          {pending ? "Đang lưu…" : submitLabel}
         </Button>
       </ResponsiveDialogFooter>
     </form>
@@ -540,18 +745,44 @@ function Field({
   label,
   name,
   word,
+  error,
   ...props
 }: {
   label: string;
   name: keyof PersonalWordInput;
   word?: PersonalWordInput;
+  error?: string;
 } & Omit<React.ComponentProps<typeof Input>, "name" | "id" | "defaultValue">) {
   const id = `personal-word-${name}`;
   return (
     <div className="flex flex-col gap-2">
       <Label htmlFor={id}>{label}</Label>
-      <Input id={id} name={name} defaultValue={word?.[name]} {...props} />
+      <Input
+        id={id}
+        name={name}
+        defaultValue={word?.[name]}
+        className="max-lg:h-11"
+        {...errorProps(name, error)}
+        {...props}
+      />
+      <FieldError name={name} error={error} />
     </div>
+  );
+}
+
+/** Marks a field as wrong and ties it to its FieldError, read out as it takes focus. */
+function errorProps(name: string, error: string | undefined) {
+  return error
+    ? { "aria-invalid": true, "aria-describedby": `personal-word-${name}-error` }
+    : undefined;
+}
+
+function FieldError({ name, error }: { name: string; error: string | undefined }) {
+  if (!error) return null;
+  return (
+    <p id={`personal-word-${name}-error`} className="text-sm text-destructive">
+      {error}
+    </p>
   );
 }
 
@@ -560,15 +791,14 @@ const FEW_DRAFTS_LEFT = 5;
 
 /**
  * Having AI draft the term in `termInput`: on a click, or once as the form
- * opens with `draftOnOpen`. Never two at once. A single draft fills the
- * form in by itself; of several, the first does, and the Learner may pick
- * another.
+ * opens with `draftOnOpen`. Never two at once. `onDrafts` gets what came,
+ * one draft or more.
  */
 function useWordDrafter(
   canDraft: boolean,
   draftOnOpen: boolean,
   termInput: React.RefObject<HTMLInputElement | null>,
-  fill: (draft: WordDraft) => void,
+  onDrafts: (drafts: WordDraft[]) => void,
 ) {
   const [drafts, setDrafts] = useState<WordDraft[]>([]);
   const [error, setError] = useState<string | null>(null);
@@ -597,7 +827,7 @@ function useWordDrafter(
         if (result.remaining !== undefined) setRemaining(result.remaining);
         if (result.drafts) {
           setDrafts(result.drafts);
-          fill(result.drafts[0]);
+          onDrafts(result.drafts);
         } else {
           setError(result.error);
         }
@@ -625,7 +855,7 @@ function useWordDrafter(
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  return { drafts, error, remaining, drafting, draft, pick: fill };
+  return { drafts, error, remaining, drafting, draft };
 }
 
 /**
@@ -633,16 +863,26 @@ function useWordDrafter(
  * are several, and how it went.
  */
 function WordDrafter({
-  drafter: { drafts, error, remaining, drafting, draft, pick },
+  drafter: { drafts, error, remaining, drafting, draft },
   picked,
+  onPick,
 }: {
   drafter: ReturnType<typeof useWordDrafter>;
-  picked: WordDraft | null;
+  /** The part of speech of the draft in the form. */
+  picked: string | null;
+  onPick: (draft: WordDraft) => void;
 }) {
   const none = remaining === 0;
   return (
     <div className="flex flex-col items-start gap-2">
-      <Button type="button" variant="outline" size="sm" onClick={draft} disabled={drafting || none}>
+      <Button
+        type="button"
+        variant="outline"
+        size="lg"
+        onClick={draft}
+        disabled={drafting || none}
+        className="w-full max-lg:h-11"
+      >
         {drafting ? (
           <LoaderCircle aria-hidden className="motion-safe:animate-spin" />
         ) : (
@@ -655,17 +895,17 @@ function WordDrafter({
           variant="outline"
           size="sm"
           aria-label="Chọn bản nháp của AI"
-          value={picked ? [picked.partOfSpeech] : []}
+          value={picked ? [picked] : []}
           onValueChange={(value) => {
             const chosen = drafts.find((d) => d.partOfSpeech === value[0]);
-            if (chosen) pick(chosen);
+            if (chosen) onPick(chosen);
           }}
           className="flex-wrap"
         >
           {drafts.map((d) => (
-            <ToggleGroupItem key={d.partOfSpeech} value={d.partOfSpeech} className="h-auto py-1">
+            <ToggleGroupItem key={d.partOfSpeech} value={d.partOfSpeech} className="h-auto py-1 max-lg:min-h-11">
               <span className="font-medium">{partOfSpeechLabel(d.partOfSpeech)}</span>
-              <span className="text-muted-foreground">· {d.meaning}</span>
+              <span className="text-muted-foreground">{d.meaning}</span>
             </ToggleGroupItem>
           ))}
         </ToggleGroup>
@@ -710,7 +950,7 @@ function TextField({
         defaultValue={word?.[name]}
         rows={1}
         // As tall as an Input while it holds one line.
-        className="min-h-8 resize-none py-[3px] leading-6"
+        className="min-h-8 resize-none py-[3px] leading-6 max-lg:min-h-11 max-lg:py-[9px]"
         onKeyDown={(event) => {
           if (event.key !== "Enter" || event.nativeEvent.isComposing) return;
           event.preventDefault();
