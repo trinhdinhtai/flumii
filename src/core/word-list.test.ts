@@ -117,6 +117,22 @@ describe("Word Lists", () => {
       ]);
     });
 
+    it("counts each list's Words and how many of them the Learner has learned", async () => {
+      const { core, learner, wordId } = await setup();
+      const work = await core.createWordList(learner.id, "Công việc");
+      const [agenda, memo] = [await wordId("agenda"), await wordId("memo")];
+      await core.markWordKnown(learner.id, agenda);
+
+      await core.saveWord(learner.id, agenda);
+      await core.saveWord(learner.id, memo);
+      await core.saveWord(learner.id, memo, work);
+
+      expect(await core.wordLists(learner.id)).toMatchObject([
+        { name: "Đã lưu", wordCount: 2, learnedCount: 1 },
+        { name: "Công việc", wordCount: 1, learnedCount: 0 },
+      ]);
+    });
+
     it("takes a Word out of one list and leaves its Card and other lists alone", async () => {
       const { core, learner, wordId } = await setup();
       const work = await core.createWordList(learner.id, "Công việc");

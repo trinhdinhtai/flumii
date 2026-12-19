@@ -1,4 +1,4 @@
-import { and, asc, count, desc, eq, inArray } from "drizzle-orm";
+import { and, asc, count, desc, eq, inArray, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
@@ -31,13 +31,15 @@ export class WordListLimitError extends Error {
   }
 }
 
-/** A Word List of a Learner, with how many Words it holds. */
+/** A Word List of a Learner, with how many Words it holds and how many they know. */
 export type WordListSummary = {
   id: string;
   name: string;
   /** Whether it is "Đã lưu", which cannot be renamed or deleted. */
   saved: boolean;
   wordCount: number;
+  /** Its Words the Learner has learned, as the list itself shows them. */
+  learnedCount: number;
 };
 
 /** Thrown when a Learner acts on a Word List that is not theirs or does not exist. */
@@ -158,6 +160,7 @@ export function wordLists({ db, clock }: CoreDeps) {
           name: schema.wordList.name,
           kind: schema.wordList.kind,
           wordCount: count(schema.wordListWord.wordId),
+          learnedCount: sql<number>`count(*) filter (where ${knowsWord(learnerId, schema.wordListWord.wordId)})`.mapWith(Number),
         })
         .from(schema.wordList)
         .leftJoin(schema.wordListWord, eq(schema.wordListWord.listId, schema.wordList.id))
