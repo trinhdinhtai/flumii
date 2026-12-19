@@ -125,35 +125,56 @@ type PersonalWordValues = Required<PersonalWordInput> & { id: string };
 
 /**
  * The two ways to add a Word: find one in the Dictionary, which saves it to
- * any list, or write a Personal Word into the list `listId`.
+ * any list, or write a Personal Word into the list `listId`, or into one the
+ * Learner picks from `lists` where no list is open. `primary` where adding
+ * is the screen's main action: the Dictionary, which most Words come from,
+ * is then its one amber button, and the two stand apart.
  */
-export function AddWordButtons({ listId }: { listId: string }) {
+export function AddWordButtons(
+  props: { primary?: boolean } & (
+    | { listId: string; lists?: never }
+    | { listId?: never; lists: WordListSummary[] }
+  ),
+) {
+  const { listId, lists, primary = false } = props;
   const [open, setOpen] = useState(false);
   const { openDictionary, canDraftWords } = useDictionary();
+  const buttons = (
+    <>
+      <Button variant={primary ? "default" : "outline"} size="lg" onClick={openDictionary}>
+        <BookA aria-hidden />
+        Thêm từ từ điển
+      </Button>
+      <Button variant="outline" size="lg" onClick={() => setOpen(true)}>
+        <Plus aria-hidden />
+        Thêm từ của bạn
+      </Button>
+    </>
+  );
+  // On the narrowest phones the labels need the room of the icons.
+  const fit = "max-sm:w-full max-sm:*:flex-1 max-[400px]:[&_svg]:hidden";
   return (
     <>
-      {/* On the narrowest phones the labels need the room of the icons. */}
-      <ButtonGroup
-        aria-label="Thêm từ"
-        className="max-sm:w-full max-sm:*:flex-1 max-[400px]:[&_svg]:hidden"
-      >
-        <Button variant="outline" size="lg" onClick={openDictionary}>
-          <BookA aria-hidden />
-          Thêm từ từ điển
-        </Button>
-        <Button variant="outline" size="lg" onClick={() => setOpen(true)}>
-          <Plus aria-hidden />
-          Thêm từ của bạn
-        </Button>
-      </ButtonGroup>
+      {primary ? (
+        <div role="group" aria-label="Thêm từ" className={`flex gap-2 ${fit}`}>
+          {buttons}
+        </div>
+      ) : (
+        <ButtonGroup aria-label="Thêm từ" className={fit}>
+          {buttons}
+        </ButtonGroup>
+      )}
       <PersonalWordDialog
         open={open}
         onOpenChange={setOpen}
         title="Thêm từ mới"
         description="Thêm một từ thư viện chưa có."
         submitLabel="Thêm từ"
-        action={(previous, formData) => addPersonalWordAction(listId, previous, formData)}
+        action={(previous, formData) =>
+          addPersonalWordAction(listId ?? String(formData.get("listId")), previous, formData)
+        }
         saveExistingTo={listId}
+        lists={lists}
         canDraft={canDraftWords}
       />
     </>

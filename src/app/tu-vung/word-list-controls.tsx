@@ -157,20 +157,32 @@ function NameForm({
   );
 }
 
-/** The button that makes a new Word List, disabled once the Learner has them all. */
-export function CreateWordListButton({ full, max }: { full: boolean; max: number }) {
+/**
+ * The tile that makes a new Word List, last among the lists' cards and as
+ * tall as they are, saying how many of their `max` the Learner has made.
+ * Off once they have them all, saying why.
+ */
+export function CreateWordListButton({ own, max }: { own: number; max: number }) {
   const [open, setOpen] = useState(false);
+  const full = own >= max;
   return (
-    <div className="flex flex-col items-start gap-1">
-      <Button onClick={() => setOpen(true)} disabled={full}>
-        <Plus aria-hidden />
-        Tạo danh sách
+    <>
+      <Button
+        variant="outline"
+        onClick={() => setOpen(true)}
+        disabled={full}
+        className="h-full min-h-24 w-full flex-col gap-1 rounded-2xl border-dashed bg-transparent p-4 whitespace-normal text-muted-foreground hover:border-primary/50 hover:bg-transparent hover:text-foreground dark:bg-transparent dark:hover:bg-transparent"
+      >
+        <span className="flex items-center gap-1.5 font-medium">
+          <Plus aria-hidden />
+          Tạo danh sách
+        </span>
+        <span className="text-sm font-normal tabular-nums">
+          {full
+            ? `Bạn đã có đủ ${max} danh sách. Hãy xoá bớt một danh sách để tạo thêm.`
+            : `${own}/${max} danh sách`}
+        </span>
       </Button>
-      {full && (
-        <p className="text-sm text-muted-foreground">
-          Bạn đã có đủ {max} danh sách. Hãy xoá bớt một danh sách để tạo thêm.
-        </p>
-      )}
       <NameDialog
         open={open}
         onOpenChange={setOpen}
@@ -178,7 +190,7 @@ export function CreateWordListButton({ full, max }: { full: boolean; max: number
         submitLabel="Tạo danh sách"
         action={createWordListAction}
       />
-    </div>
+    </>
   );
 }
 

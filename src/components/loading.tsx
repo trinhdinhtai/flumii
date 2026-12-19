@@ -56,6 +56,48 @@ export function PageSkeleton() {
   );
 }
 
+/**
+ * The two add-word buttons beside Sổ tay từ vựng's heading. Silent: the
+ * Word Lists below say "Đang tải…" for the page.
+ */
+export function AddWordButtonsSkeleton() {
+  return (
+    <div aria-hidden className="flex gap-2 max-sm:w-full max-sm:*:flex-1">
+      <Skeleton className="h-9 w-36" />
+      <Skeleton className="h-9 w-36" />
+    </div>
+  );
+}
+
+/**
+ * Sổ tay từ vựng's Word Lists: their heading, then the lists as cards with
+ * their icon, name, count and bar, two abreast from sm up.
+ */
+export function WordListsSkeleton() {
+  return (
+    <Loading className="gap-4">
+      <Skeleton className="h-5 w-36" />
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        {Array.from({ length: 2 }, (_, i) => (
+          <div
+            key={i}
+            className="flex flex-col gap-4 rounded-2xl bg-card p-4 ring-1 ring-foreground/10"
+          >
+            <div className="flex items-start gap-3">
+              <Skeleton className="size-10 rounded-xl" />
+              <div className="flex flex-1 flex-col gap-2 pt-0.5">
+                <Skeleton className="h-4 w-3/5" />
+                <Skeleton className="h-3 w-16" />
+              </div>
+            </div>
+            <Skeleton className="h-1.5 w-full rounded-full" />
+          </div>
+        ))}
+      </div>
+    </Loading>
+  );
+}
+
 /** Ngữ pháp: its heading and action, the levels (a column on wide screens, a row on narrow ones), then a level's lessons as numbered steps. */
 export function GrammarPathSkeleton() {
   return (
