@@ -1,5 +1,6 @@
 import {
   GRAMMAR_LEVELS,
+  ORDER_PIECES_MIN,
   type GrammarAudioFailure,
   type GrammarExamplePart,
   type GrammarExerciseProblem,
@@ -60,6 +61,10 @@ const EXERCISE_PROBLEM_LABELS: Record<GrammarExerciseProblem, string> = {
   "same-options": "có hai lựa chọn giống nhau, nên không chỉ một đáp án đúng",
   "gap-count": "phải có đúng một chỗ trống, viết bằng ___",
   "no-answers": "chưa có đáp án nào",
+  "piece-count": `phải có ít nhất ${ORDER_PIECES_MIN} mảnh từ`,
+  end: "chỉ được có dấu câu ở ô dấu câu cuối câu, như . hoặc ?",
+  "no-orders": "chưa có thứ tự đúng nào",
+  "order-pieces": "có thứ tự đúng không dùng đúng đủ các mảnh từ, mỗi mảnh một lần",
 };
 
 /** Why a Grammar Exercise could not be saved, as the Operator reads it. */

@@ -889,12 +889,14 @@ export const grammarExample = pgTable(
 /**
  * What a Grammar Exercise holds beyond its prompt, by its kind: for a
  * multiple choice one, its four options and which of them is right; for a
- * gap one, the answers accepted in its gap. Word-order exercises will add
- * their own.
+ * gap one, the answers accepted in its gap; for a word order one, its
+ * pieces, the punctuation that ends the sentence, and every right order of
+ * the pieces, each as their texts.
  */
 export type GrammarExerciseDataRow =
   | { kind: "choice"; options: string[]; answer: number }
-  | { kind: "gap"; answers: string[] };
+  | { kind: "gap"; answers: string[] }
+  | { kind: "order"; pieces: string[]; end: string; orders: string[][] };
 
 /**
  * A Grammar Exercise of a Grammar Lesson, in order: its prompt, what its
@@ -909,7 +911,7 @@ export const grammarExercise = pgTable(
       .notNull()
       .references(() => grammarLesson.id, { onDelete: "cascade" }),
     position: integer("position").notNull(),
-    kind: text("kind", { enum: ["choice", "gap"] }).notNull(),
+    kind: text("kind", { enum: ["choice", "gap", "order"] }).notNull(),
     prompt: text("prompt").notNull(),
     data: jsonb("data").$type<GrammarExerciseDataRow>().notNull(),
     explanation: text("explanation").notNull(),
@@ -919,8 +921,8 @@ export const grammarExercise = pgTable(
 
 /**
  * A Grammar Run: one go of a Learner at a Grammar Lesson from its start.
- * `shuffles` keeps, by Grammar Exercise id, the order its options are shown
- * in, so a run picked up again shows them the same. It is completed once
+ * `shuffles` keeps, by Grammar Exercise id, the order its options, or its
+ * pieces, are shown in, so a run picked up again shows them the same. It is completed once
  * every exercise is answered, and keeps its score: how many were right of
  * how many there were. A Learner has at most one run of a lesson not
  * completed.
@@ -953,9 +955,13 @@ export const grammarRun = pgTable(
 
 /**
  * What a Learner answered to a Grammar Exercise, by its kind: the option
- * chosen, as the exercise numbers them, or what they typed in the gap.
+ * chosen, as the exercise numbers them; what they typed in the gap; or its
+ * pieces in the order they put them, as the exercise numbers them.
  */
-export type GrammarAnswerRow = { kind: "choice"; option: number } | { kind: "gap"; text: string };
+export type GrammarAnswerRow =
+  | { kind: "choice"; option: number }
+  | { kind: "gap"; text: string }
+  | { kind: "order"; pieces: number[] };
 
 /** A Learner's answer to a Grammar Exercise in a Grammar Run. Each exercise is answered once in a run. */
 export const grammarAnswer = pgTable(
