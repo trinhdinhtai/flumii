@@ -11,7 +11,7 @@ import { StudyClock } from "@/components/study-clock";
 
 type Props = PageProps<"/luyen-chinh-ta/[bo]/[bai]">;
 
-export const metadata: Metadata = { title: "Luyện chính tả · Flumii" };
+export const metadata: Metadata = { title: "Luyện nghe · Flumii" };
 
 // Android lays the page out above its keyboard, so Kiểm tra stays in sight.
 export const viewport: Viewport = { interactiveWidget: "resizes-content" };

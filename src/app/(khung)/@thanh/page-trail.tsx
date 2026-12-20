@@ -31,7 +31,7 @@ type Crumb = { label: string; href: string; icon?: LucideIcon };
 
 /** The first step of every trail. */
 const HOME: Crumb = { label: "Trang chủ", href: "/", icon: House };
-export const DICTATION: Crumb = { label: "Luyện chính tả", href: "/luyen-chinh-ta", icon: Headphones };
+export const DICTATION: Crumb = { label: "Luyện nghe", href: "/luyen-chinh-ta", icon: Headphones };
 /** The Grammar Lessons, by level. */
 export const GRAMMAR: Crumb = { label: "Ngữ pháp", href: "/ngu-phap", icon: BookOpenText };
 export const VOCABULARY: Crumb = { label: "Từ vựng", href: "/tu-vung", icon: Library };

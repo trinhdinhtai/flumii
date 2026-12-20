@@ -24,7 +24,7 @@ export default function DictationCollectionPage({
   params,
 }: PageProps<"/quan-ly/luyen-chinh-ta/[bo]">) {
   return (
-    <OperatorShell back={{ href: "/quan-ly/luyen-chinh-ta", label: "Luyện chính tả" }}>
+    <OperatorShell back={{ href: "/quan-ly/luyen-chinh-ta", label: "Luyện nghe" }}>
       <Suspense fallback={<PageSkeleton />}>
         <Collection params={params} />
       </Suspense>
@@ -48,7 +48,7 @@ async function Collection({ params }: { params: Params }) {
         <p className="text-muted-foreground">
           {songs
             ? "Bài hát của bộ này, xếp theo trình độ. Mỗi bài nghe từ một video YouTube; bạn chép lời, AI không soạn bài cho bộ này. Bài mới bắt đầu là bản nháp; người học chưa thấy."
-            : "Bài chính tả của bộ này, xếp theo trình độ. Bài mới bắt đầu là bản nháp; người học chưa thấy."}
+            : "Bài nghe của bộ này, xếp theo trình độ. Bài mới bắt đầu là bản nháp; người học chưa thấy."}
         </p>
         {songs ? null : operator.canGenerateDictationLessons ? (
           <Link

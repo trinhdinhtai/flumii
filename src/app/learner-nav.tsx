@@ -48,8 +48,8 @@ const ITEMS: NavItem[] = [
   },
   {
     href: "/luyen-chinh-ta",
-    label: "Luyện chính tả",
-    short: "Chính tả",
+    label: "Luyện nghe",
+    short: "Luyện nghe",
     icon: Headphones,
     matches: (p) => p.startsWith("/luyen-chinh-ta"),
   },

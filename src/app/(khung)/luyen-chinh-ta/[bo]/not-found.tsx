@@ -16,7 +16,7 @@ export default function DictationCollectionNotFound() {
       </EmptyHeader>
       <EmptyContent>
         <Link href="/luyen-chinh-ta" className={buttonVariants()}>
-          Về Luyện chính tả
+          Về Luyện nghe
         </Link>
       </EmptyContent>
     </Empty>

@@ -8,7 +8,7 @@ import { OperatorShell } from "../operator-shell";
 import { CollectionControls, CreateCollectionForm } from "./collection-controls";
 
 export const metadata: Metadata = {
-  title: "Luyện chính tả · Quản lý nội dung · Flumii",
+  title: "Luyện nghe · Quản lý nội dung · Flumii",
   robots: { index: false },
 };
 
@@ -16,9 +16,9 @@ export default function DictationCollectionsPage() {
   return (
     <OperatorShell back={{ href: "/quan-ly", label: "Quản lý nội dung" }}>
       <section className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold tracking-tight">Luyện chính tả</h1>
+        <h1 className="text-2xl font-semibold tracking-tight">Luyện nghe</h1>
         <p className="text-muted-foreground">
-          Mỗi bộ bài nghe gom các bài chính tả cùng loại. Người học thấy các bộ theo thứ tự dưới đây.
+          Mỗi bộ bài nghe gom các bài nghe cùng loại. Người học thấy các bộ theo thứ tự dưới đây.
         </p>
       </section>
       <Suspense fallback={<PageSkeleton />}>

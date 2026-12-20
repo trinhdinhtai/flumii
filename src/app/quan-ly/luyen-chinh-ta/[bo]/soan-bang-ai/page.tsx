@@ -11,7 +11,7 @@ import { GenerateLessonsForm } from "./generate-lessons-form";
 export const maxDuration = 300;
 
 export const metadata: Metadata = {
-  title: "Soạn bài chính tả bằng AI · Flumii",
+  title: "Soạn bài nghe bằng AI · Flumii",
   robots: { index: false },
 };
 
@@ -21,7 +21,7 @@ export default function GenerateLessonsPage({
   params,
 }: PageProps<"/quan-ly/luyen-chinh-ta/[bo]/soan-bang-ai">) {
   return (
-    <OperatorShell back={{ href: "/quan-ly/luyen-chinh-ta", label: "Luyện chính tả" }}>
+    <OperatorShell back={{ href: "/quan-ly/luyen-chinh-ta", label: "Luyện nghe" }}>
       <Suspense fallback={<PageSkeleton />}>
         <Generator params={params} />
       </Suspense>

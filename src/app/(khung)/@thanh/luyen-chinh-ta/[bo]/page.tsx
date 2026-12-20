@@ -4,7 +4,7 @@ import { BreadcrumbSkeleton, DICTATION, PageBar, PageTrail } from "../../page-tr
 
 type Props = PageProps<"/luyen-chinh-ta/[bo]">;
 
-/** Luyện chính tả › the Dictation Collection. */
+/** Luyện nghe › the Dictation Collection. */
 export default function DictationCollectionBar({ params }: Props) {
   return (
     <PageBar>

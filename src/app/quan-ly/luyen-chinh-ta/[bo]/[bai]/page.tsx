@@ -20,7 +20,7 @@ import { SongTiming } from "./song-timing";
 import { SongVideo } from "./song-video";
 
 export const metadata: Metadata = {
-  title: "Soạn bài chính tả · Quản lý nội dung · Flumii",
+  title: "Soạn bài nghe · Quản lý nội dung · Flumii",
   robots: { index: false },
 };
 
@@ -33,7 +33,7 @@ export default function DictationLessonPage({
   params,
 }: PageProps<"/quan-ly/luyen-chinh-ta/[bo]/[bai]">) {
   return (
-    <OperatorShell back={{ href: "/quan-ly/luyen-chinh-ta", label: "Luyện chính tả" }}>
+    <OperatorShell back={{ href: "/quan-ly/luyen-chinh-ta", label: "Luyện nghe" }}>
       <Suspense fallback={<PageSkeleton />}>
         <LessonEditor params={params} />
       </Suspense>

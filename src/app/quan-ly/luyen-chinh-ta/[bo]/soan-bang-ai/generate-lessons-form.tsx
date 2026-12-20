@@ -127,7 +127,7 @@ export function GenerateLessonsForm({
       >
         <AlertDialogContent>
           <AlertDialogHeader>
-            <AlertDialogTitle>Soạn {estimate?.count} bài chính tả?</AlertDialogTitle>
+            <AlertDialogTitle>Soạn {estimate?.count} bài nghe?</AlertDialogTitle>
             <AlertDialogDescription>
               Dự kiến {estimate?.lines.min}–{estimate?.lines.max} câu cho bộ “{collection.name}”. Chi phí AI
               ước tính khoảng {estimate ? usd.format(estimate.costUsd) : ""}. Bài soạn ra là bản nháp để bạn

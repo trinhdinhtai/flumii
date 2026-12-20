@@ -49,9 +49,9 @@ export default function OperatorPage() {
         </Link>
       </section>
       <section className="flex flex-col gap-2">
-        <h2 className="text-xl font-semibold tracking-tight">Luyện chính tả</h2>
+        <h2 className="text-xl font-semibold tracking-tight">Luyện nghe</h2>
         <p className="text-muted-foreground">
-          Quản lý bộ bài nghe và soạn bài chính tả để người học nghe rồi gõ lại.
+          Quản lý bộ bài nghe và soạn bài nghe để người học nghe rồi gõ lại.
         </p>
         <Link
           href="/quan-ly/luyen-chinh-ta"
@@ -60,7 +60,7 @@ export default function OperatorPage() {
             className: "mt-2 self-start",
           })}
         >
-          Quản lý luyện chính tả
+          Quản lý luyện nghe
           <ArrowRight />
         </Link>
       </section>

@@ -49,7 +49,7 @@ export function DictationResult({
     <>
       <SessionHeader
         backHref={listHref}
-        exitLabel="Thoát bài chính tả"
+        exitLabel="Thoát bài nghe"
         // As while the lesson was done: a song goes by its artist, under its title.
         deckName={lesson.title}
         modeName={lesson.song?.artist ?? collection.name}
@@ -58,7 +58,7 @@ export function DictationResult({
       <div ref={result} tabIndex={-1} className="flex flex-1 flex-col outline-none">
         <Message
           icon={<PartyPopper />}
-          title="Xong bài chính tả!"
+          title="Xong bài nghe!"
           description={`${typedRight}/${typedLines} câu tự gõ đúng`}
           celebrate={celebrate}
         >

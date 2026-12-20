@@ -205,7 +205,7 @@ export function DeleteLessonButton({
         <AlertDialogHeader>
           <AlertDialogTitle>Xoá bản nháp này?</AlertDialogTitle>
           <AlertDialogDescription>
-            Bài chính tả và mọi câu của nó sẽ bị xoá hẳn, không khôi phục được.
+            Bài nghe và mọi câu của nó sẽ bị xoá hẳn, không khôi phục được.
           </AlertDialogDescription>
         </AlertDialogHeader>
         <AlertDialogFooter>

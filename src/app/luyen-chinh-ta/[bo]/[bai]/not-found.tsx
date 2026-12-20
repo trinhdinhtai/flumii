@@ -11,12 +11,12 @@ export default function DictationLessonNotFound() {
         <EmptyMedia variant="icon">
           <Headphones aria-hidden />
         </EmptyMedia>
-        <EmptyTitle>Không tìm thấy bài chính tả</EmptyTitle>
+        <EmptyTitle>Không tìm thấy bài nghe</EmptyTitle>
         <EmptyDescription>Bài này không có hoặc không còn được đăng.</EmptyDescription>
       </EmptyHeader>
       <EmptyContent>
         <Link href="/luyen-chinh-ta" className={buttonVariants()}>
-          Về Luyện chính tả
+          Về Luyện nghe
         </Link>
       </EmptyContent>
     </Empty>

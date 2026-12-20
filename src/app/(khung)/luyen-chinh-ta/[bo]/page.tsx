@@ -16,7 +16,7 @@ type Props = PageProps<"/luyen-chinh-ta/[bo]">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const collection = await core.dictationCollection((await params).bo);
-  return { title: `${collection?.name ?? "Bộ bài nghe"} · Luyện chính tả · Flumii` };
+  return { title: `${collection?.name ?? "Bộ bài nghe"} · Luyện nghe · Flumii` };
 }
 
 export default function DictationCollectionPage({ params, searchParams }: Props) {

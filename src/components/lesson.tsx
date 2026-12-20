@@ -326,7 +326,7 @@ export function LessonProgress({ step, rounds }: { step: Step; rounds: readonly 
           })}
         </ol>
       )}
-      {/* A mark for each Word of the round, as Luyện chính tả has for each line. */}
+      {/* A mark for each Word of the round, as Luyện nghe has for each line. */}
       <div
         role="progressbar"
         aria-valuemin={0}

@@ -5,13 +5,13 @@ import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { DictationCard, LevelBadge } from "./dictation-card";
 
-export const metadata: Metadata = { title: "Luyện chính tả · Flumii" };
+export const metadata: Metadata = { title: "Luyện nghe · Flumii" };
 
 export default function DictationPage() {
   return (
     <div className="@container flex w-full flex-col gap-6">
       <header className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold tracking-tight">Luyện chính tả</h1>
+        <h1 className="text-2xl font-semibold tracking-tight">Luyện nghe</h1>
         <p className="text-muted-foreground">
           Nghe từng câu tiếng Anh rồi gõ lại đúng câu vừa nghe. Chọn một bộ bài để bắt đầu.
         </p>

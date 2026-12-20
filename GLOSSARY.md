@@ -212,7 +212,7 @@ Một bản dịch được chấp nhận của một **Sentence** theo một ch
 
 _Tránh_: đáp án mẫu, bản dịch chuẩn.
 
-## Dictation (Luyện chính tả)
+## Dictation (Luyện nghe)
 
 Cách luyện nghe: Learner nghe từng **Dictation Line** rồi gõ lại đúng câu tiếng Anh vừa nghe. Dictation không tạo Card, không đổi lịch ôn và không tính vào **Studied Day**.
 
@@ -222,7 +222,7 @@ Nhóm các **Dictation Lesson** cùng loại, ví dụ Hội thoại, Đoạn v�
 
 _Tránh_: chủ đề.
 
-## Dictation Lesson (Bài chính tả)
+## Dictation Lesson (Bài nghe)
 
 Một bài nghe tiếng Anh gồm các **Dictation Line** theo thứ tự, có trình độ (A1, A2…) và thuộc một **Dictation Collection**. Do **Operator** soạn và đăng; bài chỉ đăng được khi mọi Dictation Line có đủ audio giọng Anh và giọng Mỹ, trừ **Song Lesson**. Dictation Lesson không phải **Passage**: Passage viết để đọc và dịch, Dictation Lesson viết để nghe. Bài có thể có mô tả: một câu ngắn nói bài về chuyện gì, không chép lại câu nào trong bài để khỏi lộ đáp án.
 
@@ -238,7 +238,7 @@ Learner luôn thấy video khi làm bài. Khi video không còn phát được (
 
 _Tránh_: bài nhạc, MV.
 
-## Dictation Line (Câu chính tả)
+## Dictation Line (Câu nghe)
 
 Một câu trong **Dictation Lesson**, đủ ngắn để nghe một lượt rồi gõ lại, kèm người nói, audio và bản dịch tiếng Việt. Trên giao diện gọi là "câu". Trong một **Dictation Run**, mỗi Dictation Line ở một trong ba trạng thái:
 
