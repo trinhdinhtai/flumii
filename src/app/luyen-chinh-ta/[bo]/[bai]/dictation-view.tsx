@@ -878,10 +878,10 @@ function LinesDone({
         <Tooltip key={i}>
           <TooltipTrigger
             render={
-              // Taller than its mark, so a finger can press it.
+              // Taller than its mark, 24px as WCAG asks, so a finger can press it.
               <Button
                 variant="ghost"
-                className="group h-4 min-w-0 flex-1 rounded-full p-0 hover:bg-transparent dark:hover:bg-transparent"
+                className="group h-6 min-w-0 flex-1 rounded-full p-0 hover:bg-transparent dark:hover:bg-transparent"
                 aria-label={`Câu ${i + 1}${outcome ? OUTCOME_LABELS[outcome] : ""}`}
                 aria-current={i === position ? "true" : undefined}
                 onMouseDown={keepFocus}
@@ -923,6 +923,9 @@ function LineCount({ count, position }: { count: number; position: number }) {
   );
 }
 
+/** Small beside the box, but 44px tall under a finger: these are pressed most when a line goes wrong. */
+const TOUCH_HELP = "pointer-coarse:h-11 pointer-coarse:px-3";
+
 /**
  * Help with a line not yet finished: the right words at the mistake, the
  * whole line, or skipping it, each counting it as a line whose answer was
@@ -945,18 +948,18 @@ function AnswerControls({
     // Outlined, with an icon each: as ghost buttons they read as plain text.
     <div className="flex flex-wrap items-center justify-center gap-2 text-sm">
       {canReveal && (
-        <Button variant="outline" size="sm" onMouseDown={keepFocus} onClick={onReveal}>
+        <Button variant="outline" size="sm" className={TOUCH_HELP} onMouseDown={keepFocus} onClick={onReveal}>
           <Lightbulb data-icon="inline-start" aria-hidden />
           Hiện đáp án
         </Button>
       )}
       {!wholeShown && (
-        <Button variant="outline" size="sm" onMouseDown={keepFocus} onClick={onShowWhole}>
+        <Button variant="outline" size="sm" className={TOUCH_HELP} onMouseDown={keepFocus} onClick={onShowWhole}>
           <Eye data-icon="inline-start" aria-hidden />
           Hiện cả câu
         </Button>
       )}
-      <Button variant="outline" size="sm" onMouseDown={keepFocus} onClick={onSkip}>
+      <Button variant="outline" size="sm" className={TOUCH_HELP} onMouseDown={keepFocus} onClick={onSkip}>
         <SkipForward data-icon="inline-start" aria-hidden />
         Bỏ qua câu
       </Button>
