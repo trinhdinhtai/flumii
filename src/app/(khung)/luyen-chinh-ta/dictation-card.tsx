@@ -5,19 +5,34 @@ import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import type { Level } from "@/core";
 
-/** A Dictation Collection or a Dictation Lesson as a card that opens it. */
+/**
+ * A Dictation Collection or a Dictation Lesson as a card that opens it.
+ * Without `href`, as a Collection with no lesson yet, it is a flat card
+ * with nothing to press.
+ */
 export function DictationCard({
   href,
   title,
   detail,
   badge,
 }: {
-  href: string;
+  href?: string;
   title: string;
   /** How big it is, under the title: each fact apart, by a rule rather than a dot. */
   detail: string[];
   badge?: ReactNode;
 }) {
+  if (!href) {
+    return (
+      <div className="flex h-full items-center gap-3 rounded-2xl p-4 ring-1 ring-foreground/10">
+        {badge}
+        <div className="flex min-w-0 flex-1 flex-col gap-0.5">
+          <span className="font-semibold tracking-tight text-muted-foreground">{title}</span>
+          <Detail facts={detail} />
+        </div>
+      </div>
+    );
+  }
   return (
     <Link
       href={href}
