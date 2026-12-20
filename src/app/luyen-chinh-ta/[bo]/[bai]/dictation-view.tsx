@@ -319,7 +319,7 @@ export function DictationView({
       <SessionHeader
         backHref={`/luyen-chinh-ta/${lesson.collection.slug}`}
         exitLabel="Thoát bài chính tả"
-        deckName={lesson.song ? `${lesson.title} · ${lesson.song.artist}` : lesson.title}
+        deckName={lesson.title}
         modeName={modeName}
         lessonUnderWay
         exitNote={exitNote}

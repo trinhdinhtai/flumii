@@ -5,6 +5,7 @@ import { Play, Square, TriangleAlert } from "lucide-react";
 import { Alert, AlertAction, AlertDescription } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
+import { Separator } from "@/components/ui/separator";
 import { Switch } from "@/components/ui/switch";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import type { DictationLineToStudy } from "@/core";
@@ -207,13 +208,14 @@ export function WholeLesson({
                 <TooltipContent>{current ? "Dừng" : "Nghe câu này"}</TooltipContent>
               </Tooltip>
               <div className="flex min-w-0 flex-1 flex-col gap-0.5 pt-0.5">
-                <p className="text-sm text-muted-foreground">
+                <p className="flex h-5 items-center gap-2 text-sm text-muted-foreground">
                   <span className="tabular-nums">Câu {i + 1}</span>
                   {/* A line of a song has no speaker. */}
                   {line.speaker && (
                     <>
-                      {" · "}
-                      <span lang="en" className="font-medium text-foreground">
+                      <Separator orientation="vertical" className="h-3.5 data-vertical:self-center" />
+                      <span className="sr-only">, </span>
+                      <span lang="en" className="truncate font-medium text-foreground">
                         {line.speaker}
                       </span>
                     </>
