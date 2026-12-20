@@ -2,10 +2,12 @@ import { and, asc, count, eq, inArray, type SQL } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { Accent, CoreDeps, Db } from ".";
 import type { AcceptedSpelling } from "./dictation-lesson";
+import { readLessonLengths } from "./audio-length";
 import { readLineNotes } from "./dictation-note";
 import { foldName } from "./folded-name";
 import {
   readProgress,
+  readRunCounts,
   readStandings,
   repeatedLinesOf,
   type DictationProgress,
@@ -51,6 +53,10 @@ export type DictationLessonToStudy = {
   percent: number;
   /** How many Dictation Runs of it the Learner has completed. */
   completions: number;
+  /** How many Dictation Runs of it every Learner together has begun, completed or not. */
+  runCount: number;
+  /** How long its lines play in the Learner's accent, in milliseconds; null when not known, as for a Song Lesson. */
+  lengthMs: number | null;
 };
 
 /** A Dictation Lesson the Learner has a run under way in. */
@@ -175,9 +181,11 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
         .where(eq(schema.dictationCollection.slug, slug));
       if (!collection) return null;
 
-      const [lessons, standings] = await Promise.all([
+      const [lessons, standings, runCounts, lengths] = await Promise.all([
         publishedLessons(db, eq(schema.dictationLesson.collectionId, collection.id)),
         readStandings(db, learnerId),
+        readRunCounts(db, collection.id),
+        readLessonLengths(db, learnerId, collection.id),
       ]);
       const words = foldName(search).split(/\s+/).filter(Boolean);
       return lessons
@@ -188,6 +196,8 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
           level,
           lineCount,
           ...standingOf(lineCount, standings.get(id)),
+          runCount: runCounts.get(id) ?? 0,
+          lengthMs: lengths.get(id) ?? null,
         }))
         .filter(
           (lesson) =>

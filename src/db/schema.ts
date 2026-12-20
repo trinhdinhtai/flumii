@@ -1066,3 +1066,13 @@ export const wordDraftUse = pgTable(
   },
   (t) => [primaryKey({ columns: [t.learnerId, t.day] })],
 );
+
+/**
+ * How long the audio file at a public URL plays. A file never changes once
+ * it is at its URL, so neither does its length; a file with no row here has
+ * not been measured.
+ */
+export const audioLength = pgTable("audio_length", {
+  url: text("url").primaryKey(),
+  ms: integer("ms").notNull(),
+});

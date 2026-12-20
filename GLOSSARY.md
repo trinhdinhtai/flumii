@@ -262,6 +262,8 @@ _Tránh_: Sentence (chỉ dùng cho Passage); Name Hint (gợi ý tên riêng, �
 
 Một lần một **Learner** làm một **Dictation Lesson** từ đầu. Dictation Run **hoàn thành** khi không còn **Dictation Line** nào chưa làm; số lần hoàn thành của bài là số Dictation Run đã hoàn thành. Làm lại cả bài là bắt đầu Dictation Run mới. Làm lại riêng các câu đã xem đáp án thì không tạo Dictation Run và không đổi kết quả cũ.
 
+Trên danh sách bài, "lượt nghe" của một Dictation Lesson là tổng số Dictation Run của mọi Learner, kể cả chưa hoàn thành. Dictation Run bắt đầu từ câu đầu tiên làm xong, nên chỉ mở bài ra thì chưa tính.
+
 _Tránh_: Luyện lại (tên của **Practice**).
 
 ## Grammar Lesson (Bài ngữ pháp)

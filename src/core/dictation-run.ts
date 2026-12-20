@@ -246,3 +246,14 @@ export async function readStandings(db: Db, learnerId: string): Promise<Map<stri
   }
   return standings;
 }
+
+/** How many Dictation Runs all Learners have begun of each lesson of a Dictation Collection, by its id; none for a lesson nobody has. */
+export async function readRunCounts(db: Db, collectionId: string): Promise<Map<string, number>> {
+  const counts = await db
+    .select({ lessonId: schema.dictationRun.lessonId, runs: count() })
+    .from(schema.dictationRun)
+    .innerJoin(schema.dictationLesson, eq(schema.dictationLesson.id, schema.dictationRun.lessonId))
+    .where(eq(schema.dictationLesson.collectionId, collectionId))
+    .groupBy(schema.dictationRun.lessonId);
+  return new Map(counts.map(({ lessonId, runs }) => [lessonId, runs]));
+}

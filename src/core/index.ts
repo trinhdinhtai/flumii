@@ -6,6 +6,7 @@ import { courses } from "./course";
 import { curatedDecks } from "./curated-deck";
 import { dailyReviews } from "./daily-review";
 import { dictations } from "./dictation";
+import { audioLengths } from "./audio-length";
 import { dictationImport } from "./dictation-import";
 import { dictationNotes } from "./dictation-note";
 import { dictationRuns } from "./dictation-run";
@@ -73,6 +74,7 @@ export function createCore(deps: CoreDeps) {
     ...dailyReviews({ db, clock }),
     ...dictations({ db }),
     ...dictationImport({ db, clock }),
+    ...audioLengths({ db }),
     ...dictationRuns({ db, clock }),
     ...dictationNotes({ db, clock }),
     ...dictionaries({ db, clock }),

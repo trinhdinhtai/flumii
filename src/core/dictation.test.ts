@@ -7,7 +7,7 @@ import {
   type DictationLessonDetails,
   type DictationLineInput,
 } from ".";
-import { createFakeWordAudio, createTestCore } from "./testing";
+import { createFakeWordAudio, createTestCore, silentMp3 } from "./testing";
 
 const now = new Date("2026-12-10T08:00:00Z");
 
@@ -61,8 +61,8 @@ describe("Choosing a Dictation Lesson", () => {
     const lessons = await core.dictationLessons(learnerId, "hoi-thoai");
 
     expect(lessons).toEqual([
-      { id: expect.any(String), title: "At the café", artist: null, level: "A2", lineCount: 2, status: "not-started", percent: 0, completions: 0 },
-      { id: expect.any(String), title: "The interview", artist: null, level: "B2", lineCount: 1, status: "not-started", percent: 0, completions: 0 },
+      { id: expect.any(String), title: "At the café", artist: null, level: "A2", lineCount: 2, status: "not-started", percent: 0, completions: 0, runCount: 0, lengthMs: null },
+      { id: expect.any(String), title: "The interview", artist: null, level: "B2", lineCount: 1, status: "not-started", percent: 0, completions: 0, runCount: 0, lengthMs: null },
     ]);
   });
 
@@ -91,6 +91,48 @@ describe("Choosing a Dictation Lesson", () => {
       { title: "Completed", status: "completed", percent: 100, completions: 1 },
       { title: "Redoing", status: "in-progress", percent: 66, completions: 1 },
     ]);
+  });
+
+  it("counts the runs of each lesson by every Learner, completed or not", async () => {
+    const { core, learnerId, signUp, addLesson, saveRight, saveSeen } = await setUp();
+    const two = ["One.", "Two."].map((english) => line({ english }));
+    const heard = await addLesson({ title: "Heard" }, "published", two);
+    await addLesson({ title: "Unheard" });
+    const other = await core.ensureLearner(await signUp("other@example.com"));
+    for (const position of [0, 1]) await saveSeen(heard, position);
+    await saveRight(heard, 0, "one", 2);
+    await core.saveDictationLine(other.id, { lessonId: heard, run: 1, position: 0 }, { outcome: "answer-seen" });
+
+    const counts = async (id: string) =>
+      (await core.dictationLessons(id, "hoi-thoai"))!.map(({ title, runCount }) => [title, runCount]);
+
+    expect(await counts(learnerId)).toEqual([["Heard", 3], ["Unheard", 0]]);
+    expect(await counts(other.id)).toEqual([["Heard", 3], ["Unheard", 0]]);
+  });
+
+  it("tells how long a lesson plays in the Learner's accent, once every line is measured", async () => {
+    const { core, learnerId, addLesson } = await setUp();
+    await addLesson({}, "published", [line({ english: "One." }), line({ english: "Two." })]);
+    const length = async () => (await core.dictationLessons(learnerId, "hoi-thoai"))![0].lengthMs;
+    const load = (failing?: string) => async (url: string) => {
+      if (failing && url.includes(failing)) throw new Error("No answer");
+      return silentMp3(url.includes("/uk/") ? 100 : 50);
+    };
+
+    expect(await length()).toBeNull();
+    expect(await core.measureDictationAudio(load("/uk/"))).toEqual({ measured: 2, failed: 2 });
+    expect(await length()).toBeNull();
+    expect(await core.measureDictationAudio(load())).toEqual({ measured: 2, failed: 0 });
+    expect(await length()).toBe(4800);
+    expect(await core.measureDictationAudio(load())).toEqual({ measured: 0, failed: 0 });
+  });
+
+  it("knows how long a lesson plays from the moment its audio is made", async () => {
+    const { core, learnerId, addLesson, wordAudio } = await setUp();
+    wordAudio.synthesizer.speak = async () => silentMp3(100);
+    await addLesson({}, "published", [line({ english: "One." }), line({ english: "Two." })]);
+
+    expect((await core.dictationLessons(learnerId, "hoi-thoai"))![0].lengthMs).toBe(4800);
   });
 
   it("finds lessons by words of their title in any order, typed with or without accents", async () => {
