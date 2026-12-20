@@ -330,6 +330,7 @@ describe("Learning a Song Lesson", () => {
         status: "not-started",
         percent: 0,
         completions: 0,
+        runCount: 0,
       },
     ]);
   });

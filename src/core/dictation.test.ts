@@ -61,8 +61,8 @@ describe("Choosing a Dictation Lesson", () => {
     const lessons = await core.dictationLessons(learnerId, "hoi-thoai");
 
     expect(lessons).toEqual([
-      { id: expect.any(String), title: "At the café", artist: null, level: "A2", lineCount: 2, status: "not-started", percent: 0, completions: 0 },
-      { id: expect.any(String), title: "The interview", artist: null, level: "B2", lineCount: 1, status: "not-started", percent: 0, completions: 0 },
+      { id: expect.any(String), title: "At the café", artist: null, level: "A2", lineCount: 2, status: "not-started", percent: 0, completions: 0, runCount: 0 },
+      { id: expect.any(String), title: "The interview", artist: null, level: "B2", lineCount: 1, status: "not-started", percent: 0, completions: 0, runCount: 0 },
     ]);
   });
 
@@ -91,6 +91,23 @@ describe("Choosing a Dictation Lesson", () => {
       { title: "Completed", status: "completed", percent: 100, completions: 1 },
       { title: "Redoing", status: "in-progress", percent: 66, completions: 1 },
     ]);
+  });
+
+  it("counts the runs of each lesson by every Learner, completed or not", async () => {
+    const { core, learnerId, signUp, addLesson, saveRight, saveSeen } = await setUp();
+    const two = ["One.", "Two."].map((english) => line({ english }));
+    const heard = await addLesson({ title: "Heard" }, "published", two);
+    await addLesson({ title: "Unheard" });
+    const other = await core.ensureLearner(await signUp("other@example.com"));
+    for (const position of [0, 1]) await saveSeen(heard, position);
+    await saveRight(heard, 0, "one", 2);
+    await core.saveDictationLine(other.id, { lessonId: heard, run: 1, position: 0 }, { outcome: "answer-seen" });
+
+    const counts = async (id: string) =>
+      (await core.dictationLessons(id, "hoi-thoai"))!.map(({ title, runCount }) => [title, runCount]);
+
+    expect(await counts(learnerId)).toEqual([["Heard", 3], ["Unheard", 0]]);
+    expect(await counts(other.id)).toEqual([["Heard", 3], ["Unheard", 0]]);
   });
 
   it("finds lessons by words of their title in any order, typed with or without accents", async () => {

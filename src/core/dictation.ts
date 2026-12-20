@@ -6,6 +6,7 @@ import { readLineNotes } from "./dictation-note";
 import { foldName } from "./folded-name";
 import {
   readProgress,
+  readRunCounts,
   readStandings,
   repeatedLinesOf,
   type DictationProgress,
@@ -51,6 +52,8 @@ export type DictationLessonToStudy = {
   percent: number;
   /** How many Dictation Runs of it the Learner has completed. */
   completions: number;
+  /** How many Dictation Runs of it every Learner together has begun, completed or not. */
+  runCount: number;
 };
 
 /** A Dictation Lesson the Learner has a run under way in. */
@@ -175,9 +178,10 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
         .where(eq(schema.dictationCollection.slug, slug));
       if (!collection) return null;
 
-      const [lessons, standings] = await Promise.all([
+      const [lessons, standings, runCounts] = await Promise.all([
         publishedLessons(db, eq(schema.dictationLesson.collectionId, collection.id)),
         readStandings(db, learnerId),
+        readRunCounts(db, collection.id),
       ]);
       const words = foldName(search).split(/\s+/).filter(Boolean);
       return lessons
@@ -188,6 +192,7 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
           level,
           lineCount,
           ...standingOf(lineCount, standings.get(id)),
+          runCount: runCounts.get(id) ?? 0,
         }))
         .filter(
           (lesson) =>
