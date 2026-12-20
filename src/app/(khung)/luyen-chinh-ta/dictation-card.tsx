@@ -4,6 +4,7 @@ import { ChevronRight, Headphones } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import type { Level } from "@/core";
+import type { CardFact } from "./labels";
 
 /**
  * A Dictation Collection or a Dictation Lesson as a card that opens it.
@@ -20,7 +21,7 @@ export function DictationCard({
   href?: string;
   title: string;
   /** How big it is, under the title: each fact apart, by a rule rather than a dot. */
-  detail: string[];
+  detail: CardFact[];
   /** Its level, at the start of the line above the title. */
   badge?: ReactNode;
   /** How often all Learners have listened to it, at the end of the line above the title. */
@@ -73,7 +74,7 @@ function Listens({ count }: { count: number }) {
 }
 
 /** Facts on one line, a thin rule between them; read out, a comma. */
-function Detail({ facts }: { facts: string[] }) {
+function Detail({ facts }: { facts: CardFact[] }) {
   return (
     <div className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground tabular-nums">
       {facts.map((fact, i) => (
@@ -84,10 +85,20 @@ function Detail({ facts }: { facts: string[] }) {
               <span className="sr-only">, </span>
             </>
           )}
-          <span>{fact}</span>
+          {typeof fact === "string" ? <span>{fact}</span> : <IconFact {...fact} />}
         </Fragment>
       ))}
     </div>
+  );
+}
+
+function IconFact({ icon: Icon, text, spoken }: Exclude<CardFact, string>) {
+  return (
+    <span className="flex items-center gap-1">
+      <Icon aria-hidden className="size-3.5" />
+      <span aria-hidden>{text}</span>
+      <span className="sr-only">{spoken}</span>
+    </span>
   );
 }
 

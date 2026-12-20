@@ -1,3 +1,4 @@
+import { Clock, TextAlignStart, type LucideIcon } from "lucide-react";
 import { DICTATION_LESSON_STATUSES, type DictationLessonStatus, type DictationLessonToStudy } from "@/core";
 
 /** A Dictation Lesson's status as the Learner reads it. */
@@ -20,21 +21,39 @@ export function statusFromSlug(slug: string | null | undefined): DictationLesson
   return DICTATION_LESSON_STATUSES.find((status) => STATUS_SLUGS[status] === slug);
 }
 
+/** A fact on a Dictation card: words, or an icon before `text`, read out as `spoken`. */
+export type CardFact = string | { icon: LucideIcon; text: string; spoken: string };
+
+/** How long a Dictation Lesson plays, to the second: "1:16", read out "1 phút 16 giây". */
+function lengthFact(ms: number): CardFact {
+  const total = Math.round(ms / 1000);
+  const minutes = Math.floor(total / 60);
+  const seconds = total % 60;
+  return {
+    icon: Clock,
+    text: `${minutes}:${String(seconds).padStart(2, "0")}`,
+    spoken: minutes > 0 ? `${minutes} phút ${seconds} giây` : `${seconds} giây`,
+  };
+}
+
 /**
- * Who sings a Song Lesson, and how far a Learner is with a Dictation Lesson,
- * under its title, each fact apart: Adele, 12 câu, Đang làm 40%, Hoàn thành 2 lần.
+ * Who sings a Song Lesson, how long a Dictation Lesson is, and how far a
+ * Learner is with it, under its title, each fact apart: Adele, 12 (câu),
+ * 1:16, Đang làm 40%, Hoàn thành 2 lần.
  */
 export function lessonDetail({
   artist,
   lineCount,
+  lengthMs,
   status,
   percent,
   completions,
-}: Pick<DictationLessonToStudy, "artist" | "lineCount" | "status" | "percent" | "completions">): string[] {
+}: Pick<DictationLessonToStudy, "artist" | "lineCount" | "lengthMs" | "status" | "percent" | "completions">): CardFact[] {
   return [
     artist,
-    `${lineCount} câu`,
+    { icon: TextAlignStart, text: `${lineCount}`, spoken: `${lineCount} câu` },
+    lengthMs === null ? null : lengthFact(lengthMs),
     status === "in-progress" ? `Đang làm ${percent}%` : null,
     completions > 0 ? `Hoàn thành ${completions} lần` : null,
-  ].filter((fact): fact is string => Boolean(fact));
+  ].filter((fact): fact is CardFact => Boolean(fact));
 }
