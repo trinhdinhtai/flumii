@@ -3,6 +3,7 @@ import { and, eq, isNotNull } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { Accent, Db } from ".";
 import type { DictationVoice } from "./dictation-lesson";
+import { saveAudioLength } from "./audio-length";
 import type { WordAudio } from "./word-audio";
 
 /** Thrown when Dictation audio is asked for but no TTS is set up. */
@@ -52,7 +53,7 @@ async function sharedAudio(db: Db, english: string, accent: Accent, voice: Dicta
 
 /**
  * The URL of `english` said in `accent` and `voice`: the file another line
- * already has, or one spoken and stored now. Throws when TTS or the store
+ * already has, or one spoken and stored now, with its length. Throws when TTS or the store
  * fails.
  */
 export async function speakDictationLine(
@@ -62,11 +63,10 @@ export async function speakDictationLine(
   accent: Accent,
   voice: DictationVoice,
 ): Promise<string> {
-  return (
-    (await sharedAudio(db, english, accent, voice)) ??
-    (await wordAudio.store.put(
-      audioKey(english, accent, voice),
-      await wordAudio.synthesizer.speak(english, accent, voice),
-    ))
-  );
+  const shared = await sharedAudio(db, english, accent, voice);
+  if (shared) return shared;
+  const audio = await wordAudio.synthesizer.speak(english, accent, voice);
+  const url = await wordAudio.store.put(audioKey(english, accent, voice), audio);
+  await saveAudioLength(db, url, audio);
+  return url;
 }

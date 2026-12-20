@@ -447,6 +447,13 @@ export function createFakeAvatarStore() {
   return { avatarStore, files };
 }
 
+/** An MP3 of `frames` silent frames of 24 ms each, as Google TTS codes them: MPEG 2, 24 kHz, 32 kbit/s. */
+export function silentMp3(frames: number): Uint8Array<ArrayBuffer> {
+  const audio = new Uint8Array(frames * 96);
+  for (let i = 0; i < frames; i++) audio.set([0xff, 0xf3, 0x44, 0xc4], i * 96);
+  return audio;
+}
+
 export function createFakeWordAudio({
   fail = () => false,
 }: {

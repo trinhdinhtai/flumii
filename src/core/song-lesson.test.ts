@@ -331,6 +331,7 @@ describe("Learning a Song Lesson", () => {
         percent: 0,
         completions: 0,
         runCount: 0,
+        lengthMs: null,
       },
     ]);
   });
