@@ -224,7 +224,7 @@ _Tránh_: chủ đề.
 
 ## Dictation Lesson (Bài chính tả)
 
-Một bài nghe tiếng Anh gồm các **Dictation Line** theo thứ tự, có trình độ (A1, A2…) và thuộc một **Dictation Collection**. Do **Operator** soạn và đăng; bài chỉ đăng được khi mọi Dictation Line có đủ audio giọng Anh và giọng Mỹ, trừ **Song Lesson**. Dictation Lesson không phải **Passage**: Passage viết để đọc và dịch, Dictation Lesson viết để nghe.
+Một bài nghe tiếng Anh gồm các **Dictation Line** theo thứ tự, có trình độ (A1, A2…) và thuộc một **Dictation Collection**. Do **Operator** soạn và đăng; bài chỉ đăng được khi mọi Dictation Line có đủ audio giọng Anh và giọng Mỹ, trừ **Song Lesson**. Dictation Lesson không phải **Passage**: Passage viết để đọc và dịch, Dictation Lesson viết để nghe. Bài có thể có mô tả: một câu ngắn nói bài về chuyện gì, không chép lại câu nào trong bài để khỏi lộ đáp án.
 
 _Tránh_: gọi tắt là Lesson (dễ lẫn với bài trong **Learn Session**).
 

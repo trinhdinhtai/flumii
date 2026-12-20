@@ -14,12 +14,15 @@ import type { CardFact } from "./labels";
 export function DictationCard({
   href,
   title,
+  description,
   detail,
   badge,
   listens,
 }: {
   href?: string;
   title: string;
+  /** What a lesson is about, cut to three lines. */
+  description?: string | null;
   /** How big it is, under the title: each fact apart, by a rule rather than a dot. */
   detail: CardFact[];
   /** Its level, at the start of the line above the title. */
@@ -51,6 +54,7 @@ export function DictationCard({
       <div className="flex items-center gap-3">
         <div className="flex min-w-0 flex-1 flex-col gap-0.5">
           <span className="font-semibold tracking-tight">{title}</span>
+          {description && <span className="line-clamp-3 text-sm text-muted-foreground">{description}</span>}
           <Detail facts={detail} />
         </div>
         <ChevronRight

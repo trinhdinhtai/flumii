@@ -70,11 +70,12 @@ async function Collection({ params, searchParams }: Pick<Props, "params" | "sear
             </Empty>
           ) : (
             <ul className={TOPIC_GRID}>
-              {lessons.map(({ id, title, level, runCount, ...progress }) => (
+              {lessons.map(({ id, title, description, level, runCount, ...progress }) => (
                 <li key={id}>
                   <DictationCard
                     href={`/luyen-chinh-ta/${collection.slug}/${id}`}
                     title={title}
+                    description={description}
                     detail={lessonDetail(progress)}
                     badge={<LevelBadge level={level} />}
                     listens={runCount}
