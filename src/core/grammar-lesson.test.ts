@@ -416,6 +416,90 @@ describe("Writing a Grammar Lesson's exercises", () => {
       reasons: [{ kind: "incomplete-exercise", position: 0, missing: ["explanation"] }],
     });
   });
+
+  it("saves word order exercises with their pieces, end and right orders, tidied, blanks and repeats left out", async () => {
+    const { operator, id } = await withDraft();
+
+    await operator.saveGrammarLesson(id, {
+      ...blank,
+      exercises: [
+        order(
+          " Hôm qua tôi  đi học. ",
+          [" I ", "went", "", "to  school", "yesterday"],
+          " . ",
+          [
+            ["Yesterday", "I", "went", "to school"],
+            [],
+            [" I", "went", "", "to school", "yesterday"],
+            ["yesterday", "i", "WENT", "to   school"],
+          ],
+        ),
+      ],
+    });
+
+    expect((await operator.getGrammarLesson(id))!.exercises).toEqual([
+      {
+        position: 0,
+        kind: "order",
+        prompt: "Hôm qua tôi đi học.",
+        pieces: ["I", "went", "to school", "yesterday"],
+        end: ".",
+        orders: [
+          ["Yesterday", "I", "went", "to school"],
+          ["I", "went", "to school", "yesterday"],
+        ],
+        explanation: "Giải thích.",
+      },
+    ]);
+  });
+
+  it("refuses a word order exercise whose right orders do not use every piece exactly once", async () => {
+    const { operator, id } = await withDraft();
+    const pieces = ["I", "went", "to school", "yesterday"];
+
+    await expect(
+      operator.saveGrammarLesson(id, {
+        ...blank,
+        exercises: [
+          order("Hôm qua tôi đi học.", pieces, ".", [["Yesterday", "I", "went", "to school"]]),
+          order("Hôm qua tôi đi học.", pieces, ".", [["I", "went", "to school"]]),
+          order("Hôm qua tôi đi học.", pieces, ".", [["I", "went", "to school", "yesterday", "yesterday"]]),
+          order("Hôm qua tôi đi học.", pieces, ".", [["I", "go", "to school", "yesterday"]]),
+          order("Hôm qua tôi đi học.", pieces, ".", [["I", "went", "to", "school", "yesterday"]]),
+          order("Hôm qua tôi đi học.", pieces, ".", [[], [" "]]),
+          order("Hôm qua tôi đi học.", ["went", ""], ".", [["went"]]),
+          order("Hôm qua tôi đi học.", pieces, "ok", [pieces]),
+          order("Hôm qua tôi đi học.", pieces, "", [pieces]),
+        ],
+      }),
+    ).rejects.toThrow(
+      new GrammarExerciseError([
+        { position: 1, problem: "order-pieces" },
+        { position: 2, problem: "order-pieces" },
+        { position: 3, problem: "order-pieces" },
+        { position: 4, problem: "order-pieces" },
+        { position: 5, problem: "no-orders" },
+        { position: 6, problem: "piece-count" },
+        { position: 7, problem: "end" },
+      ]),
+    );
+    expect((await operator.getGrammarLesson(id))!.exercises).toEqual([]);
+  });
+
+  it("refuses to publish while a word order exercise is missing its prompt or explanation", async () => {
+    const { wordAudio } = createFakeWordAudio();
+    const { operator, id } = await withDraft(undefined, wordAudio);
+    await operator.saveGrammarLesson(id, {
+      ...complete,
+      exercises: [order("", ["I", "am"], ".", [["I", "am"]], "")],
+    });
+    await operator.generateGrammarAudio(id);
+
+    expect(await operator.publishGrammarLesson(id)).toEqual({
+      published: false,
+      reasons: [{ kind: "incomplete-exercise", position: 0, missing: ["prompt", "explanation"] }],
+    });
+  });
 });
 
 function choice(prompt: string, options: string[], answer: number, explanation = "Giải thích.") {
@@ -424,4 +508,8 @@ function choice(prompt: string, options: string[], answer: number, explanation =
 
 function gap(prompt: string, answers: string[], explanation = "Giải thích.") {
   return { kind: "gap", prompt, answers, explanation } as const;
+}
+
+function order(prompt: string, pieces: string[], end: string, orders: string[][], explanation = "Giải thích.") {
+  return { kind: "order", prompt, pieces, end, orders, explanation } as const;
 }

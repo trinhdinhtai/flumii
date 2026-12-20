@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { GrammarExerciseAnsweredError, type GrammarExerciseInput, type GrammarRunToDo } from ".";
+import { GrammarExerciseAnsweredError, type GrammarAnswer, type GrammarExerciseInput, type GrammarRunToDo } from ".";
 import { createFakeWordAudio, createTestCore } from "./testing";
 
 const now = new Date("2026-12-18T08:00:00Z");
@@ -16,6 +16,10 @@ function choice(prompt: string, options: string[], answer: number, explanation: 
 
 function gap(prompt: string, answers: string[], explanation: string): GrammarExerciseInput {
   return { kind: "gap", prompt, answers, explanation };
+}
+
+function order(prompt: string, pieces: string[], end: string, orders: string[][], explanation: string): GrammarExerciseInput {
+  return { kind: "order", prompt, pieces, end, orders, explanation };
 }
 
 /** A published Grammar Lesson with `exercises`, and a signed-in Learner. */
@@ -53,6 +57,12 @@ function optionsOf(run: GrammarRunToDo, number: number): string[] {
   const exercise = run.exercises[number];
   if (exercise.kind !== "choice") throw new Error(`Exercise ${number} is not multiple choice`);
   return exercise.options;
+}
+/** The pieces of the word order exercise `number` (from 0) of `run`, as it shows them. */
+function piecesOf(run: GrammarRunToDo, number: number): string[] {
+  const exercise = run.exercises[number];
+  if (exercise.kind !== "order") throw new Error(`Exercise ${number} is not word order`);
+  return exercise.pieces;
 }
 
 describe("Doing a Grammar Lesson's exercises", () => {
@@ -251,6 +261,116 @@ describe("Answering a gap Grammar Exercise", () => {
     });
 
     expect(last!.completed).toEqual({ right: 1, total: 2 });
+  });
+});
+
+describe("Answering a word order Grammar Exercise", () => {
+  const ORDER = order(
+    "Hôm qua tôi đã đi học.",
+    ["I", "went", "to school", "yesterday"],
+    ".",
+    [
+      ["Yesterday", "I", "went", "to school"],
+      ["I", "went", "to school", "yesterday"],
+    ],
+    "Trạng từ chỉ thời gian đứng đầu hoặc cuối câu.",
+  );
+
+  /** The pieces, as `run` shows them, of its exercise `number`, put as `texts`. */
+  function put(run: GrammarRunToDo, number: number, texts: string[]): GrammarAnswer {
+    const shown = piecesOf(run, number);
+    return { kind: "order", pieces: texts.map((text) => shown.indexOf(text)) };
+  }
+
+  it("shows the pieces in a shuffled order and the end, kept when picked up again", async () => {
+    const { core, slug, learnerId, signUp } = await withLesson([ORDER]);
+    const run = (await core.startGrammarRun(learnerId, slug))!;
+
+    expect(run.exercises).toEqual([
+      { id: expect.any(String), kind: "order", prompt: "Hôm qua tôi đã đi học.", pieces: expect.any(Array), end: ".", answered: null },
+    ]);
+    expect([...piecesOf(run, 0)].sort()).toEqual(["I", "to school", "went", "yesterday"]);
+    expect(piecesOf((await core.startGrammarRun(learnerId, slug))!, 0)).toEqual(piecesOf(run, 0));
+
+    const orders = new Set<string>();
+    for (let i = 0; i < 20; i++) {
+      const other = (await core.ensureLearner(await signUp(`l${i}@example.com`))).id;
+      orders.add(piecesOf((await core.startGrammarRun(other, slug))!, 0).join());
+    }
+    expect(orders.size).toBeGreaterThan(1);
+  });
+
+  it("never shows the pieces already in a right order", async () => {
+    const { core, slug, signUp } = await withLesson([
+      order("Tôi đang ở đây.", ["I", "am", "here"], ".", [["I", "am", "here"], ["Here", "I", "am"]], "Giải thích."),
+    ]);
+
+    const shown = new Set<string>();
+    for (let i = 0; i < 20; i++) {
+      const learnerId = (await core.ensureLearner(await signUp(`l${i}@example.com`))).id;
+      shown.add(piecesOf((await core.startGrammarRun(learnerId, slug))!, 0).join(" ").toLowerCase());
+    }
+
+    expect(shown.has("i am here")).toBe(false);
+    expect(shown.has("here i am")).toBe(false);
+    expect(shown.size).toBeGreaterThan(1);
+  });
+
+  it("marks right a sentence in any of the right orders, whatever its letter case", async () => {
+    const { core, slug, signUp } = await withLesson([ORDER]);
+    const sentences = [
+      ["yesterday", "I", "went", "to school"],
+      ["I", "went", "to school", "yesterday"],
+      ["went", "I", "to school", "yesterday"],
+    ];
+
+    const results = [];
+    for (const [i, texts] of sentences.entries()) {
+      const learnerId = (await core.ensureLearner(await signUp(`l${i}@example.com`))).id;
+      const run = (await core.startGrammarRun(learnerId, slug))!;
+      results.push((await core.answerGrammarExercise(learnerId, run.runId, run.exercises[0].id, put(run, 0, texts)))!.right);
+    }
+
+    expect(results).toEqual([true, true, false]);
+  });
+
+  it("tells the sentence put, the right orders and why, kept when picked up again", async () => {
+    const { core, slug, learnerId } = await withLesson([ORDER, ...EXERCISES]);
+    const run = (await core.startGrammarRun(learnerId, slug))!;
+
+    const result = await core.answerGrammarExercise(
+      learnerId,
+      run.runId,
+      run.exercises[0].id,
+      put(run, 0, ["went", "I", "yesterday", "to school"]),
+    );
+
+    const answered = {
+      given: ["went", "I", "yesterday", "to school"],
+      right: false,
+      orders: [
+        ["Yesterday", "I", "went", "to school"],
+        ["I", "went", "to school", "yesterday"],
+      ],
+      explanation: "Trạng từ chỉ thời gian đứng đầu hoặc cuối câu.",
+    };
+    expect(result).toEqual({ ...answered, completed: null });
+    expect((await core.startGrammarRun(learnerId, slug))!.exercises[0].answered).toEqual(answered);
+  });
+
+  it("does not take a sentence that leaves out or repeats a piece", async () => {
+    const { core, slug, learnerId } = await withLesson([ORDER, ...EXERCISES]);
+    const run = (await core.startGrammarRun(learnerId, slug))!;
+    const answer = (pieces: number[]) =>
+      core.answerGrammarExercise(learnerId, run.runId, run.exercises[0].id, { kind: "order", pieces });
+
+    await expect(answer([0, 1, 2])).rejects.toThrow(/every piece/);
+    await expect(answer([0, 1, 2, 2])).rejects.toThrow(/every piece/);
+    await expect(answer([0, 1, 2, 4])).rejects.toThrow(/every piece/);
+    await expect(
+      core.answerGrammarExercise(learnerId, run.runId, run.exercises[1].id, { kind: "order", pieces: [0, 1, 2, 3] }),
+    ).rejects.toThrow(/kind/);
+    expect((await core.startGrammarRun(learnerId, slug))!.exercises.every(({ answered }) => !answered)).toBe(true);
   });
 });
 

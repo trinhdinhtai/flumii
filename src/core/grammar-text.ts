@@ -168,13 +168,7 @@ export function gapParts(prompt: string): { before: string; after: string } | nu
  * end. Two answers alike in this form are one answer.
  */
 export function gapAnswerKey(text: string): string {
-  return text
-    .normalize("NFC")
-    .toLowerCase()
-    .replace(/[\u2018\u2019\u02bc]/g, "'")
-    .replace(/[\s.,!?;:…]+$/u, "")
-    .trim()
-    .replace(/\s+/g, " ");
+  return orderPieceKey(text).replace(/[\s.,!?;:…]+$/u, "");
 }
 
 /** Whether `given` is one of the `accepted` answers of a gap Grammar Exercise, as gapAnswerKey compares them. */
@@ -183,10 +177,40 @@ export function gapAnswerMatches(given: string, accepted: readonly string[]): bo
   return key !== "" && accepted.some((answer) => gapAnswerKey(answer) === key);
 }
 
+/**
+ * A piece of a word order Grammar Exercise as pieces are compared:
+ * lowercase, curly apostrophes made straight, spaces collapsed. Two pieces
+ * alike in this form are the same piece wherever they go.
+ */
+export function orderPieceKey(piece: string): string {
+  return piece
+    .normalize("NFC")
+    .toLowerCase()
+    .replace(/[\u2018\u2019\u02bc]/g, "'")
+    .trim()
+    .replace(/\s+/g, " ");
+}
+
+/** The pieces of `order`, keyed, as one sentence: two orders alike this way are one. */
+export function orderKey(order: readonly string[]): string {
+  return order.map(orderPieceKey).join(" ");
+}
+
+/** Whether `order` uses every piece of `pieces` once, as orderPieceKey compares them, and nothing else. */
+export function usesEveryPiece(order: readonly string[], pieces: readonly string[]): boolean {
+  const keyed = (list: readonly string[]) => list.map(orderPieceKey).sort().join("\n");
+  return order.length === pieces.length && keyed(order) === keyed(pieces);
+}
+
 /** The longest answer a Learner may type in a gap: a word or a short phrase, with room to spare. */
 export const GAP_ANSWER_MAX = 200;
 
 /** Whether `text` gives nothing to grade in a gap: it has no letter or digit. */
 export function isGapAnswerBlank(text: string): boolean {
-  return !/[\p{L}\p{N}]/u.test(text);
+  return !hasWords(text);
+}
+
+/** Whether `text` has a letter or digit: one that has none is at most punctuation, as the end of a sentence. */
+export function hasWords(text: string): boolean {
+  return /[\p{L}\p{N}]/u.test(text);
 }

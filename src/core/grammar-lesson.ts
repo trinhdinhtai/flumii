@@ -4,7 +4,17 @@ import * as schema from "@/db/schema";
 import type { Accent, CoreDeps, Db } from ".";
 import { freeSlug, tidyLine, tidyTitle } from "./content-text";
 import { TtsNotConfiguredError } from "./dictation-line-audio";
-import { exampleParts, gapAnswerKey, gapCount, isGapAnswerBlank, spokenExample, tidyExplanation } from "./grammar-text";
+import {
+  exampleParts,
+  gapAnswerKey,
+  gapCount,
+  hasWords,
+  isGapAnswerBlank,
+  orderKey,
+  spokenExample,
+  tidyExplanation,
+  usesEveryPiece,
+} from "./grammar-text";
 import { ACCENTS } from "./word-audio";
 
 /** The CEFR levels a Grammar Lesson may be at, easiest first. */
@@ -42,13 +52,31 @@ export type GrammarChoiceInput = ExerciseBase & { kind: "choice"; options: reado
  */
 export type GrammarGapInput = ExerciseBase & { kind: "gap"; answers: readonly string[] };
 
-/** A Grammar Exercise as an Operator writes it, multiple choice or gap. */
-export type GrammarExerciseInput = GrammarChoiceInput | GrammarGapInput;
+/**
+ * A word order Grammar Exercise as an Operator writes it: the pieces a
+ * Learner puts in order, the punctuation that ends the sentence, shown in
+ * place, and every right order of the pieces, each as their texts, as
+ * "Yesterday / I / went / to school" and "I / went / to school / yesterday".
+ * The first right order is the one shown as the answer.
+ */
+export type GrammarOrderInput = ExerciseBase & {
+  kind: "order";
+  pieces: readonly string[];
+  end: string;
+  orders: readonly (readonly string[])[];
+};
+
+/** How few pieces a word order Grammar Exercise may have: one would have nothing to put in order. */
+export const ORDER_PIECES_MIN = 2;
+
+/** A Grammar Exercise as an Operator writes it: multiple choice, gap or word order. */
+export type GrammarExerciseInput = GrammarChoiceInput | GrammarGapInput | GrammarOrderInput;
 
 /** A Grammar Exercise as an Operator reads it. */
 export type GrammarExercise = { position: number } & (
   | (GrammarChoiceInput & { options: string[] })
   | (GrammarGapInput & { answers: string[] })
+  | (GrammarOrderInput & { pieces: string[]; orders: string[][] })
 );
 
 /** Everything an Operator writes for a Grammar Lesson, saved in one go. */
@@ -123,9 +151,20 @@ export class GrammarExampleError extends Error {
  * without four options, with an answer that is not one of them, or with
  * two options alike, so that more than one would be right; a gap one
  * whose prompt, once written, has no gap or more than one, or with no
- * answer accepted.
+ * answer accepted; a word order one with fewer than two pieces, an end
+ * that is not punctuation, no right order, or a right order that does not
+ * use every piece exactly once.
  */
-export type GrammarExerciseProblem = "option-count" | "answer" | "same-options" | "gap-count" | "no-answers";
+export type GrammarExerciseProblem =
+  | "option-count"
+  | "answer"
+  | "same-options"
+  | "gap-count"
+  | "no-answers"
+  | "piece-count"
+  | "end"
+  | "no-orders"
+  | "order-pieces";
 
 /** Thrown when Grammar Exercises are not made as their kind needs. */
 export class GrammarExerciseError extends Error {
@@ -225,10 +264,7 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
               position,
               kind: exercise.kind,
               prompt: exercise.prompt,
-              data:
-                exercise.kind === "choice"
-                  ? { kind: exercise.kind, options: exercise.options, answer: exercise.answer }
-                  : { kind: exercise.kind, answers: exercise.answers },
+              data: exerciseData(exercise),
               explanation: exercise.explanation,
             })),
           );
@@ -468,6 +504,27 @@ function checkExercises(exercises: readonly GrammarExerciseInput[]): GrammarExer
       else if (answers.length === 0) problems.push({ position, problem: "no-answers" });
       return { kind: "gap", prompt, answers, explanation: tidyLine(exercise.explanation) };
     }
+    if (exercise.kind === "order") {
+      const pieces = exercise.pieces.map(tidyLine).filter(Boolean);
+      const end = tidyLine(exercise.end);
+      // Alike as the Grammar Run compares them, two orders are one; the first written is kept.
+      const keys = new Set<string>();
+      const orders = exercise.orders
+        .map((order) => order.map(tidyLine).filter(Boolean))
+        .filter((order) => {
+          const key = orderKey(order);
+          if (order.length === 0 || keys.has(key)) return false;
+          keys.add(key);
+          return true;
+        });
+      if (pieces.length < ORDER_PIECES_MIN) problems.push({ position, problem: "piece-count" });
+      else if (hasWords(end)) problems.push({ position, problem: "end" });
+      else if (orders.length === 0) problems.push({ position, problem: "no-orders" });
+      else if (!orders.every((order) => usesEveryPiece(order, pieces))) {
+        problems.push({ position, problem: "order-pieces" });
+      }
+      return { kind: "order", prompt: tidyLine(exercise.prompt), pieces, end, orders, explanation: tidyLine(exercise.explanation) };
+    }
     if (exercise.kind !== "choice") throw new Error(`No Grammar Exercise kind "${(exercise as { kind: string }).kind}"`);
     const options = exercise.options.map(tidyLine);
     // Lowercased here: the same words in another case would be two right answers.
@@ -572,11 +629,19 @@ async function readExercises(db: Db, lessonId: string): Promise<GrammarExercise[
     .from(schema.grammarExercise)
     .where(eq(schema.grammarExercise.lessonId, lessonId))
     .orderBy(asc(schema.grammarExercise.position));
-  return rows.map(({ position, prompt, data, explanation }) =>
-    data.kind === "choice"
-      ? { position, kind: data.kind, prompt, options: data.options, answer: data.answer, explanation }
-      : { position, kind: data.kind, prompt, answers: data.answers, explanation },
-  );
+  return rows.map(({ position, prompt, data, explanation }) => ({ position, prompt, explanation, ...data }));
+}
+
+/** What `exercise` keeps beyond its prompt and explanation. */
+function exerciseData(exercise: GrammarExerciseDraft): schema.GrammarExerciseDataRow {
+  switch (exercise.kind) {
+    case "choice":
+      return { kind: exercise.kind, options: exercise.options, answer: exercise.answer };
+    case "gap":
+      return { kind: exercise.kind, answers: exercise.answers };
+    case "order":
+      return { kind: exercise.kind, pieces: exercise.pieces, end: exercise.end, orders: exercise.orders };
+  }
 }
 
 /** A Grammar Exercise checked and tidied, before it has a position. */
