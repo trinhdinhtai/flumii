@@ -1,4 +1,4 @@
-import { Clock, TextAlignStart, type LucideIcon } from "lucide-react";
+import { CircleCheck, CircleDashed, Clock, TextAlignStart, type LucideIcon } from "lucide-react";
 import { DICTATION_LESSON_STATUSES, type DictationLessonStatus, type DictationLessonToStudy } from "@/core";
 
 /** A Dictation Lesson's status as the Learner reads it. */
@@ -36,10 +36,15 @@ function lengthFact(ms: number): CardFact {
   };
 }
 
+/** How far a Learner is with a Dictation Lesson they have begun: "40%", read out "Đang làm 40%". */
+export function progressFact(percent: number): CardFact {
+  return { icon: CircleDashed, text: `${percent}%`, spoken: `Đang làm ${percent}%` };
+}
+
 /**
  * Who sings a Song Lesson, how long a Dictation Lesson is, and how far a
  * Learner is with it, under its title, each fact apart: Adele, 12 (câu),
- * 1:16, Đang làm 40%, Hoàn thành 2 lần.
+ * 1:16, 40% (đang làm), 2 (lần hoàn thành).
  */
 export function lessonDetail({
   artist,
@@ -53,7 +58,7 @@ export function lessonDetail({
     artist,
     { icon: TextAlignStart, text: `${lineCount}`, spoken: `${lineCount} câu` },
     lengthMs === null ? null : lengthFact(lengthMs),
-    status === "in-progress" ? `Đang làm ${percent}%` : null,
-    completions > 0 ? `Hoàn thành ${completions} lần` : null,
+    status === "in-progress" ? progressFact(percent) : null,
+    completions > 0 ? { icon: CircleCheck, text: `${completions}`, spoken: `Hoàn thành ${completions} lần` } : null,
   ].filter((fact): fact is CardFact => Boolean(fact));
 }

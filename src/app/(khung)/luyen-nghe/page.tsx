@@ -4,6 +4,7 @@ import { PageSkeleton, TOPIC_GRID } from "@/components/loading";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { DictationCard, LevelBadge } from "./dictation-card";
+import { progressFact } from "./labels";
 
 export const metadata: Metadata = { title: "Luyện nghe · Flumii" };
 
@@ -40,7 +41,7 @@ async function UnfinishedLessons() {
             <DictationCard
               href={`/luyen-nghe/${collection.slug}/${id}`}
               title={title}
-              detail={[collection.name, `Đang làm ${percent}%`]}
+              detail={[collection.name, progressFact(percent)]}
               badge={<LevelBadge level={level} />}
             />
           </li>
