@@ -432,7 +432,7 @@ export type {
   GrammarLessonToStudy,
   GrammarPathLevel,
 } from "./grammar";
-export { GrammarExerciseAnsweredError } from "./grammar-run";
+export { GrammarExerciseAnsweredError, GrammarRunCancelledError } from "./grammar-run";
 export type {
   GrammarAnswer,
   GrammarAnswered,
