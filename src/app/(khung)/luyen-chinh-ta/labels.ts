@@ -22,7 +22,7 @@ export function statusFromSlug(slug: string | null | undefined): DictationLesson
 
 /**
  * Who sings a Song Lesson, and how far a Learner is with a Dictation Lesson,
- * under its title: "Adele · 12 câu · Đang làm 40% · Hoàn thành 2 lần".
+ * under its title, each fact apart: Adele, 12 câu, Đang làm 40%, Hoàn thành 2 lần.
  */
 export function lessonDetail({
   artist,
@@ -30,13 +30,11 @@ export function lessonDetail({
   status,
   percent,
   completions,
-}: Pick<DictationLessonToStudy, "artist" | "lineCount" | "status" | "percent" | "completions">): string {
+}: Pick<DictationLessonToStudy, "artist" | "lineCount" | "status" | "percent" | "completions">): string[] {
   return [
     artist,
     `${lineCount} câu`,
     status === "in-progress" ? `Đang làm ${percent}%` : null,
     completions > 0 ? `Hoàn thành ${completions} lần` : null,
-  ]
-    .filter(Boolean)
-    .join(" · ");
+  ].filter((fact): fact is string => Boolean(fact));
 }

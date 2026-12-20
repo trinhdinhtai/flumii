@@ -50,9 +50,9 @@ export function DictationResult({
       <SessionHeader
         backHref={listHref}
         exitLabel="Thoát bài chính tả"
-        // As while the lesson was done: a song goes by its artist too.
-        deckName={lesson.song ? `${lesson.title} · ${lesson.song.artist}` : lesson.title}
-        modeName={collection.name}
+        // As while the lesson was done: a song goes by its artist, under its title.
+        deckName={lesson.title}
+        modeName={lesson.song?.artist ?? collection.name}
       />
       {notice}
       <div ref={result} tabIndex={-1} className="flex flex-1 flex-col outline-none">

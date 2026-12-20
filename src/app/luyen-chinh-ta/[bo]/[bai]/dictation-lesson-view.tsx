@@ -48,7 +48,8 @@ export function DictationLessonView({ lesson }: { lesson: OpenedDictationLesson 
       <DictationView
         lesson={lesson}
         lines={lesson.lines}
-        modeName={lesson.collection.name}
+        // A song goes by its artist, on the line under its title.
+        modeName={lesson.song?.artist ?? lesson.collection.name}
         exitNote="Các câu đã xong được lưu lại, lần sau bạn làm tiếp từ câu chưa làm."
         outcomes={run.outcomes}
         notice={notice}

@@ -5,6 +5,7 @@ import { Play, Square, TriangleAlert } from "lucide-react";
 import { Alert, AlertAction, AlertDescription } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
+import { Separator } from "@/components/ui/separator";
 import { Switch } from "@/components/ui/switch";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import type { DictationLineToStudy } from "@/core";
@@ -136,7 +137,7 @@ export function WholeLesson({
     <div className="flex flex-col gap-3">
       {!song && <audio ref={player} preload="none" />}
 
-      <div className="sticky top-0 z-10 -mx-1 flex flex-wrap items-center gap-x-4 gap-y-2 bg-background/95 px-1 py-2 backdrop-blur-sm">
+      <div className="sticky top-0 z-10 -mx-1 flex flex-wrap items-center gap-x-4 gap-y-2 bg-background px-1 py-2">
         <Button size="lg" className="h-11 px-5" onClick={() => (playingAll ? stop() : play({ index: 0, through: true }))}>
           {playingAll ? <Square aria-hidden /> : <Play aria-hidden />}
           {playingAll ? "Dừng" : "Nghe cả bài"}
@@ -207,13 +208,14 @@ export function WholeLesson({
                 <TooltipContent>{current ? "Dừng" : "Nghe câu này"}</TooltipContent>
               </Tooltip>
               <div className="flex min-w-0 flex-1 flex-col gap-0.5 pt-0.5">
-                <p className="text-sm text-muted-foreground">
+                <p className="flex h-5 items-center gap-2 text-sm text-muted-foreground">
                   <span className="tabular-nums">Câu {i + 1}</span>
                   {/* A line of a song has no speaker. */}
                   {line.speaker && (
                     <>
-                      {" · "}
-                      <span lang="en" className="font-medium text-foreground">
+                      <Separator orientation="vertical" className="h-3.5 data-vertical:self-center" />
+                      <span className="sr-only">, </span>
+                      <span lang="en" className="truncate font-medium text-foreground">
                         {line.speaker}
                       </span>
                     </>

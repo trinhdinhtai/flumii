@@ -319,7 +319,7 @@ export function DictationView({
       <SessionHeader
         backHref={`/luyen-chinh-ta/${lesson.collection.slug}`}
         exitLabel="Thoát bài chính tả"
-        deckName={lesson.song ? `${lesson.title} · ${lesson.song.artist}` : lesson.title}
+        deckName={lesson.title}
         modeName={modeName}
         lessonUnderWay
         exitNote={exitNote}
@@ -446,14 +446,15 @@ export function DictationView({
                     autoComplete="off"
                     spellCheck={false}
                     enterKeyHint="done"
-                    // Written on the page, as in Viết lại: an underline rather than a box.
+                    // Written on the page, as in Viết lại: an underline rather than a box,
+                    // dark enough to find the box by (3:1 against the page in both themes).
                     className={cn(
                       "col-start-1 row-start-1 h-full min-h-0 resize-none overflow-hidden rounded-none border-0 bg-transparent text-center focus-visible:ring-0 aria-invalid:ring-0 dark:bg-transparent",
                       right
                         ? "px-0 py-0"
                         : cn(
                             TYPED_TEXT,
-                            "border-b-2 border-input placeholder:font-normal focus-visible:border-primary aria-invalid:border-destructive",
+                            "border-b-2 border-muted-foreground/80 placeholder:font-normal focus-visible:border-primary aria-invalid:border-destructive",
                           ),
                     )}
                   />
@@ -494,7 +495,7 @@ export function DictationView({
                         Đã xem đáp án
                       </p>
                     ) : (
-                      <p className="flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary">
+                      <p className="flex items-center gap-1.5 rounded-full bg-muted px-3 py-1 text-sm font-medium text-foreground">
                         <CircleCheck aria-hidden className="size-4 shrink-0" />
                         Đúng rồi!
                       </p>
@@ -545,7 +546,7 @@ export function DictationView({
           </div>
 
           {/* Within reach of a thumb, and in sight over a phone's keyboard. */}
-          <div className="sticky bottom-0 -mx-4 -mb-6 flex gap-2 bg-background/95 px-4 pt-2 pb-4 backdrop-blur-sm sm:-mx-6 sm:px-6">
+          <div className="sticky bottom-0 -mx-4 -mb-6 flex gap-2 bg-background px-4 pt-2 pb-4 sm:-mx-6 sm:px-6">
             <LineStep label="Câu trước" shortcut="[">
               <Button
                 variant="outline"
@@ -815,8 +816,8 @@ function PlayerBar({
             <span aria-hidden className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
               <span
                 // The browser tells how far it has got about four times a second.
-                className="block h-full rounded-full bg-primary transition-[width] duration-300 ease-linear"
-                style={{ width: `${heard * 100}%` }}
+                className="block h-full origin-left rounded-full bg-primary transition-transform duration-300 ease-linear"
+                style={{ transform: `scaleX(${heard})` }}
               />
             </span>
           </span>
@@ -878,10 +879,10 @@ function LinesDone({
         <Tooltip key={i}>
           <TooltipTrigger
             render={
-              // Taller than its mark, so a finger can press it.
+              // Taller than its mark, 24px as WCAG asks, so a finger can press it.
               <Button
                 variant="ghost"
-                className="group h-4 min-w-0 flex-1 rounded-full p-0 hover:bg-transparent dark:hover:bg-transparent"
+                className="group h-6 min-w-0 flex-1 rounded-full p-0 hover:bg-transparent dark:hover:bg-transparent"
                 aria-label={`Câu ${i + 1}${outcome ? OUTCOME_LABELS[outcome] : ""}`}
                 aria-current={i === position ? "true" : undefined}
                 onMouseDown={keepFocus}
@@ -923,6 +924,9 @@ function LineCount({ count, position }: { count: number; position: number }) {
   );
 }
 
+/** Small beside the box, but 44px tall under a finger: these are pressed most when a line goes wrong. */
+const TOUCH_HELP = "pointer-coarse:h-11 pointer-coarse:px-3";
+
 /**
  * Help with a line not yet finished: the right words at the mistake, the
  * whole line, or skipping it, each counting it as a line whose answer was
@@ -945,18 +949,18 @@ function AnswerControls({
     // Outlined, with an icon each: as ghost buttons they read as plain text.
     <div className="flex flex-wrap items-center justify-center gap-2 text-sm">
       {canReveal && (
-        <Button variant="outline" size="sm" onMouseDown={keepFocus} onClick={onReveal}>
+        <Button variant="outline" size="sm" className={TOUCH_HELP} onMouseDown={keepFocus} onClick={onReveal}>
           <Lightbulb data-icon="inline-start" aria-hidden />
           Hiện đáp án
         </Button>
       )}
       {!wholeShown && (
-        <Button variant="outline" size="sm" onMouseDown={keepFocus} onClick={onShowWhole}>
+        <Button variant="outline" size="sm" className={TOUCH_HELP} onMouseDown={keepFocus} onClick={onShowWhole}>
           <Eye data-icon="inline-start" aria-hidden />
           Hiện cả câu
         </Button>
       )}
-      <Button variant="outline" size="sm" onMouseDown={keepFocus} onClick={onSkip}>
+      <Button variant="outline" size="sm" className={TOUCH_HELP} onMouseDown={keepFocus} onClick={onSkip}>
         <SkipForward data-icon="inline-start" aria-hidden />
         Bỏ qua câu
       </Button>

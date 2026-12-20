@@ -121,7 +121,7 @@ function RevealedLine({ english, answer }: { english: string; answer: WordRange 
           <span
             key={i}
             aria-hidden={(firstMasked >= 0 && i > firstMasked) || undefined}
-            className={cn(part === "answer" && "font-semibold text-primary underline decoration-2 underline-offset-4")}
+            className={cn(part === "answer" && "font-semibold underline decoration-2 underline-offset-4")}
           >
             {text}
           </span>
