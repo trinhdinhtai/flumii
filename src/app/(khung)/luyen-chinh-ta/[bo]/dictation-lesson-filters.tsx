@@ -66,7 +66,7 @@ export function DictationLessonFilters({ songs = false }: { songs?: boolean }) {
         value={filters["cap-do"] ?? ALL}
         onValueChange={(value) => void setFilters({ "cap-do": value === ALL ? null : (value as (typeof LEVELS)[number]) })}
       >
-        <SelectTrigger aria-label="Lọc theo trình độ" className="h-9 w-full sm:min-w-40">
+        <SelectTrigger aria-label="Lọc theo trình độ" className="w-full data-[size=default]:h-9 sm:min-w-40">
           <SelectValue />
         </SelectTrigger>
         <SelectContent>
@@ -84,7 +84,7 @@ export function DictationLessonFilters({ songs = false }: { songs?: boolean }) {
           void setFilters({ "trang-thai": value === ALL ? null : (value as (typeof STATUS_SLUG_VALUES)[number]) })
         }
       >
-        <SelectTrigger aria-label="Lọc theo trạng thái" className="h-9 w-full sm:min-w-44">
+        <SelectTrigger aria-label="Lọc theo trạng thái" className="w-full data-[size=default]:h-9 sm:min-w-44">
           <SelectValue />
         </SelectTrigger>
         <SelectContent>
