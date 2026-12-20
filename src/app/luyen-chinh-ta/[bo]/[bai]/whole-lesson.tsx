@@ -137,7 +137,7 @@ export function WholeLesson({
     <div className="flex flex-col gap-3">
       {!song && <audio ref={player} preload="none" />}
 
-      <div className="sticky top-0 z-10 -mx-1 flex flex-wrap items-center gap-x-4 gap-y-2 bg-background/95 px-1 py-2 backdrop-blur-sm">
+      <div className="sticky top-0 z-10 -mx-1 flex flex-wrap items-center gap-x-4 gap-y-2 bg-background px-1 py-2">
         <Button size="lg" className="h-11 px-5" onClick={() => (playingAll ? stop() : play({ index: 0, through: true }))}>
           {playingAll ? <Square aria-hidden /> : <Play aria-hidden />}
           {playingAll ? "Dừng" : "Nghe cả bài"}

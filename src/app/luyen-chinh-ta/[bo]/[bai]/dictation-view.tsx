@@ -546,7 +546,7 @@ export function DictationView({
           </div>
 
           {/* Within reach of a thumb, and in sight over a phone's keyboard. */}
-          <div className="sticky bottom-0 -mx-4 -mb-6 flex gap-2 bg-background/95 px-4 pt-2 pb-4 backdrop-blur-sm sm:-mx-6 sm:px-6">
+          <div className="sticky bottom-0 -mx-4 -mb-6 flex gap-2 bg-background px-4 pt-2 pb-4 sm:-mx-6 sm:px-6">
             <LineStep label="Câu trước" shortcut="[">
               <Button
                 variant="outline"
@@ -816,8 +816,8 @@ function PlayerBar({
             <span aria-hidden className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
               <span
                 // The browser tells how far it has got about four times a second.
-                className="block h-full rounded-full bg-primary transition-[width] duration-300 ease-linear"
-                style={{ width: `${heard * 100}%` }}
+                className="block h-full origin-left rounded-full bg-primary transition-transform duration-300 ease-linear"
+                style={{ transform: `scaleX(${heard})` }}
               />
             </span>
           </span>
