@@ -218,7 +218,7 @@ Cách luyện nghe: Learner nghe từng **Dictation Line** rồi gõ lại đún
 
 ## Dictation Collection (Bộ bài nghe)
 
-Nhóm các **Dictation Lesson** cùng loại, ví dụ Hội thoại, Đoạn văn ngắn, Luyện nghe kiểu TOEIC. Ứng dụng có sẵn 14 bộ, theo thứ tự: Đoạn văn ngắn, Hội thoại, Truyện thiếu nhi, Luyện nghe kiểu TOEIC, Luyện nghe kiểu IELTS, Video ngẫu nhiên, Tin tức, TED, Luyện nghe kiểu TOEFL, Tiếng Anh y khoa (OET), Phát âm IPA, Con số, Đánh vần tên riêng, Học qua bài hát. Bộ Học qua bài hát chỉ chứa **Song Lesson** và AI không soạn bài cho bộ này. **Operator** vẫn thêm, đổi tên, đổi thứ tự hay xoá được, trừ bộ Học qua bài hát: bộ này không xoá được vì Song Lesson chỉ tạo được ở đây. Mỗi bộ có sẵn có một kiểu bài riêng để AI soạn đúng loại, gắn với slug của bộ nên vẫn giữ khi đổi tên; bộ Operator thêm sau thì AI soạn theo tên. Dictation Collection nói về loại bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
+Nhóm các **Dictation Lesson** cùng loại, ví dụ Hội thoại, Đoạn văn ngắn, Luyện nghe TOEIC. Ứng dụng có sẵn 14 bộ, theo thứ tự: Đoạn văn ngắn, Hội thoại, Truyện thiếu nhi, Luyện nghe TOEIC, Luyện nghe IELTS, Video ngẫu nhiên, Tin tức, TED, Luyện nghe TOEFL, Tiếng Anh y khoa (OET), Phát âm IPA, Con số, Đánh vần tên riêng, Học qua bài hát. Bộ Học qua bài hát chỉ chứa **Song Lesson** và AI không soạn bài cho bộ này. **Operator** vẫn thêm, đổi tên, đổi thứ tự hay xoá được, trừ bộ Học qua bài hát: bộ này không xoá được vì Song Lesson chỉ tạo được ở đây. Mỗi bộ có sẵn có một kiểu bài riêng để AI soạn đúng loại, gắn với slug của bộ nên vẫn giữ khi đổi tên; bộ Operator thêm sau thì AI soạn theo tên. Dictation Collection nói về loại bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
 
 _Tránh_: chủ đề.
 

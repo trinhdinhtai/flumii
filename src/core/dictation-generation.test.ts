@@ -120,7 +120,7 @@ describe("Drafting Dictation Lessons unlike those a Collection has", () => {
     expect(writer.calls[0]).toEqual({
       kind: "plan",
       level: "B1",
-      collection: "Luyện nghe kiểu TOEIC",
+      collection: "Luyện nghe TOEIC",
       style: "toeic",
       count: 1,
       avoid: expect.arrayContaining(["Đặt phòng khách sạn", "Thông báo ở sân bay"]),

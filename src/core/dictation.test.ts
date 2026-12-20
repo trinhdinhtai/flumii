@@ -26,7 +26,7 @@ describe("Choosing a Dictation Lesson", () => {
       ["Đoạn văn ngắn", 0, 0],
       ["Hội thoại", 2, 1],
       ["Truyện thiếu nhi", 0, 0],
-      ["Luyện nghe kiểu TOEIC", 0, 0],
+      ["Luyện nghe TOEIC", 0, 0],
     ]);
     expect(collections).toHaveLength(14);
   });
