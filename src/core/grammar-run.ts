@@ -1,10 +1,11 @@
 import { randomInt } from "node:crypto";
-import { and, asc, count, eq, isNull, sql } from "drizzle-orm";
+import { and, asc, count, eq, isNotNull, isNull, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { GrammarAnswerRow, GrammarExerciseDataRow } from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
 import { gapAnswerMatches, isGapAnswerBlank, orderKey } from "./grammar-text";
+import { grammarRunXp } from "./xp-rules";
 
 /**
  * What a Learner answers to a Grammar Exercise: to a multiple choice one,
@@ -76,8 +77,11 @@ export type GrammarRunToDo = { runId: string; exercises: GrammarExerciseToDo[] }
 /** A Grammar Run's score: how many exercises were answered right of how many there were. */
 export type GrammarScore = { right: number; total: number };
 
-/** How an answer went, and the run's score when it was the last exercise left. */
-export type GrammarAnswerResult = GrammarAnswered & { completed: GrammarScore | null };
+/** A Grammar Run just completed: its score, and the XP (lá) completing it earned. */
+export type GrammarRunCompleted = GrammarScore & { xp: number };
+
+/** How an answer went, and how the run went when it was the last exercise left. */
+export type GrammarAnswerResult = GrammarAnswered & { completed: GrammarRunCompleted | null };
 
 /** Thrown when an exercise already answered in a Grammar Run is answered again. */
 export class GrammarExerciseAnsweredError extends Error {
@@ -174,7 +178,8 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
     /**
      * Answers the exercise `exerciseId` in the Learner's Grammar Run
      * `runId`, and tells how it went. Answering the last exercise left
-     * completes the run with its score, whatever it is. Throws
+     * completes the run with its score, whatever it is, and earns XP
+     * once: half when the Learner had completed the lesson before. Throws
      * GrammarExerciseAnsweredError when the exercise is answered already;
      * null, with nothing saved, when the lesson is no longer published.
      */
@@ -185,6 +190,12 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
       answer: GrammarAnswer,
     ): Promise<GrammarAnswerResult | null> {
       return db.transaction(async (tx) => {
+        // Locked like the other actions that award XP, so none races the XP conversion.
+        await tx
+          .select({ id: schema.learner.id })
+          .from(schema.learner)
+          .where(eq(schema.learner.id, learnerId))
+          .for("update");
         // Locked so answers given at once, from two devices too, complete it once.
         const [run] = await tx
           .select({
@@ -258,11 +269,25 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
           .from(schema.grammarAnswer)
           .where(eq(schema.grammarAnswer.runId, runId));
         if (done < exercises.length) return { ...result, completed: null };
+        const score = { right: rights, total: exercises.length };
+        const [completedBefore] = await tx
+          .select({ id: schema.grammarRun.id })
+          .from(schema.grammarRun)
+          .where(
+            and(
+              eq(schema.grammarRun.learnerId, learnerId),
+              eq(schema.grammarRun.lessonId, run.lessonId),
+              isNotNull(schema.grammarRun.completedAt),
+            ),
+          )
+          .limit(1);
+        const xp = grammarRunXp(score, !!completedBefore);
         await tx
           .update(schema.grammarRun)
           .set({ completedAt: now, rightCount: rights, exerciseCount: exercises.length })
           .where(eq(schema.grammarRun.id, runId));
-        return { ...result, completed: { right: rights, total: exercises.length } };
+        await tx.insert(schema.xpEntry).values({ learnerId, amount: xp, kind: "grammar", earnedAt: now });
+        return { ...result, completed: { ...score, xp } };
       });
     },
   };

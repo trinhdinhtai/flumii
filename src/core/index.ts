@@ -442,6 +442,7 @@ export type {
   GrammarOrderAnswered,
   GrammarExerciseToDo,
   GrammarLessonStatus,
+  GrammarRunCompleted,
   GrammarRunToDo,
   GrammarScore,
   GrammarStanding,

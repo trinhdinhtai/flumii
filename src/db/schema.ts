@@ -421,7 +421,7 @@ export const xpEntry = pgTable(
     amount: integer("amount").notNull(),
     /** What kind of learning earned it; `conversion` is XP from before XP existed. */
     kind: text("kind", {
-      enum: ["review", "lesson", "dictation", "translation", "conversion"],
+      enum: ["review", "lesson", "dictation", "translation", "grammar", "conversion"],
     }).notNull(),
     /** The Daily Review Rating that earned it; undoing the Rating takes the row away. */
     reviewLogId: uuid("review_log_id").references(() => reviewLog.id, {

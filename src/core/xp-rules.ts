@@ -1,3 +1,5 @@
+import type { GrammarScore } from "./grammar-run";
+
 /**
  * How much XP (lá) each unit of learning earns: about 5 a minute of focused
  * study. Both awarding XP and converting past learning use these, so the two
@@ -16,12 +18,19 @@ export const XP_PER_DICTATION_LINE = 2;
 /** On top, for each of those typed right without seeing the answer. */
 export const XP_PER_DICTATION_LINE_TYPED_RIGHT = 1;
 
+/** Each Grammar Exercise answered in a completed Grammar Run. */
+export const XP_PER_GRAMMAR_EXERCISE = 2;
+
+/** On top, for each of those answered right. */
+export const XP_PER_GRAMMAR_EXERCISE_RIGHT = 1;
+
 /** Each Sentence of a Passage translated to the end. */
 export const XP_PER_SENTENCE = 3;
 
 /**
  * The XP for doing again what the Learner has already completed: a
- * Dictation Lesson, or a Passage in the same direction. Half, rounded down.
+ * Dictation Lesson, a Grammar Lesson, or a Passage in the same direction.
+ * Half, rounded down.
  */
 export function xpForRedo(xp: number): number {
   return Math.floor(xp / 2);
@@ -34,6 +43,16 @@ export function xpForRedo(xp: number): number {
  */
 export function dictationRunXp({ typed, typedRight }: { typed: number; typedRight: number }, redo: boolean): number {
   const xp = typed * XP_PER_DICTATION_LINE + typedRight * XP_PER_DICTATION_LINE_TYPED_RIGHT;
+  return redo ? xpForRedo(xp) : xp;
+}
+
+/**
+ * The XP for a completed Grammar Run: for each exercise answered, and
+ * more for each answered right. `redo` when the Learner had completed
+ * the lesson before.
+ */
+export function grammarRunXp({ right, total }: GrammarScore, redo: boolean): number {
+  const xp = total * XP_PER_GRAMMAR_EXERCISE + right * XP_PER_GRAMMAR_EXERCISE_RIGHT;
   return redo ? xpForRedo(xp) : xp;
 }
 
