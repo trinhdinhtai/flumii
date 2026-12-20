@@ -1,9 +1,11 @@
+import { eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
-import { tidyTitle } from "./content-text";
+import { tidyLine, tidyTitle } from "./content-text";
 import type { ContentFile } from "./curated-deck-file";
 import {
   checkLine,
+  DICTATION_DESCRIPTION_MAX_LENGTH,
   DICTATION_VOICES,
   DictationLineError,
   type DictationLineInput,
@@ -22,14 +24,19 @@ export class DictationImportValidationError extends Error {
   }
 }
 
-/** What an import did: how many Dictation Lessons it created, and which it left as they were. */
-export type DictationImportSummary = { created: number; skipped: string[] };
+/**
+ * What an import did: how many Dictation Lessons it created, how many that
+ * already exist it gave the description they lacked, and which it left as
+ * they were.
+ */
+export type DictationImportSummary = { created: number; described: number; skipped: string[] };
 
 /** A Dictation Lesson file, checked: its lines with the audio keys of both accents. */
 type LessonFile = {
   source: string;
   collection: string;
   title: string;
+  description: string | null;
   level: Level;
   lines: (DictationLineInput & { audio: { uk: string; us: string } })[];
 };
@@ -69,10 +76,13 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
       problem("", "must be an object");
       continue;
     }
-    const { collection, title, level, lines } = content;
+    const { collection, title, description = null, level, lines } = content;
     const before = problems.length;
     if (!isText(collection)) problem("collection", "must be the slug of a Dictation Collection");
     if (!isText(title)) problem("title", "must not be blank");
+    if (description !== null && (!isText(description) || tidyLine(description).length > DICTATION_DESCRIPTION_MAX_LENGTH)) {
+      problem("description", `must be text of at most ${DICTATION_DESCRIPTION_MAX_LENGTH} characters, or left out`);
+    }
     if (!LEVELS.includes(level as Level)) problem("level", `must be one of ${LEVELS.join(", ")}`);
     if (!Array.isArray(lines) || lines.length === 0) {
       problem("lines", "must be a list of at least one line");
@@ -134,6 +144,7 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
       source,
       collection: collection as string,
       title: tidyTitle(title as string),
+      description: description === null ? null : tidyLine(description as string),
       level: level as Level,
       lines: checked,
     });
@@ -157,7 +168,7 @@ export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
      * Creates, published, the Dictation Lessons of lesson files that do not
      * exist yet: one whose Dictation Collection already has a lesson of the
      * same title, whatever its case, is skipped, since lessons are edited
-     * in the app. Each line's audio is a key in the audio bucket, served
+     * in the app, except that one with no description is given the file's. Each line's audio is a key in the audio bucket, served
      * from `audioUrl`, the bucket's public address. Throws
      * DictationImportValidationError, with nothing imported, when any file
      * is wrong or names a Collection there is none of.
@@ -167,7 +178,7 @@ export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
       const lessons = parseLessonFiles(files, problems);
       const base = audioUrl.replace(/\/+$/, "");
       const now = clock.now();
-      const summary: DictationImportSummary = { created: 0, skipped: [] };
+      const summary: DictationImportSummary = { created: 0, described: 0, skipped: [] };
 
       await db.transaction(async (tx) => {
         const collections = new Map(
@@ -183,17 +194,31 @@ export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
 
         // Lowercased here, not by the database: under its "C" collation lower()
         // leaves "Đ" as it is, so a title starting with it never matched.
-        const existing = new Set(
+        const existing = new Map(
           (
             await tx
-              .select({ collectionId: schema.dictationLesson.collectionId, title: schema.dictationLesson.title })
+              .select({
+                id: schema.dictationLesson.id,
+                collectionId: schema.dictationLesson.collectionId,
+                title: schema.dictationLesson.title,
+                description: schema.dictationLesson.description,
+              })
               .from(schema.dictationLesson)
-          ).map(({ collectionId, title }) => `${collectionId}\n${title.toLowerCase()}`),
+          ).map((lesson) => [`${lesson.collectionId}\n${lesson.title.toLowerCase()}`, lesson] as const),
         );
 
         for (const lesson of lessons) {
           const collectionId = collections.get(lesson.collection)!;
-          if (existing.has(`${collectionId}\n${lesson.title.toLowerCase()}`)) {
+          const old = existing.get(`${collectionId}\n${lesson.title.toLowerCase()}`);
+          if (old && old.description === null && lesson.description !== null) {
+            await tx
+              .update(schema.dictationLesson)
+              .set({ description: lesson.description })
+              .where(eq(schema.dictationLesson.id, old.id));
+            summary.described++;
+            continue;
+          }
+          if (old) {
             summary.skipped.push(`${lesson.collection}/${lesson.title}`);
             continue;
           }
@@ -202,6 +227,7 @@ export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
             .values({
               collectionId,
               title: lesson.title,
+              description: lesson.description,
               level: lesson.level,
               state: "published",
               source: "operator",
