@@ -446,14 +446,15 @@ export function DictationView({
                     autoComplete="off"
                     spellCheck={false}
                     enterKeyHint="done"
-                    // Written on the page, as in Viết lại: an underline rather than a box.
+                    // Written on the page, as in Viết lại: an underline rather than a box,
+                    // dark enough to find the box by (3:1 against the page in both themes).
                     className={cn(
                       "col-start-1 row-start-1 h-full min-h-0 resize-none overflow-hidden rounded-none border-0 bg-transparent text-center focus-visible:ring-0 aria-invalid:ring-0 dark:bg-transparent",
                       right
                         ? "px-0 py-0"
                         : cn(
                             TYPED_TEXT,
-                            "border-b-2 border-input placeholder:font-normal focus-visible:border-primary aria-invalid:border-destructive",
+                            "border-b-2 border-muted-foreground/80 placeholder:font-normal focus-visible:border-primary aria-invalid:border-destructive",
                           ),
                     )}
                   />
