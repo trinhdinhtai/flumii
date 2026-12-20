@@ -3,15 +3,14 @@
 import { useState, useTransition } from "react";
 import { ArrowDown, ArrowUp, Plus, Save, Trash2 } from "lucide-react";
 import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -82,22 +81,22 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
     change();
   };
 
-  const input = () => ({
+  const lessonInput = () => ({
     title,
     level,
     explanation,
     examples: rows.map(({ english, vietnamese }) => ({ english, vietnamese })),
     exercises: exercises.map(exerciseInput),
   });
-  const send = () =>
+  const saveNow = () =>
     startTransition(async () => {
-      const next = await saveGrammarLessonAction(lesson.id, input());
+      const next = await saveGrammarLessonAction(lesson.id, lessonInput());
       setState(next);
       if (next.saved) setDirty(false);
     });
   const save = () => {
-    if (live && cancelsGrammarRuns(lesson.exercises, input().exercises)) setConfirming(true);
-    else send();
+    if (live && cancelsGrammarRuns(lesson.exercises, lessonInput().exercises)) setConfirming(true);
+    else saveNow();
   };
 
   return (
@@ -246,9 +245,10 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
 
       {live && (
         <p className="text-sm text-muted-foreground">
-          Bài đã đăng nên phải luôn đủ nội dung. Sửa chữ, thêm đáp án được chấp nhận hay thêm thứ tự đúng thì lần làm dở
-          của người học vẫn giữ. Thêm, xoá câu bài tập, đổi thứ tự câu hay đổi đáp án đúng thì mọi lần làm dở bị huỷ; lần
-          làm đã xong vẫn giữ điểm và lá. Câu ví dụ mới được tạo audio ngay khi lưu.
+          Bài này đã đăng nên phải luôn đủ nội dung, kể cả khi đang ẩn. Sửa chữ, thêm đáp án được chấp nhận hay thêm thứ tự
+          đúng thì lần làm dở của người học vẫn giữ. Thêm, xoá, đổi thứ tự câu bài tập, đổi dạng câu, đổi đáp án đúng hay
+          đổi mảnh từ thì mọi lần làm dở bị huỷ; lần làm đã xong vẫn giữ điểm và lá. Câu ví dụ mới được tạo audio ngay khi
+          lưu.
         </p>
       )}
 
@@ -267,29 +267,29 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
           )}
         </p>
       </div>
-      <AlertDialog open={confirming} onOpenChange={setConfirming}>
-        <AlertDialogContent>
-          <AlertDialogHeader>
-            <AlertDialogTitle>Huỷ các lần làm dở của người học?</AlertDialogTitle>
-            <AlertDialogDescription>
-              Thay đổi này thêm, xoá câu bài tập hoặc đổi đáp án đúng. Người học đang làm dở bài này sẽ phải làm lại từ
-              đầu. Lần làm đã xong vẫn giữ điểm và lá.
-            </AlertDialogDescription>
-          </AlertDialogHeader>
-          <AlertDialogFooter>
-            <AlertDialogCancel>Quay lại sửa</AlertDialogCancel>
-            <AlertDialogAction
+      <ResponsiveDialog alert open={confirming} onOpenChange={setConfirming}>
+        <ResponsiveDialogContent>
+          <ResponsiveDialogHeader>
+            <ResponsiveDialogTitle>Huỷ các lần làm dở của người học?</ResponsiveDialogTitle>
+            <ResponsiveDialogDescription>
+              Thay đổi này thêm, xoá hay đổi thứ tự câu bài tập, hoặc đổi cách chấm một câu. Người học đang làm dở bài này
+              sẽ phải làm lại từ đầu. Lần làm đã xong vẫn giữ điểm và lá.
+            </ResponsiveDialogDescription>
+          </ResponsiveDialogHeader>
+          <ResponsiveDialogFooter>
+            <ResponsiveDialogClose render={<Button variant="outline" />}>Quay lại sửa</ResponsiveDialogClose>
+            <Button
               variant="destructive"
               onClick={() => {
                 setConfirming(false);
-                send();
+                saveNow();
               }}
             >
               Vẫn lưu
-            </AlertDialogAction>
-          </AlertDialogFooter>
-        </AlertDialogContent>
-      </AlertDialog>
+            </Button>
+          </ResponsiveDialogFooter>
+        </ResponsiveDialogContent>
+      </ResponsiveDialog>
     </form>
   );
 }

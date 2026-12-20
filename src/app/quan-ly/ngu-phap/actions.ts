@@ -63,7 +63,7 @@ export async function saveGrammarLessonAction(id: string, input: GrammarLessonIn
     }
     if (error instanceof GrammarLessonIncompleteError) {
       const reasons = error.reasons.map(grammarBlockerMessage).join(" ");
-      return { error: `Bài đã đăng phải luôn đủ nội dung nên chưa lưu được. ${reasons}` };
+      return { error: `Bài đã đăng phải luôn đủ nội dung, kể cả khi đang ẩn, nên chưa lưu được. ${reasons}` };
     }
     if (error instanceof GrammarExampleAudioError) {
       const which = error.failed.map(grammarAudioFailureMessage).join("; ");
