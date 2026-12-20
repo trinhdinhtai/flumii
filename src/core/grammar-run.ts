@@ -91,6 +91,17 @@ export class GrammarExerciseAnsweredError extends Error {
   }
 }
 
+
+/**
+ * Thrown when a Learner answers in a Grammar Run they no longer have: one
+ * cancelled when an Operator changed the lesson's exercises.
+ */
+export class GrammarRunCancelledError extends Error {
+  constructor() {
+    super("This Grammar Run was cancelled, or is not this Learner's");
+    this.name = "GrammarRunCancelledError";
+  }
+}
 /** The Grammar Runs of Learners. */
 export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
   return {
@@ -208,7 +219,8 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
           .innerJoin(schema.grammarLesson, eq(schema.grammarLesson.id, schema.grammarRun.lessonId))
           .where(and(eq(schema.grammarRun.id, runId), eq(schema.grammarRun.learnerId, learnerId)))
           .for("update", { of: schema.grammarRun });
-        if (!run) throw new Error(`No Grammar Run "${runId}" of this Learner`);
+        // An Operator cancels the runs under way when a lesson's exercises change.
+        if (!run) throw new GrammarRunCancelledError();
         if (run.state !== "published") return null;
         if (run.completedAt) throw new GrammarExerciseAnsweredError();
         const exercises = await readExercises(tx, run.lessonId);

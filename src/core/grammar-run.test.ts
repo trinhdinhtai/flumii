@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { GrammarExerciseAnsweredError, type GrammarAnswer, type GrammarExerciseInput, type GrammarRunToDo } from ".";
+import { GrammarExerciseAnsweredError, GrammarRunCancelledError, type GrammarAnswer, type GrammarExerciseInput, type GrammarRunToDo } from ".";
 import { createFakeWordAudio, createTestCore } from "./testing";
 
 const now = new Date("2026-12-18T08:00:00Z");
@@ -174,7 +174,7 @@ describe("Doing a Grammar Lesson's exercises", () => {
 
     await expect(
       core.answerGrammarExercise(other, run.runId, run.exercises[0].id, { kind: "choice", option: 0 }),
-    ).rejects.toThrow(/No Grammar Run/);
+    ).rejects.toThrow(GrammarRunCancelledError);
     expect((await core.startGrammarRun(learnerId, slug))!.exercises[0].answered).toBeNull();
   });
 

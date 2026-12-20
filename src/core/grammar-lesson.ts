@@ -1,10 +1,11 @@
 import { createHash } from "node:crypto";
 import { and, asc, count, eq, isNull, max } from "drizzle-orm";
 import * as schema from "@/db/schema";
-import type { Accent, CoreDeps, Db } from ".";
+import type { Accent, CoreDeps, Db, WordAudio } from ".";
 import { freeSlug, tidyLine, tidyTitle } from "./content-text";
 import { TtsNotConfiguredError } from "./dictation-line-audio";
 import {
+  cancelsGrammarRuns,
   exampleParts,
   gapAnswerKey,
   gapCount,
@@ -174,6 +175,22 @@ export class GrammarExerciseError extends Error {
   }
 }
 
+/** Thrown when a save would leave a published or hidden Grammar Lesson unfit to publish, with every reason. */
+export class GrammarLessonIncompleteError extends Error {
+  constructor(public readonly reasons: GrammarPublishBlocker[]) {
+    super(`A published Grammar Lesson cannot be saved like this: ${reasons.map((r) => r.kind).join(", ")}`);
+    this.name = "GrammarLessonIncompleteError";
+  }
+}
+
+/** Thrown when the audio of a published or hidden Grammar Lesson's new example sentences cannot be made. */
+export class GrammarExampleAudioError extends Error {
+  constructor(public readonly failed: GrammarAudioFailure[]) {
+    super(`No audio for example sentences ${failed.map((f) => `${f.position} (${f.accent})`).join(", ")}`);
+    this.name = "GrammarExampleAudioError";
+  }
+}
+
 /** Thrown when a change only a draft allows is asked of a published or hidden Grammar Lesson. */
 export class GrammarLessonNotDraftError extends Error {
   constructor() {
@@ -184,6 +201,36 @@ export class GrammarLessonNotDraftError extends Error {
 
 /** Grammar Lesson actions only an Operator may take. Reached through asOperator. */
 export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
+  /**
+   * The audio of `examples` the published or hidden lesson `id` has none
+   * for yet, by what they say, made now in both accents. None for a
+   * draft, whose audio is made when the Operator asks. Throws
+   * GrammarExampleAudioError, listing each that failed, when any does.
+   */
+  async function speakNewExamples(id: string, examples: GrammarExampleInput[]) {
+    const made = new Map<string, Record<(typeof AUDIO_COLUMN)[Accent], string>>();
+    const [lesson] = await db
+      .select({ state: schema.grammarLesson.state })
+      .from(schema.grammarLesson)
+      .where(eq(schema.grammarLesson.id, id));
+    if (!lesson || lesson.state === "draft") return made;
+    const heard = new Set((await readExamples(db, id)).map((e) => spokenExample(e.english)));
+    const jobs = examples.flatMap(({ english }, position) =>
+      english && !heard.has(spokenExample(english))
+        ? ACCENTS.map((accent) => ({ spoken: spokenExample(english), position, accent }))
+        : [],
+    );
+    if (jobs.length === 0) return made;
+    if (!wordAudio) throw new TtsNotConfiguredError();
+    const urls = await Promise.all(jobs.map(({ spoken, accent }) => speakExample(wordAudio, spoken, accent)));
+    const failed = jobs.filter((_, i) => urls[i] === null).map(({ position, accent }) => ({ position, accent }));
+    if (failed.length > 0) throw new GrammarExampleAudioError(failed);
+    jobs.forEach(({ spoken, accent }, i) => {
+      made.set(spoken, { ...made.get(spoken)!, [AUDIO_COLUMN[accent]]: urls[i]! });
+    });
+    return made;
+  }
+
   return {
     /** Creates an empty draft Grammar Lesson at the end of its level. Returns its id and slug. */
     async createGrammarLesson(input: GrammarLessonDetails): Promise<{ id: string; slug: string }> {
@@ -206,23 +253,37 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
     },
 
     /**
-     * Saves everything of the draft `id` at once. Blank text is kept: it
-     * only stops the draft being published. An example keeps its audio
-     * while it says the same words, wherever it moves; one that says
-     * other words has none. A new level puts the lesson at its end, and a
-     * new title or level gives it a new slug. Throws GrammarExampleError
-     * when an example's `**` marks are not paired, and GrammarExerciseError
-     * when an exercise is not made as its kind needs.
+     * Saves everything of the Grammar Lesson `id` at once. In a draft,
+     * blank text is kept: it only stops the draft being published. An
+     * example keeps its audio while it says the same words, wherever it
+     * moves; one that says other words has none. A new level puts the
+     * lesson at its end. A new title or level gives a draft a new slug; a
+     * published or hidden lesson keeps its slug, so its page stays where
+     * Learners found it. Throws GrammarExampleError when an example's `**`
+     * marks are not paired, and GrammarExerciseError when an exercise is
+     * not made as its kind needs.
+     *
+     * A published or hidden lesson stays fit to publish: an example with
+     * new words gets its audio in both accents first, saved with them, or
+     * GrammarExampleAudioError when it cannot be made; anything else that
+     * would stop publishing throws GrammarLessonIncompleteError. Either
+     * way nothing is saved. Its Grammar Exercises are matched by place:
+     * when cancelsGrammarRuns says so, every Grammar Run of it under way
+     * is cancelled, and completed ones keep their score; otherwise each
+     * exercise is changed in place and runs go on.
      */
     async saveGrammarLesson(id: string, input: GrammarLessonInput): Promise<void> {
       const details = checkDetails(input);
       const examples = checkExamples(input.examples);
       const exercises = checkExercises(input.exercises ?? []);
+      // Made before the transaction: TTS is too slow to hold the lesson locked.
+      const made = await speakNewExamples(id, examples);
       await db.transaction(async (tx) => {
-        const old = await requireDraft(tx, id);
+        const old = await lockLesson(tx, id);
+        const draft = old.state === "draft";
         const moved = old.level !== details.level;
         let slug = old.slug;
-        if (moved || old.title !== details.title) {
+        if (draft && (moved || old.title !== details.title)) {
           // Its own slug must not count as taken.
           await tx.update(schema.grammarLesson).set({ slug: id }).where(eq(schema.grammarLesson.id, id));
           slug = await lessonSlug(tx, details);
@@ -248,27 +309,41 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
           await tx.insert(schema.grammarExample).values(
             examples.map((example, position) => ({
               ...example,
-              ...heard.get(spokenExample(example.english)),
+              ...(heard.get(spokenExample(example.english)) ?? made.get(spokenExample(example.english))),
               lessonId: id,
               position,
             })),
           );
         }
 
-        // A draft has no Grammar Runs, so its exercises can be written anew.
-        await tx.delete(schema.grammarExercise).where(eq(schema.grammarExercise.lessonId, id));
-        if (exercises.length > 0) {
-          await tx.insert(schema.grammarExercise).values(
-            exercises.map((exercise, position) => ({
-              lessonId: id,
-              position,
-              kind: exercise.kind,
-              prompt: exercise.prompt,
-              data: exerciseData(exercise),
-              explanation: exercise.explanation,
-            })),
-          );
+        if (draft) {
+          // A draft has no Grammar Runs, so its exercises can be written anew.
+          await writeExercises(tx, id, exercises);
+          return;
         }
+        if (cancelsGrammarRuns(await readExercises(tx, id), exercises)) {
+          // Gone first, so no Learner answers an exercise about to go. Completed runs keep
+          // their score on the run, while their answers go with the exercises.
+          await tx
+            .delete(schema.grammarRun)
+            .where(and(eq(schema.grammarRun.lessonId, id), isNull(schema.grammarRun.completedAt)));
+          await writeExercises(tx, id, exercises);
+        } else {
+          // Changed in place, each exercise keeps its id, and the Learners' answers to it.
+          for (const [position, exercise] of exercises.entries()) {
+            await tx
+              .update(schema.grammarExercise)
+              .set(exerciseRow(exercise))
+              .where(and(eq(schema.grammarExercise.lessonId, id), eq(schema.grammarExercise.position, position)));
+          }
+        }
+        const reasons = publishBlockers(
+          tidyExplanation(input.explanation),
+          await readExamples(tx, id),
+          await readExercises(tx, id),
+        );
+        // Thrown, it undoes the whole save.
+        if (reasons.length > 0) throw new GrammarLessonIncompleteError(reasons);
       });
     },
 
@@ -301,29 +376,21 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
       // A lesson has a few dozen files at most, so they are made all at once.
       const outcomes = await Promise.all(
         jobs.map(async ({ example, accent }): Promise<"made" | "skipped" | GrammarAudioFailure> => {
-          const spoken = spokenExample(example.english);
-          try {
-            const url = await wordAudio.store.put(
-              audioKey(spoken, accent),
-              await wordAudio.synthesizer.speak(spoken, accent),
-            );
-            // Skipped when an Operator changed the example meanwhile.
-            const saved = await db
-              .update(schema.grammarExample)
-              .set({ [AUDIO_COLUMN[accent]]: url })
-              .where(
-                and(
-                  eq(schema.grammarExample.id, example.id),
-                  eq(schema.grammarExample.english, example.english),
-                  isNull(schema.grammarExample[AUDIO_COLUMN[accent]]),
-                ),
-              )
-              .returning({ id: schema.grammarExample.id });
-            return saved.length > 0 ? "made" : "skipped";
-          } catch (error) {
-            console.error(`No ${accent} audio for example sentence "${spoken}":`, error);
-            return { position: example.position, accent };
-          }
+          const url = await speakExample(wordAudio, spokenExample(example.english), accent);
+          if (url === null) return { position: example.position, accent };
+          // Skipped when an Operator changed the example meanwhile.
+          const saved = await db
+            .update(schema.grammarExample)
+            .set({ [AUDIO_COLUMN[accent]]: url })
+            .where(
+              and(
+                eq(schema.grammarExample.id, example.id),
+                eq(schema.grammarExample.english, example.english),
+                isNull(schema.grammarExample[AUDIO_COLUMN[accent]]),
+              ),
+            )
+            .returning({ id: schema.grammarExample.id });
+          return saved.length > 0 ? "made" : "skipped";
         }),
       );
       return {
@@ -460,6 +527,16 @@ function audioKey(spoken: string, accent: Accent): string {
   return `grammar/${accent}/${hash}.mp3`;
 }
 
+/** The URL of `spoken` said in `accent`, stored; null, with the error logged, when it cannot be made. */
+async function speakExample(wordAudio: WordAudio, spoken: string, accent: Accent): Promise<string | null> {
+  try {
+    return await wordAudio.store.put(audioKey(spoken, accent), await wordAudio.synthesizer.speak(spoken, accent));
+  } catch (error) {
+    console.error(`No ${accent} audio for example sentence "${spoken}":`, error);
+    return null;
+  }
+}
+
 /** Why a Grammar Lesson with `explanation`, `examples` and `exercises` cannot be published yet. */
 function publishBlockers(
   explanation: string,
@@ -562,10 +639,10 @@ function checkExamples(examples: readonly GrammarExampleInput[]): GrammarExample
 }
 
 /**
- * The draft `id`. Throws unless it is one. Call it in a transaction: it
- * locks the lesson so it cannot be published while the draft changes.
+ * The Grammar Lesson `id`, in any state. Call it in a transaction: it
+ * locks the lesson so it cannot be published or hidden while it changes.
  */
-async function requireDraft(db: Db, id: string) {
+async function lockLesson(db: Db, id: string) {
   const [row] = await db
     .select({
       state: schema.grammarLesson.state,
@@ -577,8 +654,21 @@ async function requireDraft(db: Db, id: string) {
     .where(eq(schema.grammarLesson.id, id))
     .for("update");
   if (!row) throw new Error(`No Grammar Lesson "${id}"`);
-  if (row.state !== "draft") throw new GrammarLessonNotDraftError();
   return row;
+}
+
+/** Writes `exercises` as every exercise of the lesson `lessonId`, in order, in place of those it had. */
+async function writeExercises(db: Db, lessonId: string, exercises: GrammarExerciseDraft[]) {
+  await db.delete(schema.grammarExercise).where(eq(schema.grammarExercise.lessonId, lessonId));
+  if (exercises.length === 0) return;
+  await db
+    .insert(schema.grammarExercise)
+    .values(exercises.map((exercise, position) => ({ lessonId, position, ...exerciseRow(exercise) })));
+}
+
+/** What a row of `exercise` holds beyond its lesson and position. */
+function exerciseRow(exercise: GrammarExerciseDraft) {
+  return { kind: exercise.kind, prompt: exercise.prompt, data: exerciseData(exercise), explanation: exercise.explanation };
 }
 
 /**

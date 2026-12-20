@@ -1,3 +1,5 @@
+import type { GrammarExerciseInput } from "./grammar-lesson";
+
 /** A run of an example sentence's English, bold when the grammar point is about it. */
 export type ExamplePart = { text: string; bold: boolean };
 
@@ -213,4 +215,63 @@ export function isGapAnswerBlank(text: string): boolean {
 /** Whether `text` has a letter or digit: one that has none is at most punctuation, as the end of a sentence. */
 export function hasWords(text: string): boolean {
   return /[\p{L}\p{N}]/u.test(text);
+}
+
+/**
+ * Whether saving `next` over the `saved` exercises of a published Grammar
+ * Lesson cancels the Grammar Runs under way: when an exercise is added or
+ * removed, an exercise moved to another place, or the exercise at a place
+ * scores answers otherwise. That is a new kind; a new right option, or new
+ * words for it; a gap answer no longer accepted; or word order pieces, or
+ * a right order of them, changed or taken away. New text elsewhere, a new
+ * accepted gap answer or a new right order keeps every answer given right
+ * as it was, so the runs go on. Exercises are told apart by place, so one
+ * moved and changed at once reads as changed where it now is.
+ */
+export function cancelsGrammarRuns(
+  saved: readonly GrammarExerciseInput[],
+  next: readonly GrammarExerciseInput[],
+): boolean {
+  if (saved.length !== next.length || saved.some((old, i) => !scoresAlike(old, next[i]))) return true;
+  // One just as it was at another place has moved, and its answers would stay with the place.
+  const keys = saved.map(exerciseKey);
+  return next.some((exercise, i) => {
+    const key = exerciseKey(exercise);
+    return key !== keys[i] && keys.some((other, j) => j !== i && other === key);
+  });
+}
+
+/** `exercise` as cancelsGrammarRuns tells exercises apart: two alike this way are the same exercise. */
+function exerciseKey(exercise: GrammarExerciseInput): string {
+  const keyed = (list: readonly string[]) => list.map(orderPieceKey).filter(Boolean);
+  const data =
+    exercise.kind === "choice"
+      ? [keyed(exercise.options), exercise.answer]
+      : exercise.kind === "gap"
+        ? exercise.answers.map(gapAnswerKey).filter(Boolean)
+        : [keyed(exercise.pieces), orderPieceKey(exercise.end), exercise.orders.map((order) => orderKey(keyed(order)))];
+  return JSON.stringify([exercise.kind, orderPieceKey(exercise.prompt), data]);
+}
+
+/** Whether `next`, in place of `old`, scores every answer `old` scored as `old` did, or one once wrong as right. */
+function scoresAlike(old: GrammarExerciseInput, next: GrammarExerciseInput): boolean {
+  if (old.kind === "choice") {
+    return (
+      next.kind === "choice" &&
+      next.answer === old.answer &&
+      orderPieceKey(next.options[next.answer] ?? "") === orderPieceKey(old.options[old.answer] ?? "")
+    );
+  }
+  if (old.kind === "gap") {
+    if (next.kind !== "gap") return false;
+    const accepted = new Set(next.answers.map(gapAnswerKey));
+    return old.answers.every((answer) => accepted.has(gapAnswerKey(answer)));
+  }
+  if (next.kind !== "order") return false;
+  // Answers keep pieces by their place, so each must stay the piece it was.
+  const pieces = (list: readonly string[]) => list.map(orderPieceKey).filter(Boolean);
+  const [was, is] = [pieces(old.pieces), pieces(next.pieces)];
+  if (was.length !== is.length || was.some((piece, i) => piece !== is[i])) return false;
+  const right = new Set(next.orders.map((order) => orderKey(pieces(order))));
+  return old.orders.every((order) => right.has(orderKey(pieces(order))));
 }

@@ -98,7 +98,7 @@ const EXPLANATION_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
 };
 
 /**
- * The Grammar Exercises of a draft, each a prompt, its answer and why it
+ * The Grammar Exercises of a lesson, each a prompt, its answer and why it
  * is right: four options with the right one picked; a gap with every
  * answer accepted in it; or pieces to put in order, with every right
  * order. Saved with the rest of the lesson.

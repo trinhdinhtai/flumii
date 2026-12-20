@@ -2,11 +2,20 @@
 
 import { useState, useTransition } from "react";
 import { ArrowDown, ArrowUp, Plus, Save, Trash2 } from "lucide-react";
+import {
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import type { GrammarExample, GrammarLesson, GrammarLevel } from "@/core";
+import { cancelsGrammarRuns, type GrammarExample, type GrammarLesson, type GrammarLevel } from "@/core";
 import { IconButton } from "../../luyen-chinh-ta/icon-button";
 import { LineAudio } from "../../luyen-chinh-ta/[bo]/[bai]/lesson-publishing";
 import { saveGrammarLessonAction, type SaveState } from "../actions";
@@ -21,9 +30,11 @@ type Row = Pick<GrammarExample, "english" | "vietnamese"> &
 let nextKey = 0;
 
 /**
- * Everything of a draft Grammar Lesson, saved with one button: its grammar
- * point, level, explanation, examples and exercises. An example's audio shows until
- * its words change; saving then drops it.
+ * Everything of a Grammar Lesson, saved with one button: its grammar
+ * point, level, explanation, examples and exercises. An example's audio
+ * shows until its words change; saving a draft then drops it, while saving
+ * a lesson Learners can see makes it anew. Before a save that would cancel
+ * the Learners' Grammar Runs under way, the Operator is asked to confirm.
  */
 export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
   const [title, setTitle] = useState(lesson.title);
@@ -34,6 +45,8 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
   const [dirty, setDirty] = useState(false);
   const [state, setState] = useState<SaveState>({ error: null });
   const [pending, startTransition] = useTransition();
+  const [confirming, setConfirming] = useState(false);
+  const live = lesson.state !== "draft";
 
   // What was saved changes after saving and once audio is made: show it,
   // unless the Operator is still writing.
@@ -68,18 +81,23 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
     change();
   };
 
-  const save = () =>
+  const lessonInput = () => ({
+    title,
+    level,
+    explanation,
+    examples: rows.map(({ english, vietnamese }) => ({ english, vietnamese })),
+    exercises: exercises.map(exerciseInput),
+  });
+  const saveNow = () =>
     startTransition(async () => {
-      const next = await saveGrammarLessonAction(lesson.id, {
-        title,
-        level,
-        explanation,
-        examples: rows.map(({ english, vietnamese }) => ({ english, vietnamese })),
-        exercises: exercises.map(exerciseInput),
-      });
+      const next = await saveGrammarLessonAction(lesson.id, lessonInput());
       setState(next);
       if (next.saved) setDirty(false);
     });
+  const save = () => {
+    if (live && cancelsGrammarRuns(lesson.exercises, lessonInput().exercises)) setConfirming(true);
+    else saveNow();
+  };
 
   return (
     <form
@@ -225,6 +243,15 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
         }}
       />
 
+      {live && (
+        <p className="text-sm text-muted-foreground">
+          Bài này đã đăng nên phải luôn đủ nội dung, kể cả khi đang ẩn. Sửa chữ, thêm đáp án được chấp nhận hay thêm thứ tự
+          đúng thì lần làm dở của người học vẫn giữ. Thêm, xoá, đổi thứ tự câu bài tập, đổi dạng câu, đổi đáp án đúng hay
+          đổi mảnh từ thì mọi lần làm dở bị huỷ; lần làm đã xong vẫn giữ điểm và lá. Câu ví dụ mới được tạo audio ngay khi
+          lưu.
+        </p>
+      )}
+
       <div className="sticky bottom-0 flex flex-wrap items-center gap-3 border-t bg-background py-3">
         <Button type="submit" disabled={!dirty || pending}>
           <Save />
@@ -240,6 +267,29 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
           )}
         </p>
       </div>
+      <ResponsiveDialog alert open={confirming} onOpenChange={setConfirming}>
+        <ResponsiveDialogContent>
+          <ResponsiveDialogHeader>
+            <ResponsiveDialogTitle>Huỷ các lần làm dở của người học?</ResponsiveDialogTitle>
+            <ResponsiveDialogDescription>
+              Thay đổi này thêm, xoá hay đổi thứ tự câu bài tập, hoặc đổi cách chấm một câu. Người học đang làm dở bài này
+              sẽ phải làm lại từ đầu. Lần làm đã xong vẫn giữ điểm và lá.
+            </ResponsiveDialogDescription>
+          </ResponsiveDialogHeader>
+          <ResponsiveDialogFooter>
+            <ResponsiveDialogClose render={<Button variant="outline" />}>Quay lại sửa</ResponsiveDialogClose>
+            <Button
+              variant="destructive"
+              onClick={() => {
+                setConfirming(false);
+                saveNow();
+              }}
+            >
+              Vẫn lưu
+            </Button>
+          </ResponsiveDialogFooter>
+        </ResponsiveDialogContent>
+      </ResponsiveDialog>
     </form>
   );
 }
