@@ -494,7 +494,7 @@ export function DictationView({
                         Đã xem đáp án
                       </p>
                     ) : (
-                      <p className="flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary">
+                      <p className="flex items-center gap-1.5 rounded-full bg-muted px-3 py-1 text-sm font-medium text-foreground">
                         <CircleCheck aria-hidden className="size-4 shrink-0" />
                         Đúng rồi!
                       </p>
