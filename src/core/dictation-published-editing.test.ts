@@ -13,9 +13,13 @@ describe("Editing a published Dictation Lesson", () => {
   it("renames a published lesson and keeps it published", async () => {
     const { operator, id } = await withPublished();
 
-    await operator.renameDictationLesson(id, "  Coffee   first ");
+    await operator.renameDictationLesson(id, { title: "  Coffee   first ", description: " Gọi  đồ uống. " });
 
-    expect(await operator.getDictationLesson(id)).toMatchObject({ title: "Coffee first", state: "published" });
+    expect(await operator.getDictationLesson(id)).toMatchObject({
+      title: "Coffee first",
+      description: "Gọi đồ uống.",
+      state: "published",
+    });
   });
 
   it("saves a new speaker, translation and Accepted Spellings at once, keeping the audio and the Learner's work on the line", async () => {

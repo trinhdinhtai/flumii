@@ -93,13 +93,13 @@ export async function deleteCollectionAction(id: string): Promise<FormState> {
   return { error: null };
 }
 
-/** The title, level and Collection a form gives, or null when one is missing. */
+/** The title, description, level and Collection a form gives, or null when one is missing. */
 function detailsFrom(formData: FormData): DictationLessonDetails | null {
   const title = String(formData.get("title") ?? "");
   const level = formData.get("level");
   const collectionId = String(formData.get("collectionId") ?? "");
   if (!isLevel(level) || !isUuid(collectionId)) return null;
-  return { title, level, collectionId };
+  return { title, level, collectionId, description: String(formData.get("description") ?? "") };
 }
 
 function detailsError(error: unknown): string {
@@ -186,7 +186,7 @@ export async function saveLessonDetailsAction(
   return { error: null, saved: true };
 }
 
-/** Changes the title of the Dictation Lesson `id`, published or not. */
+/** Changes the title and description of the Dictation Lesson `id`, published or not. */
 export async function renameLessonAction(
   id: string,
   _previous: FormState & { saved?: boolean },
@@ -194,7 +194,10 @@ export async function renameLessonAction(
 ): Promise<FormState & { saved?: boolean }> {
   const operator = await requireOperator();
   try {
-    await operator.renameDictationLesson(id, String(formData.get("title") ?? ""));
+    await operator.renameDictationLesson(id, {
+      title: String(formData.get("title") ?? ""),
+      description: String(formData.get("description") ?? ""),
+    });
   } catch (error) {
     return { error: detailsError(error) };
   }

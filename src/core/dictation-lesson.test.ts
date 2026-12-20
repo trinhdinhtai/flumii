@@ -15,12 +15,14 @@ describe("Dictation Lesson", () => {
     const id = await operator.createDictationLesson({
       collectionId: talk.id,
       title: "  At the   café ",
+      description: "  Gọi đồ uống ở quán. ",
       level: "A2",
     });
 
     expect(await operator.getDictationLesson(id)).toEqual({
       id,
       title: "At the café",
+      description: "Gọi đồ uống ở quán.",
       level: "A2",
       state: "draft",
       source: "operator",

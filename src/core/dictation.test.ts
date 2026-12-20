@@ -61,8 +61,8 @@ describe("Choosing a Dictation Lesson", () => {
     const lessons = await core.dictationLessons(learnerId, "hoi-thoai");
 
     expect(lessons).toEqual([
-      { id: expect.any(String), title: "At the café", artist: null, level: "A2", lineCount: 2, status: "not-started", percent: 0, completions: 0, runCount: 0, lengthMs: null },
-      { id: expect.any(String), title: "The interview", artist: null, level: "B2", lineCount: 1, status: "not-started", percent: 0, completions: 0, runCount: 0, lengthMs: null },
+      { id: expect.any(String), title: "At the café", artist: null, description: null, level: "A2", lineCount: 2, status: "not-started", percent: 0, completions: 0, runCount: 0, lengthMs: null },
+      { id: expect.any(String), title: "The interview", artist: null, description: null, level: "B2", lineCount: 1, status: "not-started", percent: 0, completions: 0, runCount: 0, lengthMs: null },
     ]);
   });
 

@@ -62,7 +62,12 @@ export type DictationLessonDetails = {
   collectionId: string;
   title: string;
   level: Level;
+  /** What it is about, for Learners choosing a lesson; none when left out or blank. */
+  description?: string | null;
 };
+
+/** The longest description a Dictation Lesson may have: it is one line on its card. */
+export const DICTATION_DESCRIPTION_MAX_LENGTH = 120;
 
 export type DictationLessonSummary = {
   id: string;
@@ -78,6 +83,7 @@ export type DictationLessonSummary = {
 export type DictationLesson = {
   id: string;
   title: string;
+  description: string | null;
   level: Level;
   state: DictationLessonState;
   source: DictationLessonSource;
@@ -142,7 +148,7 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
     },
 
     /**
-     * Changes the title, level and Collection of the draft `id`. Throws
+     * Changes the title, description, level and Collection of the draft `id`. Throws
      * SongCollectionError for a Song Lesson or to move a Lesson into
      * Học qua bài hát.
      */
@@ -156,13 +162,16 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
     },
 
     /**
-     * Changes the title of the Dictation Lesson `id`, whatever its state:
-     * a Learner's progress does not depend on it.
+     * Changes the title and description of the Dictation Lesson `id`,
+     * whatever its state: a Learner's progress does not depend on them.
      */
-    async renameDictationLesson(id: string, title: string): Promise<void> {
+    async renameDictationLesson(
+      id: string,
+      { title, description }: Pick<DictationLessonDetails, "title" | "description">,
+    ): Promise<void> {
       const renamed = await db
         .update(schema.dictationLesson)
-        .set({ title: tidyTitle(title) })
+        .set({ title: tidyTitle(title), description: tidyDescription(description) })
         .where(eq(schema.dictationLesson.id, id))
         .returning({ id: schema.dictationLesson.id });
       if (renamed.length === 0) throw new Error(`No Dictation Lesson "${id}"`);
@@ -247,6 +256,7 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
         .select({
           id: schema.dictationLesson.id,
           title: schema.dictationLesson.title,
+          description: schema.dictationLesson.description,
           level: schema.dictationLesson.level,
           state: schema.dictationLesson.state,
           source: schema.dictationLesson.source,
@@ -404,7 +414,16 @@ async function checkDetails(db: Db, input: DictationLessonDetails) {
   if (!collection) throw new Error(`No Dictation Collection "${input.collectionId}"`);
   // Song Lessons are made only by createSongLesson.
   if (collection.slug === SONG_COLLECTION_SLUG) throw new SongCollectionError();
-  return { collectionId: input.collectionId, title, level: input.level };
+  return { collectionId: input.collectionId, title, level: input.level, description: tidyDescription(input.description) };
+}
+
+/** A description tidied as by tidyLine, or null when nothing is left. Throws when it is too long. */
+export function tidyDescription(description: string | null | undefined): string | null {
+  const tidied = tidyLine(description ?? "");
+  if (tidied.length > DICTATION_DESCRIPTION_MAX_LENGTH) {
+    throw new Error(`A description has at most ${DICTATION_DESCRIPTION_MAX_LENGTH} characters`);
+  }
+  return tidied || null;
 }
 
 /**

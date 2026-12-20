@@ -83,7 +83,7 @@ async function LessonEditor({ params }: { params: Params }) {
         ) : (
           <PublishLessonButton lessonId={lesson.id} again={!draft} />
         )}
-        <RenameLessonForm lessonId={lesson.id} title={lesson.title} />
+        <RenameLessonForm lessonId={lesson.id} title={lesson.title} description={lesson.description} />
         <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
           <div className="lg:sticky lg:top-6">
             {draft ? (
@@ -119,6 +119,7 @@ async function LessonEditor({ params }: { params: Params }) {
             // Học qua bài hát holds Song Lessons only.
             collections={collections.filter((c) => c.slug !== SONG_COLLECTION_SLUG)}
             title={lesson.title}
+            description={lesson.description}
             level={lesson.level}
             collectionId={lesson.collection.id}
           />
@@ -134,7 +135,7 @@ async function LessonEditor({ params }: { params: Params }) {
           ) : (
             <PublishLessonButton lessonId={lesson.id} again />
           )}
-          <RenameLessonForm lessonId={lesson.id} title={lesson.title} />
+          <RenameLessonForm lessonId={lesson.id} title={lesson.title} description={lesson.description} />
           <LinesEditor lessonId={lesson.id} lines={lesson.lines} locked />
         </>
       )}

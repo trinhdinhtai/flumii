@@ -1,0 +1,1 @@
+ALTER TABLE "dictation_lesson" ADD COLUMN "description" text;

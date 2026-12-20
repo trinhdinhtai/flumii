@@ -23,7 +23,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import type { Level } from "@/core";
+import { DICTATION_DESCRIPTION_MAX_LENGTH, type Level } from "@/core";
 import { LEVEL_ITEMS } from "../bai-doc/labels";
 import {
   createLessonAction,
@@ -49,6 +49,7 @@ export function CreateLessonForm({ collectionId }: { collectionId: string }) {
         <TitleField id="new-lesson-title" disabled={pending} />
         <LevelField id="new-lesson-level" disabled={pending} />
       </div>
+      <DescriptionField id="new-lesson-description" disabled={pending} />
       <div className="flex flex-wrap items-center gap-3">
         <Button type="submit" disabled={pending}>
           <Plus />
@@ -62,12 +63,13 @@ export function CreateLessonForm({ collectionId }: { collectionId: string }) {
   );
 }
 
-/** The title, level and Collection of a Dictation Lesson, saved with one button. */
+/** The title, description, level and Collection of a Dictation Lesson, saved with one button. */
 export function LessonDetailsForm({
   lessonId,
   collectionSlug,
   collections,
   title,
+  description,
   level,
   collectionId,
 }: {
@@ -75,6 +77,7 @@ export function LessonDetailsForm({
   collectionSlug: string;
   collections: CollectionOption[];
   title: string;
+  description: string | null;
   level: Level;
   collectionId: string;
 }) {
@@ -118,9 +121,10 @@ export function LessonDetailsForm({
           </Select>
         </div>
       </div>
+      <DescriptionField id="lesson-description" defaultValue={description} disabled={pending} onChange={changed} />
       <div className="flex flex-wrap items-center gap-3">
         <Button type="submit" variant="outline" disabled={!dirty || pending}>
-          Lưu tiêu đề, trình độ và bộ
+          Lưu thông tin bài
         </Button>
         <p aria-live="polite" className="text-sm">
           {state.error ? (
@@ -134,8 +138,16 @@ export function LessonDetailsForm({
   );
 }
 
-/** The title of a published or hidden Dictation Lesson: the only detail it may change. */
-export function RenameLessonForm({ lessonId, title }: { lessonId: string; title: string }) {
+/** The title and description of a published or hidden Dictation Lesson: the only details it may change. */
+export function RenameLessonForm({
+  lessonId,
+  title,
+  description,
+}: {
+  lessonId: string;
+  title: string;
+  description: string | null;
+}) {
   const [dirty, setDirty] = useState(false);
   const [state, formAction, pending] = useActionState(
     async (previous: FormState & { saved?: boolean }, formData: FormData) => {
@@ -148,12 +160,18 @@ export function RenameLessonForm({ lessonId, title }: { lessonId: string; title:
 
   return (
     <form action={formAction} className="flex flex-col gap-3">
-      <div className="sm:max-w-xl">
+      <div className="flex flex-col gap-4 sm:max-w-xl">
         <TitleField id="lesson-title" defaultValue={title} disabled={pending} onChange={() => setDirty(true)} />
+        <DescriptionField
+          id="lesson-description"
+          defaultValue={description}
+          disabled={pending}
+          onChange={() => setDirty(true)}
+        />
       </div>
       <div className="flex flex-wrap items-center gap-3">
         <Button type="submit" variant="outline" disabled={!dirty || pending}>
-          Lưu tiêu đề
+          Lưu tiêu đề và mô tả
         </Button>
         <p aria-live="polite" className="text-sm">
           {state.error ? (
@@ -229,6 +247,36 @@ function TitleField({
         disabled={disabled}
         onChange={onChange}
       />
+    </div>
+  );
+}
+
+function DescriptionField({
+  id,
+  defaultValue,
+  disabled,
+  onChange,
+}: {
+  id: string;
+  defaultValue?: string | null;
+  disabled?: boolean;
+  onChange?: () => void;
+}) {
+  return (
+    <div className="flex flex-col gap-2">
+      <Label htmlFor={id}>Mô tả (không bắt buộc)</Label>
+      <Input
+        id={id}
+        name="description"
+        maxLength={DICTATION_DESCRIPTION_MAX_LENGTH}
+        defaultValue={defaultValue ?? ""}
+        aria-describedby={`${id}-hint`}
+        disabled={disabled}
+        onChange={onChange}
+      />
+      <p id={`${id}-hint`} className="text-sm text-muted-foreground">
+        Một câu ngắn nói bài về điều gì. Đừng chép câu trong bài, vì sẽ lộ đáp án.
+      </p>
     </div>
   );
 }
