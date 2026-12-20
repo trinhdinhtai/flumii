@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   robots: { index: false },
 };
 
-type Params = PageProps<"/quan-ly/luyen-chinh-ta/[bo]">["params"];
+type Params = PageProps<"/quan-ly/luyen-nghe/[bo]">["params"];
 
 export default function DictationCollectionPage({
   params,
-}: PageProps<"/quan-ly/luyen-chinh-ta/[bo]">) {
+}: PageProps<"/quan-ly/luyen-nghe/[bo]">) {
   return (
-    <OperatorShell back={{ href: "/quan-ly/luyen-chinh-ta", label: "Luyện nghe" }}>
+    <OperatorShell back={{ href: "/quan-ly/luyen-nghe", label: "Luyện nghe" }}>
       <Suspense fallback={<PageSkeleton />}>
         <Collection params={params} />
       </Suspense>
@@ -52,7 +52,7 @@ async function Collection({ params }: { params: Params }) {
         </p>
         {songs ? null : operator.canGenerateDictationLessons ? (
           <Link
-            href={`/quan-ly/luyen-chinh-ta/${collection.slug}/soan-bang-ai`}
+            href={`/quan-ly/luyen-nghe/${collection.slug}/soan-bang-ai`}
             className={buttonVariants({ variant: "outline", className: "self-start" })}
           >
             <Sparkles />
@@ -77,7 +77,7 @@ async function Collection({ params }: { params: Params }) {
           {lessons.map((lesson) => (
             <li key={lesson.id}>
               <Link
-                href={`/quan-ly/luyen-chinh-ta/${collection.slug}/${lesson.id}`}
+                href={`/quan-ly/luyen-nghe/${collection.slug}/${lesson.id}`}
                 className="flex items-center gap-4 rounded-xl px-4 py-3 outline-none transition-colors hover:bg-muted/60 focus-visible:ring-3 focus-visible:ring-ring/50"
               >
                 <span className="w-8 text-sm font-medium text-muted-foreground">{lesson.level}</span>

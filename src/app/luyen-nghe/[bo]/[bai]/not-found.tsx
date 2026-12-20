@@ -3,19 +3,19 @@ import { Headphones } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@/components/ui/empty";
 
-/** No Dictation Collection has this address. */
-export default function DictationCollectionNotFound() {
+/** No published Dictation Lesson has this address: it may be hidden now. */
+export default function DictationLessonNotFound() {
   return (
     <Empty>
       <EmptyHeader>
         <EmptyMedia variant="icon">
           <Headphones aria-hidden />
         </EmptyMedia>
-        <EmptyTitle>Không tìm thấy bộ bài nghe</EmptyTitle>
-        <EmptyDescription>Bộ này không có hoặc đã bị xoá.</EmptyDescription>
+        <EmptyTitle>Không tìm thấy bài nghe</EmptyTitle>
+        <EmptyDescription>Bài này không có hoặc không còn được đăng.</EmptyDescription>
       </EmptyHeader>
       <EmptyContent>
-        <Link href="/luyen-chinh-ta" className={buttonVariants()}>
+        <Link href="/luyen-nghe" className={buttonVariants()}>
           Về Luyện nghe
         </Link>
       </EmptyContent>

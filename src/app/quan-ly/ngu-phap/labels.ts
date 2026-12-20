@@ -9,7 +9,7 @@ import {
   type GrammarLevel,
   type GrammarPublishBlocker,
 } from "@/core";
-import { ACCENT_LABELS } from "../luyen-chinh-ta/labels";
+import { ACCENT_LABELS } from "../luyen-nghe/labels";
 
 export const GRAMMAR_STATE_LABELS: Record<GrammarLessonState, string> = {
   draft: "Nháp",

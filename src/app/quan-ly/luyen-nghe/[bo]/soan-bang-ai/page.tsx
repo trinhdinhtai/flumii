@@ -15,13 +15,13 @@ export const metadata: Metadata = {
   robots: { index: false },
 };
 
-type Params = PageProps<"/quan-ly/luyen-chinh-ta/[bo]/soan-bang-ai">["params"];
+type Params = PageProps<"/quan-ly/luyen-nghe/[bo]/soan-bang-ai">["params"];
 
 export default function GenerateLessonsPage({
   params,
-}: PageProps<"/quan-ly/luyen-chinh-ta/[bo]/soan-bang-ai">) {
+}: PageProps<"/quan-ly/luyen-nghe/[bo]/soan-bang-ai">) {
   return (
-    <OperatorShell back={{ href: "/quan-ly/luyen-chinh-ta", label: "Luyện nghe" }}>
+    <OperatorShell back={{ href: "/quan-ly/luyen-nghe", label: "Luyện nghe" }}>
       <Suspense fallback={<PageSkeleton />}>
         <Generator params={params} />
       </Suspense>

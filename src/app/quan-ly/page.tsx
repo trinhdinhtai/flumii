@@ -54,7 +54,7 @@ export default function OperatorPage() {
           Quản lý bộ bài nghe và soạn bài nghe để người học nghe rồi gõ lại.
         </p>
         <Link
-          href="/quan-ly/luyen-chinh-ta"
+          href="/quan-ly/luyen-nghe"
           className={buttonVariants({
             variant: "outline",
             className: "mt-2 self-start",

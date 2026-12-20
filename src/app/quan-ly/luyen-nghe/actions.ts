@@ -162,7 +162,7 @@ export async function createLessonAction(
 async function lessonPath(id: string): Promise<string | null> {
   const operator = await requireOperator();
   const lesson = await operator.getDictationLesson(id);
-  return lesson && `/quan-ly/luyen-chinh-ta/${lesson.collection.slug}/${lesson.id}`;
+  return lesson && `/quan-ly/luyen-nghe/${lesson.collection.slug}/${lesson.id}`;
 }
 
 export async function saveLessonDetailsAction(
@@ -181,7 +181,7 @@ export async function saveLessonDetailsAction(
   }
   // A Lesson moved to another Collection now lives under that one's path.
   const path = await lessonPath(id);
-  if (path && !path.startsWith(`/quan-ly/luyen-chinh-ta/${currentSlug}/`)) redirect(path);
+  if (path && !path.startsWith(`/quan-ly/luyen-nghe/${currentSlug}/`)) redirect(path);
   refresh();
   return { error: null, saved: true };
 }
@@ -208,7 +208,7 @@ export async function renameLessonAction(
 export async function deleteLessonAction(id: string, collectionSlug: string): Promise<void> {
   const operator = await requireOperator();
   await operator.deleteDictationLesson(id);
-  redirect(`/quan-ly/luyen-chinh-ta/${collectionSlug}`);
+  redirect(`/quan-ly/luyen-nghe/${collectionSlug}`);
 }
 
 export type LineState = { errors: string[] };

@@ -203,7 +203,7 @@ Chart tokens (`--chart-1..5`) are also untouched greyscale defaults; treat them 
 
 ## Layout
 
-The Learner area (`/` when signed in, `/hoc`, `/tu-vung`, `/luyen-chinh-ta`, `/ngu-phap`) is an inset frame on wide screens (`md` and up): a white sidebar with the page set into it as a frost panel and a fixed bottom tab bar on phones, with a mobile header carrying the brand, settings and sign-out. Study sessions (Ôn tập, a Passage being translated, a Dictation Lesson) leave the frame and go full screen. Page content gets 16px side padding on phones, 24px from `sm`, 40px from `md`, and 24px/40px vertical padding. The landing page is a single centered column, max 56rem wide. Text blocks cap their width (`max-w-xl`, `max-w-prose`) for readable line lengths. Bottom padding on phones reserves the tab bar height plus the safe-area inset.
+The Learner area (`/` when signed in, `/hoc`, `/tu-vung`, `/luyen-nghe`, `/ngu-phap`) is an inset frame on wide screens (`md` and up): a white sidebar with the page set into it as a frost panel and a fixed bottom tab bar on phones, with a mobile header carrying the brand, settings and sign-out. Study sessions (Ôn tập, a Passage being translated, a Dictation Lesson) leave the frame and go full screen. Page content gets 16px side padding on phones, 24px from `sm`, 40px from `md`, and 24px/40px vertical padding. The landing page is a single centered column, max 56rem wide. Text blocks cap their width (`max-w-xl`, `max-w-prose`) for readable line lengths. Bottom padding on phones reserves the tab bar height plus the safe-area inset.
 
 ## Elevation & Depth
 

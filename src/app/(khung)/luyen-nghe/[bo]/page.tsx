@@ -12,7 +12,7 @@ import { DictationCard, LevelBadge } from "../dictation-card";
 import { lessonDetail, statusFromSlug } from "../labels";
 import { DictationLessonFilters } from "./dictation-lesson-filters";
 
-type Props = PageProps<"/luyen-chinh-ta/[bo]">;
+type Props = PageProps<"/luyen-nghe/[bo]">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const collection = await core.dictationCollection((await params).bo);
@@ -73,7 +73,7 @@ async function Collection({ params, searchParams }: Pick<Props, "params" | "sear
               {lessons.map(({ id, title, description, level, runCount, ...progress }) => (
                 <li key={id}>
                   <DictationCard
-                    href={`/luyen-chinh-ta/${collection.slug}/${id}`}
+                    href={`/luyen-nghe/${collection.slug}/${id}`}
                     title={title}
                     description={description}
                     detail={lessonDetail(progress)}

@@ -38,7 +38,7 @@ async function UnfinishedLessons() {
         {lessons.map(({ id, title, level, collection, percent }) => (
           <li key={id}>
             <DictationCard
-              href={`/luyen-chinh-ta/${collection.slug}/${id}`}
+              href={`/luyen-nghe/${collection.slug}/${id}`}
               title={title}
               detail={[collection.name, `Đang làm ${percent}%`]}
               badge={<LevelBadge level={level} />}
@@ -67,7 +67,7 @@ async function CollectionList() {
           <li key={slug}>
             <DictationCard
               // A Collection with no lesson has nothing to open yet.
-              href={lessonCount > 0 ? `/luyen-chinh-ta/${slug}` : undefined}
+              href={lessonCount > 0 ? `/luyen-nghe/${slug}` : undefined}
               title={name}
               detail={lessonCount > 0 ? [`${lessonCount} bài`, `${completedCount} đã hoàn thành`] : ["Chưa có bài"]}
             />

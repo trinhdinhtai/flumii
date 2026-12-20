@@ -12,7 +12,7 @@ import {
   type GrammarGapInput,
   type GrammarOrderInput,
 } from "@/core";
-import { IconButton } from "../../luyen-chinh-ta/icon-button";
+import { IconButton } from "../../luyen-nghe/icon-button";
 
 /**
  * A Grammar Exercise being written; `key` keeps its row while exercises

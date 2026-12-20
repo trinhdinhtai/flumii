@@ -27,13 +27,13 @@ export const metadata: Metadata = {
 // Making a Lesson's audio calls TTS a few dozen times.
 export const maxDuration = 60;
 
-type Params = PageProps<"/quan-ly/luyen-chinh-ta/[bo]/[bai]">["params"];
+type Params = PageProps<"/quan-ly/luyen-nghe/[bo]/[bai]">["params"];
 
 export default function DictationLessonPage({
   params,
-}: PageProps<"/quan-ly/luyen-chinh-ta/[bo]/[bai]">) {
+}: PageProps<"/quan-ly/luyen-nghe/[bo]/[bai]">) {
   return (
-    <OperatorShell back={{ href: "/quan-ly/luyen-chinh-ta", label: "Luyện nghe" }}>
+    <OperatorShell back={{ href: "/quan-ly/luyen-nghe", label: "Luyện nghe" }}>
       <Suspense fallback={<PageSkeleton />}>
         <LessonEditor params={params} />
       </Suspense>
@@ -51,7 +51,7 @@ async function LessonEditor({ params }: { params: Params }) {
   ]);
   if (!lesson) notFound();
   if (lesson.collection.slug !== bo) {
-    redirect(`/quan-ly/luyen-chinh-ta/${lesson.collection.slug}/${lesson.id}`);
+    redirect(`/quan-ly/luyen-nghe/${lesson.collection.slug}/${lesson.id}`);
   }
   const draft = lesson.state === "draft";
   const header = (
@@ -63,7 +63,7 @@ async function LessonEditor({ params }: { params: Params }) {
       <p className="text-muted-foreground">
         {lesson.level} ·{" "}
         {lesson.song && <>{lesson.song.artist} · </>}
-        <Link href={`/quan-ly/luyen-chinh-ta/${lesson.collection.slug}`} className="underline-offset-4 hover:underline">
+        <Link href={`/quan-ly/luyen-nghe/${lesson.collection.slug}`} className="underline-offset-4 hover:underline">
           {lesson.collection.name}
         </Link>
       </p>

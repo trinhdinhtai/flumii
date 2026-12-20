@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import { core } from "@/server/core";
 import { BreadcrumbSkeleton, DICTATION, PageBar, PageTrail } from "../../page-trail";
 
-type Props = PageProps<"/luyen-chinh-ta/[bo]">;
+type Props = PageProps<"/luyen-nghe/[bo]">;
 
 /** Luyện nghe › the Dictation Collection. */
 export default function DictationCollectionBar({ params }: Props) {
@@ -21,7 +21,7 @@ async function CollectionTrail({ params }: { params: Props["params"] }) {
   if (!collection) return null;
   return (
     <PageTrail
-      trail={[DICTATION, { label: collection.name, href: `/luyen-chinh-ta/${collection.slug}` }]}
+      trail={[DICTATION, { label: collection.name, href: `/luyen-nghe/${collection.slug}` }]}
     />
   );
 }

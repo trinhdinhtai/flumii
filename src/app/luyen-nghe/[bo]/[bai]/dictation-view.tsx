@@ -317,7 +317,7 @@ export function DictationView({
     <>
       <h1 className="sr-only">Luyện nghe: {lesson.title}</h1>
       <SessionHeader
-        backHref={`/luyen-chinh-ta/${lesson.collection.slug}`}
+        backHref={`/luyen-nghe/${lesson.collection.slug}`}
         exitLabel="Thoát bài nghe"
         deckName={lesson.title}
         modeName={modeName}

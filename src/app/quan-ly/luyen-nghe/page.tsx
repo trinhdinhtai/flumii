@@ -42,7 +42,7 @@ async function CollectionList() {
       {collections.map((collection, index) => (
         <li key={collection.id} className="flex items-center gap-2 pr-2">
           <Link
-            href={`/quan-ly/luyen-chinh-ta/${collection.slug}`}
+            href={`/quan-ly/luyen-nghe/${collection.slug}`}
             className="flex flex-1 items-center gap-4 rounded-xl px-4 py-3 outline-none transition-colors hover:bg-muted/60 focus-visible:ring-3 focus-visible:ring-ring/50"
           >
             <span className="flex-1 font-medium">{collection.name}</span>

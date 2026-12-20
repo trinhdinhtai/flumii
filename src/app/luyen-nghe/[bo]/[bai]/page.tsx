@@ -9,7 +9,7 @@ import { requireLearner } from "@/server/session";
 import { DictationLessonView } from "./dictation-lesson-view";
 import { StudyClock } from "@/components/study-clock";
 
-type Props = PageProps<"/luyen-chinh-ta/[bo]/[bai]">;
+type Props = PageProps<"/luyen-nghe/[bo]/[bai]">;
 
 export const metadata: Metadata = { title: "Luyện nghe · Flumii" };
 
@@ -34,7 +34,7 @@ async function Lesson({ params }: { params: Props["params"] }) {
   if (!isUuid(bai)) notFound();
   const lesson = await core.openDictationLesson(learner.id, bai);
   if (!lesson) notFound();
-  if (lesson.collection.slug !== bo) redirect(`/luyen-chinh-ta/${lesson.collection.slug}/${lesson.id}`);
+  if (lesson.collection.slug !== bo) redirect(`/luyen-nghe/${lesson.collection.slug}/${lesson.id}`);
   return (
     <FreshOnVisit>
       <DictationLessonView lesson={lesson} />

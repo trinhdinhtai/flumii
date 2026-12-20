@@ -35,7 +35,7 @@ export function DictationResult({
   onRedoSeen: () => void;
 }) {
   const { collection, nextLessonId } = lesson;
-  const listHref = `/luyen-chinh-ta/${collection.slug}`;
+  const listHref = `/luyen-nghe/${collection.slug}`;
   const nextLabel = nextLessonId ? "Bài tiếp theo" : "Chọn bài khác";
   const typedRight = outcomes.filter((outcome) => outcome === "typed-right").length;
   const typedLines = typedLineCount(outcomes);

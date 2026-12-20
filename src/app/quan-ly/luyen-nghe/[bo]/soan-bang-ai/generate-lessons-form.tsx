@@ -165,7 +165,7 @@ function RunResult({ run, collectionSlug }: { run: DictationDraftResult; collect
           {run.created.map((id, index) => (
             <li key={id}>
               <Link
-                href={`/quan-ly/luyen-chinh-ta/${collectionSlug}/${id}`}
+                href={`/quan-ly/luyen-nghe/${collectionSlug}/${id}`}
                 className="underline-offset-4 hover:underline"
               >
                 Sửa bài nháp {index + 1}
