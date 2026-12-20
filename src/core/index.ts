@@ -396,8 +396,10 @@ export {
   CHOICE_OPTIONS,
   ORDER_PIECES_MIN,
   GRAMMAR_LEVELS,
+  GrammarExampleAudioError,
   GrammarExampleError,
   GrammarExerciseError,
+  GrammarLessonIncompleteError,
   GrammarLessonNotDraftError,
 } from "./grammar-lesson";
 export type {
@@ -424,7 +426,15 @@ export type {
 } from "./grammar-lesson";
 export { GrammarImportValidationError } from "./grammar-import";
 export type { GrammarImportSummary } from "./grammar-import";
-export { GAP_ANSWER_MAX, exampleParts, gapAnswerKey, gapParts, isGapAnswerBlank, orderKey } from "./grammar-text";
+export {
+  GAP_ANSWER_MAX,
+  cancelsGrammarRuns,
+  exampleParts,
+  gapAnswerKey,
+  gapParts,
+  isGapAnswerBlank,
+  orderKey,
+} from "./grammar-text";
 export type { ExamplePart } from "./grammar-text";
 export type {
   GrammarExampleToStudy,

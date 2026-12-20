@@ -1,3 +1,5 @@
+import type { GrammarExerciseInput } from "./grammar-lesson";
+
 /** A run of an example sentence's English, bold when the grammar point is about it. */
 export type ExamplePart = { text: string; bold: boolean };
 
@@ -213,4 +215,37 @@ export function isGapAnswerBlank(text: string): boolean {
 /** Whether `text` has a letter or digit: one that has none is at most punctuation, as the end of a sentence. */
 export function hasWords(text: string): boolean {
   return /[\p{L}\p{N}]/u.test(text);
+}
+
+/**
+ * Whether saving `next` over the `saved` exercises of a published Grammar
+ * Lesson cancels the Grammar Runs under way: when an exercise is added or
+ * removed, or the exercise at a place scores answers otherwise. That is a
+ * new kind; a new right option; a gap answer no longer accepted; or word
+ * order pieces, or a right order of them, changed or taken away. New text
+ * elsewhere, a new accepted gap answer or a new right order keeps every
+ * answer given right as it was, so the runs go on.
+ */
+export function cancelsGrammarRuns(
+  saved: readonly GrammarExerciseInput[],
+  next: readonly GrammarExerciseInput[],
+): boolean {
+  return saved.length !== next.length || saved.some((old, i) => !scoresAlike(old, next[i]));
+}
+
+/** Whether `next`, in place of `old`, scores every answer `old` scored as `old` did, or one once wrong as right. */
+function scoresAlike(old: GrammarExerciseInput, next: GrammarExerciseInput): boolean {
+  if (old.kind === "choice") return next.kind === "choice" && next.answer === old.answer;
+  if (old.kind === "gap") {
+    if (next.kind !== "gap") return false;
+    const accepted = new Set(next.answers.map(gapAnswerKey));
+    return old.answers.every((answer) => accepted.has(gapAnswerKey(answer)));
+  }
+  if (next.kind !== "order") return false;
+  // Answers keep pieces by their place, so each must stay the piece it was.
+  const pieces = (list: readonly string[]) => list.map(orderPieceKey).filter(Boolean);
+  const [was, is] = [pieces(old.pieces), pieces(next.pieces)];
+  if (was.length !== is.length || was.some((piece, i) => piece !== is[i])) return false;
+  const right = new Set(next.orders.map((order) => orderKey(pieces(order))));
+  return old.orders.every((order) => right.has(orderKey(pieces(order))));
 }

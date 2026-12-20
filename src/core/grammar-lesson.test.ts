@@ -180,11 +180,10 @@ describe("Publishing a Grammar Lesson", () => {
     });
   });
 
-  it("publishes a complete draft, which can then no longer be changed as a draft", async () => {
+  it("publishes a complete draft, whose audio is then no longer made on demand", async () => {
     const { operator, id } = await withPublished();
 
     expect((await operator.getGrammarLesson(id))!.state).toBe("published");
-    await expect(operator.saveGrammarLesson(id, complete)).rejects.toThrow(GrammarLessonNotDraftError);
     await expect(operator.generateGrammarAudio(id)).rejects.toThrow(GrammarLessonNotDraftError);
   });
 });
