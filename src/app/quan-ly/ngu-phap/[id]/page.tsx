@@ -60,40 +60,28 @@ async function Lesson({ params }: { params: Params }) {
           {lesson.level} · {lesson.examples.length} câu ví dụ · {lesson.exercises.length} câu bài tập
         </p>
       </section>
+      <GrammarLessonEditor lesson={lesson} />
       {draft ? (
         <>
-          <GrammarLessonEditor lesson={lesson} />
           <GenerateGrammarAudioButton lessonId={lesson.id} saved={saved} missing={missingAudio} />
           {/* Reasons it could not be published go stale once the lesson changes. */}
           <PublishGrammarLessonButton key={JSON.stringify(lesson)} lessonId={lesson.id} />
         </>
+      ) : lesson.state === "published" ? (
+        <div className="flex flex-wrap gap-3">
+          <Link href={`/ngu-phap/${lesson.slug}`} className={buttonVariants({ variant: "outline" })}>
+            Xem như người học
+            <ArrowRight />
+          </Link>
+          <HideGrammarLessonButton lessonId={lesson.id} />
+        </div>
       ) : (
         <>
-          {lesson.state === "published" ? (
-            <>
-              <p className="text-muted-foreground">
-                Bài đã đăng. Sửa bài đã đăng sẽ có ở bản sau; đổi thứ tự bài ở trang danh sách.
-              </p>
-              <div className="flex flex-wrap gap-3">
-                <Link
-                  href={`/ngu-phap/${lesson.slug}`}
-                  className={buttonVariants({ variant: "outline" })}
-                >
-                  Xem như người học
-                  <ArrowRight />
-                </Link>
-                <HideGrammarLessonButton lessonId={lesson.id} />
-              </div>
-            </>
-          ) : (
-            <>
-              <p className="text-muted-foreground">
-                Bài đã ẩn: người học không thấy bài này. Hiện lại thì bài quay về đúng chỗ trong lộ trình, kèm kết quả
-                cũ của người học.
-              </p>
-              <PublishGrammarLessonButton lessonId={lesson.id} again />
-            </>
-          )}
+          <p className="text-muted-foreground">
+            Bài đã ẩn: người học không thấy bài này. Hiện lại thì bài quay về đúng chỗ trong lộ trình, kèm kết quả cũ
+            của người học.
+          </p>
+          <PublishGrammarLessonButton lessonId={lesson.id} again />
         </>
       )}
     </>

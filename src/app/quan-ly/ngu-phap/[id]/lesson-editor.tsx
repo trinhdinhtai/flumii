@@ -2,11 +2,21 @@
 
 import { useState, useTransition } from "react";
 import { ArrowDown, ArrowUp, Plus, Save, Trash2 } from "lucide-react";
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+} from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import type { GrammarExample, GrammarLesson, GrammarLevel } from "@/core";
+import { cancelsGrammarRuns, type GrammarExample, type GrammarLesson, type GrammarLevel } from "@/core";
 import { IconButton } from "../../luyen-chinh-ta/icon-button";
 import { LineAudio } from "../../luyen-chinh-ta/[bo]/[bai]/lesson-publishing";
 import { saveGrammarLessonAction, type SaveState } from "../actions";
@@ -21,9 +31,11 @@ type Row = Pick<GrammarExample, "english" | "vietnamese"> &
 let nextKey = 0;
 
 /**
- * Everything of a draft Grammar Lesson, saved with one button: its grammar
- * point, level, explanation, examples and exercises. An example's audio shows until
- * its words change; saving then drops it.
+ * Everything of a Grammar Lesson, saved with one button: its grammar
+ * point, level, explanation, examples and exercises. An example's audio
+ * shows until its words change; saving a draft then drops it, while saving
+ * a lesson Learners can see makes it anew. Before a save that would cancel
+ * the Learners' Grammar Runs under way, the Operator is asked to confirm.
  */
 export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
   const [title, setTitle] = useState(lesson.title);
@@ -34,6 +46,8 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
   const [dirty, setDirty] = useState(false);
   const [state, setState] = useState<SaveState>({ error: null });
   const [pending, startTransition] = useTransition();
+  const [confirming, setConfirming] = useState(false);
+  const live = lesson.state !== "draft";
 
   // What was saved changes after saving and once audio is made: show it,
   // unless the Operator is still writing.
@@ -68,18 +82,23 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
     change();
   };
 
-  const save = () =>
+  const input = () => ({
+    title,
+    level,
+    explanation,
+    examples: rows.map(({ english, vietnamese }) => ({ english, vietnamese })),
+    exercises: exercises.map(exerciseInput),
+  });
+  const send = () =>
     startTransition(async () => {
-      const next = await saveGrammarLessonAction(lesson.id, {
-        title,
-        level,
-        explanation,
-        examples: rows.map(({ english, vietnamese }) => ({ english, vietnamese })),
-        exercises: exercises.map(exerciseInput),
-      });
+      const next = await saveGrammarLessonAction(lesson.id, input());
       setState(next);
       if (next.saved) setDirty(false);
     });
+  const save = () => {
+    if (live && cancelsGrammarRuns(lesson.exercises, input().exercises)) setConfirming(true);
+    else send();
+  };
 
   return (
     <form
@@ -225,6 +244,14 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
         }}
       />
 
+      {live && (
+        <p className="text-sm text-muted-foreground">
+          Bài đã đăng nên phải luôn đủ nội dung. Sửa chữ, thêm đáp án được chấp nhận hay thêm thứ tự đúng thì lần làm dở
+          của người học vẫn giữ. Thêm, xoá câu bài tập, đổi thứ tự câu hay đổi đáp án đúng thì mọi lần làm dở bị huỷ; lần
+          làm đã xong vẫn giữ điểm và lá. Câu ví dụ mới được tạo audio ngay khi lưu.
+        </p>
+      )}
+
       <div className="sticky bottom-0 flex flex-wrap items-center gap-3 border-t bg-background py-3">
         <Button type="submit" disabled={!dirty || pending}>
           <Save />
@@ -240,6 +267,29 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
           )}
         </p>
       </div>
+      <AlertDialog open={confirming} onOpenChange={setConfirming}>
+        <AlertDialogContent>
+          <AlertDialogHeader>
+            <AlertDialogTitle>Huỷ các lần làm dở của người học?</AlertDialogTitle>
+            <AlertDialogDescription>
+              Thay đổi này thêm, xoá câu bài tập hoặc đổi đáp án đúng. Người học đang làm dở bài này sẽ phải làm lại từ
+              đầu. Lần làm đã xong vẫn giữ điểm và lá.
+            </AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogCancel>Quay lại sửa</AlertDialogCancel>
+            <AlertDialogAction
+              variant="destructive"
+              onClick={() => {
+                setConfirming(false);
+                send();
+              }}
+            >
+              Vẫn lưu
+            </AlertDialogAction>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
     </form>
   );
 }
