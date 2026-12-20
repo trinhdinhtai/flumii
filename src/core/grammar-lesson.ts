@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { and, asc, count, eq, isNull, max } from "drizzle-orm";
 import * as schema from "@/db/schema";
-import type { Accent, CoreDeps, Db } from ".";
+import type { Accent, CoreDeps, Db, WordAudio } from ".";
 import { freeSlug, tidyLine, tidyTitle } from "./content-text";
 import { TtsNotConfiguredError } from "./dictation-line-audio";
 import {
@@ -222,16 +222,7 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
     );
     if (jobs.length === 0) return made;
     if (!wordAudio) throw new TtsNotConfiguredError();
-    const urls = await Promise.all(
-      jobs.map(async ({ spoken, accent }) => {
-        try {
-          return await wordAudio.store.put(audioKey(spoken, accent), await wordAudio.synthesizer.speak(spoken, accent));
-        } catch (error) {
-          console.error(`No ${accent} audio for example sentence "${spoken}":`, error);
-          return null;
-        }
-      }),
-    );
+    const urls = await Promise.all(jobs.map(({ spoken, accent }) => speakExample(wordAudio, spoken, accent)));
     const failed = jobs.filter((_, i) => urls[i] === null).map(({ position, accent }) => ({ position, accent }));
     if (failed.length > 0) throw new GrammarExampleAudioError(failed);
     jobs.forEach(({ spoken, accent }, i) => {
@@ -331,7 +322,8 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
           return;
         }
         if (cancelsGrammarRuns(await readExercises(tx, id), exercises)) {
-          // Gone first, so no Learner answers an exercise about to go.
+          // Gone first, so no Learner answers an exercise about to go. Completed runs keep
+          // their score on the run, while their answers go with the exercises.
           await tx
             .delete(schema.grammarRun)
             .where(and(eq(schema.grammarRun.lessonId, id), isNull(schema.grammarRun.completedAt)));
@@ -384,29 +376,21 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
       // A lesson has a few dozen files at most, so they are made all at once.
       const outcomes = await Promise.all(
         jobs.map(async ({ example, accent }): Promise<"made" | "skipped" | GrammarAudioFailure> => {
-          const spoken = spokenExample(example.english);
-          try {
-            const url = await wordAudio.store.put(
-              audioKey(spoken, accent),
-              await wordAudio.synthesizer.speak(spoken, accent),
-            );
-            // Skipped when an Operator changed the example meanwhile.
-            const saved = await db
-              .update(schema.grammarExample)
-              .set({ [AUDIO_COLUMN[accent]]: url })
-              .where(
-                and(
-                  eq(schema.grammarExample.id, example.id),
-                  eq(schema.grammarExample.english, example.english),
-                  isNull(schema.grammarExample[AUDIO_COLUMN[accent]]),
-                ),
-              )
-              .returning({ id: schema.grammarExample.id });
-            return saved.length > 0 ? "made" : "skipped";
-          } catch (error) {
-            console.error(`No ${accent} audio for example sentence "${spoken}":`, error);
-            return { position: example.position, accent };
-          }
+          const url = await speakExample(wordAudio, spokenExample(example.english), accent);
+          if (url === null) return { position: example.position, accent };
+          // Skipped when an Operator changed the example meanwhile.
+          const saved = await db
+            .update(schema.grammarExample)
+            .set({ [AUDIO_COLUMN[accent]]: url })
+            .where(
+              and(
+                eq(schema.grammarExample.id, example.id),
+                eq(schema.grammarExample.english, example.english),
+                isNull(schema.grammarExample[AUDIO_COLUMN[accent]]),
+              ),
+            )
+            .returning({ id: schema.grammarExample.id });
+          return saved.length > 0 ? "made" : "skipped";
         }),
       );
       return {
@@ -541,6 +525,16 @@ const AUDIO_COLUMN = { uk: "audioUk", us: "audioUs" } as const;
 function audioKey(spoken: string, accent: Accent): string {
   const hash = createHash("sha256").update(spoken).digest("hex");
   return `grammar/${accent}/${hash}.mp3`;
+}
+
+/** The URL of `spoken` said in `accent`, stored; null, with the error logged, when it cannot be made. */
+async function speakExample(wordAudio: WordAudio, spoken: string, accent: Accent): Promise<string | null> {
+  try {
+    return await wordAudio.store.put(audioKey(spoken, accent), await wordAudio.synthesizer.speak(spoken, accent));
+  } catch (error) {
+    console.error(`No ${accent} audio for example sentence "${spoken}":`, error);
+    return null;
+  }
 }
 
 /** Why a Grammar Lesson with `explanation`, `examples` and `exercises` cannot be published yet. */

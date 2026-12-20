@@ -39,14 +39,18 @@ const LESSON: GrammarLessonInput = {
 };
 
 /** A published Grammar Lesson, and a Learner who answered its first exercise right, with the run left unfinished. */
-async function withRunUnderWay(fail?: (text: string, accent: Accent) => boolean) {
+async function withRunUnderWay({
+  fail,
+  exercises = EXERCISES,
+}: { fail?: (text: string, accent: Accent) => boolean; exercises?: GrammarExerciseInput[] } = {}) {
+  const lesson = { ...LESSON, exercises };
   // Audio fails only once the lesson is published, as `fail` says.
   let published = false;
   const { wordAudio, heard } = createFakeWordAudio({ fail: (text, accent) => published && !!fail?.(text, accent) });
   const test = await createTestCore({ now, wordAudio });
   const operator = await test.signInOperator();
-  const { id, slug } = await operator.createGrammarLesson(LESSON);
-  await operator.saveGrammarLesson(id, LESSON);
+  const { id, slug } = await operator.createGrammarLesson(lesson);
+  await operator.saveGrammarLesson(id, lesson);
   await operator.generateGrammarAudio(id);
   await operator.publishGrammarLesson(id);
   published = true;
@@ -56,8 +60,8 @@ async function withRunUnderWay(fail?: (text: string, accent: Accent) => boolean)
     kind: "choice",
     option: optionsOf(run).indexOf("is"),
   });
-  /** Saves `exercises` over the lesson's, the rest left as it was. */
-  const save = (change: Partial<GrammarLessonInput>) => operator.saveGrammarLesson(id, { ...LESSON, ...change });
+  /** Saves `change` over the lesson, the rest left as it was. */
+  const save = (change: Partial<GrammarLessonInput>) => operator.saveGrammarLesson(id, { ...lesson, ...change });
   /** Whether the Learner's run is still the one under way. */
   const kept = async () => (await test.core.startGrammarRun(learnerId, slug))!.runId === run.runId;
   return { ...test, operator, id, slug, learnerId, run, save, kept, heard };
@@ -122,6 +126,7 @@ describe("Editing a published Grammar Lesson", () => {
     ["new word order pieces", changing(2, order(["I", "walked", "to school"], [["I", "walked", "to school"]]))],
     ["a right order taken away", changing(2, order(["I", "went", "to school"], [["to school", "I", "went"]]))],
     ["an exercise of another kind", changing(0, gap("She ___ a teacher.", ["is"]))],
+    ["new text for the right option", changing(0, { ...CHOICE, options: ["are", "am", "is", "be"] } as GrammarExerciseInput)],
   ])("cancels the run under way for %s", async (_, exercises) => {
     const { save, kept } = await withRunUnderWay();
 
@@ -146,6 +151,32 @@ describe("Editing a published Grammar Lesson", () => {
         core.answerGrammarExercise(learnerId, run.runId, run.exercises[1].id, { kind: "gap", text: "does not" }),
       ).resolves.toMatchObject({ right: true });
     }
+  });
+
+  it("cancels the run under way when exercises that score alike swap places", async () => {
+    const she = choice("She ___ a teacher.", ["is", "am", "are", "be"], 0);
+    const he = choice("He ___ a doctor.", ["is", "am", "are", "be"], 0);
+    const { save, kept } = await withRunUnderWay({ exercises: [she, he] });
+
+    await save({ exercises: [he, she] });
+
+    expect(await kept()).toBe(false);
+  });
+
+  it("edits a hidden lesson the same way, its run under way cancelled by a new exercise", async () => {
+    const { operator, id, save, kept } = await withRunUnderWay();
+    /** Saves `change` while the lesson is hidden, then publishes it again. */
+    const saveHidden = async (change: Partial<GrammarLessonInput>) => {
+      await operator.hideGrammarLesson(id);
+      await save(change);
+      expect((await operator.getGrammarLesson(id))!.state).toBe("hidden");
+      await operator.publishGrammarLesson(id);
+    };
+
+    await saveHidden({ explanation: "Giải thích mới." });
+    expect(await kept()).toBe(true);
+    await saveHidden({ exercises: EXERCISES.slice(1) });
+    expect(await kept()).toBe(false);
   });
 
   it("keeps a completed run's score and lá, and the path its best score, when exercises change", async () => {
@@ -195,7 +226,7 @@ describe("Keeping a published Grammar Lesson whole", () => {
 
   it("saves nothing when an example's audio cannot be made", async () => {
     let down = true;
-    const { operator, id, save } = await withRunUnderWay((_, accent) => down && accent === "us");
+    const { operator, id, save } = await withRunUnderWay({ fail: (_, accent) => down && accent === "us" });
     const before = await operator.getGrammarLesson(id);
     const edit = () => save({ examples: [{ english: "You **are** here.", vietnamese: "Bạn ở đây." }] });
 
