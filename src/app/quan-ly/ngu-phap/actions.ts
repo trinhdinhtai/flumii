@@ -4,9 +4,10 @@ import { refresh } from "next/cache";
 import { redirect } from "next/navigation";
 import {
   BlankTitleError,
+  GrammarExampleAudioError,
   GrammarExampleError,
   GrammarExerciseError,
-  GrammarLessonNotDraftError,
+  GrammarLessonIncompleteError,
   TtsNotConfiguredError,
   type GrammarLessonInput,
 } from "@/core";
@@ -43,7 +44,7 @@ export async function createGrammarLessonAction(
 
 export type SaveState = FormState & { saved?: boolean };
 
-/** Saves everything of the draft `id`. */
+/** Saves everything of the Grammar Lesson `id`, a draft or one Learners can already see. */
 export async function saveGrammarLessonAction(id: string, input: GrammarLessonInput): Promise<SaveState> {
   const operator = await requireOperator();
   if (!isGrammarLevel(input.level)) return { error: NO_LEVEL };
@@ -60,8 +61,16 @@ export async function saveGrammarLessonAction(id: string, input: GrammarLessonIn
     if (error instanceof GrammarExerciseError) {
       return { error: error.problems.map(grammarExerciseProblemMessage).join(" ") };
     }
-    if (error instanceof GrammarLessonNotDraftError) {
-      return { error: "Bài đã đăng nên không sửa ở đây được nữa." };
+    if (error instanceof GrammarLessonIncompleteError) {
+      const reasons = error.reasons.map(grammarBlockerMessage).join(" ");
+      return { error: `Bài đã đăng phải luôn đủ nội dung nên chưa lưu được. ${reasons}` };
+    }
+    if (error instanceof GrammarExampleAudioError) {
+      const which = error.failed.map(grammarAudioFailureMessage).join("; ");
+      return { error: `Chưa tạo được audio cho ${which}, nên chưa lưu gì. Hãy thử lưu lại sau ít phút.` };
+    }
+    if (error instanceof TtsNotConfiguredError) {
+      return { error: "Câu ví dụ mới cần audio nhưng chưa cấu hình dịch vụ đọc giọng, nên chưa lưu được." };
     }
     throw error;
   }

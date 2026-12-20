@@ -3,6 +3,7 @@
 import {
   GAP_ANSWER_MAX,
   GrammarExerciseAnsweredError,
+  GrammarRunCancelledError,
   isGapAnswerBlank,
   type GrammarAnswer,
   type GrammarAnswerResult,
@@ -35,6 +36,12 @@ export async function answerGrammarExerciseAction(
   } catch (error) {
     if (error instanceof GrammarExerciseAnsweredError) {
       return { ok: false, error: "Câu này đã được trả lời rồi. Hãy tải lại trang để làm tiếp." };
+    }
+    if (error instanceof GrammarRunCancelledError) {
+      return {
+        ok: false,
+        error: "Bài vừa được sửa câu bài tập nên lần làm này đã bị huỷ. Hãy tải lại trang để làm lại từ đầu.",
+      };
     }
     throw error;
   }
