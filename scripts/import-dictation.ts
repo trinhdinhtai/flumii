@@ -1,8 +1,9 @@
 /**
  * Imports every Dictation Lesson file in content/dictation/, at any depth,
  * into DATABASE_URL, published. Only creates lessons that do not exist
- * yet: see importDictationLessons in src/core/dictation-import.ts. Each
- * line's audio is a key in the R2 bucket at R2_PUBLIC_URL; the files must
+ * yet, and gives those that do the description they lack: see
+ * importDictationLessons in src/core/dictation-import.ts. Each line's
+ * audio is a key in the R2 bucket at R2_PUBLIC_URL; the files must
  * be uploaded first, and every one is checked before anything is imported.
  * With GOOGLE_TTS_API_KEY and R2 set, it then gives every word with a
  * pronunciation its audio, said alone; run again to retry any that failed.
@@ -14,6 +15,7 @@
  *   {
  *     "collection": "truyen-ngan",          // the slug of a Dictation Collection
  *     "title": "Tuyết đầu mùa",
+ *     "description": "Ngày tuyết rơi đầu tiên và cảm xúc của cả nhà.",   // optional, gives no line away
  *     "level": "A1",
  *     "lines": [{
  *       "speaker": "Người kể", "voice": "female",
@@ -109,9 +111,9 @@ async function main() {
   try {
     const wordAudio = wordAudioFromEnv();
     const core = createCore({ db: drizzle({ client, schema }), clock: { now: () => new Date() }, wordAudio });
-    const { created, skipped } = await core.importDictationLessons(files, audioUrl);
+    const { created, described, skipped } = await core.importDictationLessons(files, audioUrl);
     const which = skipped.length ? ` (already exist: ${skipped.join(", ")})` : "";
-    console.log(`Imported ${files.length} Dictation Lesson file(s): ${created} created, ${skipped.length} skipped${which}`);
+    console.log(`Imported ${files.length} Dictation Lesson file(s): ${created} created, ${described} given a description, ${skipped.length} skipped${which}`);
     if (!wordAudio) {
       console.warn("No audio for single words: set GOOGLE_TTS_API_KEY and every R2_ variable, then run again");
       return;

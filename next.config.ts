@@ -35,6 +35,9 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       { source: "/hoc/tu-vung/:course", destination: "/tu-vung/:course", permanent: true },
+      // Luyện chính tả became Luyện nghe.
+      { source: "/luyen-chinh-ta/:path*", destination: "/luyen-nghe/:path*", permanent: true },
+      { source: "/quan-ly/luyen-chinh-ta/:path*", destination: "/quan-ly/luyen-nghe/:path*", permanent: true },
       // Tìm bạn became the name box of the Bạn bè page; ?q= is passed on.
       { source: "/ban-be/tim-kiem", destination: "/ban-be", permanent: true },
     ];

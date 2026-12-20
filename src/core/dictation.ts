@@ -45,6 +45,8 @@ export type DictationLessonToStudy = {
   title: string;
   /** Who sings a Song Lesson; null for every other Dictation Lesson. */
   artist: string | null;
+  /** What it is about, in a short sentence; null when not written. */
+  description: string | null;
   level: Level;
   /** How many lines the Learner types: a Song Lesson's repeated lines are not counted. */
   lineCount: number;
@@ -189,10 +191,11 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
       ]);
       const words = foldName(search).split(/\s+/).filter(Boolean);
       return lessons
-        .map(({ id, title, artist, level, lineCount }) => ({
+        .map(({ id, title, artist, description, level, lineCount }) => ({
           id,
           title,
           artist,
+          description,
           level,
           lineCount,
           ...standingOf(lineCount, standings.get(id)),
@@ -325,6 +328,7 @@ async function publishedLessons(db: Db, where: SQL) {
       id: schema.dictationLesson.id,
       title: schema.dictationLesson.title,
       artist: schema.dictationLesson.artist,
+      description: schema.dictationLesson.description,
       level: schema.dictationLesson.level,
       collection: { slug: schema.dictationCollection.slug, name: schema.dictationCollection.name },
       lineCount: count(schema.dictationLine.id),

@@ -47,11 +47,11 @@ const ITEMS: NavItem[] = [
     matches: (p) => p.startsWith("/tu-vung"),
   },
   {
-    href: "/luyen-chinh-ta",
-    label: "Luyện chính tả",
-    short: "Chính tả",
+    href: "/luyen-nghe",
+    label: "Luyện nghe",
+    short: "Luyện nghe",
     icon: Headphones,
-    matches: (p) => p.startsWith("/luyen-chinh-ta"),
+    matches: (p) => p.startsWith("/luyen-nghe"),
   },
   {
     href: "/ngu-phap",

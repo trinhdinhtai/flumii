@@ -59,7 +59,7 @@ describe("Dictation Lesson import", () => {
   it("creates a published lesson whose lines play their audio from the bucket, in both accents", async () => {
     const { core, operator, lessons } = await setUp();
 
-    expect(await core.importDictationLessons([lessonFile()], `${AUDIO}/`)).toEqual({ created: 1, skipped: [] });
+    expect(await core.importDictationLessons([lessonFile()], `${AUDIO}/`)).toEqual({ created: 1, described: 0, skipped: [] });
 
     const [summary] = await lessons();
     const lesson = (await operator.getDictationLesson(summary.id))!;
@@ -90,6 +90,7 @@ describe("Dictation Lesson import", () => {
 
     expect(await core.importDictationLessons([lessonFile({ title: "TUYẾT ĐẦU MÙA" })], AUDIO)).toEqual({
       created: 0,
+      described: 0,
       skipped: ["truyen-ngan/TUYẾT ĐẦU MÙA"],
     });
     expect(await lessons()).toHaveLength(1);
@@ -102,9 +103,33 @@ describe("Dictation Lesson import", () => {
 
     expect(await core.importDictationLessons([lessonFile({ title: "Đêm Halloween" })], AUDIO)).toEqual({
       created: 0,
+      described: 0,
       skipped: ["truyen-ngan/Đêm Halloween"],
     });
     expect(await lessons()).toHaveLength(1);
+  });
+
+  it("gives a lesson it skips the file's description only when it has none", async () => {
+    const { core, operator, lessons } = await setUp();
+    await core.importDictationLessons([lessonFile()], AUDIO);
+    const [{ id }] = await lessons();
+    const description = async () => (await operator.getDictationLesson(id))!.description;
+    expect(await description()).toBeNull();
+
+    const file = lessonFile({ description: " Một  ngày tuyết rơi. " });
+    expect(await core.importDictationLessons([file], AUDIO)).toEqual({ created: 0, described: 1, skipped: [] });
+    expect(await description()).toBe("Một ngày tuyết rơi.");
+
+    await operator.renameDictationLesson(id, { title: "Tuyết đầu mùa", description: "Của Operator." });
+    expect(await core.importDictationLessons([file], AUDIO)).toMatchObject({ created: 0, described: 0 });
+    expect(await description()).toBe("Của Operator.");
+  });
+
+  it("imports nothing when a description is blank or too long", async () => {
+    expect(await problemsOf([lessonFile({ description: " " }), lessonFile({ title: "Khác", description: "a".repeat(121) }, "b.json")])).toEqual([
+      "content/dictation/short-stories/first-snowfall.json: description: must be text of at most 120 characters, or left out",
+      "b.json: description: must be text of at most 120 characters, or left out",
+    ]);
   });
 
   it("imports nothing and names the problem when a Collection does not exist", async () => {

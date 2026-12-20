@@ -362,6 +362,7 @@ export type {
 } from "./dictation-writer";
 export type { DictationAudioFailure, DictationAudioRun } from "./dictation-audio";
 export {
+  DICTATION_DESCRIPTION_MAX_LENGTH,
   DICTATION_VOICES,
   DictationLessonNotDraftError,
   DictationLineError,

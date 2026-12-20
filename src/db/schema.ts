@@ -700,6 +700,8 @@ export const dictationLesson = pgTable(
     youtubeVideoId: text("youtube_video_id"),
     /** Who sings a Song Lesson; null for every other Dictation Lesson. */
     artist: text("artist"),
+    /** What it is about, in a short Vietnamese sentence that gives none of its lines away; null when not written. */
+    description: text("description"),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
     publishedAt: timestamp("published_at", { withTimezone: true }),
   },

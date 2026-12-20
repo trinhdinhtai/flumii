@@ -4,7 +4,7 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* A line being typed in Luyện chính tả on a touch screen, whose keyboard then
+/* A line being typed in Luyện nghe on a touch screen, whose keyboard then
    covers the lower half of the page: the card draws up to its top. A line
    done keeps the focus in its box, read-only and so with no keyboard: the
    card stays where it is. */

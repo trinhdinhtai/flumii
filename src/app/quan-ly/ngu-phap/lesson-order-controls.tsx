@@ -2,7 +2,7 @@
 
 import { useTransition } from "react";
 import { ArrowDown, ArrowUp } from "lucide-react";
-import { IconButton } from "../luyen-chinh-ta/icon-button";
+import { IconButton } from "../luyen-nghe/icon-button";
 import { moveGrammarLessonAction } from "./actions";
 
 /** Moves one Grammar Lesson up or down in its level. */

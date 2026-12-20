@@ -21,6 +21,7 @@ describe("Song Lesson", () => {
     expect(await operator.getDictationLesson(id)).toEqual({
       id,
       title: "Hello",
+      description: null,
       level: "B1",
       state: "draft",
       source: "operator",
@@ -325,6 +326,7 @@ describe("Learning a Song Lesson", () => {
         id: expect.any(String),
         title: "Yesterday",
         artist: "The Beatles",
+        description: null,
         level: "B1",
         lineCount: 2,
         status: "not-started",
