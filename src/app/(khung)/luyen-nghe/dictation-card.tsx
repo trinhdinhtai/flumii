@@ -23,7 +23,7 @@ export function DictationCard({
   title: string;
   /** What a lesson is about, cut to three lines. */
   description?: string | null;
-  /** How big it is, under the title: each fact apart, by a rule rather than a dot. */
+  /** How big it is, under the title, or at the foot of a card with a description: each fact apart, by a rule rather than a dot. */
   detail: CardFact[];
   /** Its level, at the start of the line above the title. */
   badge?: ReactNode;
@@ -55,13 +55,18 @@ export function DictationCard({
         <div className="flex min-w-0 flex-1 flex-col gap-0.5">
           <span className="font-semibold tracking-tight">{title}</span>
           {description && <span className="line-clamp-3 text-sm text-muted-foreground">{description}</span>}
-          <Detail facts={detail} />
+          {!description && <Detail facts={detail} />}
         </div>
         <ChevronRight
           aria-hidden
           className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 ease-out group-hover:translate-x-0.5"
         />
       </div>
+      {description && (
+        <div className="mt-auto border-t pt-2.5">
+          <Detail facts={detail} />
+        </div>
+      )}
     </Link>
   );
 }
