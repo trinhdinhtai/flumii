@@ -51,18 +51,28 @@ async function UnfinishedLessons() {
   );
 }
 
-/** Every Dictation Collection with how many published lessons it has, and how many the Learner completed. */
+/**
+ * Every Dictation Collection with how many published lessons it has, and how many the Learner completed,
+ * under the totals across them all.
+ */
 async function CollectionList() {
   const { learner } = await requireLearner();
   const collections = await core.dictationCollections(learner.id);
   if (collections.length === 0) {
     return <p className="text-muted-foreground">Chưa có bộ bài nghe nào.</p>;
   }
+  const lessonTotal = collections.reduce((sum, { lessonCount }) => sum + lessonCount, 0);
+  const completedTotal = collections.reduce((sum, { completedCount }) => sum + completedCount, 0);
   return (
     <section aria-labelledby="bo-bai" className="flex flex-col gap-3">
-      <h2 id="bo-bai" className="text-lg font-semibold tracking-tight">
-        Bộ bài nghe
-      </h2>
+      <div className="flex flex-col gap-1">
+        <h2 id="bo-bai" className="text-lg font-semibold tracking-tight">
+          Bộ bài nghe
+        </h2>
+        <p className="text-sm text-muted-foreground">
+          {lessonTotal} bài trong {collections.length} bộ · {completedTotal} đã hoàn thành
+        </p>
+      </div>
       <ul className={TOPIC_GRID}>
         {collections.map(({ slug, name, lessonCount, completedCount }) => (
           <li key={slug}>
