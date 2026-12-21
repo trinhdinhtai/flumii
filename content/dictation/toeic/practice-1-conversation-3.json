@@ -1,0 +1,625 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 1 - Hội thoại 3",
+  "description": "Một khách hàng ghé văn phòng gửi lại giấy tờ khi người phụ trách đang đi công tác.",
+  "level": "A2",
+  "lines": [
+    {
+      "speaker": "Demi",
+      "voice": "female",
+      "english": "Hi, I'm Demi Geard.",
+      "vietnamese": "Chào anh, tôi là Demi Geard.",
+      "audio": "dictation/toeic/practice-1-conversation-3/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "Demi",
+          "uk": "ˈdemi",
+          "us": "ˈdemi"
+        },
+        {
+          "word": "Geard",
+          "uk": "ɡɪəd",
+          "us": "ɡɪrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Demi",
+      "voice": "female",
+      "english": "Is Mrs. Hayley in?",
+      "vietnamese": "Bà Hayley có ở đây không?",
+      "audio": "dictation/toeic/practice-1-conversation-3/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Mrs",
+          "uk": "ˈmɪsɪz",
+          "us": "ˈmɪsɪz"
+        },
+        {
+          "word": "Hayley",
+          "uk": "ˈheɪli",
+          "us": "ˈheɪli"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Demi",
+      "voice": "female",
+      "english": "I'm one of her clients.",
+      "vietnamese": "Tôi là một trong những khách hàng của bà ấy.",
+      "audio": "dictation/toeic/practice-1-conversation-3/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "clients",
+          "uk": "ˈklaɪənts",
+          "us": "ˈklaɪənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "Mrs. Hayley is traveling abroad until the end of next week.",
+      "vietnamese": "Bà Hayley đang đi nước ngoài đến hết tuần sau.",
+      "audio": "dictation/toeic/practice-1-conversation-3/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "traveling",
+          "spelling": "travelling"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Mrs",
+          "uk": "ˈmɪsɪz",
+          "us": "ˈmɪsɪz"
+        },
+        {
+          "word": "Hayley",
+          "uk": "ˈheɪli",
+          "us": "ˈheɪli"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "traveling",
+          "uk": "ˈtrævəlɪŋ",
+          "us": "ˈtrævəlɪŋ"
+        },
+        {
+          "word": "abroad",
+          "uk": "əˈbrɔːd",
+          "us": "əˈbrɔːd"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "Is it urgent?",
+      "vietnamese": "Có việc gì gấp không chị?",
+      "audio": "dictation/toeic/practice-1-conversation-3/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "urgent",
+          "uk": "ˈɜːdʒənt",
+          "us": "ˈɜːrdʒənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "I can try to reach her at the resort.",
+      "vietnamese": "Tôi có thể thử liên lạc với bà ấy ở khu nghỉ dưỡng.",
+      "audio": "dictation/toeic/practice-1-conversation-3/06.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "reach",
+          "uk": "riːtʃ",
+          "us": "riːtʃ"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "resort",
+          "uk": "rɪˈzɔːt",
+          "us": "rɪˈzɔːrt"
+        }
+      ]
+    },
+    {
+      "speaker": "Demi",
+      "voice": "female",
+      "english": "No need for that.",
+      "vietnamese": "Không cần đâu.",
+      "audio": "dictation/toeic/practice-1-conversation-3/07.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Demi",
+      "voice": "female",
+      "english": "I just came by to drop off these documents she asked me to sign.",
+      "vietnamese": "Tôi chỉ ghé qua để gửi mấy giấy tờ bà ấy nhờ tôi ký.",
+      "audio": "dictation/toeic/practice-1-conversation-3/08.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "came",
+          "uk": "keɪm",
+          "us": "keɪm"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "drop",
+          "uk": "drɒp",
+          "us": "drɑːp"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "documents",
+          "uk": "ˈdɒkjumənts",
+          "us": "ˈdɑːkjumənts"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "asked",
+          "uk": "ɑːskt",
+          "us": "æskt"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "sign",
+          "uk": "saɪn",
+          "us": "saɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Demi",
+      "voice": "female",
+      "english": "Can I leave them with you?",
+      "vietnamese": "Tôi để lại chỗ anh được không?",
+      "audio": "dictation/toeic/practice-1-conversation-3/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "leave",
+          "uk": "liːv",
+          "us": "liːv"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "Sure, no problem!",
+      "vietnamese": "Được chứ, không vấn đề gì!",
+      "audio": "dictation/toeic/practice-1-conversation-3/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "I'll let her know you dropped them off and give them to her when she returns.",
+      "vietnamese": "Tôi sẽ báo bà ấy là chị đã gửi và đưa cho bà ấy khi bà ấy về.",
+      "audio": "dictation/toeic/practice-1-conversation-3/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "dropped",
+          "uk": "drɒpt",
+          "us": "drɑːpt"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "returns",
+          "uk": "rɪˈtɜːnz",
+          "us": "rɪˈtɜːrnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "Here's a post-it, can you write down what it's about so she knows?",
+      "vietnamese": "Đây là giấy nhớ, chị ghi lại nội dung để bà ấy biết được không?",
+      "audio": "dictation/toeic/practice-1-conversation-3/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Here's",
+          "uk": "hɪəz",
+          "us": "hɪrz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "post",
+          "uk": "pəʊst",
+          "us": "poʊst"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "write",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "knows",
+          "uk": "nəʊz",
+          "us": "noʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Demi",
+      "voice": "female",
+      "english": "Sure, I'll do that.",
+      "vietnamese": "Được, để tôi ghi.",
+      "audio": "dictation/toeic/practice-1-conversation-3/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    }
+  ]
+}

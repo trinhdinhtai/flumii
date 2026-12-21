@@ -1,0 +1,749 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 1 - Hội thoại 10",
+  "description": "Một khách thuê xe gọi hỏi về chỗ hư hỏng phát hiện trên xe.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "Hello, this is Julie Burton.",
+      "vietnamese": "Xin chào, tôi là Julie Burton.",
+      "audio": "dictation/toeic/practice-1-conversation-10/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Julie",
+          "uk": "ˈdʒuːli",
+          "us": "ˈdʒuːli"
+        },
+        {
+          "word": "Burton",
+          "uk": "ˈbɜːtn",
+          "us": "ˈbɜːrtn"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "I rented a car from your shop.",
+      "vietnamese": "Tôi đã thuê một chiếc xe ở cửa hàng của anh.",
+      "audio": "dictation/toeic/practice-1-conversation-10/02.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "rented",
+          "uk": "ˈrentɪd",
+          "us": "ˈrentɪd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "car",
+          "uk": "kɑː",
+          "us": "kɑːr"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "shop",
+          "uk": "ʃɒp",
+          "us": "ʃɑːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "However, I just found a tear in the driver's seat.",
+      "vietnamese": "Nhưng tôi vừa thấy một vết rách trên ghế lái.",
+      "audio": "dictation/toeic/practice-1-conversation-10/03.mp3",
+      "pronunciations": [
+        {
+          "word": "However",
+          "uk": "haʊˈevə",
+          "us": "haʊˈevər"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "tear",
+          "uk": "teə",
+          "us": "ter"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "driver's",
+          "uk": "ˈdraɪvəz",
+          "us": "ˈdraɪvərz"
+        },
+        {
+          "word": "seat",
+          "uk": "siːt",
+          "us": "siːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "I didn't notice it when I picked up the rental vehicle this morning.",
+      "vietnamese": "Sáng nay lúc nhận xe thuê tôi không để ý.",
+      "audio": "dictation/toeic/practice-1-conversation-10/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "didn't",
+          "spelling": "did not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "didn't",
+          "uk": "ˈdɪdnt",
+          "us": "ˈdɪdnt"
+        },
+        {
+          "word": "notice",
+          "uk": "ˈnəʊtɪs",
+          "us": "ˈnoʊtɪs"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "picked",
+          "uk": "pɪkt",
+          "us": "pɪkt"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "rental",
+          "uk": "ˈrentl",
+          "us": "ˈrentl"
+        },
+        {
+          "word": "vehicle",
+          "uk": "ˈviːəkl",
+          "us": "ˈviːəkl"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "So I'm a bit concerned about whether I might have to pay for any repairs.",
+      "vietnamese": "Nên tôi hơi lo không biết mình có phải trả tiền sửa chữa không.",
+      "audio": "dictation/toeic/practice-1-conversation-10/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "concerned",
+          "uk": "kənˈsɜːnd",
+          "us": "kənˈsɝːnd"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "whether",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "pay",
+          "uk": "peɪ",
+          "us": "peɪ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "repairs",
+          "uk": "rɪˈpeəz",
+          "us": "rɪˈperz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Well, not to worry, Mrs. Burton.",
+      "vietnamese": "À, chị đừng lo, chị Burton.",
+      "audio": "dictation/toeic/practice-1-conversation-10/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "worry",
+          "uk": "ˈwʌri",
+          "us": "ˈwɝːi"
+        },
+        {
+          "word": "Mrs",
+          "uk": "ˈmɪsɪz",
+          "us": "ˈmɪsɪz"
+        },
+        {
+          "word": "Burton",
+          "uk": "ˈbɜːtn",
+          "us": "ˈbɜːrtn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "According to our database,",
+      "vietnamese": "Theo cơ sở dữ liệu của chúng tôi,",
+      "audio": "dictation/toeic/practice-1-conversation-10/07.mp3",
+      "pronunciations": [
+        {
+          "word": "According",
+          "uk": "əˈkɔːdɪŋ",
+          "us": "əˈkɔːrdɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "database",
+          "uk": "ˈdeɪtəbeɪs",
+          "us": "ˈdeɪtəbeɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "your insurance package covers any damage to the vehicle,",
+      "vietnamese": "gói bảo hiểm của chị chi trả mọi hư hỏng của xe,",
+      "audio": "dictation/toeic/practice-1-conversation-10/08.mp3",
+      "pronunciations": [
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "insurance",
+          "uk": "ɪnˈʃʊərəns",
+          "us": "ɪnˈʃʊrəns"
+        },
+        {
+          "word": "package",
+          "uk": "ˈpækɪdʒ",
+          "us": "ˈpækɪdʒ"
+        },
+        {
+          "word": "covers",
+          "uk": "ˈkʌvəz",
+          "us": "ˈkʌvərz"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "damage",
+          "uk": "ˈdæmɪdʒ",
+          "us": "ˈdæmɪdʒ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "vehicle",
+          "uk": "ˈviːəkl",
+          "us": "ˈviːəkl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "so it will reimburse the expenses if needed.",
+      "vietnamese": "nên bảo hiểm sẽ hoàn lại chi phí nếu cần.",
+      "audio": "dictation/toeic/practice-1-conversation-10/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it will",
+          "spelling": "it'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "reimburse",
+          "uk": "ˌriːɪmˈbɜːs",
+          "us": "ˌriːɪmˈbɜːrs"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "expenses",
+          "uk": "ɪkˈspensɪz",
+          "us": "ɪkˈspensɪz"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "needed",
+          "uk": "ˈniːdɪd",
+          "us": "ˈniːdɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "That's great news.",
+      "vietnamese": "Tin tốt quá.",
+      "audio": "dictation/toeic/practice-1-conversation-10/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "news",
+          "uk": "njuːz",
+          "us": "nuːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "One quick question, though,",
+      "vietnamese": "Cho tôi hỏi nhanh một câu,",
+      "audio": "dictation/toeic/practice-1-conversation-10/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "quick",
+          "uk": "kwɪk",
+          "us": "kwɪk"
+        },
+        {
+          "word": "question",
+          "uk": "ˈkwestʃən",
+          "us": "ˈkwestʃən"
+        },
+        {
+          "word": "though",
+          "uk": "ðəʊ",
+          "us": "ðoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "do I need to top off the tank when I return the car tomorrow?",
+      "vietnamese": "khi trả xe vào ngày mai tôi có cần đổ đầy bình xăng không?",
+      "audio": "dictation/toeic/practice-1-conversation-10/12.mp3",
+      "pronunciations": [
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "top",
+          "uk": "tɒp",
+          "us": "tɑːp"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "tank",
+          "uk": "tæŋk",
+          "us": "tæŋk"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "return",
+          "uk": "rɪˈtɜːn",
+          "us": "rɪˈtɝːn"
+        },
+        {
+          "word": "car",
+          "uk": "kɑː",
+          "us": "kɑːr"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Yes, please.",
+      "vietnamese": "Vâng, chị đổ giúp.",
+      "audio": "dictation/toeic/practice-1-conversation-10/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "By the way, there will be some paperwork to get through,",
+      "vietnamese": "Nhân tiện, sẽ có một số giấy tờ cần làm,",
+      "audio": "dictation/toeic/practice-1-conversation-10/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there will",
+          "spelling": "there'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "By",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "paperwork",
+          "uk": "ˈpeɪpəwɜːk",
+          "us": "ˈpeɪpərwɜːrk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "through",
+          "uk": "θruː",
+          "us": "θruː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "so please give yourself enough time.",
+      "vietnamese": "nên chị nhớ dành đủ thời gian nhé.",
+      "audio": "dictation/toeic/practice-1-conversation-10/15.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "yourself",
+          "uk": "jɔːˈself",
+          "us": "jʊrˈself"
+        },
+        {
+          "word": "enough",
+          "uk": "ɪˈnʌf",
+          "us": "ɪˈnʌf"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    }
+  ]
+}

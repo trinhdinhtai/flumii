@@ -1,0 +1,652 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 1 - Hội thoại 8",
+  "description": "Một bệnh nhân gọi đến phòng khám xin dời lịch hẹn sớm hơn.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Tom",
+      "voice": "male",
+      "english": "Hello, this is Tom Barron.",
+      "vietnamese": "Xin chào, tôi là Tom Barron.",
+      "audio": "dictation/toeic/practice-1-conversation-8/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Tom",
+          "uk": "tɒm",
+          "us": "tɑːm"
+        },
+        {
+          "word": "Barron",
+          "uk": "ˈbærən",
+          "us": "ˈbærən"
+        }
+      ]
+    },
+    {
+      "speaker": "Tom",
+      "voice": "male",
+      "english": "I have an appointment with Dr. Coleman at 4 PM tomorrow,",
+      "vietnamese": "Tôi có lịch hẹn với bác sĩ Coleman lúc 4 giờ chiều mai,",
+      "audio": "dictation/toeic/practice-1-conversation-8/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        },
+        {
+          "phrase": "4",
+          "spelling": "four"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "appointment",
+          "uk": "əˈpɔɪntmənt",
+          "us": "əˈpɔɪntmənt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "Dr",
+          "uk": "ˈdɒktə",
+          "us": "ˈdɑːktər"
+        },
+        {
+          "word": "Coleman",
+          "uk": "ˈkəʊlmən",
+          "us": "ˈkoʊlmən"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "PM",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tom",
+      "voice": "male",
+      "english": "but my head has been pounding since yesterday.",
+      "vietnamese": "nhưng từ hôm qua đầu tôi đau như búa bổ.",
+      "audio": "dictation/toeic/practice-1-conversation-8/03.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "head",
+          "uk": "hed",
+          "us": "hed"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "pounding",
+          "uk": "ˈpaʊndɪŋ",
+          "us": "ˈpaʊndɪŋ"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "yesterday",
+          "uk": "ˈjestədeɪ",
+          "us": "ˈjestərdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tom",
+      "voice": "male",
+      "english": "Could you schedule me for this afternoon instead?",
+      "vietnamese": "Chị có thể xếp cho tôi vào chiều nay được không?",
+      "audio": "dictation/toeic/practice-1-conversation-8/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        },
+        {
+          "word": "instead",
+          "uk": "ɪnˈsted",
+          "us": "ɪnˈsted"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "I'm sorry, but Dr. Coleman is out of town for personal reasons.",
+      "vietnamese": "Tôi xin lỗi, nhưng bác sĩ Coleman đi vắng vì việc riêng.",
+      "audio": "dictation/toeic/practice-1-conversation-8/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "Dr",
+          "uk": "ˈdɒktə",
+          "us": "ˈdɑːktər"
+        },
+        {
+          "word": "Coleman",
+          "uk": "ˈkəʊlmən",
+          "us": "ˈkoʊlmən"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "personal",
+          "uk": "ˈpɜːsənl",
+          "us": "ˈpɝːsənl"
+        },
+        {
+          "word": "reasons",
+          "uk": "ˈriːznz",
+          "us": "ˈriːznz"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "The earliest we can schedule you is 8 AM tomorrow.",
+      "vietnamese": "Sớm nhất chúng tôi có thể xếp cho anh là 8 giờ sáng mai.",
+      "audio": "dictation/toeic/practice-1-conversation-8/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "8",
+          "spelling": "eight"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "earliest",
+          "uk": "ˈɜːliɪst",
+          "us": "ˈɝːliɪst"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "AM",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tom",
+      "voice": "male",
+      "english": "I don't think I can wait until tomorrow.",
+      "vietnamese": "Tôi nghĩ mình không đợi đến mai được.",
+      "audio": "dictation/toeic/practice-1-conversation-8/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "wait",
+          "uk": "weɪt",
+          "us": "weɪt"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tom",
+      "voice": "male",
+      "english": "That's why I called in the first place.",
+      "vietnamese": "Vì vậy ngay từ đầu tôi mới gọi.",
+      "audio": "dictation/toeic/practice-1-conversation-8/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "If you don't mind, Dr. Roberto is available.",
+      "vietnamese": "Nếu anh không ngại thì bác sĩ Roberto đang rảnh.",
+      "audio": "dictation/toeic/practice-1-conversation-8/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "mind",
+          "uk": "maɪnd",
+          "us": "maɪnd"
+        },
+        {
+          "word": "Dr",
+          "uk": "ˈdɒktə",
+          "us": "ˈdɑːktər"
+        },
+        {
+          "word": "Roberto",
+          "uk": "rəˈbɜːtəʊ",
+          "us": "rəˈbɜːrtoʊ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "He's our on-call doctor and can see patients.",
+      "vietnamese": "Ông ấy là bác sĩ trực và có thể khám bệnh.",
+      "audio": "dictation/toeic/practice-1-conversation-8/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "He's",
+          "spelling": "He is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "He's",
+          "uk": "hiːz",
+          "us": "hiːz"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "doctor",
+          "uk": "ˈdɒktə",
+          "us": "ˈdɑːktər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "patients",
+          "uk": "ˈpeɪʃnts",
+          "us": "ˈpeɪʃnts"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "There's an opening at 2 PM today.",
+      "vietnamese": "Hôm nay còn một chỗ trống lúc 2 giờ chiều.",
+      "audio": "dictation/toeic/practice-1-conversation-8/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There's",
+          "spelling": "There is"
+        },
+        {
+          "phrase": "2",
+          "spelling": "two"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "opening",
+          "uk": "ˈəʊpnɪŋ",
+          "us": "ˈoʊpnɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "PM",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Would you like to see him?",
+      "vietnamese": "Anh có muốn gặp ông ấy không?",
+      "audio": "dictation/toeic/practice-1-conversation-8/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "him",
+          "uk": "hɪm",
+          "us": "hɪm"
+        }
+      ]
+    }
+  ]
+}
