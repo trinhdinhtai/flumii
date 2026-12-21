@@ -96,6 +96,16 @@ describe("Dictation Lesson import", () => {
     expect(await lessons()).toHaveLength(1);
   });
 
+  it("names the files whose lesson an import would create, keeping one it cannot read for the import to refuse", async () => {
+    const { core } = await setUp();
+    await core.importDictationLessons([lessonFile()], AUDIO);
+    const same = lessonFile({ title: " TUYẾT  ĐẦU MÙA " });
+    const other = lessonFile({ title: "Khác" }, "content/dictation/short-stories/other.json");
+    const unread: ContentFile = { source: "content/dictation/broken.json", content: { title: "Không có bộ" } };
+
+    expect(await core.dictationLessonFilesToCreate([same, other, unread])).toEqual([other, unread]);
+  });
+
   it("skips a lesson whose title starts with a capital the database's lower() leaves alone, as Đ", async () => {
     const { core, lessons, useCCollationForLessonTitles } = await setUp();
     await useCCollationForLessonTitles();
