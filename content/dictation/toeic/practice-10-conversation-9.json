@@ -1,0 +1,927 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 10 - Hội thoại 9",
+  "description": "Khách quen giảm số lượng đặt hàng, hai nhân viên bàn có nên miễn phí đổi đơn không.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Hi, Sarah. Alexandria Madden just called about her recent order.",
+      "vietnamese": "Chào Sarah. Alexandria Madden vừa gọi về đơn hàng gần đây của bà ấy.",
+      "audio": "dictation/toeic/practice-10-conversation-9/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Sarah",
+          "uk": "ˈseərə",
+          "us": "ˈserə"
+        },
+        {
+          "word": "Alexandria",
+          "uk": "ˌælɪɡˈzɑːndriə",
+          "us": "ˌælɪɡˈzændriə"
+        },
+        {
+          "word": "Madden",
+          "uk": "ˈmædn",
+          "us": "ˈmædn"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "recent",
+          "uk": "ˈriːsnt",
+          "us": "ˈriːsnt"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "Oh, I saw her order came in.",
+      "vietnamese": "Ồ, tôi thấy đơn của bà ấy rồi.",
+      "audio": "dictation/toeic/practice-10-conversation-9/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "saw",
+          "uk": "sɔː",
+          "us": "sɑː"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "came",
+          "uk": "keɪm",
+          "us": "keɪm"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "She ordered fifty crates of soda water, for her restaurant, right?",
+      "vietnamese": "Bà ấy đặt năm mươi thùng nước soda cho nhà hàng, đúng không?",
+      "audio": "dictation/toeic/practice-10-conversation-9/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "fifty",
+          "spelling": "50"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "ordered",
+          "uk": "ˈɔːdəd",
+          "us": "ˈɔːrdərd"
+        },
+        {
+          "word": "fifty",
+          "uk": "ˈfɪfti",
+          "us": "ˈfɪfti"
+        },
+        {
+          "word": "crates",
+          "uk": "kreɪts",
+          "us": "kreɪts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "soda",
+          "uk": "ˈsəʊdə",
+          "us": "ˈsoʊdə"
+        },
+        {
+          "word": "water",
+          "uk": "ˈwɔːtə",
+          "us": "ˈwɑːt̬ɚ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "restaurant",
+          "uk": "ˈrestrɒnt",
+          "us": "ˈrestərɑːnt"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Yes, that was her original order.",
+      "vietnamese": "Đúng, đó là đơn ban đầu.",
+      "audio": "dictation/toeic/practice-10-conversation-9/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "original",
+          "uk": "əˈrɪdʒənl",
+          "us": "əˈrɪdʒənl"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "She had a big event cancelled,",
+      "vietnamese": "Bà ấy bị hủy một sự kiện lớn,",
+      "audio": "dictation/toeic/practice-10-conversation-9/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "She had",
+          "spelling": "She'd"
+        },
+        {
+          "phrase": "cancelled",
+          "spelling": "canceled"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "big",
+          "uk": "bɪɡ",
+          "us": "bɪɡ"
+        },
+        {
+          "word": "event",
+          "uk": "ɪˈvent",
+          "us": "ɪˈvent"
+        },
+        {
+          "word": "cancelled",
+          "uk": "ˈkænsld",
+          "us": "ˈkænsld"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "so now she only needs twenty crates.",
+      "vietnamese": "nên giờ chỉ cần hai mươi thùng.",
+      "audio": "dictation/toeic/practice-10-conversation-9/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "twenty",
+          "spelling": "20"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "needs",
+          "uk": "niːdz",
+          "us": "niːdz"
+        },
+        {
+          "word": "twenty",
+          "uk": "ˈtwenti",
+          "us": "ˈtwenti"
+        },
+        {
+          "word": "crates",
+          "uk": "kreɪts",
+          "us": "kreɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "We normally charge a change fee once the order has been placed,",
+      "vietnamese": "Thường thì chúng ta tính phí đổi đơn khi đơn đã được đặt,",
+      "audio": "dictation/toeic/practice-10-conversation-9/07.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "normally",
+          "uk": "ˈnɔːməli",
+          "us": "ˈnɔːrməli"
+        },
+        {
+          "word": "charge",
+          "uk": "tʃɑːdʒ",
+          "us": "tʃɑːrdʒ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        },
+        {
+          "word": "fee",
+          "uk": "fiː",
+          "us": "fiː"
+        },
+        {
+          "word": "once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "placed",
+          "uk": "pleɪst",
+          "us": "pleɪst"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "but I wasn't sure if we should waive the fee,",
+      "vietnamese": "nhưng tôi không chắc có nên miễn phí không,",
+      "audio": "dictation/toeic/practice-10-conversation-9/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wasn't",
+          "spelling": "was not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "wasn't",
+          "uk": "ˈwɒznt",
+          "us": "ˈwʌznt"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "waive",
+          "uk": "weɪv",
+          "us": "weɪv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fee",
+          "uk": "fiː",
+          "us": "fiː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "since she's been a loyal customer for many years.",
+      "vietnamese": "vì bà ấy là khách quen nhiều năm rồi.",
+      "audio": "dictation/toeic/practice-10-conversation-9/09.mp3",
+      "pronunciations": [
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "she's",
+          "uk": "ʃiːz",
+          "us": "ʃiːz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "loyal",
+          "uk": "ˈlɔɪəl",
+          "us": "ˈlɔɪəl"
+        },
+        {
+          "word": "customer",
+          "uk": "ˈkʌstəmə",
+          "us": "ˈkʌstəmər"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "Well, I have known her for fifteen years and I've never known her to change an order.",
+      "vietnamese": "À, tôi quen bà ấy mười lăm năm và chưa từng thấy bà ấy đổi đơn.",
+      "audio": "dictation/toeic/practice-10-conversation-9/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        },
+        {
+          "phrase": "fifteen",
+          "spelling": "15"
+        },
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "known",
+          "uk": "nəʊn",
+          "us": "noʊn"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "fifteen",
+          "uk": "ˌfɪfˈtiːn",
+          "us": "ˌfɪfˈtiːn"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "I think we should waive the fee.",
+      "vietnamese": "Tôi nghĩ chúng ta nên miễn phí.",
+      "audio": "dictation/toeic/practice-10-conversation-9/11.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "waive",
+          "uk": "weɪv",
+          "us": "weɪv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fee",
+          "uk": "fiː",
+          "us": "fiː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Okay. Do you think I need to check with our superior?",
+      "vietnamese": "Được. Chị có nghĩ tôi cần hỏi cấp trên không?",
+      "audio": "dictation/toeic/practice-10-conversation-9/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "superior",
+          "uk": "suːˈpɪəriə",
+          "us": "suːˈpɪriər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "I don't want to get in trouble.",
+      "vietnamese": "Tôi không muốn gặp rắc rối.",
+      "audio": "dictation/toeic/practice-10-conversation-9/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "trouble",
+          "uk": "ˈtrʌbl",
+          "us": "ˈtrʌbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "No, I have the authority to waive fees.",
+      "vietnamese": "Không cần, tôi có quyền miễn phí.",
+      "audio": "dictation/toeic/practice-10-conversation-9/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "authority",
+          "uk": "ɔːˈθɒrəti",
+          "us": "əˈθɔːrəti"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "waive",
+          "uk": "weɪv",
+          "us": "weɪv"
+        },
+        {
+          "word": "fees",
+          "uk": "fiːz",
+          "us": "fiːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Okay, great.",
+      "vietnamese": "Được, tuyệt quá.",
+      "audio": "dictation/toeic/practice-10-conversation-9/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "I will let Ms. Madden know, I'm sure she will be pleased.",
+      "vietnamese": "Tôi sẽ báo cho bà Madden, chắc chắn bà ấy sẽ vui.",
+      "audio": "dictation/toeic/practice-10-conversation-9/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        },
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "she will",
+          "spelling": "she'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "Ms",
+          "uk": "mɪz",
+          "us": "mɪz"
+        },
+        {
+          "word": "Madden",
+          "uk": "ˈmædn",
+          "us": "ˈmædn"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "pleased",
+          "uk": "pliːzd",
+          "us": "pliːzd"
+        }
+      ]
+    }
+  ]
+}
