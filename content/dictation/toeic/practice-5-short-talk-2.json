@@ -1,0 +1,962 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 5 - Bài nói ngắn 2",
+  "description": "Trưởng phòng nhân sự thông báo mở văn phòng mới và mời nhân viên chuyển công tác.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "Good afternoon.",
+      "vietnamese": "Chào buổi chiều.",
+      "audio": "dictation/toeic/practice-5-short-talk-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "I am Mike Powers, the Head of Human Resources.",
+      "vietnamese": "Tôi là Mike Powers, trưởng phòng Nhân sự.",
+      "audio": "dictation/toeic/practice-5-short-talk-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "Mike",
+          "uk": "maɪk",
+          "us": "maɪk"
+        },
+        {
+          "word": "Powers",
+          "uk": "ˈpaʊəz",
+          "us": "ˈpaʊərz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Head",
+          "uk": "hed",
+          "us": "hed"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Human",
+          "uk": "ˈhjuːmən",
+          "us": "ˈhjuːmən"
+        },
+        {
+          "word": "Resources",
+          "uk": "rɪˈzɔːsɪz",
+          "us": "ˈriːsɔːrsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "I know there have been rumors about Buzz Marketing opening an office in California,",
+      "vietnamese": "Tôi biết có tin đồn về việc Buzz Marketing mở văn phòng ở California,",
+      "audio": "dictation/toeic/practice-5-short-talk-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "rumors",
+          "spelling": "rumours"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "rumors",
+          "uk": "ˈruːməz",
+          "us": "ˈruːmərz"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "Buzz",
+          "uk": "bʌz",
+          "us": "bʌz"
+        },
+        {
+          "word": "Marketing",
+          "uk": "ˈmɑːkɪtɪŋ",
+          "us": "ˈmɑːrkɪtɪŋ"
+        },
+        {
+          "word": "opening",
+          "uk": "ˈəʊpnɪŋ",
+          "us": "ˈoʊpnɪŋ"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "California",
+          "uk": "ˌkælɪˈfɔːniə",
+          "us": "ˌkælɪˈfɔːrniə"
+        }
+      ]
+    },
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "and I am here to let you know it is true.",
+      "vietnamese": "và tôi ở đây để xác nhận điều đó là thật.",
+      "audio": "dictation/toeic/practice-5-short-talk-2/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        },
+        {
+          "phrase": "it is",
+          "spelling": "it's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "true",
+          "uk": "truː",
+          "us": "truː"
+        }
+      ]
+    },
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "I will be relocating to Los Angeles for the opening of the office in April",
+      "vietnamese": "Tôi sẽ chuyển đến Los Angeles để khai trương văn phòng vào tháng Tư",
+      "audio": "dictation/toeic/practice-5-short-talk-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "relocating",
+          "uk": "ˌriːləʊˈkeɪtɪŋ",
+          "us": "ˌriːˈloʊkeɪtɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Los",
+          "uk": "lɒs",
+          "us": "lɔːs"
+        },
+        {
+          "word": "Angeles",
+          "uk": "ˈændʒəliːz",
+          "us": "ˈændʒələs"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "opening",
+          "uk": "ˈəʊpnɪŋ",
+          "us": "ˈoʊpnɪŋ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "April",
+          "uk": "ˈeɪprəl",
+          "us": "ˈeɪprəl"
+        }
+      ]
+    },
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "and will be in charge of hiring for the branch.",
+      "vietnamese": "và phụ trách tuyển dụng cho chi nhánh.",
+      "audio": "dictation/toeic/practice-5-short-talk-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "charge",
+          "uk": "tʃɑːdʒ",
+          "us": "tʃɑːrdʒ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "hiring",
+          "uk": "ˈhaɪərɪŋ",
+          "us": "ˈhaɪrɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "branch",
+          "uk": "brɑːntʃ",
+          "us": "bræntʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "Today, I am here to see if any of you are interested in relocating to California",
+      "vietnamese": "Hôm nay tôi đến để xem có ai trong các bạn muốn chuyển đến California",
+      "audio": "dictation/toeic/practice-5-short-talk-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        },
+        {
+          "phrase": "you are",
+          "spelling": "you're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "relocating",
+          "uk": "ˌriːləʊˈkeɪtɪŋ",
+          "us": "ˌriːˈloʊkeɪtɪŋ"
+        },
+        {
+          "word": "California",
+          "uk": "ˌkælɪˈfɔːniə",
+          "us": "ˌkælɪˈfɔːrniə"
+        }
+      ]
+    },
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "to help open and lead the office.",
+      "vietnamese": "để giúp mở và điều hành văn phòng không.",
+      "audio": "dictation/toeic/practice-5-short-talk-2/08.mp3",
+      "pronunciations": [
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "open",
+          "uk": "ˈəʊpən",
+          "us": "ˈoʊpən"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "lead",
+          "uk": "liːd",
+          "us": "liːd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "I would like to hire all senior roles from within the company,",
+      "vietnamese": "Tôi muốn tuyển tất cả các vị trí cấp cao từ trong nội bộ công ty,",
+      "audio": "dictation/toeic/practice-5-short-talk-2/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I would",
+          "spelling": "I'd"
+        },
+        {
+          "phrase": "senior",
+          "spelling": "sr"
+        },
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hire",
+          "uk": "ˈhaɪə",
+          "us": "ˈhaɪər"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "senior",
+          "uk": "ˈsiːniə",
+          "us": "ˈsiːniər"
+        },
+        {
+          "word": "roles",
+          "uk": "rəʊlz",
+          "us": "roʊlz"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "within",
+          "uk": "wɪˈðɪn",
+          "us": "wɪˈðɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        }
+      ]
+    },
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "so it is a great opportunity to advance your career.",
+      "vietnamese": "nên đây là cơ hội tuyệt vời để các bạn thăng tiến.",
+      "audio": "dictation/toeic/practice-5-short-talk-2/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it is",
+          "spelling": "it's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "opportunity",
+          "uk": "ˌɒpəˈtjuːnəti",
+          "us": "ˌɑːpərˈtuːnəti"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "advance",
+          "uk": "ədˈvɑːns",
+          "us": "ədˈvæns"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "career",
+          "uk": "kəˈrɪə",
+          "us": "kəˈrɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "If you are interested, you'll complete a short interview about our company policies,",
+      "vietnamese": "Nếu quan tâm, các bạn sẽ làm một buổi phỏng vấn ngắn về chính sách công ty,",
+      "audio": "dictation/toeic/practice-5-short-talk-2/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you are",
+          "spelling": "you're"
+        },
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        },
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "complete",
+          "uk": "kəmˈpliːt",
+          "us": "kəmˈpliːt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "short",
+          "uk": "ʃɔːt",
+          "us": "ʃɔːrt"
+        },
+        {
+          "word": "interview",
+          "uk": "ˈɪntəvjuː",
+          "us": "ˈɪntərvjuː"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "policies",
+          "uk": "ˈpɒləsiz",
+          "us": "ˈpɑːləsiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "with the plan to start training at the beginning of the year, in January.",
+      "vietnamese": "với kế hoạch bắt đầu đào tạo vào đầu năm, tháng Một.",
+      "audio": "dictation/toeic/practice-5-short-talk-2/12.mp3",
+      "pronunciations": [
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "plan",
+          "uk": "plæn",
+          "us": "plæn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "beginning",
+          "uk": "bɪˈɡɪnɪŋ",
+          "us": "bɪˈɡɪnɪŋ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "January",
+          "uk": "ˈdʒænjuəri",
+          "us": "ˈdʒænjueri"
+        }
+      ]
+    },
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "If you would like to be considered for a role,",
+      "vietnamese": "Nếu muốn được xem xét cho một vị trí,",
+      "audio": "dictation/toeic/practice-5-short-talk-2/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you would",
+          "spelling": "You'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "considered",
+          "uk": "kənˈsɪdəd",
+          "us": "kənˈsɪdərd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "role",
+          "uk": "rəʊl",
+          "us": "roʊl"
+        }
+      ]
+    },
+    {
+      "speaker": "Mike",
+      "voice": "male",
+      "english": "please email your resume to california@buzzmarketing.com by November 29th.",
+      "vietnamese": "vui lòng gửi sơ yếu lý lịch đến california@buzzmarketing.com trước ngày 29 tháng Mười Một.",
+      "audio": "dictation/toeic/practice-5-short-talk-2/14.mp3",
+      "pronunciations": [
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "resume",
+          "uk": "ˈrezjumeɪ",
+          "us": "ˈrezəmeɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "california",
+          "uk": "ˌkælɪˈfɔːniə",
+          "us": "ˌkælɪˈfɔːrniə"
+        },
+        {
+          "word": "buzzmarketing",
+          "uk": "ˌbʌzˈmɑːkɪtɪŋ",
+          "us": "ˌbʌzˈmɑːrkɪtɪŋ"
+        },
+        {
+          "word": "com",
+          "uk": "kɒm",
+          "us": "kɑːm"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "November",
+          "uk": "nəʊˈvembə",
+          "us": "noʊˈvembɚ"
+        },
+        {
+          "word": "29th",
+          "uk": "ˌtwentiˈnaɪnθ",
+          "us": "ˌtwentiˈnaɪnθ"
+        }
+      ]
+    }
+  ]
+}
