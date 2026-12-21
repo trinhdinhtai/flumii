@@ -1,0 +1,1269 @@
+{
+  "collection": "danh-van-ten",
+  "title": "Tên động vật",
+  "description": "Nghe đánh vần từng chữ cái rồi gõ lại 73 tên con vật thường gặp, từ trình độ A1 đến B2.",
+  "level": "A2",
+  "lines": [
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "cat",
+      "vietnamese": "con mèo",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-01.mp3",
+        "us": "dictation/spelling-names/animal-names/us-01.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "cat",
+          "uk": "kæt",
+          "us": "kæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "chicken",
+      "vietnamese": "con gà",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-02.mp3",
+        "us": "dictation/spelling-names/animal-names/us-02.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "chicken",
+          "uk": "ˈtʃɪkɪn",
+          "us": "ˈtʃɪkɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "cow",
+      "vietnamese": "con bò cái",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-03.mp3",
+        "us": "dictation/spelling-names/animal-names/us-03.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "cow",
+          "uk": "kaʊ",
+          "us": "kaʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "dog",
+      "vietnamese": "con chó",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-04.mp3",
+        "us": "dictation/spelling-names/animal-names/us-04.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "dog",
+          "uk": "dɒɡ",
+          "us": "dɔːɡ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "elephant",
+      "vietnamese": "con voi",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-05.mp3",
+        "us": "dictation/spelling-names/animal-names/us-05.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "elephant",
+          "uk": "ˈelɪfənt",
+          "us": "ˈɛlɪfənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "horse",
+      "vietnamese": "con ngựa",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-06.mp3",
+        "us": "dictation/spelling-names/animal-names/us-06.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "horse",
+          "uk": "hɔːs",
+          "us": "hɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "lion",
+      "vietnamese": "con sư tử",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-07.mp3",
+        "us": "dictation/spelling-names/animal-names/us-07.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "lion",
+          "uk": "ˈlaɪən",
+          "us": "ˈlaɪən"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "mouse",
+      "vietnamese": "con chuột nhắt",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-08.mp3",
+        "us": "dictation/spelling-names/animal-names/us-08.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "mouse",
+          "uk": "maʊs",
+          "us": "maʊs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "pig",
+      "vietnamese": "con lợn",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-09.mp3",
+        "us": "dictation/spelling-names/animal-names/us-09.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "pig",
+          "uk": "pɪɡ",
+          "us": "pɪɡ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "sheep",
+      "vietnamese": "con cừu",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-10.mp3",
+        "us": "dictation/spelling-names/animal-names/us-10.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "sheep",
+          "uk": "ʃiːp",
+          "us": "ʃiːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "snake",
+      "vietnamese": "con rắn",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-11.mp3",
+        "us": "dictation/spelling-names/animal-names/us-11.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "snake",
+          "uk": "sneɪk",
+          "us": "sneɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "bear",
+      "vietnamese": "con gấu",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-12.mp3",
+        "us": "dictation/spelling-names/animal-names/us-12.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "bear",
+          "uk": "beə",
+          "us": "bɛr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "duck",
+      "vietnamese": "con vịt",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-13.mp3",
+        "us": "dictation/spelling-names/animal-names/us-13.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "duck",
+          "uk": "dʌk",
+          "us": "dʌk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "fly",
+      "vietnamese": "con ruồi",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-14.mp3",
+        "us": "dictation/spelling-names/animal-names/us-14.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "fly",
+          "uk": "flaɪ",
+          "us": "flaɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "frog",
+      "vietnamese": "con ếch",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-15.mp3",
+        "us": "dictation/spelling-names/animal-names/us-15.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "frog",
+          "uk": "frɒɡ",
+          "us": "frɑːɡ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "lamb",
+      "vietnamese": "con cừu non",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-16.mp3",
+        "us": "dictation/spelling-names/animal-names/us-16.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "lamb",
+          "uk": "læm",
+          "us": "læm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "monkey",
+      "vietnamese": "con khỉ",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-17.mp3",
+        "us": "dictation/spelling-names/animal-names/us-17.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "monkey",
+          "uk": "ˈmʌŋki",
+          "us": "ˈmʌŋki"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "penguin",
+      "vietnamese": "chim cánh cụt",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-18.mp3",
+        "us": "dictation/spelling-names/animal-names/us-18.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "penguin",
+          "uk": "ˈpeŋɡwɪn",
+          "us": "ˈpɛŋɡwɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "rabbit",
+      "vietnamese": "con thỏ",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-19.mp3",
+        "us": "dictation/spelling-names/animal-names/us-19.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "rabbit",
+          "uk": "ˈræbɪt",
+          "us": "ˈræbɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "shark",
+      "vietnamese": "cá mập",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-20.mp3",
+        "us": "dictation/spelling-names/animal-names/us-20.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "shark",
+          "uk": "ʃɑːk",
+          "us": "ʃɑːrk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "spider",
+      "vietnamese": "con nhện",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-21.mp3",
+        "us": "dictation/spelling-names/animal-names/us-21.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "spider",
+          "uk": "ˈspaɪdə",
+          "us": "ˈspaɪdər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "tiger",
+      "vietnamese": "con hổ",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-22.mp3",
+        "us": "dictation/spelling-names/animal-names/us-22.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "tiger",
+          "uk": "ˈtaɪɡə",
+          "us": "ˈtaɪɡər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "whale",
+      "vietnamese": "cá voi",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-23.mp3",
+        "us": "dictation/spelling-names/animal-names/us-23.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "whale",
+          "uk": "weɪl",
+          "us": "weɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "ant",
+      "vietnamese": "con kiến",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-24.mp3",
+        "us": "dictation/spelling-names/animal-names/us-24.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "ant",
+          "uk": "ænt",
+          "us": "ænt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "bee",
+      "vietnamese": "con ong",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-25.mp3",
+        "us": "dictation/spelling-names/animal-names/us-25.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "bee",
+          "uk": "biː",
+          "us": "biː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "bull",
+      "vietnamese": "con bò đực",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-26.mp3",
+        "us": "dictation/spelling-names/animal-names/us-26.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "bull",
+          "uk": "bʊl",
+          "us": "bʊl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "butterfly",
+      "vietnamese": "con bướm",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-27.mp3",
+        "us": "dictation/spelling-names/animal-names/us-27.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "butterfly",
+          "uk": "ˈbʌtəflaɪ",
+          "us": "ˈbʌtərflaɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "camel",
+      "vietnamese": "con lạc đà",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-28.mp3",
+        "us": "dictation/spelling-names/animal-names/us-28.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "camel",
+          "uk": "ˈkæml",
+          "us": "ˈkæml"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "crocodile",
+      "vietnamese": "cá sấu",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-29.mp3",
+        "us": "dictation/spelling-names/animal-names/us-29.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "crocodile",
+          "uk": "ˈkrɒkədaɪl",
+          "us": "ˈkrɑːkədaɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "dolphin",
+      "vietnamese": "cá heo",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-30.mp3",
+        "us": "dictation/spelling-names/animal-names/us-30.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "dolphin",
+          "uk": "ˈdɒlfɪn",
+          "us": "ˈdɑːlfɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "fox",
+      "vietnamese": "con cáo",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-31.mp3",
+        "us": "dictation/spelling-names/animal-names/us-31.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "fox",
+          "uk": "fɒks",
+          "us": "fɑːks"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "goat",
+      "vietnamese": "con dê",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-32.mp3",
+        "us": "dictation/spelling-names/animal-names/us-32.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "goat",
+          "uk": "ɡəʊt",
+          "us": "ɡoʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "guinea pig",
+      "vietnamese": "chuột lang",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-33.mp3",
+        "us": "dictation/spelling-names/animal-names/us-33.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "guinea",
+          "uk": "ˈɡɪni",
+          "us": "ˈɡɪni"
+        },
+        {
+          "word": "pig",
+          "uk": "pɪɡ",
+          "us": "pɪɡ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "hamster",
+      "vietnamese": "chuột hamster",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-34.mp3",
+        "us": "dictation/spelling-names/animal-names/us-34.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "hamster",
+          "uk": "ˈhæmstə",
+          "us": "ˈhæmstər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "mosquito",
+      "vietnamese": "con muỗi",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-35.mp3",
+        "us": "dictation/spelling-names/animal-names/us-35.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "mosquito",
+          "uk": "məˈskiːtəʊ",
+          "us": "məˈskiːtoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "salmon",
+      "vietnamese": "cá hồi",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-36.mp3",
+        "us": "dictation/spelling-names/animal-names/us-36.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "salmon",
+          "uk": "ˈsæmən",
+          "us": "ˈsæmən"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "turkey",
+      "vietnamese": "gà tây",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-37.mp3",
+        "us": "dictation/spelling-names/animal-names/us-37.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "turkey",
+          "uk": "ˈtɜːki",
+          "us": "ˈtɜːrki"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "wolf",
+      "vietnamese": "chó sói",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-38.mp3",
+        "us": "dictation/spelling-names/animal-names/us-38.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "wolf",
+          "uk": "wʊlf",
+          "us": "wʊlf"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "ape",
+      "vietnamese": "vượn người",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-39.mp3",
+        "us": "dictation/spelling-names/animal-names/us-39.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "ape",
+          "uk": "eɪp",
+          "us": "eɪp"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "blackbird",
+      "vietnamese": "chim hoét đen",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-40.mp3",
+        "us": "dictation/spelling-names/animal-names/us-40.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "blackbird",
+          "uk": "ˈblækbɜːd",
+          "us": "ˈblækbɜːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "cheetah",
+      "vietnamese": "báo săn",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-41.mp3",
+        "us": "dictation/spelling-names/animal-names/us-41.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "cheetah",
+          "uk": "ˈtʃiːtə",
+          "us": "ˈtʃiːtə"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "crab",
+      "vietnamese": "con cua",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-42.mp3",
+        "us": "dictation/spelling-names/animal-names/us-42.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "crab",
+          "uk": "kræb",
+          "us": "kræb"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "deer",
+      "vietnamese": "con hươu",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-43.mp3",
+        "us": "dictation/spelling-names/animal-names/us-43.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "deer",
+          "uk": "dɪə",
+          "us": "dɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "dinosaur",
+      "vietnamese": "khủng long",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-44.mp3",
+        "us": "dictation/spelling-names/animal-names/us-44.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "dinosaur",
+          "uk": "ˈdaɪnəsɔː",
+          "us": "ˈdaɪnəsɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "donkey",
+      "vietnamese": "con lừa",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-45.mp3",
+        "us": "dictation/spelling-names/animal-names/us-45.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "donkey",
+          "uk": "ˈdɒŋki",
+          "us": "ˈdɑːŋki"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "eagle",
+      "vietnamese": "đại bàng",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-46.mp3",
+        "us": "dictation/spelling-names/animal-names/us-46.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "eagle",
+          "uk": "ˈiːɡl",
+          "us": "ˈiːɡl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "giraffe",
+      "vietnamese": "hươu cao cổ",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-47.mp3",
+        "us": "dictation/spelling-names/animal-names/us-47.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "giraffe",
+          "uk": "dʒəˈrɑːf",
+          "us": "dʒəˈræf"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "golden eagle",
+      "vietnamese": "đại bàng vàng",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-48.mp3",
+        "us": "dictation/spelling-names/animal-names/us-48.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "golden",
+          "uk": "ˈɡəʊldən",
+          "us": "ˈɡoʊldən"
+        },
+        {
+          "word": "eagle",
+          "uk": "ˈiːɡl",
+          "us": "ˈiːɡl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "goldfish",
+      "vietnamese": "cá vàng",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-49.mp3",
+        "us": "dictation/spelling-names/animal-names/us-49.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "goldfish",
+          "uk": "ˈɡəʊldfɪʃ",
+          "us": "ˈɡoʊldfɪʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "goose",
+      "vietnamese": "con ngỗng",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-50.mp3",
+        "us": "dictation/spelling-names/animal-names/us-50.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "goose",
+          "uk": "ɡuːs",
+          "us": "ɡuːs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "jellyfish",
+      "vietnamese": "con sứa",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-51.mp3",
+        "us": "dictation/spelling-names/animal-names/us-51.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "jellyfish",
+          "uk": "ˈdʒelifɪʃ",
+          "us": "ˈdʒɛlifɪʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "kangaroo",
+      "vietnamese": "chuột túi",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-52.mp3",
+        "us": "dictation/spelling-names/animal-names/us-52.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "kangaroo",
+          "uk": "ˌkæŋɡəˈruː",
+          "us": "ˌkæŋɡəˈruː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "kitten",
+      "vietnamese": "mèo con",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-53.mp3",
+        "us": "dictation/spelling-names/animal-names/us-53.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "kitten",
+          "uk": "ˈkɪtn",
+          "us": "ˈkɪtn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "leopard",
+      "vietnamese": "báo hoa mai",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-54.mp3",
+        "us": "dictation/spelling-names/animal-names/us-54.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "leopard",
+          "uk": "ˈlepəd",
+          "us": "ˈlɛpərd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "owl",
+      "vietnamese": "con cú",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-55.mp3",
+        "us": "dictation/spelling-names/animal-names/us-55.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "owl",
+          "uk": "aʊl",
+          "us": "aʊl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "oyster",
+      "vietnamese": "con hàu",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-56.mp3",
+        "us": "dictation/spelling-names/animal-names/us-56.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "oyster",
+          "uk": "ˈɔɪstə",
+          "us": "ˈɔɪstər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "parrot",
+      "vietnamese": "con vẹt",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-57.mp3",
+        "us": "dictation/spelling-names/animal-names/us-57.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "parrot",
+          "uk": "ˈpærət",
+          "us": "ˈpærət"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "pigeon",
+      "vietnamese": "chim bồ câu",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-58.mp3",
+        "us": "dictation/spelling-names/animal-names/us-58.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "pigeon",
+          "uk": "ˈpɪdʒɪn",
+          "us": "ˈpɪdʒɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "polar bear",
+      "vietnamese": "gấu Bắc Cực",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-59.mp3",
+        "us": "dictation/spelling-names/animal-names/us-59.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "polar",
+          "uk": "ˈpəʊlə",
+          "us": "ˈpoʊlər"
+        },
+        {
+          "word": "bear",
+          "uk": "beə",
+          "us": "bɛr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "prawn",
+      "vietnamese": "tôm he",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-60.mp3",
+        "us": "dictation/spelling-names/animal-names/us-60.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "prawn",
+          "uk": "prɔːn",
+          "us": "prɔːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "puppy",
+      "vietnamese": "chó con",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-61.mp3",
+        "us": "dictation/spelling-names/animal-names/us-61.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "puppy",
+          "uk": "ˈpʌpi",
+          "us": "ˈpʌpi"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "rat",
+      "vietnamese": "con chuột cống",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-62.mp3",
+        "us": "dictation/spelling-names/animal-names/us-62.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "rat",
+          "uk": "ræt",
+          "us": "ræt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "reindeer",
+      "vietnamese": "tuần lộc",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-63.mp3",
+        "us": "dictation/spelling-names/animal-names/us-63.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "reindeer",
+          "uk": "ˈreɪndɪə",
+          "us": "ˈreɪndɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "seal",
+      "vietnamese": "hải cẩu",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-64.mp3",
+        "us": "dictation/spelling-names/animal-names/us-64.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "seal",
+          "uk": "siːl",
+          "us": "siːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "sea turtle",
+      "vietnamese": "rùa biển",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-65.mp3",
+        "us": "dictation/spelling-names/animal-names/us-65.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "sea",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "turtle",
+          "uk": "ˈtɜːtl",
+          "us": "ˈtɜːrtl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "shrimp",
+      "vietnamese": "con tôm",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-66.mp3",
+        "us": "dictation/spelling-names/animal-names/us-66.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "shrimp",
+          "uk": "ʃrɪmp",
+          "us": "ʃrɪmp"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "snail",
+      "vietnamese": "ốc sên",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-67.mp3",
+        "us": "dictation/spelling-names/animal-names/us-67.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "snail",
+          "uk": "sneɪl",
+          "us": "sneɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "squirrel",
+      "vietnamese": "con sóc",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-68.mp3",
+        "us": "dictation/spelling-names/animal-names/us-68.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "squirrel",
+          "uk": "ˈskwɪrəl",
+          "us": "ˈskwɜːrəl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "tortoise",
+      "vietnamese": "rùa cạn",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-69.mp3",
+        "us": "dictation/spelling-names/animal-names/us-69.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "tortoise",
+          "uk": "ˈtɔːtəs",
+          "us": "ˈtɔːrtəs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "tuna",
+      "vietnamese": "cá ngừ",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-70.mp3",
+        "us": "dictation/spelling-names/animal-names/us-70.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "tuna",
+          "uk": "ˈtjuːnə",
+          "us": "ˈtuːnə"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "wasp",
+      "vietnamese": "ong bắp cày",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-71.mp3",
+        "us": "dictation/spelling-names/animal-names/us-71.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "wasp",
+          "uk": "wɒsp",
+          "us": "wɑːsp"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "worm",
+      "vietnamese": "con giun",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-72.mp3",
+        "us": "dictation/spelling-names/animal-names/us-72.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "worm",
+          "uk": "wɜːm",
+          "us": "wɜːrm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc",
+      "voice": "female",
+      "english": "zebra",
+      "vietnamese": "ngựa vằn",
+      "audio": {
+        "uk": "dictation/spelling-names/animal-names/uk-73.mp3",
+        "us": "dictation/spelling-names/animal-names/us-73.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "zebra",
+          "uk": "ˈzebrə",
+          "us": "ˈziːbrə"
+        }
+      ]
+    }
+  ]
+}
