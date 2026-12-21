@@ -1,0 +1,734 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 6 - Bài nói ngắn 3",
+  "description": "Nhân viên trên tàu thông báo đường ray bị chặn do sạt lở và hướng dẫn hành khách.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên trên tàu",
+      "voice": "male",
+      "english": "Attention, all trainline passengers on your way to the Lake District.",
+      "vietnamese": "Xin quý hành khách đang trên đường đến vùng Lake District chú ý.",
+      "audio": "dictation/toeic/practice-6-short-talk-3/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Attention",
+          "uk": "əˈtenʃn",
+          "us": "əˈtenʃn"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "trainline",
+          "uk": "ˈtreɪnlaɪn",
+          "us": "ˈtreɪnlaɪn"
+        },
+        {
+          "word": "passengers",
+          "uk": "ˈpæsɪndʒəz",
+          "us": "ˈpæsɪndʒərz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Lake",
+          "uk": "leɪk",
+          "us": "leɪk"
+        },
+        {
+          "word": "District",
+          "uk": "ˈdɪstrɪkt",
+          "us": "ˈdɪstrɪkt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên trên tàu",
+      "voice": "male",
+      "english": "This is your attendant speaking.",
+      "vietnamese": "Tôi là nhân viên phục vụ trên tàu.",
+      "audio": "dictation/toeic/practice-6-short-talk-3/02.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "attendant",
+          "uk": "əˈtendənt",
+          "us": "əˈtendənt"
+        },
+        {
+          "word": "speaking",
+          "uk": "ˈspiːkɪŋ",
+          "us": "ˈspiːkɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên trên tàu",
+      "voice": "male",
+      "english": "The conductor has just informed me that the track before the district has been shut down due to a recent landslide.",
+      "vietnamese": "Trưởng tàu vừa báo với tôi rằng đoạn đường ray phía trước vùng này đã bị đóng do một vụ sạt lở đất vừa xảy ra.",
+      "audio": "dictation/toeic/practice-6-short-talk-3/03.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "conductor",
+          "uk": "kənˈdʌktə",
+          "us": "kənˈdʌktər"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "informed",
+          "uk": "ɪnˈfɔːmd",
+          "us": "ɪnˈfɔːrmd"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "track",
+          "uk": "træk",
+          "us": "træk"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "district",
+          "uk": "ˈdɪstrɪkt",
+          "us": "ˈdɪstrɪkt"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "shut",
+          "uk": "ʃʌt",
+          "us": "ʃʌt"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "recent",
+          "uk": "ˈriːsnt",
+          "us": "ˈriːsnt"
+        },
+        {
+          "word": "landslide",
+          "uk": "ˈlændslaɪd",
+          "us": "ˈlændslaɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên trên tàu",
+      "voice": "male",
+      "english": "Luckily, workers are already beginning to clear the track,",
+      "vietnamese": "May mắn là công nhân đã bắt đầu dọn đường ray,",
+      "audio": "dictation/toeic/practice-6-short-talk-3/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Luckily",
+          "uk": "ˈlʌkɪli",
+          "us": "ˈlʌkɪli"
+        },
+        {
+          "word": "workers",
+          "uk": "ˈwɜːkəz",
+          "us": "ˈwɝːkərz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "beginning",
+          "uk": "bɪˈɡɪnɪŋ",
+          "us": "bɪˈɡɪnɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "clear",
+          "uk": "klɪə",
+          "us": "klɪr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "track",
+          "uk": "træk",
+          "us": "træk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên trên tàu",
+      "voice": "male",
+      "english": "but it will take around two hours.",
+      "vietnamese": "nhưng sẽ mất khoảng hai tiếng.",
+      "audio": "dictation/toeic/practice-6-short-talk-3/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it will",
+          "spelling": "it'll"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên trên tàu",
+      "voice": "male",
+      "english": "Due to this unforeseen circumstance,",
+      "vietnamese": "Do sự cố ngoài dự kiến này,",
+      "audio": "dictation/toeic/practice-6-short-talk-3/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "unforeseen",
+          "uk": "ˌʌnfɔːˈsiːn",
+          "us": "ˌʌnfɔːrˈsiːn"
+        },
+        {
+          "word": "circumstance",
+          "uk": "ˈsɜːkəmstəns",
+          "us": "ˈsɜːrkəmstæns"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên trên tàu",
+      "voice": "male",
+      "english": "we are going to go back to the last station in fifteen minutes.",
+      "vietnamese": "mười lăm phút nữa chúng ta sẽ quay lại ga trước.",
+      "audio": "dictation/toeic/practice-6-short-talk-3/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we are",
+          "spelling": "we're"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        },
+        {
+          "phrase": "fifteen",
+          "spelling": "15"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "station",
+          "uk": "ˈsteɪʃn",
+          "us": "ˈsteɪʃn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "fifteen",
+          "uk": "ˌfɪfˈtiːn",
+          "us": "ˌfɪfˈtiːn"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên trên tàu",
+      "voice": "male",
+      "english": "You may have a complimentary coffee while you're waiting for the next train,",
+      "vietnamese": "Quý khách có thể dùng cà phê miễn phí trong lúc chờ chuyến tàu tiếp theo,",
+      "audio": "dictation/toeic/practice-6-short-talk-3/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "complimentary",
+          "uk": "ˌkɒmplɪˈmentri",
+          "us": "ˌkɑːmplɪˈmentri"
+        },
+        {
+          "word": "coffee",
+          "uk": "ˈkɒfi",
+          "us": "ˈkɔːfi"
+        },
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "waiting",
+          "uk": "ˈweɪtɪŋ",
+          "us": "ˈweɪtɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "train",
+          "uk": "treɪn",
+          "us": "treɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên trên tàu",
+      "voice": "male",
+      "english": "or you can take the local bus number 7,",
+      "vietnamese": "hoặc có thể đi xe buýt nội tuyến số 7,",
+      "audio": "dictation/toeic/practice-6-short-talk-3/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "7",
+          "spelling": "seven"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "local",
+          "uk": "ˈləʊkl",
+          "us": "ˈloʊkl"
+        },
+        {
+          "word": "bus",
+          "uk": "bʌs",
+          "us": "bʌs"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên trên tàu",
+      "voice": "male",
+      "english": "which will arrive at the station in 20 minutes.",
+      "vietnamese": "xe sẽ đến ga trong 20 phút nữa.",
+      "audio": "dictation/toeic/practice-6-short-talk-3/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "20",
+          "spelling": "twenty"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "arrive",
+          "uk": "əˈraɪv",
+          "us": "əˈraɪv"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "station",
+          "uk": "ˈsteɪʃn",
+          "us": "ˈsteɪʃn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên trên tàu",
+      "voice": "male",
+      "english": "Show the driver your train ticket, so you won't get charged a fare.",
+      "vietnamese": "Hãy đưa vé tàu cho tài xế để không bị tính tiền vé.",
+      "audio": "dictation/toeic/practice-6-short-talk-3/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "driver",
+          "uk": "ˈdraɪvə",
+          "us": "ˈdraɪvər"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "train",
+          "uk": "treɪn",
+          "us": "treɪn"
+        },
+        {
+          "word": "ticket",
+          "uk": "ˈtɪkɪt",
+          "us": "ˈtɪkɪt"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "charged",
+          "uk": "tʃɑːdʒd",
+          "us": "tʃɑːrdʒd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "fare",
+          "uk": "feə",
+          "us": "fer"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên trên tàu",
+      "voice": "male",
+      "english": "We apologize for this inconvenience.",
+      "vietnamese": "Chúng tôi xin lỗi vì sự bất tiện này.",
+      "audio": "dictation/toeic/practice-6-short-talk-3/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "apologize",
+          "spelling": "apologise"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "apologize",
+          "uk": "əˈpɒlədʒaɪz",
+          "us": "əˈpɑːlədʒaɪz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "inconvenience",
+          "uk": "ˌɪnkənˈviːniəns",
+          "us": "ˌɪnkənˈviːniəns"
+        }
+      ]
+    }
+  ]
+}
