@@ -1,0 +1,766 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 9 - Bài nói ngắn 2",
+  "description": "Hướng dẫn viên giới thiệu chuyến leo núi Olympic và nhắc giữ gìn môi trường.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "Hello everyone!",
+      "vietnamese": "Xin chào mọi người!",
+      "audio": "dictation/toeic/practice-9-short-talk-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "Welcome to Olympic Park!",
+      "vietnamese": "Chào mừng đến với công viên Olympic!",
+      "audio": "dictation/toeic/practice-9-short-talk-2/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Olympic",
+          "uk": "əˈlɪmpɪk",
+          "us": "əˈlɪmpɪk"
+        },
+        {
+          "word": "Park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "I am Sarah and I will guide you to the top of Olympic Mountain today.",
+      "vietnamese": "Tôi là Sarah và hôm nay tôi sẽ dẫn các bạn lên đỉnh núi Olympic.",
+      "audio": "dictation/toeic/practice-9-short-talk-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        },
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "Sarah",
+          "uk": "ˈseərə",
+          "us": "ˈserə"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "guide",
+          "uk": "ɡaɪd",
+          "us": "ɡaɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "top",
+          "uk": "tɒp",
+          "us": "tɑːp"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Olympic",
+          "uk": "əˈlɪmpɪk",
+          "us": "əˈlɪmpɪk"
+        },
+        {
+          "word": "Mountain",
+          "uk": "ˈmaʊntən",
+          "us": "ˈmaʊntn"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "I look forward to pointing out the unique flowers that are in this region and telling you about the history of mountains and surrounding cities.",
+      "vietnamese": "Tôi mong được chỉ cho các bạn những loài hoa độc đáo trong vùng và kể về lịch sử của dãy núi cùng các thành phố xung quanh.",
+      "audio": "dictation/toeic/practice-9-short-talk-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "forward",
+          "uk": "ˈfɔːwəd",
+          "us": "ˈfɔːrwərd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "pointing",
+          "uk": "ˈpɔɪntɪŋ",
+          "us": "ˈpɔɪntɪŋ"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "unique",
+          "uk": "juˈniːk",
+          "us": "juˈniːk"
+        },
+        {
+          "word": "flowers",
+          "uk": "ˈflaʊəz",
+          "us": "ˈflaʊɚz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "region",
+          "uk": "ˈriːdʒən",
+          "us": "ˈriːdʒən"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "telling",
+          "uk": "ˈtelɪŋ",
+          "us": "ˈtelɪŋ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "history",
+          "uk": "ˈhɪstri",
+          "us": "ˈhɪstri"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "mountains",
+          "uk": "ˈmaʊntənz",
+          "us": "ˈmaʊntnz"
+        },
+        {
+          "word": "surrounding",
+          "uk": "səˈraʊndɪŋ",
+          "us": "səˈraʊndɪŋ"
+        },
+        {
+          "word": "cities",
+          "uk": "ˈsɪtiz",
+          "us": "ˈsɪtiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "It is going to take four hours to reach the top,",
+      "vietnamese": "Sẽ mất bốn tiếng để lên đến đỉnh,",
+      "audio": "dictation/toeic/practice-9-short-talk-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "It is",
+          "spelling": "it's"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        },
+        {
+          "phrase": "four",
+          "spelling": "4"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "four",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        },
+        {
+          "word": "reach",
+          "uk": "riːtʃ",
+          "us": "riːtʃ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "top",
+          "uk": "tɒp",
+          "us": "tɑːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "but we will take plenty of breaks for drinking water and taking pictures.",
+      "vietnamese": "nhưng chúng ta sẽ nghỉ nhiều lần để uống nước và chụp ảnh.",
+      "audio": "dictation/toeic/practice-9-short-talk-2/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we will",
+          "spelling": "we'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "plenty",
+          "uk": "ˈplenti",
+          "us": "ˈplenti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "breaks",
+          "uk": "breɪks",
+          "us": "breɪks"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "drinking",
+          "uk": "ˈdrɪŋkɪŋ",
+          "us": "ˈdrɪŋkɪŋ"
+        },
+        {
+          "word": "water",
+          "uk": "ˈwɔːtə",
+          "us": "ˈwɑːt̬ɚ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "taking",
+          "uk": "ˈteɪkɪŋ",
+          "us": "ˈteɪkɪŋ"
+        },
+        {
+          "word": "pictures",
+          "uk": "ˈpɪktʃəz",
+          "us": "ˈpɪktʃərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "When we arrive at the peak, it will be lunchtime, so we can enjoy a picnic there.",
+      "vietnamese": "Khi lên tới đỉnh là đến giờ ăn trưa, nên chúng ta có thể đi picnic ở đó.",
+      "audio": "dictation/toeic/practice-9-short-talk-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it will",
+          "spelling": "it'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "arrive",
+          "uk": "əˈraɪv",
+          "us": "əˈraɪv"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "peak",
+          "uk": "piːk",
+          "us": "piːk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "lunchtime",
+          "uk": "ˈlʌntʃtaɪm",
+          "us": "ˈlʌntʃtaɪm"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "enjoy",
+          "uk": "ɪnˈdʒɔɪ",
+          "us": "ɪnˈdʒɔɪ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "picnic",
+          "uk": "ˈpɪknɪk",
+          "us": "ˈpɪknɪk"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "Ah... Just so you know, there aren't any trash cans at the top,",
+      "vietnamese": "À... Xin lưu ý là trên đỉnh không có thùng rác,",
+      "audio": "dictation/toeic/practice-9-short-talk-2/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "aren't",
+          "spelling": "are not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Ah",
+          "uk": "ɑː",
+          "us": "ɑː"
+        },
+        {
+          "word": "Just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "aren't",
+          "uk": "ɑːnt",
+          "us": "ɑːrnt"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "trash",
+          "uk": "træʃ",
+          "us": "træʃ"
+        },
+        {
+          "word": "cans",
+          "uk": "kænz",
+          "us": "kænz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "top",
+          "uk": "tɒp",
+          "us": "tɑːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "so please put your trash in your backpack and bring it back down with you.",
+      "vietnamese": "nên hãy bỏ rác vào ba lô và mang xuống cùng.",
+      "audio": "dictation/toeic/practice-9-short-talk-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "trash",
+          "uk": "træʃ",
+          "us": "træʃ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "backpack",
+          "uk": "ˈbækpæk",
+          "us": "ˈbækpæk"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "bring",
+          "uk": "brɪŋ",
+          "us": "brɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "We can dispose of it later today, because we want to be sure to protect the environment.",
+      "vietnamese": "Chiều nay chúng ta có thể vứt rác sau, vì chúng ta muốn chắc chắn bảo vệ môi trường.",
+      "audio": "dictation/toeic/practice-9-short-talk-2/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "dispose",
+          "uk": "dɪˈspəʊz",
+          "us": "dɪˈspoʊz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "protect",
+          "uk": "prəˈtekt",
+          "us": "prəˈtekt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "environment",
+          "uk": "ɪnˈvaɪrənmənt",
+          "us": "ɪnˈvaɪrənmənt"
+        }
+      ]
+    }
+  ]
+}

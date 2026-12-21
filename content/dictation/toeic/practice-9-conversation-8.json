@@ -1,0 +1,781 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 9 - Hội thoại 8",
+  "description": "Nhóm tiếp thị bàn chọn người nổi tiếng quảng bá mẫu máy ảnh DSLR mới.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Morning, everyone!",
+      "vietnamese": "Chào buổi sáng mọi người!",
+      "audio": "dictation/toeic/practice-9-conversation-8/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "As you know, we're currently implementing the product launch of our newest DSLR camera.",
+      "vietnamese": "Như các bạn biết, chúng ta đang triển khai ra mắt mẫu máy ảnh DSLR mới nhất.",
+      "audio": "dictation/toeic/practice-9-conversation-8/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "As",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "currently",
+          "uk": "ˈkʌrəntli",
+          "us": "ˈkɝːəntli"
+        },
+        {
+          "word": "implementing",
+          "uk": "ˈɪmplɪmentɪŋ",
+          "us": "ˈɪmplɪmentɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "product",
+          "uk": "ˈprɒdʌkt",
+          "us": "ˈprɑːdʌkt"
+        },
+        {
+          "word": "launch",
+          "uk": "lɔːntʃ",
+          "us": "lɔːntʃ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "newest",
+          "uk": "ˈnjuːɪst",
+          "us": "ˈnuːɪst"
+        },
+        {
+          "word": "DSLR",
+          "uk": "ˌdiː es el ˈɑː",
+          "us": "ˌdiː es el ˈɑːr"
+        },
+        {
+          "word": "camera",
+          "uk": "ˈkæmərə",
+          "us": "ˈkæmərə"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "I think we are good to go and can launch the ad campaign as planned.",
+      "vietnamese": "Tôi nghĩ mọi thứ đã sẵn sàng và có thể chạy chiến dịch quảng cáo như kế hoạch.",
+      "audio": "dictation/toeic/practice-9-conversation-8/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we are",
+          "spelling": "we're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "launch",
+          "uk": "lɔːntʃ",
+          "us": "lɔːntʃ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "ad",
+          "uk": "æd",
+          "us": "æd"
+        },
+        {
+          "word": "campaign",
+          "uk": "kæmˈpeɪn",
+          "us": "kæmˈpeɪn"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "planned",
+          "uk": "plænd",
+          "us": "plænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Great! What kind of marketing tactics should we use this time?",
+      "vietnamese": "Tuyệt! Lần này chúng ta nên dùng chiến thuật tiếp thị nào?",
+      "audio": "dictation/toeic/practice-9-conversation-8/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "kind",
+          "uk": "kaɪnd",
+          "us": "kaɪnd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "marketing",
+          "uk": "ˈmɑːkɪtɪŋ",
+          "us": "ˈmɑːrkɪtɪŋ"
+        },
+        {
+          "word": "tactics",
+          "uk": "ˈtæktɪks",
+          "us": "ˈtæktɪks"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Well, our target demographic for this model is female.",
+      "vietnamese": "À, khách hàng mục tiêu của mẫu này là nữ.",
+      "audio": "dictation/toeic/practice-9-conversation-8/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "target",
+          "uk": "ˈtɑːɡɪt",
+          "us": "ˈtɑːrɡɪt"
+        },
+        {
+          "word": "demographic",
+          "uk": "ˌdeməˈɡræfɪk",
+          "us": "ˌdeməˈɡræfɪk"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "model",
+          "uk": "ˈmɒdl",
+          "us": "ˈmɑːdl"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "female",
+          "uk": "ˈfiːmeɪl",
+          "us": "ˈfiːmeɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "I'd say we work with a female celebrity endorser who's young and charming.",
+      "vietnamese": "Tôi nghĩ chúng ta nên hợp tác với một người nổi tiếng nữ trẻ trung và duyên dáng để quảng bá.",
+      "audio": "dictation/toeic/practice-9-conversation-8/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "who's",
+          "spelling": "who is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "female",
+          "uk": "ˈfiːmeɪl",
+          "us": "ˈfiːmeɪl"
+        },
+        {
+          "word": "celebrity",
+          "uk": "səˈlebrəti",
+          "us": "səˈlebrəti"
+        },
+        {
+          "word": "endorser",
+          "uk": "ɪnˈdɔːsə",
+          "us": "ɪnˈdɔːrsɚ"
+        },
+        {
+          "word": "who's",
+          "uk": "huːz",
+          "us": "huːz"
+        },
+        {
+          "word": "young",
+          "uk": "jʌŋ",
+          "us": "jʌŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "charming",
+          "uk": "ˈtʃɑːmɪŋ",
+          "us": "ˈtʃɑːrmɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Any suggestions?",
+      "vietnamese": "Có ai gợi ý gì không?",
+      "audio": "dictation/toeic/practice-9-conversation-8/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "suggestions",
+          "uk": "səˈdʒestʃənz",
+          "us": "səɡˈdʒestʃənz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 3",
+      "voice": "female",
+      "english": "Umm, just off the top of my head, I'd say Nina Bates.",
+      "vietnamese": "Ừm, nghĩ ngay thì tôi chọn Nina Bates.",
+      "audio": "dictation/toeic/practice-9-conversation-8/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Umm",
+          "uk": "əm",
+          "us": "əm"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "top",
+          "uk": "tɒp",
+          "us": "tɑːp"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "head",
+          "uk": "hed",
+          "us": "hed"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "Nina",
+          "uk": "ˈniːnə",
+          "us": "ˈniːnə"
+        },
+        {
+          "word": "Bates",
+          "uk": "beɪts",
+          "us": "beɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Don't get me wrong, but I feel she's been under the radar for too long.",
+      "vietnamese": "Đừng hiểu lầm, nhưng tôi thấy cô ấy đã vắng bóng quá lâu rồi.",
+      "audio": "dictation/toeic/practice-9-conversation-8/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Don't",
+          "spelling": "Do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "wrong",
+          "uk": "rɒŋ",
+          "us": "rɔːŋ"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "feel",
+          "uk": "fiːl",
+          "us": "fiːl"
+        },
+        {
+          "word": "she's",
+          "uk": "ʃiːz",
+          "us": "ʃiːz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "under",
+          "uk": "ˈʌndə",
+          "us": "ˈʌndɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "radar",
+          "uk": "ˈreɪdɑː",
+          "us": "ˈreɪdɑːr"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Besides, she endorsed a rival brand a few years ago.",
+      "vietnamese": "Hơn nữa, vài năm trước cô ấy đã quảng cáo cho một thương hiệu đối thủ.",
+      "audio": "dictation/toeic/practice-9-conversation-8/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Besides",
+          "uk": "bɪˈsaɪdz",
+          "us": "bɪˈsaɪdz"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "endorsed",
+          "uk": "ɪnˈdɔːst",
+          "us": "ɪnˈdɔːrst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "rival",
+          "uk": "ˈraɪvl",
+          "us": "ˈraɪvl"
+        },
+        {
+          "word": "brand",
+          "uk": "brænd",
+          "us": "brænd"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "ago",
+          "uk": "əˈɡəʊ",
+          "us": "əˈɡoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Right. Let's keep our options open for the time being.",
+      "vietnamese": "Đúng vậy. Tạm thời chúng ta cứ để ngỏ các lựa chọn.",
+      "audio": "dictation/toeic/practice-9-conversation-8/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "Let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "options",
+          "uk": "ˈɒpʃnz",
+          "us": "ˈɑːpʃnz"
+        },
+        {
+          "word": "open",
+          "uk": "ˈəʊpən",
+          "us": "ˈoʊpən"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "I will send word to the marketing and sales teams and have everyone brainstorm some ideas.",
+      "vietnamese": "Tôi sẽ báo cho đội tiếp thị và đội bán hàng để mọi người cùng nghĩ ý tưởng.",
+      "audio": "dictation/toeic/practice-9-conversation-8/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "word",
+          "uk": "wɜːd",
+          "us": "wɝːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "marketing",
+          "uk": "ˈmɑːkɪtɪŋ",
+          "us": "ˈmɑːrkɪtɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "sales",
+          "uk": "seɪlz",
+          "us": "seɪlz"
+        },
+        {
+          "word": "teams",
+          "uk": "tiːmz",
+          "us": "tiːmz"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "brainstorm",
+          "uk": "ˈbreɪnstɔːm",
+          "us": "ˈbreɪnstɔːrm"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "ideas",
+          "uk": "aɪˈdɪəz",
+          "us": "aɪˈdiːəz"
+        }
+      ]
+    }
+  ]
+}

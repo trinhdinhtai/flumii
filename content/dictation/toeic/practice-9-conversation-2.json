@@ -1,0 +1,641 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 9 - Hội thoại 2",
+  "description": "Một khách lưu trú hỏi lễ tân khách sạn chỗ đỗ chiếc xe vừa thuê.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Hello, I'm a guest in room 805.",
+      "vietnamese": "Xin chào, tôi là khách ở phòng 805.",
+      "audio": "dictation/toeic/practice-9-conversation-2/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "guest",
+          "uk": "ɡest",
+          "us": "ɡest"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I rented a car this afternoon,",
+      "vietnamese": "Chiều nay tôi đã thuê một chiếc xe,",
+      "audio": "dictation/toeic/practice-9-conversation-2/02.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "rented",
+          "uk": "ˈrentɪd",
+          "us": "ˈrentɪd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "car",
+          "uk": "kɑː",
+          "us": "kɑːr"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "but I can't seem to find a parking lot near the hotel.",
+      "vietnamese": "nhưng hình như không tìm được bãi đỗ xe nào gần khách sạn.",
+      "audio": "dictation/toeic/practice-9-conversation-2/03.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "seem",
+          "uk": "siːm",
+          "us": "siːm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "parking",
+          "uk": "ˈpɑːkɪŋ",
+          "us": "ˈpɑːrkɪŋ"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "near",
+          "uk": "nɪə",
+          "us": "nɪr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "hotel",
+          "uk": "həʊˈtel",
+          "us": "hoʊˈtel"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "Well, have you tried Billy Graham's Garage?",
+      "vietnamese": "À, chị đã thử bãi xe Billy Graham's Garage chưa?",
+      "audio": "dictation/toeic/practice-9-conversation-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "tried",
+          "uk": "traɪd",
+          "us": "traɪd"
+        },
+        {
+          "word": "Billy",
+          "uk": "ˈbɪli",
+          "us": "ˈbɪli"
+        },
+        {
+          "word": "Graham's",
+          "uk": "ˈɡreɪəmz",
+          "us": "ˈɡreɪəmz"
+        },
+        {
+          "word": "Garage",
+          "uk": "ˈɡærɑːʒ",
+          "us": "ɡəˈrɑːʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "They offer 15% off the regular rate for our guests.",
+      "vietnamese": "Họ giảm 15% so với giá thường cho khách của chúng tôi.",
+      "audio": "dictation/toeic/practice-9-conversation-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "15%",
+          "spelling": "15 percent"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "offer",
+          "uk": "ˈɒfə",
+          "us": "ˈɔːfər"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "regular",
+          "uk": "ˈreɡjələ",
+          "us": "ˈreɡjələr"
+        },
+        {
+          "word": "rate",
+          "uk": "reɪt",
+          "us": "reɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "guests",
+          "uk": "ɡests",
+          "us": "ɡests"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Umm... I think I was just there, and there were no more spots.",
+      "vietnamese": "Ừm... Tôi nghĩ tôi vừa đến đó, và hết chỗ rồi.",
+      "audio": "dictation/toeic/practice-9-conversation-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Umm",
+          "uk": "əm",
+          "us": "əm"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "spots",
+          "uk": "spɒts",
+          "us": "spɑːts"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "So I just left the car parked on the street.",
+      "vietnamese": "Nên tôi đành đỗ xe ngoài đường.",
+      "audio": "dictation/toeic/practice-9-conversation-2/07.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "left",
+          "uk": "left",
+          "us": "left"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "car",
+          "uk": "kɑː",
+          "us": "kɑːr"
+        },
+        {
+          "word": "parked",
+          "uk": "pɑːkt",
+          "us": "pɑːrkt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "street",
+          "uk": "striːt",
+          "us": "striːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "I'm afraid that your vehicle will be towed if it sits there too long.",
+      "vietnamese": "Tôi e là xe của chị sẽ bị kéo đi nếu để đó quá lâu.",
+      "audio": "dictation/toeic/practice-9-conversation-2/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "afraid",
+          "uk": "əˈfreɪd",
+          "us": "əˈfreɪd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "vehicle",
+          "uk": "ˈviːəkl",
+          "us": "ˈviːəkl"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "towed",
+          "uk": "təʊd",
+          "us": "toʊd"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "sits",
+          "uk": "sɪts",
+          "us": "sɪts"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "I recommend using a lot near the WCNC studios.",
+      "vietnamese": "Tôi khuyên chị dùng bãi xe gần trường quay WCNC.",
+      "audio": "dictation/toeic/practice-9-conversation-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "recommend",
+          "uk": "ˌrekəˈmend",
+          "us": "ˌrekəˈmend"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "near",
+          "uk": "nɪə",
+          "us": "nɪr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "WCNC",
+          "uk": "ˌdʌbljuː siː en ˈsiː",
+          "us": "ˌdʌbljuː siː en ˈsiː"
+        },
+        {
+          "word": "studios",
+          "uk": "ˈstjuːdiəʊz",
+          "us": "ˈstuːdioʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "It's not too far.",
+      "vietnamese": "Chỗ đó không xa lắm.",
+      "audio": "dictation/toeic/practice-9-conversation-2/10.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "far",
+          "uk": "fɑː",
+          "us": "fɑːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "Well, let me call the lot attendant first to confirm if there are spaces available.",
+      "vietnamese": "Để tôi gọi người trông bãi trước để xác nhận còn chỗ trống không.",
+      "audio": "dictation/toeic/practice-9-conversation-2/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "attendant",
+          "uk": "əˈtendənt",
+          "us": "əˈtendənt"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "confirm",
+          "uk": "kənˈfɜːm",
+          "us": "kənˈfɜːrm"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "spaces",
+          "uk": "ˈspeɪsɪz",
+          "us": "ˈspeɪsɪz"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        }
+      ]
+    }
+  ]
+}
