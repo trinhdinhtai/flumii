@@ -1,0 +1,780 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 1 - Bài nói ngắn 1",
+  "description": "Bản tin giao thông trên radio trong ngày tuyết rơi dày.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "You're listening to KFUD's traffic report.",
+      "vietnamese": "Bạn đang nghe bản tin giao thông của KFUD.",
+      "audio": "dictation/toeic/practice-1-short-talk-1/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "listening",
+          "uk": "ˈlɪsənɪŋ",
+          "us": "ˈlɪsənɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "KFUD's",
+          "uk": "ˌkeɪefjuːˈdiːz",
+          "us": "ˌkeɪefjuːˈdiːz"
+        },
+        {
+          "word": "traffic",
+          "uk": "ˈtræfɪk",
+          "us": "ˈtræfɪk"
+        },
+        {
+          "word": "report",
+          "uk": "rɪˈpɔːt",
+          "us": "rɪˈpɔːrt"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "Current traffic is moving incredibly slow due to the heavy snowfall.",
+      "vietnamese": "Hiện giao thông đang di chuyển cực kỳ chậm do tuyết rơi dày.",
+      "audio": "dictation/toeic/practice-1-short-talk-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Current",
+          "uk": "ˈkʌrənt",
+          "us": "ˈkɝːənt"
+        },
+        {
+          "word": "traffic",
+          "uk": "ˈtræfɪk",
+          "us": "ˈtræfɪk"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "moving",
+          "uk": "ˈmuːvɪŋ",
+          "us": "ˈmuːvɪŋ"
+        },
+        {
+          "word": "incredibly",
+          "uk": "ɪnˈkredəbli",
+          "us": "ɪnˈkredəbli"
+        },
+        {
+          "word": "slow",
+          "uk": "sləʊ",
+          "us": "sloʊ"
+        },
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "heavy",
+          "uk": "ˈhevi",
+          "us": "ˈhevi"
+        },
+        {
+          "word": "snowfall",
+          "uk": "ˈsnəʊfɔːl",
+          "us": "ˈsnoʊfɔːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "The Thompson and Government bridges are both in a gridlock.",
+      "vietnamese": "Cầu Thompson và cầu Government đều đang tắc nghẽn hoàn toàn.",
+      "audio": "dictation/toeic/practice-1-short-talk-1/03.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Thompson",
+          "uk": "ˈtɒmsən",
+          "us": "ˈtɑːmsən"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Government",
+          "uk": "ˈɡʌvənmənt",
+          "us": "ˈɡʌvərnmənt"
+        },
+        {
+          "word": "bridges",
+          "uk": "ˈbrɪdʒɪz",
+          "us": "ˈbrɪdʒɪz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "both",
+          "uk": "bəʊθ",
+          "us": "boʊθ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "gridlock",
+          "uk": "ˈɡrɪdlɒk",
+          "us": "ˈɡrɪdlɑːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "One part of the city that commuters are still moving is at the intersection of High and Lane Street.",
+      "vietnamese": "Một khu vực trong thành phố mà người đi làm vẫn di chuyển được là giao lộ phố High và phố Lane.",
+      "audio": "dictation/toeic/practice-1-short-talk-1/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "commuters",
+          "uk": "kəˈmjuːtəz",
+          "us": "kəˈmjuːtərz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "moving",
+          "uk": "ˈmuːvɪŋ",
+          "us": "ˈmuːvɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "intersection",
+          "uk": "ˌɪntəˈsekʃn",
+          "us": "ˌɪntərˈsekʃn"
+        },
+        {
+          "word": "High",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Lane",
+          "uk": "leɪn",
+          "us": "leɪn"
+        },
+        {
+          "word": "Street",
+          "uk": "striːt",
+          "us": "striːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "As the snow continues to fall, traffic will continue to get backed up.",
+      "vietnamese": "Khi tuyết tiếp tục rơi, giao thông sẽ tiếp tục ùn ứ.",
+      "audio": "dictation/toeic/practice-1-short-talk-1/05.mp3",
+      "pronunciations": [
+        {
+          "word": "As",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "snow",
+          "uk": "snəʊ",
+          "us": "snoʊ"
+        },
+        {
+          "word": "continues",
+          "uk": "kənˈtɪnjuːz",
+          "us": "kənˈtɪnjuːz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "fall",
+          "uk": "fɔːl",
+          "us": "fɑːl"
+        },
+        {
+          "word": "traffic",
+          "uk": "ˈtræfɪk",
+          "us": "ˈtræfɪk"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "continue",
+          "uk": "kənˈtɪnjuː",
+          "us": "kənˈtɪnjuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "backed",
+          "uk": "bækt",
+          "us": "bækt"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "Weather reports show the snow is supposed to fall for the next five hours,",
+      "vietnamese": "Dự báo thời tiết cho thấy tuyết sẽ còn rơi trong năm giờ tới,",
+      "audio": "dictation/toeic/practice-1-short-talk-1/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "five",
+          "spelling": "5"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Weather",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "reports",
+          "uk": "rɪˈpɔːts",
+          "us": "rɪˈpɔːrts"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "snow",
+          "uk": "snəʊ",
+          "us": "snoʊ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "supposed",
+          "uk": "səˈpəʊzd",
+          "us": "səˈpoʊzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "fall",
+          "uk": "fɔːl",
+          "us": "fɑːl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "five",
+          "uk": "faɪv",
+          "us": "faɪv"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "accumulating up to four inches.",
+      "vietnamese": "tích tụ đến bốn inch.",
+      "audio": "dictation/toeic/practice-1-short-talk-1/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "four",
+          "spelling": "4"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "accumulating",
+          "uk": "əˈkjuːmjəleɪtɪŋ",
+          "us": "əˈkjuːmjəleɪtɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "four",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "inches",
+          "uk": "ˈɪntʃɪz",
+          "us": "ˈɪntʃɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "So try to avoid driving later in the night.",
+      "vietnamese": "Vì vậy hãy cố tránh lái xe vào đêm muộn.",
+      "audio": "dictation/toeic/practice-1-short-talk-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "avoid",
+          "uk": "əˈvɔɪd",
+          "us": "əˈvɔɪd"
+        },
+        {
+          "word": "driving",
+          "uk": "ˈdraɪvɪŋ",
+          "us": "ˈdraɪvɪŋ"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "night",
+          "uk": "naɪt",
+          "us": "naɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "The bridge closure at Harbor Bridge has been completed,",
+      "vietnamese": "Việc đóng cầu Harbor đã kết thúc,",
+      "audio": "dictation/toeic/practice-1-short-talk-1/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Harbor",
+          "spelling": "harbour"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bridge",
+          "uk": "brɪdʒ",
+          "us": "brɪdʒ"
+        },
+        {
+          "word": "closure",
+          "uk": "ˈkləʊʒə",
+          "us": "ˈkloʊʒər"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "Harbor",
+          "uk": "ˈhɑːbə",
+          "us": "ˈhɑːrbər"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "completed",
+          "uk": "kəmˈpliːtɪd",
+          "us": "kəmˈpliːtɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "so remember, this is an option for some commuters.",
+      "vietnamese": "nên hãy nhớ đây là một lựa chọn cho một số người đi làm.",
+      "audio": "dictation/toeic/practice-1-short-talk-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "remember",
+          "uk": "rɪˈmembə",
+          "us": "rɪˈmembɚ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "option",
+          "uk": "ˈɒpʃn",
+          "us": "ˈɑːpʃn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "commuters",
+          "uk": "kəˈmjuːtəz",
+          "us": "kəˈmjuːtərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "Thanks for tuning in.",
+      "vietnamese": "Cảm ơn các bạn đã theo dõi.",
+      "audio": "dictation/toeic/practice-1-short-talk-1/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "tuning",
+          "uk": "ˈtjuːnɪŋ",
+          "us": "ˈtuːnɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "This is Jane Clipp for KFUD, the best option for your traffic news.",
+      "vietnamese": "Tôi là Jane Clipp của KFUD, lựa chọn tốt nhất cho tin tức giao thông của bạn.",
+      "audio": "dictation/toeic/practice-1-short-talk-1/12.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Jane",
+          "uk": "dʒeɪn",
+          "us": "dʒeɪn"
+        },
+        {
+          "word": "Clipp",
+          "uk": "klɪp",
+          "us": "klɪp"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "KFUD",
+          "uk": "ˌkeɪefjuːˈdiː",
+          "us": "ˌkeɪefjuːˈdiː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "option",
+          "uk": "ˈɒpʃn",
+          "us": "ˈɑːpʃn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "traffic",
+          "uk": "ˈtræfɪk",
+          "us": "ˈtræfɪk"
+        },
+        {
+          "word": "news",
+          "uk": "njuːz",
+          "us": "nuːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "Stay tuned for the weather update with Katt Olsen.",
+      "vietnamese": "Hãy tiếp tục theo dõi bản tin thời tiết cùng Katt Olsen.",
+      "audio": "dictation/toeic/practice-1-short-talk-1/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Stay",
+          "uk": "steɪ",
+          "us": "steɪ"
+        },
+        {
+          "word": "tuned",
+          "uk": "tjuːnd",
+          "us": "tuːnd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "weather",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "update",
+          "uk": "ˈʌpdeɪt",
+          "us": "ˈʌpdeɪt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "Katt",
+          "uk": "kæt",
+          "us": "kæt"
+        },
+        {
+          "word": "Olsen",
+          "uk": "ˈəʊlsn",
+          "us": "ˈoʊlsn"
+        }
+      ]
+    }
+  ]
+}
