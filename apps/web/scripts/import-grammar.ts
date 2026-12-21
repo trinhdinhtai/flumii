@@ -28,7 +28,7 @@ import { wordAudioFromEnv } from "@/server/word-audio";
 
 /** The JSON files of content/grammar and its subfolders, adding any that do not parse to `problems`. */
 async function readLessonFiles(problems: string[]): Promise<ContentFile[]> {
-  const dir = path.join(process.cwd(), "content", "grammar");
+  const dir = path.join(import.meta.dirname, "../../../content", "grammar");
   const names = (await readdir(dir, { recursive: true }))
     .map((name) => name.replaceAll(path.sep, "/"))
     .filter((name) => name.endsWith(".json"))

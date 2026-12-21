@@ -8,7 +8,7 @@ Stack: Next.js (App Router), Tailwind + shadcn/ui, Drizzle + Postgres (Neon), Be
 
 1. `pnpm install`
 2. `docker compose up -d`: chạy Postgres (cổng 5432) và Mailpit (hộp thư ở http://localhost:8025).
-3. Sao chép `.env.example` thành `.env` và điền:
+3. Sao chép `apps/web/.env.example` thành `apps/web/.env` và điền:
    - `BETTER_AUTH_SECRET`: tạo bằng `openssl rand -base64 32`.
    - `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`: OAuth client trên Google Cloud, redirect URI `http://localhost:3000/api/auth/callback/google`. Chưa có thì vẫn đăng nhập được bằng magic link.
    - `DATABASE_URL` và `MAILPIT_URL` đã trỏ sẵn vào Docker. `BREVO_API_KEY` để trống khi dev: email magic link sẽ vào Mailpit.
@@ -31,7 +31,7 @@ Migration chạy trước khi build xong, nên một migration chỉ nên thêm 
 | `pnpm typecheck` | Kiểm tra kiểu |
 | `pnpm lint` | ESLint |
 | `pnpm test` | Test lõi nghiệp vụ (PGlite, không cần database) |
-| `pnpm db:generate` | Sinh migration từ `src/db/schema.ts` |
+| `pnpm db:generate` | Sinh migration từ `apps/web/src/db/schema.ts` |
 | `pnpm db:migrate` | Áp migration vào `DATABASE_URL_UNPOOLED`, không có thì vào `DATABASE_URL` |
 | `pnpm db:import-decks` | Import Course từ `content/courses/`, Curated Deck từ `content/decks/` và Library Word từ `content/words/` vào `DATABASE_URL` |
 | `pnpm db:convert-xp` | Quy đổi việc học trước khi có lá thành tổng lá cho mọi Learner trong `DATABASE_URL`; chạy một lần sau khi lá lên production (xem Deploy) |
@@ -115,7 +115,12 @@ Library Word không nằm trong Deck nào (ví dụ mạo từ, đại từ: Lea
 
 ## Cấu trúc
 
-- `src/core/`: lõi nghiệp vụ. Nhận database và đồng hồ qua injection; mọi quy tắc nghiệp vụ nằm ở đây. Đây là seam kiểm thử duy nhất: test gọi `createTestCore()` để chạy lõi trên PGlite với migration thật và đồng hồ điều khiển được.
-- `src/db/schema.ts`: schema Drizzle (bảng của Better Auth và bảng nghiệp vụ). Migration nằm trong `drizzle/`.
-- `src/server/`: lớp mỏng phía server: kết nối database, Better Auth, gửi email, `requireLearner()`.
-- `src/app/`: trang và route handler, chỉ xác thực Learner rồi gọi lõi.
+Repo là một pnpm workspace. Mọi lệnh trong bảng Script chạy từ thư mục gốc.
+
+- `apps/web/`: ứng dụng Next.js.
+  - `src/core/`: lõi nghiệp vụ. Nhận database và đồng hồ qua injection; mọi quy tắc nghiệp vụ nằm ở đây. Đây là seam kiểm thử duy nhất: test gọi `createTestCore()` để chạy lõi trên PGlite với migration thật và đồng hồ điều khiển được.
+  - `src/db/schema.ts`: schema Drizzle (bảng của Better Auth và bảng nghiệp vụ). Migration nằm trong `drizzle/`.
+  - `src/server/`: lớp mỏng phía server: kết nối database, Better Auth, gửi email, `requireLearner()`.
+  - `src/app/`: trang và route handler, chỉ xác thực Learner rồi gọi lõi.
+  - `scripts/`: các lệnh `db:*` ở bảng Script.
+- `content/`: nội dung Course, Curated Deck, bài nghe và ngữ pháp để import.

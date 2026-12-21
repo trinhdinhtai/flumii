@@ -687,7 +687,7 @@ describe("Word file import", () => {
 
 /** The JSON files of a folder of content/, as scripts/import-decks.ts reads them. */
 async function contentFiles(folder: string): Promise<ContentFile[]> {
-  const dir = path.join(process.cwd(), "content", folder);
+  const dir = path.join(import.meta.dirname, "../../../../content", folder);
   const names = (await readdir(dir, { recursive: true }))
     .map((n) => n.replaceAll(path.sep, "/"))
     .filter((n) => n.endsWith(".json"))

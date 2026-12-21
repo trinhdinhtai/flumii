@@ -65,7 +65,7 @@ type DeckFile = {
   content: { words: LibraryWordInput[] };
 };
 
-const DECKS = path.join(process.cwd(), "content", "decks");
+const DECKS = path.join(import.meta.dirname, "../../../content", "decks");
 
 function readDecks(): DeckFile[] {
   return readdirSync(DECKS, { recursive: true, encoding: "utf8" })

@@ -204,7 +204,7 @@ describe("Dictation Lesson import", () => {
 
   it("imports the content folder", async () => {
     const { core } = await setUp();
-    const dir = path.join(process.cwd(), "content", "dictation");
+    const dir = path.join(import.meta.dirname, "../../../../content", "dictation");
     const names = (await readdir(dir, { recursive: true })).filter((name) => name.endsWith(".json"));
     const files = await Promise.all(
       names.map(async (name) => ({ source: name, content: JSON.parse(await readFile(path.join(dir, name), "utf8")) })),

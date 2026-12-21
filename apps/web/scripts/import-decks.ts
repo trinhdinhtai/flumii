@@ -25,7 +25,7 @@ import { wordAudioFromEnv } from "@/server/word-audio";
  * not parse to `problems`.
  */
 async function readContentFiles(folder: string, problems: string[]) {
-  const dir = path.join(process.cwd(), "content", folder);
+  const dir = path.join(import.meta.dirname, "../../../content", folder);
   const names = (await readdir(dir, { recursive: true }))
     .map((name) => name.replaceAll(path.sep, "/"))
     .filter((name) => name.endsWith(".json"))
