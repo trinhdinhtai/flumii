@@ -477,6 +477,10 @@ export function createFakeWordAudio({
         files.set(url, audio);
         return url;
       },
+      async find(key) {
+        const url = `https://audio.test/${key}`;
+        return files.has(url) ? url : null;
+      },
     },
   };
   const heard = (url: string | null) => {
