@@ -3,25 +3,47 @@
  * the root of the workspace:
  *
  *   pnpm dictation fetch <exercise address or id> <collection>/<slug>
+ *   pnpm dictation build <collection>/<slug>
  *
  * See README.md for the steps.
  */
 import { existsSync } from "node:fs";
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { buildLesson, knownPronunciations, makeDraft, type Draft } from "./draft";
 import { audioFileName, fetchAudio, fetchSourceLesson, lessonIdFrom, type SourceLesson } from "./source";
 import { decodeAudio, likelyVoice, medianPitch } from "./voice";
-import { lessonRefFrom, workDir, type LessonRef } from "./work";
+import { lessonFile, lessonRefFrom, ROOT, workDir, type LessonRef } from "./work";
+
+const CONTENT = path.join(ROOT, "content", "dictation");
 
 const USAGE = `Usage:
-  pnpm dictation fetch <exercise address or id> <collection>/<slug>`;
+  pnpm dictation fetch <exercise address or id> <collection>/<slug>
+  pnpm dictation build <collection>/<slug>`;
 
-/** Saves the lesson's data as source.json and each line's audio, skipping audio already there. */
+/**
+ * The pronunciations of every Dictation Lesson file but the lesson's own:
+ * one from an earlier build must not stand in for the IPA its draft lacks.
+ */
+function pronunciationsBesides(ref: LessonRef) {
+  return knownPronunciations(CONTENT, path.relative(CONTENT, lessonFile(ref)));
+}
+
+async function writeJson(file: string, value: unknown): Promise<void> {
+  await mkdir(path.dirname(file), { recursive: true });
+  await writeFile(file, JSON.stringify(value, null, 2) + "\n");
+}
+
+/**
+ * Saves the lesson's data as source.json and each line's audio, skipping
+ * audio already there, then starts draft.json to fill in, unless there is
+ * one already.
+ */
 async function fetchLesson(address: string, ref: LessonRef): Promise<void> {
   const lesson = await fetchSourceLesson(lessonIdFrom(address));
   const dir = workDir(ref);
   await mkdir(path.join(dir, "audio"), { recursive: true });
-  await writeFile(path.join(dir, "source.json"), JSON.stringify(lesson, null, 2) + "\n");
+  await writeJson(path.join(dir, "source.json"), lesson);
   let fetched = 0;
   for (const { position, audioSrc } of lesson.challenges) {
     const file = path.join(dir, "audio", audioFileName(position));
@@ -31,6 +53,14 @@ async function fetchLesson(address: string, ref: LessonRef): Promise<void> {
   }
   console.log(`${lesson.name} (${lesson.levelName}): ${lesson.challenges.length} lines, ${fetched} audio files fetched, in ${dir}`);
   const pitches = await measureVoices(dir, lesson);
+  const draftFile = path.join(dir, "draft.json");
+  if (existsSync(draftFile)) console.log(`Kept the draft already in ${draftFile}`);
+  else {
+    const draft = makeDraft(lesson, await pronunciationsBesides(ref), pitches ?? new Map());
+    await writeJson(draftFile, draft);
+    const words = Object.keys(draft.pronunciations).length;
+    console.log(`Fill in ${draftFile}: the title, description, speakers, Vietnamese and the IPA of ${words} new words.`);
+  }
   if (pitches) {
     for (const { position, content } of lesson.challenges) {
       const pitch = pitches.get(position) ?? null;
@@ -58,9 +88,24 @@ async function measureVoices(dir: string, lesson: SourceLesson): Promise<Map<num
   return pitches;
 }
 
+/** Writes the Dictation Lesson file of a filled-in draft, or lists what is still missing in it. */
+async function build(ref: LessonRef): Promise<void> {
+  const draft = JSON.parse(await readFile(path.join(workDir(ref), "draft.json"), "utf8")) as Draft;
+  const file = lessonFile(ref);
+  const { lesson, problems } = buildLesson(draft, await pronunciationsBesides(ref), ref);
+  if (!lesson) {
+    console.error(`The draft is not ready:\n${problems.map((problem) => `  ${problem}`).join("\n")}`);
+    process.exitCode = 1;
+    return;
+  }
+  await writeJson(file, lesson);
+  console.log(`Wrote ${path.relative(ROOT, file)}: ${lesson.lines.length} lines`);
+}
+
 async function main(args: string[]): Promise<void> {
   const [command, ...rest] = args;
   if (command === "fetch" && rest.length === 2) return fetchLesson(rest[0]!, lessonRefFrom(rest[1]!));
+  if (command === "build" && rest.length === 1) return build(lessonRefFrom(rest[0]!));
   console.error(USAGE);
   process.exitCode = 1;
 }
