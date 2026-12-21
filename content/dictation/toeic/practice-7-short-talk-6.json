@@ -1,0 +1,726 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 7 - Bài nói ngắn 6",
+  "description": "Quản lý cảnh cáo nhân viên vì nhiều khách hàng nhận được hàng bị hư hỏng.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Good afternoon, everyone, this won't take long.",
+      "vietnamese": "Chào buổi chiều mọi người, việc này sẽ không lâu đâu.",
+      "audio": "dictation/toeic/practice-7-short-talk-6/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "I have just met with the customer service team",
+      "vietnamese": "Tôi vừa họp với nhóm chăm sóc khách hàng",
+      "audio": "dictation/toeic/practice-7-short-talk-6/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "met",
+          "uk": "met",
+          "us": "met"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "customer",
+          "uk": "ˈkʌstəmə",
+          "us": "ˈkʌstəmər"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "and they have reported several complaints from our customers.",
+      "vietnamese": "và họ báo có nhiều lời phàn nàn từ khách hàng của chúng ta.",
+      "audio": "dictation/toeic/practice-7-short-talk-6/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they have",
+          "spelling": "they've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "reported",
+          "uk": "rɪˈpɔːtɪd",
+          "us": "rɪˈpɔːrtɪd"
+        },
+        {
+          "word": "several",
+          "uk": "ˈsevrəl",
+          "us": "ˈsevrəl"
+        },
+        {
+          "word": "complaints",
+          "uk": "kəmˈpleɪnts",
+          "us": "kəmˈpleɪnts"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "It seems that five of our customers have received damaged products,",
+      "vietnamese": "Có vẻ năm khách hàng đã nhận được sản phẩm bị hư hỏng,",
+      "audio": "dictation/toeic/practice-7-short-talk-6/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "five",
+          "spelling": "5"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "seems",
+          "uk": "siːmz",
+          "us": "siːmz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "five",
+          "uk": "faɪv",
+          "us": "faɪv"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "received",
+          "uk": "rɪˈsiːvd",
+          "us": "rɪˈsiːvd"
+        },
+        {
+          "word": "damaged",
+          "uk": "ˈdæmɪdʒd",
+          "us": "ˈdæmɪdʒd"
+        },
+        {
+          "word": "products",
+          "uk": "ˈprɒdʌkts",
+          "us": "ˈprɑːdʌkts"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "such as dents in our vegetable tins and smashed bread.",
+      "vietnamese": "chẳng hạn hộp rau củ bị móp và bánh mì bị dập nát.",
+      "audio": "dictation/toeic/practice-7-short-talk-6/05.mp3",
+      "pronunciations": [
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "dents",
+          "uk": "dents",
+          "us": "dents"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "vegetable",
+          "uk": "ˈvedʒtəbl",
+          "us": "ˈvedʒtəbl"
+        },
+        {
+          "word": "tins",
+          "uk": "tɪnz",
+          "us": "tɪnz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "smashed",
+          "uk": "smæʃt",
+          "us": "smæʃt"
+        },
+        {
+          "word": "bread",
+          "uk": "bred",
+          "us": "bred"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "This is the result of items not being packaged properly.",
+      "vietnamese": "Đây là hậu quả của việc hàng không được đóng gói cẩn thận.",
+      "audio": "dictation/toeic/practice-7-short-talk-6/06.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "result",
+          "uk": "rɪˈzʌlt",
+          "us": "rɪˈzʌlt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "items",
+          "uk": "ˈaɪtəmz",
+          "us": "ˈaɪtəmz"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "packaged",
+          "uk": "ˈpækɪdʒd",
+          "us": "ˈpækɪdʒd"
+        },
+        {
+          "word": "properly",
+          "uk": "ˈprɒpəli",
+          "us": "ˈprɑːpərli"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "You have all been trained to understand the high standards we expect,",
+      "vietnamese": "Tất cả các bạn đều đã được đào tạo để hiểu những tiêu chuẩn cao mà chúng ta đặt ra,",
+      "audio": "dictation/toeic/practice-7-short-talk-6/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "trained",
+          "uk": "treɪnd",
+          "us": "treɪnd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "understand",
+          "uk": "ˌʌndəˈstænd",
+          "us": "ˌʌndərˈstænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "high",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "standards",
+          "uk": "ˈstændədz",
+          "us": "ˈstændərdz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "expect",
+          "uk": "ɪkˈspekt",
+          "us": "ɪkˈspekt"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "and this is unacceptable.",
+      "vietnamese": "và chuyện này là không thể chấp nhận được.",
+      "audio": "dictation/toeic/practice-7-short-talk-6/08.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "unacceptable",
+          "uk": "ˌʌnəkˈseptəbl",
+          "us": "ˌʌnəkˈseptəbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "We have had to refund over $500 of products last month alone.",
+      "vietnamese": "Chỉ riêng tháng trước chúng ta đã phải hoàn tiền hơn 500 đô la hàng hóa.",
+      "audio": "dictation/toeic/practice-7-short-talk-6/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We have",
+          "spelling": "we've"
+        },
+        {
+          "phrase": "$500",
+          "spelling": "500 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "refund",
+          "uk": "ˈriːfʌnd",
+          "us": "ˈriːfʌnd"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "products",
+          "uk": "ˈprɒdʌkts",
+          "us": "ˈprɑːdʌkts"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        },
+        {
+          "word": "alone",
+          "uk": "əˈləʊn",
+          "us": "əˈloʊn"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "This services as an official warning.",
+      "vietnamese": "Đây là lời cảnh cáo chính thức.",
+      "audio": "dictation/toeic/practice-7-short-talk-6/10.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "services",
+          "uk": "ˈsɜːvɪsɪz",
+          "us": "ˈsɝːvɪsɪz"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "official",
+          "uk": "əˈfɪʃl",
+          "us": "əˈfɪʃl"
+        },
+        {
+          "word": "warning",
+          "uk": "ˈwɔːnɪŋ",
+          "us": "ˈwɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "I expect everyone to take special care over the next month,",
+      "vietnamese": "Tôi mong mọi người đặc biệt cẩn thận trong tháng tới,",
+      "audio": "dictation/toeic/practice-7-short-talk-6/11.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "expect",
+          "uk": "ɪkˈspekt",
+          "us": "ɪkˈspekt"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "special",
+          "uk": "ˈspeʃl",
+          "us": "ˈspeʃl"
+        },
+        {
+          "word": "care",
+          "uk": "keə",
+          "us": "ker"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "or there will be more serious consequences.",
+      "vietnamese": "nếu không sẽ có hậu quả nghiêm trọng hơn.",
+      "audio": "dictation/toeic/practice-7-short-talk-6/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there will",
+          "spelling": "there'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "serious",
+          "uk": "ˈsɪəriəs",
+          "us": "ˈsɪriəs"
+        },
+        {
+          "word": "consequences",
+          "uk": "ˈkɒnsɪkwənsɪz",
+          "us": "ˈkɑːnsəkwensɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "That will be all.",
+      "vietnamese": "Vậy thôi.",
+      "audio": "dictation/toeic/practice-7-short-talk-6/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That will",
+          "spelling": "That'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        }
+      ]
+    }
+  ]
+}
