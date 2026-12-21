@@ -1,0 +1,627 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 11 - Hội thoại 6",
+  "description": "Hai người bàn chọn chuyến bay cho chuyến đi Thụy Sĩ.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Hey, Lily.",
+      "vietnamese": "Này Lily.",
+      "audio": "dictation/toeic/practice-11-conversation-6/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hey",
+          "uk": "heɪ",
+          "us": "heɪ"
+        },
+        {
+          "word": "Lily",
+          "uk": "ˈlɪli",
+          "us": "ˈlɪli"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Which flight did you book for our trip to Switzerland?",
+      "vietnamese": "Em đặt chuyến bay nào cho chuyến đi Thụy Sĩ của mình vậy?",
+      "audio": "dictation/toeic/practice-11-conversation-6/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "book",
+          "uk": "bʊk",
+          "us": "bʊk"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "trip",
+          "uk": "trɪp",
+          "us": "trɪp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Switzerland",
+          "uk": "ˈswɪtsələnd",
+          "us": "ˈswɪtsərlənd"
+        }
+      ]
+    },
+    {
+      "speaker": "Lily",
+      "voice": "female",
+      "english": "Well, I'm still exploring the options.",
+      "vietnamese": "À, em vẫn đang xem các lựa chọn.",
+      "audio": "dictation/toeic/practice-11-conversation-6/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "exploring",
+          "uk": "ɪkˈsplɔːrɪŋ",
+          "us": "ɪkˈsplɔːrɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "options",
+          "uk": "ˈɒpʃnz",
+          "us": "ˈɑːpʃnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Lily",
+      "voice": "female",
+      "english": "I remember that last time we booked well in advance,",
+      "vietnamese": "Em nhớ lần trước mình đặt vé rất sớm,",
+      "audio": "dictation/toeic/practice-11-conversation-6/04.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "remember",
+          "uk": "rɪˈmembə",
+          "us": "rɪˈmembɚ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "booked",
+          "uk": "bʊkt",
+          "us": "bʊkt"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "advance",
+          "uk": "ədˈvɑːns",
+          "us": "ədˈvæns"
+        }
+      ]
+    },
+    {
+      "speaker": "Lily",
+      "voice": "female",
+      "english": "only to find out that the airfare plummeted after just one week.",
+      "vietnamese": "rồi phát hiện giá vé giảm mạnh chỉ sau một tuần.",
+      "audio": "dictation/toeic/practice-11-conversation-6/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "airfare",
+          "uk": "ˈeəfeə",
+          "us": "ˈerfer"
+        },
+        {
+          "word": "plummeted",
+          "uk": "ˈplʌmɪtɪd",
+          "us": "ˈplʌmɪtɪd"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Yeah, that was unfortunate.",
+      "vietnamese": "Ừ, lần đó đen thật.",
+      "audio": "dictation/toeic/practice-11-conversation-6/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "unfortunate",
+          "uk": "ʌnˈfɔːtʃənət",
+          "us": "ʌnˈfɔːrtʃənət"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "So, uh... what are we going to look at?",
+      "vietnamese": "Vậy, ừm... mình đang xem những chuyến nào?",
+      "audio": "dictation/toeic/practice-11-conversation-6/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "uh",
+          "uk": "ʌ",
+          "us": "ʌ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        }
+      ]
+    },
+    {
+      "speaker": "Lily",
+      "voice": "female",
+      "english": "Well, there are two flights to Switzerland.",
+      "vietnamese": "À, có hai chuyến bay đi Thụy Sĩ.",
+      "audio": "dictation/toeic/practice-11-conversation-6/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "flights",
+          "uk": "flaɪts",
+          "us": "flaɪts"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Switzerland",
+          "uk": "ˈswɪtsələnd",
+          "us": "ˈswɪtsərlənd"
+        }
+      ]
+    },
+    {
+      "speaker": "Lily",
+      "voice": "female",
+      "english": "One leaves at 10 am, and the other leaves at 2:30 pm.",
+      "vietnamese": "Một chuyến cất cánh lúc 10 giờ sáng, chuyến kia lúc 2 giờ 30 chiều.",
+      "audio": "dictation/toeic/practice-11-conversation-6/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        },
+        {
+          "phrase": "10",
+          "spelling": "ten"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "leaves",
+          "uk": "liːvz",
+          "us": "liːvz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "I'm leaning toward the one in the morning.",
+      "vietnamese": "Anh nghiêng về chuyến buổi sáng.",
+      "audio": "dictation/toeic/practice-11-conversation-6/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "leaning",
+          "uk": "ˈliːnɪŋ",
+          "us": "ˈliːnɪŋ"
+        },
+        {
+          "word": "toward",
+          "uk": "təˈwɔːd",
+          "us": "tɔːrd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "We could have breakfast at my place before catching the flight.",
+      "vietnamese": "Mình có thể ăn sáng ở nhà anh trước khi ra sân bay.",
+      "audio": "dictation/toeic/practice-11-conversation-6/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "could have",
+          "spelling": "could've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "breakfast",
+          "uk": "ˈbrekfəst",
+          "us": "ˈbrekfəst"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "catching",
+          "uk": "ˈkætʃɪŋ",
+          "us": "ˈkætʃɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Lily",
+      "voice": "female",
+      "english": "Perfect. I'll make a reservation.",
+      "vietnamese": "Tuyệt. Em sẽ đặt chỗ.",
+      "audio": "dictation/toeic/practice-11-conversation-6/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Perfect",
+          "uk": "ˈpɜːfɪkt",
+          "us": "ˈpɝːfɪkt"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "reservation",
+          "uk": "ˌrezəˈveɪʃn",
+          "us": "ˌrezərˈveɪʃn"
+        }
+      ]
+    }
+  ]
+}
