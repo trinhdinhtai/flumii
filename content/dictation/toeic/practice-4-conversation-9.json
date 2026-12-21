@@ -1,0 +1,603 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 4 - Hội thoại 9",
+  "description": "Một khách mang xe đến xưởng thay dầu trước chuyến đi xa.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Hello. I'm here for an oil change.",
+      "vietnamese": "Xin chào. Tôi đến để thay dầu.",
+      "audio": "dictation/toeic/practice-4-conversation-9/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "oil",
+          "uk": "ɔɪl",
+          "us": "ɔɪl"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I believe it's long overdue.",
+      "vietnamese": "Tôi nghĩ là quá hạn lâu rồi.",
+      "audio": "dictation/toeic/practice-4-conversation-9/02.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "believe",
+          "uk": "bɪˈliːv",
+          "us": "bɪˈliːv"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "overdue",
+          "uk": "ˌəʊvəˈdjuː",
+          "us": "ˌoʊvərˈduː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Well, the earliest a mechanic can get to it is Thursday.",
+      "vietnamese": "À, sớm nhất thợ máy có thể làm được là thứ Năm.",
+      "audio": "dictation/toeic/practice-4-conversation-9/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it is",
+          "spelling": "it's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "earliest",
+          "uk": "ˈɜːliɪst",
+          "us": "ˈɝːliɪst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "mechanic",
+          "uk": "məˈkænɪk",
+          "us": "məˈkænɪk"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Thursday",
+          "uk": "ˈθɜːzdeɪ",
+          "us": "ˈθɝːzdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Is that alright?",
+      "vietnamese": "Như vậy được không chị?",
+      "audio": "dictation/toeic/practice-4-conversation-9/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "alright",
+          "uk": "ɔːlˈraɪt",
+          "us": "ɔːlˈraɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Yeah, no kidding, you have cars lined up one after another in the garage.",
+      "vietnamese": "Vâng, đúng thật, xe xếp hàng nối đuôi nhau trong xưởng kìa.",
+      "audio": "dictation/toeic/practice-4-conversation-9/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "kidding",
+          "uk": "ˈkɪdɪŋ",
+          "us": "ˈkɪdɪŋ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "cars",
+          "uk": "kɑːz",
+          "us": "kɑːrz"
+        },
+        {
+          "word": "lined",
+          "uk": "laɪnd",
+          "us": "laɪnd"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "garage",
+          "uk": "ˈɡærɑːʒ",
+          "us": "ɡəˈrɑːʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "It'll be fine as long as I can pick it up before I leave for a trade fair in Chicago on Saturday.",
+      "vietnamese": "Không sao, miễn là tôi lấy được xe trước khi đi hội chợ thương mại ở Chicago vào thứ Bảy.",
+      "audio": "dictation/toeic/practice-4-conversation-9/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "It'll",
+          "spelling": "it will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It'll",
+          "uk": "ˈɪtl",
+          "us": "ˈɪtl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "pick",
+          "uk": "pɪk",
+          "us": "pɪk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "leave",
+          "uk": "liːv",
+          "us": "liːv"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "trade",
+          "uk": "treɪd",
+          "us": "treɪd"
+        },
+        {
+          "word": "fair",
+          "uk": "feə",
+          "us": "fer"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Chicago",
+          "uk": "ʃɪˈkɑːɡəʊ",
+          "us": "ʃɪˈkɑːɡoʊ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Saturday",
+          "uk": "ˈsætədeɪ",
+          "us": "ˈsætɚdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I see.",
+      "vietnamese": "Tôi hiểu rồi.",
+      "audio": "dictation/toeic/practice-4-conversation-9/07.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Looks like you'll be driving a long distance.",
+      "vietnamese": "Có vẻ chị sẽ lái xe đường xa.",
+      "audio": "dictation/toeic/practice-4-conversation-9/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Looks",
+          "uk": "lʊks",
+          "us": "lʊks"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "driving",
+          "uk": "ˈdraɪvɪŋ",
+          "us": "ˈdraɪvɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "distance",
+          "uk": "ˈdɪstəns",
+          "us": "ˈdɪstəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "You might be interested in one of our maintenance packages.",
+      "vietnamese": "Có thể chị sẽ quan tâm đến một trong các gói bảo dưỡng của chúng tôi.",
+      "audio": "dictation/toeic/practice-4-conversation-9/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "maintenance",
+          "uk": "ˈmeɪntənəns",
+          "us": "ˈmeɪntənəns"
+        },
+        {
+          "word": "packages",
+          "uk": "ˈpækɪdʒɪz",
+          "us": "ˈpækɪdʒɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Right, I suppose I should also get my engine checked and brake fluid changed.",
+      "vietnamese": "Đúng rồi, chắc tôi cũng nên kiểm tra động cơ và thay dầu phanh.",
+      "audio": "dictation/toeic/practice-4-conversation-9/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "suppose",
+          "uk": "səˈpəʊz",
+          "us": "səˈpoʊz"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "engine",
+          "uk": "ˈendʒɪn",
+          "us": "ˈendʒɪn"
+        },
+        {
+          "word": "checked",
+          "uk": "tʃekt",
+          "us": "tʃekt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "brake",
+          "uk": "breɪk",
+          "us": "breɪk"
+        },
+        {
+          "word": "fluid",
+          "uk": "ˈfluːɪd",
+          "us": "ˈfluːɪd"
+        },
+        {
+          "word": "changed",
+          "uk": "tʃeɪndʒd",
+          "us": "tʃeɪndʒd"
+        }
+      ]
+    }
+  ]
+}

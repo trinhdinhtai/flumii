@@ -1,0 +1,758 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 4 - Hội thoại 2",
+  "description": "Hai nhân viên khách sạn xử lý yêu cầu đổi đặt phòng của một công ty.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Robin, I've got Sycamore Properties on the line.",
+      "vietnamese": "Robin, Sycamore Properties đang ở đầu dây.",
+      "audio": "dictation/toeic/practice-4-conversation-2/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Robin",
+          "uk": "ˈrɒbɪn",
+          "us": "ˈrɑːbɪn"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "Sycamore",
+          "uk": "ˈsɪkəmɔː",
+          "us": "ˈsɪkəmɔːr"
+        },
+        {
+          "word": "Properties",
+          "uk": "ˈprɒpətiz",
+          "us": "ˈprɑːpərtiz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "line",
+          "uk": "laɪn",
+          "us": "laɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "They want to change their reservation.",
+      "vietnamese": "Họ muốn đổi đặt phòng.",
+      "audio": "dictation/toeic/practice-4-conversation-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "reservation",
+          "uk": "ˌrezəˈveɪʃn",
+          "us": "ˌrezərˈveɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "I'm locked out of the booking system for some reason.",
+      "vietnamese": "Không hiểu sao tôi bị khóa không vào được hệ thống đặt phòng.",
+      "audio": "dictation/toeic/practice-4-conversation-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "locked",
+          "uk": "lɒkt",
+          "us": "lɑːkt"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "booking",
+          "uk": "ˈbʊkɪŋ",
+          "us": "ˈbʊkɪŋ"
+        },
+        {
+          "word": "system",
+          "uk": "ˈsɪstəm",
+          "us": "ˈsɪstəm"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "reason",
+          "uk": "ˈriːzn",
+          "us": "ˈriːzn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Could you help me with that?",
+      "vietnamese": "Chị giúp tôi được không?",
+      "audio": "dictation/toeic/practice-4-conversation-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Robin",
+      "voice": "female",
+      "english": "Sure. What's their reservation number?",
+      "vietnamese": "Được chứ. Mã đặt phòng của họ là gì?",
+      "audio": "dictation/toeic/practice-4-conversation-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "What's",
+          "spelling": "what is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "What's",
+          "uk": "wɒts",
+          "us": "wʌts"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "reservation",
+          "uk": "ˌrezəˈveɪʃn",
+          "us": "ˌrezərˈveɪʃn"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "It's 440518.",
+      "vietnamese": "Là 440518.",
+      "audio": "dictation/toeic/practice-4-conversation-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "They would like to change the check-in date from May 17 to May 19",
+      "vietnamese": "Họ muốn đổi ngày nhận phòng từ 17 tháng Năm sang 19 tháng Năm",
+      "audio": "dictation/toeic/practice-4-conversation-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "They would",
+          "spelling": "They'd"
+        },
+        {
+          "phrase": "17",
+          "spelling": "seventeen"
+        },
+        {
+          "phrase": "19",
+          "spelling": "nineteen"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "date",
+          "uk": "deɪt",
+          "us": "deɪt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "May",
+          "uk": "meɪ",
+          "us": "meɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "and change their rooms to courtyard rooms with no views.",
+      "vietnamese": "và đổi sang phòng hướng sân trong, không có tầm nhìn.",
+      "audio": "dictation/toeic/practice-4-conversation-2/08.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "rooms",
+          "uk": "ruːmz",
+          "us": "ruːmz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "courtyard",
+          "uk": "ˈkɔːtjɑːd",
+          "us": "ˈkɔːrtjɑːrd"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "views",
+          "uk": "vjuːz",
+          "us": "vjuːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Robin",
+      "voice": "female",
+      "english": "Hmm. Those rooms seem to be in high demand during that time,",
+      "vietnamese": "Hừm. Những phòng đó có vẻ đang được đặt nhiều vào thời gian ấy,",
+      "audio": "dictation/toeic/practice-4-conversation-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Hmm",
+          "uk": "hm",
+          "us": "hm"
+        },
+        {
+          "word": "Those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "rooms",
+          "uk": "ruːmz",
+          "us": "ruːmz"
+        },
+        {
+          "word": "seem",
+          "uk": "siːm",
+          "us": "siːm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "high",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "demand",
+          "uk": "dɪˈmɑːnd",
+          "us": "dɪˈmænd"
+        },
+        {
+          "word": "during",
+          "uk": "ˈdjʊərɪŋ",
+          "us": "ˈdʊrɪŋ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Robin",
+      "voice": "female",
+      "english": "but let me double check.",
+      "vietnamese": "nhưng để tôi kiểm tra lại.",
+      "audio": "dictation/toeic/practice-4-conversation-2/10.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "double",
+          "uk": "ˈdʌbl",
+          "us": "ˈdʌbl"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        }
+      ]
+    },
+    {
+      "speaker": "Robin",
+      "voice": "female",
+      "english": "Umm, yeah, we can accommodate that.",
+      "vietnamese": "Ừm, được, chúng ta đáp ứng được.",
+      "audio": "dictation/toeic/practice-4-conversation-2/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Umm",
+          "uk": "əm",
+          "us": "əm"
+        },
+        {
+          "word": "yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "accommodate",
+          "uk": "əˈkɒmədeɪt",
+          "us": "əˈkɑːmədeɪt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Robin",
+      "voice": "female",
+      "english": "Another company just canceled on us.",
+      "vietnamese": "Một công ty khác vừa hủy đặt phòng.",
+      "audio": "dictation/toeic/practice-4-conversation-2/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        },
+        {
+          "phrase": "canceled",
+          "spelling": "cancelled"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "canceled",
+          "uk": "ˈkænsld",
+          "us": "ˈkænsld"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Great!",
+      "vietnamese": "Tuyệt quá!",
+      "audio": "dictation/toeic/practice-4-conversation-2/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Oh, and they would like to reserve a limousine service.",
+      "vietnamese": "À, họ còn muốn đặt dịch vụ xe limousine.",
+      "audio": "dictation/toeic/practice-4-conversation-2/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they would",
+          "spelling": "they'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "reserve",
+          "uk": "rɪˈzɜːv",
+          "us": "rɪˈzɝːv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "limousine",
+          "uk": "ˈlɪməziːn",
+          "us": "ˈlɪməziːn"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Robin",
+      "voice": "female",
+      "english": "Well, I'll have to call our usual private shuttle service and get a quick note.",
+      "vietnamese": "Ừ, tôi sẽ phải gọi dịch vụ xe đưa đón riêng quen thuộc của chúng ta và hỏi nhanh.",
+      "audio": "dictation/toeic/practice-4-conversation-2/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "usual",
+          "uk": "ˈjuːʒuəl",
+          "us": "ˈjuːʒuəl"
+        },
+        {
+          "word": "private",
+          "uk": "ˈpraɪvət",
+          "us": "ˈpraɪvət"
+        },
+        {
+          "word": "shuttle",
+          "uk": "ˈʃʌtl",
+          "us": "ˈʃʌtl"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "quick",
+          "uk": "kwɪk",
+          "us": "kwɪk"
+        },
+        {
+          "word": "note",
+          "uk": "nəʊt",
+          "us": "noʊt"
+        }
+      ]
+    }
+  ]
+}

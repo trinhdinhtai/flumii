@@ -1,0 +1,589 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 4 - Hội thoại 10",
+  "description": "Một chủ cửa hàng gọi đến ngân hàng để lại lời nhắn cho người quản lý tài khoản.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "Hello, this is Jack O'Connell, from Jack's Grocery Store.",
+      "vietnamese": "Xin chào, tôi là Jack O'Connell, ở cửa hàng tạp hóa Jack's.",
+      "audio": "dictation/toeic/practice-4-conversation-10/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Jack",
+          "uk": "dʒæk",
+          "us": "dʒæk"
+        },
+        {
+          "word": "O'Connell",
+          "uk": "əʊˈkɒnl",
+          "us": "oʊˈkɑːnl"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Jack's",
+          "uk": "dʒæks",
+          "us": "dʒæks"
+        },
+        {
+          "word": "Grocery",
+          "uk": "ˈɡrəʊsəri",
+          "us": "ˈɡroʊsəri"
+        },
+        {
+          "word": "Store",
+          "uk": "stɔː",
+          "us": "stɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "I need to speak with Miss Richards.",
+      "vietnamese": "Tôi cần nói chuyện với cô Richards.",
+      "audio": "dictation/toeic/practice-4-conversation-10/02.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "speak",
+          "uk": "spiːk",
+          "us": "spiːk"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "Miss",
+          "uk": "mɪs",
+          "us": "mɪs"
+        },
+        {
+          "word": "Richards",
+          "uk": "ˈrɪtʃədz",
+          "us": "ˈrɪtʃərdz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "She is my store's account manager.",
+      "vietnamese": "Cô ấy là người quản lý tài khoản của cửa hàng tôi.",
+      "audio": "dictation/toeic/practice-4-conversation-10/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "She is",
+          "spelling": "she's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "store's",
+          "uk": "stɔːz",
+          "us": "stɔːrz"
+        },
+        {
+          "word": "account",
+          "uk": "əˈkaʊnt",
+          "us": "əˈkaʊnt"
+        },
+        {
+          "word": "manager",
+          "uk": "ˈmænɪdʒə",
+          "us": "ˈmænɪdʒər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I apologize, but Miss Richards is currently in a meeting with the senior account managers.",
+      "vietnamese": "Tôi xin lỗi, nhưng cô Richards đang họp với các quản lý tài khoản cấp cao.",
+      "audio": "dictation/toeic/practice-4-conversation-10/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "apologize",
+          "spelling": "apologise"
+        },
+        {
+          "phrase": "senior",
+          "spelling": "sr"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "apologize",
+          "uk": "əˈpɒlədʒaɪz",
+          "us": "əˈpɑːlədʒaɪz"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "Miss",
+          "uk": "mɪs",
+          "us": "mɪs"
+        },
+        {
+          "word": "Richards",
+          "uk": "ˈrɪtʃədz",
+          "us": "ˈrɪtʃərdz"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "currently",
+          "uk": "ˈkʌrəntli",
+          "us": "ˈkɝːəntli"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "senior",
+          "uk": "ˈsiːniə",
+          "us": "ˈsiːniər"
+        },
+        {
+          "word": "account",
+          "uk": "əˈkaʊnt",
+          "us": "əˈkaʊnt"
+        },
+        {
+          "word": "managers",
+          "uk": "ˈmænɪdʒəz",
+          "us": "ˈmænɪdʒərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Would you like to leave a message for when she is available?",
+      "vietnamese": "Anh có muốn để lại lời nhắn khi cô ấy rảnh không?",
+      "audio": "dictation/toeic/practice-4-conversation-10/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "she is",
+          "spelling": "she's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "leave",
+          "uk": "liːv",
+          "us": "liːv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "message",
+          "uk": "ˈmesɪdʒ",
+          "us": "ˈmesɪdʒ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "I would.",
+      "vietnamese": "Có.",
+      "audio": "dictation/toeic/practice-4-conversation-10/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I would",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "Can you let her know that I was calling because I would like to check the progress of my building's remortgage application?",
+      "vietnamese": "Chị báo giúp cô ấy là tôi gọi để hỏi tiến độ hồ sơ tái thế chấp tòa nhà của tôi được không?",
+      "audio": "dictation/toeic/practice-4-conversation-10/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I would",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "progress",
+          "uk": "prəˈɡres",
+          "us": "prəˈɡres"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "building's",
+          "uk": "ˈbɪldɪŋz",
+          "us": "ˈbɪldɪŋz"
+        },
+        {
+          "word": "remortgage",
+          "uk": "ˌriːˈmɔːɡɪdʒ",
+          "us": "ˌriːˈmɔːrɡɪdʒ"
+        },
+        {
+          "word": "application",
+          "uk": "ˌæplɪˈkeɪʃn",
+          "us": "ˌæplɪˈkeɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Of course.",
+      "vietnamese": "Tất nhiên rồi.",
+      "audio": "dictation/toeic/practice-4-conversation-10/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I will give her this message and ask her to call you back as soon as the meeting has finished.",
+      "vietnamese": "Tôi sẽ chuyển lời nhắn này và nhờ cô ấy gọi lại cho anh ngay khi họp xong.",
+      "audio": "dictation/toeic/practice-4-conversation-10/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "message",
+          "uk": "ˈmesɪdʒ",
+          "us": "ˈmesɪdʒ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "soon",
+          "uk": "suːn",
+          "us": "suːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "finished",
+          "uk": "ˈfɪnɪʃt",
+          "us": "ˈfɪnɪʃt"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,979 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 4 - Hội thoại 5",
+  "description": "Một khách hàng gọi hỏi lịch giao chiếc tủ lạnh đã đặt mua trên mạng.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Regina",
+      "voice": "female",
+      "english": "Good afternoon.",
+      "vietnamese": "Chào buổi chiều.",
+      "audio": "dictation/toeic/practice-4-conversation-5/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Regina",
+      "voice": "female",
+      "english": "I was calling to inquire about a delivery that I am expecting for an order I placed online.",
+      "vietnamese": "Tôi gọi để hỏi về một đơn hàng tôi đã đặt trên mạng và đang chờ giao.",
+      "audio": "dictation/toeic/practice-4-conversation-5/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "inquire",
+          "uk": "ɪnˈkwaɪə",
+          "us": "ɪnˈkwaɪər"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "delivery",
+          "uk": "dɪˈlɪvəri",
+          "us": "dɪˈlɪvəri"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "expecting",
+          "uk": "ɪkˈspektɪŋ",
+          "us": "ɪkˈspektɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "placed",
+          "uk": "pleɪst",
+          "us": "pleɪst"
+        },
+        {
+          "word": "online",
+          "uk": "ˌɒnˈlaɪn",
+          "us": "ˌɑːnˈlaɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Regina",
+      "voice": "female",
+      "english": "It is for a refrigerator.",
+      "vietnamese": "Đó là một chiếc tủ lạnh.",
+      "audio": "dictation/toeic/practice-4-conversation-5/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "It is",
+          "spelling": "it's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "refrigerator",
+          "uk": "rɪˈfrɪdʒəreɪtə",
+          "us": "rɪˈfrɪdʒəreɪtɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Okay.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/toeic/practice-4-conversation-5/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I know that a lot of our refrigerator deliveries have been a couple weeks behind",
+      "vietnamese": "Tôi biết nhiều đơn giao tủ lạnh của chúng tôi bị chậm vài tuần",
+      "audio": "dictation/toeic/practice-4-conversation-5/05.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "refrigerator",
+          "uk": "rɪˈfrɪdʒəreɪtə",
+          "us": "rɪˈfrɪdʒəreɪtɚ"
+        },
+        {
+          "word": "deliveries",
+          "uk": "dɪˈlɪvəriz",
+          "us": "dɪˈlɪvəriz"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "couple",
+          "uk": "ˈkʌpl",
+          "us": "ˈkʌpl"
+        },
+        {
+          "word": "weeks",
+          "uk": "wiːks",
+          "us": "wiːks"
+        },
+        {
+          "word": "behind",
+          "uk": "bɪˈhaɪnd",
+          "us": "bɪˈhaɪnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "because we had trouble finding the coolant material in stock.",
+      "vietnamese": "vì chúng tôi khó tìm được chất làm lạnh trong kho.",
+      "audio": "dictation/toeic/practice-4-conversation-5/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we had",
+          "spelling": "We'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "trouble",
+          "uk": "ˈtrʌbl",
+          "us": "ˈtrʌbl"
+        },
+        {
+          "word": "finding",
+          "uk": "ˈfaɪndɪŋ",
+          "us": "ˈfaɪndɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "coolant",
+          "uk": "ˈkuːlənt",
+          "us": "ˈkuːlənt"
+        },
+        {
+          "word": "material",
+          "uk": "məˈtɪəriəl",
+          "us": "məˈtɪriəl"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "stock",
+          "uk": "stɒk",
+          "us": "stɑːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "What is the name your order was placed under?",
+      "vietnamese": "Đơn hàng của chị đứng tên ai ạ?",
+      "audio": "dictation/toeic/practice-4-conversation-5/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "What is",
+          "spelling": "what's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "placed",
+          "uk": "pleɪst",
+          "us": "pleɪst"
+        },
+        {
+          "word": "under",
+          "uk": "ˈʌndə",
+          "us": "ˈʌndɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Regina",
+      "voice": "female",
+      "english": "Regina Green.",
+      "vietnamese": "Regina Green.",
+      "audio": "dictation/toeic/practice-4-conversation-5/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Regina",
+          "uk": "rɪˈdʒiːnə",
+          "us": "rɪˈdʒiːnə"
+        },
+        {
+          "word": "Green",
+          "uk": "ɡriːn",
+          "us": "ɡriːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Regina",
+      "voice": "female",
+      "english": "My order reference number is U9OP2.",
+      "vietnamese": "Mã đơn hàng của tôi là U9OP2.",
+      "audio": "dictation/toeic/practice-4-conversation-5/09.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "reference",
+          "uk": "ˈrefrəns",
+          "us": "ˈrefrəns"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "U9OP2",
+          "uk": "ˌjuːˌnaɪnˌəʊˌpiːˈtuː",
+          "us": "ˌjuːˌnaɪnˌoʊˌpiːˈtuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Okay, found it.",
+      "vietnamese": "Vâng, tôi tìm thấy rồi.",
+      "audio": "dictation/toeic/practice-4-conversation-5/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "It looks like your order has been shipped and should arrive sometime tomorrow afternoon.",
+      "vietnamese": "Có vẻ đơn hàng của chị đã được gửi đi và sẽ đến vào khoảng chiều mai.",
+      "audio": "dictation/toeic/practice-4-conversation-5/11.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "looks",
+          "uk": "lʊks",
+          "us": "lʊks"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "shipped",
+          "uk": "ʃɪpt",
+          "us": "ʃɪpt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "arrive",
+          "uk": "əˈraɪv",
+          "us": "əˈraɪv"
+        },
+        {
+          "word": "sometime",
+          "uk": "ˈsʌmtaɪm",
+          "us": "ˈsʌmtaɪm"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Regina",
+      "voice": "female",
+      "english": "That is good news, but I never got an email.",
+      "vietnamese": "Tin tốt đấy, nhưng tôi chưa hề nhận được email nào.",
+      "audio": "dictation/toeic/practice-4-conversation-5/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That is",
+          "spelling": "that's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "news",
+          "uk": "njuːz",
+          "us": "nuːz"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Regina",
+      "voice": "female",
+      "english": "I have plans tomorrow morning, but I should be back by 12 P.M.",
+      "vietnamese": "Sáng mai tôi có việc, nhưng chắc 12 giờ trưa tôi sẽ về.",
+      "audio": "dictation/toeic/practice-4-conversation-5/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        },
+        {
+          "phrase": "12",
+          "spelling": "twelve"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "plans",
+          "uk": "plænz",
+          "us": "plænz"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "P",
+          "uk": "piː",
+          "us": "piː"
+        },
+        {
+          "word": "M",
+          "uk": "em",
+          "us": "em"
+        }
+      ]
+    },
+    {
+      "speaker": "Regina",
+      "voice": "female",
+      "english": "Do you think it will come before then?",
+      "vietnamese": "Anh nghĩ hàng có đến trước lúc đó không?",
+      "audio": "dictation/toeic/practice-4-conversation-5/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it will",
+          "spelling": "it'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I will put a special note for delivering your item after 12 P.M.",
+      "vietnamese": "Tôi sẽ ghi chú riêng để giao hàng cho chị sau 12 giờ trưa.",
+      "audio": "dictation/toeic/practice-4-conversation-5/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        },
+        {
+          "phrase": "12",
+          "spelling": "twelve"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "special",
+          "uk": "ˈspeʃl",
+          "us": "ˈspeʃl"
+        },
+        {
+          "word": "note",
+          "uk": "nəʊt",
+          "us": "noʊt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "delivering",
+          "uk": "dɪˈlɪvərɪŋ",
+          "us": "dɪˈlɪvərɪŋ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "item",
+          "uk": "ˈaɪtəm",
+          "us": "ˈaɪtəm"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "P",
+          "uk": "piː",
+          "us": "piː"
+        },
+        {
+          "word": "M",
+          "uk": "em",
+          "us": "em"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "We can't normally do this, but since this is an extenuating circumstance, we can allow it just this once.",
+      "vietnamese": "Thường thì chúng tôi không làm vậy được, nhưng vì đây là trường hợp đặc biệt nên chúng tôi cho phép lần này thôi.",
+      "audio": "dictation/toeic/practice-4-conversation-5/16.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "normally",
+          "uk": "ˈnɔːməli",
+          "us": "ˈnɔːrməli"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "extenuating",
+          "uk": "ɪkˈstenjueɪtɪŋ",
+          "us": "ɪkˈstenjueɪtɪŋ"
+        },
+        {
+          "word": "circumstance",
+          "uk": "ˈsɜːkəmstəns",
+          "us": "ˈsɜːrkəmstæns"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "allow",
+          "uk": "əˈlaʊ",
+          "us": "əˈlaʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Is there anything else I can help you with?",
+      "vietnamese": "Tôi có thể giúp gì thêm cho chị không?",
+      "audio": "dictation/toeic/practice-4-conversation-5/17.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "else",
+          "uk": "els",
+          "us": "els"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        }
+      ]
+    }
+  ]
+}
