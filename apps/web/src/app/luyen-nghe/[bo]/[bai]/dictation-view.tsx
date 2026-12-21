@@ -43,9 +43,9 @@ import type {
   DictationLineState,
   DictationLineToStudy,
   OpenedDictationLesson,
-} from "@/core";
-import { dictationWords, gradeDictation, type DictationMistake } from "@/core/dictation-text";
-import { NARRATOR } from "@/core/dictation-writer";
+} from "@flumii/core";
+import { dictationWords, gradeDictation, type DictationMistake } from "@flumii/core/dictation-text";
+import { NARRATOR } from "@flumii/core/dictation-writer";
 import { cn } from "@/lib/utils";
 import { MistakeFeedback, MistakeMark } from "./mistake-feedback";
 import { setDictationSetting, useDictationSetting } from "./dictation-settings";

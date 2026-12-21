@@ -14,7 +14,7 @@ import {
   AlertDialogTrigger,
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
-import type { CuratedDeckDetails, DeckState } from "@/core";
+import type { CuratedDeckDetails, DeckState } from "@flumii/core";
 import {
   deleteDraftDeckAction,
   editDeckAction,

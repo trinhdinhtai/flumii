@@ -1,5 +1,5 @@
 import { UserRound } from "lucide-react";
-import { NAMELESS_LEARNER } from "@/core/learner-name";
+import { NAMELESS_LEARNER } from "@flumii/core/learner-name";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { cn } from "@/lib/utils";
 

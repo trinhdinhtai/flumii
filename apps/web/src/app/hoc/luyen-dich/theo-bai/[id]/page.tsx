@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { CircleCheck, CircleX, PartyPopper, X } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
-import type { Direction, DoneSentence } from "@/core";
+import type { Direction, DoneSentence } from "@flumii/core";
 import { isUuid } from "@/app/quan-ly/bai-doc/labels";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";

@@ -9,7 +9,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import type { Topic } from "@/core";
+import type { Topic } from "@flumii/core";
 import { LEVEL_ITEMS, STATE_LABELS } from "./labels";
 
 const ALL = "all";

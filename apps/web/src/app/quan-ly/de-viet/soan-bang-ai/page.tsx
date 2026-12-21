@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { PageSkeleton } from "@/components/loading";
 import { buttonVariants } from "@/components/ui/button";
-import { MAX_WRITING_PROMPTS_PER_RUN } from "@/core";
+import { MAX_WRITING_PROMPTS_PER_RUN } from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../../operator-shell";
 import { GenerateWritingPromptsForm } from "./generate-writing-prompts-form";

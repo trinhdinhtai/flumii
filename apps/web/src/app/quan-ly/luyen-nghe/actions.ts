@@ -23,7 +23,7 @@ import {
   type DictationLessonDetails,
   type DictationLineInput,
   type SongLineInput,
-} from "@/core";
+} from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { isLevel, isUuid } from "../bai-doc/labels";
 import {

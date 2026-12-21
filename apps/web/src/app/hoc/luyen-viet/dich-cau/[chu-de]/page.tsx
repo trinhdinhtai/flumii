@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { PageSkeleton } from "@/components/loading";
 import { StudyClock } from "@/components/study-clock";
-import { isWritingLevel, isWritingTopic, type WritingTopicKey } from "@/core";
+import { isWritingLevel, isWritingTopic, type WritingTopicKey } from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { RANDOM_SENTENCE_COUNT, RANDOM_SENTENCES, WRITING_TOPIC_NAMES } from "../../labels";

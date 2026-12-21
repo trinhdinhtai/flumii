@@ -4,7 +4,7 @@ import { debounce, parseAsString, parseAsStringLiteral, useQueryStates } from "n
 import { Search } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { DICTATION_LESSON_STATUSES, LEVELS } from "@/core";
+import { DICTATION_LESSON_STATUSES, LEVELS } from "@flumii/core";
 import { STATUS_LABELS, STATUS_SLUGS, STATUS_SLUG_VALUES } from "../labels";
 
 /** How long after the last keystroke the search runs. */

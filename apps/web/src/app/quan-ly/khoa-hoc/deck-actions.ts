@@ -6,7 +6,7 @@ import {
   DeckTopicTakenError,
   LevelNotOnScaleError,
   type CuratedDeckDetails,
-} from "@/core";
+} from "@flumii/core";
 import { requireOperator } from "@/server/session";
 
 export type DeckFormState = { error: string | null; saved?: boolean };

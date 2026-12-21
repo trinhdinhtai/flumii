@@ -10,7 +10,7 @@ import {
   GrammarLessonIncompleteError,
   TtsNotConfiguredError,
   type GrammarLessonInput,
-} from "@/core";
+} from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import {
   grammarAudioFailureMessage,

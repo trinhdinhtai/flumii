@@ -2,7 +2,7 @@
 
 import { use, useCallback, useEffect, useState, type ReactNode } from "react";
 import { Search } from "lucide-react";
-import type { DictionaryWord, WordListSummary } from "@/core";
+import type { DictionaryWord, WordListSummary } from "@flumii/core";
 import { Button } from "@/components/ui/button";
 import { CommandDialog } from "@/components/ui/command";
 import {

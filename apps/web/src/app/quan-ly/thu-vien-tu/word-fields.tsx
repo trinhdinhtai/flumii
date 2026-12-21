@@ -10,7 +10,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
-import { DEFINITION_MAX_LENGTH, PARTS_OF_SPEECH, type LibraryWordInput } from "@/core";
+import { DEFINITION_MAX_LENGTH, PARTS_OF_SPEECH, type LibraryWordInput } from "@flumii/core";
 import { WORD_FIELD_LABELS } from "./word-form";
 
 const PART_OF_SPEECH_ITEMS = PARTS_OF_SPEECH.map((value) => ({

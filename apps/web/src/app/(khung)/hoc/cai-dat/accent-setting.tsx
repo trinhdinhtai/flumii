@@ -1,7 +1,7 @@
 "use client";
 
 import { useOptimistic, useTransition } from "react";
-import type { Accent } from "@/core";
+import type { Accent } from "@flumii/core";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { setAccentAction } from "./actions";
 

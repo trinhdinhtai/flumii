@@ -11,7 +11,7 @@ import {
   type PassageDetails,
   type PassageRun,
   type Side,
-} from "@/core";
+} from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { blockerMessage, isLength, isLevel, isUuid } from "./labels";
 

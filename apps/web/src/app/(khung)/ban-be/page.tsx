@@ -16,8 +16,8 @@ import {
 import { Pagination, PaginationContent, PaginationItem } from "@/components/ui/pagination";
 import { Skeleton } from "@/components/ui/skeleton";
 import { RelationshipButton } from "@/components/relationship-button";
-import { isSearchable, SEARCH_LIMIT, SEARCH_MIN_LENGTH } from "@/core";
-import type { Friend } from "@/core";
+import { isSearchable, SEARCH_LIMIT, SEARCH_MIN_LENGTH } from "@flumii/core";
+import type { Friend } from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { FriendMenu } from "./friend-menu";

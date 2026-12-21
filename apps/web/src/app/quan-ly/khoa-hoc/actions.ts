@@ -2,7 +2,7 @@
 
 import { refresh } from "next/cache";
 import { redirect } from "next/navigation";
-import { BlankTitleError, CourseHasDecksError, type CourseInput } from "@/core";
+import { BlankTitleError, CourseHasDecksError, type CourseInput } from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { isLevelScale } from "./labels";
 

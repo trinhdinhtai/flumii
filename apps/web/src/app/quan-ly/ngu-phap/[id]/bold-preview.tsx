@@ -1,4 +1,4 @@
-import { exampleParts } from "@/core/grammar-text";
+import { exampleParts } from "@flumii/core/grammar-text";
 import { BoldText } from "@/components/bold-text";
 
 /** How Learners will see `english`, or a hint when its `**` marks are not paired. */

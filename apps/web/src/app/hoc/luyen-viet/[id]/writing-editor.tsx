@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { countWords, MAX_WRITING_LENGTH } from "@/core";
+import { countWords, MAX_WRITING_LENGTH } from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { SAVE_LABELS, useDraft, uses } from "../use-draft";
 import { WordMeter } from "../word-meter";

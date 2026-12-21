@@ -26,7 +26,7 @@ import {
   type PassageBatchEstimate,
   type PassageRun,
   type Topic,
-} from "@/core";
+} from "@flumii/core";
 import {
   estimatePassagesAction,
   generatePassagesAction,

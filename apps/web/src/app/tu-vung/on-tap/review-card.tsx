@@ -3,9 +3,9 @@
 import { Fragment, useEffect, useState, useTransition } from "react";
 import { Button } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
-import type { Accent, Rating, ReviewItem } from "@/core";
+import type { Accent, Rating, ReviewItem } from "@flumii/core";
 import { AccentContext, keycap, WordBack, WordFace } from "@/components/lesson";
-import { formatInterval } from "@/core/interval";
+import { formatInterval } from "@flumii/core/interval";
 import { cn } from "@/lib/utils";
 import { rateAction } from "./actions";
 import { useRoundXp } from "./round-xp";

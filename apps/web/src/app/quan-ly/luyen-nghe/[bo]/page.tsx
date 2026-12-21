@@ -6,7 +6,7 @@ import { ChevronRight, Sparkles } from "lucide-react";
 import { PageSkeleton } from "@/components/loading";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
-import { SONG_COLLECTION_SLUG } from "@/core";
+import { SONG_COLLECTION_SLUG } from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../../operator-shell";
 import { LESSON_STATE_LABELS } from "../labels";

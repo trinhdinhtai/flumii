@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { CircleCheck, Search } from "lucide-react";
-import { soughtTerm, type Accent, type WordListWord } from "@/core";
+import { soughtTerm, type Accent, type WordListWord } from "@flumii/core";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { WordMenu } from "@/app/tu-vung/personal-word-controls";
 import { Ipa } from "@/app/ipa";

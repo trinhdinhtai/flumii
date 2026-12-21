@@ -2,7 +2,7 @@
 
 import { useActionState, useState } from "react";
 import { Button } from "@/components/ui/button";
-import type { LevelScale } from "@/core";
+import type { LevelScale } from "@flumii/core";
 import { editCourseAction, type CourseFormState } from "../actions";
 import { CourseFields } from "../course-fields";
 

@@ -1,6 +1,6 @@
 import "server-only";
 import { AwsClient } from "aws4fetch";
-import type { AvatarStore } from "@/core";
+import type { AvatarStore } from "@flumii/core";
 import { r2ConfigFromEnv, type R2Config } from "./word-audio";
 
 /** One call should never take longer than this. */

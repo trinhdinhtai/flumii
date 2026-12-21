@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ChevronRight, GraduationCap } from "lucide-react";
-import type { Course, CuratedDeckSummary } from "@/core";
+import type { Course, CuratedDeckSummary } from "@flumii/core";
 import { Badge } from "@/components/ui/badge";
 import { ProgressRing } from "@/components/progress-ring";
 import { TOPIC_GRID } from "@/components/loading";

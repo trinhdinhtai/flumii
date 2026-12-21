@@ -10,7 +10,7 @@ import type {
   DictationVoice,
   SpeechSynthesizer,
   WordAudio,
-} from "@/core";
+} from "@flumii/core";
 
 /**
  * The Google voice for each accent and voice. Words use the female ones,

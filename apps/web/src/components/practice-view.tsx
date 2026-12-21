@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { CircleCheck, PartyPopper } from "lucide-react";
 import { Button, buttonVariants } from "@/components/ui/button";
-import type { Accent, LessonResult, LibraryWord } from "@/core";
+import type { Accent, LessonResult, LibraryWord } from "@flumii/core";
 import {
   answer,
   currentStep,

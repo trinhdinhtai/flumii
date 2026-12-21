@@ -6,7 +6,7 @@ import { FadeScrollArea } from "@/components/fade-scroll-area";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { inside, isComposing, KeyHint } from "@/components/lesson";
-import { songLineClips, songStartProblems, type DictationLine, type SongLineClip } from "@/core";
+import { songLineClips, songStartProblems, type DictationLine, type SongLineClip } from "@flumii/core";
 import { saveSongStartsAction } from "../../actions";
 import { IconButton } from "../../icon-button";
 import { formatStart, parseStart } from "./song-start-text";

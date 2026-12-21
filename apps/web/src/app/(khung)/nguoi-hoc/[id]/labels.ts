@@ -1,4 +1,4 @@
-import { addDays, localDate } from "@/core/time";
+import { addDays, localDate } from "@flumii/core/time";
 
 /** Study Time as whole hours and the minutes left over. */
 export function studyTimeParts(seconds: number) {

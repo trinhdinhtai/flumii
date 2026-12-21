@@ -4,7 +4,7 @@ import { useRef, useState, useTransition } from "react";
 import { Merge, Save, Scissors } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
-import type { Side } from "@/core";
+import type { Side } from "@flumii/core";
 import {
   editSentenceAction,
   mergeSentencesAction,

@@ -1,4 +1,4 @@
-export { isWritingLevel, isWritingTopic, isWritingType } from "@/core";
+export { isWritingLevel, isWritingTopic, isWritingType } from "@flumii/core";
 
 import {
   WRITING_LEVELS,
@@ -8,7 +8,7 @@ import {
   type WritingPromptState,
   type WritingTopicKey,
   type WritingTypeKey,
-} from "@/core";
+} from "@flumii/core";
 
 export const WRITING_STATE_LABELS: Record<WritingPromptState, string> = {
   draft: "Nháp",

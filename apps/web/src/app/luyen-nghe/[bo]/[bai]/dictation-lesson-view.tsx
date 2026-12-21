@@ -5,7 +5,7 @@ import { TriangleAlert } from "lucide-react";
 import { playFeedback } from "@/components/feedback-sound";
 import { Alert, AlertAction, AlertDescription } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
-import type { DictationLineState, OpenedDictationLesson } from "@/core";
+import type { DictationLineState, OpenedDictationLesson } from "@flumii/core";
 import { DictationResult } from "./dictation-result";
 import { DictationView } from "./dictation-view";
 import { useLineNotes } from "./line-note";

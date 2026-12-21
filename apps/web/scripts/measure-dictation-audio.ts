@@ -9,7 +9,7 @@
 import "dotenv/config";
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
-import { createCore } from "@/core";
+import { createCore } from "@flumii/core";
 import * as schema from "@flumii/db/schema";
 
 async function load(url: string): Promise<Uint8Array> {

@@ -5,7 +5,7 @@ import { PageSkeleton, TOPIC_GRID } from "@/components/loading";
 import { SearchX } from "lucide-react";
 import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@/components/ui/empty";
 import { isLevel } from "@/app/quan-ly/bai-doc/labels";
-import { SONG_COLLECTION_SLUG, type DictationLessonFilter } from "@/core";
+import { SONG_COLLECTION_SLUG, type DictationLessonFilter } from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { DictationCard, LevelBadge } from "../dictation-card";

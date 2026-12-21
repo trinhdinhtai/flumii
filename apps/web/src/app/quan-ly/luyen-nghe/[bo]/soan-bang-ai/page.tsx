@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { PageSkeleton } from "@/components/loading";
-import { MAX_DICTATION_LESSONS_PER_RUN, SONG_COLLECTION_SLUG } from "@/core";
+import { MAX_DICTATION_LESSONS_PER_RUN, SONG_COLLECTION_SLUG } from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../../../operator-shell";
 import { GenerateLessonsForm } from "./generate-lessons-form";

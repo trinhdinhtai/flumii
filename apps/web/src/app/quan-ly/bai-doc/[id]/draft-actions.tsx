@@ -14,7 +14,7 @@ import {
   AlertDialogTrigger,
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
-import type { Length, Level, Topic } from "@/core";
+import type { Length, Level, Topic } from "@flumii/core";
 import {
   deletePassageAction,
   publishPassageAction,

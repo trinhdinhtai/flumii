@@ -4,7 +4,7 @@ import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
 import { PageSkeleton } from "@/components/loading";
 import { Badge } from "@/components/ui/badge";
-import { SONG_COLLECTION_SLUG } from "@/core";
+import { SONG_COLLECTION_SLUG } from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { isUuid } from "../../../bai-doc/labels";
 import { OperatorShell } from "../../../operator-shell";

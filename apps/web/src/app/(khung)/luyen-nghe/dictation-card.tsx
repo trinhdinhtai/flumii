@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ChevronRight, Headphones } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
-import type { Level } from "@/core";
+import type { Level } from "@flumii/core";
 import type { CardFact } from "./labels";
 
 /**

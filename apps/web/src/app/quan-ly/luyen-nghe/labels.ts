@@ -8,7 +8,7 @@ import {
   type DictationLessonState,
   type DictationLineProblem,
   type DictationVoice,
-} from "@/core";
+} from "@flumii/core";
 
 export const LESSON_STATE_LABELS: Record<DictationLessonState, string> = {
   draft: "Nháp",

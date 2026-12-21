@@ -6,7 +6,7 @@ import {
   type Level,
   SentenceDoneError,
   type TranslationResult,
-} from "@/core";
+} from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { isLevel, isUuid } from "@/app/quan-ly/bai-doc/labels";

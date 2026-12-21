@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { cache, Suspense } from "react";
 import { Bookmark, ChevronRight, CircleCheck, List } from "lucide-react";
-import { MAX_WORD_LISTS, type WordListSummary } from "@/core";
+import { MAX_WORD_LISTS, type WordListSummary } from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { wordListPath } from "@/app/tu-vung-labels";

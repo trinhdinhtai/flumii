@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
-import type { Progress as LearnerProgress, Xp } from "@/core";
+import type { Progress as LearnerProgress, Xp } from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { PageSkeleton } from "@/components/loading";

@@ -5,7 +5,7 @@ import { Suspense } from "react";
 import { ExternalLink, Plus } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
-import type { Course, CuratedDeckSummary } from "@/core";
+import type { Course, CuratedDeckSummary } from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { levelLabel } from "@/app/tu-vung-labels";
 import { OperatorShell } from "../../operator-shell";

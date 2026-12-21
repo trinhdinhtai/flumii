@@ -1,4 +1,4 @@
-import type { SongLineToHear } from "@/core";
+import type { SongLineToHear } from "@flumii/core";
 import { YOUTUBE_STATE, type YoutubePlayer } from "@/components/youtube-player";
 
 /**

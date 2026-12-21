@@ -2,7 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { Check, UserCheck, UserPlus, UserX, X } from "lucide-react";
-import type { RelationshipStatus } from "@/core/friendship";
+import type { RelationshipStatus } from "@flumii/core/friendship";
 import { Button } from "@/components/ui/button";
 import { UnfriendButton } from "@/components/unfriend-button";
 import {

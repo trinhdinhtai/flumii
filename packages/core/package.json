@@ -1,0 +1,25 @@
+{
+  "name": "@flumii/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@flumii/db": "workspace:*",
+    "drizzle-orm": "0.45.4",
+    "ts-fsrs": "6.0.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.0",
+    "@types/node": "^20",
+    "typescript": "^5",
+    "vitest": "5.1.2"
+  }
+}

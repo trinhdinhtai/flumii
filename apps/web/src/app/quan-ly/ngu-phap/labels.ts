@@ -8,7 +8,7 @@ import {
   type GrammarLessonState,
   type GrammarLevel,
   type GrammarPublishBlocker,
-} from "@/core";
+} from "@flumii/core";
 import { ACCENT_LABELS } from "../luyen-nghe/labels";
 
 export const GRAMMAR_STATE_LABELS: Record<GrammarLessonState, string> = {

@@ -6,7 +6,7 @@ import { CircleCheck, CircleX } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import type { CurrentSentence, Direction, TranslationResult } from "@/core";
+import type { CurrentSentence, Direction, TranslationResult } from "@flumii/core";
 import { submitTranslationAction } from "../../actions";
 import { DIRECTION_LABELS, sourceLang, targetLang } from "../../labels";
 import { useRunXp } from "./run-xp";

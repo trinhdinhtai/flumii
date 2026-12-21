@@ -8,7 +8,7 @@ import { Label } from "@/components/ui/label";
 import { Separator } from "@/components/ui/separator";
 import { Switch } from "@/components/ui/switch";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import type { DictationLineToStudy } from "@/core";
+import type { DictationLineToStudy } from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { setDictationSetting, useDictationSetting } from "./dictation-settings";
 import type { LineSound, SongClip } from "./song-clip";

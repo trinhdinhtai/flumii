@@ -19,7 +19,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import { Kbd } from "@/components/ui/kbd";
 import { cn } from "@/lib/utils";
 import { useSwipe } from "@/hooks/use-swipe";
-import type { Accent, LessonResult, LibraryWord } from "@/core";
+import type { Accent, LessonResult, LibraryWord } from "@flumii/core";
 import {
   answer,
   currentStep,

@@ -1,5 +1,5 @@
 import { FileText, Languages, Mail, NotebookPen, type LucideIcon } from "lucide-react";
-import type { WritingTypeKey } from "@/core";
+import type { WritingTypeKey } from "@flumii/core";
 
 /** The icon each Writing Type, a practice mode, is shown with. */
 export const WRITING_TYPE_ICONS: Record<WritingTypeKey, LucideIcon> = {

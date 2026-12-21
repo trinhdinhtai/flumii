@@ -1,4 +1,4 @@
-import { LEVEL_SCALES, type DeckState, type LevelScale } from "@/core";
+import { LEVEL_SCALES, type DeckState, type LevelScale } from "@flumii/core";
 
 export const LEVEL_SCALE_LABELS: Record<LevelScale, string> = {
   cefr: "CEFR (A1 đến C2)",

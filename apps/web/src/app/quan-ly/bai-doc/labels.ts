@@ -6,7 +6,7 @@ import {
   type PassageState,
   type PublishBlocker,
   type Side,
-} from "@/core";
+} from "@flumii/core";
 
 export const STATE_LABELS: Record<PassageState, string> = {
   draft: "Nháp",

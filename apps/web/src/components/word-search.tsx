@@ -9,7 +9,7 @@ import {
   type ReactNode,
 } from "react";
 import { BookA, PenLine, Sparkles, Volume2 } from "lucide-react";
-import { MAX_DRAFTED_TERM_LENGTH, type DictionaryWord } from "@/core";
+import { MAX_DRAFTED_TERM_LENGTH, type DictionaryWord } from "@flumii/core";
 import { ACCENTS } from "@/app/ipa";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { FadeScrollArea, viewportOf } from "@/components/fade-scroll-area";

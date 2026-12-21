@@ -11,7 +11,7 @@ import {
   type GrammarExerciseInput,
   type GrammarGapInput,
   type GrammarOrderInput,
-} from "@/core";
+} from "@flumii/core";
 import { IconButton } from "../../luyen-nghe/icon-button";
 
 /**

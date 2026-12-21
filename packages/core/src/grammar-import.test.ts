@@ -116,7 +116,7 @@ describe("Grammar Lesson import", () => {
 
   it("publishes every lesson in content/grammar", async () => {
     const { core } = await setUp();
-    const dir = path.join(import.meta.dirname, "../../../../content", "grammar");
+    const dir = path.join(import.meta.dirname, "../../../content", "grammar");
     const names = (await readdir(dir, { recursive: true })).filter((name) => name.endsWith(".json")).sort();
     const files = await Promise.all(
       names.map(async (name) => ({ source: name, content: JSON.parse(await readFile(path.join(dir, name), "utf8")) })),

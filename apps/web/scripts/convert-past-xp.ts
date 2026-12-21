@@ -1,7 +1,7 @@
 /**
  * Gives every Learner in DATABASE_URL the lá (XP) their learning from
  * before lá existed earns, toward their total only: see convertPastXp in
- * src/core/xp-conversion.ts. Run it once, after the deploy that brought
+ * packages/core/src/xp-conversion.ts. Run it once, after the deploy that brought
  * lá to production; running it again changes nothing.
  *
  *   pnpm db:convert-xp
@@ -9,7 +9,7 @@
 import "dotenv/config";
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
-import { createCore } from "@/core";
+import { createCore } from "@flumii/core";
 import * as schema from "@flumii/db/schema";
 
 async function main() {

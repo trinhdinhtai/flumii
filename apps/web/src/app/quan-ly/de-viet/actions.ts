@@ -15,7 +15,7 @@ import {
   type WritingPromptDraftResult,
   type WritingPromptInput,
   type WritingPromptProblem,
-} from "@/core";
+} from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { isWritingLevel, isWritingTopic, isWritingType, writingPromptProblemMessage } from "./labels";
 

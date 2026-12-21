@@ -19,7 +19,7 @@ import type {
   IncomingFriendRequest,
   OutgoingFriendRequest,
   RelationshipStatus,
-} from "@/core";
+} from "@flumii/core";
 
 type Request = IncomingFriendRequest | OutgoingFriendRequest;
 

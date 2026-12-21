@@ -5,7 +5,7 @@ import {
   type WritingStatus,
   type WritingTopicKey,
   type WritingTypeKey,
-} from "@/core";
+} from "@flumii/core";
 
 export { WRITING_TOPIC_NAMES, WRITING_TYPE_NAMES } from "@/app/quan-ly/de-viet/labels";
 

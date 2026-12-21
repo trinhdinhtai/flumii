@@ -9,7 +9,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import type { LevelScale } from "@/core";
+import type { LevelScale } from "@flumii/core";
 import { LEVEL_SCALE_ITEMS } from "./labels";
 
 /**

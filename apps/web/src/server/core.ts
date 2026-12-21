@@ -1,5 +1,5 @@
 import "server-only";
-import { createCore } from "@/core";
+import { createCore } from "@flumii/core";
 import { avatarStoreFromEnv } from "./avatar-store";
 import { db } from "./db";
 import { createGeminiDictationWriter } from "./gemini-dictation-writer";

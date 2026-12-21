@@ -7,7 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { ProgressHeader } from "@/components/progress-header";
-import type { CuratedDeckSummary } from "@/core";
+import type { CuratedDeckSummary } from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import {

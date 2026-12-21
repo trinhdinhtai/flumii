@@ -7,7 +7,7 @@ import {
   LearnerNameError,
   MAX_AVATAR_BYTES,
   MAX_LEARNER_NAME,
-} from "@/core";
+} from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 

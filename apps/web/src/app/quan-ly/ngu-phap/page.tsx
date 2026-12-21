@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import { ChevronRight } from "lucide-react";
 import { PageSkeleton } from "@/components/loading";
 import { Badge } from "@/components/ui/badge";
-import { GRAMMAR_LEVELS } from "@/core";
+import { GRAMMAR_LEVELS } from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../operator-shell";
 import { CreateGrammarLessonForm } from "./create-lesson-form";

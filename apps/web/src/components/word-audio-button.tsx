@@ -2,7 +2,7 @@
 
 import { Volume2Icon } from "lucide-react";
 import { useEffect } from "react";
-import type { Accent } from "@/core";
+import type { Accent } from "@flumii/core";
 import { Button } from "@/components/ui/button";
 import { soundOn } from "@/components/sound-setting";
 

@@ -1,6 +1,6 @@
 import "server-only";
 import { ThinkingLevel, type GoogleGenAI } from "@google/genai";
-import type { Written } from "@/core";
+import type { Written } from "@flumii/core";
 import { GEMINI_MODEL, geminiCost } from "./gemini";
 
 /** One call should never take longer than this. */

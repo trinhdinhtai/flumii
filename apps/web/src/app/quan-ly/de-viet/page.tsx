@@ -5,7 +5,7 @@ import { Plus, Sparkles } from "lucide-react";
 import { PageSkeleton } from "@/components/loading";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
-import type { WritingPromptFilter } from "@/core";
+import type { WritingPromptFilter } from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../operator-shell";
 import {

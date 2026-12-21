@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { DictationAnswer, DictationLineState, DictationOutcome, DictationProgress } from "@/core";
+import type { DictationAnswer, DictationLineState, DictationOutcome, DictationProgress } from "@flumii/core";
 import { saveDictationLineAction, type SaveDictationLineState } from "../../actions";
 
 type Outcomes = DictationProgress["outcomes"];

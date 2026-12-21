@@ -15,7 +15,7 @@ import {
   UtensilsCrossed,
   type LucideIcon,
 } from "lucide-react";
-import type { WritingTopicKey } from "@/core";
+import type { WritingTopicKey } from "@flumii/core";
 
 /**
  * The icon each Writing Prompt topic is shown with; the same icon as the

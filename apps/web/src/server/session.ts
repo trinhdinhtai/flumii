@@ -1,7 +1,7 @@
 import "server-only";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
-import { NotOperatorError } from "@/core";
+import { NotOperatorError } from "@flumii/core";
 import { auth } from "./auth";
 import { core } from "./core";
 

@@ -41,7 +41,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import { MAX_WORD_LIST_NAME } from "@/core";
+import { MAX_WORD_LIST_NAME } from "@flumii/core";
 import { wordListPath } from "@/app/tu-vung-labels";
 import {
   copyWordsToListAction,

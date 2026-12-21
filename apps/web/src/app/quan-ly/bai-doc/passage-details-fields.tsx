@@ -8,7 +8,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import type { Length, Level, Topic } from "@/core";
+import type { Length, Level, Topic } from "@flumii/core";
 import { LENGTH_ITEMS, LEVEL_ITEMS } from "./labels";
 
 /**

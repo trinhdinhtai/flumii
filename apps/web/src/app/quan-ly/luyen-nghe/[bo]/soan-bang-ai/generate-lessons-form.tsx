@@ -25,7 +25,7 @@ import {
   MAX_DICTATION_LESSONS_PER_RUN,
   type DictationBatchEstimate,
   type DictationDraftResult,
-} from "@/core";
+} from "@flumii/core";
 import { estimateLessonsAction, generateLessonsAction } from "../../actions";
 import { LevelField } from "../../lesson-forms";
 

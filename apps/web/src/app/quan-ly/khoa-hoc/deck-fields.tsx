@@ -8,7 +8,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { VOCABULARY_TOPICS, type CuratedDeckDetails } from "@/core";
+import { VOCABULARY_TOPICS, type CuratedDeckDetails } from "@flumii/core";
 
 type Item = { value: string; label: string };
 

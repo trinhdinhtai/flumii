@@ -2,7 +2,7 @@
  * Imports every course file in content/courses/, Curated Deck file in
  * content/decks/ and word file in content/words/, at any depth, into
  * DATABASE_URL. Only creates Courses, Decks and Library Words that do not
- * exist yet: see importContent in src/core/curated-deck.ts. Then makes
+ * exist yet: see importContent in packages/core/src/curated-deck.ts. Then makes
  * the audio new Words are missing, when Word audio is set up.
  *
  *   pnpm db:import-decks
@@ -16,7 +16,7 @@ import {
   createCore,
   CuratedDeckValidationError,
   type ContentFile,
-} from "@/core";
+} from "@flumii/core";
 import * as schema from "@flumii/db/schema";
 import { wordAudioFromEnv } from "@/server/word-audio";
 

@@ -9,7 +9,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { DIRECTIONS, LEVELS, type Direction, type Level, type Topic } from "@/core";
+import { DIRECTIONS, LEVELS, type Direction, type Level, type Topic } from "@flumii/core";
 import { isLevel } from "@/app/quan-ly/bai-doc/labels";
 import { savePreferencesAction } from "@/app/hoc/luyen-dich/actions";
 import { DIRECTION_LABELS, directionFromSlug, directionSlug } from "@/app/hoc/luyen-dich/labels";

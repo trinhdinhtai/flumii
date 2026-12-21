@@ -1,6 +1,6 @@
 "use server";
 
-import { MAX_WRITING_LENGTH, WritingPromptNotFoundError, WritingTooLongError } from "@/core";
+import { MAX_WRITING_LENGTH, WritingPromptNotFoundError, WritingTooLongError } from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { isUuid } from "@/app/quan-ly/bai-doc/labels";

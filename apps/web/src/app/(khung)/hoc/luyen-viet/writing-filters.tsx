@@ -6,7 +6,7 @@ import { createContext, type ReactNode, useContext, useEffect, useRef, useTransi
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { FadeScrollArea } from "@/components/fade-scroll-area";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
-import { WRITING_LEVELS, WRITING_TYPES, type WritingLevel, type WritingTypeKey } from "@/core";
+import { WRITING_LEVELS, WRITING_TYPES, type WritingLevel, type WritingTypeKey } from "@flumii/core";
 import { WRITING_FILTER_COOKIES } from "@/app/hoc/luyen-viet/labels";
 import { cn } from "@/lib/utils";
 

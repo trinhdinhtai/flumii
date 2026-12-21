@@ -8,7 +8,7 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { countWords, MAX_WRITING_LENGTH, type WritingLevel, type WritingSentence, type WritingTopicKey } from "@/core";
+import { countWords, MAX_WRITING_LENGTH, type WritingLevel, type WritingSentence, type WritingTopicKey } from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { RANDOM_SENTENCES, sentencePath, WRITING_PATH, WRITING_TOPIC_NAMES } from "../../labels";
 import { WRITING_TOPIC_ICONS } from "../../topic-icons";

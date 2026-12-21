@@ -1,4 +1,4 @@
-import type { LessonResult } from "@/core";
+import type { LessonResult } from "@flumii/core";
 
 /**
  * The rounds of a lesson:

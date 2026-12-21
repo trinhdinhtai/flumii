@@ -8,7 +8,7 @@ import {
   PARTS_OF_SPEECH,
   WordInDeckError,
   type LibraryWord,
-} from "@/core";
+} from "@flumii/core";
 import { core } from "@/server/core";
 import { requireOperator } from "@/server/session";
 import { wordFrom, wordInputMessage } from "../thu-vien-tu/word-form";

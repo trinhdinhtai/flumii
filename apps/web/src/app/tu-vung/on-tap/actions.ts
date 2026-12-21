@@ -1,7 +1,7 @@
 "use server";
 
 import { refresh } from "next/cache";
-import { RATINGS, type Rating } from "@/core";
+import { RATINGS, type Rating } from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 

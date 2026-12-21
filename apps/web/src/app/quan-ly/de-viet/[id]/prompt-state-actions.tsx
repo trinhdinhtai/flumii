@@ -15,7 +15,7 @@ import {
   AlertDialogTrigger,
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
-import type { WritingPromptState } from "@/core";
+import type { WritingPromptState } from "@flumii/core";
 import { deleteWritingPromptAction, hideWritingPromptAction, publishWritingPromptAction } from "../actions";
 
 const FAILED = "Không thực hiện được. Hãy tải lại trang rồi thử lại.";

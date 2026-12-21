@@ -48,7 +48,7 @@ import {
   type DefinitionRun,
   type DefinitionWriter,
   type LibraryWordInput,
-} from "@/core";
+} from "@flumii/core";
 import * as schema from "@flumii/db/schema";
 import {
   createGeminiDefinitionBatches,

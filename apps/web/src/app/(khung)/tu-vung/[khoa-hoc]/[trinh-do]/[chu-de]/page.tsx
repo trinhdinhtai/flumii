@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { Progress, ProgressLabel } from "@/components/ui/progress";
-import type { Accent, DeckWord, DeckWordStatus } from "@/core";
+import type { Accent, DeckWord, DeckWordStatus } from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import {

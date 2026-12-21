@@ -39,7 +39,7 @@ import { Kbd } from "@/components/ui/kbd";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { playFeedback } from "@/components/feedback-sound";
 import { cn } from "@/lib/utils";
-import type { Accent, LessonResult, LibraryWord } from "@/core";
+import type { Accent, LessonResult, LibraryWord } from "@flumii/core";
 import {
   choices,
   hint,

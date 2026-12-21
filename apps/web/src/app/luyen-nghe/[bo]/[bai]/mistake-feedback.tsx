@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { CircleX } from "lucide-react";
-import { revealDictationLine, type DictationMistake, type WordRange } from "@/core/dictation-text";
+import { revealDictationLine, type DictationMistake, type WordRange } from "@flumii/core/dictation-text";
 import { cn } from "@/lib/utils";
 
 /** A run of letters typed as one word, with what may stand inside it. */

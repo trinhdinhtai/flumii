@@ -2,7 +2,7 @@
  * Imports every Grammar Lesson file in content/grammar/, at any depth and
  * in the order of their paths, into DATABASE_URL. Only creates lessons
  * their level does not have yet: see importGrammarLessons in
- * src/core/grammar-import.ts. With GOOGLE_TTS_API_KEY and R2 set, it makes
+ * packages/core/src/grammar-import.ts. With GOOGLE_TTS_API_KEY and R2 set, it makes
  * each new lesson's audio and publishes it; without them the lessons stay
  * drafts. Run again to finish any left as drafts.
  *
@@ -22,7 +22,7 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
-import { createCore, GrammarImportValidationError, type ContentFile } from "@/core";
+import { createCore, GrammarImportValidationError, type ContentFile } from "@flumii/core";
 import * as schema from "@flumii/db/schema";
 import { wordAudioFromEnv } from "@/server/word-audio";
 

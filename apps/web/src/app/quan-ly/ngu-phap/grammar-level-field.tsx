@@ -2,7 +2,7 @@
 
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import type { GrammarLevel } from "@/core";
+import type { GrammarLevel } from "@flumii/core";
 import { GRAMMAR_LEVEL_ITEMS } from "./labels";
 
 /** The CEFR level of a Grammar Lesson: in a form as `level`, or watched with `onChange`. */

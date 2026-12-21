@@ -1,4 +1,4 @@
-import { cefrLevel, type LevelScale } from "@/core";
+import { cefrLevel, type LevelScale } from "@flumii/core";
 
 /** A part of speech as Learners read it. */
 const PARTS_OF_SPEECH: Record<string, string> = {

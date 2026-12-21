@@ -6,7 +6,7 @@ import {
   type WritingPromptWriter,
   type WritingTypeKey,
   type WrittenWritingPrompt,
-} from "@/core";
+} from "@flumii/core";
 import { GEMINI_PRICE } from "./gemini";
 import { askGeminiJson } from "./gemini-json";
 

@@ -21,7 +21,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { useTouchLayout } from "@/hooks/use-touch-layout";
-import { MAX_LEARNER_NAME } from "@/core/learner-name";
+import { MAX_LEARNER_NAME } from "@flumii/core/learner-name";
 import { squareAvatar } from "@/lib/avatar-image";
 import {
   removeAvatarAction,

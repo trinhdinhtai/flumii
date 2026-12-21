@@ -5,7 +5,7 @@ import {
   PARTS_OF_SPEECH,
   type WordDraft,
   type WordWriter,
-} from "@/core";
+} from "@flumii/core";
 import { askGeminiJson } from "./gemini-json";
 
 const SYSTEM = `You write learner's-dictionary entries for Vietnamese people learning English.

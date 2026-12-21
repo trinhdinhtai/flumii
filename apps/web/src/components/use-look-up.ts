@@ -1,5 +1,5 @@
 import { startTransition, useCallback, useEffect, useRef, useState } from "react";
-import { soughtTerm, type DictionaryWord, type LookUp } from "@/core";
+import { soughtTerm, type DictionaryWord, type LookUp } from "@flumii/core";
 
 /** How long after the last keystroke the look-up runs. */
 const DEBOUNCE_MS = 250;

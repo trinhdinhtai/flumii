@@ -4,7 +4,7 @@ import { useActionState } from "react";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import type { Topic } from "@/core";
+import type { Topic } from "@flumii/core";
 import { createPassageAction, type CreatePassageState } from "../actions";
 import { PassageDetailsFields } from "../passage-details-fields";
 

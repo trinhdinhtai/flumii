@@ -5,7 +5,7 @@ import { useActionState, useState, useTransition } from "react";
 import { ArrowDown, ArrowUp, Pencil, Plus, Search, X } from "lucide-react";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
-import type { LibraryWord } from "@/core";
+import type { LibraryWord } from "@flumii/core";
 import {
   addWordAction,
   moveDeckWordAction,

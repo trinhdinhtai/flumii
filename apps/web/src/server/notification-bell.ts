@@ -1,6 +1,6 @@
 import "server-only";
 import type { Bell } from "@/components/notification-bell";
-import type { Notification } from "@/core";
+import type { Notification } from "@flumii/core";
 import { timeAgo } from "@/lib/time-ago";
 import { core } from "./core";
 

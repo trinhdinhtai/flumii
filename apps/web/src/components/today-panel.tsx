@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { ChevronRight, CircleCheck, Play, RotateCcw, type LucideIcon } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
 import { cn } from "@/lib/utils";
-import type { DeckInProgress, Progress as LearnerProgress } from "@/core";
+import type { DeckInProgress, Progress as LearnerProgress } from "@flumii/core";
 import { learnPath, levelLabel } from "@/app/tu-vung-labels";
 
 const panel = "grid rounded-2xl bg-card ring-1 ring-foreground/10";

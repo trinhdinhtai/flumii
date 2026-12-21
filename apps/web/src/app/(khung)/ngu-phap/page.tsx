@@ -5,7 +5,7 @@ import { ArrowRight, Check } from "lucide-react";
 import { BoldText } from "@/components/bold-text";
 import { GrammarPathSkeleton } from "@/components/loading";
 import { buttonVariants } from "@/components/ui/button";
-import type { GrammarLessonInPath, GrammarPathLevel } from "@/core";
+import type { GrammarLessonInPath, GrammarPathLevel } from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";

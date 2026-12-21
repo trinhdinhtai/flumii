@@ -20,7 +20,7 @@ import {
   MAX_WRITING_PROMPTS_PER_RUN,
   type WritingPromptBatchEstimate,
   type WritingPromptDraftResult,
-} from "@/core";
+} from "@flumii/core";
 import { estimateWritingPromptsAction, generateWritingPromptsAction } from "../actions";
 import { WRITING_LEVEL_ITEMS, WRITING_TOPIC_ITEMS, WRITING_TYPE_ITEMS } from "../labels";
 

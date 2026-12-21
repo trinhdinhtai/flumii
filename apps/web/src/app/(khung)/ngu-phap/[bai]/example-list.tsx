@@ -5,7 +5,7 @@ import { BoldText } from "@/components/bold-text";
 import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
 import { WordAudioButton } from "@/components/word-audio-button";
-import type { Accent, GrammarExampleToStudy } from "@/core";
+import type { Accent, GrammarExampleToStudy } from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { LessonStep } from "./lesson-step";
 

@@ -2,7 +2,7 @@ import {
   DEFINITION_MAX_LENGTH,
   LibraryWordInputError,
   type LibraryWordInput,
-} from "@/core";
+} from "@flumii/core";
 
 /** What each field of a Library Word is called on screen. */
 export const WORD_FIELD_LABELS: Record<keyof LibraryWordInput, string> = {

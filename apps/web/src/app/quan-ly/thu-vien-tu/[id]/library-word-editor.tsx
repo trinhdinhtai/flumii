@@ -14,7 +14,7 @@ import {
   AlertDialogTrigger,
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
-import type { LibraryWordInput } from "@/core";
+import type { LibraryWordInput } from "@flumii/core";
 import {
   deleteLibraryWordAction,
   editLibraryWordAction,

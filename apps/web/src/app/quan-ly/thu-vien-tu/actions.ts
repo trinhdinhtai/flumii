@@ -7,7 +7,7 @@ import {
   LibraryWordExistsError,
   LibraryWordHasCardsError,
   LibraryWordInputError,
-} from "@/core";
+} from "@flumii/core";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { core } from "@/server/core";
 import { requireOperator } from "@/server/session";

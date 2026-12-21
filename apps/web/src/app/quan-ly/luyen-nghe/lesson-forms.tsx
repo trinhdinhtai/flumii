@@ -23,7 +23,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { DICTATION_DESCRIPTION_MAX_LENGTH, type Level } from "@/core";
+import { DICTATION_DESCRIPTION_MAX_LENGTH, type Level } from "@flumii/core";
 import { LEVEL_ITEMS } from "../bai-doc/labels";
 import {
   createLessonAction,

@@ -1,4 +1,4 @@
-import type { Accent } from "@/core";
+import type { Accent } from "@flumii/core";
 
 /**
  * The accents a Word is given in, as Learners read their names, and `short`

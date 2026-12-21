@@ -1,6 +1,6 @@
 import { ArrowRight, CheckIcon, XIcon } from "lucide-react";
 import { BoldText } from "@/components/bold-text";
-import type { ExplanationBlock } from "@/core/grammar-text";
+import type { ExplanationBlock } from "@flumii/core/grammar-text";
 import { cn } from "@/lib/utils";
 
 /**

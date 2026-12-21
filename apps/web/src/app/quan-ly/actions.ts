@@ -1,7 +1,7 @@
 "use server";
 
 import { refresh } from "next/cache";
-import { BlankTopicNameError, DuplicateTopicError } from "@/core";
+import { BlankTopicNameError, DuplicateTopicError } from "@flumii/core";
 import { requireOperator } from "@/server/session";
 
 export type CreateTopicState = { error: string | null };

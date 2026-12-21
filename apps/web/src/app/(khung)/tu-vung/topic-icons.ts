@@ -23,7 +23,7 @@ import {
   Wallet,
   type LucideIcon,
 } from "lucide-react";
-import type { VocabularyTopicKey } from "@/core";
+import type { VocabularyTopicKey } from "@flumii/core";
 
 /** The icon each Vocabulary Topic is shown with. */
 export const TOPIC_ICONS: Record<VocabularyTopicKey, LucideIcon> = {

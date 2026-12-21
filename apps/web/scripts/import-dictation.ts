@@ -2,7 +2,7 @@
  * Imports every Dictation Lesson file in content/dictation/, at any depth,
  * into DATABASE_URL, published. Only creates lessons that do not exist
  * yet, and gives those that do the description they lack: see
- * importDictationLessons in src/core/dictation-import.ts. Each line's
+ * importDictationLessons in packages/core/src/dictation-import.ts. Each line's
  * audio is a key in the R2 bucket at R2_PUBLIC_URL; the files must
  * be uploaded first, and every one is checked before anything is imported.
  * With GOOGLE_TTS_API_KEY and R2 set, it then gives every word with a
@@ -30,7 +30,7 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
-import { createCore, DictationImportValidationError, type ContentFile } from "@/core";
+import { createCore, DictationImportValidationError, type ContentFile } from "@flumii/core";
 import * as schema from "@flumii/db/schema";
 import { wordAudioFromEnv } from "@/server/word-audio";
 

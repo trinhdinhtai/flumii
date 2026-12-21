@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { OVERLOAD_DUE_COUNT } from "@/core";
+import { OVERLOAD_DUE_COUNT } from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { bandPath, levelLabel } from "@/app/tu-vung-labels";

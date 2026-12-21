@@ -8,7 +8,7 @@ import { RelationshipButton } from "@/components/relationship-button";
 import { Button } from "@/components/ui/button";
 import { useShownKey } from "@/hooks/use-shown-key";
 import { timeAgo } from "@/lib/time-ago";
-import type { FriendSuggestion, RelationshipStatus } from "@/core";
+import type { FriendSuggestion, RelationshipStatus } from "@flumii/core";
 
 /**
  * Friend Suggestions (Những người bạn có thể biết) under their heading,

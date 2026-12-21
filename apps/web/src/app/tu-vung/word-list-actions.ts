@@ -10,7 +10,7 @@ import {
   WordListNameError,
   WordListNotFoundError,
   WordNotFoundError,
-} from "@/core";
+} from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { MY_LISTS_PATH } from "@/app/tu-vung-labels";

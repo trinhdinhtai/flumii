@@ -3,7 +3,7 @@
 import { useTransition } from "react";
 import { RotateCcw } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import type { Direction } from "@/core";
+import type { Direction } from "@flumii/core";
 import { redoPassageAction } from "../../actions";
 import { useRunXp } from "./run-xp";
 

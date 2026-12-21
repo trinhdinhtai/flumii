@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import { Plus, Sparkles } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
-import type { PassageFilter } from "@/core";
+import type { PassageFilter } from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../operator-shell";
 import {

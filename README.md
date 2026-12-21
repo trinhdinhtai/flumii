@@ -30,7 +30,7 @@ Migration chạy trước khi build xong, nên một migration chỉ nên thêm 
 | `pnpm dev` | Dev server |
 | `pnpm typecheck` | Kiểm tra kiểu |
 | `pnpm lint` | ESLint |
-| `pnpm test` | Test lõi nghiệp vụ (PGlite, không cần database) |
+| `pnpm test` | Test mọi package, gồm lõi nghiệp vụ (PGlite, không cần database) |
 | `pnpm db:generate` | Sinh migration từ `packages/db/src/schema.ts` |
 | `pnpm db:migrate` | Áp migration vào `DATABASE_URL_UNPOOLED`, không có thì vào `DATABASE_URL` |
 | `pnpm db:import-decks` | Import Course từ `content/courses/`, Curated Deck từ `content/decks/` và Library Word từ `content/words/` vào `DATABASE_URL` |
@@ -118,9 +118,9 @@ Library Word không nằm trong Deck nào (ví dụ mạo từ, đại từ: Lea
 Repo là một pnpm workspace. Mọi lệnh trong bảng Script chạy từ thư mục gốc.
 
 - `apps/web/`: ứng dụng Next.js.
-  - `src/core/`: lõi nghiệp vụ. Nhận database và đồng hồ qua injection; mọi quy tắc nghiệp vụ nằm ở đây. Đây là seam kiểm thử duy nhất: test gọi `createTestCore()` để chạy lõi trên PGlite với migration thật và đồng hồ điều khiển được.
-  - `src/server/`: lớp mỏng phía server: kết nối database, Better Auth, gửi email, `requireLearner()`.
+  - `src/server/`: lớp mỏng phía server: kết nối database, Better Auth, gửi email, `requireLearner()`, và nối lõi với Gemini, R2, Google TTS.
   - `src/app/`: trang và route handler, chỉ xác thực Learner rồi gọi lõi.
   - `scripts/`: các lệnh `db:*` ở bảng Script.
+- `packages/core/`: lõi nghiệp vụ (`@flumii/core`), không phụ thuộc Next.js. Nhận database và đồng hồ qua injection; mọi quy tắc nghiệp vụ nằm ở đây. Đây là seam kiểm thử duy nhất: test gọi `createTestCore()` để chạy lõi trên PGlite với migration thật và đồng hồ điều khiển được.
 - `packages/db/`: schema Drizzle (`src/schema.ts`, bảng của Better Auth và bảng nghiệp vụ) và migration (`drizzle/`). Import bằng `@flumii/db/schema`.
 - `content/`: nội dung Course, Curated Deck, bài nghe và ngữ pháp để import.

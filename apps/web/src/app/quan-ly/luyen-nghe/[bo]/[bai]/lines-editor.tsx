@@ -13,7 +13,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
-import type { DictationLine, DictationVoice } from "@/core";
+import type { DictationLine, DictationVoice } from "@flumii/core";
 import { moveLineAction, removeLineAction, saveLineAction, saveSongLineAction } from "../../actions";
 import {
   formatAcceptedSpellings,

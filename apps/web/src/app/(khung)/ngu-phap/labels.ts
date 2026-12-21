@@ -1,4 +1,4 @@
-import type { GrammarLevel } from "@/core";
+import type { GrammarLevel } from "@flumii/core";
 
 /** What each CEFR level is called on Ngữ pháp, under its code. */
 export const LEVEL_NAMES: Record<GrammarLevel, string> = {

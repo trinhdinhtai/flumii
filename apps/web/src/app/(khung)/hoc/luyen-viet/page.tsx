@@ -14,7 +14,7 @@ import {
   type WritingPromptToWrite,
   type WritingTopicKey,
   type WritingTypeKey,
-} from "@/core";
+} from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";

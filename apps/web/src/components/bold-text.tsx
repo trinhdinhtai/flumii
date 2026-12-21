@@ -1,4 +1,4 @@
-import type { ExamplePart } from "@/core/grammar-text";
+import type { ExamplePart } from "@flumii/core/grammar-text";
 
 /**
  * Text with its bold runs in bold, as a Grammar Example marks them. With

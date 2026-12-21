@@ -8,7 +8,7 @@ import {
   type DictationLineRef,
   type DictationProgress,
   type DictationRunLine,
-} from "@/core";
+} from "@flumii/core";
 import { isUuid } from "@/app/quan-ly/bai-doc/labels";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";

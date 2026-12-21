@@ -19,6 +19,7 @@
     "definitions:fill": "tsx scripts/fill-definitions.ts"
   },
   "dependencies": {
+    "@flumii/core": "workspace:*",
     "@flumii/db": "workspace:*",
     "@base-ui/react": "^1.9.0",
     "@google/genai": "^3.6.1",
@@ -38,12 +39,10 @@
     "react-dom": "19.3.0",
     "server-only": "^0.0.1",
     "shadcn": "^4.23.1",
-    "ts-fsrs": "6.0.0",
     "tw-animate-css": "^1.4.0",
     "web-haptics": "^0.0.6"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "0.6.0",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",

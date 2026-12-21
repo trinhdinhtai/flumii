@@ -1,4 +1,4 @@
-import { DIRECTIONS, type Direction } from "@/core";
+import { DIRECTIONS, type Direction } from "@flumii/core";
 
 /** Each direction as the Learner reads it, and as it appears in URLs. */
 export const DIRECTION_LABELS: Record<Direction, string> = {

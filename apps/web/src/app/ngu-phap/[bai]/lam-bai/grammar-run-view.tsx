@@ -23,7 +23,7 @@ import {
   type GrammarExerciseToDo,
   type GrammarRunToDo,
   type GrammarRunCompleted,
-} from "@/core";
+} from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { answerGrammarExerciseAction } from "../../actions";
 

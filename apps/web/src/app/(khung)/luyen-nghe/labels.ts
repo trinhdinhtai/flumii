@@ -1,5 +1,5 @@
 import { CircleCheck, CircleDashed, Clock, TextAlignStart, type LucideIcon } from "lucide-react";
-import { DICTATION_LESSON_STATUSES, type DictationLessonStatus, type DictationLessonToStudy } from "@/core";
+import { DICTATION_LESSON_STATUSES, type DictationLessonStatus, type DictationLessonToStudy } from "@flumii/core";
 
 /** A Dictation Lesson's status as the Learner reads it. */
 export const STATUS_LABELS: Record<DictationLessonStatus, string> = {

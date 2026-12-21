@@ -11,7 +11,7 @@ import { requireLearner } from "@/server/session";
 import { lastActiveLabel, studyTimeParts } from "./labels";
 import { ShareProfileButton } from "./share-profile-button";
 import { EditProfileButton } from "./edit-profile-button";
-import { NAMELESS_LEARNER } from "@/core/learner-name";
+import { NAMELESS_LEARNER } from "@flumii/core/learner-name";
 
 export const metadata: Metadata = { title: "Hồ sơ · Flumii" };
 

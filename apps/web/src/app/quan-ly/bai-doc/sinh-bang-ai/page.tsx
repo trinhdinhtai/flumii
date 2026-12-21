@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { buttonVariants } from "@/components/ui/button";
-import { MAX_PASSAGES_PER_RUN } from "@/core";
+import { MAX_PASSAGES_PER_RUN } from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../../operator-shell";
 import { GeneratePassagesForm } from "./generate-passages-form";

@@ -6,7 +6,7 @@ import { PartyPopper } from "lucide-react";
 import { Message, SessionHeader } from "@/components/lesson";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { XpEarned } from "@/components/xp-earned";
-import type { DictationLineState, OpenedDictationLesson } from "@/core";
+import type { DictationLineState, OpenedDictationLesson } from "@flumii/core";
 import { typedLineCount } from "./use-dictation-run";
 
 /** How a completed Dictation Run went, and what to do next. */

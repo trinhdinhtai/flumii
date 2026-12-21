@@ -1,6 +1,6 @@
 "use server";
 
-import { NewWordLimitError, type LessonResult } from "@/core";
+import { NewWordLimitError, type LessonResult } from "@flumii/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 

@@ -16,7 +16,7 @@ import {
   type DefinitionRequest,
   type DefinitionWriter,
   type Written,
-} from "@/core";
+} from "@flumii/core";
 import { GEMINI_BATCH_DISCOUNT, GEMINI_MODEL, geminiCost } from "./gemini";
 
 /** One call should never take longer than this. */

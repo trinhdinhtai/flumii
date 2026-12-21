@@ -1,5 +1,5 @@
 import { useEffect, useEffectEvent, useRef, useState, type RefObject } from "react";
-import type { SongLineToHear } from "@/core";
+import type { SongLineToHear } from "@flumii/core";
 import { setDictationSetting, useDictationSetting, type DictationValue } from "./dictation-settings";
 import type { LineSound, SongClip } from "./song-clip";
 

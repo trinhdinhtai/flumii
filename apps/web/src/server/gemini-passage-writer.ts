@@ -6,7 +6,7 @@ import {
   type PassageWriter,
   type SentencePair,
   type Written,
-} from "@/core";
+} from "@flumii/core";
 import { GEMINI_PRICE } from "./gemini";
 import { askGeminiJson } from "./gemini-json";
 

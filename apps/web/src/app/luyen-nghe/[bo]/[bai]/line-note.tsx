@@ -7,8 +7,8 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { Popover, PopoverContent, PopoverTitle, PopoverTrigger } from "@/components/ui/popover";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import type { DictationLineToStudy } from "@/core";
-import { LINE_NOTE_MAX_LENGTH } from "@/core/dictation-note-limit";
+import type { DictationLineToStudy } from "@flumii/core";
+import { LINE_NOTE_MAX_LENGTH } from "@flumii/core/dictation-note-limit";
 import { cn } from "@/lib/utils";
 import { saveLineNoteAction } from "../../actions";
 

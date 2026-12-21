@@ -60,7 +60,7 @@ import {
   type PersonalWordInput,
   type WordDraft,
   type WordListSummary,
-} from "@/core";
+} from "@flumii/core";
 import {
   addPersonalWordAction,
   deletePersonalWordAction,
