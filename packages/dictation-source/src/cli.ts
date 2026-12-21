@@ -4,22 +4,26 @@
  *
  *   pnpm dictation fetch <exercise address or id> <collection>/<slug>
  *   pnpm dictation build <collection>/<slug>
+ *   pnpm dictation upload <collection>/<slug> [--env <file>]...
  *
  * See README.md for the steps.
  */
 import { existsSync } from "node:fs";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
+import dotenv from "dotenv";
 import path from "node:path";
 import { buildLesson, knownPronunciations, makeDraft, type Draft } from "./draft";
+import { r2ConfigFrom, uploadAudio } from "./r2";
 import { audioFileName, fetchAudio, fetchSourceLesson, lessonIdFrom, type SourceLesson } from "./source";
 import { decodeAudio, likelyVoice, medianPitch } from "./voice";
-import { lessonFile, lessonRefFrom, ROOT, workDir, type LessonRef } from "./work";
+import { audioKey, lessonFile, lessonRefFrom, ROOT, workDir, type LessonRef } from "./work";
 
 const CONTENT = path.join(ROOT, "content", "dictation");
 
 const USAGE = `Usage:
   pnpm dictation fetch <exercise address or id> <collection>/<slug>
-  pnpm dictation build <collection>/<slug>`;
+  pnpm dictation build <collection>/<slug>
+  pnpm dictation upload <collection>/<slug> [--env <file>]...`;
 
 /**
  * The pronunciations of every Dictation Lesson file but the lesson's own:
@@ -102,10 +106,47 @@ async function build(ref: LessonRef): Promise<void> {
   console.log(`Wrote ${path.relative(ROOT, file)}: ${lesson.lines.length} lines`);
 }
 
+/**
+ * Puts the lesson's audio in the R2 bucket, under the keys its Dictation
+ * Lesson file names. The R2 settings come from the environment, the root
+ * .env, or the --env files given, a later file winning.
+ */
+async function upload(ref: LessonRef, envFiles: string[]): Promise<void> {
+  const files = envFiles.length > 0 ? envFiles : [path.join(ROOT, ".env")];
+  for (const file of files) dotenv.config({ path: path.resolve(ROOT, file), override: envFiles.length > 0, quiet: true });
+  const config = r2ConfigFrom(process.env);
+  const dir = path.join(workDir(ref), "audio");
+  const names = (await readdir(dir)).filter((name) => name.endsWith(".mp3")).sort();
+  const failed = await uploadAudio(
+    config,
+    names.map((name) => ({ key: audioKey(ref, name), read: () => readFile(path.join(dir, name)) })),
+  );
+  console.log(`Uploaded ${names.length - failed.length} of ${names.length} audio files to ${audioKey(ref, "")}`);
+  if (failed.length > 0) {
+    console.error(`Failed, run again to retry:\n${failed.map((key) => `  ${key}`).join("\n")}`);
+    process.exitCode = 1;
+  }
+}
+
+/** The values of each `--env <file>` in `args`, and the other arguments. */
+function envFilesIn(args: string[]): { envFiles: string[]; rest: string[] } {
+  const envFiles: string[] = [];
+  const rest: string[] = [];
+  for (let i = 0; i < args.length; i++) {
+    if (args[i] === "--env" && args[i + 1]) envFiles.push(args[++i]!);
+    else rest.push(args[i]!);
+  }
+  return { envFiles, rest };
+}
+
 async function main(args: string[]): Promise<void> {
   const [command, ...rest] = args;
   if (command === "fetch" && rest.length === 2) return fetchLesson(rest[0]!, lessonRefFrom(rest[1]!));
   if (command === "build" && rest.length === 1) return build(lessonRefFrom(rest[0]!));
+  if (command === "upload") {
+    const { envFiles, rest: refs } = envFilesIn(rest);
+    if (refs.length === 1) return upload(lessonRefFrom(refs[0]!), envFiles);
+  }
   console.error(USAGE);
   process.exitCode = 1;
 }
