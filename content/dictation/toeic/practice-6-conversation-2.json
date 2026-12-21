@@ -1,0 +1,939 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 6 - Hội thoại 2",
+  "description": "Gặp nhau ở trạm dừng chân, hai đồng nghiệp bàn nên đi đường cao tốc nào ra sân bay.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Emily",
+      "voice": "female",
+      "english": "Hey, Todd, what are you doing here?",
+      "vietnamese": "Này Todd, anh làm gì ở đây vậy?",
+      "audio": "dictation/toeic/practice-6-conversation-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hey",
+          "uk": "heɪ",
+          "us": "heɪ"
+        },
+        {
+          "word": "Todd",
+          "uk": "tɒd",
+          "us": "tɑːd"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "doing",
+          "uk": "ˈduːɪŋ",
+          "us": "ˈduːɪŋ"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Todd",
+      "voice": "male",
+      "english": "Hi, Emily! I'm so glad I ran into you.",
+      "vietnamese": "Chào Emily! Tôi mừng quá vì tình cờ gặp chị.",
+      "audio": "dictation/toeic/practice-6-conversation-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Emily",
+          "uk": "ˈeməli",
+          "us": "ˈeməli"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "glad",
+          "uk": "ɡlæd",
+          "us": "ɡlæd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "ran",
+          "uk": "ræn",
+          "us": "ræn"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Todd",
+      "voice": "male",
+      "english": "The rest area is so confusing.",
+      "vietnamese": "Trạm dừng chân này rối quá.",
+      "audio": "dictation/toeic/practice-6-conversation-2/03.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "rest",
+          "uk": "rest",
+          "us": "rest"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "confusing",
+          "uk": "kənˈfjuːzɪŋ",
+          "us": "kənˈfjuːzɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Todd",
+      "voice": "male",
+      "english": "I'm on my way back to the airport to pick up Brad from the Singapore branch,",
+      "vietnamese": "Tôi đang quay lại sân bay để đón Brad từ chi nhánh Singapore,",
+      "audio": "dictation/toeic/practice-6-conversation-2/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "airport",
+          "uk": "ˈeəpɔːt",
+          "us": "ˈerpɔːrt"
+        },
+        {
+          "word": "pick",
+          "uk": "pɪk",
+          "us": "pɪk"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "Brad",
+          "uk": "bræd",
+          "us": "bræd"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Singapore",
+          "uk": "ˌsɪŋəˈpɔː",
+          "us": "ˈsɪŋəpɔːr"
+        },
+        {
+          "word": "branch",
+          "uk": "brɑːntʃ",
+          "us": "bræntʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Todd",
+      "voice": "male",
+      "english": "but I'm not sure which highway I should take.",
+      "vietnamese": "nhưng tôi không chắc nên đi đường cao tốc nào.",
+      "audio": "dictation/toeic/practice-6-conversation-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "highway",
+          "uk": "ˈhaɪweɪ",
+          "us": "ˈhaɪweɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Todd",
+      "voice": "male",
+      "english": "I usually take highway 5,",
+      "vietnamese": "Tôi thường đi đường cao tốc số 5,",
+      "audio": "dictation/toeic/practice-6-conversation-2/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "5",
+          "spelling": "five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "usually",
+          "uk": "ˈjuːʒuəli",
+          "us": "ˈjuːʒuəli"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "highway",
+          "uk": "ˈhaɪweɪ",
+          "us": "ˈhaɪweɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Todd",
+      "voice": "male",
+      "english": "but the traffic reports said that it was congested due to road construction",
+      "vietnamese": "nhưng bản tin giao thông nói đường đó đang kẹt xe vì thi công",
+      "audio": "dictation/toeic/practice-6-conversation-2/07.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "traffic",
+          "uk": "ˈtræfɪk",
+          "us": "ˈtræfɪk"
+        },
+        {
+          "word": "reports",
+          "uk": "rɪˈpɔːts",
+          "us": "rɪˈpɔːrts"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "congested",
+          "uk": "kənˈdʒestɪd",
+          "us": "kənˈdʒestɪd"
+        },
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "road",
+          "uk": "rəʊd",
+          "us": "roʊd"
+        },
+        {
+          "word": "construction",
+          "uk": "kənˈstrʌkʃn",
+          "us": "kənˈstrʌkʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Todd",
+      "voice": "male",
+      "english": "and that highway 1 was closed for repaving.",
+      "vietnamese": "và đường cao tốc số 1 thì bị đóng để trải lại mặt đường.",
+      "audio": "dictation/toeic/practice-6-conversation-2/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "1",
+          "spelling": "one"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "highway",
+          "uk": "ˈhaɪweɪ",
+          "us": "ˈhaɪweɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "closed",
+          "uk": "kləʊzd",
+          "us": "kloʊzd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "repaving",
+          "uk": "riːˈpeɪvɪŋ",
+          "us": "riːˈpeɪvɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Emily",
+      "voice": "female",
+      "english": "Well, I have a highway map with me.",
+      "vietnamese": "À, tôi có mang theo bản đồ đường cao tốc đây.",
+      "audio": "dictation/toeic/practice-6-conversation-2/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "highway",
+          "uk": "ˈhaɪweɪ",
+          "us": "ˈhaɪweɪ"
+        },
+        {
+          "word": "map",
+          "uk": "mæp",
+          "us": "mæp"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Emily",
+      "voice": "female",
+      "english": "I think you should take this highway.",
+      "vietnamese": "Tôi nghĩ anh nên đi đường này.",
+      "audio": "dictation/toeic/practice-6-conversation-2/10.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "highway",
+          "uk": "ˈhaɪweɪ",
+          "us": "ˈhaɪweɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Emily",
+      "voice": "female",
+      "english": "I always take this route to the airport.",
+      "vietnamese": "Tôi lúc nào cũng đi tuyến này ra sân bay.",
+      "audio": "dictation/toeic/practice-6-conversation-2/11.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "route",
+          "uk": "ruːt",
+          "us": "ruːt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "airport",
+          "uk": "ˈeəpɔːt",
+          "us": "ˈerpɔːrt"
+        }
+      ]
+    },
+    {
+      "speaker": "Emily",
+      "voice": "female",
+      "english": "Although it covers a longer distance, there's no tunnel,",
+      "vietnamese": "Dù quãng đường dài hơn, nhưng không có đường hầm,",
+      "audio": "dictation/toeic/practice-6-conversation-2/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Although",
+          "uk": "ɔːlˈðəʊ",
+          "us": "ɔːlˈðoʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "covers",
+          "uk": "ˈkʌvəz",
+          "us": "ˈkʌvərz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "longer",
+          "uk": "ˈlɒŋɡə",
+          "us": "ˈlɔːŋɡər"
+        },
+        {
+          "word": "distance",
+          "uk": "ˈdɪstəns",
+          "us": "ˈdɪstəns"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "tunnel",
+          "uk": "ˈtʌnl",
+          "us": "ˈtʌnl"
+        }
+      ]
+    },
+    {
+      "speaker": "Emily",
+      "voice": "female",
+      "english": "so it doesn't take that long.",
+      "vietnamese": "nên cũng không mất nhiều thời gian lắm.",
+      "audio": "dictation/toeic/practice-6-conversation-2/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "doesn't",
+          "spelling": "does not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "doesn't",
+          "uk": "ˈdʌznt",
+          "us": "ˈdʌzənt"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Todd",
+      "voice": "male",
+      "english": "Thanks, I'm so glad I bumped into you.",
+      "vietnamese": "Cảm ơn chị, tôi mừng quá vì gặp được chị.",
+      "audio": "dictation/toeic/practice-6-conversation-2/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "glad",
+          "uk": "ɡlæd",
+          "us": "ɡlæd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "bumped",
+          "uk": "bʌmpt",
+          "us": "bʌmpt"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Todd",
+      "voice": "male",
+      "english": "I should probably hit the road.",
+      "vietnamese": "Chắc tôi nên lên đường thôi.",
+      "audio": "dictation/toeic/practice-6-conversation-2/15.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "probably",
+          "uk": "ˈprɒbəbli",
+          "us": "ˈprɑːbəbli"
+        },
+        {
+          "word": "hit",
+          "uk": "hɪt",
+          "us": "hɪt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "road",
+          "uk": "rəʊd",
+          "us": "roʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Emily",
+      "voice": "female",
+      "english": "Me too.",
+      "vietnamese": "Tôi cũng vậy.",
+      "audio": "dictation/toeic/practice-6-conversation-2/16.mp3",
+      "pronunciations": [
+        {
+          "word": "Me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Emily",
+      "voice": "female",
+      "english": "I really can't miss my flight to Thailand.",
+      "vietnamese": "Tôi thật sự không thể lỡ chuyến bay đi Thái Lan.",
+      "audio": "dictation/toeic/practice-6-conversation-2/17.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "miss",
+          "uk": "mɪs",
+          "us": "mɪs"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Thailand",
+          "uk": "ˈtaɪlænd",
+          "us": "ˈtaɪlænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Emily",
+      "voice": "female",
+      "english": "I'm going to be a bridesmaid at my sister's wedding.",
+      "vietnamese": "Tôi sẽ làm phù dâu trong đám cưới của chị gái tôi.",
+      "audio": "dictation/toeic/practice-6-conversation-2/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bridesmaid",
+          "uk": "ˈbraɪdzmeɪd",
+          "us": "ˈbraɪdzmeɪd"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "sister's",
+          "uk": "ˈsɪstəz",
+          "us": "ˈsɪstərz"
+        },
+        {
+          "word": "wedding",
+          "uk": "ˈwedɪŋ",
+          "us": "ˈwedɪŋ"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 6 - Bài nói ngắn 5",
+  "description": "Bản tin kinh doanh buổi sáng về vụ sáp nhập giữa hai công ty công nghệ lớn.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Steve East",
+      "voice": "male",
+      "english": "Welcome back, everyone.",
+      "vietnamese": "Chào mừng quý vị trở lại.",
+      "audio": "dictation/toeic/practice-6-short-talk-5/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve East",
+      "voice": "male",
+      "english": "You're watching Morning Business.",
+      "vietnamese": "Quý vị đang xem chương trình Morning Business.",
+      "audio": "dictation/toeic/practice-6-short-talk-5/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "watching",
+          "uk": "ˈwɒtʃɪŋ",
+          "us": "ˈwɑːtʃɪŋ"
+        },
+        {
+          "word": "Morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "Business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve East",
+      "voice": "male",
+      "english": "I am your host, Steve East.",
+      "vietnamese": "Tôi là người dẫn chương trình, Steve East.",
+      "audio": "dictation/toeic/practice-6-short-talk-5/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "host",
+          "uk": "həʊst",
+          "us": "hoʊst"
+        },
+        {
+          "word": "Steve",
+          "uk": "stiːv",
+          "us": "stiːv"
+        },
+        {
+          "word": "East",
+          "uk": "iːst",
+          "us": "iːst"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve East",
+      "voice": "male",
+      "english": "Today's first story is about a shocking merger between Software Now and TechTime.",
+      "vietnamese": "Tin đầu tiên hôm nay là vụ sáp nhập gây sốc giữa Software Now và TechTime.",
+      "audio": "dictation/toeic/practice-6-short-talk-5/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Today's",
+          "uk": "təˈdeɪz",
+          "us": "təˈdeɪz"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "story",
+          "uk": "ˈstɔːri",
+          "us": "ˈstɔːri"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "shocking",
+          "uk": "ˈʃɒkɪŋ",
+          "us": "ˈʃɑːkɪŋ"
+        },
+        {
+          "word": "merger",
+          "uk": "ˈmɜːdʒə",
+          "us": "ˈmɜːrdʒər"
+        },
+        {
+          "word": "between",
+          "uk": "bɪˈtwiːn",
+          "us": "bɪˈtwiːn"
+        },
+        {
+          "word": "Software",
+          "uk": "ˈsɒftweə",
+          "us": "ˈsɔːftwer"
+        },
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "TechTime",
+          "uk": "ˈtektaɪm",
+          "us": "ˈtektaɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve East",
+      "voice": "male",
+      "english": "It was just announced earlier this morning.",
+      "vietnamese": "Tin này vừa được công bố sáng sớm nay.",
+      "audio": "dictation/toeic/practice-6-short-talk-5/05.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "announced",
+          "uk": "əˈnaʊnst",
+          "us": "əˈnaʊnst"
+        },
+        {
+          "word": "earlier",
+          "uk": "ˈɜːliə",
+          "us": "ˈɝːliər"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve East",
+      "voice": "male",
+      "english": "These are the two biggest tech firms in North America,",
+      "vietnamese": "Đây là hai công ty công nghệ lớn nhất Bắc Mỹ,",
+      "audio": "dictation/toeic/practice-6-short-talk-5/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "These",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "biggest",
+          "uk": "ˈbɪɡɪst",
+          "us": "ˈbɪɡɪst"
+        },
+        {
+          "word": "tech",
+          "uk": "tek",
+          "us": "tek"
+        },
+        {
+          "word": "firms",
+          "uk": "fɜːmz",
+          "us": "fɜːrmz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "North",
+          "uk": "nɔːθ",
+          "us": "nɔːrθ"
+        },
+        {
+          "word": "America",
+          "uk": "əˈmerɪkə",
+          "us": "əˈmerɪkə"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve East",
+      "voice": "male",
+      "english": "and after the merger, they will be the biggest tech firm in the world.",
+      "vietnamese": "và sau khi sáp nhập, họ sẽ là công ty công nghệ lớn nhất thế giới.",
+      "audio": "dictation/toeic/practice-6-short-talk-5/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they will",
+          "spelling": "they'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "merger",
+          "uk": "ˈmɜːdʒə",
+          "us": "ˈmɜːrdʒər"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "biggest",
+          "uk": "ˈbɪɡɪst",
+          "us": "ˈbɪɡɪst"
+        },
+        {
+          "word": "tech",
+          "uk": "tek",
+          "us": "tek"
+        },
+        {
+          "word": "firm",
+          "uk": "fɜːm",
+          "us": "fɜːrm"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "world",
+          "uk": "wɜːld",
+          "us": "wɝːld"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve East",
+      "voice": "male",
+      "english": "The companies released a joint statement that said the reason for the merger",
+      "vietnamese": "Hai công ty đã ra một tuyên bố chung, nói rằng lý do sáp nhập",
+      "audio": "dictation/toeic/practice-6-short-talk-5/08.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "companies",
+          "uk": "ˈkʌmpəniz",
+          "us": "ˈkʌmpəniz"
+        },
+        {
+          "word": "released",
+          "uk": "rɪˈliːst",
+          "us": "rɪˈliːst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "joint",
+          "uk": "dʒɔɪnt",
+          "us": "dʒɔɪnt"
+        },
+        {
+          "word": "statement",
+          "uk": "ˈsteɪtmənt",
+          "us": "ˈsteɪtmənt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "reason",
+          "uk": "ˈriːzn",
+          "us": "ˈriːzn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "merger",
+          "uk": "ˈmɜːdʒə",
+          "us": "ˈmɜːrdʒər"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve East",
+      "voice": "male",
+      "english": "is so that they can team up to compete against the current biggest firm, VeryTech.",
+      "vietnamese": "là để hợp sức cạnh tranh với công ty lớn nhất hiện nay, VeryTech.",
+      "audio": "dictation/toeic/practice-6-short-talk-5/09.mp3",
+      "pronunciations": [
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "compete",
+          "uk": "kəmˈpiːt",
+          "us": "kəmˈpiːt"
+        },
+        {
+          "word": "against",
+          "uk": "əˈɡenst",
+          "us": "əˈɡenst"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "current",
+          "uk": "ˈkʌrənt",
+          "us": "ˈkɝːənt"
+        },
+        {
+          "word": "biggest",
+          "uk": "ˈbɪɡɪst",
+          "us": "ˈbɪɡɪst"
+        },
+        {
+          "word": "firm",
+          "uk": "fɜːm",
+          "us": "fɜːrm"
+        },
+        {
+          "word": "VeryTech",
+          "uk": "ˈveri tek",
+          "us": "ˈveri tek"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve East",
+      "voice": "male",
+      "english": "The two companies plan to use social media in their marketing campaign.",
+      "vietnamese": "Hai công ty dự định dùng mạng xã hội trong chiến dịch tiếp thị.",
+      "audio": "dictation/toeic/practice-6-short-talk-5/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "companies",
+          "uk": "ˈkʌmpəniz",
+          "us": "ˈkʌmpəniz"
+        },
+        {
+          "word": "plan",
+          "uk": "plæn",
+          "us": "plæn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "social",
+          "uk": "ˈsəʊʃl",
+          "us": "ˈsoʊʃl"
+        },
+        {
+          "word": "media",
+          "uk": "ˈmiːdiə",
+          "us": "ˈmiːdiə"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "marketing",
+          "uk": "ˈmɑːkɪtɪŋ",
+          "us": "ˈmɑːrkɪtɪŋ"
+        },
+        {
+          "word": "campaign",
+          "uk": "kæmˈpeɪn",
+          "us": "kæmˈpeɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve East",
+      "voice": "male",
+      "english": "They plan to make the merger official in August, under the new company name, Tech Now.",
+      "vietnamese": "Họ dự định chính thức sáp nhập vào tháng Tám, dưới tên công ty mới là Tech Now.",
+      "audio": "dictation/toeic/practice-6-short-talk-5/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "plan",
+          "uk": "plæn",
+          "us": "plæn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "merger",
+          "uk": "ˈmɜːdʒə",
+          "us": "ˈmɜːrdʒər"
+        },
+        {
+          "word": "official",
+          "uk": "əˈfɪʃl",
+          "us": "əˈfɪʃl"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "August",
+          "uk": "ˈɔːɡəst",
+          "us": "ˈɔːɡəst"
+        },
+        {
+          "word": "under",
+          "uk": "ˈʌndə",
+          "us": "ˈʌndɚ"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "Tech",
+          "uk": "tek",
+          "us": "tek"
+        },
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve East",
+      "voice": "male",
+      "english": "Tech Now will be led by Samantha Jack, the current CEO of TechTime.",
+      "vietnamese": "Tech Now sẽ do Samantha Jack, giám đốc điều hành hiện tại của TechTime, lãnh đạo.",
+      "audio": "dictation/toeic/practice-6-short-talk-5/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Tech",
+          "uk": "tek",
+          "us": "tek"
+        },
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "led",
+          "uk": "led",
+          "us": "led"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "Samantha",
+          "uk": "səˈmænθə",
+          "us": "səˈmænθə"
+        },
+        {
+          "word": "Jack",
+          "uk": "dʒæk",
+          "us": "dʒæk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "current",
+          "uk": "ˈkʌrənt",
+          "us": "ˈkɝːənt"
+        },
+        {
+          "word": "CEO",
+          "uk": "ˌsiːiːˈəʊ",
+          "us": "ˌsiːiːˈoʊ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "TechTime",
+          "uk": "ˈtektaɪm",
+          "us": "ˈtektaɪm"
+        }
+      ]
+    }
+  ]
+}

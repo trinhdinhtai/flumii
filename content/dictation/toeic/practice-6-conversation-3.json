@@ -1,0 +1,572 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 6 - Hội thoại 3",
+  "description": "Một người rủ bạn đi tham quan thành phố New York vào cuối tuần.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Hey, Gloria.",
+      "vietnamese": "Chào Gloria.",
+      "audio": "dictation/toeic/practice-6-conversation-3/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hey",
+          "uk": "heɪ",
+          "us": "heɪ"
+        },
+        {
+          "word": "Gloria",
+          "uk": "ˈɡlɔːriə",
+          "us": "ˈɡlɔːriə"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Alex and I are going to take a tour of NYC.",
+      "vietnamese": "Alex và tôi sắp đi tham quan New York.",
+      "audio": "dictation/toeic/practice-6-conversation-3/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Alex",
+          "uk": "ˈælɪks",
+          "us": "ˈælɪks"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "tour",
+          "uk": "tʊə",
+          "us": "tʊr"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "NYC",
+          "uk": "ˌen waɪ ˈsiː",
+          "us": "ˌen waɪ ˈsiː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "You should come along!",
+      "vietnamese": "Chị nên đi cùng!",
+      "audio": "dictation/toeic/practice-6-conversation-3/03.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "along",
+          "uk": "əˈlɒŋ",
+          "us": "əˈlɔːŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "We will take a sightseeing bus tour on Saturday,",
+      "vietnamese": "Thứ Bảy chúng tôi sẽ đi xe buýt tham quan thành phố,",
+      "audio": "dictation/toeic/practice-6-conversation-3/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We will",
+          "spelling": "we'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "sightseeing",
+          "uk": "ˈsaɪtsiːɪŋ",
+          "us": "ˈsaɪtsiːɪŋ"
+        },
+        {
+          "word": "bus",
+          "uk": "bʌs",
+          "us": "bʌs"
+        },
+        {
+          "word": "tour",
+          "uk": "tʊə",
+          "us": "tʊr"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Saturday",
+          "uk": "ˈsætədeɪ",
+          "us": "ˈsætɚdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "and then we'll visit the Empire State Building and the Guggenheim the next day.",
+      "vietnamese": "rồi hôm sau sẽ đến tòa nhà Empire State và bảo tàng Guggenheim.",
+      "audio": "dictation/toeic/practice-6-conversation-3/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "visit",
+          "uk": "ˈvɪzɪt",
+          "us": "ˈvɪzɪt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Empire",
+          "uk": "ˈempaɪə",
+          "us": "ˈempaɪər"
+        },
+        {
+          "word": "State",
+          "uk": "steɪt",
+          "us": "steɪt"
+        },
+        {
+          "word": "Building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        },
+        {
+          "word": "Guggenheim",
+          "uk": "ˈɡʊɡənhaɪm",
+          "us": "ˈɡʊɡənhaɪm"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Gloria",
+      "voice": "female",
+      "english": "Uh oh, you should've asked me earlier.",
+      "vietnamese": "Ôi, đáng lẽ anh nên hỏi tôi sớm hơn.",
+      "audio": "dictation/toeic/practice-6-conversation-3/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "should've",
+          "spelling": "should have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Uh",
+          "uk": "ʌ",
+          "us": "ʌ"
+        },
+        {
+          "word": "oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "should've",
+          "uk": "ˈʃʊdəv",
+          "us": "ˈʃʊdəv"
+        },
+        {
+          "word": "asked",
+          "uk": "ɑːskt",
+          "us": "æskt"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "earlier",
+          "uk": "ˈɜːliə",
+          "us": "ˈɝːliər"
+        }
+      ]
+    },
+    {
+      "speaker": "Gloria",
+      "voice": "female",
+      "english": "I promised a coworker that I'd cover his Sunday shift.",
+      "vietnamese": "Tôi đã hứa làm thay ca Chủ nhật cho một đồng nghiệp.",
+      "audio": "dictation/toeic/practice-6-conversation-3/07.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "promised",
+          "uk": "ˈprɒmɪst",
+          "us": "ˈprɑːmɪst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "coworker",
+          "uk": "ˈkəʊwɜːkə",
+          "us": "ˈkoʊwɜːrkər"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "cover",
+          "uk": "ˈkʌvə",
+          "us": "ˈkʌvər"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "Sunday",
+          "uk": "ˈsʌndeɪ",
+          "us": "ˈsʌndeɪ"
+        },
+        {
+          "word": "shift",
+          "uk": "ʃɪft",
+          "us": "ʃɪft"
+        }
+      ]
+    },
+    {
+      "speaker": "Gloria",
+      "voice": "female",
+      "english": "How much does the tour cost anyway?",
+      "vietnamese": "Mà chuyến tham quan tốn bao nhiêu vậy?",
+      "audio": "dictation/toeic/practice-6-conversation-3/08.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "tour",
+          "uk": "tʊə",
+          "us": "tʊr"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        },
+        {
+          "word": "anyway",
+          "uk": "ˈeniweɪ",
+          "us": "ˈeniweɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Well, the sightseeing pass is $180.",
+      "vietnamese": "À, vé tham quan là 180 đô la.",
+      "audio": "dictation/toeic/practice-6-conversation-3/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$180",
+          "spelling": "180 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sightseeing",
+          "uk": "ˈsaɪtsiːɪŋ",
+          "us": "ˈsaɪtsiːɪŋ"
+        },
+        {
+          "word": "pass",
+          "uk": "pɑːs",
+          "us": "pæs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "I've got the booklet.",
+      "vietnamese": "Tôi có cuốn sách giới thiệu đây.",
+      "audio": "dictation/toeic/practice-6-conversation-3/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "booklet",
+          "uk": "ˈbʊklət",
+          "us": "ˈbʊklət"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Here, take a look!",
+      "vietnamese": "Này, chị xem đi!",
+      "audio": "dictation/toeic/practice-6-conversation-3/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "You know it's not too late to change your mind.",
+      "vietnamese": "Chị biết đấy, giờ đổi ý vẫn chưa muộn đâu.",
+      "audio": "dictation/toeic/practice-6-conversation-3/12.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "late",
+          "uk": "leɪt",
+          "us": "leɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "mind",
+          "uk": "maɪnd",
+          "us": "maɪnd"
+        }
+      ]
+    }
+  ]
+}

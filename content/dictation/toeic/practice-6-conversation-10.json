@@ -1,0 +1,801 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 6 - Hội thoại 10",
+  "description": "Một khách hàng tìm mua tủ hồ sơ có bánh xe để đặt máy in lên trên.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Hi, Roy. I wonder if you have a filing cabinet here.",
+      "vietnamese": "Chào Roy. Không biết ở đây anh có tủ hồ sơ không.",
+      "audio": "dictation/toeic/practice-6-conversation-10/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Roy",
+          "uk": "rɔɪ",
+          "us": "rɔɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "wonder",
+          "uk": "ˈwʌndə",
+          "us": "ˈwʌndər"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "filing",
+          "uk": "ˈfaɪlɪŋ",
+          "us": "ˈfaɪlɪŋ"
+        },
+        {
+          "word": "cabinet",
+          "uk": "ˈkæbɪnət",
+          "us": "ˈkæbɪnət"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Roy",
+      "voice": "male",
+      "english": "Sure. What are you looking for, vertical or lateral filing cabinets?",
+      "vietnamese": "Có chứ. Chị tìm loại nào, tủ hồ sơ đứng hay tủ hồ sơ ngang?",
+      "audio": "dictation/toeic/practice-6-conversation-10/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "vertical",
+          "uk": "ˈvɜːtɪkl",
+          "us": "ˈvɝːtɪkl"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "lateral",
+          "uk": "ˈlætərəl",
+          "us": "ˈlætərəl"
+        },
+        {
+          "word": "filing",
+          "uk": "ˈfaɪlɪŋ",
+          "us": "ˈfaɪlɪŋ"
+        },
+        {
+          "word": "cabinets",
+          "uk": "ˈkæbɪnəts",
+          "us": "ˈkæbɪnəts"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Lateral, if possible.",
+      "vietnamese": "Loại ngang, nếu có.",
+      "audio": "dictation/toeic/practice-6-conversation-10/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Lateral",
+          "uk": "ˈlætərəl",
+          "us": "ˈlætərəl"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "possible",
+          "uk": "ˈpɒsəbl",
+          "us": "ˈpɑːsəbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I'd like it to have the functionality of a desktop as well",
+      "vietnamese": "Tôi muốn nó dùng được như mặt bàn luôn",
+      "audio": "dictation/toeic/practice-6-conversation-10/04.mp3",
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "functionality",
+          "uk": "ˌfʌŋkʃəˈnæləti",
+          "us": "ˌfʌŋkʃəˈnæləti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "desktop",
+          "uk": "ˈdesktɒp",
+          "us": "ˈdesktɑːp"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "so that I can put my printer on top.",
+      "vietnamese": "để tôi có thể đặt máy in lên trên.",
+      "audio": "dictation/toeic/practice-6-conversation-10/05.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "printer",
+          "uk": "ˈprɪntə",
+          "us": "ˈprɪntər"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "top",
+          "uk": "tɒp",
+          "us": "tɑːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "It would also need to be mobile and have at least three drawers.",
+      "vietnamese": "Nó cũng cần di chuyển được và có ít nhất ba ngăn kéo.",
+      "audio": "dictation/toeic/practice-6-conversation-10/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "It would",
+          "spelling": "It'd"
+        },
+        {
+          "phrase": "three",
+          "spelling": "3"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "mobile",
+          "uk": "ˈməʊbaɪl",
+          "us": "ˈmoʊbl"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "least",
+          "uk": "liːst",
+          "us": "liːst"
+        },
+        {
+          "word": "three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "drawers",
+          "uk": "drɔːz",
+          "us": "drɔːrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Roy",
+      "voice": "male",
+      "english": "Let's see...",
+      "vietnamese": "Để xem nào...",
+      "audio": "dictation/toeic/practice-6-conversation-10/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Roy",
+      "voice": "male",
+      "english": "I have a filing cabinet that's about two feet tall and four feet wide.",
+      "vietnamese": "Tôi có một tủ hồ sơ cao khoảng hai feet và rộng bốn feet.",
+      "audio": "dictation/toeic/practice-6-conversation-10/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        },
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        },
+        {
+          "phrase": "four",
+          "spelling": "4"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "filing",
+          "uk": "ˈfaɪlɪŋ",
+          "us": "ˈfaɪlɪŋ"
+        },
+        {
+          "word": "cabinet",
+          "uk": "ˈkæbɪnət",
+          "us": "ˈkæbɪnət"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "feet",
+          "uk": "fiːt",
+          "us": "fiːt"
+        },
+        {
+          "word": "tall",
+          "uk": "tɔːl",
+          "us": "tɔːl"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "four",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "wide",
+          "uk": "waɪd",
+          "us": "waɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Roy",
+      "voice": "male",
+      "english": "It comes with three drawers.",
+      "vietnamese": "Nó có ba ngăn kéo.",
+      "audio": "dictation/toeic/practice-6-conversation-10/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "three",
+          "spelling": "3"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "comes",
+          "uk": "kʌmz",
+          "us": "kʌmz"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "drawers",
+          "uk": "drɔːz",
+          "us": "drɔːrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Roy",
+      "voice": "male",
+      "english": "And it rolls on four wheels.",
+      "vietnamese": "Và nó chạy trên bốn bánh xe.",
+      "audio": "dictation/toeic/practice-6-conversation-10/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "four",
+          "spelling": "4"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "rolls",
+          "uk": "rəʊlz",
+          "us": "roʊlz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "four",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "wheels",
+          "uk": "wiːlz",
+          "us": "wiːlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Perfect.",
+      "vietnamese": "Tuyệt quá.",
+      "audio": "dictation/toeic/practice-6-conversation-10/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Perfect",
+          "uk": "ˈpɜːfɪkt",
+          "us": "ˈpɝːfɪkt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Uh, oh, does it have built-in brakes to keep it in position?",
+      "vietnamese": "Ơ, nó có phanh gắn sẵn để giữ cố định không?",
+      "audio": "dictation/toeic/practice-6-conversation-10/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Uh",
+          "uk": "ʌ",
+          "us": "ʌ"
+        },
+        {
+          "word": "oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "built",
+          "uk": "bɪlt",
+          "us": "bɪlt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "brakes",
+          "uk": "breɪks",
+          "us": "breɪks"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "position",
+          "uk": "pəˈzɪʃn",
+          "us": "pəˈzɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Roy",
+      "voice": "male",
+      "english": "I'm afraid not, but I could order the one with the brakes for you from our supplier.",
+      "vietnamese": "Tiếc là không, nhưng tôi có thể đặt loại có phanh cho chị từ nhà cung cấp.",
+      "audio": "dictation/toeic/practice-6-conversation-10/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "afraid",
+          "uk": "əˈfreɪd",
+          "us": "əˈfreɪd"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "brakes",
+          "uk": "breɪks",
+          "us": "breɪks"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "supplier",
+          "uk": "səˈplaɪə",
+          "us": "səˈplaɪər"
+        }
+      ]
+    },
+    {
+      "speaker": "Roy",
+      "voice": "male",
+      "english": "I'll have it shipped directly to your office.",
+      "vietnamese": "Tôi sẽ cho chuyển thẳng đến văn phòng của chị.",
+      "audio": "dictation/toeic/practice-6-conversation-10/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "shipped",
+          "uk": "ʃɪpt",
+          "us": "ʃɪpt"
+        },
+        {
+          "word": "directly",
+          "uk": "dəˈrektli",
+          "us": "dəˈrektli"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        }
+      ]
+    }
+  ]
+}
