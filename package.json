@@ -16,6 +16,7 @@
     "db:import-dictation": "pnpm --filter @flumii/web db:import-dictation",
     "db:import-grammar": "pnpm --filter @flumii/web db:import-grammar",
     "db:measure-dictation-audio": "pnpm --filter @flumii/web db:measure-dictation-audio",
+    "dictation": "pnpm --filter @flumii/dictation-source dictation",
     "db:set-operator": "pnpm --filter @flumii/web db:set-operator",
     "db:convert-xp": "pnpm --filter @flumii/web db:convert-xp",
     "definitions:fill": "pnpm --filter @flumii/web definitions:fill"
