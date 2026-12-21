@@ -1,0 +1,489 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 1 - Bài nói ngắn 4",
+  "description": "Tin nhắn thoại của phòng khám nha khoa nhắc lịch khám định kỳ.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Susan",
+      "voice": "female",
+      "english": "Hello, this is Susan calling from Smile Dentistry.",
+      "vietnamese": "Xin chào, tôi là Susan gọi từ Nha khoa Smile.",
+      "audio": "dictation/toeic/practice-1-short-talk-4/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Susan",
+          "uk": "ˈsuːzn",
+          "us": "ˈsuːzn"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Smile",
+          "uk": "smaɪl",
+          "us": "smaɪl"
+        },
+        {
+          "word": "Dentistry",
+          "uk": "ˈdentɪstri",
+          "us": "ˈdentɪstri"
+        }
+      ]
+    },
+    {
+      "speaker": "Susan",
+      "voice": "female",
+      "english": "I'm calling to inform you that you are due for a 6 month check-up.",
+      "vietnamese": "Tôi gọi để báo rằng đã đến lúc bạn khám định kỳ 6 tháng.",
+      "audio": "dictation/toeic/practice-1-short-talk-4/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "you are",
+          "spelling": "you're"
+        },
+        {
+          "phrase": "6",
+          "spelling": "six"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "inform",
+          "uk": "ɪnˈfɔːm",
+          "us": "ɪnˈfɔːrm"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        }
+      ]
+    },
+    {
+      "speaker": "Susan",
+      "voice": "female",
+      "english": "We have a cancellation and can fit you in next Thursday, at 9 o'clock.",
+      "vietnamese": "Chúng tôi có một lịch bị hủy và có thể xếp cho bạn vào 9 giờ thứ Năm tới.",
+      "audio": "dictation/toeic/practice-1-short-talk-4/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We have",
+          "spelling": "we've"
+        },
+        {
+          "phrase": "9",
+          "spelling": "nine"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "cancellation",
+          "uk": "ˌkænsəˈleɪʃn",
+          "us": "ˌkænsəˈleɪʃn"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "fit",
+          "uk": "fɪt",
+          "us": "fɪt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "Thursday",
+          "uk": "ˈθɜːzdeɪ",
+          "us": "ˈθɝːzdeɪ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "o'clock",
+          "uk": "əˈklɒk",
+          "us": "əˈklɑːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Susan",
+      "voice": "female",
+      "english": "Please send us a text to 9991203",
+      "vietnamese": "Vui lòng nhắn tin đến số 9991203",
+      "audio": "dictation/toeic/practice-1-short-talk-4/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "text",
+          "uk": "tekst",
+          "us": "tekst"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Susan",
+      "voice": "female",
+      "english": "to let us know if this will work for you.",
+      "vietnamese": "để cho chúng tôi biết lịch này có phù hợp với bạn không.",
+      "audio": "dictation/toeic/practice-1-short-talk-4/05.mp3",
+      "pronunciations": [
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Susan",
+      "voice": "female",
+      "english": "Please remember, the office has now moved across the street",
+      "vietnamese": "Xin lưu ý, phòng khám hiện đã chuyển sang bên kia đường",
+      "audio": "dictation/toeic/practice-1-short-talk-4/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "remember",
+          "uk": "rɪˈmembə",
+          "us": "rɪˈmembɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "moved",
+          "uk": "muːvd",
+          "us": "muːvd"
+        },
+        {
+          "word": "across",
+          "uk": "əˈkrɒs",
+          "us": "əˈkrɔːs"
+        },
+        {
+          "word": "street",
+          "uk": "striːt",
+          "us": "striːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Susan",
+      "voice": "female",
+      "english": "and our new address is 41-47 Maple Drive.",
+      "vietnamese": "và địa chỉ mới của chúng tôi là 41-47 đường Maple.",
+      "audio": "dictation/toeic/practice-1-short-talk-4/07.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "address",
+          "uk": "əˈdres",
+          "us": "əˈdres"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Maple",
+          "uk": "ˈmeɪpl",
+          "us": "ˈmeɪpl"
+        },
+        {
+          "word": "Drive",
+          "uk": "draɪv",
+          "us": "draɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Susan",
+      "voice": "female",
+      "english": "You can use the same parking lot as our previous office.",
+      "vietnamese": "Bạn có thể dùng bãi đỗ xe giống như ở phòng khám cũ.",
+      "audio": "dictation/toeic/practice-1-short-talk-4/08.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "parking",
+          "uk": "ˈpɑːkɪŋ",
+          "us": "ˈpɑːrkɪŋ"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "previous",
+          "uk": "ˈpriːviəs",
+          "us": "ˈpriːviəs"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        }
+      ]
+    }
+  ]
+}

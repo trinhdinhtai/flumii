@@ -1,0 +1,619 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 1 - Bài nói ngắn 5",
+  "description": "Lời thông báo thay đổi lịch trình tại một hội chợ thể dục.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "male",
+      "english": "Hello everyone, welcome to day one of our 4-day fitness expo.",
+      "vietnamese": "Xin chào mọi người, chào mừng đến với ngày đầu tiên của hội chợ thể dục kéo dài 4 ngày.",
+      "audio": "dictation/toeic/practice-1-short-talk-5/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        },
+        {
+          "phrase": "4-day",
+          "spelling": "four-day"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "fitness",
+          "uk": "ˈfɪtnəs",
+          "us": "ˈfɪtnəs"
+        },
+        {
+          "word": "expo",
+          "uk": "ˈekspəʊ",
+          "us": "ˈekspoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "male",
+      "english": "I just wanted to quickly let you know there has been a small change to the agenda.",
+      "vietnamese": "Tôi chỉ muốn báo nhanh là chương trình có một thay đổi nhỏ.",
+      "audio": "dictation/toeic/practice-1-short-talk-5/02.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "wanted",
+          "uk": "ˈwɒntɪd",
+          "us": "ˈwɑːntɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "quickly",
+          "uk": "ˈkwɪkli",
+          "us": "ˈkwɪkli"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "small",
+          "uk": "smɔːl",
+          "us": "smɑːl"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "agenda",
+          "uk": "əˈdʒendə",
+          "us": "əˈdʒendə"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "male",
+      "english": "Caitlin George, the Zumba instructor is in the middle of a traffic jam.",
+      "vietnamese": "Caitlin George, huấn luyện viên Zumba, đang bị kẹt xe.",
+      "audio": "dictation/toeic/practice-1-short-talk-5/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Caitlin",
+          "uk": "ˈkeɪtlɪn",
+          "us": "ˈkeɪtlɪn"
+        },
+        {
+          "word": "George",
+          "uk": "dʒɔːdʒ",
+          "us": "dʒɔːrdʒ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Zumba",
+          "uk": "ˈzʊmbə",
+          "us": "ˈzuːmbə"
+        },
+        {
+          "word": "instructor",
+          "uk": "ɪnˈstrʌktə",
+          "us": "ɪnˈstrʌktər"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "middle",
+          "uk": "ˈmɪdl",
+          "us": "ˈmɪdl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "traffic",
+          "uk": "ˈtræfɪk",
+          "us": "ˈtræfɪk"
+        },
+        {
+          "word": "jam",
+          "uk": "dʒæm",
+          "us": "dʒæm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "male",
+      "english": "She will be twenty minutes late,",
+      "vietnamese": "Cô ấy sẽ đến trễ hai mươi phút,",
+      "audio": "dictation/toeic/practice-1-short-talk-5/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "She will",
+          "spelling": "she'll"
+        },
+        {
+          "phrase": "twenty",
+          "spelling": "20"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "twenty",
+          "uk": "ˈtwenti",
+          "us": "ˈtwenti"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        },
+        {
+          "word": "late",
+          "uk": "leɪt",
+          "us": "leɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "male",
+      "english": "so we are going to shorten the class",
+      "vietnamese": "nên chúng tôi sẽ rút ngắn buổi tập",
+      "audio": "dictation/toeic/practice-1-short-talk-5/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we are",
+          "spelling": "we're"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "shorten",
+          "uk": "ˈʃɔːtn",
+          "us": "ˈʃɔːrtn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "class",
+          "uk": "klɑːs",
+          "us": "klæs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "male",
+      "english": "and add a meditation class at the beginning of the session, led by Courtney Hart.",
+      "vietnamese": "và thêm một buổi thiền vào đầu chương trình do Courtney Hart hướng dẫn.",
+      "audio": "dictation/toeic/practice-1-short-talk-5/06.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "add",
+          "uk": "æd",
+          "us": "æd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "meditation",
+          "uk": "ˌmedɪˈteɪʃn",
+          "us": "ˌmedɪˈteɪʃn"
+        },
+        {
+          "word": "class",
+          "uk": "klɑːs",
+          "us": "klæs"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "beginning",
+          "uk": "bɪˈɡɪnɪŋ",
+          "us": "bɪˈɡɪnɪŋ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "session",
+          "uk": "ˈseʃn",
+          "us": "ˈseʃn"
+        },
+        {
+          "word": "led",
+          "uk": "led",
+          "us": "led"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "Courtney",
+          "uk": "ˈkɔːtni",
+          "us": "ˈkɔːrtni"
+        },
+        {
+          "word": "Hart",
+          "uk": "hɑːt",
+          "us": "hɑːrt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "male",
+      "english": "This will not affect the time we start lunch,",
+      "vietnamese": "Việc này sẽ không ảnh hưởng đến giờ ăn trưa,",
+      "audio": "dictation/toeic/practice-1-short-talk-5/07.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "affect",
+          "uk": "əˈfekt",
+          "us": "əˈfekt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "lunch",
+          "uk": "lʌntʃ",
+          "us": "lʌntʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "male",
+      "english": "not to worry, the salad bar will be opened as scheduled at noon.",
+      "vietnamese": "đừng lo, quầy salad vẫn sẽ mở đúng lịch vào buổi trưa.",
+      "audio": "dictation/toeic/practice-1-short-talk-5/08.mp3",
+      "pronunciations": [
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "worry",
+          "uk": "ˈwʌri",
+          "us": "ˈwɝːi"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "salad",
+          "uk": "ˈsæləd",
+          "us": "ˈsæləd"
+        },
+        {
+          "word": "bar",
+          "uk": "bɑː",
+          "us": "bɑːr"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "opened",
+          "uk": "ˈəʊpənd",
+          "us": "ˈoʊpənd"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "scheduled",
+          "uk": "ˈʃedjuːld",
+          "us": "ˈskedʒuːld"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "noon",
+          "uk": "nuːn",
+          "us": "nuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "male",
+      "english": "Does anyone have any questions, or shall we get started with meditation?",
+      "vietnamese": "Có ai có câu hỏi gì không, hay chúng ta bắt đầu buổi thiền nhé?",
+      "audio": "dictation/toeic/practice-1-short-talk-5/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "anyone",
+          "uk": "ˈeniwʌn",
+          "us": "ˈeniwʌn"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "questions",
+          "uk": "ˈkwestʃənz",
+          "us": "ˈkwestʃənz"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "shall",
+          "uk": "ʃæl",
+          "us": "ʃæl"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "started",
+          "uk": "ˈstɑːtɪd",
+          "us": "ˈstɑːrtɪd"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "meditation",
+          "uk": "ˌmedɪˈteɪʃn",
+          "us": "ˌmedɪˈteɪʃn"
+        }
+      ]
+    }
+  ]
+}

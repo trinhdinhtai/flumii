@@ -1,0 +1,569 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 1 - Hội thoại 4",
+  "description": "Một khách hàng gọi hỏi tiến độ yêu cầu bồi thường bảo hiểm nha khoa.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Hi, I'm calling to get an update on a claim I filed.",
+      "vietnamese": "Chào anh, tôi gọi để hỏi tình hình yêu cầu bồi thường tôi đã nộp.",
+      "audio": "dictation/toeic/practice-1-conversation-4/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "update",
+          "uk": "ˈʌpdeɪt",
+          "us": "ˈʌpdeɪt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "claim",
+          "uk": "kleɪm",
+          "us": "kleɪm"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "filed",
+          "uk": "faɪld",
+          "us": "faɪld"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "It's for an emergency dental surgery I had while on vacation.",
+      "vietnamese": "Đó là cho ca phẫu thuật nha khoa khẩn cấp tôi làm khi đang đi nghỉ.",
+      "audio": "dictation/toeic/practice-1-conversation-4/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I had",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "emergency",
+          "uk": "ɪˈmɜːdʒənsi",
+          "us": "ɪˈmɝːdʒənsi"
+        },
+        {
+          "word": "dental",
+          "uk": "ˈdentl",
+          "us": "ˈdentl"
+        },
+        {
+          "word": "surgery",
+          "uk": "ˈsɜːdʒəri",
+          "us": "ˈsɝːdʒəri"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "vacation",
+          "uk": "vəˈkeɪʃn",
+          "us": "veɪˈkeɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Sure, I can help with that.",
+      "vietnamese": "Vâng, tôi có thể giúp chị việc đó.",
+      "audio": "dictation/toeic/practice-1-conversation-4/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Do you remember when you submitted the claim?",
+      "vietnamese": "Chị có nhớ mình nộp yêu cầu khi nào không?",
+      "audio": "dictation/toeic/practice-1-conversation-4/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "remember",
+          "uk": "rɪˈmembə",
+          "us": "rɪˈmembɚ"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "submitted",
+          "uk": "səbˈmɪtɪd",
+          "us": "səbˈmɪtɪd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "claim",
+          "uk": "kleɪm",
+          "us": "kleɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I filed it on December 27th, so about a month ago.",
+      "vietnamese": "Tôi nộp hôm 27 tháng 12, tức là khoảng một tháng trước.",
+      "audio": "dictation/toeic/practice-1-conversation-4/05.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "filed",
+          "uk": "faɪld",
+          "us": "faɪld"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "December",
+          "uk": "dɪˈsembə",
+          "us": "dɪˈsembər"
+        },
+        {
+          "word": "27th",
+          "uk": "ˌtwentiˈsevnθ",
+          "us": "ˌtwentiˈsevnθ"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        },
+        {
+          "word": "ago",
+          "uk": "əˈɡəʊ",
+          "us": "əˈɡoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I see.",
+      "vietnamese": "Tôi hiểu rồi.",
+      "audio": "dictation/toeic/practice-1-conversation-4/06.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Normally, it takes about six weeks to resolve,",
+      "vietnamese": "Thông thường phải mất khoảng sáu tuần để giải quyết,",
+      "audio": "dictation/toeic/practice-1-conversation-4/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "six",
+          "spelling": "6"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Normally",
+          "uk": "ˈnɔːməli",
+          "us": "ˈnɔːrməli"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "takes",
+          "uk": "teɪks",
+          "us": "teɪks"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "six",
+          "uk": "sɪks",
+          "us": "sɪks"
+        },
+        {
+          "word": "weeks",
+          "uk": "wiːks",
+          "us": "wiːks"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "resolve",
+          "uk": "rɪˈzɒlv",
+          "us": "rɪˈzɑːlv"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "but because of the holidays, it might take up to eight weeks.",
+      "vietnamese": "nhưng vì kỳ nghỉ lễ nên có thể mất đến tám tuần.",
+      "audio": "dictation/toeic/practice-1-conversation-4/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "eight",
+          "spelling": "8"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "holidays",
+          "uk": "ˈhɒlədeɪz",
+          "us": "ˈhɑːlədeɪz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "eight",
+          "uk": "eɪt",
+          "us": "eɪt"
+        },
+        {
+          "word": "weeks",
+          "uk": "wiːks",
+          "us": "wiːks"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Can you give me the 8-digit reference number?",
+      "vietnamese": "Chị có thể cho tôi mã tham chiếu gồm 8 chữ số không?",
+      "audio": "dictation/toeic/practice-1-conversation-4/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "8-digit",
+          "spelling": "eight digit"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "digit",
+          "uk": "ˈdɪdʒɪt",
+          "us": "ˈdɪdʒɪt"
+        },
+        {
+          "word": "reference",
+          "uk": "ˈrefrəns",
+          "us": "ˈrefrəns"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I'll get back to you within 72 hours with an update.",
+      "vietnamese": "Tôi sẽ báo lại tình hình cho chị trong vòng 72 giờ.",
+      "audio": "dictation/toeic/practice-1-conversation-4/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "within",
+          "uk": "wɪˈðɪn",
+          "us": "wɪˈðɪn"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "update",
+          "uk": "ˈʌpdeɪt",
+          "us": "ˈʌpdeɪt"
+        }
+      ]
+    }
+  ]
+}
