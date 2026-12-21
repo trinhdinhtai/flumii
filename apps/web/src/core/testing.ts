@@ -4,7 +4,8 @@ import { fuzzystrmatch } from "@electric-sql/pglite/contrib/fuzzystrmatch";
 import { and, eq, isNull, sql } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/pglite";
 import { migrate } from "drizzle-orm/pglite/migrator";
-import * as schema from "@/db/schema";
+import { migrationsFolder } from "@flumii/db/migrations";
+import * as schema from "@flumii/db/schema";
 import { createCore, type Accent, type Clock } from ".";
 import type { AvatarStore } from "./avatar";
 import {
@@ -61,7 +62,7 @@ export async function createTestCore({
 }) {
   defaultTopics = 0;
   const db = drizzle({ client: new PGlite({ extensions: { fuzzystrmatch } }), schema });
-  await migrate(db, { migrationsFolder: "drizzle" });
+  await migrate(db, { migrationsFolder });
   const clock = createTestClock(now);
 
   /**

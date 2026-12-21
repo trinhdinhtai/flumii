@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { eq } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
 
 /** The largest avatar a Learner may upload, in bytes (ADR 0012). */

@@ -1,5 +1,5 @@
 import { and, asc, eq, isNull, or, sql } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
 import { countWords } from "./word-count";
 import type {

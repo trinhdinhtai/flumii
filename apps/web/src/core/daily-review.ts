@@ -1,6 +1,6 @@
 import { and, asc, eq, gte, lt } from "drizzle-orm";
 import { DefaultScheduler, Rating as FsrsRating } from "ts-fsrs";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
 import { checkLearnableWord } from "./library-word";
 import { recordStudiedDay } from "./studied-day";

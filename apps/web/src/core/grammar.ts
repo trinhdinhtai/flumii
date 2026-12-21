@@ -1,5 +1,5 @@
 import { and, asc, count, eq } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
 import type { GrammarLevel } from "./grammar-lesson";
 import { readGrammarStandings, type GrammarStanding } from "./grammar-run";

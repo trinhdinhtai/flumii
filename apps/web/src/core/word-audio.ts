@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { and, eq, inArray, isNotNull, isNull, or, sql } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { DictationVoice } from "./dictation-lesson";
 import { writtenWords } from "./dictation-text";
 import type { Accent, CoreDeps } from ".";

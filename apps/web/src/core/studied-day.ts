@@ -1,5 +1,5 @@
 import { and, eq, gte, sql } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { Db, Learner } from ".";
 import { addDays, localDate, startOfDay } from "./time";
 

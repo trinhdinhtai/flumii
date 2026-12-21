@@ -1,5 +1,5 @@
 import { and, count, eq, isNotNull, isNull, sql, sum } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { mp3LengthMs } from "./mp3-length";
 

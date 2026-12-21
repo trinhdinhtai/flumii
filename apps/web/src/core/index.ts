@@ -1,6 +1,6 @@
 import type { PgDatabase, PgQueryResultHKT } from "drizzle-orm/pg-core";
 import { eq } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import { avatars, type AvatarStore } from "./avatar";
 import { courses } from "./course";
 import { curatedDecks } from "./curated-deck";

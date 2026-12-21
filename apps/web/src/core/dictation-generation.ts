@@ -1,5 +1,5 @@
 import { desc, eq } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
 import { DICTATION_VOICES, insertDraftDictationLesson, type DictationLineInput } from "./dictation-lesson";

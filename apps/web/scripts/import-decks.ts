@@ -17,7 +17,7 @@ import {
   CuratedDeckValidationError,
   type ContentFile,
 } from "@/core";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import { wordAudioFromEnv } from "@/server/word-audio";
 
 /**

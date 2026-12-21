@@ -1,7 +1,7 @@
 import "server-only";
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 
 // Reuse one connection pool across dev hot reloads.
 const globalForDb = globalThis as unknown as {

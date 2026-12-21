@@ -1,5 +1,5 @@
 import { and, asc, count, desc, eq, isNotNull, max } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { isDictationRight, repeatedLines } from "./dictation-text";
 import { dictationRunXp } from "./xp-rules";

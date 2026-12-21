@@ -1,7 +1,7 @@
 import { randomInt } from "node:crypto";
 import { and, asc, count, eq, isNotNull, isNull, sql } from "drizzle-orm";
-import * as schema from "@/db/schema";
-import type { GrammarAnswerRow, GrammarExerciseDataRow } from "@/db/schema";
+import * as schema from "@flumii/db/schema";
+import type { GrammarAnswerRow, GrammarExerciseDataRow } from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
 import { gapAnswerMatches, isGapAnswerBlank, orderKey } from "./grammar-text";

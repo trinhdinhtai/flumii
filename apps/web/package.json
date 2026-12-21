@@ -5,12 +5,10 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "vercel-build": "if [ \"$VERCEL_ENV\" = production ]; then pnpm db:migrate; fi && next build",
+    "vercel-build": "if [ \"$VERCEL_ENV\" = production ]; then pnpm --filter @flumii/db migrate; fi && next build",
     "start": "next start",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
-    "db:generate": "drizzle-kit generate",
-    "db:migrate": "drizzle-kit migrate",
     "db:import-decks": "tsx scripts/import-decks.ts",
     "db:generate-audio": "tsx scripts/generate-word-audio.ts",
     "db:import-dictation": "tsx scripts/import-dictation.ts",
@@ -21,6 +19,7 @@
     "definitions:fill": "tsx scripts/fill-definitions.ts"
   },
   "dependencies": {
+    "@flumii/db": "workspace:*",
     "@base-ui/react": "^1.9.0",
     "@google/genai": "^3.6.1",
     "aws4fetch": "^1.0.20",
@@ -50,7 +49,6 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "dotenv": "^18.0.10",
-    "drizzle-kit": "0.31.11",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.15",
     "typescript": "^5",

@@ -1,5 +1,5 @@
 import { and, eq, isNull, ne, or, sql } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
 import { isUniqueViolation } from "./db-errors";

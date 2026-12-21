@@ -31,7 +31,7 @@ import path from "node:path";
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
 import { createCore, DictationImportValidationError, type ContentFile } from "@/core";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import { wordAudioFromEnv } from "@/server/word-audio";
 
 /** The JSON files of content/dictation and its subfolders, adding any that do not parse to `problems`. */

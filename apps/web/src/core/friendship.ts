@@ -12,7 +12,7 @@ import {
   sql,
 } from "drizzle-orm";
 import { alias, union, unionAll } from "drizzle-orm/pg-core";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { isUniqueViolation } from "./db-errors";
 import { foldedSql, foldName } from "./folded-name";

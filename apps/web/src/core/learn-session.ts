@@ -1,5 +1,5 @@
 import { and, asc, count, desc, eq, gte, inArray, max, not, sql } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
 import { listDecks, type CuratedDeckSummary, type LibraryWord } from "./curated-deck";
 import { dueCountToday, getLearner, learnWord } from "./daily-review";

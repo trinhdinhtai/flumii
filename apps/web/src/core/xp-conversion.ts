@@ -1,6 +1,6 @@
 import { and, asc, type Column, count, eq, exists, inArray, isNotNull, lt, min, sql } from "drizzle-orm";
 import { alias } from "drizzle-orm/pg-core";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { translatedAll } from "./translation";
 import { dictationRunXp, passageRunXp, XP_PER_LESSON_WORD, XP_PER_REVIEWED_CARD } from "./xp-rules";

@@ -1,5 +1,5 @@
 import { eq, max } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { Db } from ".";
 import { lastActiveOf } from "./study-time";
 

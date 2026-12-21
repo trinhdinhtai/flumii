@@ -1,5 +1,5 @@
 import { and, asc, eq, inArray, sql, type SQL } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
 import { tidyLine } from "./content-text";
 import { cefrLevel, type CefrLevel } from "./course";

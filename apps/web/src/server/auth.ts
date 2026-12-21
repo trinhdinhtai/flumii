@@ -4,7 +4,7 @@ import { drizzleAdapter } from "better-auth/adapters/drizzle";
 import { nextCookies } from "better-auth/next-js";
 import { emailOTP } from "better-auth/plugins/email-otp";
 import { lastLoginMethod } from "better-auth/plugins";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import {
   LAST_SIGN_IN_COOKIE,
   SIGN_IN_EMAIL_MINUTES,

@@ -1,5 +1,5 @@
 import { eq, sql } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { courseEditing, courses } from "./course";
 import { curatedDeckEditing } from "./curated-deck";

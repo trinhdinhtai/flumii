@@ -10,7 +10,7 @@ import "dotenv/config";
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
 import { createCore } from "@/core";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 
 async function load(url: string): Promise<Uint8Array> {
   const response = await fetch(url, { signal: AbortSignal.timeout(30_000) });

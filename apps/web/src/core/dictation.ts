@@ -1,5 +1,5 @@
 import { and, asc, count, eq, inArray, type SQL } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { Accent, CoreDeps, Db } from ".";
 import type { AcceptedSpelling } from "./dictation-lesson";
 import { readLessonLengths } from "./audio-length";

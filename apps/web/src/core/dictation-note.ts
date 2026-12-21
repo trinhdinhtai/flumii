@@ -1,5 +1,5 @@
 import { and, eq, inArray } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { LINE_NOTE_MAX_LENGTH } from "./dictation-note-limit";
 

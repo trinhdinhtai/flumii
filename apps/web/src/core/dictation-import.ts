@@ -1,5 +1,5 @@
 import { eq } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
 import { tidyLine, tidyTitle } from "./content-text";
 import type { ContentFile } from "./curated-deck-file";

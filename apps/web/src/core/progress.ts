@@ -1,5 +1,5 @@
 import { and, count, eq, gte, lt, sql } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
 import { dueCountToday, getLearner } from "./daily-review";
 import { streakOf } from "./studied-day";

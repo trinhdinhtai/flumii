@@ -9,7 +9,7 @@ import "dotenv/config";
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
 import { setOperator } from "@/core/operator";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 
 async function main() {
   const args = process.argv.slice(2);

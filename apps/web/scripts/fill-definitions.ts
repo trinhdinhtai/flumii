@@ -49,7 +49,7 @@ import {
   type DefinitionWriter,
   type LibraryWordInput,
 } from "@/core";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import {
   createGeminiDefinitionBatches,
   createGeminiDefinitionWriter,

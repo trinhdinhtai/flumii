@@ -1,6 +1,6 @@
 import { sql } from "drizzle-orm";
 import type { AnyPgColumn } from "drizzle-orm/pg-core";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 
 /**
  * Whether the Learner has the Word `wordId` already: it is their Card, or

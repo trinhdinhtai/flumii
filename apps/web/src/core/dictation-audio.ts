@@ -1,5 +1,5 @@
 import { and, asc, eq, isNull, or } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { Accent, CoreDeps } from ".";
 import { DictationLessonNotDraftError } from "./dictation-lesson";
 import { LINE_AUDIO_COLUMN as COLUMN, speakDictationLine, TtsNotConfiguredError } from "./dictation-line-audio";

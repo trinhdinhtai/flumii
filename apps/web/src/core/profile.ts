@@ -1,5 +1,5 @@
 import { eq } from "drizzle-orm";
-import * as schema from "@/db/schema";
+import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
 import { friendships, type RelationshipStatus } from "./friendship";
 import { learnedWordCountOf } from "./progress";
