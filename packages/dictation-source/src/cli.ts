@@ -9,7 +9,8 @@
 import { existsSync } from "node:fs";
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { audioFileName, fetchAudio, fetchSourceLesson, lessonIdFrom } from "./source";
+import { audioFileName, fetchAudio, fetchSourceLesson, lessonIdFrom, type SourceLesson } from "./source";
+import { decodeAudio, likelyVoice, medianPitch } from "./voice";
 import { lessonRefFrom, workDir, type LessonRef } from "./work";
 
 const USAGE = `Usage:
@@ -29,6 +30,32 @@ async function fetchLesson(address: string, ref: LessonRef): Promise<void> {
     fetched++;
   }
   console.log(`${lesson.name} (${lesson.levelName}): ${lesson.challenges.length} lines, ${fetched} audio files fetched, in ${dir}`);
+  const pitches = await measureVoices(dir, lesson);
+  if (pitches) {
+    for (const { position, content } of lesson.challenges) {
+      const pitch = pitches.get(position) ?? null;
+      const hz = pitch === null ? "   ?" : String(Math.round(pitch)).padStart(4);
+      console.log(`${String(position).padStart(3)} ${hz} Hz ${(likelyVoice(pitch) ?? "?").padEnd(6)} ${content}`);
+    }
+  }
+}
+
+/**
+ * The median pitch of each line's audio, by position, to tell the speakers
+ * apart; null, with a warning, when ffmpeg is not on the PATH.
+ */
+async function measureVoices(dir: string, lesson: SourceLesson): Promise<Map<number, number | null> | null> {
+  const pitches = new Map<number, number | null>();
+  for (const { position } of lesson.challenges) {
+    try {
+      pitches.set(position, medianPitch(await decodeAudio(path.join(dir, "audio", audioFileName(position)))));
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+      console.warn("ffmpeg is not on the PATH, so the voices were not measured.");
+      return null;
+    }
+  }
+  return pitches;
 }
 
 async function main(args: string[]): Promise<void> {
