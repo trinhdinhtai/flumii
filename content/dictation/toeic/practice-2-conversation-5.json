@@ -1,0 +1,797 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 2 - Hội thoại 5",
+  "description": "Một nhân viên nhờ đồng nghiệp giúp khi máy tính liên tục mất kết nối mạng.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Steve",
+      "voice": "male",
+      "english": "Hilary, are you able to help me out?",
+      "vietnamese": "Hilary, chị giúp tôi một chút được không?",
+      "audio": "dictation/toeic/practice-2-conversation-5/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hilary",
+          "uk": "ˈhɪləri",
+          "us": "ˈhɪləri"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve",
+      "voice": "male",
+      "english": "My computer keeps disconnecting from the wifi and I don't know what to do.",
+      "vietnamese": "Máy tính của tôi cứ bị ngắt kết nối wifi mà tôi không biết phải làm sao.",
+      "audio": "dictation/toeic/practice-2-conversation-5/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "computer",
+          "uk": "kəmˈpjuːtə",
+          "us": "kəmˈpjuːtər"
+        },
+        {
+          "word": "keeps",
+          "uk": "kiːps",
+          "us": "kiːps"
+        },
+        {
+          "word": "disconnecting",
+          "uk": "ˌdɪskəˈnektɪŋ",
+          "us": "ˌdɪskəˈnektɪŋ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "wifi",
+          "uk": "ˈwaɪfaɪ",
+          "us": "ˈwaɪfaɪ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve",
+      "voice": "male",
+      "english": "Normally, I will Google whatever the problem is, but I can't even do that!",
+      "vietnamese": "Bình thường gặp vấn đề gì tôi cũng tra Google, nhưng giờ đến việc đó tôi cũng không làm được!",
+      "audio": "dictation/toeic/practice-2-conversation-5/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Normally",
+          "uk": "ˈnɔːməli",
+          "us": "ˈnɔːrməli"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "Google",
+          "uk": "ˈɡuːɡl",
+          "us": "ˈɡuːɡl"
+        },
+        {
+          "word": "whatever",
+          "uk": "wɒtˈevə",
+          "us": "wʌtˈevər"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Hilary",
+      "voice": "female",
+      "english": "Ah, I'm sorry Steve.",
+      "vietnamese": "À, xin lỗi nhé Steve.",
+      "audio": "dictation/toeic/practice-2-conversation-5/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Ah",
+          "uk": "ɑː",
+          "us": "ɑː"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "Steve",
+          "uk": "stiːv",
+          "us": "stiːv"
+        }
+      ]
+    },
+    {
+      "speaker": "Hilary",
+      "voice": "female",
+      "english": "I'm on my way to lunch with a client and already running late.",
+      "vietnamese": "Tôi đang đi ăn trưa với một khách hàng và đã bị muộn rồi.",
+      "audio": "dictation/toeic/practice-2-conversation-5/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "lunch",
+          "uk": "lʌntʃ",
+          "us": "lʌntʃ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "client",
+          "uk": "ˈklaɪənt",
+          "us": "ˈklaɪənt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "late",
+          "uk": "leɪt",
+          "us": "leɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Hilary",
+      "voice": "female",
+      "english": "I won't be back for about two hours,",
+      "vietnamese": "Khoảng hai tiếng nữa tôi mới về,",
+      "audio": "dictation/toeic/practice-2-conversation-5/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Hilary",
+      "voice": "female",
+      "english": "but I can try to help you then.",
+      "vietnamese": "nhưng lúc đó tôi có thể thử giúp anh.",
+      "audio": "dictation/toeic/practice-2-conversation-5/07.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        }
+      ]
+    },
+    {
+      "speaker": "Hilary",
+      "voice": "female",
+      "english": "Andrew helped me with my computer yesterday,",
+      "vietnamese": "Hôm qua Andrew đã giúp tôi sửa máy tính,",
+      "audio": "dictation/toeic/practice-2-conversation-5/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Andrew",
+          "uk": "ˈændruː",
+          "us": "ˈændruː"
+        },
+        {
+          "word": "helped",
+          "uk": "helpt",
+          "us": "helpt"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "computer",
+          "uk": "kəmˈpjuːtə",
+          "us": "kəmˈpjuːtər"
+        },
+        {
+          "word": "yesterday",
+          "uk": "ˈjestədeɪ",
+          "us": "ˈjestərdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Hilary",
+      "voice": "female",
+      "english": "maybe he is available now.",
+      "vietnamese": "có lẽ bây giờ anh ấy đang rảnh.",
+      "audio": "dictation/toeic/practice-2-conversation-5/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "he is",
+          "spelling": "he's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "maybe",
+          "uk": "ˈmeɪbi",
+          "us": "ˈmeɪbi"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve",
+      "voice": "male",
+      "english": "Hmm... I can't wait that long.",
+      "vietnamese": "Hừm... tôi không đợi lâu vậy được.",
+      "audio": "dictation/toeic/practice-2-conversation-5/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Hmm",
+          "uk": "hm",
+          "us": "hm"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "wait",
+          "uk": "weɪt",
+          "us": "weɪt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve",
+      "voice": "male",
+      "english": "I have a lot of work to get done this morning and afternoon.",
+      "vietnamese": "Sáng nay và chiều nay tôi có rất nhiều việc phải làm.",
+      "audio": "dictation/toeic/practice-2-conversation-5/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "done",
+          "uk": "dʌn",
+          "us": "dʌn"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Steve",
+      "voice": "male",
+      "english": "I will walk down to the technology department and see if he is available to help me.",
+      "vietnamese": "Tôi sẽ xuống phòng công nghệ xem anh ấy có rảnh giúp tôi không.",
+      "audio": "dictation/toeic/practice-2-conversation-5/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        },
+        {
+          "phrase": "he is",
+          "spelling": "he's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "walk",
+          "uk": "wɔːk",
+          "us": "wɑːk"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "technology",
+          "uk": "tekˈnɒlədʒi",
+          "us": "tekˈnɑːlədʒi"
+        },
+        {
+          "word": "department",
+          "uk": "dɪˈpɑːtmənt",
+          "us": "dɪˈpɑːrtmənt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Hilary",
+      "voice": "female",
+      "english": "That's a better idea.",
+      "vietnamese": "Ý đó hay hơn đấy.",
+      "audio": "dictation/toeic/practice-2-conversation-5/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "better",
+          "uk": "ˈbetə",
+          "us": "ˈbetər"
+        },
+        {
+          "word": "idea",
+          "uk": "aɪˈdɪə",
+          "us": "aɪˈdiːə"
+        }
+      ]
+    },
+    {
+      "speaker": "Hilary",
+      "voice": "female",
+      "english": "Good luck!",
+      "vietnamese": "Chúc anh may mắn!",
+      "audio": "dictation/toeic/practice-2-conversation-5/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "luck",
+          "uk": "lʌk",
+          "us": "lʌk"
+        }
+      ]
+    }
+  ]
+}

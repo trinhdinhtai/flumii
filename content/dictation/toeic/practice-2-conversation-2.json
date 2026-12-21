@@ -1,0 +1,660 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 2 - Hội thoại 2",
+  "description": "Một khách hỏi mua cuốn tiểu thuyết mới đang bán chạy ở hiệu sách.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Excuse me, do you have Paul Woodward's latest novel?",
+      "vietnamese": "Xin lỗi, chị có cuốn tiểu thuyết mới nhất của Paul Woodward không?",
+      "audio": "dictation/toeic/practice-2-conversation-2/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Excuse",
+          "uk": "ɪkˈskjuːz",
+          "us": "ɪkˈskjuːz"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "Paul",
+          "uk": "pɔːl",
+          "us": "pɔːl"
+        },
+        {
+          "word": "Woodward's",
+          "uk": "ˈwʊdwədz",
+          "us": "ˈwʊdwərdz"
+        },
+        {
+          "word": "latest",
+          "uk": "ˈleɪtɪst",
+          "us": "ˈleɪtɪst"
+        },
+        {
+          "word": "novel",
+          "uk": "ˈnɒvl",
+          "us": "ˈnɑːvl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Do you mean The Ebony Snowman?",
+      "vietnamese": "Ý anh là cuốn The Ebony Snowman phải không?",
+      "audio": "dictation/toeic/practice-2-conversation-2/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "mean",
+          "uk": "miːn",
+          "us": "miːn"
+        },
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Ebony",
+          "uk": "ˈebəni",
+          "us": "ˈebəni"
+        },
+        {
+          "word": "Snowman",
+          "uk": "ˈsnəʊmæn",
+          "us": "ˈsnoʊmæn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Yeah! Do you have it in hardcover?",
+      "vietnamese": "Đúng rồi! Chị có bản bìa cứng không?",
+      "audio": "dictation/toeic/practice-2-conversation-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "hardcover",
+          "uk": "ˈhɑːdkʌvə",
+          "us": "ˈhɑːrdkʌvər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Sorry, the hardcover's been sold out for a while.",
+      "vietnamese": "Xin lỗi, bản bìa cứng đã bán hết một thời gian rồi.",
+      "audio": "dictation/toeic/practice-2-conversation-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "hardcover's",
+          "uk": "ˈhɑːdkʌvəz",
+          "us": "ˈhɑːrdkʌvərz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "sold",
+          "uk": "səʊld",
+          "us": "soʊld"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "But the paperback just came out this week, and we've got plenty.",
+      "vietnamese": "Nhưng bản bìa mềm vừa ra tuần này, và chúng tôi còn nhiều lắm.",
+      "audio": "dictation/toeic/practice-2-conversation-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "paperback",
+          "uk": "ˈpeɪpəbæk",
+          "us": "ˈpeɪpərbæk"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "came",
+          "uk": "keɪm",
+          "us": "keɪm"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "plenty",
+          "uk": "ˈplenti",
+          "us": "ˈplenti"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Oh, wow. It seems like everyone loves his books.",
+      "vietnamese": "Ồ, chà. Có vẻ ai cũng mê sách của ông ấy.",
+      "audio": "dictation/toeic/practice-2-conversation-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "wow",
+          "uk": "waʊ",
+          "us": "waʊ"
+        },
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "seems",
+          "uk": "siːmz",
+          "us": "siːmz"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "loves",
+          "uk": "lʌvz",
+          "us": "lʌvz"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "books",
+          "uk": "bʊks",
+          "us": "bʊks"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Yeah! plus some big bloggers gave it great reviews,",
+      "vietnamese": "Đúng vậy! Thêm nữa là vài blogger nổi tiếng đã khen nó hết lời,",
+      "audio": "dictation/toeic/practice-2-conversation-2/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "plus",
+          "uk": "plʌs",
+          "us": "plʌs"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "big",
+          "uk": "bɪɡ",
+          "us": "bɪɡ"
+        },
+        {
+          "word": "bloggers",
+          "uk": "ˈblɒɡəz",
+          "us": "ˈblɑːɡərz"
+        },
+        {
+          "word": "gave",
+          "uk": "ɡeɪv",
+          "us": "ɡeɪv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "reviews",
+          "uk": "rɪˈvjuːz",
+          "us": "rɪˈvjuːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "so it's been flying off the shelves.",
+      "vietnamese": "nên sách bán chạy như tôm tươi.",
+      "audio": "dictation/toeic/practice-2-conversation-2/08.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "flying",
+          "uk": "ˈflaɪɪŋ",
+          "us": "ˈflaɪɪŋ"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "shelves",
+          "uk": "ʃelvz",
+          "us": "ʃelvz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "That's actually how I heard about it.",
+      "vietnamese": "Thật ra tôi cũng biết đến nó nhờ vậy.",
+      "audio": "dictation/toeic/practice-2-conversation-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "heard",
+          "uk": "hɜːd",
+          "us": "hɝːd"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Where can I find it?",
+      "vietnamese": "Tôi có thể tìm nó ở đâu?",
+      "audio": "dictation/toeic/practice-2-conversation-2/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "We're in the new releases section.",
+      "vietnamese": "Nó ở khu sách mới phát hành.",
+      "audio": "dictation/toeic/practice-2-conversation-2/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We're",
+          "spelling": "We are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "releases",
+          "uk": "rɪˈliːsɪz",
+          "us": "rɪˈliːsɪz"
+        },
+        {
+          "word": "section",
+          "uk": "ˈsekʃn",
+          "us": "ˈsekʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Just head straight to the bestsellers section,",
+      "vietnamese": "Anh cứ đi thẳng đến khu sách bán chạy nhất,",
+      "audio": "dictation/toeic/practice-2-conversation-2/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "head",
+          "uk": "hed",
+          "us": "hed"
+        },
+        {
+          "word": "straight",
+          "uk": "streɪt",
+          "us": "streɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bestsellers",
+          "uk": "ˌbestˈseləz",
+          "us": "ˌbestˈselərz"
+        },
+        {
+          "word": "section",
+          "uk": "ˈsekʃn",
+          "us": "ˈsekʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "and you'll find his books right after that.",
+      "vietnamese": "và anh sẽ thấy sách của ông ấy ngay sau đó.",
+      "audio": "dictation/toeic/practice-2-conversation-2/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "books",
+          "uk": "bʊks",
+          "us": "bʊks"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    }
+  ]
+}

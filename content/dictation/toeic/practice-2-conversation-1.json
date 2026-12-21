@@ -1,0 +1,620 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 2 - Hội thoại 1",
+  "description": "Một khách gọi đến nhà hàng đặt bàn cho tối thứ Bảy.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "female",
+      "english": "Hello, Osaka Today Restaurant.",
+      "vietnamese": "Xin chào, nhà hàng Osaka Today xin nghe.",
+      "audio": "dictation/toeic/practice-2-conversation-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "Osaka",
+          "uk": "əʊˈsɑːkə",
+          "us": "oʊˈsɑːkə"
+        },
+        {
+          "word": "Today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "Restaurant",
+          "uk": "ˈrestrɒnt",
+          "us": "ˈrestərɑːnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "female",
+      "english": "How may I help you?",
+      "vietnamese": "Tôi có thể giúp gì cho anh?",
+      "audio": "dictation/toeic/practice-2-conversation-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Josh",
+      "voice": "male",
+      "english": "Hi, I'd like to make a reservation for 3 for 6 o'clock this Saturday in the name of Josh Price.",
+      "vietnamese": "Chào chị, tôi muốn đặt bàn cho 3 người lúc 6 giờ thứ Bảy này, đứng tên Josh Price.",
+      "audio": "dictation/toeic/practice-2-conversation-1/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "3",
+          "spelling": "three"
+        },
+        {
+          "phrase": "6",
+          "spelling": "six"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "reservation",
+          "uk": "ˌrezəˈveɪʃn",
+          "us": "ˌrezərˈveɪʃn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "o'clock",
+          "uk": "əˈklɒk",
+          "us": "əˈklɑːk"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "Saturday",
+          "uk": "ˈsætədeɪ",
+          "us": "ˈsætɚdeɪ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Josh",
+          "uk": "dʒɒʃ",
+          "us": "dʒɑːʃ"
+        },
+        {
+          "word": "Price",
+          "uk": "praɪs",
+          "us": "praɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "female",
+      "english": "I'm afraid we're fully booked at that time.",
+      "vietnamese": "Tôi e là giờ đó chúng tôi đã kín chỗ.",
+      "audio": "dictation/toeic/practice-2-conversation-1/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "afraid",
+          "uk": "əˈfreɪd",
+          "us": "əˈfreɪd"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "fully",
+          "uk": "ˈfʊli",
+          "us": "ˈfʊli"
+        },
+        {
+          "word": "booked",
+          "uk": "bʊkt",
+          "us": "bʊkt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "female",
+      "english": "Could an earlier or later time suit you?",
+      "vietnamese": "Anh có thể đến sớm hơn hoặc muộn hơn được không?",
+      "audio": "dictation/toeic/practice-2-conversation-1/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "earlier",
+          "uk": "ˈɜːliə",
+          "us": "ˈɝːliər"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "suit",
+          "uk": "suːt",
+          "us": "suːt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "female",
+      "english": "I can fit you in at 5 or 7:30.",
+      "vietnamese": "Tôi có thể xếp cho anh lúc 5 giờ hoặc 7 giờ 30.",
+      "audio": "dictation/toeic/practice-2-conversation-1/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "5",
+          "spelling": "five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "fit",
+          "uk": "fɪt",
+          "us": "fɪt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Josh",
+      "voice": "male",
+      "english": "Well, 5 o'clock is a bit early for dinner.",
+      "vietnamese": "À, 5 giờ thì hơi sớm cho bữa tối.",
+      "audio": "dictation/toeic/practice-2-conversation-1/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "5",
+          "spelling": "five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "o'clock",
+          "uk": "əˈklɒk",
+          "us": "əˈklɑːk"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "early",
+          "uk": "ˈɜːli",
+          "us": "ˈɝːli"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "dinner",
+          "uk": "ˈdɪnə",
+          "us": "ˈdɪnɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Josh",
+      "voice": "male",
+      "english": "Let's make it 7:30 then.",
+      "vietnamese": "Vậy cho tôi 7 giờ 30 nhé.",
+      "audio": "dictation/toeic/practice-2-conversation-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        }
+      ]
+    },
+    {
+      "speaker": "Josh",
+      "voice": "male",
+      "english": "I might have to get back to you because I'm not too sure.",
+      "vietnamese": "Có thể tôi sẽ gọi lại cho chị vì tôi chưa chắc lắm.",
+      "audio": "dictation/toeic/practice-2-conversation-1/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "female",
+      "english": "No problem, Mr. Price.",
+      "vietnamese": "Không sao đâu, anh Price.",
+      "audio": "dictation/toeic/practice-2-conversation-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "Mr",
+          "uk": "ˈmɪstə",
+          "us": "ˈmɪstɚ"
+        },
+        {
+          "word": "Price",
+          "uk": "praɪs",
+          "us": "praɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "female",
+      "english": "Your table will be kept for 15 minutes.",
+      "vietnamese": "Bàn của anh sẽ được giữ trong 15 phút.",
+      "audio": "dictation/toeic/practice-2-conversation-1/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "15",
+          "spelling": "fifteen"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "table",
+          "uk": "ˈteɪbl",
+          "us": "ˈteɪbl"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "kept",
+          "uk": "kept",
+          "us": "kept"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "female",
+      "english": "May I also have your phone number, please?",
+      "vietnamese": "Anh cho tôi xin số điện thoại luôn được không?",
+      "audio": "dictation/toeic/practice-2-conversation-1/12.mp3",
+      "pronunciations": [
+        {
+          "word": "May",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "phone",
+          "uk": "fəʊn",
+          "us": "foʊn"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 2 - Bài nói ngắn 1",
+  "description": "Tin nhắn thoại xác nhận đơn đặt giỏ trái cây và lời dặn bảo quản.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Becky",
+      "voice": "female",
+      "english": "Hello, Sarah!",
+      "vietnamese": "Chào Sarah!",
+      "audio": "dictation/toeic/practice-2-short-talk-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "Sarah",
+          "uk": "ˈseərə",
+          "us": "ˈserə"
+        }
+      ]
+    },
+    {
+      "speaker": "Becky",
+      "voice": "female",
+      "english": "This is Becky, calling from Fruit Arrangements.",
+      "vietnamese": "Tôi là Becky, gọi từ Fruit Arrangements.",
+      "audio": "dictation/toeic/practice-2-short-talk-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Becky",
+          "uk": "ˈbeki",
+          "us": "ˈbeki"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Fruit",
+          "uk": "fruːt",
+          "us": "fruːt"
+        },
+        {
+          "word": "Arrangements",
+          "uk": "əˈreɪndʒmənts",
+          "us": "əˈreɪndʒmənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Becky",
+      "voice": "female",
+      "english": "I am calling you to confirm your online order of the extra-large fruit bouquet",
+      "vietnamese": "Tôi gọi để xác nhận đơn đặt hàng trực tuyến giỏ trái cây cỡ cực lớn của bạn",
+      "audio": "dictation/toeic/practice-2-short-talk-1/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "confirm",
+          "uk": "kənˈfɜːm",
+          "us": "kənˈfɜːrm"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "online",
+          "uk": "ˌɒnˈlaɪn",
+          "us": "ˌɑːnˈlaɪn"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "extra",
+          "uk": "ˈekstrə",
+          "us": "ˈekstrə"
+        },
+        {
+          "word": "large",
+          "uk": "lɑːdʒ",
+          "us": "lɑːrdʒ"
+        },
+        {
+          "word": "fruit",
+          "uk": "fruːt",
+          "us": "fruːt"
+        },
+        {
+          "word": "bouquet",
+          "uk": "buˈkeɪ",
+          "us": "buˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Becky",
+      "voice": "female",
+      "english": "will be delivered to St. Catherine's School, Monday, at 2:30 pm.",
+      "vietnamese": "sẽ được giao đến Trường St. Catherine vào thứ Hai, lúc 2 giờ 30 chiều.",
+      "audio": "dictation/toeic/practice-2-short-talk-1/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "St",
+          "spelling": "saint"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "delivered",
+          "uk": "dɪˈlɪvəd",
+          "us": "dɪˈlɪvərd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "St",
+          "uk": "sənt",
+          "us": "seɪnt"
+        },
+        {
+          "word": "Catherine's",
+          "uk": "ˈkæθrɪnz",
+          "us": "ˈkæθrɪnz"
+        },
+        {
+          "word": "School",
+          "uk": "skuːl",
+          "us": "skuːl"
+        },
+        {
+          "word": "Monday",
+          "uk": "ˈmʌndeɪ",
+          "us": "ˈmʌndeɪ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Becky",
+      "voice": "female",
+      "english": "I am going to personally deliver the bouquet, and will email you the invoice when I do.",
+      "vietnamese": "Tôi sẽ tự mình giao giỏ trái cây và gửi email hóa đơn cho bạn khi giao xong.",
+      "audio": "dictation/toeic/practice-2-short-talk-1/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "personally",
+          "uk": "ˈpɜːsənəli",
+          "us": "ˈpɜːrsənəli"
+        },
+        {
+          "word": "deliver",
+          "uk": "dɪˈlɪvə",
+          "us": "dɪˈlɪvər"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bouquet",
+          "uk": "buˈkeɪ",
+          "us": "buˈkeɪ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "invoice",
+          "uk": "ˈɪnvɔɪs",
+          "us": "ˈɪnvɔɪs"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        }
+      ]
+    },
+    {
+      "speaker": "Becky",
+      "voice": "female",
+      "english": "We will include care notes,",
+      "vietnamese": "Chúng tôi sẽ kèm theo hướng dẫn bảo quản,",
+      "audio": "dictation/toeic/practice-2-short-talk-1/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We will",
+          "spelling": "we'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "include",
+          "uk": "ɪnˈkluːd",
+          "us": "ɪnˈkluːd"
+        },
+        {
+          "word": "care",
+          "uk": "keə",
+          "us": "ker"
+        },
+        {
+          "word": "notes",
+          "uk": "nəʊts",
+          "us": "noʊts"
+        }
+      ]
+    },
+    {
+      "speaker": "Becky",
+      "voice": "female",
+      "english": "but you should tell the recipient to put the fruit in a refrigerator within four hours of delivery",
+      "vietnamese": "nhưng bạn nên dặn người nhận cho trái cây vào tủ lạnh trong vòng bốn tiếng sau khi nhận",
+      "audio": "dictation/toeic/practice-2-short-talk-1/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "four",
+          "spelling": "4"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "recipient",
+          "uk": "rɪˈsɪpiənt",
+          "us": "rɪˈsɪpiənt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "fruit",
+          "uk": "fruːt",
+          "us": "fruːt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "refrigerator",
+          "uk": "rɪˈfrɪdʒəreɪtə",
+          "us": "rɪˈfrɪdʒəreɪtɚ"
+        },
+        {
+          "word": "within",
+          "uk": "wɪˈðɪn",
+          "us": "wɪˈðɪn"
+        },
+        {
+          "word": "four",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "delivery",
+          "uk": "dɪˈlɪvəri",
+          "us": "dɪˈlɪvəri"
+        }
+      ]
+    },
+    {
+      "speaker": "Becky",
+      "voice": "female",
+      "english": "to prevent the fruit from molding.",
+      "vietnamese": "để trái cây không bị mốc.",
+      "audio": "dictation/toeic/practice-2-short-talk-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "prevent",
+          "uk": "prɪˈvent",
+          "us": "prɪˈvent"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fruit",
+          "uk": "fruːt",
+          "us": "fruːt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "molding",
+          "uk": "ˈməʊldɪŋ",
+          "us": "ˈmoʊldɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Becky",
+      "voice": "female",
+      "english": "Thank you for your order,",
+      "vietnamese": "Cảm ơn bạn đã đặt hàng,",
+      "audio": "dictation/toeic/practice-2-short-talk-1/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        }
+      ]
+    },
+    {
+      "speaker": "Becky",
+      "voice": "female",
+      "english": "and please give me a call before the end of the day if you need to make any changes.",
+      "vietnamese": "và vui lòng gọi cho tôi trước cuối ngày nếu bạn cần thay đổi gì.",
+      "audio": "dictation/toeic/practice-2-short-talk-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "changes",
+          "uk": "ˈtʃeɪndʒɪz",
+          "us": "ˈtʃeɪndʒɪz"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,914 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 2 - Hội thoại 8",
+  "description": "Một khách hàng hỏi về pin máy tính xách tay nhanh hết sau khi cập nhật.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Hello, I bought a laptop here a while back.",
+      "vietnamese": "Xin chào, tôi mua một chiếc laptop ở đây cách đây một thời gian.",
+      "audio": "dictation/toeic/practice-2-conversation-8/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "bought",
+          "uk": "bɔːt",
+          "us": "bɑːt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "laptop",
+          "uk": "ˈlæptɒp",
+          "us": "ˈlæptɑːp"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Recently, I've been having major battery life issues.",
+      "vietnamese": "Gần đây pin của nó gặp vấn đề lớn.",
+      "audio": "dictation/toeic/practice-2-conversation-8/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Recently",
+          "uk": "ˈriːsntli",
+          "us": "ˈriːsntli"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "having",
+          "uk": "ˈhævɪŋ",
+          "us": "ˈhævɪŋ"
+        },
+        {
+          "word": "major",
+          "uk": "ˈmeɪdʒə",
+          "us": "ˈmeɪdʒər"
+        },
+        {
+          "word": "battery",
+          "uk": "ˈbætri",
+          "us": "ˈbætəri"
+        },
+        {
+          "word": "life",
+          "uk": "laɪf",
+          "us": "laɪf"
+        },
+        {
+          "word": "issues",
+          "uk": "ˈɪʃuːz",
+          "us": "ˈɪʃuːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "A full charge used to last about 5 hours,",
+      "vietnamese": "Trước đây sạc đầy dùng được khoảng 5 tiếng,",
+      "audio": "dictation/toeic/practice-2-conversation-8/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "5",
+          "spelling": "five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "full",
+          "uk": "fʊl",
+          "us": "fʊl"
+        },
+        {
+          "word": "charge",
+          "uk": "tʃɑːdʒ",
+          "us": "tʃɑːrdʒ"
+        },
+        {
+          "word": "used",
+          "uk": "juːzd",
+          "us": "juːzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "but now my laptop runs out of charge rapidly.",
+      "vietnamese": "nhưng giờ máy hết pin rất nhanh.",
+      "audio": "dictation/toeic/practice-2-conversation-8/04.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "laptop",
+          "uk": "ˈlæptɒp",
+          "us": "ˈlæptɑːp"
+        },
+        {
+          "word": "runs",
+          "uk": "rʌnz",
+          "us": "rʌnz"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "charge",
+          "uk": "tʃɑːdʒ",
+          "us": "tʃɑːrdʒ"
+        },
+        {
+          "word": "rapidly",
+          "uk": "ˈræpɪdli",
+          "us": "ˈræpɪdli"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Umm... This is SuperPad 4.",
+      "vietnamese": "Ừm... Đây là máy SuperPad 4.",
+      "audio": "dictation/toeic/practice-2-conversation-8/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "4",
+          "spelling": "four"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Umm",
+          "uk": "əm",
+          "us": "əm"
+        },
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "SuperPad",
+          "uk": "ˈsuːpəpæd",
+          "us": "ˈsuːpərpæd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Did you apply the latest firmware and driver updates?",
+      "vietnamese": "Chị đã cài bản cập nhật firmware và driver mới nhất chưa?",
+      "audio": "dictation/toeic/practice-2-conversation-8/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "apply",
+          "uk": "əˈplaɪ",
+          "us": "əˈplaɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "latest",
+          "uk": "ˈleɪtɪst",
+          "us": "ˈleɪtɪst"
+        },
+        {
+          "word": "firmware",
+          "uk": "ˈfɜːmweə",
+          "us": "ˈfɜːrmwer"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "driver",
+          "uk": "ˈdraɪvə",
+          "us": "ˈdraɪvər"
+        },
+        {
+          "word": "updates",
+          "uk": "ˈʌpdeɪts",
+          "us": "ˈʌpdeɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Yeah, back in September, if my memory serves me right.",
+      "vietnamese": "Rồi, hồi tháng Chín, nếu tôi nhớ không nhầm.",
+      "audio": "dictation/toeic/practice-2-conversation-8/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "September",
+          "uk": "sepˈtembə",
+          "us": "sepˈtembər"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "memory",
+          "uk": "ˈmeməri",
+          "us": "ˈmeməri"
+        },
+        {
+          "word": "serves",
+          "uk": "sɜːvz",
+          "us": "sɝːvz"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Well, this particular firmware update was supposed to enhance battery performance,",
+      "vietnamese": "À, bản cập nhật firmware này lẽ ra phải cải thiện hiệu suất pin,",
+      "audio": "dictation/toeic/practice-2-conversation-8/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "particular",
+          "uk": "pəˈtɪkjələ",
+          "us": "pərˈtɪkjələr"
+        },
+        {
+          "word": "firmware",
+          "uk": "ˈfɜːmweə",
+          "us": "ˈfɜːrmwer"
+        },
+        {
+          "word": "update",
+          "uk": "ˈʌpdeɪt",
+          "us": "ˈʌpdeɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "supposed",
+          "uk": "səˈpəʊzd",
+          "us": "səˈpoʊzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "enhance",
+          "uk": "ɪnˈhɑːns",
+          "us": "ɪnˈhæns"
+        },
+        {
+          "word": "battery",
+          "uk": "ˈbætri",
+          "us": "ˈbætəri"
+        },
+        {
+          "word": "performance",
+          "uk": "pəˈfɔːməns",
+          "us": "pərˈfɔːrməns"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "but ever since the recent September update,",
+      "vietnamese": "nhưng từ sau bản cập nhật tháng Chín vừa rồi,",
+      "audio": "dictation/toeic/practice-2-conversation-8/09.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "ever",
+          "uk": "ˈevə",
+          "us": "ˈevər"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "recent",
+          "uk": "ˈriːsnt",
+          "us": "ˈriːsnt"
+        },
+        {
+          "word": "September",
+          "uk": "sepˈtembə",
+          "us": "sepˈtembər"
+        },
+        {
+          "word": "update",
+          "uk": "ˈʌpdeɪt",
+          "us": "ˈʌpdeɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "many people have complained about a battery drain of 20%",
+      "vietnamese": "nhiều người phàn nàn là pin bị hao 20%",
+      "audio": "dictation/toeic/practice-2-conversation-8/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "20%",
+          "spelling": "20 percent"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "complained",
+          "uk": "kəmˈpleɪnd",
+          "us": "kəmˈpleɪnd"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "battery",
+          "uk": "ˈbætri",
+          "us": "ˈbætəri"
+        },
+        {
+          "word": "drain",
+          "uk": "dreɪn",
+          "us": "dreɪn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "even when the machine is turned off.",
+      "vietnamese": "ngay cả khi máy đã tắt.",
+      "audio": "dictation/toeic/practice-2-conversation-8/11.mp3",
+      "pronunciations": [
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "machine",
+          "uk": "məˈʃiːn",
+          "us": "məˈʃiːn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "turned",
+          "uk": "tɜːnd",
+          "us": "tɝːnd"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "That's a real curveball.",
+      "vietnamese": "Đúng là bất ngờ thật.",
+      "audio": "dictation/toeic/practice-2-conversation-8/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "real",
+          "uk": "rɪəl",
+          "us": "riːl"
+        },
+        {
+          "word": "curveball",
+          "uk": "ˈkɜːvbɔːl",
+          "us": "ˈkɜːrvbɔːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I know battery performance is not covered by the warranty the same way other components are.",
+      "vietnamese": "Tôi biết là hiệu suất pin không được bảo hành giống như các linh kiện khác.",
+      "audio": "dictation/toeic/practice-2-conversation-8/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "is not",
+          "spelling": "isn't"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "battery",
+          "uk": "ˈbætri",
+          "us": "ˈbætəri"
+        },
+        {
+          "word": "performance",
+          "uk": "pəˈfɔːməns",
+          "us": "pərˈfɔːrməns"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "covered",
+          "uk": "ˈkʌvəd",
+          "us": "ˈkʌvərd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "warranty",
+          "uk": "ˈwɒrənti",
+          "us": "ˈwɔːrənti"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "components",
+          "uk": "kəmˈpəʊnənts",
+          "us": "kəmˈpoʊnənts"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "So what would be my best course of action for now?",
+      "vietnamese": "Vậy giờ tôi nên làm gì là tốt nhất?",
+      "audio": "dictation/toeic/practice-2-conversation-8/14.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "action",
+          "uk": "ˈækʃn",
+          "us": "ˈækʃn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Well, you just have to wait until the company rolls out new updates.",
+      "vietnamese": "À, chị chỉ còn cách chờ đến khi hãng tung ra bản cập nhật mới.",
+      "audio": "dictation/toeic/practice-2-conversation-8/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "wait",
+          "uk": "weɪt",
+          "us": "weɪt"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "rolls",
+          "uk": "rəʊlz",
+          "us": "roʊlz"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "updates",
+          "uk": "ˈʌpdeɪts",
+          "us": "ˈʌpdeɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "The tech giant is said to be working on a solution.",
+      "vietnamese": "Nghe nói gã khổng lồ công nghệ này đang tìm cách khắc phục.",
+      "audio": "dictation/toeic/practice-2-conversation-8/16.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "tech",
+          "uk": "tek",
+          "us": "tek"
+        },
+        {
+          "word": "giant",
+          "uk": "ˈdʒaɪənt",
+          "us": "ˈdʒaɪənt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "solution",
+          "uk": "səˈluːʃn",
+          "us": "səˈluːʃn"
+        }
+      ]
+    }
+  ]
+}

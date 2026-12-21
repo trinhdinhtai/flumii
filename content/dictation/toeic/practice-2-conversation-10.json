@@ -1,0 +1,562 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 2 - Hội thoại 10",
+  "description": "Một khách hỏi về đợt giảm giá cuối năm và ưu đãi thêm khi dùng thẻ ngân hàng.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Hello, there.",
+      "vietnamese": "Xin chào.",
+      "audio": "dictation/toeic/practice-2-conversation-10/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Your shop is having a year-end closeout sale this month, right?",
+      "vietnamese": "Tháng này cửa hàng anh có đợt xả hàng cuối năm phải không?",
+      "audio": "dictation/toeic/practice-2-conversation-10/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "shop",
+          "uk": "ʃɒp",
+          "us": "ʃɑːp"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "having",
+          "uk": "ˈhævɪŋ",
+          "us": "ˈhævɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "closeout",
+          "uk": "ˈkləʊzaʊt",
+          "us": "ˈkloʊzaʊt"
+        },
+        {
+          "word": "sale",
+          "uk": "seɪl",
+          "us": "seɪl"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I saw the advertisement on the Internet.",
+      "vietnamese": "Tôi thấy quảng cáo trên mạng.",
+      "audio": "dictation/toeic/practice-2-conversation-10/03.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "saw",
+          "uk": "sɔː",
+          "us": "sɑː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "advertisement",
+          "uk": "ədˈvɜːtɪsmənt",
+          "us": "ˌædvərˈtaɪzmənt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Internet",
+          "uk": "ˈɪntənet",
+          "us": "ˈɪntərnet"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I'm curious, though, does the sale apply to all the products on display?",
+      "vietnamese": "Nhưng tôi muốn hỏi, đợt giảm giá có áp dụng cho mọi sản phẩm đang trưng bày không?",
+      "audio": "dictation/toeic/practice-2-conversation-10/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "curious",
+          "uk": "ˈkjʊəriəs",
+          "us": "ˈkjʊriəs"
+        },
+        {
+          "word": "though",
+          "uk": "ðəʊ",
+          "us": "ðoʊ"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sale",
+          "uk": "seɪl",
+          "us": "seɪl"
+        },
+        {
+          "word": "apply",
+          "uk": "əˈplaɪ",
+          "us": "əˈplaɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "products",
+          "uk": "ˈprɒdʌkts",
+          "us": "ˈprɑːdʌkts"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "display",
+          "uk": "dɪˈspleɪ",
+          "us": "dɪˈspleɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Certainly, they are all 60% off the retail price.",
+      "vietnamese": "Chắc chắn rồi, tất cả đều giảm 60% so với giá bán lẻ.",
+      "audio": "dictation/toeic/practice-2-conversation-10/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they are",
+          "spelling": "they're"
+        },
+        {
+          "phrase": "60%",
+          "spelling": "60 percent"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Certainly",
+          "uk": "ˈsɜːtnli",
+          "us": "ˈsɝːtnli"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "retail",
+          "uk": "ˈriːteɪl",
+          "us": "ˈriːteɪl"
+        },
+        {
+          "word": "price",
+          "uk": "praɪs",
+          "us": "praɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Today only, if you have a Wsun Bank's credit card,",
+      "vietnamese": "Riêng hôm nay, nếu chị có thẻ tín dụng của ngân hàng Wsun,",
+      "audio": "dictation/toeic/practice-2-conversation-10/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "Wsun",
+          "uk": "ˈdʌbljuːsʌn",
+          "us": "ˈdʌbljuːsʌn"
+        },
+        {
+          "word": "Bank's",
+          "uk": "bæŋks",
+          "us": "bæŋks"
+        },
+        {
+          "word": "credit",
+          "uk": "ˈkredɪt",
+          "us": "ˈkredɪt"
+        },
+        {
+          "word": "card",
+          "uk": "kɑːd",
+          "us": "kɑːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "you can get an extra 5% off just by using the bank's credit card.",
+      "vietnamese": "chị sẽ được giảm thêm 5% chỉ cần thanh toán bằng thẻ đó.",
+      "audio": "dictation/toeic/practice-2-conversation-10/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "5%",
+          "spelling": "5 percent"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "extra",
+          "uk": "ˈekstrə",
+          "us": "ˈekstrə"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bank's",
+          "uk": "bæŋks",
+          "us": "bæŋks"
+        },
+        {
+          "word": "credit",
+          "uk": "ˈkredɪt",
+          "us": "ˈkredɪt"
+        },
+        {
+          "word": "card",
+          "uk": "kɑːd",
+          "us": "kɑːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Actually, I do, but I left it at the office.",
+      "vietnamese": "Thật ra tôi có, nhưng tôi để quên ở văn phòng.",
+      "audio": "dictation/toeic/practice-2-conversation-10/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "left",
+          "uk": "left",
+          "us": "left"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I'd better run now,",
+      "vietnamese": "Giờ tôi phải đi đã,",
+      "audio": "dictation/toeic/practice-2-conversation-10/09.mp3",
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "better",
+          "uk": "ˈbetə",
+          "us": "ˈbetər"
+        },
+        {
+          "word": "run",
+          "uk": "rʌn",
+          "us": "rʌn"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "but I'm definitely coming back to get the extra discount.",
+      "vietnamese": "nhưng chắc chắn tôi sẽ quay lại để được giảm thêm.",
+      "audio": "dictation/toeic/practice-2-conversation-10/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "definitely",
+          "uk": "ˈdefɪnətli",
+          "us": "ˈdefɪnətli"
+        },
+        {
+          "word": "coming",
+          "uk": "ˈkʌmɪŋ",
+          "us": "ˈkʌmɪŋ"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "extra",
+          "uk": "ˈekstrə",
+          "us": "ˈekstrə"
+        },
+        {
+          "word": "discount",
+          "uk": "ˈdɪskaʊnt",
+          "us": "ˈdɪskaʊnt"
+        }
+      ]
+    }
+  ]
+}
