@@ -1,0 +1,987 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 4 - Hội thoại 1",
+  "description": "Giám đốc báo tin lợi nhuận giảm và bàn cách xử lý với trưởng nhóm bán hàng.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Ông Park",
+      "voice": "male",
+      "english": "Hi Elizabeth, please take a seat, make yourself at home.",
+      "vietnamese": "Chào Elizabeth, mời cô ngồi, cứ tự nhiên nhé.",
+      "audio": "dictation/toeic/practice-4-conversation-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Elizabeth",
+          "uk": "ɪˈlɪzəbəθ",
+          "us": "ɪˈlɪzəbəθ"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "seat",
+          "uk": "siːt",
+          "us": "siːt"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "yourself",
+          "uk": "jɔːˈself",
+          "us": "jʊrˈself"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "home",
+          "uk": "həʊm",
+          "us": "hoʊm"
+        }
+      ]
+    },
+    {
+      "speaker": "Ông Park",
+      "voice": "male",
+      "english": "I called you up here because I have some bad news.",
+      "vietnamese": "Tôi gọi cô lên đây vì có tin không vui.",
+      "audio": "dictation/toeic/practice-4-conversation-1/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "bad",
+          "uk": "bæd",
+          "us": "bæd"
+        },
+        {
+          "word": "news",
+          "uk": "njuːz",
+          "us": "nuːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Ông Park",
+      "voice": "male",
+      "english": "I just looked at the end of the month reports and they aren't good.",
+      "vietnamese": "Tôi vừa xem báo cáo cuối tháng và kết quả không tốt.",
+      "audio": "dictation/toeic/practice-4-conversation-1/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "aren't",
+          "spelling": "are not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "looked",
+          "uk": "lʊkt",
+          "us": "lʊkt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        },
+        {
+          "word": "reports",
+          "uk": "rɪˈpɔːts",
+          "us": "rɪˈpɔːrts"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "aren't",
+          "uk": "ɑːnt",
+          "us": "ɑːrnt"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Ông Park",
+      "voice": "male",
+      "english": "For the fifth month in a row, our profits have dropped.",
+      "vietnamese": "Tháng thứ năm liên tiếp, lợi nhuận của chúng ta giảm.",
+      "audio": "dictation/toeic/practice-4-conversation-1/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "fifth",
+          "spelling": "5th"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fifth",
+          "uk": "fɪfθ",
+          "us": "fɪfθ"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "row",
+          "uk": "rəʊ",
+          "us": "roʊ"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "profits",
+          "uk": "ˈprɒfɪts",
+          "us": "ˈprɑːfɪts"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "dropped",
+          "uk": "drɒpt",
+          "us": "drɑːpt"
+        }
+      ]
+    },
+    {
+      "speaker": "Ông Park",
+      "voice": "male",
+      "english": "This time, by 8%.",
+      "vietnamese": "Lần này giảm 8%.",
+      "audio": "dictation/toeic/practice-4-conversation-1/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "8%",
+          "spelling": "8 percent"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Elizabeth",
+      "voice": "female",
+      "english": "Ugh, I am sorry, Mr. Park.",
+      "vietnamese": "Ôi, tôi xin lỗi, ông Park.",
+      "audio": "dictation/toeic/practice-4-conversation-1/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Ugh",
+          "uk": "ʌɡ",
+          "us": "ʌɡ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "Mr",
+          "uk": "ˈmɪstə",
+          "us": "ˈmɪstɚ"
+        },
+        {
+          "word": "Park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        }
+      ]
+    },
+    {
+      "speaker": "Elizabeth",
+      "voice": "female",
+      "english": "I don't know what to say, but I share your disappointment.",
+      "vietnamese": "Tôi không biết nói gì, nhưng tôi cũng thất vọng như ông.",
+      "audio": "dictation/toeic/practice-4-conversation-1/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "share",
+          "uk": "ʃeə",
+          "us": "ʃer"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "disappointment",
+          "uk": "ˌdɪsəˈpɔɪntmənt",
+          "us": "ˌdɪsəˈpɔɪntmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Elizabeth",
+      "voice": "female",
+      "english": "Our crew is very dedicated,",
+      "vietnamese": "Nhóm của chúng ta rất tận tụy,",
+      "audio": "dictation/toeic/practice-4-conversation-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "crew",
+          "uk": "kruː",
+          "us": "kruː"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "dedicated",
+          "uk": "ˈdedɪkeɪtɪd",
+          "us": "ˈdedɪkeɪtɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Elizabeth",
+      "voice": "female",
+      "english": "but for some reason, we haven't been seeing the results we expected.",
+      "vietnamese": "nhưng vì lý do nào đó, chúng ta chưa thấy được kết quả như mong đợi.",
+      "audio": "dictation/toeic/practice-4-conversation-1/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "haven't",
+          "spelling": "have not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "reason",
+          "uk": "ˈriːzn",
+          "us": "ˈriːzn"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "haven't",
+          "uk": "ˈhævnt",
+          "us": "ˈhævnt"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "seeing",
+          "uk": "ˈsiːɪŋ",
+          "us": "ˈsiːɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "results",
+          "uk": "rɪˈzʌlts",
+          "us": "rɪˈzʌlts"
+        },
+        {
+          "word": "expected",
+          "uk": "ɪkˈspektɪd",
+          "us": "ɪkˈspektɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Ông Park",
+      "voice": "male",
+      "english": "Well, we need to find a solution.",
+      "vietnamese": "Chà, chúng ta cần tìm ra giải pháp.",
+      "audio": "dictation/toeic/practice-4-conversation-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "solution",
+          "uk": "səˈluːʃn",
+          "us": "səˈluːʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Ông Park",
+      "voice": "male",
+      "english": "I am prepared to find new sales agents if that's what needs to be done.",
+      "vietnamese": "Tôi sẵn sàng tìm nhân viên bán hàng mới nếu cần.",
+      "audio": "dictation/toeic/practice-4-conversation-1/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        },
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "prepared",
+          "uk": "prɪˈpeəd",
+          "us": "prɪˈperd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "sales",
+          "uk": "seɪlz",
+          "us": "seɪlz"
+        },
+        {
+          "word": "agents",
+          "uk": "ˈeɪdʒənts",
+          "us": "ˈeɪdʒənts"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "needs",
+          "uk": "niːdz",
+          "us": "niːdz"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "done",
+          "uk": "dʌn",
+          "us": "dʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Elizabeth",
+      "voice": "female",
+      "english": "I don't think we need to lay anyone off.",
+      "vietnamese": "Tôi không nghĩ chúng ta cần cho ai nghỉ việc.",
+      "audio": "dictation/toeic/practice-4-conversation-1/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "lay",
+          "uk": "leɪ",
+          "us": "leɪ"
+        },
+        {
+          "word": "anyone",
+          "uk": "ˈeniwʌn",
+          "us": "ˈeniwʌn"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        }
+      ]
+    },
+    {
+      "speaker": "Elizabeth",
+      "voice": "female",
+      "english": "I've been speaking to sources at other companies and it seems like everyone is having this problem.",
+      "vietnamese": "Tôi đã nói chuyện với người quen ở các công ty khác và có vẻ ai cũng gặp vấn đề này.",
+      "audio": "dictation/toeic/practice-4-conversation-1/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "speaking",
+          "uk": "ˈspiːkɪŋ",
+          "us": "ˈspiːkɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "sources",
+          "uk": "ˈsɔːsɪz",
+          "us": "ˈsɔːrsɪz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "companies",
+          "uk": "ˈkʌmpəniz",
+          "us": "ˈkʌmpəniz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "seems",
+          "uk": "siːmz",
+          "us": "siːmz"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "having",
+          "uk": "ˈhævɪŋ",
+          "us": "ˈhævɪŋ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Elizabeth",
+      "voice": "female",
+      "english": "This time of year has always been a hard time to close deals.",
+      "vietnamese": "Thời điểm này trong năm luôn khó chốt hợp đồng.",
+      "audio": "dictation/toeic/practice-4-conversation-1/14.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "hard",
+          "uk": "hɑːd",
+          "us": "hɑːrd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "close",
+          "uk": "kləʊz",
+          "us": "kloʊz"
+        },
+        {
+          "word": "deals",
+          "uk": "diːlz",
+          "us": "diːlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Elizabeth",
+      "voice": "female",
+      "english": "I am going to mix up the sales teams and see if that makes any difference.",
+      "vietnamese": "Tôi sẽ xáo trộn lại các nhóm bán hàng xem có tạo ra khác biệt gì không.",
+      "audio": "dictation/toeic/practice-4-conversation-1/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "mix",
+          "uk": "mɪks",
+          "us": "mɪks"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sales",
+          "uk": "seɪlz",
+          "us": "seɪlz"
+        },
+        {
+          "word": "teams",
+          "uk": "tiːmz",
+          "us": "tiːmz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "makes",
+          "uk": "meɪks",
+          "us": "meɪks"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "difference",
+          "uk": "ˈdɪfrəns",
+          "us": "ˈdɪfrəns"
+        }
+      ]
+    }
+  ]
+}

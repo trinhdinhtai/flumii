@@ -1,0 +1,838 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 4 - Hội thoại 8",
+  "description": "Một khách nhận nhầm đồ uống ở quán cà phê.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Excuse me.",
+      "vietnamese": "Xin lỗi.",
+      "audio": "dictation/toeic/practice-4-conversation-8/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Excuse",
+          "uk": "ɪkˈskjuːz",
+          "us": "ɪkˈskjuːz"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "This isn't the drink I ordered.",
+      "vietnamese": "Đây không phải đồ uống tôi gọi.",
+      "audio": "dictation/toeic/practice-4-conversation-8/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "isn't",
+          "spelling": "is not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "drink",
+          "uk": "drɪŋk",
+          "us": "drɪŋk"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "ordered",
+          "uk": "ˈɔːdəd",
+          "us": "ˈɔːrdərd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Oh, really?",
+      "vietnamese": "Ồ, thật sao?",
+      "audio": "dictation/toeic/practice-4-conversation-8/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "What did you order again?",
+      "vietnamese": "Anh gọi món gì nhỉ?",
+      "audio": "dictation/toeic/practice-4-conversation-8/04.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "again",
+          "uk": "əˈɡen",
+          "us": "əˈɡen"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Well, I ordered a large iced decaf latte,",
+      "vietnamese": "À, tôi gọi một ly latte đá không caffeine cỡ lớn,",
+      "audio": "dictation/toeic/practice-4-conversation-8/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "ordered",
+          "uk": "ˈɔːdəd",
+          "us": "ˈɔːrdərd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "large",
+          "uk": "lɑːdʒ",
+          "us": "lɑːrdʒ"
+        },
+        {
+          "word": "iced",
+          "uk": "aɪst",
+          "us": "aɪst"
+        },
+        {
+          "word": "decaf",
+          "uk": "ˈdiːkæf",
+          "us": "ˈdiːkæf"
+        },
+        {
+          "word": "latte",
+          "uk": "ˈlɑːteɪ",
+          "us": "ˈlɑːteɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "with one shot of espresso,",
+      "vietnamese": "với một shot espresso,",
+      "audio": "dictation/toeic/practice-4-conversation-8/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "shot",
+          "uk": "ʃɒt",
+          "us": "ʃɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "espresso",
+          "uk": "eˈspresəʊ",
+          "us": "eˈspresoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "four pumps of caramel syrup,",
+      "vietnamese": "bốn lần bơm siro caramel,",
+      "audio": "dictation/toeic/practice-4-conversation-8/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "four",
+          "spelling": "4"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "four",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "pumps",
+          "uk": "pʌmps",
+          "us": "pʌmps"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "caramel",
+          "uk": "ˈkærəmel",
+          "us": "ˈkɑːrml"
+        },
+        {
+          "word": "syrup",
+          "uk": "ˈsɪrəp",
+          "us": "ˈsɪrəp"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "soy milk, and extra whipped cream on top.",
+      "vietnamese": "sữa đậu nành, và thêm kem tươi bên trên.",
+      "audio": "dictation/toeic/practice-4-conversation-8/08.mp3",
+      "pronunciations": [
+        {
+          "word": "soy",
+          "uk": "sɔɪ",
+          "us": "sɔɪ"
+        },
+        {
+          "word": "milk",
+          "uk": "mɪlk",
+          "us": "mɪlk"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "extra",
+          "uk": "ˈekstrə",
+          "us": "ˈekstrə"
+        },
+        {
+          "word": "whipped",
+          "uk": "wɪpt",
+          "us": "wɪpt"
+        },
+        {
+          "word": "cream",
+          "uk": "kriːm",
+          "us": "kriːm"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "top",
+          "uk": "tɒp",
+          "us": "tɑːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "So sorry about that.",
+      "vietnamese": "Thành thật xin lỗi anh.",
+      "audio": "dictation/toeic/practice-4-conversation-8/09.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Oh, I can't believe I mixed up your order.",
+      "vietnamese": "Ôi, không thể tin là tôi lại nhầm đơn của anh.",
+      "audio": "dictation/toeic/practice-4-conversation-8/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "believe",
+          "uk": "bɪˈliːv",
+          "us": "bɪˈliːv"
+        },
+        {
+          "word": "mixed",
+          "uk": "mɪkst",
+          "us": "mɪkst"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Do you mind waiting for a few minutes?",
+      "vietnamese": "Anh có phiền đợi vài phút không?",
+      "audio": "dictation/toeic/practice-4-conversation-8/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "mind",
+          "uk": "maɪnd",
+          "us": "maɪnd"
+        },
+        {
+          "word": "waiting",
+          "uk": "ˈweɪtɪŋ",
+          "us": "ˈweɪtɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I'll make you a new one.",
+      "vietnamese": "Tôi sẽ pha cho anh ly mới.",
+      "audio": "dictation/toeic/practice-4-conversation-8/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Well, mistakes happen.",
+      "vietnamese": "À, nhầm lẫn thì ai cũng có.",
+      "audio": "dictation/toeic/practice-4-conversation-8/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "mistakes",
+          "uk": "mɪˈsteɪks",
+          "us": "mɪˈsteɪks"
+        },
+        {
+          "word": "happen",
+          "uk": "ˈhæpən",
+          "us": "ˈhæpən"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "And, uh, don't worry about making a new one.",
+      "vietnamese": "Và, ừm, chị không cần pha ly mới đâu.",
+      "audio": "dictation/toeic/practice-4-conversation-8/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "uh",
+          "uk": "ʌ",
+          "us": "ʌ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "worry",
+          "uk": "ˈwʌri",
+          "us": "ˈwɝːi"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "making",
+          "uk": "ˈmeɪkɪŋ",
+          "us": "ˈmeɪkɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I'll take it as it is since I'm in a bit of a rush.",
+      "vietnamese": "Tôi lấy luôn ly này vì đang hơi vội.",
+      "audio": "dictation/toeic/practice-4-conversation-8/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        },
+        {
+          "phrase": "it is",
+          "spelling": "it's"
+        },
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "rush",
+          "uk": "rʌʃ",
+          "us": "rʌʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "That's very nice of you.",
+      "vietnamese": "Anh tốt quá.",
+      "audio": "dictation/toeic/practice-4-conversation-8/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "nice",
+          "uk": "naɪs",
+          "us": "naɪs"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Please let me give you a 100% off drink coupon.",
+      "vietnamese": "Cho tôi tặng anh một phiếu miễn phí 100% một ly đồ uống.",
+      "audio": "dictation/toeic/practice-4-conversation-8/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "100%",
+          "spelling": "100 percent"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "drink",
+          "uk": "drɪŋk",
+          "us": "drɪŋk"
+        },
+        {
+          "word": "coupon",
+          "uk": "ˈkuːpɒn",
+          "us": "ˈkuːpɑːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Your next cup of coffee will be on the house.",
+      "vietnamese": "Ly cà phê tiếp theo của anh sẽ do quán mời.",
+      "audio": "dictation/toeic/practice-4-conversation-8/18.mp3",
+      "pronunciations": [
+        {
+          "word": "Your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "cup",
+          "uk": "kʌp",
+          "us": "kʌp"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "coffee",
+          "uk": "ˈkɒfi",
+          "us": "ˈkɔːfi"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Thanks. I appreciate it.",
+      "vietnamese": "Cảm ơn chị. Tôi rất cảm kích.",
+      "audio": "dictation/toeic/practice-4-conversation-8/19.mp3",
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "appreciate",
+          "uk": "əˈpriːʃieɪt",
+          "us": "əˈpriːʃieɪt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    }
+  ]
+}
