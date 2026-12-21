@@ -35,6 +35,7 @@ Migration chạy trước khi build xong, nên một migration chỉ nên thêm 
 | `pnpm db:migrate` | Áp migration vào `DATABASE_URL_UNPOOLED`, không có thì vào `DATABASE_URL` |
 | `pnpm db:import-decks` | Import Course từ `content/courses/`, Curated Deck từ `content/decks/` và Library Word từ `content/words/` vào `DATABASE_URL` |
 | `pnpm db:convert-xp` | Quy đổi việc học trước khi có lá thành tổng lá cho mọi Learner trong `DATABASE_URL`; chạy một lần sau khi lá lên production (xem Deploy) |
+| `pnpm dictation fetch\|build\|upload …` | Lấy một bài từ dailydictation.com thành bài nghe trong `content/dictation/`: tải dữ liệu và audio, tạo bản nháp để điền, dựng file bài, đưa audio lên R2 (xem `packages/dictation-source/README.md`) |
 | `pnpm db:measure-dictation-audio` | Đo thời lượng audio của các câu trong bài nghe ở `DATABASE_URL` chưa có thời lượng; chạy sau khi import bài nghe |
 | `pnpm db:set-operator <email> [--off]` | Bật (hoặc tắt với `--off`) cờ Operator cho tài khoản có email đó; tài khoản cần đăng nhập ít nhất một lần |
 

@@ -52,3 +52,6 @@ next-env.d.ts
 
 # Audio pulled from R2 for local work
 /apps/web/public/r2/
+
+# Dictation Lessons being fetched from dailydictation.com: pnpm dictation
+/.dictation-work/

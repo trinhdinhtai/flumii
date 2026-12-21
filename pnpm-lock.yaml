@@ -159,6 +159,31 @@ importers:
         specifier: ^5
         version: 5.9.3
 
+  packages/dictation-source:
+    dependencies:
+      '@flumii/core':
+        specifier: workspace:*
+        version: link:../core
+      aws4fetch:
+        specifier: ^1.0.20
+        version: 1.0.20
+    devDependencies:
+      '@types/node':
+        specifier: ^20
+        version: 20.19.43
+      dotenv:
+        specifier: ^18.0.10
+        version: 18.0.10
+      tsx:
+        specifier: ^4.23.15
+        version: 4.23.15
+      typescript:
+        specifier: ^5
+        version: 5.9.3
+      vitest:
+        specifier: 5.1.2
+        version: 5.1.2(@types/node@20.19.43)(vite@8.3.8(@types/node@20.19.43)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
+
 packages:
 
   '@alloc/quick-lru@5.3.0':
