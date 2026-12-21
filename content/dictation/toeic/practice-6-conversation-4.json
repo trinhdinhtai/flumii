@@ -1,0 +1,842 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 6 - Hội thoại 4",
+  "description": "Một khách hàng hỏi giá gửi hộp hàng đi Ý và các lựa chọn giao hàng quốc tế.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Hi there. Can you give me a quote on this box?",
+      "vietnamese": "Xin chào. Anh báo giá giúp tôi gửi hộp này được không?",
+      "audio": "dictation/toeic/practice-6-conversation-4/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "quote",
+          "uk": "kwəʊt",
+          "us": "kwoʊt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "box",
+          "uk": "bɒks",
+          "us": "bɑːks"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I would like to ship it to Rome, Italy",
+      "vietnamese": "Tôi muốn gửi nó đến Rome, Ý",
+      "audio": "dictation/toeic/practice-6-conversation-4/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I would",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "ship",
+          "uk": "ʃɪp",
+          "us": "ʃɪp"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "Rome",
+          "uk": "rəʊm",
+          "us": "roʊm"
+        },
+        {
+          "word": "Italy",
+          "uk": "ˈɪtəli",
+          "us": "ˈɪtəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "and I would like it to arrive by Wednesday morning, at the latest.",
+      "vietnamese": "và muốn nó đến nơi muộn nhất là sáng thứ Tư.",
+      "audio": "dictation/toeic/practice-6-conversation-4/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I would",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "arrive",
+          "uk": "əˈraɪv",
+          "us": "əˈraɪv"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "Wednesday",
+          "uk": "ˈwenzdeɪ",
+          "us": "ˈwenzdeɪ"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "latest",
+          "uk": "ˈleɪtɪst",
+          "us": "ˈleɪtɪst"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "We have several options for international deliveries.",
+      "vietnamese": "Chúng tôi có vài lựa chọn cho hàng gửi quốc tế.",
+      "audio": "dictation/toeic/practice-6-conversation-4/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We have",
+          "spelling": "we've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "several",
+          "uk": "ˈsevrəl",
+          "us": "ˈsevrəl"
+        },
+        {
+          "word": "options",
+          "uk": "ˈɒpʃnz",
+          "us": "ˈɑːpʃnz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "international",
+          "uk": "ˌɪntəˈnæʃnəl",
+          "us": "ˌɪntərˈnæʃnəl"
+        },
+        {
+          "word": "deliveries",
+          "uk": "dɪˈlɪvəriz",
+          "us": "dɪˈlɪvəriz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "The first choice is to send it by air mail",
+      "vietnamese": "Lựa chọn đầu tiên là gửi đường hàng không",
+      "audio": "dictation/toeic/practice-6-conversation-4/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "choice",
+          "uk": "tʃɔɪs",
+          "us": "tʃɔɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "air",
+          "uk": "eə",
+          "us": "er"
+        },
+        {
+          "word": "mail",
+          "uk": "meɪl",
+          "us": "meɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "and the price for this size box is $45.",
+      "vietnamese": "và giá cho hộp cỡ này là 45 đô la.",
+      "audio": "dictation/toeic/practice-6-conversation-4/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$45",
+          "spelling": "45 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "price",
+          "uk": "praɪs",
+          "us": "praɪs"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "size",
+          "uk": "saɪz",
+          "us": "saɪz"
+        },
+        {
+          "word": "box",
+          "uk": "bɒks",
+          "us": "bɑːks"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "However, it can take up to five working days,",
+      "vietnamese": "Tuy nhiên, có thể mất đến năm ngày làm việc,",
+      "audio": "dictation/toeic/practice-6-conversation-4/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "five",
+          "spelling": "5"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "However",
+          "uk": "haʊˈevə",
+          "us": "haʊˈevər"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "five",
+          "uk": "faɪv",
+          "us": "faɪv"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "days",
+          "uk": "deɪz",
+          "us": "deɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "which means it may not arrive until Wednesday afternoon.",
+      "vietnamese": "nghĩa là có thể đến chiều thứ Tư hàng mới tới.",
+      "audio": "dictation/toeic/practice-6-conversation-4/08.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "means",
+          "uk": "miːnz",
+          "us": "miːnz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "arrive",
+          "uk": "əˈraɪv",
+          "us": "əˈraɪv"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "Wednesday",
+          "uk": "ˈwenzdeɪ",
+          "us": "ˈwenzdeɪ"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Your other option is an expedited service,",
+      "vietnamese": "Lựa chọn còn lại của chị là dịch vụ chuyển phát nhanh,",
+      "audio": "dictation/toeic/practice-6-conversation-4/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "option",
+          "uk": "ˈɒpʃn",
+          "us": "ˈɑːpʃn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "expedited",
+          "uk": "ˈekspədaɪtɪd",
+          "us": "ˈekspədaɪtɪd"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "which is more expensive at $60.",
+      "vietnamese": "đắt hơn, 60 đô la.",
+      "audio": "dictation/toeic/practice-6-conversation-4/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$60",
+          "spelling": "60 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "expensive",
+          "uk": "ɪkˈspensɪv",
+          "us": "ɪkˈspensɪv"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "This would get the delivery there by Tuesday afternoon.",
+      "vietnamese": "Cách này sẽ giao hàng đến nơi trước chiều thứ Ba.",
+      "audio": "dictation/toeic/practice-6-conversation-4/11.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "delivery",
+          "uk": "dɪˈlɪvəri",
+          "us": "dɪˈlɪvəri"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "Tuesday",
+          "uk": "ˈtjuːzdeɪ",
+          "us": "ˈtuːzdeɪ"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I would prefer to get the box there by Tuesday afternoon.",
+      "vietnamese": "Tôi muốn hộp đến nơi trước chiều thứ Ba hơn.",
+      "audio": "dictation/toeic/practice-6-conversation-4/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I would",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "prefer",
+          "uk": "prɪˈfɜː",
+          "us": "prɪˈfɝː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "box",
+          "uk": "bɒks",
+          "us": "bɑːks"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "Tuesday",
+          "uk": "ˈtjuːzdeɪ",
+          "us": "ˈtuːzdeɪ"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Can I add insurance?",
+      "vietnamese": "Tôi mua thêm bảo hiểm được không?",
+      "audio": "dictation/toeic/practice-6-conversation-4/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "add",
+          "uk": "æd",
+          "us": "æd"
+        },
+        {
+          "word": "insurance",
+          "uk": "ɪnˈʃʊərəns",
+          "us": "ɪnˈʃʊrəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "There is an important prototype in the package.",
+      "vietnamese": "Trong kiện hàng có một mẫu thử quan trọng.",
+      "audio": "dictation/toeic/practice-6-conversation-4/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There is",
+          "spelling": "there's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "important",
+          "uk": "ɪmˈpɔːtnt",
+          "us": "ɪmˈpɔːrtnt"
+        },
+        {
+          "word": "prototype",
+          "uk": "ˈprəʊtətaɪp",
+          "us": "ˈproʊtətaɪp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "package",
+          "uk": "ˈpækɪdʒ",
+          "us": "ˈpækɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Of course.",
+      "vietnamese": "Tất nhiên rồi.",
+      "audio": "dictation/toeic/practice-6-conversation-4/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Insurance will be an extra $20.",
+      "vietnamese": "Bảo hiểm sẽ tính thêm 20 đô la.",
+      "audio": "dictation/toeic/practice-6-conversation-4/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$20",
+          "spelling": "20 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Insurance",
+          "uk": "ɪnˈʃʊərəns",
+          "us": "ɪnˈʃʊrəns"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "extra",
+          "uk": "ˈekstrə",
+          "us": "ˈekstrə"
+        }
+      ]
+    }
+  ]
+}

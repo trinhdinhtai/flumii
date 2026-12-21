@@ -1,0 +1,743 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 6 - Hội thoại 6",
+  "description": "Giá nho tăng vọt, hai người chủ cửa hàng mứt bàn cách giữ giá cho khách.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Wow, Brit, have you heard the news about the price of grapes?",
+      "vietnamese": "Chà, Brit, chị nghe tin về giá nho chưa?",
+      "audio": "dictation/toeic/practice-6-conversation-6/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Wow",
+          "uk": "waʊ",
+          "us": "waʊ"
+        },
+        {
+          "word": "Brit",
+          "uk": "brɪt",
+          "us": "brɪt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "heard",
+          "uk": "hɜːd",
+          "us": "hɝːd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "news",
+          "uk": "njuːz",
+          "us": "nuːz"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "price",
+          "uk": "praɪs",
+          "us": "praɪs"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "grapes",
+          "uk": "ɡreɪps",
+          "us": "ɡreɪps"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "They have skyrocketed due to the wildfires.",
+      "vietnamese": "Giá tăng vọt vì cháy rừng.",
+      "audio": "dictation/toeic/practice-6-conversation-6/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "They have",
+          "spelling": "they've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "skyrocketed",
+          "uk": "ˈskaɪrɒkɪtɪd",
+          "us": "ˈskaɪrɑːkɪtɪd"
+        },
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "wildfires",
+          "uk": "ˈwaɪldfaɪəz",
+          "us": "ˈwaɪldfaɪɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "The price per pint has tripled.",
+      "vietnamese": "Giá mỗi pint đã tăng gấp ba.",
+      "audio": "dictation/toeic/practice-6-conversation-6/03.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "price",
+          "uk": "praɪs",
+          "us": "praɪs"
+        },
+        {
+          "word": "per",
+          "uk": "pɜː",
+          "us": "pɜːr"
+        },
+        {
+          "word": "pint",
+          "uk": "paɪnt",
+          "us": "paɪnt"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "tripled",
+          "uk": "ˈtrɪpld",
+          "us": "ˈtrɪpld"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "We should think about changing the price of our jam jars to reflect this.",
+      "vietnamese": "Chúng ta nên tính chuyện đổi giá các hũ mứt cho phù hợp.",
+      "audio": "dictation/toeic/practice-6-conversation-6/04.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "changing",
+          "uk": "ˈtʃeɪndʒɪŋ",
+          "us": "ˈtʃeɪndʒɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "price",
+          "uk": "praɪs",
+          "us": "praɪs"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "jam",
+          "uk": "dʒæm",
+          "us": "dʒæm"
+        },
+        {
+          "word": "jars",
+          "uk": "dʒɑːz",
+          "us": "dʒɑːrz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "reflect",
+          "uk": "rɪˈflekt",
+          "us": "rɪˈflekt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Brit",
+      "voice": "female",
+      "english": "Wow, that is terrible news.",
+      "vietnamese": "Chà, tin đó tệ thật.",
+      "audio": "dictation/toeic/practice-6-conversation-6/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that is",
+          "spelling": "that's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Wow",
+          "uk": "waʊ",
+          "us": "waʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "terrible",
+          "uk": "ˈterəbl",
+          "us": "ˈterəbl"
+        },
+        {
+          "word": "news",
+          "uk": "njuːz",
+          "us": "nuːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Brit",
+      "voice": "female",
+      "english": "I am hesitant to raise our prices",
+      "vietnamese": "Tôi ngần ngại chuyện tăng giá",
+      "audio": "dictation/toeic/practice-6-conversation-6/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "hesitant",
+          "uk": "ˈhezɪtənt",
+          "us": "ˈhezɪtənt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "raise",
+          "uk": "reɪz",
+          "us": "reɪz"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "prices",
+          "uk": "ˈpraɪsɪz",
+          "us": "ˈpraɪsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Brit",
+      "voice": "female",
+      "english": "as a lot of our customers come to our shop because we are known to have the best deals.",
+      "vietnamese": "vì nhiều khách đến cửa hàng mình là do mình nổi tiếng có giá tốt nhất.",
+      "audio": "dictation/toeic/practice-6-conversation-6/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we are",
+          "spelling": "we're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "shop",
+          "uk": "ʃɒp",
+          "us": "ʃɑːp"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "known",
+          "uk": "nəʊn",
+          "us": "noʊn"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "deals",
+          "uk": "diːlz",
+          "us": "diːlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Brit",
+      "voice": "female",
+      "english": "I don't want to lose our loyal consumers.",
+      "vietnamese": "Tôi không muốn mất những khách hàng thân thiết.",
+      "audio": "dictation/toeic/practice-6-conversation-6/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "lose",
+          "uk": "luːz",
+          "us": "luːz"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "loyal",
+          "uk": "ˈlɔɪəl",
+          "us": "ˈlɔɪəl"
+        },
+        {
+          "word": "consumers",
+          "uk": "kənˈsjuːməz",
+          "us": "kənˈsuːmərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Brit",
+      "voice": "female",
+      "english": "Can you think of any other ways to cut costs to make up for it?",
+      "vietnamese": "Anh có nghĩ ra cách nào khác để cắt giảm chi phí bù vào không?",
+      "audio": "dictation/toeic/practice-6-conversation-6/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "ways",
+          "uk": "weɪz",
+          "us": "weɪz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "cut",
+          "uk": "kʌt",
+          "us": "kʌt"
+        },
+        {
+          "word": "costs",
+          "uk": "kɒsts",
+          "us": "kɔːsts"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Hmmm.. I will have a think.",
+      "vietnamese": "Ừm... để tôi nghĩ đã.",
+      "audio": "dictation/toeic/practice-6-conversation-6/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hmmm",
+          "uk": "həm",
+          "us": "həm"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "I will look at our budget reports tonight and see how our stock correlates.",
+      "vietnamese": "Tối nay tôi sẽ xem các báo cáo ngân sách và xem hàng tồn kho liên quan thế nào.",
+      "audio": "dictation/toeic/practice-6-conversation-6/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "budget",
+          "uk": "ˈbʌdʒɪt",
+          "us": "ˈbʌdʒɪt"
+        },
+        {
+          "word": "reports",
+          "uk": "rɪˈpɔːts",
+          "us": "rɪˈpɔːrts"
+        },
+        {
+          "word": "tonight",
+          "uk": "təˈnaɪt",
+          "us": "təˈnaɪt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "stock",
+          "uk": "stɒk",
+          "us": "stɑːk"
+        },
+        {
+          "word": "correlates",
+          "uk": "ˈkɒrəleɪts",
+          "us": "ˈkɔːrəleɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "I can also look into more cost-effective suppliers.",
+      "vietnamese": "Tôi cũng có thể tìm các nhà cung cấp tiết kiệm chi phí hơn.",
+      "audio": "dictation/toeic/practice-6-conversation-6/12.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        },
+        {
+          "word": "effective",
+          "uk": "ɪˈfektɪv",
+          "us": "ɪˈfektɪv"
+        },
+        {
+          "word": "suppliers",
+          "uk": "səˈplaɪəz",
+          "us": "səˈplaɪərz"
+        }
+      ]
+    }
+  ]
+}
