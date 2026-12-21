@@ -1,0 +1,611 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 9 - Hội thoại 9",
+  "description": "Một khách hàng thanh toán ở siêu thị và dùng phiếu giảm giá trong tờ quảng cáo.",
+  "level": "A2",
+  "lines": [
+    {
+      "speaker": "Thu ngân",
+      "voice": "female",
+      "english": "Welcome to Cosmos.",
+      "vietnamese": "Chào mừng chị đến với Cosmos.",
+      "audio": "dictation/toeic/practice-9-conversation-9/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Cosmos",
+          "uk": "ˈkɒzmɒs",
+          "us": "ˈkɑːzmoʊs"
+        }
+      ]
+    },
+    {
+      "speaker": "Thu ngân",
+      "voice": "female",
+      "english": "Is there anything I can help you with?",
+      "vietnamese": "Tôi có thể giúp gì cho chị không?",
+      "audio": "dictation/toeic/practice-9-conversation-9/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "No, thank you.",
+      "vietnamese": "Không, cảm ơn.",
+      "audio": "dictation/toeic/practice-9-conversation-9/03.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I was looking for a particular brand of milk that I normally buy,",
+      "vietnamese": "Tôi đang tìm một hãng sữa tôi hay mua,",
+      "audio": "dictation/toeic/practice-9-conversation-9/04.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "particular",
+          "uk": "pəˈtɪkjələ",
+          "us": "pərˈtɪkjələr"
+        },
+        {
+          "word": "brand",
+          "uk": "brænd",
+          "us": "brænd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "milk",
+          "uk": "mɪlk",
+          "us": "mɪlk"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "normally",
+          "uk": "ˈnɔːməli",
+          "us": "ˈnɔːrməli"
+        },
+        {
+          "word": "buy",
+          "uk": "baɪ",
+          "us": "baɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "but I couldn't find it.",
+      "vietnamese": "nhưng không tìm thấy.",
+      "audio": "dictation/toeic/practice-9-conversation-9/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "couldn't",
+          "spelling": "could not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "couldn't",
+          "uk": "ˈkʊdnt",
+          "us": "ˈkʊdnt"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Luckily, a stock clerk helped me with that.",
+      "vietnamese": "May là có một nhân viên kho đã giúp tôi.",
+      "audio": "dictation/toeic/practice-9-conversation-9/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Luckily",
+          "uk": "ˈlʌkɪli",
+          "us": "ˈlʌkɪli"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "stock",
+          "uk": "stɒk",
+          "us": "stɑːk"
+        },
+        {
+          "word": "clerk",
+          "uk": "klɑːk",
+          "us": "klɝːk"
+        },
+        {
+          "word": "helped",
+          "uk": "helpt",
+          "us": "helpt"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Thu ngân",
+      "voice": "female",
+      "english": "Great.",
+      "vietnamese": "Tốt quá.",
+      "audio": "dictation/toeic/practice-9-conversation-9/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Thu ngân",
+      "voice": "female",
+      "english": "Well, I'll go ahead and ring up your purchase.",
+      "vietnamese": "Vậy để tôi tính tiền cho chị.",
+      "audio": "dictation/toeic/practice-9-conversation-9/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "ahead",
+          "uk": "əˈhed",
+          "us": "əˈhed"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "ring",
+          "uk": "rɪŋ",
+          "us": "rɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "purchase",
+          "uk": "ˈpɜːtʃəs",
+          "us": "ˈpɝːtʃəs"
+        }
+      ]
+    },
+    {
+      "speaker": "Thu ngân",
+      "voice": "female",
+      "english": "Okay... Your total comes to $49.80.",
+      "vietnamese": "Rồi... Tổng cộng của chị là 49,80 đô la.",
+      "audio": "dictation/toeic/practice-9-conversation-9/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "Ok"
+        },
+        {
+          "phrase": "$49.80",
+          "spelling": "49.80 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "Your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "total",
+          "uk": "ˈtəʊtl",
+          "us": "ˈtoʊtl"
+        },
+        {
+          "word": "comes",
+          "uk": "kʌmz",
+          "us": "kʌmz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Oh, I'd like to use the coupon that came with the promotional brochure.",
+      "vietnamese": "À, tôi muốn dùng phiếu giảm giá đi kèm tờ quảng cáo khuyến mãi.",
+      "audio": "dictation/toeic/practice-9-conversation-9/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "coupon",
+          "uk": "ˈkuːpɒn",
+          "us": "ˈkuːpɑːn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "came",
+          "uk": "keɪm",
+          "us": "keɪm"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "promotional",
+          "uk": "prəˈməʊʃənl",
+          "us": "prəˈmoʊʃənl"
+        },
+        {
+          "word": "brochure",
+          "uk": "ˈbrəʊʃə",
+          "us": "broʊˈʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Thu ngân",
+      "voice": "female",
+      "english": "No problem.",
+      "vietnamese": "Không sao ạ.",
+      "audio": "dictation/toeic/practice-9-conversation-9/11.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Thu ngân",
+      "voice": "female",
+      "english": "Here, let me just scan the barcode.",
+      "vietnamese": "Đây, để tôi quét mã vạch.",
+      "audio": "dictation/toeic/practice-9-conversation-9/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "scan",
+          "uk": "skæn",
+          "us": "skæn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "barcode",
+          "uk": "ˈbɑːkəʊd",
+          "us": "ˈbɑːrkoʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Thu ngân",
+      "voice": "female",
+      "english": "You should be able to see the new total on the screen.",
+      "vietnamese": "Chị sẽ thấy tổng tiền mới trên màn hình.",
+      "audio": "dictation/toeic/practice-9-conversation-9/13.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "total",
+          "uk": "ˈtəʊtl",
+          "us": "ˈtoʊtl"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "screen",
+          "uk": "skriːn",
+          "us": "skriːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Looks good, thanks a lot.",
+      "vietnamese": "Được rồi, cảm ơn chị nhiều.",
+      "audio": "dictation/toeic/practice-9-conversation-9/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Looks",
+          "uk": "lʊks",
+          "us": "lʊks"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        }
+      ]
+    }
+  ]
+}
