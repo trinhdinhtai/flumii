@@ -1,0 +1,952 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 8 - Hội thoại 10",
+  "description": "Một nhân viên kế toán xin đi hội chợ thương mại cùng đội bán hàng vì muốn đổi phòng ban.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Hi, Micheal.",
+      "vietnamese": "Chào Micheal.",
+      "audio": "dictation/toeic/practice-8-conversation-10/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Micheal",
+          "uk": "ˈmaɪkl",
+          "us": "ˈmaɪkl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "I know you are headed to Pittsburgh on Wednesday for the farming trade show.",
+      "vietnamese": "Tôi biết thứ Tư anh sẽ đến Pittsburgh dự hội chợ thương mại nông nghiệp.",
+      "audio": "dictation/toeic/practice-8-conversation-10/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you are",
+          "spelling": "you're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "headed",
+          "uk": "ˈhedɪd",
+          "us": "ˈhedɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Pittsburgh",
+          "uk": "ˈpɪtsbɜːɡ",
+          "us": "ˈpɪtsbɝːɡ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Wednesday",
+          "uk": "ˈwenzdeɪ",
+          "us": "ˈwenzdeɪ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "farming",
+          "uk": "ˈfɑːmɪŋ",
+          "us": "ˈfɑːrmɪŋ"
+        },
+        {
+          "word": "trade",
+          "uk": "treɪd",
+          "us": "treɪd"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Would I be able to come with you?",
+      "vietnamese": "Tôi đi cùng anh được không?",
+      "audio": "dictation/toeic/practice-8-conversation-10/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Micheal",
+      "voice": "male",
+      "english": "To be honest, we are focusing on getting the sales team there,",
+      "vietnamese": "Nói thật thì chúng tôi đang tập trung đưa đội bán hàng đến đó",
+      "audio": "dictation/toeic/practice-8-conversation-10/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we are",
+          "spelling": "we're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "To",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "honest",
+          "uk": "ˈɒnɪst",
+          "us": "ˈɑːnɪst"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "focusing",
+          "uk": "ˈfəʊkəsɪŋ",
+          "us": "ˈfoʊkəsɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sales",
+          "uk": "seɪlz",
+          "us": "seɪlz"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Micheal",
+      "voice": "male",
+      "english": "to learn about the products they are selling.",
+      "vietnamese": "để tìm hiểu về các sản phẩm họ đang bán.",
+      "audio": "dictation/toeic/practice-8-conversation-10/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they are",
+          "spelling": "they're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "learn",
+          "uk": "lɜːn",
+          "us": "lɝːn"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "products",
+          "uk": "ˈprɒdʌkts",
+          "us": "ˈprɑːdʌkts"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "selling",
+          "uk": "ˈselɪŋ",
+          "us": "ˈselɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Micheal",
+      "voice": "male",
+      "english": "I'm not sure it would benefit someone in accounting, like yourself.",
+      "vietnamese": "Tôi không chắc chuyện đó có ích cho người làm kế toán như chị.",
+      "audio": "dictation/toeic/practice-8-conversation-10/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "it would",
+          "spelling": "It'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "benefit",
+          "uk": "ˈbenɪfɪt",
+          "us": "ˈbenɪfɪt"
+        },
+        {
+          "word": "someone",
+          "uk": "ˈsʌmwʌn",
+          "us": "ˈsʌmwʌn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "accounting",
+          "uk": "əˈkaʊntɪŋ",
+          "us": "əˈkaʊntɪŋ"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "yourself",
+          "uk": "jɔːˈself",
+          "us": "jʊrˈself"
+        }
+      ]
+    },
+    {
+      "speaker": "Micheal",
+      "voice": "male",
+      "english": "Why do you want to go?",
+      "vietnamese": "Sao chị muốn đi?",
+      "audio": "dictation/toeic/practice-8-conversation-10/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "I am actually interested in moving departments.",
+      "vietnamese": "Thật ra tôi đang muốn chuyển phòng ban.",
+      "audio": "dictation/toeic/practice-8-conversation-10/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "moving",
+          "uk": "ˈmuːvɪŋ",
+          "us": "ˈmuːvɪŋ"
+        },
+        {
+          "word": "departments",
+          "uk": "dɪˈpɑːtmənts",
+          "us": "dɪˈpɑːrtmənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "I thought it would be a good opportunity to learn about the products",
+      "vietnamese": "Tôi nghĩ đây là cơ hội tốt để tìm hiểu về sản phẩm",
+      "audio": "dictation/toeic/practice-8-conversation-10/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it would",
+          "spelling": "It'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "thought",
+          "uk": "θɔːt",
+          "us": "θɔːt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "opportunity",
+          "uk": "ˌɒpəˈtjuːnəti",
+          "us": "ˌɑːpərˈtuːnəti"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "learn",
+          "uk": "lɜːn",
+          "us": "lɝːn"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "products",
+          "uk": "ˈprɒdʌkts",
+          "us": "ˈprɑːdʌkts"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "and talk with the team about their day to day responsibilities.",
+      "vietnamese": "và nói chuyện với đội về công việc hằng ngày của họ.",
+      "audio": "dictation/toeic/practice-8-conversation-10/10.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "responsibilities",
+          "uk": "rɪˌspɒnsəˈbɪlətiz",
+          "us": "rɪˌspɑːnsəˈbɪlətiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Micheal",
+      "voice": "male",
+      "english": "I had no idea you were interested in sales.",
+      "vietnamese": "Tôi không biết là chị thích bán hàng.",
+      "audio": "dictation/toeic/practice-8-conversation-10/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I had",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "idea",
+          "uk": "aɪˈdɪə",
+          "us": "aɪˈdiːə"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "sales",
+          "uk": "seɪlz",
+          "us": "seɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Micheal",
+      "voice": "male",
+      "english": "In that case, I agree, it will be a good experience for you.",
+      "vietnamese": "Vậy thì tôi đồng ý, đây sẽ là trải nghiệm tốt cho chị.",
+      "audio": "dictation/toeic/practice-8-conversation-10/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it will",
+          "spelling": "it'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "case",
+          "uk": "keɪs",
+          "us": "keɪs"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "agree",
+          "uk": "əˈɡriː",
+          "us": "əˈɡriː"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Micheal",
+      "voice": "male",
+      "english": "I will book a hotel room for you.",
+      "vietnamese": "Tôi sẽ đặt phòng khách sạn cho chị.",
+      "audio": "dictation/toeic/practice-8-conversation-10/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "book",
+          "uk": "bʊk",
+          "us": "bʊk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "hotel",
+          "uk": "həʊˈtel",
+          "us": "hoʊˈtel"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Micheal",
+      "voice": "male",
+      "english": "Make sure you let your supervisor know you won't be in the office until Monday.",
+      "vietnamese": "Nhớ báo cấp trên là chị sẽ không có mặt ở văn phòng cho đến thứ Hai nhé.",
+      "audio": "dictation/toeic/practice-8-conversation-10/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "supervisor",
+          "uk": "ˈsuːpəvaɪzə",
+          "us": "ˈsuːpɚvaɪzɚ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "Monday",
+          "uk": "ˈmʌndeɪ",
+          "us": "ˈmʌndeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Thanks!",
+      "vietnamese": "Cảm ơn anh!",
+      "audio": "dictation/toeic/practice-8-conversation-10/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "I already let her know, and I organized a remote schedule.",
+      "vietnamese": "Tôi đã báo chị ấy rồi, và đã sắp xếp lịch làm việc từ xa.",
+      "audio": "dictation/toeic/practice-8-conversation-10/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "organized",
+          "spelling": "organised"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "organized",
+          "uk": "ˈɔːɡənaɪzd",
+          "us": "ˈɔːrɡənaɪzd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "remote",
+          "uk": "rɪˈməʊt",
+          "us": "rɪˈmoʊt"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        }
+      ]
+    }
+  ]
+}

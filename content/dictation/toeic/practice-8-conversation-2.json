@@ -1,0 +1,861 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 8 - Hội thoại 2",
+  "description": "Một khách hàng gọi hỏi vì kỹ thuật viên nâng cấp bộ phát wifi chưa đến.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Sally Clark",
+      "voice": "female",
+      "english": "Hello, this is Sally Clark speaking.",
+      "vietnamese": "Xin chào, tôi là Sally Clark.",
+      "audio": "dictation/toeic/practice-8-conversation-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Sally",
+          "uk": "ˈsæli",
+          "us": "ˈsæli"
+        },
+        {
+          "word": "Clark",
+          "uk": "klɑːk",
+          "us": "klɑːrk"
+        },
+        {
+          "word": "speaking",
+          "uk": "ˈspiːkɪŋ",
+          "us": "ˈspiːkɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally Clark",
+      "voice": "female",
+      "english": "NextWave Comcast was supposed to send someone here to upgrade the router.",
+      "vietnamese": "NextWave Comcast lẽ ra phải cử người đến đây nâng cấp bộ phát wifi.",
+      "audio": "dictation/toeic/practice-8-conversation-2/02.mp3",
+      "pronunciations": [
+        {
+          "word": "NextWave",
+          "uk": "ˈnekstweɪv",
+          "us": "ˈnekstweɪv"
+        },
+        {
+          "word": "Comcast",
+          "uk": "ˈkɒmkɑːst",
+          "us": "ˈkɑːmkæst"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "supposed",
+          "uk": "səˈpəʊzd",
+          "us": "səˈpoʊzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "someone",
+          "uk": "ˈsʌmwʌn",
+          "us": "ˈsʌmwʌn"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "upgrade",
+          "uk": "ʌpˈɡreɪd",
+          "us": "ʌpˈɡreɪd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "router",
+          "uk": "ˈruːtə",
+          "us": "ˈraʊtɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally Clark",
+      "voice": "female",
+      "english": "I've been waiting for over an hour now.",
+      "vietnamese": "Tôi đã đợi hơn một tiếng rồi.",
+      "audio": "dictation/toeic/practice-8-conversation-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "waiting",
+          "uk": "ˈweɪtɪŋ",
+          "us": "ˈweɪtɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "hour",
+          "uk": "ˈaʊə",
+          "us": "ˈaʊər"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Thanks for calling, ma'am.",
+      "vietnamese": "Cảm ơn chị đã gọi.",
+      "audio": "dictation/toeic/practice-8-conversation-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "ma'am",
+          "uk": "mæm",
+          "us": "mæm"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Our record shows your appointment is not until 10 am tomorrow.",
+      "vietnamese": "Hồ sơ của chúng tôi cho thấy lịch hẹn của chị là 10 giờ sáng mai.",
+      "audio": "dictation/toeic/practice-8-conversation-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "is not",
+          "spelling": "isn't"
+        },
+        {
+          "phrase": "10",
+          "spelling": "ten"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "record",
+          "uk": "ˈrekɔːd",
+          "us": "ˈrekərd"
+        },
+        {
+          "word": "shows",
+          "uk": "ʃəʊz",
+          "us": "ʃoʊz"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "appointment",
+          "uk": "əˈpɔɪntmənt",
+          "us": "əˈpɔɪntmənt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally Clark",
+      "voice": "female",
+      "english": "That's impossible.",
+      "vietnamese": "Không thể nào.",
+      "audio": "dictation/toeic/practice-8-conversation-2/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "impossible",
+          "uk": "ɪmˈpɒsəbl",
+          "us": "ɪmˈpɑːsəbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally Clark",
+      "voice": "female",
+      "english": "Please check again: Sally Clark, unit 219, Moffatt Apartments.",
+      "vietnamese": "Anh kiểm tra lại giúp: Sally Clark, căn 219, chung cư Moffatt.",
+      "audio": "dictation/toeic/practice-8-conversation-2/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "again",
+          "uk": "əˈɡen",
+          "us": "əˈɡen"
+        },
+        {
+          "word": "Sally",
+          "uk": "ˈsæli",
+          "us": "ˈsæli"
+        },
+        {
+          "word": "Clark",
+          "uk": "klɑːk",
+          "us": "klɑːrk"
+        },
+        {
+          "word": "unit",
+          "uk": "ˈjuːnɪt",
+          "us": "ˈjuːnɪt"
+        },
+        {
+          "word": "Moffatt",
+          "uk": "ˈmɒfət",
+          "us": "ˈmɑːfət"
+        },
+        {
+          "word": "Apartments",
+          "uk": "əˈpɑːtmənts",
+          "us": "əˈpɑːrtmənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally Clark",
+      "voice": "female",
+      "english": "I specifically asked for an express appointment",
+      "vietnamese": "Tôi đã yêu cầu cụ thể một lịch hẹn gấp",
+      "audio": "dictation/toeic/practice-8-conversation-2/08.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "specifically",
+          "uk": "spəˈsɪfɪkli",
+          "us": "spəˈsɪfɪkli"
+        },
+        {
+          "word": "asked",
+          "uk": "ɑːskt",
+          "us": "æskt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "express",
+          "uk": "ɪkˈspres",
+          "us": "ɪkˈspres"
+        },
+        {
+          "word": "appointment",
+          "uk": "əˈpɔɪntmənt",
+          "us": "əˈpɔɪntmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally Clark",
+      "voice": "female",
+      "english": "because I can no longer stand having latency issues when I watch online videos.",
+      "vietnamese": "vì tôi không chịu nổi chuyện mạng bị trễ khi xem video trực tuyến nữa.",
+      "audio": "dictation/toeic/practice-8-conversation-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "longer",
+          "uk": "ˈlɒŋɡə",
+          "us": "ˈlɔːŋɡər"
+        },
+        {
+          "word": "stand",
+          "uk": "stænd",
+          "us": "stænd"
+        },
+        {
+          "word": "having",
+          "uk": "ˈhævɪŋ",
+          "us": "ˈhævɪŋ"
+        },
+        {
+          "word": "latency",
+          "uk": "ˈleɪtənsi",
+          "us": "ˈleɪtənsi"
+        },
+        {
+          "word": "issues",
+          "uk": "ˈɪʃuːz",
+          "us": "ˈɪʃuːz"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "watch",
+          "uk": "wɒtʃ",
+          "us": "wɑːtʃ"
+        },
+        {
+          "word": "online",
+          "uk": "ˌɒnˈlaɪn",
+          "us": "ˌɑːnˈlaɪn"
+        },
+        {
+          "word": "videos",
+          "uk": "ˈvɪdiəʊz",
+          "us": "ˈvɪdioʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I am terribly sorry.",
+      "vietnamese": "Tôi thành thật xin lỗi.",
+      "audio": "dictation/toeic/practice-8-conversation-2/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "terribly",
+          "uk": "ˈterəbli",
+          "us": "ˈterəbli"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "There seems to be a mix-up in the information.",
+      "vietnamese": "Có vẻ thông tin bị nhầm lẫn.",
+      "audio": "dictation/toeic/practice-8-conversation-2/11.mp3",
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "seems",
+          "uk": "siːmz",
+          "us": "siːmz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "mix",
+          "uk": "mɪks",
+          "us": "mɪks"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Your appointment is scheduled for 10 am today.",
+      "vietnamese": "Lịch hẹn của chị là 10 giờ sáng hôm nay.",
+      "audio": "dictation/toeic/practice-8-conversation-2/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "10",
+          "spelling": "ten"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "appointment",
+          "uk": "əˈpɔɪntmənt",
+          "us": "əˈpɔɪntmənt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "scheduled",
+          "uk": "ˈʃedjuːld",
+          "us": "ˈskedʒuːld"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Our technician is probably just running late.",
+      "vietnamese": "Chắc kỹ thuật viên của chúng tôi chỉ đến muộn thôi.",
+      "audio": "dictation/toeic/practice-8-conversation-2/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "technician",
+          "uk": "tekˈnɪʃn",
+          "us": "tekˈnɪʃn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "probably",
+          "uk": "ˈprɒbəbli",
+          "us": "ˈprɑːbəbli"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "late",
+          "uk": "leɪt",
+          "us": "leɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "He should be there any minute now.",
+      "vietnamese": "Anh ấy sẽ đến nơi trong ít phút nữa.",
+      "audio": "dictation/toeic/practice-8-conversation-2/14.mp3",
+      "pronunciations": [
+        {
+          "word": "He",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "minute",
+          "uk": "ˈmɪnɪt",
+          "us": "ˈmɪnɪt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally Clark",
+      "voice": "female",
+      "english": "Will your technician be able to complete the work soon?",
+      "vietnamese": "Kỹ thuật viên của anh có làm xong sớm được không?",
+      "audio": "dictation/toeic/practice-8-conversation-2/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "technician",
+          "uk": "tekˈnɪʃn",
+          "us": "tekˈnɪʃn"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "complete",
+          "uk": "kəmˈpliːt",
+          "us": "kəmˈpliːt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "soon",
+          "uk": "suːn",
+          "us": "suːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally Clark",
+      "voice": "female",
+      "english": "I have an online meeting at 4 pm.",
+      "vietnamese": "Tôi có một cuộc họp trực tuyến lúc 4 giờ chiều.",
+      "audio": "dictation/toeic/practice-8-conversation-2/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        },
+        {
+          "phrase": "4",
+          "spelling": "four"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "online",
+          "uk": "ˌɒnˈlaɪn",
+          "us": "ˌɑːnˈlaɪn"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Yes. The upgrade will take no longer than 30 minutes.",
+      "vietnamese": "Được ạ. Việc nâng cấp sẽ không quá 30 phút.",
+      "audio": "dictation/toeic/practice-8-conversation-2/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "30",
+          "spelling": "thirty"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "upgrade",
+          "uk": "ʌpˈɡreɪd",
+          "us": "ʌpˈɡreɪd"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "longer",
+          "uk": "ˈlɒŋɡə",
+          "us": "ˈlɔːŋɡər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        }
+      ]
+    }
+  ]
+}
