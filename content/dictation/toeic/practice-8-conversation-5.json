@@ -1,0 +1,959 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 8 - Hội thoại 5",
+  "description": "Sau chuyến công tác, một nhân viên báo cáo về các nhà cung cấp tiềm năng ở nước ngoài.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Hello, Davis.",
+      "vietnamese": "Chào Davis.",
+      "audio": "dictation/toeic/practice-8-conversation-5/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "Davis",
+          "uk": "ˈdeɪvɪs",
+          "us": "ˈdeɪvɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "How was your business trip?",
+      "vietnamese": "Chuyến công tác của anh thế nào?",
+      "audio": "dictation/toeic/practice-8-conversation-5/02.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "trip",
+          "uk": "trɪp",
+          "us": "trɪp"
+        }
+      ]
+    },
+    {
+      "speaker": "Davis",
+      "voice": "male",
+      "english": "It was great.",
+      "vietnamese": "Tuyệt lắm.",
+      "audio": "dictation/toeic/practice-8-conversation-5/03.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Davis",
+      "voice": "male",
+      "english": "I managed to find a couple of suitable suppliers for us.",
+      "vietnamese": "Tôi đã tìm được vài nhà cung cấp phù hợp cho chúng ta.",
+      "audio": "dictation/toeic/practice-8-conversation-5/04.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "managed",
+          "uk": "ˈmænɪdʒd",
+          "us": "ˈmænɪdʒd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "couple",
+          "uk": "ˈkʌpl",
+          "us": "ˈkʌpl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "suitable",
+          "uk": "ˈsuːtəbl",
+          "us": "ˈsuːtəbl"
+        },
+        {
+          "word": "suppliers",
+          "uk": "səˈplaɪəz",
+          "us": "səˈplaɪərz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        }
+      ]
+    },
+    {
+      "speaker": "Davis",
+      "voice": "male",
+      "english": "I think they will be extremely helpful for our overseas market.",
+      "vietnamese": "Tôi nghĩ họ sẽ rất hữu ích cho thị trường nước ngoài của chúng ta.",
+      "audio": "dictation/toeic/practice-8-conversation-5/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they will",
+          "spelling": "they'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "extremely",
+          "uk": "ɪkˈstriːmli",
+          "us": "ɪkˈstriːmli"
+        },
+        {
+          "word": "helpful",
+          "uk": "ˈhelpfl",
+          "us": "ˈhelpfl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "overseas",
+          "uk": "ˌəʊvəˈsiːz",
+          "us": "ˌoʊvərˈsiːz"
+        },
+        {
+          "word": "market",
+          "uk": "ˈmɑːkɪt",
+          "us": "ˈmɑːrkɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Good news! Tell me more about it.",
+      "vietnamese": "Tin tốt đấy! Kể thêm cho tôi nghe đi.",
+      "audio": "dictation/toeic/practice-8-conversation-5/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "news",
+          "uk": "njuːz",
+          "us": "nuːz"
+        },
+        {
+          "word": "Tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Davis",
+      "voice": "male",
+      "english": "There are 5 candidates in total.",
+      "vietnamese": "Tổng cộng có 5 ứng viên.",
+      "audio": "dictation/toeic/practice-8-conversation-5/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "5",
+          "spelling": "five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "candidates",
+          "uk": "ˈkændɪdəts",
+          "us": "ˈkændɪdəts"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "total",
+          "uk": "ˈtəʊtl",
+          "us": "ˈtoʊtl"
+        }
+      ]
+    },
+    {
+      "speaker": "Davis",
+      "voice": "male",
+      "english": "Location-wise, I think this firm in Southeast Asia is a perfect fit for our company",
+      "vietnamese": "Về vị trí, tôi nghĩ công ty ở Đông Nam Á này hoàn toàn phù hợp với chúng ta",
+      "audio": "dictation/toeic/practice-8-conversation-5/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Location",
+          "uk": "ləʊˈkeɪʃn",
+          "us": "loʊˈkeɪʃn"
+        },
+        {
+          "word": "wise",
+          "uk": "waɪz",
+          "us": "waɪz"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "firm",
+          "uk": "fɜːm",
+          "us": "fɜːrm"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Southeast",
+          "uk": "ˌsaʊθˈiːst",
+          "us": "ˌsaʊθˈiːst"
+        },
+        {
+          "word": "Asia",
+          "uk": "ˈeɪʒə",
+          "us": "ˈeɪʒə"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "perfect",
+          "uk": "ˈpɜːfɪkt",
+          "us": "ˈpɝːfɪkt"
+        },
+        {
+          "word": "fit",
+          "uk": "fɪt",
+          "us": "fɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        }
+      ]
+    },
+    {
+      "speaker": "Davis",
+      "voice": "male",
+      "english": "since it is very close to the harbor.",
+      "vietnamese": "vì nó rất gần cảng.",
+      "audio": "dictation/toeic/practice-8-conversation-5/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it is",
+          "spelling": "it's"
+        },
+        {
+          "phrase": "harbor",
+          "spelling": "harbour"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "close",
+          "uk": "kləʊz",
+          "us": "kloʊz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "harbor",
+          "uk": "ˈhɑːbə",
+          "us": "ˈhɑːrbər"
+        }
+      ]
+    },
+    {
+      "speaker": "Davis",
+      "voice": "male",
+      "english": "I will do a thorough analysis later this week.",
+      "vietnamese": "Cuối tuần này tôi sẽ phân tích kỹ.",
+      "audio": "dictation/toeic/practice-8-conversation-5/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "thorough",
+          "uk": "ˈθʌrə",
+          "us": "ˈθɝːoʊ"
+        },
+        {
+          "word": "analysis",
+          "uk": "əˈnæləsɪs",
+          "us": "əˈnæləsɪs"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "I see.",
+      "vietnamese": "Tôi hiểu rồi.",
+      "audio": "dictation/toeic/practice-8-conversation-5/11.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "I can imagine how much money we can save on transportation costs",
+      "vietnamese": "Tôi có thể hình dung chúng ta sẽ tiết kiệm được bao nhiêu tiền vận chuyển",
+      "audio": "dictation/toeic/practice-8-conversation-5/12.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "imagine",
+          "uk": "ɪˈmædʒɪn",
+          "us": "ɪˈmædʒɪn"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "money",
+          "uk": "ˈmʌni",
+          "us": "ˈmʌni"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "save",
+          "uk": "seɪv",
+          "us": "seɪv"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "transportation",
+          "uk": "ˌtrænspɔːˈteɪʃn",
+          "us": "ˌtrænspərˈteɪʃn"
+        },
+        {
+          "word": "costs",
+          "uk": "kɒsts",
+          "us": "kɔːsts"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "if we choose this company as our supplier.",
+      "vietnamese": "nếu chọn công ty này làm nhà cung cấp.",
+      "audio": "dictation/toeic/practice-8-conversation-5/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "choose",
+          "uk": "tʃuːz",
+          "us": "tʃuːz"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "supplier",
+          "uk": "səˈplaɪə",
+          "us": "səˈplaɪər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Let's evaluate all the options before making a decision.",
+      "vietnamese": "Hãy đánh giá tất cả các lựa chọn trước khi quyết định.",
+      "audio": "dictation/toeic/practice-8-conversation-5/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "evaluate",
+          "uk": "ɪˈvæljueɪt",
+          "us": "ɪˈvæljueɪt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "options",
+          "uk": "ˈɒpʃnz",
+          "us": "ˈɑːpʃnz"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "making",
+          "uk": "ˈmeɪkɪŋ",
+          "us": "ˈmeɪkɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "decision",
+          "uk": "dɪˈsɪʒn",
+          "us": "dɪˈsɪʒn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Can you finish the report by the end of this month?",
+      "vietnamese": "Anh có thể hoàn thành báo cáo trước cuối tháng này không?",
+      "audio": "dictation/toeic/practice-8-conversation-5/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "finish",
+          "uk": "ˈfɪnɪʃ",
+          "us": "ˈfɪnɪʃ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "report",
+          "uk": "rɪˈpɔːt",
+          "us": "rɪˈpɔːrt"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Davis",
+      "voice": "male",
+      "english": "No problem.",
+      "vietnamese": "Không thành vấn đề.",
+      "audio": "dictation/toeic/practice-8-conversation-5/16.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Good!",
+      "vietnamese": "Tốt!",
+      "audio": "dictation/toeic/practice-8-conversation-5/17.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Oh, by the way, this Friday is your last chance to submit your travel reimbursement form.",
+      "vietnamese": "À, nhân tiện, thứ Sáu này là hạn chót để anh nộp đơn hoàn tiền công tác phí.",
+      "audio": "dictation/toeic/practice-8-conversation-5/18.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "Friday",
+          "uk": "ˈfraɪdeɪ",
+          "us": "ˈfraɪdeɪ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "chance",
+          "uk": "tʃɑːns",
+          "us": "tʃæns"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "submit",
+          "uk": "səbˈmɪt",
+          "us": "səbˈmɪt"
+        },
+        {
+          "word": "travel",
+          "uk": "ˈtrævl",
+          "us": "ˈtrævl"
+        },
+        {
+          "word": "reimbursement",
+          "uk": "ˌriːɪmˈbɜːsmənt",
+          "us": "ˌriːɪmˈbɜːrsmənt"
+        },
+        {
+          "word": "form",
+          "uk": "fɔːm",
+          "us": "fɔːrm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Make sure all of the receipts are sent to the accounting department on time.",
+      "vietnamese": "Nhớ gửi đủ hóa đơn cho phòng kế toán đúng hạn nhé.",
+      "audio": "dictation/toeic/practice-8-conversation-5/19.mp3",
+      "pronunciations": [
+        {
+          "word": "Make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "receipts",
+          "uk": "rɪˈsiːts",
+          "us": "rɪˈsiːts"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "sent",
+          "uk": "sent",
+          "us": "sent"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "accounting",
+          "uk": "əˈkaʊntɪŋ",
+          "us": "əˈkaʊntɪŋ"
+        },
+        {
+          "word": "department",
+          "uk": "dɪˈpɑːtmənt",
+          "us": "dɪˈpɑːrtmənt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    }
+  ]
+}

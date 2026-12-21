@@ -1,0 +1,822 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 8 - Hội thoại 3",
+  "description": "Một nhân viên gọi bộ phận kỹ thuật vì máy tính phòng họp không chạy.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "Hello, George!",
+      "vietnamese": "Chào George!",
+      "audio": "dictation/toeic/practice-8-conversation-3/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "George",
+          "uk": "dʒɔːdʒ",
+          "us": "dʒɔːrdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "This is Sarah, from accounting.",
+      "vietnamese": "Tôi là Sarah, bên kế toán.",
+      "audio": "dictation/toeic/practice-8-conversation-3/02.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Sarah",
+          "uk": "ˈseərə",
+          "us": "ˈserə"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "accounting",
+          "uk": "əˈkaʊntɪŋ",
+          "us": "əˈkaʊntɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "I'm in conference room A, but I can't get the computer system working.",
+      "vietnamese": "Tôi đang ở phòng họp A, nhưng không làm sao cho hệ thống máy tính chạy được.",
+      "audio": "dictation/toeic/practice-8-conversation-3/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "conference",
+          "uk": "ˈkɒnfərəns",
+          "us": "ˈkɑːnfərəns"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        },
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "computer",
+          "uk": "kəmˈpjuːtə",
+          "us": "kəmˈpjuːtər"
+        },
+        {
+          "word": "system",
+          "uk": "ˈsɪstəm",
+          "us": "ˈsɪstəm"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "George",
+      "voice": "male",
+      "english": "Okay, that computer has had a problem acting up for some time.",
+      "vietnamese": "Được rồi, cái máy tính đó trục trặc cũng lâu rồi.",
+      "audio": "dictation/toeic/practice-8-conversation-3/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "computer",
+          "uk": "kəmˈpjuːtə",
+          "us": "kəmˈpjuːtər"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "acting",
+          "uk": "ˈæktɪŋ",
+          "us": "ˈæktɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "George",
+      "voice": "male",
+      "english": "It was out of order last week, and we thought we had the problem solved.",
+      "vietnamese": "Tuần trước nó bị hỏng, và chúng tôi tưởng đã sửa xong.",
+      "audio": "dictation/toeic/practice-8-conversation-3/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we had",
+          "spelling": "We'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "thought",
+          "uk": "θɔːt",
+          "us": "θɔːt"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "solved",
+          "uk": "sɒlvd",
+          "us": "sɑːlvd"
+        }
+      ]
+    },
+    {
+      "speaker": "George",
+      "voice": "male",
+      "english": "I'm on my way to come look at it.",
+      "vietnamese": "Tôi đang đến xem đây.",
+      "audio": "dictation/toeic/practice-8-conversation-3/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "Oh, everyone should be arriving in the next couple of minutes,",
+      "vietnamese": "Ồ, mọi người sẽ đến trong vài phút nữa,",
+      "audio": "dictation/toeic/practice-8-conversation-3/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "arriving",
+          "uk": "əˈraɪvɪŋ",
+          "us": "əˈraɪvɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "couple",
+          "uk": "ˈkʌpl",
+          "us": "ˈkʌpl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "but it is only a small group, so I can present using my laptop screen.",
+      "vietnamese": "nhưng chỉ là một nhóm nhỏ, nên tôi có thể trình bày bằng màn hình laptop.",
+      "audio": "dictation/toeic/practice-8-conversation-3/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it is",
+          "spelling": "it's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "small",
+          "uk": "smɔːl",
+          "us": "smɑːl"
+        },
+        {
+          "word": "group",
+          "uk": "ɡruːp",
+          "us": "ɡruːp"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "present",
+          "uk": "ˈpreznt",
+          "us": "ˈpreznt"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "laptop",
+          "uk": "ˈlæptɒp",
+          "us": "ˈlæptɑːp"
+        },
+        {
+          "word": "screen",
+          "uk": "skriːn",
+          "us": "skriːn"
+        }
+      ]
+    },
+    {
+      "speaker": "George",
+      "voice": "male",
+      "english": "Sure, just give me a callback when you are finished and I'll come up.",
+      "vietnamese": "Được, xong thì chị gọi lại cho tôi, tôi sẽ lên.",
+      "audio": "dictation/toeic/practice-8-conversation-3/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you are",
+          "spelling": "you're"
+        },
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "callback",
+          "uk": "ˈkɔːlbæk",
+          "us": "ˈkɔːlbæk"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "finished",
+          "uk": "ˈfɪnɪʃt",
+          "us": "ˈfɪnɪʃt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        }
+      ]
+    },
+    {
+      "speaker": "George",
+      "voice": "male",
+      "english": "Is there anything else I can help you with?",
+      "vietnamese": "Tôi còn giúp được chị gì nữa không?",
+      "audio": "dictation/toeic/practice-8-conversation-3/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "else",
+          "uk": "els",
+          "us": "els"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "Hmm.. No, that is all.",
+      "vietnamese": "Ừm... Không, vậy thôi.",
+      "audio": "dictation/toeic/practice-8-conversation-3/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that is",
+          "spelling": "that's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hmm",
+          "uk": "hm",
+          "us": "hm"
+        },
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "I just wanted to let you know in case there are bigger presentations scheduled in here.",
+      "vietnamese": "Tôi chỉ muốn báo anh biết phòng khi có những buổi thuyết trình lớn hơn được xếp ở đây.",
+      "audio": "dictation/toeic/practice-8-conversation-3/12.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "wanted",
+          "uk": "ˈwɒntɪd",
+          "us": "ˈwɑːntɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "case",
+          "uk": "keɪs",
+          "us": "keɪs"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "bigger",
+          "uk": "ˈbɪɡə",
+          "us": "ˈbɪɡər"
+        },
+        {
+          "word": "presentations",
+          "uk": "ˌpreznˈteɪʃnz",
+          "us": "ˌpriːzenˈteɪʃnz"
+        },
+        {
+          "word": "scheduled",
+          "uk": "ˈʃedjuːld",
+          "us": "ˈskedʒuːld"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "It isn't urgent for me.",
+      "vietnamese": "Với tôi thì không gấp.",
+      "audio": "dictation/toeic/practice-8-conversation-3/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "isn't",
+          "spelling": "is not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        },
+        {
+          "word": "urgent",
+          "uk": "ˈɜːdʒənt",
+          "us": "ˈɜːrdʒənt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    }
+  ]
+}
