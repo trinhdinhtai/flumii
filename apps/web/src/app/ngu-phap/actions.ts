@@ -1,0 +1,63 @@
+"use server";
+
+import {
+  GAP_ANSWER_MAX,
+  GrammarExerciseAnsweredError,
+  GrammarRunCancelledError,
+  isGapAnswerBlank,
+  type GrammarAnswer,
+  type GrammarAnswerResult,
+} from "@flumii/core";
+import { isUuid } from "@/app/quan-ly/bai-doc/labels";
+import { core } from "@/server/core";
+import { requireLearner } from "@/server/session";
+
+export type AnswerGrammarExerciseState = { ok: true; result: GrammarAnswerResult } | { ok: false; error: string };
+
+/**
+ * Answers one Grammar Exercise of the Learner's Grammar Run: with the
+ * option chosen, as shown; with what they typed in its gap; or with its
+ * pieces in the order they put them, as shown.
+ */
+export async function answerGrammarExerciseAction(
+  runId: string,
+  exerciseId: string,
+  answer: unknown,
+): Promise<AnswerGrammarExerciseState> {
+  const { learner } = await requireLearner();
+  if (!isUuid(runId) || !isUuid(exerciseId) || !isAnswer(answer)) throw new Error("Invalid Grammar Exercise answer");
+  if (answer.kind === "gap" && isGapAnswerBlank(answer.text)) {
+    return { ok: false, error: "Hãy gõ câu trả lời vào chỗ trống." };
+  }
+  try {
+    const result = await core.answerGrammarExercise(learner.id, runId, exerciseId, answer);
+    if (!result) return { ok: false, error: "Bài này vừa được ẩn nên không làm tiếp được nữa." };
+    return { ok: true, result };
+  } catch (error) {
+    if (error instanceof GrammarExerciseAnsweredError) {
+      return { ok: false, error: "Câu này đã được trả lời rồi. Hãy tải lại trang để làm tiếp." };
+    }
+    if (error instanceof GrammarRunCancelledError) {
+      return {
+        ok: false,
+        error: "Bài vừa được sửa câu bài tập nên lần làm này đã bị huỷ. Hãy tải lại trang để làm lại từ đầu.",
+      };
+    }
+    throw error;
+  }
+}
+
+/** More pieces than any word order exercise has: a sentence of a few dozen words at most. */
+const ORDER_PIECES_MAX = 100;
+
+/** Whether `answer`, sent by the browser, is shaped as a Grammar Exercise answer. */
+function isAnswer(answer: unknown): answer is GrammarAnswer {
+  if (typeof answer !== "object" || answer === null) return false;
+  const { kind, option, text, pieces } = answer as Record<string, unknown>;
+  if (kind === "choice") return Number.isInteger(option);
+  if (kind === "order") {
+    return Array.isArray(pieces) && pieces.length <= ORDER_PIECES_MAX && pieces.every((i) => Number.isInteger(i));
+  }
+  if (kind === "gap") return typeof text === "string" && text.length <= GAP_ANSWER_MAX;
+  return false;
+}

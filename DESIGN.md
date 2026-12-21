@@ -124,7 +124,7 @@ components:
 
 Flumii is a clear, bright desk where the Learner sits down, does today's part and leaves. The ground is a cool frost white, the ink is a deep slate, and one amber does every bit of pointing: the next action, the current page, the focus ring. Nothing else competes for attention. Density is moderate and calm: small type, compact controls, generous page margins.
 
-The system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than replaced. Its personality comes from restraint and from the language: every word on screen is Vietnamese, set in Be Vietnam Pro so diacritics sit cleanly at every weight. Depth is flat; surfaces separate by tone and hairlines, never by shadow. The mascot, a golden-brown sloth, lives in the brand mark and the app icon (`src/app/icon.svg`: the same drawing, cropped to the face and saying "Hi!" in a Desk Amber bubble, on a pale yellow tile), not in the working interface.
+The system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than replaced. Its personality comes from restraint and from the language: every word on screen is Vietnamese, set in Be Vietnam Pro so diacritics sit cleanly at every weight. Depth is flat; surfaces separate by tone and hairlines, never by shadow. The mascot, a golden-brown sloth, lives in the brand mark and the app icon (`apps/web/src/app/icon.svg`: the same drawing, cropped to the face and saying "Hi!" in a Desk Amber bubble, on a pale yellow tile), not in the working interface.
 
 **Key Characteristics:**
 - Cool frost ground, white paper surfaces, slate ink.
@@ -174,7 +174,7 @@ The app icon, the mascot and the confetti of a finished lesson keep their light-
 ### Named Rules
 **The One Amber Rule.** Amber marks action, selection and focus, nothing else. Never use it for decoration, headings or large fills beyond a primary button. The one exception is text that points at itself: the letters typed, in each match of the Dictionary, and the Word underlined in its example.
 
-**The Paired Token Rule.** Every color token exists in both `:root` and `.dark`, and every one but the unset chart tokens is written in hex; and every text-on-ground pair reaches WCAG AA (4.5:1) in both themes. `src/app/palette.test.ts` checks both. Use tokens, never named Tailwind colors or white/black, so a component is right in both themes.
+**The Paired Token Rule.** Every color token exists in both `:root` and `.dark`, and every one but the unset chart tokens is written in hex; and every text-on-ground pair reaches WCAG AA (4.5:1) in both themes. `apps/web/src/app/palette.test.ts` checks both. Use tokens, never named Tailwind colors or white/black, so a component is right in both themes.
 
 **The Night Depth Rule.** In the dark theme, depth is still tone plus hairline: surfaces lift by being one step lighter, never by a shadow or a glow.
 
@@ -257,7 +257,7 @@ The Flumii wordmark, 36px tall: the mascot's sleeping face with a speech bubble 
 ### Do:
 - **Do** keep one amber action as the visual focus of each screen.
 - **Do** separate surfaces with white-on-frost and a 1px ring or hairline.
-- **Do** use the shadcn components in `src/components/ui`, added through the shadcn CLI.
+- **Do** use the shadcn components in `apps/web/src/components/ui`, added through the shadcn CLI.
 - **Do** write every visible word, aria-label and URL path in Vietnamese.
 - **Do** keep loading skeletons still under `prefers-reduced-motion`.
 - **Do** check a new screen in both themes.

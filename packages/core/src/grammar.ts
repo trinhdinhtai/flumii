@@ -1,0 +1,116 @@
+import { and, asc, count, eq } from "drizzle-orm";
+import * as schema from "@flumii/db/schema";
+import type { CoreDeps } from ".";
+import type { GrammarLevel } from "./grammar-lesson";
+import { readGrammarStandings, type GrammarStanding } from "./grammar-run";
+import { boldRuns, lessonFormula, lessonSummary, type ExamplePart } from "./grammar-text";
+
+/** A published Grammar Lesson as the path lists it, with how the Learner stands with it. */
+export type GrammarLessonInPath = GrammarStanding & {
+  slug: string;
+  title: string;
+  /** The first sentence of its explanation, as plain text. */
+  summary: string;
+  /** The first line of its explanation's first formula, the pattern it teaches; null when it has none. */
+  formula: ExamplePart[] | null;
+};
+
+/** The published Grammar Lessons of one level, in the order an Operator set. */
+export type GrammarPathLevel = { level: GrammarLevel; lessons: GrammarLessonInPath[] };
+
+/** An example sentence as a Learner reads and hears it. */
+export type GrammarExampleToStudy = {
+  parts: ExamplePart[];
+  vietnamese: string;
+  audioUk: string | null;
+  audioUs: string | null;
+};
+
+/** A published Grammar Lesson as a Learner reads it. */
+export type GrammarLessonToStudy = {
+  slug: string;
+  title: string;
+  level: GrammarLevel;
+  explanation: string;
+  examples: GrammarExampleToStudy[];
+  /** How many Grammar Exercises it has, to do in a Grammar Run. */
+  exerciseCount: number;
+};
+
+const published = eq(schema.grammarLesson.state, "published");
+
+/** Grammar for Learners: only published Grammar Lessons. */
+export function grammar({ db }: Pick<CoreDeps, "db">) {
+  return {
+    /**
+     * The levels that have published Grammar Lessons, easiest first, each
+     * with its lessons in order and how the Learner stands with each.
+     */
+    async grammarPath(learnerId: string): Promise<GrammarPathLevel[]> {
+      const standings = await readGrammarStandings(db, learnerId);
+      const rows = await db
+        .select({
+          id: schema.grammarLesson.id,
+          slug: schema.grammarLesson.slug,
+          title: schema.grammarLesson.title,
+          level: schema.grammarLesson.level,
+          explanation: schema.grammarLesson.explanation,
+        })
+        .from(schema.grammarLesson)
+        .where(published)
+        .orderBy(asc(schema.grammarLesson.level), asc(schema.grammarLesson.position));
+      const path: GrammarPathLevel[] = [];
+      for (const { id, level, explanation, ...lesson } of rows) {
+        if (path.at(-1)?.level !== level) path.push({ level, lessons: [] });
+        path.at(-1)!.lessons.push({
+          ...lesson,
+          summary: lessonSummary(explanation),
+          formula: lessonFormula(explanation),
+          ...(standings.get(id) ?? { status: "not-started", best: null }),
+        });
+      }
+      return path;
+    },
+
+    /** The published Grammar Lesson `slug`, or null when there is none. */
+    async grammarLesson(slug: string): Promise<GrammarLessonToStudy | null> {
+      const [lesson] = await db
+        .select({
+          id: schema.grammarLesson.id,
+          slug: schema.grammarLesson.slug,
+          title: schema.grammarLesson.title,
+          level: schema.grammarLesson.level,
+          explanation: schema.grammarLesson.explanation,
+        })
+        .from(schema.grammarLesson)
+        .where(and(eq(schema.grammarLesson.slug, slug), published));
+      if (!lesson) return null;
+      const examples = await db
+        .select({
+          english: schema.grammarExample.english,
+          vietnamese: schema.grammarExample.vietnamese,
+          audioUk: schema.grammarExample.audioUk,
+          audioUs: schema.grammarExample.audioUs,
+        })
+        .from(schema.grammarExample)
+        .where(eq(schema.grammarExample.lessonId, lesson.id))
+        .orderBy(asc(schema.grammarExample.position));
+      const [{ exerciseCount }] = await db
+        .select({ exerciseCount: count() })
+        .from(schema.grammarExercise)
+        .where(eq(schema.grammarExercise.lessonId, lesson.id));
+      const { slug: found, title, level, explanation } = lesson;
+      return {
+        slug: found,
+        title,
+        level,
+        explanation,
+        examples: examples.map(({ english, ...example }) => ({
+          parts: boldRuns(english),
+          ...example,
+        })),
+        exerciseCount,
+      };
+    },
+  };
+}

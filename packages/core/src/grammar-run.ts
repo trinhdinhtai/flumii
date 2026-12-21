@@ -1,0 +1,451 @@
+import { randomInt } from "node:crypto";
+import { and, asc, count, eq, isNotNull, isNull, sql } from "drizzle-orm";
+import * as schema from "@flumii/db/schema";
+import type { GrammarAnswerRow, GrammarExerciseDataRow } from "@flumii/db/schema";
+import type { CoreDeps, Db } from ".";
+import { tidyLine } from "./content-text";
+import { gapAnswerMatches, isGapAnswerBlank, orderKey } from "./grammar-text";
+import { grammarRunXp } from "./xp-rules";
+
+/**
+ * What a Learner answers to a Grammar Exercise: to a multiple choice one,
+ * the option chosen, as shown to them, from 0; to a gap one, what they
+ * typed in the gap; to a word order one, every piece in the order they
+ * put them, each as shown to them, from 0.
+ */
+export type GrammarAnswer =
+  | { kind: "choice"; option: number }
+  | { kind: "gap"; text: string }
+  | { kind: "order"; pieces: number[] };
+
+/** How an answered multiple choice Grammar Exercise went, its options numbered as shown to the Learner. */
+export type GrammarChoiceAnswered = {
+  chosen: number;
+  right: boolean;
+  /** The right option. */
+  answer: number;
+  /** Why it is right, in Vietnamese. */
+  explanation: string;
+};
+
+/** How an answered gap Grammar Exercise went. */
+export type GrammarGapAnswered = {
+  /** What the Learner typed, tidied. */
+  given: string;
+  right: boolean;
+  /** Every answer accepted in the gap, the main one first. */
+  answers: string[];
+  /** Why it is right, in Vietnamese. */
+  explanation: string;
+};
+
+/** How an answered word order Grammar Exercise went. */
+export type GrammarOrderAnswered = {
+  /** The pieces in the order the Learner put them. */
+  given: string[];
+  right: boolean;
+  /** Every right order of the pieces, the main one first. */
+  orders: string[][];
+  /** Why it is right, in Vietnamese. */
+  explanation: string;
+};
+
+/** How an answered Grammar Exercise went. */
+export type GrammarAnswered = GrammarChoiceAnswered | GrammarGapAnswered | GrammarOrderAnswered;
+
+/**
+ * A Grammar Exercise in a Learner's Grammar Run: a multiple choice one with
+ * its options in the order the run shows them; a gap one, its prompt alone;
+ * or a word order one with its pieces in the order the run shows them and
+ * the punctuation that ends the sentence.
+ */
+export type GrammarExerciseToDo = { id: string; prompt: string } & (
+  | { kind: "choice"; options: string[]; /** How it went; null until answered. */ answered: GrammarChoiceAnswered | null }
+  | { kind: "gap"; /** How it went; null until answered. */ answered: GrammarGapAnswered | null }
+  | {
+      kind: "order";
+      pieces: string[];
+      end: string;
+      /** How it went; null until answered. */
+      answered: GrammarOrderAnswered | null;
+    }
+);
+
+/** A Learner's Grammar Run not completed yet, with every exercise of the lesson in order. */
+export type GrammarRunToDo = { runId: string; exercises: GrammarExerciseToDo[] };
+
+/** A Grammar Run's score: how many exercises were answered right of how many there were. */
+export type GrammarScore = { right: number; total: number };
+
+/** A Grammar Run just completed: its score, and the XP (lá) completing it earned. */
+export type GrammarRunCompleted = GrammarScore & { xp: number };
+
+/** How an answer went, and how the run went when it was the last exercise left. */
+export type GrammarAnswerResult = GrammarAnswered & { completed: GrammarRunCompleted | null };
+
+/** Thrown when an exercise already answered in a Grammar Run is answered again. */
+export class GrammarExerciseAnsweredError extends Error {
+  constructor() {
+    super("This Grammar Exercise is already answered in this Grammar Run");
+    this.name = "GrammarExerciseAnsweredError";
+  }
+}
+
+
+/**
+ * Thrown when a Learner answers in a Grammar Run they no longer have: one
+ * cancelled when an Operator changed the lesson's exercises.
+ */
+export class GrammarRunCancelledError extends Error {
+  constructor() {
+    super("This Grammar Run was cancelled, or is not this Learner's");
+    this.name = "GrammarRunCancelledError";
+  }
+}
+/** The Grammar Runs of Learners. */
+export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
+  return {
+    /**
+     * The Learner's Grammar Run of the published lesson `slug` not completed
+     * yet, begun now when they have none: their first, or a new one to do
+     * the lesson again. A new run shuffles each exercise's options, or its
+     * pieces, and keeps that order. Null when the lesson is not published or has no exercises.
+     */
+    async startGrammarRun(learnerId: string, slug: string): Promise<GrammarRunToDo | null> {
+      const [lesson] = await db
+        .select({ id: schema.grammarLesson.id })
+        .from(schema.grammarLesson)
+        .where(and(eq(schema.grammarLesson.slug, slug), eq(schema.grammarLesson.state, "published")));
+      if (!lesson) return null;
+      const exercises = await readExercises(db, lesson.id);
+      if (exercises.length === 0) return null;
+
+      // Does nothing when the Learner has a run not completed, begun from another tab too.
+      await db
+        .insert(schema.grammarRun)
+        .values({
+          learnerId,
+          lessonId: lesson.id,
+          shuffles: Object.fromEntries(
+            exercises.flatMap(({ id, data }) => {
+              if (data.kind === "choice") return [[id, shuffled(data.options.length)]];
+              if (data.kind === "order") return [[id, unsolvedShuffle(data)]];
+              return [];
+            }),
+          ),
+          startedAt: clock.now(),
+        })
+        .onConflictDoNothing();
+      const [run] = await db
+        .select({ id: schema.grammarRun.id, shuffles: schema.grammarRun.shuffles })
+        .from(schema.grammarRun)
+        .where(unfinishedRun(learnerId, lesson.id));
+      const answers = new Map(
+        (await db.select().from(schema.grammarAnswer).where(eq(schema.grammarAnswer.runId, run.id))).map((answer) => [
+          answer.exerciseId,
+          answer,
+        ]),
+      );
+
+      return {
+        runId: run.id,
+        exercises: exercises.map((exercise): GrammarExerciseToDo => {
+          const { id, prompt, data, explanation } = exercise;
+          const answer = answers.get(id);
+          if (data.kind === "gap") {
+            const given = answer?.answer.kind === "gap" ? answer.answer.text : null;
+            return {
+              id,
+              kind: "gap",
+              prompt,
+              answered: given === null ? null : { given, right: answer!.right, answers: data.answers, explanation },
+            };
+          }
+          if (data.kind === "order") {
+            const order = orderOf(run.shuffles, id, data.pieces.length);
+            const put = answer?.answer.kind === "order" ? answer.answer.pieces : null;
+            return {
+              id,
+              kind: "order",
+              prompt,
+              pieces: order.map((i) => data.pieces[i]),
+              end: data.end,
+              answered: put === null ? null : orderAnswered(data, put, explanation, answer!.right),
+            };
+          }
+          const order = orderOf(run.shuffles, id, data.options.length);
+          const option = answer?.answer.kind === "choice" ? answer.answer.option : null;
+          return {
+            id,
+            kind: "choice",
+            prompt,
+            options: order.map((i) => data.options[i]),
+            answered: option === null ? null : choiceAnswered(order, data.answer, explanation, option, answer!.right),
+          };
+        }),
+      };
+    },
+
+    /**
+     * Answers the exercise `exerciseId` in the Learner's Grammar Run
+     * `runId`, and tells how it went. Answering the last exercise left
+     * completes the run with its score, whatever it is, and earns XP
+     * once: half when the Learner had completed the lesson before. Throws
+     * GrammarExerciseAnsweredError when the exercise is answered already;
+     * null, with nothing saved, when the lesson is no longer published.
+     */
+    async answerGrammarExercise(
+      learnerId: string,
+      runId: string,
+      exerciseId: string,
+      answer: GrammarAnswer,
+    ): Promise<GrammarAnswerResult | null> {
+      return db.transaction(async (tx) => {
+        // Locked like the other actions that award XP, so none races the XP conversion.
+        await tx
+          .select({ id: schema.learner.id })
+          .from(schema.learner)
+          .where(eq(schema.learner.id, learnerId))
+          .for("update");
+        // Locked so answers given at once, from two devices too, complete it once.
+        const [run] = await tx
+          .select({
+            lessonId: schema.grammarRun.lessonId,
+            shuffles: schema.grammarRun.shuffles,
+            completedAt: schema.grammarRun.completedAt,
+            state: schema.grammarLesson.state,
+          })
+          .from(schema.grammarRun)
+          .innerJoin(schema.grammarLesson, eq(schema.grammarLesson.id, schema.grammarRun.lessonId))
+          .where(and(eq(schema.grammarRun.id, runId), eq(schema.grammarRun.learnerId, learnerId)))
+          .for("update", { of: schema.grammarRun });
+        // An Operator cancels the runs under way when a lesson's exercises change.
+        if (!run) throw new GrammarRunCancelledError();
+        if (run.state !== "published") return null;
+        if (run.completedAt) throw new GrammarExerciseAnsweredError();
+        const exercises = await readExercises(tx, run.lessonId);
+        const exercise = exercises.find(({ id }) => id === exerciseId);
+        if (!exercise) throw new Error(`No Grammar Exercise "${exerciseId}" in this Grammar Run`);
+        const { data, explanation } = exercise;
+        let saving: { answer: GrammarAnswerRow; right: boolean };
+        let result: GrammarAnswered;
+        if (data.kind === "gap") {
+          if (answer.kind !== "gap") throw new GrammarAnswerKindError(answer.kind, data.kind);
+          const given = tidyLine(answer.text);
+          if (isGapAnswerBlank(given)) throw new Error("A gap Grammar Exercise cannot be answered blank");
+          const right = gapAnswerMatches(given, data.answers);
+          saving = { answer: { kind: "gap", text: given }, right };
+          result = { given, right, answers: data.answers, explanation };
+        } else if (data.kind === "order") {
+          if (answer.kind !== "order") throw new GrammarAnswerKindError(answer.kind, data.kind);
+          const order = orderOf(run.shuffles, exerciseId, data.pieces.length);
+          const shown = answer.pieces;
+          if (
+            shown.length !== order.length ||
+            new Set(shown).size !== shown.length ||
+            !shown.every((i) => Number.isInteger(i) && i >= 0 && i < order.length)
+          ) {
+            throw new Error("A word order Grammar Exercise is answered with every piece, once each");
+          }
+          const pieces = shown.map((i) => order[i]);
+          const given = pieces.map((i) => data.pieces[i]);
+          const right = isRightOrder(data, given);
+          saving = { answer: { kind: "order", pieces }, right };
+          result = orderAnswered(data, pieces, explanation, right);
+        } else {
+          if (answer.kind !== "choice") throw new GrammarAnswerKindError(answer.kind, data.kind);
+          const shown = answer.option;
+          const order = orderOf(run.shuffles, exerciseId, data.options.length);
+          if (!Number.isInteger(shown) || shown < 0 || shown >= order.length) {
+            throw new Error(`No option ${shown} in this Grammar Exercise`);
+          }
+          const option = order[shown];
+          const right = option === data.answer;
+          saving = { answer: { kind: "choice", option }, right };
+          result = choiceAnswered(order, data.answer, explanation, option, right);
+        }
+
+        const now = clock.now();
+        const saved = await tx
+          .insert(schema.grammarAnswer)
+          .values({ runId, exerciseId, ...saving, answeredAt: now })
+          .onConflictDoNothing()
+          .returning({ runId: schema.grammarAnswer.runId });
+        if (saved.length === 0) throw new GrammarExerciseAnsweredError();
+
+        const [{ done, rights }] = await tx
+          .select({
+            done: count(),
+            rights: sql<number>`count(*) filter (where ${schema.grammarAnswer.right})`.mapWith(Number),
+          })
+          .from(schema.grammarAnswer)
+          .where(eq(schema.grammarAnswer.runId, runId));
+        if (done < exercises.length) return { ...result, completed: null };
+        const score = { right: rights, total: exercises.length };
+        const [completedBefore] = await tx
+          .select({ id: schema.grammarRun.id })
+          .from(schema.grammarRun)
+          .where(
+            and(
+              eq(schema.grammarRun.learnerId, learnerId),
+              eq(schema.grammarRun.lessonId, run.lessonId),
+              isNotNull(schema.grammarRun.completedAt),
+            ),
+          )
+          .limit(1);
+        const xp = grammarRunXp(score, !!completedBefore);
+        await tx
+          .update(schema.grammarRun)
+          .set({ completedAt: now, rightCount: rights, exerciseCount: exercises.length })
+          .where(eq(schema.grammarRun.id, runId));
+        await tx.insert(schema.xpEntry).values({ learnerId, amount: xp, kind: "grammar", earnedAt: now });
+        return { ...result, completed: { ...score, xp } };
+      });
+    },
+  };
+}
+
+function readExercises(db: Db, lessonId: string) {
+  return db
+    .select({
+      id: schema.grammarExercise.id,
+      kind: schema.grammarExercise.kind,
+      prompt: schema.grammarExercise.prompt,
+      data: schema.grammarExercise.data,
+      explanation: schema.grammarExercise.explanation,
+    })
+    .from(schema.grammarExercise)
+    .where(eq(schema.grammarExercise.lessonId, lessonId))
+    .orderBy(asc(schema.grammarExercise.position));
+}
+
+function unfinishedRun(learnerId: string, lessonId: string) {
+  return and(
+    eq(schema.grammarRun.learnerId, learnerId),
+    eq(schema.grammarRun.lessonId, lessonId),
+    isNull(schema.grammarRun.completedAt),
+  );
+}
+
+/** The numbers 0 to `n` - 1 in a random order. */
+function shuffled(n: number): number[] {
+  const order = Array.from({ length: n }, (_, i) => i);
+  for (let i = n - 1; i > 0; i--) {
+    const j = randomInt(i + 1);
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  return order;
+}
+
+/** How many shuffles a run tries before it gives up looking for one not already a right order. */
+const SHUFFLE_TRIES = 20;
+
+/**
+ * The pieces of a word order exercise in a random order that is not a
+ * right one already, so there is something to do. Pieces that can only be
+ * put right, as "the / the", are shown in any order.
+ */
+function unsolvedShuffle(data: OrderData): number[] {
+  let order = shuffled(data.pieces.length);
+  for (let i = 1; i < SHUFFLE_TRIES && isRightOrder(data, order.map((j) => data.pieces[j])); i++) {
+    order = shuffled(data.pieces.length);
+  }
+  return order;
+}
+
+/** Whether `pieces`, as texts, read as one of the right orders of a word order exercise. */
+function isRightOrder(data: OrderData, pieces: string[]): boolean {
+  const key = orderKey(pieces);
+  return data.orders.some((order) => orderKey(order) === key);
+}
+
+type OrderData = Extract<GrammarExerciseDataRow, { kind: "order" }>;
+
+/** Thrown when an answer is not of the kind its Grammar Exercise is. */
+class GrammarAnswerKindError extends Error {
+  constructor(answer: string, exercise: string) {
+    super(`A ${answer} answer is not of the kind of this ${exercise} Grammar Exercise`);
+  }
+}
+
+/**
+ * The order a run shows the `n` options, or pieces, of the exercise
+ * `exerciseId` in, as indexes into them. One the run kept no order for,
+ * or one that no longer fits it, shows them as written.
+ */
+function orderOf(shuffles: Record<string, number[]>, exerciseId: string, n: number): number[] {
+  const kept = shuffles[exerciseId];
+  if (kept?.length === n && new Set(kept).size === n && kept.every((i) => i >= 0 && i < n)) return kept;
+  return Array.from({ length: n }, (_, i) => i);
+}
+
+/**
+ * How a multiple choice exercise, its right option `answer`, went with
+ * `option` chosen, both as written; numbered as `order` shows them.
+ */
+function choiceAnswered(
+  order: number[],
+  answer: number,
+  explanation: string,
+  option: number,
+  right: boolean,
+): GrammarChoiceAnswered {
+  return { chosen: order.indexOf(option), right, answer: order.indexOf(answer), explanation };
+}
+
+/** How a word order exercise went with its pieces put at `pieces`, as written. */
+function orderAnswered(
+  data: OrderData,
+  pieces: number[],
+  explanation: string,
+  right: boolean,
+): GrammarOrderAnswered {
+  return { given: pieces.map((i) => data.pieces[i]), right, orders: data.orders, explanation };
+}
+
+/** Where a Learner is with a Grammar Lesson: not begun, a run with an answer not completed, or completed at least once. */
+export type GrammarLessonStatus = "not-started" | "in-progress" | "completed";
+
+/** How a Learner stands with a Grammar Lesson. */
+export type GrammarStanding = {
+  status: GrammarLessonStatus;
+  /** The best score of their completed runs; null when none is. */
+  best: GrammarScore | null;
+};
+
+/**
+ * How the Learner stands with each Grammar Lesson they have a Grammar Run
+ * of, by lesson id. A run not completed counts as under way once it has an
+ * answer: opening the exercises alone begins nothing.
+ */
+export async function readGrammarStandings(db: Db, learnerId: string): Promise<Map<string, GrammarStanding>> {
+  const runs = await db
+    .select({
+      lessonId: schema.grammarRun.lessonId,
+      completedAt: schema.grammarRun.completedAt,
+      right: schema.grammarRun.rightCount,
+      total: schema.grammarRun.exerciseCount,
+      answers: count(schema.grammarAnswer.exerciseId),
+    })
+    .from(schema.grammarRun)
+    .leftJoin(schema.grammarAnswer, eq(schema.grammarAnswer.runId, schema.grammarRun.id))
+    .where(eq(schema.grammarRun.learnerId, learnerId))
+    .groupBy(schema.grammarRun.id);
+  const standings = new Map<string, GrammarStanding>();
+  for (const run of runs) {
+    const standing = standings.get(run.lessonId) ?? { status: "not-started", best: null };
+    if (run.completedAt) {
+      const score = { right: run.right ?? 0, total: run.total ?? 0 };
+      if (!standing.best || better(score, standing.best)) standing.best = score;
+      if (standing.status === "not-started") standing.status = "completed";
+    } else if (run.answers > 0) standing.status = "in-progress";
+    standings.set(run.lessonId, standing);
+  }
+  return standings;
+}
+
+/** Whether `a` is a better score than `b`: more right of all, then more right. */
+function better(a: GrammarScore, b: GrammarScore): boolean {
+  const difference = a.right * b.total - b.right * a.total;
+  return difference > 0 || (difference === 0 && a.right > b.right);
+}
