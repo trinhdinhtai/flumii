@@ -153,7 +153,7 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
   // Two files for one lesson would leave which one counts to chance.
   const seen = new Map<string, string>();
   for (const { source, collection, title } of lessons) {
-    const key = `${collection}\n${title.toLowerCase()}`;
+    const key = lessonKey(collection, title);
     const other = seen.get(key);
     if (other) problems.push(`${source}: title: "${title}" is already used in ${collection} by ${other}`);
     else seen.set(key, source);
@@ -161,9 +161,36 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
   return lessons;
 }
 
+/** How an import matches a file to a lesson: by Collection, and title whatever its case. */
+function lessonKey(collection: string, title: string): string {
+  return `${collection}\n${title.toLowerCase()}`;
+}
+
 /** Bringing Dictation Lessons in from content files, as a script does on deploy. */
 export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
   return {
+    /**
+     * The files whose lesson does not exist yet, which an import would
+     * create; one that names no lesson clearly is kept, for the import to
+     * refuse. Reads only: a script checks just these files' audio first,
+     * since the import never reads the audio of a lesson it skips.
+     */
+    async dictationLessonFilesToCreate(files: ContentFile[]): Promise<ContentFile[]> {
+      const existing = new Set(
+        (
+          await db
+            .select({ collection: schema.dictationCollection.slug, title: schema.dictationLesson.title })
+            .from(schema.dictationLesson)
+            .innerJoin(schema.dictationCollection, eq(schema.dictationCollection.id, schema.dictationLesson.collectionId))
+        ).map(({ collection, title }) => lessonKey(collection, title)),
+      );
+      return files.filter(({ content }) => {
+        if (!isObject(content) || !isText(content.collection) || !isText(content.title)) return true;
+        return !existing.has(lessonKey(content.collection, tidyTitle(content.title)));
+      });
+    },
+
+
     /**
      * Creates, published, the Dictation Lessons of lesson files that do not
      * exist yet: one whose Dictation Collection already has a lesson of the
@@ -204,12 +231,12 @@ export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
                 description: schema.dictationLesson.description,
               })
               .from(schema.dictationLesson)
-          ).map((lesson) => [`${lesson.collectionId}\n${lesson.title.toLowerCase()}`, lesson] as const),
+          ).map((lesson) => [lessonKey(lesson.collectionId, lesson.title), lesson] as const),
         );
 
         for (const lesson of lessons) {
           const collectionId = collections.get(lesson.collection)!;
-          const old = existing.get(`${collectionId}\n${lesson.title.toLowerCase()}`);
+          const old = existing.get(lessonKey(collectionId, lesson.title));
           if (old && old.description === null && lesson.description !== null) {
             await tx
               .update(schema.dictationLesson)

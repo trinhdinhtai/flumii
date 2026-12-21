@@ -4,7 +4,9 @@
  * yet, and gives those that do the description they lack: see
  * importDictationLessons in packages/core/src/dictation-import.ts. Each line's
  * audio is a key in the R2 bucket at R2_PUBLIC_URL; the files must
- * be uploaded first, and every one is checked before anything is imported.
+ * be uploaded first. The audio of every lesson to be created is checked
+ * before anything is imported; that of lessons that exist is not, since
+ * they are skipped, so a run takes as long as its new lessons, not all of them.
  * With GOOGLE_TTS_API_KEY and R2 set, it then gives every word with a
  * pronunciation its audio, said alone; run again to retry any that failed.
  *
@@ -102,15 +104,18 @@ async function main() {
   const audioUrl = process.env.R2_PUBLIC_URL?.replace(/\/+$/, "");
   if (!audioUrl) throw new Error("R2_PUBLIC_URL is not set (.env.example)");
 
-  const problems: string[] = [];
-  const files = await readLessonFiles(problems);
-  await checkAudio(audioKeys(files), audioUrl, problems);
-  if (problems.length > 0) throw new DictationImportValidationError(problems.sort());
-
   const client = postgres(process.env.DATABASE_URL, { max: 1 });
   try {
     const wordAudio = wordAudioFromEnv();
     const core = createCore({ db: drizzle({ client, schema }), clock: { now: () => new Date() }, wordAudio });
+
+    const problems: string[] = [];
+    const files = await readLessonFiles(problems);
+    const keys = audioKeys(await core.dictationLessonFilesToCreate(files));
+    console.log(`Checking ${keys.size} audio file(s) of the lessons to create`);
+    await checkAudio(keys, audioUrl, problems);
+    if (problems.length > 0) throw new DictationImportValidationError(problems.sort());
+
     const { created, described, skipped } = await core.importDictationLessons(files, audioUrl);
     const which = skipped.length ? ` (already exist: ${skipped.join(", ")})` : "";
     console.log(`Imported ${files.length} Dictation Lesson file(s): ${created} created, ${described} given a description, ${skipped.length} skipped${which}`);
