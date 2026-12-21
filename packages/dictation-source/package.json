@@ -6,7 +6,7 @@
   "scripts": {
     "dictation": "tsx src/cli.ts",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run --passWithNoTests"
+    "test": "vitest run"
   },
   "dependencies": {
     "@flumii/core": "workspace:*",
