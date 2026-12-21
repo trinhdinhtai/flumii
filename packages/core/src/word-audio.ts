@@ -18,6 +18,8 @@ export type SpeechSynthesizer = {
 export type AudioStore = {
   /** Stores `audio` as `key`, replacing any file there, and gives its public URL. */
   put(key: string, audio: Uint8Array<ArrayBuffer>): Promise<string>;
+  /** The public URL of the file stored as `key`, or null when there is none. */
+  find(key: string): Promise<string | null>;
 };
 
 /** What making Word and Dictation Line audio needs (ADR 0006, ADR 0008). */
@@ -55,6 +57,20 @@ function audioKey(term: string, accent: Accent): string {
 }
 
 /**
+ * The URL of `term` said in `accent`: the file the store has at its key
+ * already, since a key is made from the term and never changes, or one
+ * spoken and stored now. So a database that has none of the audio, such as
+ * a new local one, reuses the files instead of paying TTS for them again.
+ */
+async function storedWordAudio(wordAudio: WordAudio, term: string, accent: Accent): Promise<string> {
+  const key = audioKey(term, accent);
+  return (
+    (await wordAudio.store.find(key)) ??
+    (await wordAudio.store.put(key, await wordAudio.synthesizer.speak(term, accent)))
+  );
+}
+
+/**
  * The audio of `term` in `accent` a Word, Library or Personal, has already,
  * or null. It is the same file either way (ADR 0006).
  */
@@ -77,7 +93,7 @@ async function sharedAudio(db: CoreDeps["db"], term: string, accent: Accent) {
  * Gives every word of the Dictation Lines of `lessonId`, or of every
  * Dictation Lesson, that has a pronunciation its audio in both accents,
  * said on its own like a Word: in the same file a Word with that term has,
- * or one made with TTS. One that fails is logged and left for
+ * the one already in the store, or one made with TTS. One that fails is logged and left for
  * the next run; it never stops the rest.
  */
 export async function generateDictationWordAudio(
@@ -116,10 +132,7 @@ export async function generateDictationWordAudio(
         try {
           job.url =
             (await sharedAudio(db, job.term, job.accent)) ??
-            (await wordAudio.store.put(
-              audioKey(job.term, job.accent),
-              await wordAudio.synthesizer.speak(job.term, job.accent),
-            ));
+            (await storedWordAudio(wordAudio, job.term, job.accent));
           run.made++;
         } catch (error) {
           console.error(`No ${job.accent} audio for the Dictation word "${job.term}":`, error);
@@ -194,10 +207,7 @@ export function wordAudios({ db, wordAudio }: CoreDeps) {
           try {
             const url =
               (await sharedAudio(db, word.term, accent)) ??
-              (await wordAudio.store.put(
-                audioKey(word.term, accent),
-                await wordAudio.synthesizer.speak(word.term, accent),
-              ));
+              (await storedWordAudio(wordAudio, word.term, accent));
             // Skipped when the term changed meanwhile, beyond its case: that
             // term needs its own audio.
             await db

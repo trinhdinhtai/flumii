@@ -95,6 +95,13 @@ export function createR2AudioStore(config: R2Config): AudioStore {
       }
       return `${config.publicUrl}/${key}`;
     },
+    async find(key) {
+      const url = `${config.publicUrl}/${key}`;
+      const response = await fetch(url, { method: "HEAD", signal: AbortSignal.timeout(TIMEOUT_MS) });
+      if (response.ok) return url;
+      if (response.status === 404) return null;
+      throw new Error(`R2 ${response.status} for ${url}`);
+    },
   };
 }
 

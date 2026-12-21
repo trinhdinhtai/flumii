@@ -30,6 +30,19 @@ describe("Word audio", () => {
     expect(heard(minutes.audioUs)).toBe("us:minutes");
   });
 
+  it("uses the audio already in the store for a database that has none, without speaking it again", async () => {
+    const fake = createFakeWordAudio();
+    await (await setup(fake)).core.generateWordAudio();
+    const said = fake.spoken.length;
+
+    const { core, words, heard, spoken } = await setup(fake);
+    expect(await core.generateWordAudio()).toEqual({ made: 4, failed: 0 });
+
+    expect(spoken).toHaveLength(said);
+    const [agenda] = await words();
+    expect(heard(agenda.audioUs)).toBe("us:agenda");
+  });
+
   it("makes only the audio of the Words it is given", async () => {
     const { core, words, heard, spoken } = await setup();
     const [agenda] = await words();
