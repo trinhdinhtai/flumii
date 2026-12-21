@@ -1,0 +1,834 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 10 - Hội thoại 2",
+  "description": "Nhân viên trụ sở khảo sát ý kiến khách hàng về cửa hàng tạp hóa vừa được thiết kế lại.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Jeff Wiley",
+      "voice": "male",
+      "english": "Good morning! I am Jeff Wiley.",
+      "vietnamese": "Chào buổi sáng! Tôi là Jeff Wiley.",
+      "audio": "dictation/toeic/practice-10-conversation-2/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "Jeff",
+          "uk": "dʒef",
+          "us": "dʒef"
+        },
+        {
+          "word": "Wiley",
+          "uk": "ˈwaɪli",
+          "us": "ˈwaɪli"
+        }
+      ]
+    },
+    {
+      "speaker": "Jeff Wiley",
+      "voice": "male",
+      "english": "I am from the Bill's Grocers head office,",
+      "vietnamese": "Tôi đến từ trụ sở chính của Bill's Grocers,",
+      "audio": "dictation/toeic/practice-10-conversation-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Bill's",
+          "uk": "bɪlz",
+          "us": "bɪlz"
+        },
+        {
+          "word": "Grocers",
+          "uk": "ˈɡrəʊsəz",
+          "us": "ˈɡroʊsɚz"
+        },
+        {
+          "word": "head",
+          "uk": "hed",
+          "us": "hed"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Jeff Wiley",
+      "voice": "male",
+      "english": "but down here in Dallas today to see how you are enjoying the redesigned grocery store.",
+      "vietnamese": "nhưng hôm nay tôi xuống Dallas để xem quý khách thấy cửa hàng tạp hóa mới thiết kế lại thế nào.",
+      "audio": "dictation/toeic/practice-10-conversation-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you are",
+          "spelling": "you're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Dallas",
+          "uk": "ˈdæləs",
+          "us": "ˈdæləs"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "enjoying",
+          "uk": "ɪnˈdʒɔɪɪŋ",
+          "us": "ɪnˈdʒɔɪɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "redesigned",
+          "uk": "ˌriːdɪˈzaɪnd",
+          "us": "ˌriːdɪˈzaɪnd"
+        },
+        {
+          "word": "grocery",
+          "uk": "ˈɡrəʊsəri",
+          "us": "ˈɡroʊsəri"
+        },
+        {
+          "word": "store",
+          "uk": "stɔː",
+          "us": "stɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Jeff Wiley",
+      "voice": "male",
+      "english": "I was wondering if you would like to participate in a short survey?",
+      "vietnamese": "Không biết chị có muốn tham gia một khảo sát ngắn không?",
+      "audio": "dictation/toeic/practice-10-conversation-2/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you would",
+          "spelling": "You'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "wondering",
+          "uk": "ˈwʌndərɪŋ",
+          "us": "ˈwʌndərɪŋ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "participate",
+          "uk": "pɑːˈtɪsɪpeɪt",
+          "us": "pɑːrˈtɪsɪpeɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "short",
+          "uk": "ʃɔːt",
+          "us": "ʃɔːrt"
+        },
+        {
+          "word": "survey",
+          "uk": "ˈsɜːveɪ",
+          "us": "ˈsɜːrveɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Sure! I am a fan of the new layout.",
+      "vietnamese": "Được chứ! Tôi rất thích cách bài trí mới.",
+      "audio": "dictation/toeic/practice-10-conversation-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "fan",
+          "uk": "fæn",
+          "us": "fæn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "layout",
+          "uk": "ˈleɪaʊt",
+          "us": "ˈleɪaʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I especially love the larger aisles.",
+      "vietnamese": "Tôi đặc biệt thích các lối đi rộng hơn.",
+      "audio": "dictation/toeic/practice-10-conversation-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "especially",
+          "uk": "ɪˈspeʃəli",
+          "us": "ɪˈspeʃəli"
+        },
+        {
+          "word": "love",
+          "uk": "lʌv",
+          "us": "lʌv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "larger",
+          "uk": "ˈlɑːdʒə",
+          "us": "ˈlɑːrdʒər"
+        },
+        {
+          "word": "aisles",
+          "uk": "aɪlz",
+          "us": "aɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I previously would have trouble getting around other customers,",
+      "vietnamese": "Trước đây tôi hay khó lách qua những khách hàng khác,",
+      "audio": "dictation/toeic/practice-10-conversation-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "would have",
+          "spelling": "would've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "previously",
+          "uk": "ˈpriːviəsli",
+          "us": "ˈpriːviəsli"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "trouble",
+          "uk": "ˈtrʌbl",
+          "us": "ˈtrʌbl"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "but now that isn't a problem.",
+      "vietnamese": "nhưng giờ thì không còn vấn đề đó nữa.",
+      "audio": "dictation/toeic/practice-10-conversation-2/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "isn't",
+          "spelling": "is not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Jeff Wiley",
+      "voice": "male",
+      "english": "How about the updated stock and additional services we are offering?",
+      "vietnamese": "Còn hàng hóa mới và các dịch vụ bổ sung chúng tôi đang cung cấp thì sao?",
+      "audio": "dictation/toeic/practice-10-conversation-2/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we are",
+          "spelling": "we're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "updated",
+          "uk": "ˌʌpˈdeɪtɪd",
+          "us": "ˌʌpˈdeɪtɪd"
+        },
+        {
+          "word": "stock",
+          "uk": "stɒk",
+          "us": "stɑːk"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "additional",
+          "uk": "əˈdɪʃənl",
+          "us": "əˈdɪʃənl"
+        },
+        {
+          "word": "services",
+          "uk": "ˈsɜːvɪsɪz",
+          "us": "ˈsɝːvɪsɪz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "offering",
+          "uk": "ˈɒfərɪŋ",
+          "us": "ˈɔːfərɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I don't often use imported items,",
+      "vietnamese": "Tôi không hay dùng đồ nhập khẩu,",
+      "audio": "dictation/toeic/practice-10-conversation-2/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "imported",
+          "uk": "ɪmˈpɔːtɪd",
+          "us": "ɪmˈpɔːrtɪd"
+        },
+        {
+          "word": "items",
+          "uk": "ˈaɪtəmz",
+          "us": "ˈaɪtəmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "so the new stock isn't very important to me.",
+      "vietnamese": "nên hàng mới không quan trọng lắm với tôi.",
+      "audio": "dictation/toeic/practice-10-conversation-2/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "isn't",
+          "spelling": "is not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "stock",
+          "uk": "stɒk",
+          "us": "stɑːk"
+        },
+        {
+          "word": "isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "important",
+          "uk": "ɪmˈpɔːtnt",
+          "us": "ɪmˈpɔːrtnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "However, I do love the self-checkout lanes.",
+      "vietnamese": "Tuy nhiên, tôi rất thích các quầy tự thanh toán.",
+      "audio": "dictation/toeic/practice-10-conversation-2/12.mp3",
+      "pronunciations": [
+        {
+          "word": "However",
+          "uk": "haʊˈevə",
+          "us": "haʊˈevər"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "love",
+          "uk": "lʌv",
+          "us": "lʌv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "self",
+          "uk": "self",
+          "us": "self"
+        },
+        {
+          "word": "checkout",
+          "uk": "ˈtʃekaʊt",
+          "us": "ˈtʃekaʊt"
+        },
+        {
+          "word": "lanes",
+          "uk": "leɪnz",
+          "us": "leɪnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I often visit the store to grab one or two items,",
+      "vietnamese": "Tôi thường ghé cửa hàng để mua một hai món,",
+      "audio": "dictation/toeic/practice-10-conversation-2/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "visit",
+          "uk": "ˈvɪzɪt",
+          "us": "ˈvɪzɪt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "store",
+          "uk": "stɔː",
+          "us": "stɔːr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "grab",
+          "uk": "ɡræb",
+          "us": "ɡræb"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "items",
+          "uk": "ˈaɪtəmz",
+          "us": "ˈaɪtəmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "so I appreciate the efficiency in the new lanes.",
+      "vietnamese": "nên tôi đánh giá cao sự nhanh gọn của các quầy mới.",
+      "audio": "dictation/toeic/practice-10-conversation-2/14.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "appreciate",
+          "uk": "əˈpriːʃieɪt",
+          "us": "əˈpriːʃieɪt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "efficiency",
+          "uk": "ɪˈfɪʃnsi",
+          "us": "ɪˈfɪʃnsi"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "lanes",
+          "uk": "leɪnz",
+          "us": "leɪnz"
+        }
+      ]
+    }
+  ]
+}

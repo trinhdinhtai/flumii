@@ -1,0 +1,718 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 10 - Hội thoại 7",
+  "description": "Máy hủy giấy lại bị kẹt, hai đồng nghiệp bàn chuyện xin mua máy mới.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "The paper shredder is jammed, again!",
+      "vietnamese": "Máy hủy giấy lại bị kẹt nữa rồi!",
+      "audio": "dictation/toeic/practice-10-conversation-7/01.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "paper",
+          "uk": "ˈpeɪpə",
+          "us": "ˈpeɪpɚ"
+        },
+        {
+          "word": "shredder",
+          "uk": "ˈʃredə",
+          "us": "ˈʃredɚ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "jammed",
+          "uk": "dʒæmd",
+          "us": "dʒæmd"
+        },
+        {
+          "word": "again",
+          "uk": "əˈɡen",
+          "us": "əˈɡen"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "Are you serious?",
+      "vietnamese": "Anh nói thật à?",
+      "audio": "dictation/toeic/practice-10-conversation-7/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "serious",
+          "uk": "ˈsɪəriəs",
+          "us": "ˈsɪriəs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "The repairman was just here last week and said it was fixed!",
+      "vietnamese": "Thợ sửa mới đến tuần trước và nói là đã sửa xong mà!",
+      "audio": "dictation/toeic/practice-10-conversation-7/03.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "repairman",
+          "uk": "rɪˈpeəmæn",
+          "us": "rɪˈpermæn"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "fixed",
+          "uk": "fɪkst",
+          "us": "fɪkst"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "I am going to try to fix it myself,",
+      "vietnamese": "Tôi sẽ thử tự sửa,",
+      "audio": "dictation/toeic/practice-10-conversation-7/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "fix",
+          "uk": "fɪks",
+          "us": "fɪks"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "myself",
+          "uk": "maɪˈself",
+          "us": "maɪˈself"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "but I don't have a lot of experience with handiwork.",
+      "vietnamese": "nhưng tôi không có nhiều kinh nghiệm làm mấy việc tay chân.",
+      "audio": "dictation/toeic/practice-10-conversation-7/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "handiwork",
+          "uk": "ˈhændiwɜːk",
+          "us": "ˈhændiwɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "You're kidding.",
+      "vietnamese": "Anh đùa à.",
+      "audio": "dictation/toeic/practice-10-conversation-7/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "kidding",
+          "uk": "ˈkɪdɪŋ",
+          "us": "ˈkɪdɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "They are such complicated machines,",
+      "vietnamese": "Máy đó phức tạp lắm,",
+      "audio": "dictation/toeic/practice-10-conversation-7/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "They are",
+          "spelling": "they're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "complicated",
+          "uk": "ˈkɒmplɪkeɪtɪd",
+          "us": "ˈkɑːmplɪkeɪtɪd"
+        },
+        {
+          "word": "machines",
+          "uk": "məˈʃiːnz",
+          "us": "məˈʃiːnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "you might end up making it worse.",
+      "vietnamese": "có khi anh lại làm nó hỏng thêm.",
+      "audio": "dictation/toeic/practice-10-conversation-7/08.mp3",
+      "pronunciations": [
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "making",
+          "uk": "ˈmeɪkɪŋ",
+          "us": "ˈmeɪkɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "worse",
+          "uk": "wɜːs",
+          "us": "wɜːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "That is a good point.",
+      "vietnamese": "Chị nói cũng đúng.",
+      "audio": "dictation/toeic/practice-10-conversation-7/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That is",
+          "spelling": "that's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "point",
+          "uk": "pɔɪnt",
+          "us": "pɔɪnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "We need to face reality, that this machine is broken.",
+      "vietnamese": "Chúng ta phải chấp nhận thực tế là cái máy này hỏng rồi.",
+      "audio": "dictation/toeic/practice-10-conversation-7/10.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "face",
+          "uk": "feɪs",
+          "us": "feɪs"
+        },
+        {
+          "word": "reality",
+          "uk": "riˈæləti",
+          "us": "riˈæləti"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "machine",
+          "uk": "məˈʃiːn",
+          "us": "məˈʃiːn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "broken",
+          "uk": "ˈbrəʊkən",
+          "us": "ˈbroʊkən"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "It is time to get a new one.",
+      "vietnamese": "Đã đến lúc mua cái mới.",
+      "audio": "dictation/toeic/practice-10-conversation-7/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "It is",
+          "spelling": "it's"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "That sounds expensive.",
+      "vietnamese": "Nghe có vẻ tốn kém đấy.",
+      "audio": "dictation/toeic/practice-10-conversation-7/12.mp3",
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "expensive",
+          "uk": "ɪkˈspensɪv",
+          "us": "ɪkˈspensɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "female",
+      "english": "I don't know if the procurement department will approve the expense.",
+      "vietnamese": "Tôi không biết phòng thu mua có duyệt khoản chi này không.",
+      "audio": "dictation/toeic/practice-10-conversation-7/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "procurement",
+          "uk": "prəˈkjʊəmənt",
+          "us": "proʊˈkjʊrmənt"
+        },
+        {
+          "word": "department",
+          "uk": "dɪˈpɑːtmənt",
+          "us": "dɪˈpɑːrtmənt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "approve",
+          "uk": "əˈpruːv",
+          "us": "əˈpruːv"
+        },
+        {
+          "word": "expense",
+          "uk": "ɪkˈspens",
+          "us": "ɪkˈspens"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Let's make an appeal to management and outline how many problems this causes.",
+      "vietnamese": "Mình hãy đề nghị với ban quản lý và trình bày rõ nó gây ra bao nhiêu vấn đề.",
+      "audio": "dictation/toeic/practice-10-conversation-7/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "appeal",
+          "uk": "əˈpiːl",
+          "us": "əˈpiːl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "management",
+          "uk": "ˈmænɪdʒmənt",
+          "us": "ˈmænɪdʒmənt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "outline",
+          "uk": "ˈaʊtlaɪn",
+          "us": "ˈaʊtlaɪn"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "problems",
+          "uk": "ˈprɒbləmz",
+          "us": "ˈprɑːbləmz"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "causes",
+          "uk": "ˈkɔːzɪz",
+          "us": "ˈkɔːzɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "That might persuade them.",
+      "vietnamese": "Như vậy có thể thuyết phục được họ.",
+      "audio": "dictation/toeic/practice-10-conversation-7/15.mp3",
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "persuade",
+          "uk": "pəˈsweɪd",
+          "us": "pərˈsweɪd"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    }
+  ]
+}
