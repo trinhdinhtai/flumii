@@ -1,0 +1,891 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 3 - Hội thoại 4",
+  "description": "Ba đồng nghiệp bàn chuyện thuê công ty quan hệ công chúng cho dòng sản phẩm mới.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "Hi George, we really need to figure out a strategic communications campaign for our new jeans line.",
+      "vietnamese": "Chào George, chúng ta thực sự cần lên một chiến dịch truyền thông chiến lược cho dòng quần jeans mới.",
+      "audio": "dictation/toeic/practice-3-conversation-4/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "George",
+          "uk": "dʒɔːdʒ",
+          "us": "dʒɔːrdʒ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "figure",
+          "uk": "ˈfɪɡə",
+          "us": "ˈfɪɡjər"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "strategic",
+          "uk": "strəˈtiːdʒɪk",
+          "us": "strəˈtiːdʒɪk"
+        },
+        {
+          "word": "communications",
+          "uk": "kəˌmjuːnɪˈkeɪʃnz",
+          "us": "kəˌmjuːnɪˈkeɪʃnz"
+        },
+        {
+          "word": "campaign",
+          "uk": "kæmˈpeɪn",
+          "us": "kæmˈpeɪn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "jeans",
+          "uk": "dʒiːnz",
+          "us": "dʒiːnz"
+        },
+        {
+          "word": "line",
+          "uk": "laɪn",
+          "us": "laɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "George",
+      "voice": "male",
+      "english": "I agree.",
+      "vietnamese": "Tôi đồng ý.",
+      "audio": "dictation/toeic/practice-3-conversation-4/02.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "agree",
+          "uk": "əˈɡriː",
+          "us": "əˈɡriː"
+        }
+      ]
+    },
+    {
+      "speaker": "George",
+      "voice": "male",
+      "english": "The line has been completed and we are ready to release it,",
+      "vietnamese": "Dòng sản phẩm đã hoàn thiện và chúng ta sẵn sàng ra mắt,",
+      "audio": "dictation/toeic/practice-3-conversation-4/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we are",
+          "spelling": "we're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "line",
+          "uk": "laɪn",
+          "us": "laɪn"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "completed",
+          "uk": "kəmˈpliːtɪd",
+          "us": "kəmˈpliːtɪd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "ready",
+          "uk": "ˈredi",
+          "us": "ˈredi"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "release",
+          "uk": "rɪˈliːs",
+          "us": "rɪˈliːs"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "George",
+      "voice": "male",
+      "english": "so the time has come to hire a public relations agency to oversee the launch.",
+      "vietnamese": "nên đã đến lúc thuê một công ty quan hệ công chúng phụ trách buổi ra mắt.",
+      "audio": "dictation/toeic/practice-3-conversation-4/04.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hire",
+          "uk": "ˈhaɪə",
+          "us": "ˈhaɪər"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "public",
+          "uk": "ˈpʌblɪk",
+          "us": "ˈpʌblɪk"
+        },
+        {
+          "word": "relations",
+          "uk": "rɪˈleɪʃnz",
+          "us": "rɪˈleɪʃnz"
+        },
+        {
+          "word": "agency",
+          "uk": "ˈeɪdʒənsi",
+          "us": "ˈeɪdʒənsi"
+        },
+        {
+          "word": "oversee",
+          "uk": "ˌəʊvəˈsiː",
+          "us": "ˌoʊvərˈsiː"
+        },
+        {
+          "word": "launch",
+          "uk": "lɔːntʃ",
+          "us": "lɔːntʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "I agree, but our budget for advertising is very low for this project.",
+      "vietnamese": "Tôi đồng ý, nhưng ngân sách quảng cáo cho dự án này rất thấp.",
+      "audio": "dictation/toeic/practice-3-conversation-4/05.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "agree",
+          "uk": "əˈɡriː",
+          "us": "əˈɡriː"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "budget",
+          "uk": "ˈbʌdʒɪt",
+          "us": "ˈbʌdʒɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "advertising",
+          "uk": "ˈædvətaɪzɪŋ",
+          "us": "ˈædvərtaɪzɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "low",
+          "uk": "ləʊ",
+          "us": "loʊ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "I am a little bit stressed that we won't be able to afford a company.",
+      "vietnamese": "Tôi hơi lo là chúng ta sẽ không đủ tiền thuê công ty nào.",
+      "audio": "dictation/toeic/practice-3-conversation-4/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        },
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "little",
+          "uk": "ˈlɪtl",
+          "us": "ˈlɪtl"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "stressed",
+          "uk": "strest",
+          "us": "strest"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "afford",
+          "uk": "əˈfɔːd",
+          "us": "əˈfɔːrd"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        }
+      ]
+    },
+    {
+      "speaker": "George",
+      "voice": "male",
+      "english": "Have you reached out to any agencies that are near us for an estimate?",
+      "vietnamese": "Chị đã liên hệ công ty nào gần chúng ta để xin báo giá chưa?",
+      "audio": "dictation/toeic/practice-3-conversation-4/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "reached",
+          "uk": "riːtʃt",
+          "us": "riːtʃt"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "agencies",
+          "uk": "ˈeɪdʒənsiz",
+          "us": "ˈeɪdʒənsiz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "near",
+          "uk": "nɪə",
+          "us": "nɪr"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "estimate",
+          "uk": "ˈestɪmət",
+          "us": "ˈestɪmət"
+        }
+      ]
+    },
+    {
+      "speaker": "George",
+      "voice": "male",
+      "english": "I have worked with an agency called Watergate in the past,",
+      "vietnamese": "Trước đây tôi từng làm việc với một công ty tên là Watergate,",
+      "audio": "dictation/toeic/practice-3-conversation-4/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "worked",
+          "uk": "wɜːkt",
+          "us": "wɝːkt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "agency",
+          "uk": "ˈeɪdʒənsi",
+          "us": "ˈeɪdʒənsi"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "Watergate",
+          "uk": "ˈwɔːtəɡeɪt",
+          "us": "ˈwɔːtərɡeɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "past",
+          "uk": "pɑːst",
+          "us": "pæst"
+        }
+      ]
+    },
+    {
+      "speaker": "George",
+      "voice": "male",
+      "english": "and I remember they were very cost-effective.",
+      "vietnamese": "và tôi nhớ họ rất tiết kiệm chi phí.",
+      "audio": "dictation/toeic/practice-3-conversation-4/09.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "remember",
+          "uk": "rɪˈmembə",
+          "us": "rɪˈmembɚ"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        },
+        {
+          "word": "effective",
+          "uk": "ɪˈfektɪv",
+          "us": "ɪˈfektɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "George",
+      "voice": "male",
+      "english": "The agency did a great job, do you remember, Daniel?",
+      "vietnamese": "Công ty đó làm rất tốt, anh còn nhớ không, Daniel?",
+      "audio": "dictation/toeic/practice-3-conversation-4/10.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "agency",
+          "uk": "ˈeɪdʒənsi",
+          "us": "ˈeɪdʒənsi"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "job",
+          "uk": "dʒɒb",
+          "us": "dʒɑːb"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "remember",
+          "uk": "rɪˈmembə",
+          "us": "rɪˈmembɚ"
+        },
+        {
+          "word": "Daniel",
+          "uk": "ˈdænjəl",
+          "us": "ˈdænjəl"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "voice": "male",
+      "english": "I remember working with them on a lipstick launch.",
+      "vietnamese": "Tôi nhớ đã làm với họ trong đợt ra mắt một dòng son môi.",
+      "audio": "dictation/toeic/practice-3-conversation-4/11.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "remember",
+          "uk": "rɪˈmembə",
+          "us": "rɪˈmembɚ"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lipstick",
+          "uk": "ˈlɪpstɪk",
+          "us": "ˈlɪpstɪk"
+        },
+        {
+          "word": "launch",
+          "uk": "lɔːntʃ",
+          "us": "lɔːntʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "voice": "male",
+      "english": "They were a great match.",
+      "vietnamese": "Họ rất hợp với chúng ta.",
+      "audio": "dictation/toeic/practice-3-conversation-4/12.mp3",
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "match",
+          "uk": "mætʃ",
+          "us": "mætʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "Oh, fantastic!",
+      "vietnamese": "Ồ, tuyệt quá!",
+      "audio": "dictation/toeic/practice-3-conversation-4/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "fantastic",
+          "uk": "fænˈtæstɪk",
+          "us": "fænˈtæstɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "I will reach out to them to see if we can arrange a meeting.",
+      "vietnamese": "Tôi sẽ liên hệ họ xem có thể sắp xếp một buổi gặp không.",
+      "audio": "dictation/toeic/practice-3-conversation-4/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "reach",
+          "uk": "riːtʃ",
+          "us": "riːtʃ"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "arrange",
+          "uk": "əˈreɪndʒ",
+          "us": "əˈreɪndʒ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "Thanks, guys!",
+      "vietnamese": "Cảm ơn hai anh!",
+      "audio": "dictation/toeic/practice-3-conversation-4/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "guys",
+          "uk": "ɡaɪz",
+          "us": "ɡaɪz"
+        }
+      ]
+    }
+  ]
+}

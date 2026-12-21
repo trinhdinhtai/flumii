@@ -1,0 +1,825 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 3 - Hội thoại 1",
+  "description": "Một khách gọi đặt pizza và hỏi chi nhánh có bán loại pizza đặc biệt.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Hi, I'd like to order a large \"Super Supreme\" pizza",
+      "vietnamese": "Chào chị, tôi muốn đặt một chiếc pizza \"Super Supreme\" cỡ lớn",
+      "audio": "dictation/toeic/practice-3-conversation-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "large",
+          "uk": "lɑːdʒ",
+          "us": "lɑːrdʒ"
+        },
+        {
+          "word": "Super",
+          "uk": "ˈsuːpə",
+          "us": "ˈsuːpər"
+        },
+        {
+          "word": "Supreme",
+          "uk": "suːˈpriːm",
+          "us": "suːˈpriːm"
+        },
+        {
+          "word": "pizza",
+          "uk": "ˈpiːtsə",
+          "us": "ˈpiːtsə"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "and a small double pepperoni pizza with extra cheese",
+      "vietnamese": "và một chiếc pizza xúc xích pepperoni gấp đôi cỡ nhỏ thêm phô mai",
+      "audio": "dictation/toeic/practice-3-conversation-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "small",
+          "uk": "smɔːl",
+          "us": "smɑːl"
+        },
+        {
+          "word": "double",
+          "uk": "ˈdʌbl",
+          "us": "ˈdʌbl"
+        },
+        {
+          "word": "pepperoni",
+          "uk": "ˌpepəˈrəʊni",
+          "us": "ˌpepəˈroʊni"
+        },
+        {
+          "word": "pizza",
+          "uk": "ˈpiːtsə",
+          "us": "ˈpiːtsə"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "extra",
+          "uk": "ˈekstrə",
+          "us": "ˈekstrə"
+        },
+        {
+          "word": "cheese",
+          "uk": "tʃiːz",
+          "us": "tʃiːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "and extra jalapeno peppers on both.",
+      "vietnamese": "và thêm ớt jalapeno cho cả hai.",
+      "audio": "dictation/toeic/practice-3-conversation-1/03.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "extra",
+          "uk": "ˈekstrə",
+          "us": "ˈekstrə"
+        },
+        {
+          "word": "jalapeno",
+          "uk": "ˌhæləˈpeɪnjəʊ",
+          "us": "ˌhɑːləˈpeɪnjoʊ"
+        },
+        {
+          "word": "peppers",
+          "uk": "ˈpepəz",
+          "us": "ˈpepərz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "both",
+          "uk": "bəʊθ",
+          "us": "boʊθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I want both pizzas to go, by the way.",
+      "vietnamese": "Nhân tiện, tôi muốn mua cả hai mang về.",
+      "audio": "dictation/toeic/practice-3-conversation-1/04.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "both",
+          "uk": "bəʊθ",
+          "us": "boʊθ"
+        },
+        {
+          "word": "pizzas",
+          "uk": "ˈpiːtsəz",
+          "us": "ˈpiːtsəz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I'm sorry. The \"Super Supreme\" pizza is a specialty offered in certain outlets only.",
+      "vietnamese": "Xin lỗi anh. Pizza \"Super Supreme\" là món đặc biệt chỉ có ở một số chi nhánh.",
+      "audio": "dictation/toeic/practice-3-conversation-1/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Super",
+          "uk": "ˈsuːpə",
+          "us": "ˈsuːpər"
+        },
+        {
+          "word": "Supreme",
+          "uk": "suːˈpriːm",
+          "us": "suːˈpriːm"
+        },
+        {
+          "word": "pizza",
+          "uk": "ˈpiːtsə",
+          "us": "ˈpiːtsə"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "specialty",
+          "uk": "ˈspeʃəlti",
+          "us": "ˈspeʃəlti"
+        },
+        {
+          "word": "offered",
+          "uk": "ˈɒfəd",
+          "us": "ˈɔːfərd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "certain",
+          "uk": "ˈsɜːtn",
+          "us": "ˈsɝːtn"
+        },
+        {
+          "word": "outlets",
+          "uk": "ˈaʊtlets",
+          "us": "ˈaʊtlets"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Would you like to try our new stuffed crust pizza instead?",
+      "vietnamese": "Anh có muốn thử pizza đế nhồi nhân mới của chúng tôi thay thế không?",
+      "audio": "dictation/toeic/practice-3-conversation-1/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "stuffed",
+          "uk": "stʌft",
+          "us": "stʌft"
+        },
+        {
+          "word": "crust",
+          "uk": "krʌst",
+          "us": "krʌst"
+        },
+        {
+          "word": "pizza",
+          "uk": "ˈpiːtsə",
+          "us": "ˈpiːtsə"
+        },
+        {
+          "word": "instead",
+          "uk": "ɪnˈsted",
+          "us": "ɪnˈsted"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "You may choose up to five toppings for just 17.99.",
+      "vietnamese": "Anh có thể chọn tối đa năm loại nhân phủ chỉ với 17,99.",
+      "audio": "dictation/toeic/practice-3-conversation-1/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "five",
+          "spelling": "5"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "choose",
+          "uk": "tʃuːz",
+          "us": "tʃuːz"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "five",
+          "uk": "faɪv",
+          "us": "faɪv"
+        },
+        {
+          "word": "toppings",
+          "uk": "ˈtɒpɪŋz",
+          "us": "ˈtɑːpɪŋz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Thanks, but I've been meaning to try this specialty pizza for a while.",
+      "vietnamese": "Cảm ơn chị, nhưng tôi định thử món pizza đặc biệt này lâu rồi.",
+      "audio": "dictation/toeic/practice-3-conversation-1/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "meaning",
+          "uk": "ˈmiːnɪŋ",
+          "us": "ˈmiːnɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "specialty",
+          "uk": "ˈspeʃəlti",
+          "us": "ˈspeʃəlti"
+        },
+        {
+          "word": "pizza",
+          "uk": "ˈpiːtsə",
+          "us": "ˈpiːtsə"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Could you point me to another outlet that serves it?",
+      "vietnamese": "Chị có thể chỉ giúp tôi chi nhánh khác có bán món này không?",
+      "audio": "dictation/toeic/practice-3-conversation-1/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "point",
+          "uk": "pɔɪnt",
+          "us": "pɔɪnt"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "outlet",
+          "uk": "ˈaʊtlet",
+          "us": "ˈaʊtlet"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "serves",
+          "uk": "sɜːvz",
+          "us": "sɝːvz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I live just outside Steveston Village.",
+      "vietnamese": "Tôi sống ngay ngoài làng Steveston.",
+      "audio": "dictation/toeic/practice-3-conversation-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "live",
+          "uk": "lɪv",
+          "us": "lɪv"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "outside",
+          "uk": "ˌaʊtˈsaɪd",
+          "us": "ˌaʊtˈsaɪd"
+        },
+        {
+          "word": "Steveston",
+          "uk": "ˈstiːvstən",
+          "us": "ˈstiːvstən"
+        },
+        {
+          "word": "Village",
+          "uk": "ˈvɪlɪdʒ",
+          "us": "ˈvɪlɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "No problem. Hold on...",
+      "vietnamese": "Không vấn đề gì. Chờ chút...",
+      "audio": "dictation/toeic/practice-3-conversation-1/11.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "Hold",
+          "uk": "həʊld",
+          "us": "hoʊld"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "uhh, the nearest branch for you is on Moncton Street.",
+      "vietnamese": "à, chi nhánh gần anh nhất là ở phố Moncton.",
+      "audio": "dictation/toeic/practice-3-conversation-1/12.mp3",
+      "pronunciations": [
+        {
+          "word": "uhh",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "nearest",
+          "uk": "ˈnɪərɪst",
+          "us": "ˈnɪrɪst"
+        },
+        {
+          "word": "branch",
+          "uk": "brɑːntʃ",
+          "us": "bræntʃ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Moncton",
+          "uk": "ˈmʌŋktən",
+          "us": "ˈmʌŋktən"
+        },
+        {
+          "word": "Street",
+          "uk": "striːt",
+          "us": "striːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "You might want to call the place first at 888-555-7625.",
+      "vietnamese": "Anh nên gọi trước đến số 888-555-7625.",
+      "audio": "dictation/toeic/practice-3-conversation-1/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        },
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        },
+        {
+          "phrase": "888-555-7625",
+          "spelling": "8885557625"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Better act quickly.",
+      "vietnamese": "Anh nên nhanh tay lên.",
+      "audio": "dictation/toeic/practice-3-conversation-1/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Better",
+          "uk": "ˈbetə",
+          "us": "ˈbetər"
+        },
+        {
+          "word": "act",
+          "uk": "ækt",
+          "us": "ækt"
+        },
+        {
+          "word": "quickly",
+          "uk": "ˈkwɪkli",
+          "us": "ˈkwɪkli"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I heard this outlet sells out fast.",
+      "vietnamese": "Tôi nghe nói chi nhánh này bán hết rất nhanh.",
+      "audio": "dictation/toeic/practice-3-conversation-1/15.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "heard",
+          "uk": "hɜːd",
+          "us": "hɝːd"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "outlet",
+          "uk": "ˈaʊtlet",
+          "us": "ˈaʊtlet"
+        },
+        {
+          "word": "sells",
+          "uk": "selz",
+          "us": "selz"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "fast",
+          "uk": "fɑːst",
+          "us": "fæst"
+        }
+      ]
+    }
+  ]
+}
