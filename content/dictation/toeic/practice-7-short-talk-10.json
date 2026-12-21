@@ -1,0 +1,826 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 7 - Bài nói ngắn 10",
+  "description": "Chuyến bay bị hủy vì bão, một người báo sẽ ở lại Cancun thêm một đêm.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "Hi, this is Sarah.",
+      "vietnamese": "Chào, Sarah đây.",
+      "audio": "dictation/toeic/practice-7-short-talk-10/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Sarah",
+          "uk": "ˈseərə",
+          "us": "ˈserə"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "As you know, I am supposed to be flying home tomorrow,",
+      "vietnamese": "Như bạn biết, mai tôi phải bay về nhà,",
+      "audio": "dictation/toeic/practice-7-short-talk-10/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "As",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "supposed",
+          "uk": "səˈpəʊzd",
+          "us": "səˈpoʊzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "flying",
+          "uk": "ˈflaɪɪŋ",
+          "us": "ˈflaɪɪŋ"
+        },
+        {
+          "word": "home",
+          "uk": "həʊm",
+          "us": "hoʊm"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "but I just got an email that says my flight from Cancun to Miami has been cancelled because of a tropical storm.",
+      "vietnamese": "nhưng tôi vừa nhận email báo chuyến bay từ Cancun đi Miami bị hủy vì một cơn bão nhiệt đới.",
+      "audio": "dictation/toeic/practice-7-short-talk-10/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "cancelled",
+          "spelling": "canceled"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "says",
+          "uk": "sez",
+          "us": "sez"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Cancun",
+          "uk": "kænˈkuːn",
+          "us": "kænˈkuːn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Miami",
+          "uk": "maɪˈæmi",
+          "us": "maɪˈæmi"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "cancelled",
+          "uk": "ˈkænsld",
+          "us": "ˈkænsld"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "tropical",
+          "uk": "ˈtrɒpɪkl",
+          "us": "ˈtrɑːpɪkl"
+        },
+        {
+          "word": "storm",
+          "uk": "stɔːm",
+          "us": "stɔːrm"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "The airline said the soonest I can leave here wouldn't be until tomorrow afternoon.",
+      "vietnamese": "Hãng bay nói sớm nhất tôi cũng phải đến chiều mai mới rời đây được.",
+      "audio": "dictation/toeic/practice-7-short-talk-10/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wouldn't",
+          "spelling": "would not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "airline",
+          "uk": "ˈeəlaɪn",
+          "us": "ˈerlaɪn"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "soonest",
+          "uk": "ˈsuːnɪst",
+          "us": "ˈsuːnɪst"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "leave",
+          "uk": "liːv",
+          "us": "liːv"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "wouldn't",
+          "uk": "ˈwʊdnt",
+          "us": "ˈwʊdnt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "The problem is, if I leave that late, by the time I get to Miami and take the bus to Fort Lauderdale, it will be after midnight.",
+      "vietnamese": "Vấn đề là nếu đi muộn như vậy, đến lúc tới Miami rồi đi xe buýt về Fort Lauderdale thì đã quá nửa đêm.",
+      "audio": "dictation/toeic/practice-7-short-talk-10/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it will",
+          "spelling": "it'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "leave",
+          "uk": "liːv",
+          "us": "liːv"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "late",
+          "uk": "leɪt",
+          "us": "leɪt"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Miami",
+          "uk": "maɪˈæmi",
+          "us": "maɪˈæmi"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "bus",
+          "uk": "bʌs",
+          "us": "bʌs"
+        },
+        {
+          "word": "Fort",
+          "uk": "fɔːt",
+          "us": "fɔːrt"
+        },
+        {
+          "word": "Lauderdale",
+          "uk": "ˈlɔːdədeɪl",
+          "us": "ˈlɑːdɚdeɪl"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "midnight",
+          "uk": "ˈmɪdnaɪt",
+          "us": "ˈmɪdnaɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "Rather than have such a long day, I would rather just stay an additional night in Cancun,",
+      "vietnamese": "Thay vì phải trải qua một ngày dài như vậy, tôi thà ở lại Cancun thêm một đêm,",
+      "audio": "dictation/toeic/practice-7-short-talk-10/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I would",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Rather",
+          "uk": "ˈrɑːðə",
+          "us": "ˈræðər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "stay",
+          "uk": "steɪ",
+          "us": "steɪ"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "additional",
+          "uk": "əˈdɪʃənl",
+          "us": "əˈdɪʃənl"
+        },
+        {
+          "word": "night",
+          "uk": "naɪt",
+          "us": "naɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Cancun",
+          "uk": "kænˈkuːn",
+          "us": "kænˈkuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "and then I can get a morning flight the day after tomorrow.",
+      "vietnamese": "rồi bay chuyến sáng ngày kia.",
+      "audio": "dictation/toeic/practice-7-short-talk-10/07.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "That way, I will arrive in Fort Lauderdale the same evening.",
+      "vietnamese": "Như vậy, tôi sẽ đến Fort Lauderdale ngay tối hôm đó.",
+      "audio": "dictation/toeic/practice-7-short-talk-10/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "arrive",
+          "uk": "əˈraɪv",
+          "us": "əˈraɪv"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Fort",
+          "uk": "fɔːt",
+          "us": "fɔːrt"
+        },
+        {
+          "word": "Lauderdale",
+          "uk": "ˈlɔːdədeɪl",
+          "us": "ˈlɑːdɚdeɪl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "evening",
+          "uk": "ˈiːvnɪŋ",
+          "us": "ˈiːvnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "Cancun has been a blast, so I'm happy to have an extra day.",
+      "vietnamese": "Ở Cancun vui lắm, nên tôi rất vui được thêm một ngày.",
+      "audio": "dictation/toeic/practice-7-short-talk-10/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Cancun",
+          "uk": "kænˈkuːn",
+          "us": "kænˈkuːn"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "blast",
+          "uk": "blɑːst",
+          "us": "blæst"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "happy",
+          "uk": "ˈhæpi",
+          "us": "ˈhæpi"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "extra",
+          "uk": "ˈekstrə",
+          "us": "ˈekstrə"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "We should plan a trip together. I'll talk to you soon!",
+      "vietnamese": "Chúng ta nên lên kế hoạch đi chơi cùng nhau. Nói chuyện sau nhé!",
+      "audio": "dictation/toeic/practice-7-short-talk-10/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "plan",
+          "uk": "plæn",
+          "us": "plæn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "trip",
+          "uk": "trɪp",
+          "us": "trɪp"
+        },
+        {
+          "word": "together",
+          "uk": "təˈɡeðə",
+          "us": "təˈɡeðər"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "soon",
+          "uk": "suːn",
+          "us": "suːn"
+        }
+      ]
+    }
+  ]
+}
