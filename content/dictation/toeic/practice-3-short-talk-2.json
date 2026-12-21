@@ -1,0 +1,580 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 3 - Bài nói ngắn 2",
+  "description": "Tin nhắn thoại của khách hàng báo máy rửa bát mới mua bị lỗi.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Beth",
+      "voice": "female",
+      "english": "Hello, this is Beth Hanson.",
+      "vietnamese": "Xin chào, tôi là Beth Hanson.",
+      "audio": "dictation/toeic/practice-3-short-talk-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Beth",
+          "uk": "beθ",
+          "us": "beθ"
+        },
+        {
+          "word": "Hanson",
+          "uk": "ˈhænsn",
+          "us": "ˈhænsn"
+        }
+      ]
+    },
+    {
+      "speaker": "Beth",
+      "voice": "female",
+      "english": "I purchased a dishwasher at your Maple Valley store yesterday.",
+      "vietnamese": "Hôm qua tôi đã mua một chiếc máy rửa bát ở cửa hàng Maple Valley của các bạn.",
+      "audio": "dictation/toeic/practice-3-short-talk-2/02.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "purchased",
+          "uk": "ˈpɜːtʃəst",
+          "us": "ˈpɜːrtʃəst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "dishwasher",
+          "uk": "ˈdɪʃwɒʃə",
+          "us": "ˈdɪʃwɑːʃər"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "Maple",
+          "uk": "ˈmeɪpl",
+          "us": "ˈmeɪpl"
+        },
+        {
+          "word": "Valley",
+          "uk": "ˈvæli",
+          "us": "ˈvæli"
+        },
+        {
+          "word": "store",
+          "uk": "stɔː",
+          "us": "stɔːr"
+        },
+        {
+          "word": "yesterday",
+          "uk": "ˈjestədeɪ",
+          "us": "ˈjestərdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Beth",
+      "voice": "female",
+      "english": "My son hooked it up,",
+      "vietnamese": "Con trai tôi đã lắp nó,",
+      "audio": "dictation/toeic/practice-3-short-talk-2/03.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "son",
+          "uk": "sʌn",
+          "us": "sʌn"
+        },
+        {
+          "word": "hooked",
+          "uk": "hʊkt",
+          "us": "hʊkt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        }
+      ]
+    },
+    {
+      "speaker": "Beth",
+      "voice": "female",
+      "english": "but something is not working correctly.",
+      "vietnamese": "nhưng có gì đó không hoạt động đúng.",
+      "audio": "dictation/toeic/practice-3-short-talk-2/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "is not",
+          "spelling": "isn't"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "correctly",
+          "uk": "kəˈrektli",
+          "us": "kəˈrektli"
+        }
+      ]
+    },
+    {
+      "speaker": "Beth",
+      "voice": "female",
+      "english": "After turning it on, the machine keeps making a beeping sound,",
+      "vietnamese": "Sau khi bật lên, máy cứ kêu bíp bíp",
+      "audio": "dictation/toeic/practice-3-short-talk-2/05.mp3",
+      "pronunciations": [
+        {
+          "word": "After",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "turning",
+          "uk": "ˈtɜːnɪŋ",
+          "us": "ˈtɝːnɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "machine",
+          "uk": "məˈʃiːn",
+          "us": "məˈʃiːn"
+        },
+        {
+          "word": "keeps",
+          "uk": "kiːps",
+          "us": "kiːps"
+        },
+        {
+          "word": "making",
+          "uk": "ˈmeɪkɪŋ",
+          "us": "ˈmeɪkɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "beeping",
+          "uk": "ˈbiːpɪŋ",
+          "us": "ˈbiːpɪŋ"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Beth",
+      "voice": "female",
+      "english": "and displaying a \"P21\" error code.",
+      "vietnamese": "và hiện mã lỗi \"P21\".",
+      "audio": "dictation/toeic/practice-3-short-talk-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "displaying",
+          "uk": "dɪˈspleɪɪŋ",
+          "us": "dɪˈspleɪɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "P21",
+          "uk": "ˌpiːˌtwentiˈwʌn",
+          "us": "ˌpiːˌtwentiˈwʌn"
+        },
+        {
+          "word": "error",
+          "uk": "ˈerə",
+          "us": "ˈerər"
+        },
+        {
+          "word": "code",
+          "uk": "kəʊd",
+          "us": "koʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Beth",
+      "voice": "female",
+      "english": "Do you have someone available to come and look at it?",
+      "vietnamese": "Các bạn có ai đến xem giúp được không?",
+      "audio": "dictation/toeic/practice-3-short-talk-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "someone",
+          "uk": "ˈsʌmwʌn",
+          "us": "ˈsʌmwʌn"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Beth",
+      "voice": "female",
+      "english": "I'm not going to be able to bring it back to the store.",
+      "vietnamese": "Tôi sẽ không thể mang nó trở lại cửa hàng.",
+      "audio": "dictation/toeic/practice-3-short-talk-2/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "bring",
+          "uk": "brɪŋ",
+          "us": "brɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "store",
+          "uk": "stɔː",
+          "us": "stɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Beth",
+      "voice": "female",
+      "english": "One of the reasons I bought it was because of the warranty that was included.",
+      "vietnamese": "Một trong những lý do tôi mua nó là vì có kèm bảo hành.",
+      "audio": "dictation/toeic/practice-3-short-talk-2/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "reasons",
+          "uk": "ˈriːznz",
+          "us": "ˈriːznz"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "bought",
+          "uk": "bɔːt",
+          "us": "bɑːt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "warranty",
+          "uk": "ˈwɒrənti",
+          "us": "ˈwɔːrənti"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "included",
+          "uk": "ɪnˈkluːdɪd",
+          "us": "ɪnˈkluːdɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Beth",
+      "voice": "female",
+      "english": "Please call me back on 7482291.",
+      "vietnamese": "Vui lòng gọi lại cho tôi theo số 7482291.",
+      "audio": "dictation/toeic/practice-3-short-talk-2/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Beth",
+      "voice": "female",
+      "english": "I look forward to hearing from you.",
+      "vietnamese": "Tôi mong sớm nhận được phản hồi.",
+      "audio": "dictation/toeic/practice-3-short-talk-2/11.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "forward",
+          "uk": "ˈfɔːwəd",
+          "us": "ˈfɔːrwərd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hearing",
+          "uk": "ˈhɪərɪŋ",
+          "us": "ˈhɪrɪŋ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    }
+  ]
+}
