@@ -46,4 +46,13 @@ pnpm dictation upload ielts/cam21-test-1-part-1
 
 Đưa audio lên `dictation/<collection>/<slug>/NN.mp3`, đúng các key file bài ghi. Cần `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` trong môi trường hoặc `.env` ở gốc; hoặc chỉ file khác bằng `--env <file>` (lặp lại được, file sau thắng). File nào lỗi thì chạy lại.
 
-Sau đó `pnpm db:import-dictation` để đưa bài vào database.
+## 5. Đưa bài vào database
+
+```sh
+pnpm db:import-dictation
+pnpm db:measure-dictation-audio
+```
+
+Lệnh đầu đưa bài vào database. Lệnh sau tải audio của từng câu từ R2 về để đo độ dài: thiếu bước này thì thẻ bài không hiện số phút, vì một bài chỉ có số phút khi mọi câu đã được đo. Câu nào đo lỗi thì chạy lại lệnh sau.
+
+Cả hai lệnh ghi vào database của `DATABASE_URL`. Biến này lấy từ môi trường trước, rồi mới tới `apps/web/.env` (hoặc file `DOTENV_CONFIG_PATH` chỉ tới). Muốn ghi vào database khác thì đặt `DATABASE_URL` trong môi trường; nếu URL có `&` thì nhớ để trong ngoặc kép.
