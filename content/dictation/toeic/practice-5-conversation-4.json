@@ -1,0 +1,776 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 5 - Hội thoại 4",
+  "description": "Hai người bạn bàn về đợt giảm giá trực tuyến và chiếc máy ảnh muốn mua.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "Hey, Alex, have you heard?",
+      "vietnamese": "Này Alex, cậu nghe tin chưa?",
+      "audio": "dictation/toeic/practice-5-conversation-4/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hey",
+          "uk": "heɪ",
+          "us": "heɪ"
+        },
+        {
+          "word": "Alex",
+          "uk": "ˈælɪks",
+          "us": "ˈælɪks"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "heard",
+          "uk": "hɜːd",
+          "us": "hɝːd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "GreenValley Electronics is having a huge online sale tomorrow.",
+      "vietnamese": "Ngày mai GreenValley Electronics có đợt giảm giá trực tuyến lớn.",
+      "audio": "dictation/toeic/practice-5-conversation-4/02.mp3",
+      "pronunciations": [
+        {
+          "word": "GreenValley",
+          "uk": "ˌɡriːnˈvæli",
+          "us": "ˌɡriːnˈvæli"
+        },
+        {
+          "word": "Electronics",
+          "uk": "ɪˌlekˈtrɒnɪks",
+          "us": "ɪˌlekˈtrɑːnɪks"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "having",
+          "uk": "ˈhævɪŋ",
+          "us": "ˈhævɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "huge",
+          "uk": "hjuːdʒ",
+          "us": "hjuːdʒ"
+        },
+        {
+          "word": "online",
+          "uk": "ˌɒnˈlaɪn",
+          "us": "ˌɑːnˈlaɪn"
+        },
+        {
+          "word": "sale",
+          "uk": "seɪl",
+          "us": "seɪl"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "Aren't you looking to buy a camera?",
+      "vietnamese": "Không phải cậu đang muốn mua máy ảnh sao?",
+      "audio": "dictation/toeic/practice-5-conversation-4/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Aren't",
+          "spelling": "Are not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Aren't",
+          "uk": "ɑːnt",
+          "us": "ɑːrnt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "buy",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "camera",
+          "uk": "ˈkæmərə",
+          "us": "ˈkæmərə"
+        }
+      ]
+    },
+    {
+      "speaker": "Alex",
+      "voice": "female",
+      "english": "Oh, really?",
+      "vietnamese": "Ồ, thật à?",
+      "audio": "dictation/toeic/practice-5-conversation-4/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Alex",
+      "voice": "female",
+      "english": "I have my eyes on the Fujiwa Alpha 800,",
+      "vietnamese": "Mình đang để mắt đến chiếc Fujiwa Alpha 800,",
+      "audio": "dictation/toeic/practice-5-conversation-4/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "eyes",
+          "uk": "aɪz",
+          "us": "aɪz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Fujiwa",
+          "uk": "fuːˈdʒiːwə",
+          "us": "fuːˈdʒiːwə"
+        },
+        {
+          "word": "Alpha",
+          "uk": "ˈælfə",
+          "us": "ˈælfə"
+        }
+      ]
+    },
+    {
+      "speaker": "Alex",
+      "voice": "female",
+      "english": "but I can't seem to decide without seeing it in person.",
+      "vietnamese": "nhưng không được xem tận mắt thì mình chẳng quyết được.",
+      "audio": "dictation/toeic/practice-5-conversation-4/06.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "seem",
+          "uk": "siːm",
+          "us": "siːm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "decide",
+          "uk": "dɪˈsaɪd",
+          "us": "dɪˈsaɪd"
+        },
+        {
+          "word": "without",
+          "uk": "wɪˈðaʊt",
+          "us": "wɪˈðaʊt"
+        },
+        {
+          "word": "seeing",
+          "uk": "ˈsiːɪŋ",
+          "us": "ˈsiːɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "person",
+          "uk": "ˈpɜːsn",
+          "us": "ˈpɝːsn"
+        }
+      ]
+    },
+    {
+      "speaker": "Alex",
+      "voice": "female",
+      "english": "I wonder if this supplier offers the same deals at its physical locations.",
+      "vietnamese": "Không biết nhà cung cấp này có ưu đãi tương tự ở các cửa hàng thực tế không.",
+      "audio": "dictation/toeic/practice-5-conversation-4/07.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "wonder",
+          "uk": "ˈwʌndə",
+          "us": "ˈwʌndər"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "supplier",
+          "uk": "səˈplaɪə",
+          "us": "səˈplaɪər"
+        },
+        {
+          "word": "offers",
+          "uk": "ˈɒfəz",
+          "us": "ˈɔːfərz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "deals",
+          "uk": "diːlz",
+          "us": "diːlz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "physical",
+          "uk": "ˈfɪzɪkl",
+          "us": "ˈfɪzɪkl"
+        },
+        {
+          "word": "locations",
+          "uk": "ləʊˈkeɪʃnz",
+          "us": "loʊˈkeɪʃnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "Hmm... I'm not sure either.",
+      "vietnamese": "Hừm... Mình cũng không chắc.",
+      "audio": "dictation/toeic/practice-5-conversation-4/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hmm",
+          "uk": "hm",
+          "us": "hm"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "either",
+          "uk": "ˈaɪðə",
+          "us": "ˈiːðər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "But I did see the camera you're looking for at one of the company's brick-and-mortar stores while I was there.",
+      "vietnamese": "Nhưng mình đã thấy chiếc máy ảnh cậu tìm ở một cửa hàng thực tế của công ty đó khi mình ghé qua.",
+      "audio": "dictation/toeic/practice-5-conversation-4/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "camera",
+          "uk": "ˈkæmərə",
+          "us": "ˈkæmərə"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "company's",
+          "uk": "ˈkʌmpəniz",
+          "us": "ˈkʌmpəniz"
+        },
+        {
+          "word": "brick",
+          "uk": "brɪk",
+          "us": "brɪk"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "mortar",
+          "uk": "ˈmɔːtə",
+          "us": "ˈmɔːrtər"
+        },
+        {
+          "word": "stores",
+          "uk": "stɔːz",
+          "us": "stɔːrz"
+        },
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "It's this new model that was launched just last week, isn't it?",
+      "vietnamese": "Đó là mẫu mới vừa ra mắt tuần trước, đúng không?",
+      "audio": "dictation/toeic/practice-5-conversation-4/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "isn't",
+          "spelling": "is not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "model",
+          "uk": "ˈmɒdl",
+          "us": "ˈmɑːdl"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "launched",
+          "uk": "lɔːntʃt",
+          "us": "lɔːntʃt"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        },
+        {
+          "word": "isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "Why don't you give this store a call and find out?",
+      "vietnamese": "Sao cậu không gọi cho cửa hàng đó hỏi thử?",
+      "audio": "dictation/toeic/practice-5-conversation-4/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "store",
+          "uk": "stɔː",
+          "us": "stɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Alex",
+      "voice": "female",
+      "english": "Right, but I think I'll just drop by this afternoon.",
+      "vietnamese": "Ừ, nhưng chắc chiều nay mình ghé qua luôn.",
+      "audio": "dictation/toeic/practice-5-conversation-4/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "drop",
+          "uk": "drɒp",
+          "us": "drɑːp"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Alex",
+      "voice": "female",
+      "english": "I can't wait to test out the camera.",
+      "vietnamese": "Mình nóng lòng muốn thử chiếc máy ảnh đó quá.",
+      "audio": "dictation/toeic/practice-5-conversation-4/13.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "wait",
+          "uk": "weɪt",
+          "us": "weɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "test",
+          "uk": "test",
+          "us": "test"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "camera",
+          "uk": "ˈkæmərə",
+          "us": "ˈkæmərə"
+        }
+      ]
+    }
+  ]
+}

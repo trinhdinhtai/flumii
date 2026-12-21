@@ -1,0 +1,803 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 5 - Hội thoại 5",
+  "description": "Một khách hàng than phiền về dịch vụ truyền hình cáp chưa được lắp đặt.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "It's been a month since I subscribed to Phenix Stream,",
+      "vietnamese": "Đã một tháng kể từ khi tôi đăng ký Phenix Stream,",
+      "audio": "dictation/toeic/practice-5-conversation-5/01.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "subscribed",
+          "uk": "səbˈskraɪbd",
+          "us": "səbˈskraɪbd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Phenix",
+          "uk": "ˈfiːnɪks",
+          "us": "ˈfiːnɪks"
+        },
+        {
+          "word": "Stream",
+          "uk": "striːm",
+          "us": "striːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "but I still can't have it installed.",
+      "vietnamese": "mà vẫn chưa được lắp đặt.",
+      "audio": "dictation/toeic/practice-5-conversation-5/02.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "installed",
+          "uk": "ɪnˈstɔːld",
+          "us": "ɪnˈstɔːld"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "It's so frustrating!",
+      "vietnamese": "Bực mình quá!",
+      "audio": "dictation/toeic/practice-5-conversation-5/03.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "frustrating",
+          "uk": "frʌˈstreɪtɪŋ",
+          "us": "ˈfrʌstreɪtɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "I really should've read the online reviews of this cable service provider closely.",
+      "vietnamese": "Lẽ ra tôi phải đọc kỹ các đánh giá trên mạng về nhà cung cấp truyền hình cáp này.",
+      "audio": "dictation/toeic/practice-5-conversation-5/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "should've",
+          "spelling": "should have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "should've",
+          "uk": "ˈʃʊdəv",
+          "us": "ˈʃʊdəv"
+        },
+        {
+          "word": "read",
+          "uk": "riːd",
+          "us": "riːd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "online",
+          "uk": "ˌɒnˈlaɪn",
+          "us": "ˌɑːnˈlaɪn"
+        },
+        {
+          "word": "reviews",
+          "uk": "rɪˈvjuːz",
+          "us": "rɪˈvjuːz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "cable",
+          "uk": "ˈkeɪbl",
+          "us": "ˈkeɪbl"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "provider",
+          "uk": "prəˈvaɪdə",
+          "us": "prəˈvaɪdər"
+        },
+        {
+          "word": "closely",
+          "uk": "ˈkləʊsli",
+          "us": "ˈkloʊsli"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "male",
+      "english": "That's outrageous.",
+      "vietnamese": "Thật quá đáng.",
+      "audio": "dictation/toeic/practice-5-conversation-5/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "outrageous",
+          "uk": "aʊtˈreɪdʒəs",
+          "us": "aʊtˈreɪdʒəs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "male",
+      "english": "It shouldn't take this long to get your cable TV set up.",
+      "vietnamese": "Lắp truyền hình cáp không lẽ lại lâu như vậy.",
+      "audio": "dictation/toeic/practice-5-conversation-5/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "shouldn't",
+          "spelling": "should not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "shouldn't",
+          "uk": "ˈʃʊdnt",
+          "us": "ˈʃʊdnt"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "cable",
+          "uk": "ˈkeɪbl",
+          "us": "ˈkeɪbl"
+        },
+        {
+          "word": "TV",
+          "uk": "ˌtiːˈviː",
+          "us": "ˌtiːˈviː"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "male",
+      "english": "Have you tried the company's customer hotline?",
+      "vietnamese": "Chị đã gọi đường dây nóng chăm sóc khách hàng của công ty chưa?",
+      "audio": "dictation/toeic/practice-5-conversation-5/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "tried",
+          "uk": "traɪd",
+          "us": "traɪd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "company's",
+          "uk": "ˈkʌmpəniz",
+          "us": "ˈkʌmpəniz"
+        },
+        {
+          "word": "customer",
+          "uk": "ˈkʌstəmə",
+          "us": "ˈkʌstəmər"
+        },
+        {
+          "word": "hotline",
+          "uk": "ˈhɒtlaɪn",
+          "us": "ˈhɑːtlaɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "Yeah, just this morning.",
+      "vietnamese": "Rồi, ngay sáng nay.",
+      "audio": "dictation/toeic/practice-5-conversation-5/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "But the agent said they no longer provide professional installation;",
+      "vietnamese": "Nhưng nhân viên nói họ không còn cung cấp dịch vụ lắp đặt tận nơi nữa;",
+      "audio": "dictation/toeic/practice-5-conversation-5/09.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "agent",
+          "uk": "ˈeɪdʒənt",
+          "us": "ˈeɪdʒənt"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "longer",
+          "uk": "ˈlɒŋɡə",
+          "us": "ˈlɔːŋɡər"
+        },
+        {
+          "word": "provide",
+          "uk": "prəˈvaɪd",
+          "us": "prəˈvaɪd"
+        },
+        {
+          "word": "professional",
+          "uk": "prəˈfeʃənl",
+          "us": "prəˈfeʃənl"
+        },
+        {
+          "word": "installation",
+          "uk": "ˌɪnstəˈleɪʃn",
+          "us": "ˌɪnstəˈleɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "instead, a technician will guide me through the installation steps over the phone.",
+      "vietnamese": "thay vào đó, kỹ thuật viên sẽ hướng dẫn tôi các bước lắp đặt qua điện thoại.",
+      "audio": "dictation/toeic/practice-5-conversation-5/10.mp3",
+      "pronunciations": [
+        {
+          "word": "instead",
+          "uk": "ɪnˈsted",
+          "us": "ɪnˈsted"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "technician",
+          "uk": "tekˈnɪʃn",
+          "us": "tekˈnɪʃn"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "guide",
+          "uk": "ɡaɪd",
+          "us": "ɡaɪd"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "through",
+          "uk": "θruː",
+          "us": "θruː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "installation",
+          "uk": "ˌɪnstəˈleɪʃn",
+          "us": "ˌɪnstəˈleɪʃn"
+        },
+        {
+          "word": "steps",
+          "uk": "steps",
+          "us": "steps"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "phone",
+          "uk": "fəʊn",
+          "us": "foʊn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "female",
+      "english": "That is just absurd.",
+      "vietnamese": "Thật là vô lý.",
+      "audio": "dictation/toeic/practice-5-conversation-5/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That is",
+          "spelling": "that's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "absurd",
+          "uk": "əbˈsɜːd",
+          "us": "əbˈsɜːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "male",
+      "english": "Well, I've been telling you to switch to Tik TV.",
+      "vietnamese": "Tôi đã bảo chị chuyển sang Tik TV mà.",
+      "audio": "dictation/toeic/practice-5-conversation-5/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "telling",
+          "uk": "ˈtelɪŋ",
+          "us": "ˈtelɪŋ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "switch",
+          "uk": "swɪtʃ",
+          "us": "swɪtʃ"
+        },
+        {
+          "word": "Tik",
+          "uk": "tɪk",
+          "us": "tɪk"
+        },
+        {
+          "word": "TV",
+          "uk": "ˌtiːˈviː",
+          "us": "ˌtiːˈviː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "male",
+      "english": "It's an online streaming service,",
+      "vietnamese": "Đó là dịch vụ xem truyền hình trực tuyến,",
+      "audio": "dictation/toeic/practice-5-conversation-5/13.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "online",
+          "uk": "ˌɒnˈlaɪn",
+          "us": "ˌɑːnˈlaɪn"
+        },
+        {
+          "word": "streaming",
+          "uk": "ˈstriːmɪŋ",
+          "us": "ˈstriːmɪŋ"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "male",
+      "english": "so no installation is required.",
+      "vietnamese": "nên không cần lắp đặt gì cả.",
+      "audio": "dictation/toeic/practice-5-conversation-5/14.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "installation",
+          "uk": "ˌɪnstəˈleɪʃn",
+          "us": "ˌɪnstəˈleɪʃn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "required",
+          "uk": "rɪˈkwaɪəd",
+          "us": "rɪˈkwaɪərd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "male",
+      "english": "It also offers a huge selection of on-demand programs.",
+      "vietnamese": "Nó còn có rất nhiều chương trình xem theo yêu cầu.",
+      "audio": "dictation/toeic/practice-5-conversation-5/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "programs",
+          "spelling": "programmes"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "offers",
+          "uk": "ˈɒfəz",
+          "us": "ˈɔːfərz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "huge",
+          "uk": "hjuːdʒ",
+          "us": "hjuːdʒ"
+        },
+        {
+          "word": "selection",
+          "uk": "sɪˈlekʃn",
+          "us": "sɪˈlekʃn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "demand",
+          "uk": "dɪˈmɑːnd",
+          "us": "dɪˈmænd"
+        },
+        {
+          "word": "programs",
+          "uk": "ˈprəʊɡræmz",
+          "us": "ˈproʊɡræmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 2",
+      "voice": "male",
+      "english": "Here, let me write down its web address for you.",
+      "vietnamese": "Đây, để tôi viết địa chỉ trang web cho chị.",
+      "audio": "dictation/toeic/practice-5-conversation-5/16.mp3",
+      "pronunciations": [
+        {
+          "word": "Here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "write",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "web",
+          "uk": "web",
+          "us": "web"
+        },
+        {
+          "word": "address",
+          "uk": "əˈdres",
+          "us": "əˈdres"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    }
+  ]
+}

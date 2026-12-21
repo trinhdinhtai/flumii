@@ -1,0 +1,792 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 5 - Hội thoại 7",
+  "description": "Nhân viên cửa hàng điện máy hướng dẫn khách sửa máy lọc không khí qua điện thoại.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Leonard",
+      "voice": "male",
+      "english": "Dreamer Home Appliances.",
+      "vietnamese": "Dreamer Home Appliances xin nghe.",
+      "audio": "dictation/toeic/practice-5-conversation-7/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Dreamer",
+          "uk": "ˈdriːmə",
+          "us": "ˈdriːmər"
+        },
+        {
+          "word": "Home",
+          "uk": "həʊm",
+          "us": "hoʊm"
+        },
+        {
+          "word": "Appliances",
+          "uk": "əˈplaɪənsɪz",
+          "us": "əˈplaɪənsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Leonard",
+      "voice": "male",
+      "english": "This is Leonard speaking.",
+      "vietnamese": "Tôi là Leonard.",
+      "audio": "dictation/toeic/practice-5-conversation-7/02.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Leonard",
+          "uk": "ˈlenəd",
+          "us": "ˈlenərd"
+        },
+        {
+          "word": "speaking",
+          "uk": "ˈspiːkɪŋ",
+          "us": "ˈspiːkɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Leonard",
+      "voice": "male",
+      "english": "How can I help you?",
+      "vietnamese": "Tôi có thể giúp gì cho chị?",
+      "audio": "dictation/toeic/practice-5-conversation-7/03.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Oh, hi.",
+      "vietnamese": "Ồ, chào anh.",
+      "audio": "dictation/toeic/practice-5-conversation-7/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I bought a Philis Brand air purifier from you.",
+      "vietnamese": "Tôi đã mua một máy lọc không khí hiệu Philis ở cửa hàng anh.",
+      "audio": "dictation/toeic/practice-5-conversation-7/05.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "bought",
+          "uk": "bɔːt",
+          "us": "bɑːt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "Philis",
+          "uk": "ˈfɪlɪs",
+          "us": "ˈfɪlɪs"
+        },
+        {
+          "word": "Brand",
+          "uk": "brænd",
+          "us": "brænd"
+        },
+        {
+          "word": "air",
+          "uk": "eə",
+          "us": "er"
+        },
+        {
+          "word": "purifier",
+          "uk": "ˈpjʊərɪfaɪə",
+          "us": "ˈpjʊrɪfaɪər"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "The model number is AP1105.",
+      "vietnamese": "Mã sản phẩm là AP1105.",
+      "audio": "dictation/toeic/practice-5-conversation-7/06.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "model",
+          "uk": "ˈmɒdl",
+          "us": "ˈmɑːdl"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "AP1105",
+          "uk": "ˌeɪˌpiːˌeləvnˈəʊfaɪv",
+          "us": "ˌeɪˌpiːˌeləvnˈoʊfaɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "The control panel is unresponsive.",
+      "vietnamese": "Bảng điều khiển không phản hồi.",
+      "audio": "dictation/toeic/practice-5-conversation-7/07.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "control",
+          "uk": "kənˈtrəʊl",
+          "us": "kənˈtroʊl"
+        },
+        {
+          "word": "panel",
+          "uk": "ˈpænl",
+          "us": "ˈpænl"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "unresponsive",
+          "uk": "ˌʌnrɪˈspɒnsɪv",
+          "us": "ˌʌnrɪˈspɑːnsɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I tried unplugging the power cord and plugging it back in,",
+      "vietnamese": "Tôi đã thử rút dây nguồn rồi cắm lại,",
+      "audio": "dictation/toeic/practice-5-conversation-7/08.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "tried",
+          "uk": "traɪd",
+          "us": "traɪd"
+        },
+        {
+          "word": "unplugging",
+          "uk": "ʌnˈplʌɡɪŋ",
+          "us": "ʌnˈplʌɡɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "power",
+          "uk": "ˈpaʊə",
+          "us": "ˈpaʊər"
+        },
+        {
+          "word": "cord",
+          "uk": "kɔːd",
+          "us": "kɔːrd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "plugging",
+          "uk": "ˈplʌɡɪŋ",
+          "us": "ˈplʌɡɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "but it just won't power on.",
+      "vietnamese": "nhưng nó vẫn không bật lên được.",
+      "audio": "dictation/toeic/practice-5-conversation-7/09.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "power",
+          "uk": "ˈpaʊə",
+          "us": "ˈpaʊər"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Leonard",
+      "voice": "male",
+      "english": "Don't worry, let's figure it out.",
+      "vietnamese": "Chị đừng lo, chúng ta cùng tìm cách nhé.",
+      "audio": "dictation/toeic/practice-5-conversation-7/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Don't",
+          "spelling": "Do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "worry",
+          "uk": "ˈwʌri",
+          "us": "ˈwɝːi"
+        },
+        {
+          "word": "let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "figure",
+          "uk": "ˈfɪɡə",
+          "us": "ˈfɪɡjər"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Leonard",
+      "voice": "male",
+      "english": "Umm... First, insert the filters in the air purifier housing,",
+      "vietnamese": "Ừm... Trước tiên, lắp các tấm lọc vào khoang máy lọc không khí,",
+      "audio": "dictation/toeic/practice-5-conversation-7/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "First",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Umm",
+          "uk": "əm",
+          "us": "əm"
+        },
+        {
+          "word": "First",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "insert",
+          "uk": "ɪnˈsɜːt",
+          "us": "ɪnˈsɜːrt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "filters",
+          "uk": "ˈfɪltəz",
+          "us": "ˈfɪltərz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "air",
+          "uk": "eə",
+          "us": "er"
+        },
+        {
+          "word": "purifier",
+          "uk": "ˈpjʊərɪfaɪə",
+          "us": "ˈpjʊrɪfaɪər"
+        },
+        {
+          "word": "housing",
+          "uk": "ˈhaʊzɪŋ",
+          "us": "ˈhaʊzɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Leonard",
+      "voice": "male",
+      "english": "and then replace the front grille.",
+      "vietnamese": "rồi lắp lại tấm lưới phía trước.",
+      "audio": "dictation/toeic/practice-5-conversation-7/12.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "replace",
+          "uk": "rɪˈpleɪs",
+          "us": "rɪˈpleɪs"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "front",
+          "uk": "frʌnt",
+          "us": "frʌnt"
+        },
+        {
+          "word": "grille",
+          "uk": "ɡrɪl",
+          "us": "ɡrɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Leonard",
+      "voice": "male",
+      "english": "Note that you should fix it in place by twisting it.",
+      "vietnamese": "Lưu ý là chị phải vặn để cố định nó lại.",
+      "audio": "dictation/toeic/practice-5-conversation-7/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Note",
+          "uk": "nəʊt",
+          "us": "noʊt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "fix",
+          "uk": "fɪks",
+          "us": "fɪks"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "twisting",
+          "uk": "ˈtwɪstɪŋ",
+          "us": "ˈtwɪstɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Leonard",
+      "voice": "male",
+      "english": "Next, press and hold the reset button for 5 seconds",
+      "vietnamese": "Tiếp theo, nhấn giữ nút reset trong 5 giây",
+      "audio": "dictation/toeic/practice-5-conversation-7/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "5",
+          "spelling": "five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "press",
+          "uk": "pres",
+          "us": "pres"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "hold",
+          "uk": "həʊld",
+          "us": "hoʊld"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "reset",
+          "uk": "ˌriːˈset",
+          "us": "ˌriːˈset"
+        },
+        {
+          "word": "button",
+          "uk": "ˈbʌtn",
+          "us": "ˈbʌtn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "seconds",
+          "uk": "ˈsekəndz",
+          "us": "ˈsekəndz"
+        }
+      ]
+    },
+    {
+      "speaker": "Leonard",
+      "voice": "male",
+      "english": "to reset the filter lifetime counter.",
+      "vietnamese": "để đặt lại bộ đếm tuổi thọ tấm lọc.",
+      "audio": "dictation/toeic/practice-5-conversation-7/15.mp3",
+      "pronunciations": [
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "reset",
+          "uk": "ˌriːˈset",
+          "us": "ˌriːˈset"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "filter",
+          "uk": "ˈfɪltə",
+          "us": "ˈfɪltər"
+        },
+        {
+          "word": "lifetime",
+          "uk": "ˈlaɪftaɪm",
+          "us": "ˈlaɪftaɪm"
+        },
+        {
+          "word": "counter",
+          "uk": "ˈkaʊntə",
+          "us": "ˈkaʊntər"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Oh, it worked!",
+      "vietnamese": "Ồ, được rồi!",
+      "audio": "dictation/toeic/practice-5-conversation-7/16.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "worked",
+          "uk": "wɜːkt",
+          "us": "wɝːkt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I can't believe I missed the last step.",
+      "vietnamese": "Không thể tin là tôi bỏ sót bước cuối.",
+      "audio": "dictation/toeic/practice-5-conversation-7/17.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "believe",
+          "uk": "bɪˈliːv",
+          "us": "bɪˈliːv"
+        },
+        {
+          "word": "missed",
+          "uk": "mɪst",
+          "us": "mɪst"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "step",
+          "uk": "step",
+          "us": "step"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I should've read the manual in the first place.",
+      "vietnamese": "Lẽ ra tôi nên đọc sách hướng dẫn ngay từ đầu.",
+      "audio": "dictation/toeic/practice-5-conversation-7/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "should've",
+          "spelling": "should have"
+        },
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "should've",
+          "uk": "ˈʃʊdəv",
+          "us": "ˈʃʊdəv"
+        },
+        {
+          "word": "read",
+          "uk": "riːd",
+          "us": "riːd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "manual",
+          "uk": "ˈmænjuəl",
+          "us": "ˈmænjuəl"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Thanks so much.",
+      "vietnamese": "Cảm ơn anh rất nhiều.",
+      "audio": "dictation/toeic/practice-5-conversation-7/19.mp3",
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        }
+      ]
+    }
+  ]
+}

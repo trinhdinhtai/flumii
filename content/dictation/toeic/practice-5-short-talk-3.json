@@ -1,0 +1,689 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 5 - Bài nói ngắn 3",
+  "description": "Tin nhắn thoại của cửa hàng nội thất báo mẫu bàn khách đặt không có hàng.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Tim",
+      "voice": "male",
+      "english": "Hi, good afternoon Brittany.",
+      "vietnamese": "Chào chị Brittany, chúc chị buổi chiều tốt lành.",
+      "audio": "dictation/toeic/practice-5-short-talk-3/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        },
+        {
+          "word": "Brittany",
+          "uk": "ˈbrɪtəni",
+          "us": "ˈbrɪtəni"
+        }
+      ]
+    },
+    {
+      "speaker": "Tim",
+      "voice": "male",
+      "english": "This is Tim Thompson from Cheshire Discount Furniture.",
+      "vietnamese": "Tôi là Tim Thompson ở cửa hàng Cheshire Discount Furniture.",
+      "audio": "dictation/toeic/practice-5-short-talk-3/02.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Tim",
+          "uk": "tɪm",
+          "us": "tɪm"
+        },
+        {
+          "word": "Thompson",
+          "uk": "ˈtɒmsən",
+          "us": "ˈtɑːmsən"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Cheshire",
+          "uk": "ˈtʃeʃə",
+          "us": "ˈtʃeʃər"
+        },
+        {
+          "word": "Discount",
+          "uk": "ˈdɪskaʊnt",
+          "us": "ˈdɪskaʊnt"
+        },
+        {
+          "word": "Furniture",
+          "uk": "ˈfɜːnɪtʃə",
+          "us": "ˈfɝːnɪtʃɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tim",
+      "voice": "male",
+      "english": "I am sorry to let you know that we aren't able to get the desks you wanted for your office.",
+      "vietnamese": "Rất tiếc phải báo với chị là chúng tôi không thể lấy được những chiếc bàn chị muốn cho văn phòng.",
+      "audio": "dictation/toeic/practice-5-short-talk-3/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        },
+        {
+          "phrase": "aren't",
+          "spelling": "are not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "aren't",
+          "uk": "ɑːnt",
+          "us": "ɑːrnt"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "desks",
+          "uk": "desks",
+          "us": "desks"
+        },
+        {
+          "word": "wanted",
+          "uk": "ˈwɒntɪd",
+          "us": "ˈwɑːntɪd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Tim",
+      "voice": "male",
+      "english": "Unfortunately, when I ordered them,",
+      "vietnamese": "Không may là khi tôi đặt hàng,",
+      "audio": "dictation/toeic/practice-5-short-talk-3/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Unfortunately",
+          "uk": "ʌnˈfɔːtʃənətli",
+          "us": "ʌnˈfɔːrtʃənətli"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "ordered",
+          "uk": "ˈɔːdəd",
+          "us": "ˈɔːrdərd"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    },
+    {
+      "speaker": "Tim",
+      "voice": "male",
+      "english": "they let me know it would take at least two months to get here.",
+      "vietnamese": "họ báo ít nhất hai tháng nữa hàng mới về.",
+      "audio": "dictation/toeic/practice-5-short-talk-3/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it would",
+          "spelling": "It'd"
+        },
+        {
+          "phrase": "two",
+          "spelling": "II"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "least",
+          "uk": "liːst",
+          "us": "liːst"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "months",
+          "uk": "mʌnθs",
+          "us": "mʌnθs"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Tim",
+      "voice": "male",
+      "english": "Luckily, we have a very similar style desk in stock in a light gray.",
+      "vietnamese": "May là chúng tôi có sẵn một mẫu bàn rất giống, màu xám nhạt.",
+      "audio": "dictation/toeic/practice-5-short-talk-3/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we have",
+          "spelling": "we've"
+        },
+        {
+          "phrase": "gray",
+          "spelling": "grey"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Luckily",
+          "uk": "ˈlʌkɪli",
+          "us": "ˈlʌkɪli"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "similar",
+          "uk": "ˈsɪmələ",
+          "us": "ˈsɪmələr"
+        },
+        {
+          "word": "style",
+          "uk": "staɪl",
+          "us": "staɪl"
+        },
+        {
+          "word": "desk",
+          "uk": "desk",
+          "us": "desk"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "stock",
+          "uk": "stɒk",
+          "us": "stɑːk"
+        },
+        {
+          "word": "light",
+          "uk": "laɪt",
+          "us": "laɪt"
+        },
+        {
+          "word": "gray",
+          "uk": "ɡreɪ",
+          "us": "ɡreɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tim",
+      "voice": "male",
+      "english": "I've attached a photo.",
+      "vietnamese": "Tôi đã gửi kèm ảnh.",
+      "audio": "dictation/toeic/practice-5-short-talk-3/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "attached",
+          "uk": "əˈtætʃt",
+          "us": "əˈtætʃt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "photo",
+          "uk": "ˈfəʊtəʊ",
+          "us": "ˈfoʊtoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tim",
+      "voice": "male",
+      "english": "If you like these desks, I can have them delivered to you in 48 hours.",
+      "vietnamese": "Nếu chị thích mẫu bàn này, tôi có thể giao cho chị trong 48 giờ.",
+      "audio": "dictation/toeic/practice-5-short-talk-3/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "48",
+          "spelling": "forty-eight"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "desks",
+          "uk": "desks",
+          "us": "desks"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "delivered",
+          "uk": "dɪˈlɪvəd",
+          "us": "dɪˈlɪvərd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Tim",
+      "voice": "male",
+      "english": "I'm going to be out all day making deliveries,",
+      "vietnamese": "Tôi sẽ đi giao hàng cả ngày,",
+      "audio": "dictation/toeic/practice-5-short-talk-3/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "making",
+          "uk": "ˈmeɪkɪŋ",
+          "us": "ˈmeɪkɪŋ"
+        },
+        {
+          "word": "deliveries",
+          "uk": "dɪˈlɪvəriz",
+          "us": "dɪˈlɪvəriz"
+        }
+      ]
+    },
+    {
+      "speaker": "Tim",
+      "voice": "male",
+      "english": "so please send me a text message",
+      "vietnamese": "nên chị nhắn tin cho tôi nhé",
+      "audio": "dictation/toeic/practice-5-short-talk-3/10.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "text",
+          "uk": "tekst",
+          "us": "tekst"
+        },
+        {
+          "word": "message",
+          "uk": "ˈmesɪdʒ",
+          "us": "ˈmesɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tim",
+      "voice": "male",
+      "english": "and I will get back to you as soon as possible.",
+      "vietnamese": "và tôi sẽ trả lời chị sớm nhất có thể.",
+      "audio": "dictation/toeic/practice-5-short-talk-3/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "soon",
+          "uk": "suːn",
+          "us": "suːn"
+        },
+        {
+          "word": "possible",
+          "uk": "ˈpɒsəbl",
+          "us": "ˈpɑːsəbl"
+        }
+      ]
+    }
+  ]
+}

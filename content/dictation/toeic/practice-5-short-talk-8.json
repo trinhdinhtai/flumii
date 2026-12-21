@@ -1,0 +1,642 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 5 - Bài nói ngắn 8",
+  "description": "Thông báo ở bến xe về chuyến xe buýt sắp khởi hành.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Người thông báo",
+      "voice": "male",
+      "english": "Good morning.",
+      "vietnamese": "Chào buổi sáng.",
+      "audio": "dictation/toeic/practice-5-short-talk-8/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "male",
+      "english": "As a reminder, bus 208 from Richmond to Burnaby is running on time,",
+      "vietnamese": "Xin nhắc lại, xe buýt 208 từ Richmond đi Burnaby đang chạy đúng giờ,",
+      "audio": "dictation/toeic/practice-5-short-talk-8/02.mp3",
+      "pronunciations": [
+        {
+          "word": "As",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "reminder",
+          "uk": "rɪˈmaɪndə",
+          "us": "rɪˈmaɪndər"
+        },
+        {
+          "word": "bus",
+          "uk": "bʌs",
+          "us": "bʌs"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Richmond",
+          "uk": "ˈrɪtʃmənd",
+          "us": "ˈrɪtʃmənd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Burnaby",
+          "uk": "ˈbɜːnəbi",
+          "us": "ˈbɜːrnəbi"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "male",
+      "english": "with a scheduled departure at 9 A.M.",
+      "vietnamese": "dự kiến khởi hành lúc 9 giờ sáng.",
+      "audio": "dictation/toeic/practice-5-short-talk-8/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "9",
+          "spelling": "nine"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "scheduled",
+          "uk": "ˈʃedjuːld",
+          "us": "ˈskedʒuːld"
+        },
+        {
+          "word": "departure",
+          "uk": "dɪˈpɑːtʃə",
+          "us": "dɪˈpɑːrtʃər"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "M",
+          "uk": "em",
+          "us": "em"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "male",
+      "english": "We will begin loading the bus at 8:30 A.M.,",
+      "vietnamese": "Chúng tôi sẽ bắt đầu cho khách lên xe lúc 8 giờ 30,",
+      "audio": "dictation/toeic/practice-5-short-talk-8/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We will",
+          "spelling": "we'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "begin",
+          "uk": "bɪˈɡɪn",
+          "us": "bɪˈɡɪn"
+        },
+        {
+          "word": "loading",
+          "uk": "ˈləʊdɪŋ",
+          "us": "ˈloʊdɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bus",
+          "uk": "bʌs",
+          "us": "bʌs"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "M",
+          "uk": "em",
+          "us": "em"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "male",
+      "english": "so you have 15 minutes to prepare.",
+      "vietnamese": "nên quý khách có 15 phút để chuẩn bị.",
+      "audio": "dictation/toeic/practice-5-short-talk-8/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        },
+        {
+          "phrase": "15",
+          "spelling": "fifteen"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "prepare",
+          "uk": "prɪˈpeə",
+          "us": "prɪˈper"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "male",
+      "english": "Please make your way to bus lane 8 if you need additional time to board.",
+      "vietnamese": "Xin mời quý khách đến làn xe số 8 nếu cần thêm thời gian lên xe.",
+      "audio": "dictation/toeic/practice-5-short-talk-8/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "8",
+          "spelling": "eight"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "bus",
+          "uk": "bʌs",
+          "us": "bʌs"
+        },
+        {
+          "word": "lane",
+          "uk": "leɪn",
+          "us": "leɪn"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "additional",
+          "uk": "əˈdɪʃənl",
+          "us": "əˈdɪʃənl"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "board",
+          "uk": "bɔːd",
+          "us": "bɔːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "male",
+      "english": "As a reminder, each passenger is allowed one carry-on bag and one additional piece of luggage.",
+      "vietnamese": "Xin nhắc lại, mỗi hành khách được mang một túi xách tay và thêm một kiện hành lý.",
+      "audio": "dictation/toeic/practice-5-short-talk-8/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "i"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "As",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "reminder",
+          "uk": "rɪˈmaɪndə",
+          "us": "rɪˈmaɪndər"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "passenger",
+          "uk": "ˈpæsɪndʒə",
+          "us": "ˈpæsɪndʒər"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "allowed",
+          "uk": "əˈlaʊd",
+          "us": "əˈlaʊd"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "carry",
+          "uk": "ˈkæri",
+          "us": "ˈkæri"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "bag",
+          "uk": "bæɡ",
+          "us": "bæɡ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "additional",
+          "uk": "əˈdɪʃənl",
+          "us": "əˈdɪʃənl"
+        },
+        {
+          "word": "piece",
+          "uk": "piːs",
+          "us": "piːs"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "luggage",
+          "uk": "ˈlʌɡɪdʒ",
+          "us": "ˈlʌɡɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "male",
+      "english": "Smoking is not permitted on board,",
+      "vietnamese": "Không được hút thuốc trên xe,",
+      "audio": "dictation/toeic/practice-5-short-talk-8/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "is not",
+          "spelling": "isn't"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Smoking",
+          "uk": "ˈsməʊkɪŋ",
+          "us": "ˈsmoʊkɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "permitted",
+          "uk": "pəˈmɪtɪd",
+          "us": "pərˈmɪtɪd"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "board",
+          "uk": "bɔːd",
+          "us": "bɔːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "male",
+      "english": "but the bus will make one stop on the way for a bathroom break.",
+      "vietnamese": "nhưng xe sẽ dừng một lần trên đường để quý khách đi vệ sinh.",
+      "audio": "dictation/toeic/practice-5-short-talk-8/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "i"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bus",
+          "uk": "bʌs",
+          "us": "bʌs"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "stop",
+          "uk": "stɒp",
+          "us": "stɑːp"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bathroom",
+          "uk": "ˈbɑːθruːm",
+          "us": "ˈbæθruːm"
+        },
+        {
+          "word": "break",
+          "uk": "breɪk",
+          "us": "breɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "male",
+      "english": "Please have your ticket out, or pulled up on your phone to ensure an on time departure.",
+      "vietnamese": "Xin quý khách chuẩn bị sẵn vé, hoặc mở vé trên điện thoại để xe khởi hành đúng giờ.",
+      "audio": "dictation/toeic/practice-5-short-talk-8/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "ticket",
+          "uk": "ˈtɪkɪt",
+          "us": "ˈtɪkɪt"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "pulled",
+          "uk": "pʊld",
+          "us": "pʊld"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "phone",
+          "uk": "fəʊn",
+          "us": "foʊn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "ensure",
+          "uk": "ɪnˈʃɔː",
+          "us": "ɪnˈʃʊr"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "departure",
+          "uk": "dɪˈpɑːtʃə",
+          "us": "dɪˈpɑːrtʃər"
+        }
+      ]
+    }
+  ]
+}
