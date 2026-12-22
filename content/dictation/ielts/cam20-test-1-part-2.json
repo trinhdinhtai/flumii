@@ -1,0 +1,4560 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 20 - Đề 1 - Phần 2",
+  "description": "Một thợ gốm giới thiệu với khách về nghề làm gốm, các thiết bị trong xưởng và những điều cần chuẩn bị.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Hello, and welcome.",
+      "vietnamese": "Xin chào và chào mừng các bạn.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "My name's Heather McCallum,",
+      "vietnamese": "Tôi là Heather McCallum,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/02.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "name's",
+          "uk": "neɪmz",
+          "us": "neɪmz"
+        },
+        {
+          "word": "Heather",
+          "uk": "ˈheðə",
+          "us": "ˈhɛðər"
+        },
+        {
+          "word": "McCallum",
+          "uk": "məˈkæləm",
+          "us": "məˈkæləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "and I'm one of the potters who work here at Edelman Pottery.",
+      "vietnamese": "và tôi là một trong những thợ gốm làm việc tại xưởng gốm Edelman.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "potters",
+          "uk": "ˈpɒtəz",
+          "us": "ˈpɑːtərz"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "Edelman",
+          "uk": "ˈedlmən",
+          "us": "ˈedlmən"
+        },
+        {
+          "word": "Pottery",
+          "uk": "ˈpɒtəri",
+          "us": "ˈpɑːtəri"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Before we go into the workshop, I just want to say a bit about the craft of pottery.",
+      "vietnamese": "Trước khi vào xưởng, tôi muốn nói đôi chút về nghề làm gốm.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "workshop",
+          "uk": "ˈwɜːkʃɒp",
+          "us": "ˈwɝːkʃɑːp"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "craft",
+          "uk": "krɑːft",
+          "us": "kræft"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "pottery",
+          "uk": "ˈpɒtəri",
+          "us": "ˈpɑːtəri"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Then we'll have a look at the equipment,",
+      "vietnamese": "Sau đó chúng ta sẽ xem qua các thiết bị,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "equipment",
+          "uk": "ɪˈkwɪpmənt",
+          "us": "ɪˈkwɪpmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "and you can try making a pot of your own.",
+      "vietnamese": "và các bạn có thể thử tự làm một chiếc bình của riêng mình.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "making",
+          "uk": "ˈmeɪkɪŋ",
+          "us": "ˈmeɪkɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "pot",
+          "uk": "pɒt",
+          "us": "pɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "own",
+          "uk": "əʊn",
+          "us": "oʊn"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Like many people, I'm sure you know that pottery as an art form is tens of thousands of years old,",
+      "vietnamese": "Như nhiều người, chắc các bạn cũng biết gốm là một loại hình nghệ thuật đã có từ hàng chục nghìn năm,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "pottery",
+          "uk": "ˈpɒtəri",
+          "us": "ˈpɑːtəri"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "art",
+          "uk": "ɑːt",
+          "us": "ɑːrt"
+        },
+        {
+          "word": "form",
+          "uk": "fɔːm",
+          "us": "fɔːrm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "tens",
+          "uk": "tenz",
+          "us": "tenz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "thousands",
+          "uk": "ˈθaʊzndz",
+          "us": "ˈθaʊzndz"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "old",
+          "uk": "əʊld",
+          "us": "oʊld"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "and we know this because it stands the test of time.",
+      "vietnamese": "và chúng ta biết điều này vì gốm bền vững theo thời gian.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/08.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "stands",
+          "uk": "stændz",
+          "us": "stændz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "test",
+          "uk": "test",
+          "us": "test"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Things like baskets and pictures don't survive in the earth in the same way that pots do.",
+      "vietnamese": "Những thứ như giỏ đan hay tranh vẽ không tồn tại được trong lòng đất như đồ gốm.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "baskets",
+          "uk": "ˈbɑːskɪts",
+          "us": "ˈbæskɪts"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "pictures",
+          "uk": "ˈpɪktʃəz",
+          "us": "ˈpɪktʃərz"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "survive",
+          "uk": "səˈvaɪv",
+          "us": "sərˈvaɪv"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "earth",
+          "uk": "ɜːθ",
+          "us": "ɝːθ"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "pots",
+          "uk": "pɒts",
+          "us": "pɑːts"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "And even if ancient pots are found in small pieces,",
+      "vietnamese": "Và ngay cả khi những chiếc bình cổ được tìm thấy dưới dạng mảnh vỡ nhỏ,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/10.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "ancient",
+          "uk": "ˈeɪnʃənt",
+          "us": "ˈeɪnʃənt"
+        },
+        {
+          "word": "pots",
+          "uk": "pɒts",
+          "us": "pɑːts"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "small",
+          "uk": "smɔːl",
+          "us": "smɑːl"
+        },
+        {
+          "word": "pieces",
+          "uk": "ˈpiːsɪz",
+          "us": "ˈpiːsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "they still provide a lot of information about the past.",
+      "vietnamese": "chúng vẫn cung cấp rất nhiều thông tin về quá khứ.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/11.mp3",
+      "pronunciations": [
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "provide",
+          "uk": "prəˈvaɪd",
+          "us": "prəˈvaɪd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "past",
+          "uk": "pɑːst",
+          "us": "pæst"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "There's no doubt that pottery has given archaeologists a fascinating insight into how ancient humans lived.",
+      "vietnamese": "Chắc chắn là đồ gốm đã cho các nhà khảo cổ học cái nhìn sâu sắc thú vị về cách người cổ đại sinh sống.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There's",
+          "spelling": "There is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "doubt",
+          "uk": "daʊt",
+          "us": "daʊt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "pottery",
+          "uk": "ˈpɒtəri",
+          "us": "ˈpɑːtəri"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "given",
+          "uk": "ˈɡɪvn",
+          "us": "ˈɡɪvn"
+        },
+        {
+          "word": "archaeologists",
+          "uk": "ˌɑːkiˈɒlədʒɪsts",
+          "us": "ˌɑːrkiˈɑːlədʒɪsts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "fascinating",
+          "uk": "ˈfæsɪneɪtɪŋ",
+          "us": "ˈfæsɪneɪtɪŋ"
+        },
+        {
+          "word": "insight",
+          "uk": "ˈɪnsaɪt",
+          "us": "ˈɪnsaɪt"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "ancient",
+          "uk": "ˈeɪnʃənt",
+          "us": "ˈeɪnʃənt"
+        },
+        {
+          "word": "humans",
+          "uk": "ˈhjuːmənz",
+          "us": "ˈhjuːmənz"
+        },
+        {
+          "word": "lived",
+          "uk": "lɪvd",
+          "us": "lɪvd"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "The shape of an artifact may have been lost.",
+      "vietnamese": "Hình dạng của một hiện vật có thể đã mất đi.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/13.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "shape",
+          "uk": "ʃeɪp",
+          "us": "ʃeɪp"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "artifact",
+          "uk": "ˈɑːtɪfækt",
+          "us": "ˈɑːrtɪfækt"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "lost",
+          "uk": "lɒst",
+          "us": "lɔːst"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "But archaeologists can tell whether the pots were for, say, storage or cooking",
+      "vietnamese": "Nhưng các nhà khảo cổ có thể biết những chiếc bình được dùng để, chẳng hạn, đựng đồ hay nấu nướng",
+      "audio": "dictation/ielts/cam20-test-1-part-2/14.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "archaeologists",
+          "uk": "ˌɑːkiˈɒlədʒɪsts",
+          "us": "ˌɑːrkiˈɑːlədʒɪsts"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "whether",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "pots",
+          "uk": "pɒts",
+          "us": "pɑːts"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "storage",
+          "uk": "ˈstɔːrɪdʒ",
+          "us": "ˈstɔːrɪdʒ"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "cooking",
+          "uk": "ˈkʊkɪŋ",
+          "us": "ˈkʊkɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "by examining the impressions on the clay, the scratches from tools.",
+      "vietnamese": "bằng cách xem xét các dấu in trên đất sét, những vết xước do dụng cụ để lại.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/15.mp3",
+      "pronunciations": [
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "examining",
+          "uk": "ɪɡˈzæmɪnɪŋ",
+          "us": "ɪɡˈzæmɪnɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "impressions",
+          "uk": "ɪmˈpreʃnz",
+          "us": "ɪmˈpreʃnz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "clay",
+          "uk": "kleɪ",
+          "us": "kleɪ"
+        },
+        {
+          "word": "scratches",
+          "uk": "ˈskrætʃɪz",
+          "us": "ˈskrætʃɪz"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "tools",
+          "uk": "tuːlz",
+          "us": "tuːlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "And the clay itself can reveal where the pots came from.",
+      "vietnamese": "Và chính đất sét có thể cho biết những chiếc bình đến từ đâu.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/16.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "clay",
+          "uk": "kleɪ",
+          "us": "kleɪ"
+        },
+        {
+          "word": "itself",
+          "uk": "ɪtˈself",
+          "us": "ɪtˈself"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "reveal",
+          "uk": "rɪˈviːl",
+          "us": "rɪˈviːl"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "pots",
+          "uk": "pɒts",
+          "us": "pɑːts"
+        },
+        {
+          "word": "came",
+          "uk": "keɪm",
+          "us": "keɪm"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "When I ask people why they want to take a pottery class with me,",
+      "vietnamese": "Khi tôi hỏi mọi người vì sao họ muốn học lớp làm gốm với tôi,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "pottery",
+          "uk": "ˈpɒtəri",
+          "us": "ˈpɑːtəri"
+        },
+        {
+          "word": "class",
+          "uk": "klɑːs",
+          "us": "klæs"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "they sometimes talk about these things.",
+      "vietnamese": "đôi khi họ nói về những điều này.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/18.mp3",
+      "pronunciations": [
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "sometimes",
+          "uk": "ˈsʌmtaɪmz",
+          "us": "ˈsʌmtaɪmz"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Like our ancestors, they hope that something they create will also last longer than they do.",
+      "vietnamese": "Giống như tổ tiên chúng ta, họ mong rằng thứ họ tạo ra cũng sẽ tồn tại lâu hơn chính họ.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/19.mp3",
+      "pronunciations": [
+        {
+          "word": "Like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "ancestors",
+          "uk": "ˈænsestəz",
+          "us": "ˈænsestərz"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "hope",
+          "uk": "həʊp",
+          "us": "hoʊp"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "create",
+          "uk": "kriˈeɪt",
+          "us": "kriˈeɪt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "longer",
+          "uk": "ˈlɒŋɡə",
+          "us": "ˈlɔːŋɡər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "That their work, whether it is good or not, might say something about humanity many years after their death.",
+      "vietnamese": "Rằng tác phẩm của họ, dù đẹp hay không, có thể nói lên điều gì đó về nhân loại nhiều năm sau khi họ qua đời.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/20.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it is",
+          "spelling": "it's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "whether",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "humanity",
+          "uk": "hjuːˈmænəti",
+          "us": "hjuːˈmænəti"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "death",
+          "uk": "deθ",
+          "us": "deθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Of course, you will all have your own reasons for coming here.",
+      "vietnamese": "Tất nhiên, mỗi bạn đều có lý do riêng để đến đây.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/21.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you will",
+          "spelling": "you'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "own",
+          "uk": "əʊn",
+          "us": "oʊn"
+        },
+        {
+          "word": "reasons",
+          "uk": "ˈriːznz",
+          "us": "ˈriːznz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "coming",
+          "uk": "ˈkʌmɪŋ",
+          "us": "ˈkʌmɪŋ"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "As far as I'm concerned, what I love most is the concentration you need to make a good pot.",
+      "vietnamese": "Riêng tôi, điều tôi yêu thích nhất là sự tập trung cần có để làm ra một chiếc bình đẹp.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/22.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "As",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "far",
+          "uk": "fɑː",
+          "us": "fɑːr"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "concerned",
+          "uk": "kənˈsɜːnd",
+          "us": "kənˈsɝːnd"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "love",
+          "uk": "lʌv",
+          "us": "lʌv"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "concentration",
+          "uk": "ˌkɒnsnˈtreɪʃn",
+          "us": "ˌkɑːnsnˈtreɪʃn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "pot",
+          "uk": "pɒt",
+          "us": "pɑːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "That focus takes you away from the stresses of everyday life.",
+      "vietnamese": "Sự tập trung đó đưa bạn rời xa những căng thẳng của cuộc sống thường ngày.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/23.mp3",
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "focus",
+          "uk": "ˈfəʊkəs",
+          "us": "ˈfoʊkəs"
+        },
+        {
+          "word": "takes",
+          "uk": "teɪks",
+          "us": "teɪks"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "away",
+          "uk": "əˈweɪ",
+          "us": "əˈweɪ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "stresses",
+          "uk": "ˈstresɪz",
+          "us": "ˈstresɪz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "everyday",
+          "uk": "ˈevrideɪ",
+          "us": "ˈevrideɪ"
+        },
+        {
+          "word": "life",
+          "uk": "laɪf",
+          "us": "laɪf"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "If you're elderly, it's also good exercise for hands and wrists, and helps with arthritis.",
+      "vietnamese": "Nếu bạn đã cao tuổi, đây cũng là bài tập tốt cho bàn tay và cổ tay, và giúp ích cho bệnh viêm khớp.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/24.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "elderly",
+          "uk": "ˈeldəli",
+          "us": "ˈeldərli"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "exercise",
+          "uk": "ˈeksəsaɪz",
+          "us": "ˈeksərsaɪz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "hands",
+          "uk": "hændz",
+          "us": "hændz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "wrists",
+          "uk": "rɪsts",
+          "us": "rɪsts"
+        },
+        {
+          "word": "helps",
+          "uk": "helps",
+          "us": "helps"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "arthritis",
+          "uk": "ɑːˈθraɪtɪs",
+          "us": "ɑːrˈθraɪtɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "And of course, it's a fun activity for children, because it's so messy.",
+      "vietnamese": "Và tất nhiên, đây là hoạt động vui với trẻ em, vì nó lấm lem bẩn.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/25.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "fun",
+          "uk": "fʌn",
+          "us": "fʌn"
+        },
+        {
+          "word": "activity",
+          "uk": "ækˈtɪvəti",
+          "us": "ækˈtɪvəti"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "children",
+          "uk": "ˈtʃɪldrən",
+          "us": "ˈtʃɪldrən"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "messy",
+          "uk": "ˈmesi",
+          "us": "ˈmesi"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Here at Edelman Pottery we show you some of the basic pottery techniques,",
+      "vietnamese": "Tại xưởng gốm Edelman, chúng tôi chỉ cho các bạn một số kỹ thuật làm gốm cơ bản,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/26.mp3",
+      "pronunciations": [
+        {
+          "word": "Here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "Edelman",
+          "uk": "ˈedlmən",
+          "us": "ˈedlmən"
+        },
+        {
+          "word": "Pottery",
+          "uk": "ˈpɒtəri",
+          "us": "ˈpɑːtəri"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "basic",
+          "uk": "ˈbeɪsɪk",
+          "us": "ˈbeɪsɪk"
+        },
+        {
+          "word": "techniques",
+          "uk": "tekˈniːks",
+          "us": "tekˈniːks"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "so that you can use these to create whatever you wish, a gift for a friend perhaps.",
+      "vietnamese": "để các bạn có thể dùng chúng tạo ra bất cứ thứ gì mình muốn, có thể là một món quà cho bạn bè.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/27.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "create",
+          "uk": "kriˈeɪt",
+          "us": "kriˈeɪt"
+        },
+        {
+          "word": "whatever",
+          "uk": "wɒtˈevə",
+          "us": "wʌtˈevər"
+        },
+        {
+          "word": "wish",
+          "uk": "wɪʃ",
+          "us": "wɪʃ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "gift",
+          "uk": "ɡɪft",
+          "us": "ɡɪft"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "friend",
+          "uk": "frend",
+          "us": "frend"
+        },
+        {
+          "word": "perhaps",
+          "uk": "pəˈhæps",
+          "us": "pərˈhæps"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Like nearly everyone who comes here, I'm sure this is the first time you will have tried the art.",
+      "vietnamese": "Như hầu hết mọi người đến đây, chắc đây là lần đầu tiên các bạn thử môn nghệ thuật này.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/28.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        },
+        {
+          "phrase": "you will",
+          "spelling": "you'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "nearly",
+          "uk": "ˈnɪəli",
+          "us": "ˈnɪrli"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "comes",
+          "uk": "kʌmz",
+          "us": "kʌmz"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "tried",
+          "uk": "traɪd",
+          "us": "traɪd"
+        },
+        {
+          "word": "art",
+          "uk": "ɑːt",
+          "us": "ɑːrt"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "So we'll keep things simple today.",
+      "vietnamese": "Vì vậy hôm nay chúng ta sẽ làm mọi thứ thật đơn giản.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "simple",
+          "uk": "ˈsɪmpl",
+          "us": "ˈsɪmpl"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Now, before we move on, can I just say a word about what you're wearing?",
+      "vietnamese": "Nào, trước khi tiếp tục, tôi có thể nói đôi lời về trang phục của các bạn không?",
+      "audio": "dictation/ielts/cam20-test-1-part-2/30.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "move",
+          "uk": "muːv",
+          "us": "muːv"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "word",
+          "uk": "wɜːd",
+          "us": "wɝːd"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "wearing",
+          "uk": "ˈweərɪŋ",
+          "us": "ˈwerɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "As we said in our email, please remove any watches, necklaces, et cetera.",
+      "vietnamese": "Như đã nói trong email, xin hãy tháo đồng hồ, vòng cổ, vân vân.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/31.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "et cetera",
+          "spelling": "etc"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "As",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "remove",
+          "uk": "rɪˈmuːv",
+          "us": "rɪˈmuːv"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "watches",
+          "uk": "ˈwɒtʃɪz",
+          "us": "ˈwɑːtʃɪz"
+        },
+        {
+          "word": "necklaces",
+          "uk": "ˈnekləsɪz",
+          "us": "ˈnekləsɪz"
+        },
+        {
+          "word": "et",
+          "uk": "et",
+          "us": "et"
+        },
+        {
+          "word": "cetera",
+          "uk": "ˈsetərə",
+          "us": "ˈsetərə"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "And put them somewhere safe.",
+      "vietnamese": "Và cất chúng ở chỗ an toàn.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/32.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "somewhere",
+          "uk": "ˈsʌmweə",
+          "us": "ˈsʌmwer"
+        },
+        {
+          "word": "safe",
+          "uk": "seɪf",
+          "us": "seɪf"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "If you have long hair, do tie it back now.",
+      "vietnamese": "Nếu bạn để tóc dài, hãy buộc lên ngay bây giờ.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/33.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "hair",
+          "uk": "heə",
+          "us": "her"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "tie",
+          "uk": "taɪ",
+          "us": "taɪ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "We'll provide aprons later,",
+      "vietnamese": "Lát nữa chúng tôi sẽ phát tạp dề,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/34.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We'll",
+          "spelling": "We will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "provide",
+          "uk": "prəˈvaɪd",
+          "us": "prəˈvaɪd"
+        },
+        {
+          "word": "aprons",
+          "uk": "ˈeɪprənz",
+          "us": "ˈeɪprənz"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "but I trust your clothes are old but comfortable, not your favorite T-shirt or jeans.",
+      "vietnamese": "nhưng tôi tin là quần áo các bạn mặc là đồ cũ nhưng thoải mái, chứ không phải chiếc áo phông hay quần bò yêu thích.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/35.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "favorite",
+          "spelling": "favourite"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "trust",
+          "uk": "trʌst",
+          "us": "trʌst"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "clothes",
+          "uk": "kləʊðz",
+          "us": "kloʊðz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "old",
+          "uk": "əʊld",
+          "us": "oʊld"
+        },
+        {
+          "word": "comfortable",
+          "uk": "ˈkʌmftəbl",
+          "us": "ˈkʌmftərbl"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "favorite",
+          "uk": "ˈfeɪvərɪt",
+          "us": "ˈfeɪvərɪt"
+        },
+        {
+          "word": "T",
+          "uk": "tiː",
+          "us": "tiː"
+        },
+        {
+          "word": "shirt",
+          "uk": "ʃɜːt",
+          "us": "ʃɝːt"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "jeans",
+          "uk": "dʒiːnz",
+          "us": "dʒiːnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "So now we're in the workshop.",
+      "vietnamese": "Giờ chúng ta đã ở trong xưởng.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/36.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "workshop",
+          "uk": "ˈwɜːkʃɒp",
+          "us": "ˈwɝːkʃɑːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Have a look around.",
+      "vietnamese": "Các bạn hãy nhìn xung quanh.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/37.mp3",
+      "pronunciations": [
+        {
+          "word": "Have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "There's a lot going on.",
+      "vietnamese": "Có rất nhiều thứ đang diễn ra.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/38.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There's",
+          "spelling": "There is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "To make pottery that will last, you need a potter's wheel,",
+      "vietnamese": "Để làm ra đồ gốm bền lâu, bạn cần một bàn xoay gốm,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/39.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that will",
+          "spelling": "that'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "To",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "pottery",
+          "uk": "ˈpɒtəri",
+          "us": "ˈpɑːtəri"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "potter's",
+          "uk": "ˈpɒtəz",
+          "us": "ˈpɑːtərz"
+        },
+        {
+          "word": "wheel",
+          "uk": "wiːl",
+          "us": "wiːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "a kiln, which is basically a very hot oven where you fire the pottery,",
+      "vietnamese": "một lò nung, về cơ bản là một cái lò rất nóng để nung gốm,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/40.mp3",
+      "pronunciations": [
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "kiln",
+          "uk": "kɪln",
+          "us": "kɪln"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "basically",
+          "uk": "ˈbeɪsɪkli",
+          "us": "ˈbeɪsɪkli"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "hot",
+          "uk": "hɒt",
+          "us": "hɑːt"
+        },
+        {
+          "word": "oven",
+          "uk": "ˈʌvn",
+          "us": "ˈʌvn"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "fire",
+          "uk": "ˈfaɪə",
+          "us": "ˈfaɪər"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "pottery",
+          "uk": "ˈpɒtəri",
+          "us": "ˈpɑːtəri"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "and some tools.",
+      "vietnamese": "và một số dụng cụ.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/41.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "tools",
+          "uk": "tuːlz",
+          "us": "tuːlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "So first, the kiln.",
+      "vietnamese": "Vậy trước tiên là lò nung.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/42.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "kiln",
+          "uk": "kɪln",
+          "us": "kɪln"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "If you look over in the far corner, you'll see one of ours.",
+      "vietnamese": "Nếu nhìn về góc xa kia, các bạn sẽ thấy một lò nung của chúng tôi.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/43.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "far",
+          "uk": "fɑː",
+          "us": "fɑːr"
+        },
+        {
+          "word": "corner",
+          "uk": "ˈkɔːnə",
+          "us": "ˈkɔːrnər"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "ours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Since their invention kilns have changed very little.",
+      "vietnamese": "Từ khi được phát minh, lò nung hầu như không thay đổi mấy.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/44.mp3",
+      "pronunciations": [
+        {
+          "word": "Since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "invention",
+          "uk": "ɪnˈvenʃn",
+          "us": "ɪnˈvenʃn"
+        },
+        {
+          "word": "kilns",
+          "uk": "kɪlnz",
+          "us": "kɪlnz"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "changed",
+          "uk": "tʃeɪndʒd",
+          "us": "tʃeɪndʒd"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "little",
+          "uk": "ˈlɪtl",
+          "us": "ˈlɪtl"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Though in the past 20 years, a lot of progress has been made in temperature control.",
+      "vietnamese": "Dù trong 20 năm qua, việc kiểm soát nhiệt độ đã có nhiều tiến bộ.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/45.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "20",
+          "spelling": "twenty"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Though",
+          "uk": "ðəʊ",
+          "us": "ðoʊ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "past",
+          "uk": "pɑːst",
+          "us": "pæst"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "progress",
+          "uk": "prəˈɡres",
+          "us": "prəˈɡres"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        },
+        {
+          "word": "temperature",
+          "uk": "ˈtemprətʃə",
+          "us": "ˈtemprətʃər"
+        },
+        {
+          "word": "control",
+          "uk": "kənˈtrəʊl",
+          "us": "kənˈtroʊl"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Basically, a kiln removes the water from clay.",
+      "vietnamese": "Về cơ bản, lò nung loại bỏ nước khỏi đất sét.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/46.mp3",
+      "pronunciations": [
+        {
+          "word": "Basically",
+          "uk": "ˈbeɪsɪkli",
+          "us": "ˈbeɪsɪkli"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "kiln",
+          "uk": "kɪln",
+          "us": "kɪln"
+        },
+        {
+          "word": "removes",
+          "uk": "rɪˈmuːvz",
+          "us": "rɪˈmuːvz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "water",
+          "uk": "ˈwɔːtə",
+          "us": "ˈwɑːt̬ɚ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "clay",
+          "uk": "kleɪ",
+          "us": "kleɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "At temperatures of around 1,000 degrees Celsius.",
+      "vietnamese": "Ở nhiệt độ khoảng 1.000 độ C.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/47.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "1,000",
+          "spelling": "one thousand"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "At",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "temperatures",
+          "uk": "ˈtemprətʃəz",
+          "us": "ˈtemprətʃərz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        },
+        {
+          "word": "degrees",
+          "uk": "dɪˈɡriːz",
+          "us": "dɪˈɡriːz"
+        },
+        {
+          "word": "Celsius",
+          "uk": "ˈselsiəs",
+          "us": "ˈselsiəs"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "This allows anything you've made to set permanently in shape.",
+      "vietnamese": "Điều này giúp bất cứ thứ gì bạn làm ra giữ nguyên hình dạng vĩnh viễn.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/48.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you've",
+          "spelling": "you have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "allows",
+          "uk": "əˈlaʊz",
+          "us": "əˈlaʊz"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "permanently",
+          "uk": "ˈpɜːmənəntli",
+          "us": "ˈpɜːrmənəntli"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "shape",
+          "uk": "ʃeɪp",
+          "us": "ʃeɪp"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "It's a pretty ugly, heavy object that's hard to keep in a house or flat,",
+      "vietnamese": "Nó là một vật khá xấu và nặng, khó để giữ trong nhà hay căn hộ,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/49.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "pretty",
+          "uk": "ˈprɪti",
+          "us": "ˈprɪti"
+        },
+        {
+          "word": "ugly",
+          "uk": "ˈʌɡli",
+          "us": "ˈʌɡli"
+        },
+        {
+          "word": "heavy",
+          "uk": "ˈhevi",
+          "us": "ˈhevi"
+        },
+        {
+          "word": "object",
+          "uk": "ˈɒbdʒɪkt",
+          "us": "ˈɑːbdʒekt"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "hard",
+          "uk": "hɑːd",
+          "us": "hɑːrd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "flat",
+          "uk": "flæt",
+          "us": "flæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "so most people don't have one.",
+      "vietnamese": "nên hầu hết mọi người không có.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/50.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "You may think, \"can't I use my oven?\"",
+      "vietnamese": "Có thể bạn nghĩ: \"Mình không dùng lò nướng ở nhà được sao?\"",
+      "audio": "dictation/ielts/cam20-test-1-part-2/51.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "oven",
+          "uk": "ˈʌvn",
+          "us": "ˈʌvn"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Well, that's possible,",
+      "vietnamese": "À, việc đó có thể được,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/52.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "possible",
+          "uk": "ˈpɒsəbl",
+          "us": "ˈpɑːsəbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "but domestic ovens don't really get hot enough,",
+      "vietnamese": "nhưng lò nướng gia đình không thực sự đủ nóng,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/53.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "domestic",
+          "uk": "dəˈmestɪk",
+          "us": "dəˈmestɪk"
+        },
+        {
+          "word": "ovens",
+          "uk": "ˈʌvnz",
+          "us": "ˈʌvnz"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "hot",
+          "uk": "hɒt",
+          "us": "hɑːt"
+        },
+        {
+          "word": "enough",
+          "uk": "ɪˈnʌf",
+          "us": "ɪˈnʌf"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "and eventually the clay will crack and fall apart.",
+      "vietnamese": "và cuối cùng đất sét sẽ nứt và vỡ ra.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/54.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "eventually",
+          "uk": "ɪˈventʃuəli",
+          "us": "ɪˈventʃuəli"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "clay",
+          "uk": "kleɪ",
+          "us": "kleɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "crack",
+          "uk": "kræk",
+          "us": "kræk"
+        },
+        {
+          "word": "fall",
+          "uk": "fɔːl",
+          "us": "fɑːl"
+        },
+        {
+          "word": "apart",
+          "uk": "əˈpɑːt",
+          "us": "əˈpɑːrt"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Some people fire pottery in a fire pit outside,",
+      "vietnamese": "Một số người nung gốm trong hố lửa ngoài trời,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/55.mp3",
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "fire",
+          "uk": "ˈfaɪə",
+          "us": "ˈfaɪər"
+        },
+        {
+          "word": "pottery",
+          "uk": "ˈpɒtəri",
+          "us": "ˈpɑːtəri"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "pit",
+          "uk": "pɪt",
+          "us": "pɪt"
+        },
+        {
+          "word": "outside",
+          "uk": "ˌaʊtˈsaɪd",
+          "us": "ˌaʊtˈsaɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "but bear in mind that can be dangerous.",
+      "vietnamese": "nhưng hãy nhớ rằng việc đó có thể nguy hiểm.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/56.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "bear",
+          "uk": "beə",
+          "us": "ber"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "mind",
+          "uk": "maɪnd",
+          "us": "maɪnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "dangerous",
+          "uk": "ˈdeɪndʒərəs",
+          "us": "ˈdeɪndʒərəs"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "You also need to know about safety procedures for kilns.",
+      "vietnamese": "Bạn cũng cần biết các quy trình an toàn với lò nung.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/57.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "safety",
+          "uk": "ˈseɪfti",
+          "us": "ˈseɪfti"
+        },
+        {
+          "word": "procedures",
+          "uk": "prəˈsiːdʒəz",
+          "us": "prəˈsiːdʒərz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "kilns",
+          "uk": "kɪlnz",
+          "us": "kɪlnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "As they release toxic compounds into the air.",
+      "vietnamese": "Vì chúng thải các hợp chất độc hại vào không khí.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/58.mp3",
+      "pronunciations": [
+        {
+          "word": "As",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "release",
+          "uk": "rɪˈliːs",
+          "us": "rɪˈliːs"
+        },
+        {
+          "word": "toxic",
+          "uk": "ˈtɒksɪk",
+          "us": "ˈtɑːksɪk"
+        },
+        {
+          "word": "compounds",
+          "uk": "ˈkɒmpaʊndz",
+          "us": "ˈkɑːmpaʊndz"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "air",
+          "uk": "eə",
+          "us": "er"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Every potter needs a potter's wheel.",
+      "vietnamese": "Thợ gốm nào cũng cần một bàn xoay gốm.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/59.mp3",
+      "pronunciations": [
+        {
+          "word": "Every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "potter",
+          "uk": "ˈpɒtə",
+          "us": "ˈpɑːtɚ"
+        },
+        {
+          "word": "needs",
+          "uk": "niːdz",
+          "us": "niːdz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "potter's",
+          "uk": "ˈpɒtəz",
+          "us": "ˈpɑːtərz"
+        },
+        {
+          "word": "wheel",
+          "uk": "wiːl",
+          "us": "wiːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "This machine is used to shape the clay into an object with circular walls or sides, such as a bowl.",
+      "vietnamese": "Máy này được dùng để nặn đất sét thành vật có thành hoặc vách tròn, chẳng hạn như cái bát.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/60.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "machine",
+          "uk": "məˈʃiːn",
+          "us": "məˈʃiːn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "used",
+          "uk": "juːzd",
+          "us": "juːzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "shape",
+          "uk": "ʃeɪp",
+          "us": "ʃeɪp"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "clay",
+          "uk": "kleɪ",
+          "us": "kleɪ"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "object",
+          "uk": "ˈɒbdʒɪkt",
+          "us": "ˈɑːbdʒekt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "circular",
+          "uk": "ˈsɜːkjələ",
+          "us": "ˈsɝːkjələr"
+        },
+        {
+          "word": "walls",
+          "uk": "wɔːlz",
+          "us": "wɔːlz"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "sides",
+          "uk": "saɪdz",
+          "us": "saɪdz"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bowl",
+          "uk": "bəʊl",
+          "us": "boʊl"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Its invention revolutionized the pottery industry,",
+      "vietnamese": "Phát minh ra nó đã cách mạng hóa ngành gốm,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/61.mp3",
+      "pronunciations": [
+        {
+          "word": "Its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "invention",
+          "uk": "ɪnˈvenʃn",
+          "us": "ɪnˈvenʃn"
+        },
+        {
+          "word": "revolutionized",
+          "uk": "ˌrevəˈluːʃənaɪzd",
+          "us": "ˌrevəˈluːʃənaɪzd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "pottery",
+          "uk": "ˈpɒtəri",
+          "us": "ˈpɑːtəri"
+        },
+        {
+          "word": "industry",
+          "uk": "ˈɪndəstri",
+          "us": "ˈɪndəstri"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "allowing multiple items to be produced in a day.",
+      "vietnamese": "cho phép làm ra nhiều sản phẩm trong một ngày.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/62.mp3",
+      "pronunciations": [
+        {
+          "word": "allowing",
+          "uk": "əˈlaʊɪŋ",
+          "us": "əˈlaʊɪŋ"
+        },
+        {
+          "word": "multiple",
+          "uk": "ˈmʌltɪpl",
+          "us": "ˈmʌltɪpl"
+        },
+        {
+          "word": "items",
+          "uk": "ˈaɪtəmz",
+          "us": "ˈaɪtəmz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "produced",
+          "uk": "prəˈdjuːst",
+          "us": "prəˈduːst"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Lastly, there are a number of different tools that potters use,",
+      "vietnamese": "Cuối cùng, có nhiều dụng cụ khác nhau mà thợ gốm dùng,",
+      "audio": "dictation/ielts/cam20-test-1-part-2/63.mp3",
+      "pronunciations": [
+        {
+          "word": "Lastly",
+          "uk": "ˈlɑːstli",
+          "us": "ˈlæstli"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "tools",
+          "uk": "tuːlz",
+          "us": "tuːlz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "potters",
+          "uk": "ˈpɒtəz",
+          "us": "ˈpɑːtərz"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "depending on what they want to make.",
+      "vietnamese": "tùy vào thứ họ muốn làm.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/64.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "depending",
+          "uk": "dɪˈpendɪŋ",
+          "us": "dɪˈpendɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "When you start, your hands can make all kinds of shapes and curves without relying on a sculpting tool.",
+      "vietnamese": "Khi mới bắt đầu, đôi tay bạn có thể tạo ra đủ loại hình dáng và đường cong mà không cần dụng cụ điêu khắc.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/65.mp3",
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "hands",
+          "uk": "hændz",
+          "us": "hændz"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "kinds",
+          "uk": "kaɪndz",
+          "us": "kaɪndz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "shapes",
+          "uk": "ʃeɪps",
+          "us": "ʃeɪps"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "curves",
+          "uk": "kɜːvz",
+          "us": "kɜːrvz"
+        },
+        {
+          "word": "without",
+          "uk": "wɪˈðaʊt",
+          "us": "wɪˈðaʊt"
+        },
+        {
+          "word": "relying",
+          "uk": "rɪˈlaɪɪŋ",
+          "us": "rɪˈlaɪɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "sculpting",
+          "uk": "ˈskʌlptɪŋ",
+          "us": "ˈskʌlptɪŋ"
+        },
+        {
+          "word": "tool",
+          "uk": "tuːl",
+          "us": "tuːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "However, there are some basic tools that you will need to handle the clay on the wheel.",
+      "vietnamese": "Tuy nhiên, có một số dụng cụ cơ bản bạn sẽ cần để xử lý đất sét trên bàn xoay.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/66.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you will",
+          "spelling": "you'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "However",
+          "uk": "haʊˈevə",
+          "us": "haʊˈevər"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "basic",
+          "uk": "ˈbeɪsɪk",
+          "us": "ˈbeɪsɪk"
+        },
+        {
+          "word": "tools",
+          "uk": "tuːlz",
+          "us": "tuːlz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "handle",
+          "uk": "ˈhændl",
+          "us": "ˈhændl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "clay",
+          "uk": "kleɪ",
+          "us": "kleɪ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "wheel",
+          "uk": "wiːl",
+          "us": "wiːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Some look very strange and have even odder names",
+      "vietnamese": "Một số trông rất kỳ lạ và có cái tên còn lạ hơn",
+      "audio": "dictation/ielts/cam20-test-1-part-2/67.mp3",
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "strange",
+          "uk": "streɪndʒ",
+          "us": "streɪndʒ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "odder",
+          "uk": "ˈɒdə",
+          "us": "ˈɑːdər"
+        },
+        {
+          "word": "names",
+          "uk": "neɪmz",
+          "us": "neɪmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "that you may find hard to remember.",
+      "vietnamese": "mà các bạn có thể thấy khó nhớ.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/68.mp3",
+      "pronunciations": [
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "hard",
+          "uk": "hɑːd",
+          "us": "hɑːrd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "remember",
+          "uk": "rɪˈmembə",
+          "us": "rɪˈmembɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "Rather than go through them all now, I'll just name a few tools as we go along.",
+      "vietnamese": "Thay vì điểm qua tất cả bây giờ, tôi sẽ chỉ nêu tên vài dụng cụ trong lúc làm.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/69.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Rather",
+          "uk": "ˈrɑːðə",
+          "us": "ˈræðər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "through",
+          "uk": "θruː",
+          "us": "θruː"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "tools",
+          "uk": "tuːlz",
+          "us": "tuːlz"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "along",
+          "uk": "əˈlɒŋ",
+          "us": "əˈlɔːŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "We can provide these and I wouldn't recommend spending money on them yet.",
+      "vietnamese": "Chúng tôi có thể cung cấp những dụng cụ này và tôi không khuyên các bạn tiêu tiền mua chúng lúc này.",
+      "audio": "dictation/ielts/cam20-test-1-part-2/70.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wouldn't",
+          "spelling": "would not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "provide",
+          "uk": "prəˈvaɪd",
+          "us": "prəˈvaɪd"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "wouldn't",
+          "uk": "ˈwʊdnt",
+          "us": "ˈwʊdnt"
+        },
+        {
+          "word": "recommend",
+          "uk": "ˌrekəˈmend",
+          "us": "ˌrekəˈmend"
+        },
+        {
+          "word": "spending",
+          "uk": "ˈspendɪŋ",
+          "us": "ˈspendɪŋ"
+        },
+        {
+          "word": "money",
+          "uk": "ˈmʌni",
+          "us": "ˈmʌni"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "yet",
+          "uk": "jet",
+          "us": "jet"
+        }
+      ]
+    },
+    {
+      "speaker": "Heather",
+      "voice": "female",
+      "english": "So, let's try making a pot of your own...",
+      "vietnamese": "Vậy, hãy thử tự làm một chiếc bình nào...",
+      "audio": "dictation/ielts/cam20-test-1-part-2/71.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "making",
+          "uk": "ˈmeɪkɪŋ",
+          "us": "ˈmeɪkɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "pot",
+          "uk": "pɒt",
+          "us": "pɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "own",
+          "uk": "əʊn",
+          "us": "oʊn"
+        }
+      ]
+    }
+  ]
+}
