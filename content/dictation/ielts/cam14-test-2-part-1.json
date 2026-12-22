@@ -1,0 +1,4133 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 14 - Đề 2 - Phần 1",
+  "description": "Một bác sĩ hỏi thông tin cá nhân và tình trạng sức khỏe của một bệnh nhân lần đầu đến phòng khám.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Hi, come and take a seat.",
+      "vietnamese": "Chào chị, mời chị vào ngồi.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "seat",
+          "uk": "siːt",
+          "us": "siːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "Thank you.",
+      "vietnamese": "Cảm ơn anh.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "My name's Carl Rogers and I'm one of the doctors here at the Total Health Clinic.",
+      "vietnamese": "Tôi tên là Carl Rogers và tôi là một trong các bác sĩ ở Phòng khám Total Health này.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "name's",
+          "uk": "neɪmz",
+          "us": "neɪmz"
+        },
+        {
+          "word": "Carl",
+          "uk": "kɑːl",
+          "us": "kɑːrl"
+        },
+        {
+          "word": "Rogers",
+          "uk": "ˈrɒdʒəz",
+          "us": "ˈrɑːdʒərz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "doctors",
+          "uk": "ˈdɒktəz",
+          "us": "ˈdɑːktərz"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "Total",
+          "uk": "ˈtəʊtl",
+          "us": "ˈtoʊtl"
+        },
+        {
+          "word": "Health",
+          "uk": "helθ",
+          "us": "helθ"
+        },
+        {
+          "word": "Clinic",
+          "uk": "ˈklɪnɪk",
+          "us": "ˈklɪnɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "So I understand this is your first visit to the clinic?",
+      "vietnamese": "Tôi được biết đây là lần đầu chị đến phòng khám phải không?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "understand",
+          "uk": "ˌʌndəˈstænd",
+          "us": "ˌʌndərˈstænd"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "visit",
+          "uk": "ˈvɪzɪt",
+          "us": "ˈvɪzɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "clinic",
+          "uk": "ˈklɪnɪk",
+          "us": "ˈklɪnɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "Yes, it is.",
+      "vietnamese": "Vâng, đúng vậy.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "OK, well I hope you'll be very happy with the service you receive here.",
+      "vietnamese": "Được rồi, tôi hy vọng chị sẽ rất hài lòng với dịch vụ chị nhận được ở đây.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        },
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "hope",
+          "uk": "həʊp",
+          "us": "hoʊp"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "happy",
+          "uk": "ˈhæpi",
+          "us": "ˈhæpi"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "receive",
+          "uk": "rɪˈsiːv",
+          "us": "rɪˈsiːv"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "So if it's alright with you I'll take a few details to help me give you the best possible service.",
+      "vietnamese": "Nếu chị đồng ý thì tôi sẽ ghi lại vài thông tin để có thể phục vụ chị tốt nhất.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "alright",
+          "spelling": "all right"
+        },
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "alright",
+          "uk": "ɔːlˈraɪt",
+          "us": "ɔːlˈraɪt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "details",
+          "uk": "ˈdiːteɪlz",
+          "us": "dɪˈteɪlz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "possible",
+          "uk": "ˈpɒsəbl",
+          "us": "ˈpɑːsəbl"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "Sure.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "So can I check first of all that we have the correct personal details for you?",
+      "vietnamese": "Trước hết, cho tôi kiểm tra xem chúng tôi có đúng thông tin cá nhân của chị không nhé?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        },
+        {
+          "phrase": "we have",
+          "spelling": "we've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "correct",
+          "uk": "kəˈrekt",
+          "us": "kəˈrekt"
+        },
+        {
+          "word": "personal",
+          "uk": "ˈpɜːsənl",
+          "us": "ˈpɝːsənl"
+        },
+        {
+          "word": "details",
+          "uk": "ˈdiːteɪlz",
+          "us": "dɪˈteɪlz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "So your full name is Julie Anne Garcia?",
+      "vietnamese": "Họ tên đầy đủ của chị là Julie Anne Garcia phải không?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "full",
+          "uk": "fʊl",
+          "us": "fʊl"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Julie",
+          "uk": "ˈdʒuːli",
+          "us": "ˈdʒuːli"
+        },
+        {
+          "word": "Anne",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "Garcia",
+          "uk": "ɡɑːˈsiːə",
+          "us": "ɡɑːrˈsiːə"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "That's correct.",
+      "vietnamese": "Đúng vậy.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "correct",
+          "uk": "kəˈrekt",
+          "us": "kəˈrekt"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Perfect. And can I have a contact phone number?",
+      "vietnamese": "Tốt lắm. Chị cho tôi xin số điện thoại liên lạc được không?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Perfect",
+          "uk": "ˈpɜːfɪkt",
+          "us": "ˈpɝːfɪkt"
+        },
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "contact",
+          "uk": "ˈkɒntækt",
+          "us": "ˈkɑːntækt"
+        },
+        {
+          "word": "phone",
+          "uk": "fəʊn",
+          "us": "foʊn"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "It's 2194429785.",
+      "vietnamese": "Số của tôi là 2194429785.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "2194429785",
+          "spelling": "219 442 9785"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "OK, and then can I just check that we have the correct date of birth?",
+      "vietnamese": "Được rồi, giờ tôi kiểm tra xem chúng tôi ghi đúng ngày sinh của chị chưa nhé?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        },
+        {
+          "phrase": "we have",
+          "spelling": "we've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "correct",
+          "uk": "kəˈrekt",
+          "us": "kəˈrekt"
+        },
+        {
+          "word": "date",
+          "uk": "deɪt",
+          "us": "deɪt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "birth",
+          "uk": "bɜːθ",
+          "us": "bɝːθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "October 10th, 1992.",
+      "vietnamese": "Ngày 10 tháng 10 năm 1992.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "10th",
+          "spelling": "tenth"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "October",
+          "uk": "ɒkˈtəʊbə",
+          "us": "ɑːkˈtoʊbər"
+        },
+        {
+          "word": "10th",
+          "uk": "tenθ",
+          "us": "tenθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Oh, I actually have 1991,",
+      "vietnamese": "Ồ, ở đây tôi lại ghi là 1991,",
+      "audio": "dictation/ielts/cam14-test-2-part-1/16.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "I'll just correct that now.",
+      "vietnamese": "tôi sẽ sửa lại ngay.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "correct",
+          "uk": "kəˈrekt",
+          "us": "kəˈrekt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Right, so that's all good.",
+      "vietnamese": "Rồi, vậy là mọi thứ ổn cả.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Now I just need a few more personal details...",
+      "vietnamese": "Giờ tôi chỉ cần thêm vài thông tin cá nhân nữa...",
+      "audio": "dictation/ielts/cam14-test-2-part-1/19.mp3",
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "personal",
+          "uk": "ˈpɜːsənl",
+          "us": "ˈpɝːsənl"
+        },
+        {
+          "word": "details",
+          "uk": "ˈdiːteɪlz",
+          "us": "dɪˈteɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "do you have an occupation, either full-time or part-time?",
+      "vietnamese": "chị có đang đi làm không, toàn thời gian hay bán thời gian?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/20.mp3",
+      "pronunciations": [
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "occupation",
+          "uk": "ˌɒkjuˈpeɪʃn",
+          "us": "ˌɑːkjuˈpeɪʃn"
+        },
+        {
+          "word": "either",
+          "uk": "ˈaɪðə",
+          "us": "ˈiːðər"
+        },
+        {
+          "word": "full",
+          "uk": "fʊl",
+          "us": "fʊl"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "Yes, I work full-time in Esterhazy's -",
+      "vietnamese": "Có, tôi làm toàn thời gian ở Esterhazy's -",
+      "audio": "dictation/ielts/cam14-test-2-part-1/21.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "full",
+          "uk": "fʊl",
+          "us": "fʊl"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Esterhazy's",
+          "uk": "ˈestəhɑːziz",
+          "us": "ˈestərhɑːziz"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "you know, the restaurant chain.",
+      "vietnamese": "anh biết đấy, chuỗi nhà hàng ấy.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/22.mp3",
+      "pronunciations": [
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "restaurant",
+          "uk": "ˈrestrɒnt",
+          "us": "ˈrestərɑːnt"
+        },
+        {
+          "word": "chain",
+          "uk": "tʃeɪn",
+          "us": "tʃeɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "I started off as a waitress there a few years ago and I'm a manager now.",
+      "vietnamese": "Vài năm trước tôi bắt đầu làm phục vụ bàn ở đó và giờ tôi là quản lý.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/23.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "started",
+          "uk": "ˈstɑːtɪd",
+          "us": "ˈstɑːrtɪd"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "waitress",
+          "uk": "ˈweɪtrəs",
+          "us": "ˈweɪtrəs"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "ago",
+          "uk": "əˈɡəʊ",
+          "us": "əˈɡoʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "manager",
+          "uk": "ˈmænɪdʒə",
+          "us": "ˈmænɪdʒər"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Oh I know them, yeah, they're down on 114th Street, aren't they?",
+      "vietnamese": "À tôi biết chỗ đó, đúng rồi, họ ở dưới đường 114 phải không?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/24.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        },
+        {
+          "phrase": "aren't",
+          "spelling": "are not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "114th",
+          "uk": "ˌwʌn ˈhʌndrəd ənd ˌfɔːˈtiːnθ",
+          "us": "ˌwʌn ˈhʌndrəd ənd ˌfɔːrˈtiːnθ"
+        },
+        {
+          "word": "Street",
+          "uk": "striːt",
+          "us": "striːt"
+        },
+        {
+          "word": "aren't",
+          "uk": "ɑːnt",
+          "us": "ɑːrnt"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "That's right.",
+      "vietnamese": "Đúng rồi.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/25.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Yeah, I've been there a few times.",
+      "vietnamese": "Ừ, tôi đến đó vài lần rồi.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/26.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "times",
+          "uk": "taɪmz",
+          "us": "taɪmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "I just love their salads.",
+      "vietnamese": "Tôi rất thích món salad ở đó.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/27.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "love",
+          "uk": "lʌv",
+          "us": "lʌv"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "salads",
+          "uk": "ˈsælədz",
+          "us": "ˈsælədz"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "That's good to hear.",
+      "vietnamese": "Nghe vậy thật vui.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/28.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hear",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Right, so one more thing I need to know before we talk about why you're here, Julie,",
+      "vietnamese": "Rồi, còn một điều nữa tôi cần biết trước khi chúng ta nói về lý do chị đến đây, Julie,",
+      "audio": "dictation/ielts/cam14-test-2-part-1/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        },
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "Julie",
+          "uk": "ˈdʒuːli",
+          "us": "ˈdʒuːli"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "and that's the name of your insurance company.",
+      "vietnamese": "đó là tên công ty bảo hiểm của chị.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/30.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "insurance",
+          "uk": "ɪnˈʃʊərəns",
+          "us": "ɪnˈʃʊrəns"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "It's Cawley Life Insurance,",
+      "vietnamese": "Là Bảo hiểm Nhân thọ Cawley,",
+      "audio": "dictation/ielts/cam14-test-2-part-1/31.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "Cawley",
+          "uk": "ˈkɔːli",
+          "us": "ˈkɔːli"
+        },
+        {
+          "word": "Life",
+          "uk": "laɪf",
+          "us": "laɪf"
+        },
+        {
+          "word": "Insurance",
+          "uk": "ɪnˈʃʊərəns",
+          "us": "ɪnˈʃʊrəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "that's CAWLEY.",
+      "vietnamese": "viết là C-A-W-L-E-Y.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/32.mp3",
+      "pronunciations": [
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "CAWLEY",
+          "uk": "ˈkɔːli",
+          "us": "ˈkɔːli"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Excellent, thank you so much.",
+      "vietnamese": "Tuyệt, cảm ơn chị nhiều.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/33.mp3",
+      "pronunciations": [
+        {
+          "word": "Excellent",
+          "uk": "ˈeksələnt",
+          "us": "ˈeksələnt"
+        },
+        {
+          "word": "thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Now Julie, let's look at how we can help you.",
+      "vietnamese": "Giờ thì Julie, chúng ta cùng xem có thể giúp chị thế nào.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/34.mp3",
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "Julie",
+          "uk": "ˈdʒuːli",
+          "us": "ˈdʒuːli"
+        },
+        {
+          "word": "let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "So tell me a little about what brought you here today.",
+      "vietnamese": "Chị kể cho tôi một chút xem điều gì khiến chị đến đây hôm nay.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/35.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "little",
+          "uk": "ˈlɪtl",
+          "us": "ˈlɪtl"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "brought",
+          "uk": "brɔːt",
+          "us": "brɑːt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "Well, I've been getting a pain in my knee, the left one.",
+      "vietnamese": "À, tôi bị đau ở đầu gối, bên trái.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/36.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "pain",
+          "uk": "peɪn",
+          "us": "peɪn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "knee",
+          "uk": "niː",
+          "us": "niː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "left",
+          "uk": "left",
+          "us": "left"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "Not very serious at first, but it's gotten worse,",
+      "vietnamese": "Lúc đầu không nghiêm trọng lắm, nhưng nó ngày càng tệ hơn,",
+      "audio": "dictation/ielts/cam14-test-2-part-1/37.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "serious",
+          "uk": "ˈsɪəriəs",
+          "us": "ˈsɪriəs"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "gotten",
+          "uk": "ˈɡɒtn",
+          "us": "ˈɡɑːtn"
+        },
+        {
+          "word": "worse",
+          "uk": "wɜːs",
+          "us": "wɜːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "so I thought I ought to see someone about it.",
+      "vietnamese": "nên tôi nghĩ mình nên đi khám.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/38.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "thought",
+          "uk": "θɔːt",
+          "us": "θɔːt"
+        },
+        {
+          "word": "ought",
+          "uk": "ɔːt",
+          "us": "ɔːt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "someone",
+          "uk": "ˈsʌmwʌn",
+          "us": "ˈsʌmwʌn"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "That's certainly the right decision.",
+      "vietnamese": "Đó chắc chắn là quyết định đúng đắn.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/39.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "certainly",
+          "uk": "ˈsɜːtnli",
+          "us": "ˈsɝːtnli"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "decision",
+          "uk": "dɪˈsɪʒn",
+          "us": "dɪˈsɪʒn"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "So how long have you been aware of this pain?",
+      "vietnamese": "Vậy chị nhận thấy cơn đau này bao lâu rồi?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/40.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "aware",
+          "uk": "əˈweə",
+          "us": "əˈwer"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "pain",
+          "uk": "peɪn",
+          "us": "peɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Is it just a few days, or is it longer than that?",
+      "vietnamese": "Chỉ vài ngày thôi, hay lâu hơn thế?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/41.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "days",
+          "uk": "deɪz",
+          "us": "deɪz"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "longer",
+          "uk": "ˈlɒŋɡə",
+          "us": "ˈlɔːŋɡər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "Longer.",
+      "vietnamese": "Lâu hơn.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/42.mp3",
+      "pronunciations": [
+        {
+          "word": "Longer",
+          "uk": "ˈlɒŋɡə",
+          "us": "ˈlɔːŋɡər"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "It's been worse for the last couple of days,",
+      "vietnamese": "Mấy ngày gần đây thì đau hơn,",
+      "audio": "dictation/ielts/cam14-test-2-part-1/43.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "worse",
+          "uk": "wɜːs",
+          "us": "wɜːrs"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "couple",
+          "uk": "ˈkʌpl",
+          "us": "ˈkʌpl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "days",
+          "uk": "deɪz",
+          "us": "deɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "but it's three weeks since I first noticed it.",
+      "vietnamese": "nhưng đã ba tuần kể từ lúc tôi mới nhận ra nó.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/44.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "three",
+          "spelling": "3"
+        },
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "weeks",
+          "uk": "wiːks",
+          "us": "wiːks"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "noticed",
+          "uk": "ˈnəʊtɪst",
+          "us": "ˈnoʊtɪst"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "It came on quite gradually though, so I kind of ignored it at first.",
+      "vietnamese": "Nó đến từ từ thôi, nên lúc đầu tôi cũng hơi mặc kệ.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/45.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "came",
+          "uk": "keɪm",
+          "us": "keɪm"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "gradually",
+          "uk": "ˈɡrædʒuəli",
+          "us": "ˈɡrædʒuəli"
+        },
+        {
+          "word": "though",
+          "uk": "ðəʊ",
+          "us": "ðoʊ"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "kind",
+          "uk": "kaɪnd",
+          "us": "kaɪnd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "ignored",
+          "uk": "ɪɡˈnɔːd",
+          "us": "ɪɡˈnɔːrd"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "And have you taken any medication yourself, or treated it in any way?",
+      "vietnamese": "Thế chị đã tự uống thuốc gì chưa, hay đã chữa trị bằng cách nào chưa?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/46.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "taken",
+          "uk": "ˈteɪkən",
+          "us": "ˈteɪkən"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "medication",
+          "uk": "ˌmedɪˈkeɪʃn",
+          "us": "ˌmedɪˈkeɪʃn"
+        },
+        {
+          "word": "yourself",
+          "uk": "jɔːˈself",
+          "us": "jʊrˈself"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "treated",
+          "uk": "ˈtriːtɪd",
+          "us": "ˈtriːtɪd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "Um... yeah, I've been taking medication to deal with the pain... Tylenol",
+      "vietnamese": "Ừm... có, tôi đang uống thuốc giảm đau... Tylenol",
+      "audio": "dictation/ielts/cam14-test-2-part-1/47.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Um",
+          "uk": "ʌm",
+          "us": "ʌm"
+        },
+        {
+          "word": "yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "taking",
+          "uk": "ˈteɪkɪŋ",
+          "us": "ˈteɪkɪŋ"
+        },
+        {
+          "word": "medication",
+          "uk": "ˌmedɪˈkeɪʃn",
+          "us": "ˌmedɪˈkeɪʃn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "deal",
+          "uk": "diːl",
+          "us": "diːl"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "pain",
+          "uk": "peɪn",
+          "us": "peɪn"
+        },
+        {
+          "word": "Tylenol",
+          "uk": "ˈtaɪlənɒl",
+          "us": "ˈtaɪlənɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "and that works OK for a few hours.",
+      "vietnamese": "và thuốc có tác dụng được vài tiếng.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/48.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "works",
+          "uk": "wɜːks",
+          "us": "wɝːks"
+        },
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "But I don't like to keep taking it.",
+      "vietnamese": "Nhưng tôi không muốn cứ uống mãi.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/49.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "taking",
+          "uk": "ˈteɪkɪŋ",
+          "us": "ˈteɪkɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "OK. And what about heat treatment?",
+      "vietnamese": "Được rồi. Còn chườm nóng thì sao?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/50.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "heat",
+          "uk": "hiːt",
+          "us": "hiːt"
+        },
+        {
+          "word": "treatment",
+          "uk": "ˈtriːtmənt",
+          "us": "ˈtriːtmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Have you tried applying heat at all?",
+      "vietnamese": "Chị đã thử chườm nóng chưa?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/51.mp3",
+      "pronunciations": [
+        {
+          "word": "Have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "tried",
+          "uk": "traɪd",
+          "us": "traɪd"
+        },
+        {
+          "word": "applying",
+          "uk": "əˈplaɪɪŋ",
+          "us": "əˈplaɪɪŋ"
+        },
+        {
+          "word": "heat",
+          "uk": "hiːt",
+          "us": "hiːt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "No, but I have been using ice on it for the last few days.",
+      "vietnamese": "Chưa, nhưng mấy ngày nay tôi có chườm đá.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/52.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "ice",
+          "uk": "aɪs",
+          "us": "aɪs"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "days",
+          "uk": "deɪz",
+          "us": "deɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "And does that seem to help the pain at all?",
+      "vietnamese": "Thế việc đó có giúp đỡ đau chút nào không?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/53.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "seem",
+          "uk": "siːm",
+          "us": "siːm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "pain",
+          "uk": "peɪn",
+          "us": "peɪn"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "A little, yes.",
+      "vietnamese": "Có, một chút.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/54.mp3",
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "little",
+          "uk": "ˈlɪtl",
+          "us": "ˈlɪtl"
+        },
+        {
+          "word": "yes",
+          "uk": "jes",
+          "us": "jes"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Good.",
+      "vietnamese": "Tốt.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/55.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Now you look as if you're quite fit normally?",
+      "vietnamese": "Trông chị có vẻ bình thường khá khỏe mạnh nhỉ?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/56.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "fit",
+          "uk": "fɪt",
+          "us": "fɪt"
+        },
+        {
+          "word": "normally",
+          "uk": "ˈnɔːməli",
+          "us": "ˈnɔːrməli"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "I am, yes.",
+      "vietnamese": "Vâng, đúng vậy.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/57.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "yes",
+          "uk": "jes",
+          "us": "jes"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "So do you do any sport on a regular basis?",
+      "vietnamese": "Vậy chị có chơi môn thể thao nào thường xuyên không?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/58.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "sport",
+          "uk": "spɔːt",
+          "us": "spɔːrt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "regular",
+          "uk": "ˈreɡjələ",
+          "us": "ˈreɡjələr"
+        },
+        {
+          "word": "basis",
+          "uk": "ˈbeɪsɪs",
+          "us": "ˈbeɪsɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "Yes, I play a lot of tennis.",
+      "vietnamese": "Có, tôi chơi quần vợt nhiều lắm.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/59.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "play",
+          "uk": "pleɪ",
+          "us": "pleɪ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "tennis",
+          "uk": "ˈtenɪs",
+          "us": "ˈtenɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "I belong to a club so I go there a lot.",
+      "vietnamese": "Tôi là thành viên một câu lạc bộ nên hay đến đó.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/60.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "belong",
+          "uk": "bɪˈlɒŋ",
+          "us": "bɪˈlɔːŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "club",
+          "uk": "klʌb",
+          "us": "klʌb"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "I'm quite competitive so I enjoy that side of it as well as the exercise.",
+      "vietnamese": "Tôi khá thích cạnh tranh nên tôi thích cả khía cạnh đó lẫn việc vận động.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/61.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "competitive",
+          "uk": "kəmˈpetətɪv",
+          "us": "kəmˈpetətɪv"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "enjoy",
+          "uk": "ɪnˈdʒɔɪ",
+          "us": "ɪnˈdʒɔɪ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "side",
+          "uk": "saɪd",
+          "us": "saɪd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "exercise",
+          "uk": "ˈeksəsaɪz",
+          "us": "ˈeksərsaɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "But I haven't gone since this started.",
+      "vietnamese": "Nhưng từ khi bị đau tôi chưa đến đó lần nào.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/62.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "haven't",
+          "spelling": "have not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "haven't",
+          "uk": "ˈhævnt",
+          "us": "ˈhævnt"
+        },
+        {
+          "word": "gone",
+          "uk": "ɡɒn",
+          "us": "ɡɔːn"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "started",
+          "uk": "ˈstɑːtɪd",
+          "us": "ˈstɑːrtɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Sure.",
+      "vietnamese": "Tất nhiên rồi.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/63.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "And do you do any other types of exercise?",
+      "vietnamese": "Thế chị có tập môn nào khác không?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/64.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "types",
+          "uk": "taɪps",
+          "us": "taɪps"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "exercise",
+          "uk": "ˈeksəsaɪz",
+          "us": "ˈeksərsaɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "Yeah, I sometimes do a little swimming,",
+      "vietnamese": "Có, thỉnh thoảng tôi bơi một chút,",
+      "audio": "dictation/ielts/cam14-test-2-part-1/65.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "sometimes",
+          "uk": "ˈsʌmtaɪmz",
+          "us": "ˈsʌmtaɪmz"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "little",
+          "uk": "ˈlɪtl",
+          "us": "ˈlɪtl"
+        },
+        {
+          "word": "swimming",
+          "uk": "ˈswɪmɪŋ",
+          "us": "ˈswɪmɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "but usually just when I'm on vacation.",
+      "vietnamese": "nhưng thường chỉ khi đi nghỉ thôi.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/66.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "usually",
+          "uk": "ˈjuːʒuəli",
+          "us": "ˈjuːʒuəli"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "vacation",
+          "uk": "vəˈkeɪʃn",
+          "us": "veɪˈkeɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "But normally I go running a few times a week, maybe three or four times.",
+      "vietnamese": "Còn bình thường tôi chạy bộ vài lần một tuần, chắc khoảng ba bốn lần.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/67.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "three",
+          "spelling": "3"
+        },
+        {
+          "phrase": "four",
+          "spelling": "4"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "normally",
+          "uk": "ˈnɔːməli",
+          "us": "ˈnɔːrməli"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "times",
+          "uk": "taɪmz",
+          "us": "taɪmz"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        },
+        {
+          "word": "maybe",
+          "uk": "ˈmeɪbi",
+          "us": "ˈmeɪbi"
+        },
+        {
+          "word": "three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "four",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Hmm. So your legs are getting quite a pounding.",
+      "vietnamese": "Hừm. Vậy là chân chị phải chịu va đập khá nhiều.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/68.mp3",
+      "pronunciations": [
+        {
+          "word": "Hmm",
+          "uk": "hm",
+          "us": "hm"
+        },
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "legs",
+          "uk": "leɡz",
+          "us": "leɡz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "pounding",
+          "uk": "ˈpaʊndɪŋ",
+          "us": "ˈpaʊndɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "But you haven't had any problems up to now?",
+      "vietnamese": "Nhưng đến giờ chị chưa gặp vấn đề gì phải không?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/69.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "haven't",
+          "spelling": "have not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "haven't",
+          "uk": "ˈhævnt",
+          "us": "ˈhævnt"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "problems",
+          "uk": "ˈprɒbləmz",
+          "us": "ˈprɑːbləmz"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "No, not with my legs.",
+      "vietnamese": "Chưa, chân thì không sao.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/70.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "legs",
+          "uk": "leɡz",
+          "us": "leɡz"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "I did have an accident last year when I slipped and hurt my shoulder,",
+      "vietnamese": "Năm ngoái tôi có gặp tai nạn, bị trượt ngã và đau vai,",
+      "audio": "dictation/ielts/cam14-test-2-part-1/71.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "accident",
+          "uk": "ˈæksɪdənt",
+          "us": "ˈæksɪdənt"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "slipped",
+          "uk": "slɪpt",
+          "us": "slɪpt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "hurt",
+          "uk": "hɜːt",
+          "us": "hɝːt"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "shoulder",
+          "uk": "ˈʃəʊldə",
+          "us": "ˈʃoʊldər"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "but that's better now.",
+      "vietnamese": "nhưng giờ đã đỡ rồi.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/72.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "better",
+          "uk": "ˈbetə",
+          "us": "ˈbetər"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "Excellent.",
+      "vietnamese": "Tốt lắm.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/73.mp3",
+      "pronunciations": [
+        {
+          "word": "Excellent",
+          "uk": "ˈeksələnt",
+          "us": "ˈeksələnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "And do you have any allergies?",
+      "vietnamese": "Chị có bị dị ứng gì không?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/74.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "allergies",
+          "uk": "ˈælədʒiz",
+          "us": "ˈælərdʒiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "No, none that I'm aware of.",
+      "vietnamese": "Không, theo tôi biết thì không có.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/75.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "none",
+          "uk": "nʌn",
+          "us": "nʌn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "aware",
+          "uk": "əˈweə",
+          "us": "əˈwer"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "And do you take any medication on a regular basis?",
+      "vietnamese": "Chị có dùng thuốc gì thường xuyên không?",
+      "audio": "dictation/ielts/cam14-test-2-part-1/76.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "medication",
+          "uk": "ˌmedɪˈkeɪʃn",
+          "us": "ˌmedɪˈkeɪʃn"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "regular",
+          "uk": "ˈreɡjələ",
+          "us": "ˈreɡjələr"
+        },
+        {
+          "word": "basis",
+          "uk": "ˈbeɪsɪs",
+          "us": "ˈbeɪsɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "Well, I take vitamins but that's all.",
+      "vietnamese": "À, tôi có uống vitamin nhưng chỉ vậy thôi.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/77.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "vitamins",
+          "uk": "ˈvɪtəmɪnz",
+          "us": "ˈvaɪtəmɪnz"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Julie",
+      "voice": "female",
+      "english": "I'm generally very healthy.",
+      "vietnamese": "Nhìn chung tôi rất khỏe.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/78.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "generally",
+          "uk": "ˈdʒenrəli",
+          "us": "ˈdʒenrəli"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "healthy",
+          "uk": "ˈhelθi",
+          "us": "ˈhelθi"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "OK, well let's have a closer look and see what might be causing this problem.",
+      "vietnamese": "Được rồi, giờ để tôi khám kỹ hơn xem điều gì có thể gây ra vấn đề này.",
+      "audio": "dictation/ielts/cam14-test-2-part-1/79.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "closer",
+          "uk": "ˈkləʊsə",
+          "us": "ˈkloʊsər"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "causing",
+          "uk": "ˈkɔːzɪŋ",
+          "us": "ˈkɔːzɪŋ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Carl",
+      "voice": "male",
+      "english": "If you can just get up...",
+      "vietnamese": "Chị đứng dậy giúp tôi...",
+      "audio": "dictation/ielts/cam14-test-2-part-1/80.mp3",
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        }
+      ]
+    }
+  ]
+}
