@@ -1,0 +1,584 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 19 - Bài nói ngắn 6",
+  "description": "Quản lý tòa nhà gọi nhắc khách thuê đến nhận các kiện hàng đã giữ quá hạn.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Quản lý tòa nhà",
+      "voice": "female",
+      "english": "Good afternoon, Mr. Johnson.",
+      "vietnamese": "Chào buổi chiều, anh Johnson.",
+      "audio": "dictation/toeic/practice-19-short-talk-6/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        },
+        {
+          "word": "Mr",
+          "uk": "ˈmɪstə",
+          "us": "ˈmɪstɚ"
+        },
+        {
+          "word": "Johnson",
+          "uk": "ˈdʒɒnsn",
+          "us": "ˈdʒɑːnsn"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý tòa nhà",
+      "voice": "female",
+      "english": "I hope you're starting to feel at home in your new office.",
+      "vietnamese": "Hy vọng anh đã bắt đầu thấy quen với văn phòng mới.",
+      "audio": "dictation/toeic/practice-19-short-talk-6/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "hope",
+          "uk": "həʊp",
+          "us": "hoʊp"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "starting",
+          "uk": "ˈstɑːtɪŋ",
+          "us": "ˈstɑːrtɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "feel",
+          "uk": "fiːl",
+          "us": "fiːl"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "home",
+          "uk": "həʊm",
+          "us": "hoʊm"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý tòa nhà",
+      "voice": "female",
+      "english": "I'm calling about some sizable deliveries that arrived for your team earlier this week.",
+      "vietnamese": "Tôi gọi về mấy kiện hàng lớn được giao cho nhóm của anh đầu tuần này.",
+      "audio": "dictation/toeic/practice-19-short-talk-6/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "sizable",
+          "uk": "ˈsaɪzəbl",
+          "us": "ˈsaɪzəbl"
+        },
+        {
+          "word": "deliveries",
+          "uk": "dɪˈlɪvəriz",
+          "us": "dɪˈlɪvəriz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "arrived",
+          "uk": "əˈraɪvd",
+          "us": "əˈraɪvd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        },
+        {
+          "word": "earlier",
+          "uk": "ˈɜːliə",
+          "us": "ˈɝːliər"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý tòa nhà",
+      "voice": "female",
+      "english": "We've stored them safely in the designated area on the ground floor.",
+      "vietnamese": "Chúng tôi đã cất giữ cẩn thận ở khu vực quy định trên tầng trệt.",
+      "audio": "dictation/toeic/practice-19-short-talk-6/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We've",
+          "spelling": "We have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "stored",
+          "uk": "stɔːd",
+          "us": "stɔːrd"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "safely",
+          "uk": "ˈseɪfli",
+          "us": "ˈseɪfli"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "designated",
+          "uk": "ˈdezɪɡneɪtɪd",
+          "us": "ˈdezɪɡneɪtɪd"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "ground",
+          "uk": "ɡraʊnd",
+          "us": "ɡraʊnd"
+        },
+        {
+          "word": "floor",
+          "uk": "flɔː",
+          "us": "flɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý tòa nhà",
+      "voice": "female",
+      "english": "According to our lease agreement,",
+      "vietnamese": "Theo hợp đồng thuê,",
+      "audio": "dictation/toeic/practice-19-short-talk-6/05.mp3",
+      "pronunciations": [
+        {
+          "word": "According",
+          "uk": "əˈkɔːdɪŋ",
+          "us": "əˈkɔːrdɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "lease",
+          "uk": "liːs",
+          "us": "liːs"
+        },
+        {
+          "word": "agreement",
+          "uk": "əˈɡriːmənt",
+          "us": "əˈɡriːmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý tòa nhà",
+      "voice": "female",
+      "english": "we're able to hold packages for up to five days,",
+      "vietnamese": "chúng tôi chỉ giữ hàng tối đa năm ngày,",
+      "audio": "dictation/toeic/practice-19-short-talk-6/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        },
+        {
+          "phrase": "five",
+          "spelling": "5"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hold",
+          "uk": "həʊld",
+          "us": "hoʊld"
+        },
+        {
+          "word": "packages",
+          "uk": "ˈpækɪdʒɪz",
+          "us": "ˈpækɪdʒɪz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "five",
+          "uk": "faɪv",
+          "us": "faɪv"
+        },
+        {
+          "word": "days",
+          "uk": "deɪz",
+          "us": "deɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý tòa nhà",
+      "voice": "female",
+      "english": "but it's now been a week since they arrived.",
+      "vietnamese": "nhưng đến nay đã một tuần kể từ khi hàng đến.",
+      "audio": "dictation/toeic/practice-19-short-talk-6/07.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "arrived",
+          "uk": "əˈraɪvd",
+          "us": "əˈraɪvd"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý tòa nhà",
+      "voice": "female",
+      "english": "When you have a moment, please give me a call to arrange a time for you to pick them up.",
+      "vietnamese": "Khi rảnh, anh gọi cho tôi để hẹn giờ đến lấy nhé.",
+      "audio": "dictation/toeic/practice-19-short-talk-6/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "moment",
+          "uk": "ˈməʊmənt",
+          "us": "ˈmoʊmənt"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "arrange",
+          "uk": "əˈreɪndʒ",
+          "us": "əˈreɪndʒ"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "pick",
+          "uk": "pɪk",
+          "us": "pɪk"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý tòa nhà",
+      "voice": "female",
+      "english": "I'll make sure to be there to assist you with getting them.",
+      "vietnamese": "Tôi sẽ có mặt để giúp anh mang hàng.",
+      "audio": "dictation/toeic/practice-19-short-talk-6/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "assist",
+          "uk": "əˈsɪst",
+          "us": "əˈsɪst"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    }
+  ]
+}
