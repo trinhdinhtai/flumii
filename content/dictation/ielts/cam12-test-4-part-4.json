@@ -1,0 +1,4753 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 12 - Đề 4 - Phần 4",
+  "description": "Một bài giảng về âm học trong môi trường đô thị và cách nhìn mới về âm thanh của thành phố.",
+  "level": "C1",
+  "lines": [
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "This lecture will be about the science of acoustics, the study of sound,",
+      "vietnamese": "Bài giảng này sẽ nói về khoa học âm học, ngành nghiên cứu âm thanh,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/01.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "lecture",
+          "uk": "ˈlektʃə",
+          "us": "ˈlektʃər"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "science",
+          "uk": "ˈsaɪəns",
+          "us": "ˈsaɪəns"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "acoustics",
+          "uk": "əˈkuːstɪks",
+          "us": "əˈkuːstɪks"
+        },
+        {
+          "word": "study",
+          "uk": "ˈstʌdi",
+          "us": "ˈstʌdi"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "in relation to urban environments such as cities.",
+      "vietnamese": "trong mối liên hệ với môi trường đô thị như các thành phố.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/02.mp3",
+      "pronunciations": [
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "relation",
+          "uk": "rɪˈleɪʃn",
+          "us": "rɪˈleɪʃn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "urban",
+          "uk": "ˈɜːbən",
+          "us": "ˈɝːbən"
+        },
+        {
+          "word": "environments",
+          "uk": "ɪnˈvaɪrənmənts",
+          "us": "ɪnˈvaɪrənmənts"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "cities",
+          "uk": "ˈsɪtiz",
+          "us": "ˈsɪtiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "As an acoustic engineer myself,",
+      "vietnamese": "Là một kỹ sư âm học,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/03.mp3",
+      "pronunciations": [
+        {
+          "word": "As",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "acoustic",
+          "uk": "əˈkuːstɪk",
+          "us": "əˈkuːstɪk"
+        },
+        {
+          "word": "engineer",
+          "uk": "ˌendʒɪˈnɪə",
+          "us": "ˌendʒɪˈnɪr"
+        },
+        {
+          "word": "myself",
+          "uk": "maɪˈself",
+          "us": "maɪˈself"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "I think this is an area where we're likely to see great changes.",
+      "vietnamese": "tôi nghĩ đây là lĩnh vực mà chúng ta có khả năng sẽ thấy những thay đổi lớn.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "likely",
+          "uk": "ˈlaɪkli",
+          "us": "ˈlaɪkli"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "changes",
+          "uk": "ˈtʃeɪndʒɪz",
+          "us": "ˈtʃeɪndʒɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "In the past, researching urban soundscapes was simple.",
+      "vietnamese": "Trước đây, việc nghiên cứu cảnh quan âm thanh đô thị rất đơn giản.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/05.mp3",
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "past",
+          "uk": "pɑːst",
+          "us": "pæst"
+        },
+        {
+          "word": "researching",
+          "uk": "rɪˈsɜːtʃɪŋ",
+          "us": "rɪˈsɝːtʃɪŋ"
+        },
+        {
+          "word": "urban",
+          "uk": "ˈɜːbən",
+          "us": "ˈɝːbən"
+        },
+        {
+          "word": "soundscapes",
+          "uk": "ˈsaʊndskeɪps",
+          "us": "ˈsaʊndskeɪps"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "simple",
+          "uk": "ˈsɪmpl",
+          "us": "ˈsɪmpl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "We measured levels of sound in decibels,",
+      "vietnamese": "Chúng tôi đo mức âm thanh bằng đề-xi-ben,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/06.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "measured",
+          "uk": "ˈmeʒəd",
+          "us": "ˈmeʒərd"
+        },
+        {
+          "word": "levels",
+          "uk": "ˈlevlz",
+          "us": "ˈlevlz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "decibels",
+          "uk": "ˈdesɪbelz",
+          "us": "ˈdesɪbelz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "so I used to take my sound meter and I measured the noise somewhere,",
+      "vietnamese": "nên tôi thường mang máy đo âm thanh đi và đo tiếng ồn ở đâu đó,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/07.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "used",
+          "uk": "juːzd",
+          "us": "juːzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "meter",
+          "uk": "ˈmiːtə",
+          "us": "ˈmiːtər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "measured",
+          "uk": "ˈmeʒəd",
+          "us": "ˈmeʒərd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "noise",
+          "uk": "nɔɪz",
+          "us": "nɔɪz"
+        },
+        {
+          "word": "somewhere",
+          "uk": "ˈsʌmweə",
+          "us": "ˈsʌmwer"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "and then I might ask a sample of people to say at what level the sound became annoying.",
+      "vietnamese": "rồi có thể tôi sẽ hỏi một nhóm người xem âm thanh trở nên khó chịu ở mức nào.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/08.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "sample",
+          "uk": "ˈsɑːmpl",
+          "us": "ˈsæmpl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "level",
+          "uk": "ˈlevl",
+          "us": "ˈlevl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "became",
+          "uk": "bɪˈkeɪm",
+          "us": "bɪˈkeɪm"
+        },
+        {
+          "word": "annoying",
+          "uk": "əˈnɔɪɪŋ",
+          "us": "əˈnɔɪɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "With data like this, acoustic engineers have been able to build up what we call noise maps,",
+      "vietnamese": "Với dữ liệu như vậy, các kỹ sư âm học đã có thể xây dựng cái mà chúng tôi gọi là bản đồ tiếng ồn,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/09.mp3",
+      "pronunciations": [
+        {
+          "word": "With",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "data",
+          "uk": "ˈdeɪtə",
+          "us": "ˈdeɪtə"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "acoustic",
+          "uk": "əˈkuːstɪk",
+          "us": "əˈkuːstɪk"
+        },
+        {
+          "word": "engineers",
+          "uk": "ˌendʒɪˈnɪəz",
+          "us": "ˌendʒɪˈnɪrz"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "build",
+          "uk": "bɪld",
+          "us": "bɪld"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "noise",
+          "uk": "nɔɪz",
+          "us": "nɔɪz"
+        },
+        {
+          "word": "maps",
+          "uk": "mæps",
+          "us": "mæps"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "maps of the sound environment.",
+      "vietnamese": "tức là bản đồ của môi trường âm thanh.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/10.mp3",
+      "pronunciations": [
+        {
+          "word": "maps",
+          "uk": "mæps",
+          "us": "mæps"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "environment",
+          "uk": "ɪnˈvaɪrənmənt",
+          "us": "ɪnˈvaɪrənmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "But actually these aren't a lot of use.",
+      "vietnamese": "Nhưng thực ra những bản đồ này không hữu ích lắm.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "aren't",
+          "spelling": "are not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "aren't",
+          "uk": "ɑːnt",
+          "us": "ɑːrnt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "What they do show is that the highest noise levels are generally on roads.",
+      "vietnamese": "Điều chúng cho thấy là mức ồn cao nhất thường nằm trên các con đường.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/12.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "highest",
+          "uk": "ˈhaɪɪst",
+          "us": "ˈhaɪɪst"
+        },
+        {
+          "word": "noise",
+          "uk": "nɔɪz",
+          "us": "nɔɪz"
+        },
+        {
+          "word": "levels",
+          "uk": "ˈlevlz",
+          "us": "ˈlevlz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "generally",
+          "uk": "ˈdʒenrəli",
+          "us": "ˈdʒenrəli"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "roads",
+          "uk": "rəʊdz",
+          "us": "roʊdz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Well, that's not really very surprising.",
+      "vietnamese": "Chà, điều đó cũng chẳng có gì đáng ngạc nhiên.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "surprising",
+          "uk": "səˈpraɪzɪŋ",
+          "us": "sərˈpraɪzɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "But there's quite a lot going on that these maps don't show,",
+      "vietnamese": "Nhưng có khá nhiều thứ đang diễn ra mà những bản đồ này không thể hiện,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        },
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "maps",
+          "uk": "mæps",
+          "us": "mæps"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "because they can't capture the complex way that sound varies over time.",
+      "vietnamese": "vì chúng không ghi lại được cách âm thanh biến đổi phức tạp theo thời gian.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/15.mp3",
+      "pronunciations": [
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "capture",
+          "uk": "ˈkæptʃə",
+          "us": "ˈkæptʃər"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "complex",
+          "uk": "ˈkɒmpleks",
+          "us": "kəmˈpleks"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "varies",
+          "uk": "ˈveəriz",
+          "us": "ˈveriz"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "So they ignore important issues such as the noise someone might hear from the open windows",
+      "vietnamese": "Vì vậy chúng bỏ qua những vấn đề quan trọng như tiếng ồn mà ai đó có thể nghe thấy từ cửa sổ mở",
+      "audio": "dictation/ielts/cam12-test-4-part-4/16.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "ignore",
+          "uk": "ɪɡˈnɔː",
+          "us": "ɪɡˈnɔːr"
+        },
+        {
+          "word": "important",
+          "uk": "ɪmˈpɔːtnt",
+          "us": "ɪmˈpɔːrtnt"
+        },
+        {
+          "word": "issues",
+          "uk": "ˈɪʃuːz",
+          "us": "ˈɪʃuːz"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "noise",
+          "uk": "nɔɪz",
+          "us": "nɔɪz"
+        },
+        {
+          "word": "someone",
+          "uk": "ˈsʌmwʌn",
+          "us": "ˈsʌmwʌn"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "hear",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "open",
+          "uk": "ˈəʊpən",
+          "us": "ˈoʊpən"
+        },
+        {
+          "word": "windows",
+          "uk": "ˈwɪndəʊz",
+          "us": "ˈwɪndoʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "or gardens of their neighbours,",
+      "vietnamese": "hay khu vườn của hàng xóm,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "neighbours",
+          "spelling": "neighbors"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "gardens",
+          "uk": "ˈɡɑːdnz",
+          "us": "ˈɡɑːrdnz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "neighbours",
+          "uk": "ˈneɪbəz",
+          "us": "ˈneɪbərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "and this sort of noise can be quite significant in summer.",
+      "vietnamese": "và loại tiếng ồn này có thể khá đáng kể vào mùa hè.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/18.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "sort",
+          "uk": "sɔːt",
+          "us": "sɔːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "noise",
+          "uk": "nɔɪz",
+          "us": "nɔɪz"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "significant",
+          "uk": "sɪɡˈnɪfɪkənt",
+          "us": "sɪɡˈnɪfɪkənt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "summer",
+          "uk": "ˈsʌmə",
+          "us": "ˈsʌmɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "We don't have any databases on this sort of information.",
+      "vietnamese": "Chúng ta không có cơ sở dữ liệu nào về loại thông tin này.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/19.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "databases",
+          "uk": "ˈdeɪtəbeɪsɪz",
+          "us": "ˈdeɪtəbeɪsɪz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "sort",
+          "uk": "sɔːt",
+          "us": "sɔːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "As well as that, these records of sound levels take no account of the fact that people vary in their perceptions of noise -",
+      "vietnamese": "Ngoài ra, những ghi chép về mức âm thanh này không tính đến việc mỗi người cảm nhận tiếng ồn khác nhau -",
+      "audio": "dictation/ielts/cam12-test-4-part-4/20.mp3",
+      "pronunciations": [
+        {
+          "word": "As",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "records",
+          "uk": "ˈrekɔːdz",
+          "us": "ˈrekərdz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "levels",
+          "uk": "ˈlevlz",
+          "us": "ˈlevlz"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "account",
+          "uk": "əˈkaʊnt",
+          "us": "əˈkaʊnt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fact",
+          "uk": "fækt",
+          "us": "fækt"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "vary",
+          "uk": "ˈveəri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "perceptions",
+          "uk": "pəˈsepʃnz",
+          "us": "pərˈsepʃnz"
+        },
+        {
+          "word": "noise",
+          "uk": "nɔɪz",
+          "us": "nɔɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "so someone like me with years of working in acoustics might be very different from you in that regard.",
+      "vietnamese": "nên một người như tôi, với nhiều năm làm trong ngành âm học, có thể rất khác các bạn ở khía cạnh đó.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/21.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "someone",
+          "uk": "ˈsʌmwʌn",
+          "us": "ˈsʌmwʌn"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "acoustics",
+          "uk": "əˈkuːstɪks",
+          "us": "əˈkuːstɪks"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "regard",
+          "uk": "rɪˈɡɑːd",
+          "us": "rɪˈɡɑːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "But anyway, even though these noise maps are fairly crude,",
+      "vietnamese": "Nhưng dù sao, mặc dù những bản đồ tiếng ồn này khá thô sơ,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/22.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "anyway",
+          "uk": "ˈeniweɪ",
+          "us": "ˈeniweɪ"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "though",
+          "uk": "ðəʊ",
+          "us": "ðoʊ"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "noise",
+          "uk": "nɔɪz",
+          "us": "nɔɪz"
+        },
+        {
+          "word": "maps",
+          "uk": "mæps",
+          "us": "mæps"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "fairly",
+          "uk": "ˈfeəli",
+          "us": "ˈferli"
+        },
+        {
+          "word": "crude",
+          "uk": "kruːd",
+          "us": "kruːd"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "they've been useful in providing information",
+      "vietnamese": "chúng vẫn hữu ích trong việc cung cấp thông tin",
+      "audio": "dictation/ielts/cam12-test-4-part-4/23.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they've",
+          "spelling": "they have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "they've",
+          "uk": "ðeɪv",
+          "us": "ðeɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "useful",
+          "uk": "ˈjuːsfl",
+          "us": "ˈjuːsfl"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "providing",
+          "uk": "prəˈvaɪdɪŋ",
+          "us": "prəˈvaɪdɪŋ"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "and raising awareness that noise matters,",
+      "vietnamese": "và nâng cao nhận thức rằng tiếng ồn là vấn đề đáng quan tâm,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/24.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "raising",
+          "uk": "ˈreɪzɪŋ",
+          "us": "ˈreɪzɪŋ"
+        },
+        {
+          "word": "awareness",
+          "uk": "əˈweənəs",
+          "us": "əˈwernəs"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "noise",
+          "uk": "nɔɪz",
+          "us": "nɔɪz"
+        },
+        {
+          "word": "matters",
+          "uk": "ˈmætəz",
+          "us": "ˈmætərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "we need to deal with it and so it's a political matter.",
+      "vietnamese": "chúng ta cần giải quyết nó và vì thế nó là một vấn đề chính trị.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/25.mp3",
+      "pronunciations": [
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "deal",
+          "uk": "diːl",
+          "us": "diːl"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "political",
+          "uk": "pəˈlɪtɪkl",
+          "us": "pəˈlɪtɪkl"
+        },
+        {
+          "word": "matter",
+          "uk": "ˈmætə",
+          "us": "ˈmætər"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "And that's important -",
+      "vietnamese": "Và điều đó rất quan trọng -",
+      "audio": "dictation/ielts/cam12-test-4-part-4/26.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "important",
+          "uk": "ɪmˈpɔːtnt",
+          "us": "ɪmˈpɔːrtnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "we need rules and regulations because noise can cause all sorts of problems.",
+      "vietnamese": "chúng ta cần luật lệ và quy định vì tiếng ồn có thể gây ra đủ loại vấn đề.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/27.mp3",
+      "pronunciations": [
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "rules",
+          "uk": "ruːlz",
+          "us": "ruːlz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "regulations",
+          "uk": "ˌreɡjuˈleɪʃnz",
+          "us": "ˌreɡjuˈleɪʃnz"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "noise",
+          "uk": "nɔɪz",
+          "us": "nɔɪz"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "cause",
+          "uk": "kɔːz",
+          "us": "kɔːz"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "sorts",
+          "uk": "sɔːts",
+          "us": "sɔːrts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "problems",
+          "uk": "ˈprɒbləmz",
+          "us": "ˈprɑːbləmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Those of you who are city-dwellers know that things go on 24 hours a day,",
+      "vietnamese": "Những ai trong các bạn sống ở thành phố đều biết mọi thứ diễn ra suốt 24 giờ mỗi ngày,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/28.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "24",
+          "spelling": "twenty-four"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "dwellers",
+          "uk": "ˈdweləz",
+          "us": "ˈdwelərz"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "so city-dwellers often suffer from interrupted sleep.",
+      "vietnamese": "nên người dân thành phố thường bị gián đoạn giấc ngủ.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/29.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "dwellers",
+          "uk": "ˈdweləz",
+          "us": "ˈdwelərz"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "suffer",
+          "uk": "ˈsʌfə",
+          "us": "ˈsʌfər"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "interrupted",
+          "uk": "ˌɪntəˈrʌptɪd",
+          "us": "ˌɪntəˈrʌptɪd"
+        },
+        {
+          "word": "sleep",
+          "uk": "sliːp",
+          "us": "sliːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "It's also known that noise can lead to a rise in levels of stress,",
+      "vietnamese": "Người ta cũng biết rằng tiếng ồn có thể làm tăng mức độ căng thẳng,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/30.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "known",
+          "uk": "nəʊn",
+          "us": "noʊn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "noise",
+          "uk": "nɔɪz",
+          "us": "nɔɪz"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "lead",
+          "uk": "liːd",
+          "us": "liːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "rise",
+          "uk": "raɪz",
+          "us": "raɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "levels",
+          "uk": "ˈlevlz",
+          "us": "ˈlevlz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "stress",
+          "uk": "stres",
+          "us": "stres"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "due to physical changes in the body affecting the composition of the blood.",
+      "vietnamese": "do những thay đổi sinh lý trong cơ thể ảnh hưởng đến thành phần của máu.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/31.mp3",
+      "pronunciations": [
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "physical",
+          "uk": "ˈfɪzɪkl",
+          "us": "ˈfɪzɪkl"
+        },
+        {
+          "word": "changes",
+          "uk": "ˈtʃeɪndʒɪz",
+          "us": "ˈtʃeɪndʒɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "body",
+          "uk": "ˈbɒdi",
+          "us": "ˈbɑːdi"
+        },
+        {
+          "word": "affecting",
+          "uk": "əˈfektɪŋ",
+          "us": "əˈfektɪŋ"
+        },
+        {
+          "word": "composition",
+          "uk": "ˌkɒmpəˈzɪʃn",
+          "us": "ˌkɑːmpəˈzɪʃn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "blood",
+          "uk": "blʌd",
+          "us": "blʌd"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "And there are other problems as well,",
+      "vietnamese": "Và còn có những vấn đề khác nữa,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/32.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "problems",
+          "uk": "ˈprɒbləmz",
+          "us": "ˈprɑːbləmz"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "for instance if schoolchildren don't have a quiet place to study, their work will suffer.",
+      "vietnamese": "chẳng hạn nếu học sinh không có chỗ yên tĩnh để học, việc học của các em sẽ bị ảnh hưởng.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/33.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "instance",
+          "uk": "ˈɪnstəns",
+          "us": "ˈɪnstəns"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "schoolchildren",
+          "uk": "ˈskuːltʃɪldrən",
+          "us": "ˈskuːltʃɪldrən"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "quiet",
+          "uk": "ˈkwaɪət",
+          "us": "ˈkwaɪət"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "study",
+          "uk": "ˈstʌdi",
+          "us": "ˈstʌdi"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "suffer",
+          "uk": "ˈsʌfə",
+          "us": "ˈsʌfər"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Now, one problem with decibel measurement is that it doesn't differentiate between different types of noise.",
+      "vietnamese": "Một vấn đề của việc đo bằng đề-xi-ben là nó không phân biệt các loại tiếng ồn khác nhau.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/34.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        },
+        {
+          "phrase": "doesn't",
+          "spelling": "does not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "decibel",
+          "uk": "ˈdesɪbel",
+          "us": "ˈdesɪbel"
+        },
+        {
+          "word": "measurement",
+          "uk": "ˈmeʒəmənt",
+          "us": "ˈmeʒɚmənt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "doesn't",
+          "uk": "ˈdʌznt",
+          "us": "ˈdʌzənt"
+        },
+        {
+          "word": "differentiate",
+          "uk": "ˌdɪfəˈrenʃieɪt",
+          "us": "ˌdɪfəˈrenʃieɪt"
+        },
+        {
+          "word": "between",
+          "uk": "bɪˈtwiːn",
+          "us": "bɪˈtwiːn"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "types",
+          "uk": "taɪps",
+          "us": "taɪps"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "noise",
+          "uk": "nɔɪz",
+          "us": "nɔɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Some types of sounds that most people would probably think of as nice and relaxing",
+      "vietnamese": "Một số loại âm thanh mà hầu hết mọi người có lẽ cho là dễ chịu và thư giãn",
+      "audio": "dictation/ielts/cam12-test-4-part-4/35.mp3",
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "types",
+          "uk": "taɪps",
+          "us": "taɪps"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "probably",
+          "uk": "ˈprɒbəbli",
+          "us": "ˈprɑːbəbli"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "nice",
+          "uk": "naɪs",
+          "us": "naɪs"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "relaxing",
+          "uk": "rɪˈlæksɪŋ",
+          "us": "rɪˈlæksɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "might well score quite highly in decibel levels -",
+      "vietnamese": "lại có thể đạt mức đề-xi-ben khá cao -",
+      "audio": "dictation/ielts/cam12-test-4-part-4/36.mp3",
+      "pronunciations": [
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "score",
+          "uk": "skɔː",
+          "us": "skɔːr"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "highly",
+          "uk": "ˈhaɪli",
+          "us": "ˈhaɪli"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "decibel",
+          "uk": "ˈdesɪbel",
+          "us": "ˈdesɪbel"
+        },
+        {
+          "word": "levels",
+          "uk": "ˈlevlz",
+          "us": "ˈlevlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "think of the sound made by a fountain in a town square, for example.",
+      "vietnamese": "hãy nghĩ đến tiếng đài phun nước ở quảng trường thị trấn chẳng hạn.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/37.mp3",
+      "pronunciations": [
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "fountain",
+          "uk": "ˈfaʊntən",
+          "us": "ˈfaʊntn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        },
+        {
+          "word": "square",
+          "uk": "skweə",
+          "us": "skwer"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "example",
+          "uk": "ɪɡˈzɑːmpl",
+          "us": "ɪɡˈzæmpl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "That's not necessarily something that we'd want to control or reduce.",
+      "vietnamese": "Đó không nhất thiết là thứ chúng ta muốn kiểm soát hay giảm bớt.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/38.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        },
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "necessarily",
+          "uk": "ˌnesəˈserəli",
+          "us": "ˌnesəˈserəli"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "we'd",
+          "uk": "wiːd",
+          "us": "wiːd"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "control",
+          "uk": "kənˈtrəʊl",
+          "us": "kənˈtroʊl"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "reduce",
+          "uk": "rɪˈdjuːs",
+          "us": "rɪˈduːs"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "So maybe researchers should consider these sorts of sounds in urban design.",
+      "vietnamese": "Vì vậy có lẽ các nhà nghiên cứu nên xem xét những loại âm thanh này trong thiết kế đô thị.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/39.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "maybe",
+          "uk": "ˈmeɪbi",
+          "us": "ˈmeɪbi"
+        },
+        {
+          "word": "researchers",
+          "uk": "rɪˈsɜːtʃəz",
+          "us": "ˈriːsɝːtʃərz"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "consider",
+          "uk": "kənˈsɪdə",
+          "us": "kənˈsɪdər"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "sorts",
+          "uk": "sɔːts",
+          "us": "sɔːrts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "urban",
+          "uk": "ˈɜːbən",
+          "us": "ˈɝːbən"
+        },
+        {
+          "word": "design",
+          "uk": "dɪˈzaɪn",
+          "us": "dɪˈzaɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "This is going to be tricky",
+      "vietnamese": "Việc này sẽ không dễ",
+      "audio": "dictation/ielts/cam12-test-4-part-4/40.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "tricky",
+          "uk": "ˈtrɪki",
+          "us": "ˈtrɪki"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "because just measuring decibel levels isn't going to help us here.",
+      "vietnamese": "vì chỉ đo mức đề-xi-ben sẽ không giúp được gì cho chúng ta ở đây.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/41.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "measuring",
+          "uk": "ˈmeʒərɪŋ",
+          "us": "ˈmeʒərɪŋ"
+        },
+        {
+          "word": "decibel",
+          "uk": "ˈdesɪbel",
+          "us": "ˈdesɪbel"
+        },
+        {
+          "word": "levels",
+          "uk": "ˈlevlz",
+          "us": "ˈlevlz"
+        },
+        {
+          "word": "isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Instead, many researchers are using social science techniques,",
+      "vietnamese": "Thay vào đó, nhiều nhà nghiên cứu đang dùng các kỹ thuật khoa học xã hội,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/42.mp3",
+      "pronunciations": [
+        {
+          "word": "Instead",
+          "uk": "ɪnˈsted",
+          "us": "ɪnˈsted"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "researchers",
+          "uk": "rɪˈsɜːtʃəz",
+          "us": "ˈriːsɝːtʃərz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "social",
+          "uk": "ˈsəʊʃl",
+          "us": "ˈsoʊʃl"
+        },
+        {
+          "word": "science",
+          "uk": "ˈsaɪəns",
+          "us": "ˈsaɪəns"
+        },
+        {
+          "word": "techniques",
+          "uk": "tekˈniːks",
+          "us": "tekˈniːks"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "studying people's emotional response to sound by using questionnaires and so on.",
+      "vietnamese": "nghiên cứu phản ứng cảm xúc của con người với âm thanh bằng bảng câu hỏi và những cách tương tự.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/43.mp3",
+      "pronunciations": [
+        {
+          "word": "studying",
+          "uk": "ˈstʌdiɪŋ",
+          "us": "ˈstʌdiɪŋ"
+        },
+        {
+          "word": "people's",
+          "uk": "ˈpiːplz",
+          "us": "ˈpiːplz"
+        },
+        {
+          "word": "emotional",
+          "uk": "ɪˈməʊʃənl",
+          "us": "ɪˈmoʊʃənl"
+        },
+        {
+          "word": "response",
+          "uk": "rɪˈspɒns",
+          "us": "rɪˈspɑːns"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "questionnaires",
+          "uk": "ˌkwestʃəˈneəz",
+          "us": "ˌkwestʃəˈnerz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "So what exactly do people want to hear in an urban environment?",
+      "vietnamese": "Vậy chính xác thì con người muốn nghe gì trong môi trường đô thị?",
+      "audio": "dictation/ielts/cam12-test-4-part-4/44.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "exactly",
+          "uk": "ɪɡˈzæktli",
+          "us": "ɪɡˈzæktli"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hear",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "urban",
+          "uk": "ˈɜːbən",
+          "us": "ˈɝːbən"
+        },
+        {
+          "word": "environment",
+          "uk": "ɪnˈvaɪrənmənt",
+          "us": "ɪnˈvaɪrənmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Some recent interdisciplinary research has come out with results that at first sight seem contradictory -",
+      "vietnamese": "Một số nghiên cứu liên ngành gần đây đã đưa ra kết quả thoạt nhìn có vẻ mâu thuẫn -",
+      "audio": "dictation/ielts/cam12-test-4-part-4/45.mp3",
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "recent",
+          "uk": "ˈriːsnt",
+          "us": "ˈriːsnt"
+        },
+        {
+          "word": "interdisciplinary",
+          "uk": "ˌɪntədɪsəˈplɪnəri",
+          "us": "ˌɪntərˈdɪsəpləneri"
+        },
+        {
+          "word": "research",
+          "uk": "rɪˈsɜːtʃ",
+          "us": "ˈriːsɝːtʃ"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "results",
+          "uk": "rɪˈzʌlts",
+          "us": "rɪˈzʌlts"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "sight",
+          "uk": "saɪt",
+          "us": "saɪt"
+        },
+        {
+          "word": "seem",
+          "uk": "siːm",
+          "us": "siːm"
+        },
+        {
+          "word": "contradictory",
+          "uk": "ˌkɒntrəˈdɪktəri",
+          "us": "ˌkɑːntrəˈdɪktəri"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "a city needs to have a sense of activity, so it needs to be lively,",
+      "vietnamese": "một thành phố cần có cảm giác nhộn nhịp, nên nó cần sôi động,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/46.mp3",
+      "pronunciations": [
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "needs",
+          "uk": "niːdz",
+          "us": "niːdz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "sense",
+          "uk": "sens",
+          "us": "sens"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "activity",
+          "uk": "ækˈtɪvəti",
+          "us": "ækˈtɪvəti"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "lively",
+          "uk": "ˈlaɪvli",
+          "us": "ˈlaɪvli"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "with sounds like the clack of high heels on a pavement or the hiss of a coffee machine,",
+      "vietnamese": "với những âm thanh như tiếng giày cao gót lách cách trên vỉa hè hay tiếng xì xì của máy pha cà phê,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/47.mp3",
+      "pronunciations": [
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "clack",
+          "uk": "klæk",
+          "us": "klæk"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "high",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "heels",
+          "uk": "hiːlz",
+          "us": "hiːlz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "pavement",
+          "uk": "ˈpeɪvmənt",
+          "us": "ˈpeɪvmənt"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "hiss",
+          "uk": "hɪs",
+          "us": "hɪs"
+        },
+        {
+          "word": "coffee",
+          "uk": "ˈkɒfi",
+          "us": "ˈkɔːfi"
+        },
+        {
+          "word": "machine",
+          "uk": "məˈʃiːn",
+          "us": "məˈʃiːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "but these mustn't be too intrusive,",
+      "vietnamese": "nhưng những âm thanh này không được quá xâm phạm,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/48.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "mustn't",
+          "uk": "ˈmʌsnt",
+          "us": "ˈmʌsnt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "intrusive",
+          "uk": "ɪnˈtruːsɪv",
+          "us": "ɪnˈtruːsɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "because at the same time we need to be able to relax.",
+      "vietnamese": "vì đồng thời chúng ta cũng cần có thể thư giãn.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/49.mp3",
+      "pronunciations": [
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "relax",
+          "uk": "rɪˈlæks",
+          "us": "rɪˈlæks"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "One of the major problems in achieving this will be getting architects and town planners to use the research.",
+      "vietnamese": "Một trong những khó khăn lớn để đạt được điều này là khiến các kiến trúc sư và nhà quy hoạch đô thị sử dụng các nghiên cứu.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/50.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "major",
+          "uk": "ˈmeɪdʒə",
+          "us": "ˈmeɪdʒər"
+        },
+        {
+          "word": "problems",
+          "uk": "ˈprɒbləmz",
+          "us": "ˈprɑːbləmz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "achieving",
+          "uk": "əˈtʃiːvɪŋ",
+          "us": "əˈtʃiːvɪŋ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "architects",
+          "uk": "ˈɑːkɪtekts",
+          "us": "ˈɑːrkɪtekts"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        },
+        {
+          "word": "planners",
+          "uk": "ˈplænəz",
+          "us": "ˈplænərz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "research",
+          "uk": "rɪˈsɜːtʃ",
+          "us": "ˈriːsɝːtʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Apart from studying the basics of acoustics,",
+      "vietnamese": "Ngoài việc học những kiến thức cơ bản về âm học,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/51.mp3",
+      "pronunciations": [
+        {
+          "word": "Apart",
+          "uk": "əˈpɑːt",
+          "us": "əˈpɑːrt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "studying",
+          "uk": "ˈstʌdiɪŋ",
+          "us": "ˈstʌdiɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "basics",
+          "uk": "ˈbeɪsɪks",
+          "us": "ˈbeɪsɪks"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "acoustics",
+          "uk": "əˈkuːstɪks",
+          "us": "əˈkuːstɪks"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "these people receive very little training in this area.",
+      "vietnamese": "những người này được đào tạo rất ít về lĩnh vực này.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/52.mp3",
+      "pronunciations": [
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "receive",
+          "uk": "rɪˈsiːv",
+          "us": "rɪˈsiːv"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "little",
+          "uk": "ˈlɪtl",
+          "us": "ˈlɪtl"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "But in fact they should be regarding sound as an opportunity to add to the experience of urban living,",
+      "vietnamese": "Nhưng thực ra họ nên coi âm thanh là một cơ hội để làm phong phú thêm trải nghiệm sống ở đô thị,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/53.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "fact",
+          "uk": "fækt",
+          "us": "fækt"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "regarding",
+          "uk": "rɪˈɡɑːdɪŋ",
+          "us": "rɪˈɡɑːrdɪŋ"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "opportunity",
+          "uk": "ˌɒpəˈtjuːnəti",
+          "us": "ˌɑːpərˈtuːnəti"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "add",
+          "uk": "æd",
+          "us": "æd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "urban",
+          "uk": "ˈɜːbən",
+          "us": "ˈɝːbən"
+        },
+        {
+          "word": "living",
+          "uk": "ˈlɪvɪŋ",
+          "us": "ˈlɪvɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "whereas at present, they tend to see it as something to be avoided or reduced as far as possible,",
+      "vietnamese": "trong khi hiện nay họ có xu hướng coi nó là thứ cần tránh hoặc giảm bớt càng nhiều càng tốt,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/54.mp3",
+      "pronunciations": [
+        {
+          "word": "whereas",
+          "uk": "ˌweərˈæz",
+          "us": "ˌwerˈæz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "present",
+          "uk": "ˈpreznt",
+          "us": "ˈpreznt"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "tend",
+          "uk": "tend",
+          "us": "tend"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "avoided",
+          "uk": "əˈvɔɪdɪd",
+          "us": "əˈvɔɪdɪd"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "reduced",
+          "uk": "rɪˈdjuːst",
+          "us": "rɪˈduːst"
+        },
+        {
+          "word": "far",
+          "uk": "fɑː",
+          "us": "fɑːr"
+        },
+        {
+          "word": "possible",
+          "uk": "ˈpɒsəbl",
+          "us": "ˈpɑːsəbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "or something that's just a job for engineers like the street drainage system.",
+      "vietnamese": "hoặc là việc chỉ dành cho kỹ sư, giống như hệ thống thoát nước đường phố.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/55.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "job",
+          "uk": "dʒɒb",
+          "us": "dʒɑːb"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "engineers",
+          "uk": "ˌendʒɪˈnɪəz",
+          "us": "ˌendʒɪˈnɪrz"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "street",
+          "uk": "striːt",
+          "us": "striːt"
+        },
+        {
+          "word": "drainage",
+          "uk": "ˈdreɪnɪdʒ",
+          "us": "ˈdreɪnɪdʒ"
+        },
+        {
+          "word": "system",
+          "uk": "ˈsɪstəm",
+          "us": "ˈsɪstəm"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "What's needed is for noise in cities to be regarded as an aesthetic quality,",
+      "vietnamese": "Điều cần thiết là tiếng ồn ở thành phố phải được coi là một phẩm chất thẩm mỹ,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/56.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "What's",
+          "spelling": "what is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "What's",
+          "uk": "wɒts",
+          "us": "wʌts"
+        },
+        {
+          "word": "needed",
+          "uk": "ˈniːdɪd",
+          "us": "ˈniːdɪd"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "noise",
+          "uk": "nɔɪz",
+          "us": "nɔɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "cities",
+          "uk": "ˈsɪtiz",
+          "us": "ˈsɪtiz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "regarded",
+          "uk": "rɪˈɡɑːdɪd",
+          "us": "rɪˈɡɑːrdɪd"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "aesthetic",
+          "uk": "iːsˈθetɪk",
+          "us": "esˈθetɪk"
+        },
+        {
+          "word": "quality",
+          "uk": "ˈkwɒləti",
+          "us": "ˈkwɑːləti"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "as something that has the qualities of an art form.",
+      "vietnamese": "như một thứ mang những phẩm chất của một loại hình nghệ thuật.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/57.mp3",
+      "pronunciations": [
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "qualities",
+          "uk": "ˈkwɒlətiz",
+          "us": "ˈkwɑːlətiz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "art",
+          "uk": "ɑːt",
+          "us": "ɑːrt"
+        },
+        {
+          "word": "form",
+          "uk": "fɔːm",
+          "us": "fɔːrm"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "If we acknowledge this, then we urgently need to know what governs it and how designers can work with it.",
+      "vietnamese": "Nếu chúng ta thừa nhận điều này, thì chúng ta cần gấp rút biết điều gì chi phối nó và các nhà thiết kế có thể làm việc với nó ra sao.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/58.mp3",
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "acknowledge",
+          "uk": "əkˈnɒlɪdʒ",
+          "us": "əkˈnɑːlɪdʒ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "urgently",
+          "uk": "ˈɜːdʒəntli",
+          "us": "ˈɜːrdʒəntli"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "governs",
+          "uk": "ˈɡʌvnz",
+          "us": "ˈɡʌvərnz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "designers",
+          "uk": "dɪˈzaɪnəz",
+          "us": "dɪˈzaɪnərz"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "We need to develop a complex understanding of many factors.",
+      "vietnamese": "Chúng ta cần hiểu sâu sắc nhiều yếu tố.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/59.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "develop",
+          "uk": "dɪˈveləp",
+          "us": "dɪˈveləp"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "complex",
+          "uk": "ˈkɒmpleks",
+          "us": "kəmˈpleks"
+        },
+        {
+          "word": "understanding",
+          "uk": "ˌʌndəˈstændɪŋ",
+          "us": "ˌʌndərˈstændɪŋ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "factors",
+          "uk": "ˈfæktəz",
+          "us": "ˈfæktərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "What is the relationship between sound and culture?",
+      "vietnamese": "Mối quan hệ giữa âm thanh và văn hóa là gì?",
+      "audio": "dictation/ielts/cam12-test-4-part-4/60.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "What is",
+          "spelling": "what's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "relationship",
+          "uk": "rɪˈleɪʃnʃɪp",
+          "us": "rɪˈleɪʃnʃɪp"
+        },
+        {
+          "word": "between",
+          "uk": "bɪˈtwiːn",
+          "us": "bɪˈtwiːn"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "culture",
+          "uk": "ˈkʌltʃə",
+          "us": "ˈkʌltʃər"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "What can we learn from disciplines such as psychology about the way that sound interacts with human development and social relationships,",
+      "vietnamese": "Chúng ta có thể học được gì từ các ngành như tâm lý học về cách âm thanh tương tác với sự phát triển của con người và các mối quan hệ xã hội,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/61.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "learn",
+          "uk": "lɜːn",
+          "us": "lɝːn"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "disciplines",
+          "uk": "ˈdɪsəplɪnz",
+          "us": "ˈdɪsəplɪnz"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "psychology",
+          "uk": "saɪˈkɒlədʒi",
+          "us": "saɪˈkɑːlədʒi"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "interacts",
+          "uk": "ˌɪntərˈækts",
+          "us": "ˌɪntərˈækts"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "human",
+          "uk": "ˈhjuːmən",
+          "us": "ˈhjuːmən"
+        },
+        {
+          "word": "development",
+          "uk": "dɪˈveləpmənt",
+          "us": "dɪˈveləpmənt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "social",
+          "uk": "ˈsəʊʃl",
+          "us": "ˈsoʊʃl"
+        },
+        {
+          "word": "relationships",
+          "uk": "rɪˈleɪʃnʃɪps",
+          "us": "rɪˈleɪʃnʃɪps"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "and the way that sound affects our thoughts and feelings?",
+      "vietnamese": "và về cách âm thanh ảnh hưởng đến suy nghĩ và cảm xúc của chúng ta?",
+      "audio": "dictation/ielts/cam12-test-4-part-4/62.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "affects",
+          "uk": "əˈfekts",
+          "us": "əˈfekts"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "thoughts",
+          "uk": "θɔːts",
+          "us": "θɔːts"
+        },
+        {
+          "word": "feelings",
+          "uk": "ˈfiːlɪŋz",
+          "us": "ˈfiːlɪŋz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Can we learn anything from physics about the nature of sound itself?",
+      "vietnamese": "Chúng ta có học được gì từ vật lý về bản chất của chính âm thanh không?",
+      "audio": "dictation/ielts/cam12-test-4-part-4/63.mp3",
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "learn",
+          "uk": "lɜːn",
+          "us": "lɝːn"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "physics",
+          "uk": "ˈfɪzɪks",
+          "us": "ˈfɪzɪks"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "nature",
+          "uk": "ˈneɪtʃə",
+          "us": "ˈneɪtʃər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "itself",
+          "uk": "ɪtˈself",
+          "us": "ɪtˈself"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Today's powerful technologies can also help us.",
+      "vietnamese": "Các công nghệ mạnh mẽ ngày nay cũng có thể giúp chúng ta.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/64.mp3",
+      "pronunciations": [
+        {
+          "word": "Today's",
+          "uk": "təˈdeɪz",
+          "us": "təˈdeɪz"
+        },
+        {
+          "word": "powerful",
+          "uk": "ˈpaʊəfl",
+          "us": "ˈpaʊərfl"
+        },
+        {
+          "word": "technologies",
+          "uk": "tekˈnɒlədʒiz",
+          "us": "tekˈnɑːlədʒiz"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "To show us their ideas and help us to imagine the effect their buildings will have,",
+      "vietnamese": "Để cho chúng ta thấy ý tưởng của họ và giúp chúng ta hình dung tác động của các tòa nhà họ xây,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/65.mp3",
+      "pronunciations": [
+        {
+          "word": "To",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "ideas",
+          "uk": "aɪˈdɪəz",
+          "us": "aɪˈdiːəz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "imagine",
+          "uk": "ɪˈmædʒɪn",
+          "us": "ɪˈmædʒɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "effect",
+          "uk": "ɪˈfekt",
+          "us": "ɪˈfekt"
+        },
+        {
+          "word": "buildings",
+          "uk": "ˈbɪldɪŋz",
+          "us": "ˈbɪldɪŋz"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "architects and town planners already use virtual reality -",
+      "vietnamese": "các kiến trúc sư và nhà quy hoạch đô thị đã sử dụng thực tế ảo -",
+      "audio": "dictation/ielts/cam12-test-4-part-4/66.mp3",
+      "pronunciations": [
+        {
+          "word": "architects",
+          "uk": "ˈɑːkɪtekts",
+          "us": "ˈɑːrkɪtekts"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        },
+        {
+          "word": "planners",
+          "uk": "ˈplænəz",
+          "us": "ˈplænərz"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "virtual",
+          "uk": "ˈvɜːtʃuəl",
+          "us": "ˈvɝːtʃuəl"
+        },
+        {
+          "word": "reality",
+          "uk": "riˈæləti",
+          "us": "riˈæləti"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "but these programs are silent.",
+      "vietnamese": "nhưng các chương trình này không có âm thanh.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/67.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "programs",
+          "uk": "ˈprəʊɡræmz",
+          "us": "ˈproʊɡræmz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "silent",
+          "uk": "ˈsaɪlənt",
+          "us": "ˈsaɪlənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "In the future such programs could use realistic sounds,",
+      "vietnamese": "Trong tương lai, những chương trình như vậy có thể dùng âm thanh chân thực,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/68.mp3",
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "future",
+          "uk": "ˈfjuːtʃə",
+          "us": "ˈfjuːtʃər"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "programs",
+          "uk": "ˈprəʊɡræmz",
+          "us": "ˈproʊɡræmz"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "realistic",
+          "uk": "ˌriːəˈlɪstɪk",
+          "us": "ˌriːəˈlɪstɪk"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "meaning that soundscapes could be explored before being built.",
+      "vietnamese": "nghĩa là cảnh quan âm thanh có thể được khám phá trước khi được xây dựng.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/69.mp3",
+      "pronunciations": [
+        {
+          "word": "meaning",
+          "uk": "ˈmiːnɪŋ",
+          "us": "ˈmiːnɪŋ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "soundscapes",
+          "uk": "ˈsaʊndskeɪps",
+          "us": "ˈsaʊndskeɪps"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "explored",
+          "uk": "ɪkˈsplɔːd",
+          "us": "ɪkˈsplɔːrd"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "built",
+          "uk": "bɪlt",
+          "us": "bɪlt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "So hopefully, using the best technology we can lay our hands on,",
+      "vietnamese": "Vì vậy hy vọng rằng, bằng công nghệ tốt nhất mà chúng ta có được,",
+      "audio": "dictation/ielts/cam12-test-4-part-4/70.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "hopefully",
+          "uk": "ˈhəʊpfəli",
+          "us": "ˈhoʊpfəli"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "technology",
+          "uk": "tekˈnɒlədʒi",
+          "us": "tekˈnɑːlədʒi"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "lay",
+          "uk": "leɪ",
+          "us": "leɪ"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "hands",
+          "uk": "hændz",
+          "us": "hændz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "the city of the future will be a pleasure to the ears as well as the eyes.",
+      "vietnamese": "thành phố của tương lai sẽ là niềm vui cho cả đôi tai lẫn đôi mắt.",
+      "audio": "dictation/ielts/cam12-test-4-part-4/71.mp3",
+      "pronunciations": [
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "future",
+          "uk": "ˈfjuːtʃə",
+          "us": "ˈfjuːtʃər"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "pleasure",
+          "uk": "ˈpleʒə",
+          "us": "ˈpleʒər"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "ears",
+          "uk": "ɪəz",
+          "us": "ɪrz"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "eyes",
+          "uk": "aɪz",
+          "us": "aɪz"
+        }
+      ]
+    }
+  ]
+}
