@@ -1,0 +1,3745 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 16 - Đề 3 - Phần 2",
+  "description": "Một chuyên viên tuyển dụng giới thiệu ưu nhược điểm của nghề nông nghiệp, làm vườn và các vị trí đang tuyển.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "Hello everyone.",
+      "vietnamese": "Xin chào mọi người.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "My name's Megan Baker",
+      "vietnamese": "Tôi tên là Megan Baker",
+      "audio": "dictation/ielts/cam16-test-3-part-2/02.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "name's",
+          "uk": "neɪmz",
+          "us": "neɪmz"
+        },
+        {
+          "word": "Megan",
+          "uk": "ˈmeɡən",
+          "us": "ˈmɛɡən"
+        },
+        {
+          "word": "Baker",
+          "uk": "ˈbeɪkə",
+          "us": "ˈbeɪkər"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "and I'm a recruitment consultant at AVT Recruitment specialists.",
+      "vietnamese": "và tôi là chuyên viên tư vấn tuyển dụng ở công ty chuyên tuyển dụng AVT Recruitment.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "recruitment",
+          "uk": "rɪˈkruːtmənt",
+          "us": "rɪˈkruːtmənt"
+        },
+        {
+          "word": "consultant",
+          "uk": "kənˈsʌltənt",
+          "us": "kənˈsʌltənt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "AVT",
+          "uk": "ˌeɪ viː ˈtiː",
+          "us": "ˌeɪ viː ˈtiː"
+        },
+        {
+          "word": "specialists",
+          "uk": "ˈspeʃəlɪsts",
+          "us": "ˈspeʃəlɪsts"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "Now, our company specialises in positions that involve working in the agriculture and horticulture sectors,",
+      "vietnamese": "Công ty chúng tôi chuyên về các vị trí làm việc trong ngành nông nghiệp và làm vườn,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "specialises",
+          "spelling": "specializes"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "specialises",
+          "uk": "ˈspeʃəlaɪzɪz",
+          "us": "ˈspeʃəlaɪzɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "positions",
+          "uk": "pəˈzɪʃnz",
+          "us": "pəˈzɪʃnz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "involve",
+          "uk": "ɪnˈvɒlv",
+          "us": "ɪnˈvɑːlv"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "agriculture",
+          "uk": "ˈæɡrɪkʌltʃə",
+          "us": "ˈæɡrɪkʌltʃər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "horticulture",
+          "uk": "ˈhɔːtɪkʌltʃə",
+          "us": "ˈhɔːrtɪkʌltʃər"
+        },
+        {
+          "word": "sectors",
+          "uk": "ˈsektəz",
+          "us": "ˈsektərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "so that's fresh food production, garden and park maintenance and so on.",
+      "vietnamese": "tức là sản xuất thực phẩm tươi, bảo dưỡng vườn và công viên, v.v.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "fresh",
+          "uk": "freʃ",
+          "us": "freʃ"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        },
+        {
+          "word": "production",
+          "uk": "prəˈdʌkʃn",
+          "us": "prəˈdʌkʃn"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        },
+        {
+          "word": "maintenance",
+          "uk": "ˈmeɪntənəns",
+          "us": "ˈmeɪntənəns"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "And these sectors do provide some very special career opportunities.",
+      "vietnamese": "Và những ngành này thực sự mang lại một số cơ hội nghề nghiệp rất đặc biệt.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "sectors",
+          "uk": "ˈsektəz",
+          "us": "ˈsektərz"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "provide",
+          "uk": "prəˈvaɪd",
+          "us": "prəˈvaɪd"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "special",
+          "uk": "ˈspeʃl",
+          "us": "ˈspeʃl"
+        },
+        {
+          "word": "career",
+          "uk": "kəˈrɪə",
+          "us": "kəˈrɪr"
+        },
+        {
+          "word": "opportunities",
+          "uk": "ˌɒpəˈtjuːnətiz",
+          "us": "ˌɑːpərˈtuːnətiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "For a start, they often offer opportunities for those who don't want to be stuck with a 40-hour week,",
+      "vietnamese": "Trước hết, chúng thường mang lại cơ hội cho những người không muốn bị gò bó trong 40 giờ làm mỗi tuần,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "offer",
+          "uk": "ˈɒfə",
+          "us": "ˈɔːfər"
+        },
+        {
+          "word": "opportunities",
+          "uk": "ˌɒpəˈtjuːnətiz",
+          "us": "ˌɑːpərˈtuːnətiz"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "stuck",
+          "uk": "stʌk",
+          "us": "stʌk"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "hour",
+          "uk": "ˈaʊə",
+          "us": "ˈaʊər"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "but need to juggle work with other responsibilities such as child care -",
+      "vietnamese": "mà cần cân bằng công việc với những trách nhiệm khác như chăm sóc con cái -",
+      "audio": "dictation/ielts/cam16-test-3-part-2/08.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "juggle",
+          "uk": "ˈdʒʌɡl",
+          "us": "ˈdʒʌɡl"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "responsibilities",
+          "uk": "rɪˌspɒnsəˈbɪlətiz",
+          "us": "rɪˌspɑːnsəˈbɪlətiz"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "child",
+          "uk": "tʃaɪld",
+          "us": "tʃaɪld"
+        },
+        {
+          "word": "care",
+          "uk": "keə",
+          "us": "ker"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "and this is very important for many of our recruits.",
+      "vietnamese": "và điều này rất quan trọng với nhiều người chúng tôi tuyển.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "important",
+          "uk": "ɪmˈpɔːtnt",
+          "us": "ɪmˈpɔːrtnt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "recruits",
+          "uk": "rɪˈkruːts",
+          "us": "rɪˈkruːts"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "Some people like working in a rural setting,",
+      "vietnamese": "Một số người thích làm việc ở vùng nông thôn,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "rural",
+          "uk": "ˈrʊərəl",
+          "us": "ˈrʊrəl"
+        },
+        {
+          "word": "setting",
+          "uk": "ˈsetɪŋ",
+          "us": "ˈsetɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "surrounded by plants and trees instead of buildings,",
+      "vietnamese": "xung quanh là cây cối thay vì nhà cửa,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/11.mp3",
+      "pronunciations": [
+        {
+          "word": "surrounded",
+          "uk": "səˈraʊndɪd",
+          "us": "səˈraʊndɪd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "plants",
+          "uk": "plɑːnts",
+          "us": "plænts"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "trees",
+          "uk": "triːz",
+          "us": "triːz"
+        },
+        {
+          "word": "instead",
+          "uk": "ɪnˈsted",
+          "us": "ɪnˈsted"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "buildings",
+          "uk": "ˈbɪldɪŋz",
+          "us": "ˈbɪldɪŋz"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "although we can't guarantee that.",
+      "vietnamese": "dù chúng tôi không thể đảm bảo điều đó.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/12.mp3",
+      "pronunciations": [
+        {
+          "word": "although",
+          "uk": "ɔːlˈðəʊ",
+          "us": "ɔːlˈðoʊ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "guarantee",
+          "uk": "ˌɡærənˈtiː",
+          "us": "ˌɡærənˈtiː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "But there are certainly health benefits,",
+      "vietnamese": "Nhưng chắc chắn là có lợi cho sức khỏe,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/13.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "certainly",
+          "uk": "ˈsɜːtnli",
+          "us": "ˈsɝːtnli"
+        },
+        {
+          "word": "health",
+          "uk": "helθ",
+          "us": "helθ"
+        },
+        {
+          "word": "benefits",
+          "uk": "ˈbenɪfɪts",
+          "us": "ˈbenɪfɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "especially in jobs where you're not sitting all day looking at a screen -",
+      "vietnamese": "nhất là ở những công việc mà bạn không phải ngồi nhìn màn hình cả ngày -",
+      "audio": "dictation/ielts/cam16-test-3-part-2/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "especially",
+          "uk": "ɪˈspeʃəli",
+          "us": "ɪˈspeʃəli"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "jobs",
+          "uk": "dʒɒbz",
+          "us": "dʒɑːbz"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "sitting",
+          "uk": "ˈsɪtɪŋ",
+          "us": "ˈsɪtɪŋ"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "screen",
+          "uk": "skriːn",
+          "us": "skriːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "a big plus for many people.",
+      "vietnamese": "một điểm cộng lớn với nhiều người.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/15.mp3",
+      "pronunciations": [
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "big",
+          "uk": "bɪɡ",
+          "us": "bɪɡ"
+        },
+        {
+          "word": "plus",
+          "uk": "plʌs",
+          "us": "plʌs"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "Salaries can sometimes be good too,",
+      "vietnamese": "Lương đôi khi cũng khá tốt,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/16.mp3",
+      "pronunciations": [
+        {
+          "word": "Salaries",
+          "uk": "ˈsæləriz",
+          "us": "ˈsæləriz"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "sometimes",
+          "uk": "ˈsʌmtaɪmz",
+          "us": "ˈsʌmtaɪmz"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "although there's a lot of variety here.",
+      "vietnamese": "dù mức lương ở đây rất đa dạng.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "although",
+          "uk": "ɔːlˈðəʊ",
+          "us": "ɔːlˈðoʊ"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "variety",
+          "uk": "vəˈraɪəti",
+          "us": "vəˈraɪəti"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "And you may have the opportunity in some types of jobs for travel overseas,",
+      "vietnamese": "Và ở một số loại công việc, bạn có thể có cơ hội đi công tác nước ngoài,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/18.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "opportunity",
+          "uk": "ˌɒpəˈtjuːnəti",
+          "us": "ˌɑːpərˈtuːnəti"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "types",
+          "uk": "taɪps",
+          "us": "taɪps"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "jobs",
+          "uk": "dʒɒbz",
+          "us": "dʒɑːbz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "travel",
+          "uk": "ˈtrævl",
+          "us": "ˈtrævl"
+        },
+        {
+          "word": "overseas",
+          "uk": "ˌəʊvəˈsiːz",
+          "us": "ˌoʊvərˈsiːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "although that obviously depends on the job,",
+      "vietnamese": "dù điều đó rõ ràng tùy vào công việc,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/19.mp3",
+      "pronunciations": [
+        {
+          "word": "although",
+          "uk": "ɔːlˈðəʊ",
+          "us": "ɔːlˈðoʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "obviously",
+          "uk": "ˈɒbviəsli",
+          "us": "ˈɑːbviəsli"
+        },
+        {
+          "word": "depends",
+          "uk": "dɪˈpendz",
+          "us": "dɪˈpendz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "job",
+          "uk": "dʒɒb",
+          "us": "dʒɑːb"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "and not everyone is keen to do it.",
+      "vietnamese": "và không phải ai cũng muốn đi.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/20.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "keen",
+          "uk": "kiːn",
+          "us": "kiːn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "Of course, working outdoors does have its challenges.",
+      "vietnamese": "Tất nhiên, làm việc ngoài trời cũng có những thử thách.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/21.mp3",
+      "pronunciations": [
+        {
+          "word": "Of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "outdoors",
+          "uk": "ˌaʊtˈdɔːz",
+          "us": "ˌaʊtˈdɔːrz"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "challenges",
+          "uk": "ˈtʃælɪndʒɪz",
+          "us": "ˈtʃælɪndʒɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "It's fine in summer, but can be extremely unpleasant when it's cold and windy.",
+      "vietnamese": "Mùa hè thì ổn, nhưng có thể cực kỳ khó chịu khi trời lạnh và gió.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/22.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "summer",
+          "uk": "ˈsʌmə",
+          "us": "ˈsʌmɚ"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "extremely",
+          "uk": "ɪkˈstriːmli",
+          "us": "ɪkˈstriːmli"
+        },
+        {
+          "word": "unpleasant",
+          "uk": "ʌnˈpleznt",
+          "us": "ʌnˈpleznt"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "cold",
+          "uk": "kəʊld",
+          "us": "koʊld"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "windy",
+          "uk": "ˈwɪndi",
+          "us": "ˈwɪndi"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "You may need to be pretty fit for some jobs,",
+      "vietnamese": "Bạn có thể cần khá khỏe mạnh cho một số công việc,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/23.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "pretty",
+          "uk": "ˈprɪti",
+          "us": "ˈprɪti"
+        },
+        {
+          "word": "fit",
+          "uk": "fɪt",
+          "us": "fɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "jobs",
+          "uk": "dʒɒbz",
+          "us": "dʒɑːbz"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "though with modern technology that's not as important as it once was.",
+      "vietnamese": "dù với công nghệ hiện đại thì điều đó không còn quan trọng như trước.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/24.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "though",
+          "uk": "ðəʊ",
+          "us": "ðoʊ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "modern",
+          "uk": "ˈmɒdn",
+          "us": "ˈmɑːdərn"
+        },
+        {
+          "word": "technology",
+          "uk": "tekˈnɒlədʒi",
+          "us": "tekˈnɑːlədʒi"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "important",
+          "uk": "ɪmˈpɔːtnt",
+          "us": "ɪmˈpɔːrtnt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "And standards of health and safety are much higher now than they used to be,",
+      "vietnamese": "Và tiêu chuẩn sức khỏe và an toàn bây giờ cao hơn trước nhiều,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/25.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "standards",
+          "uk": "ˈstændədz",
+          "us": "ˈstændərdz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "health",
+          "uk": "helθ",
+          "us": "helθ"
+        },
+        {
+          "word": "safety",
+          "uk": "ˈseɪfti",
+          "us": "ˈseɪfti"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "higher",
+          "uk": "ˈhaɪə",
+          "us": "ˈhaɪər"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "used",
+          "uk": "juːzd",
+          "us": "juːzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "so there are fewer work-related accidents.",
+      "vietnamese": "nên có ít tai nạn lao động hơn.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/26.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "fewer",
+          "uk": "ˈfjuːə",
+          "us": "ˈfjuːər"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "related",
+          "uk": "rɪˈleɪtɪd",
+          "us": "rɪˈleɪtɪd"
+        },
+        {
+          "word": "accidents",
+          "uk": "ˈæksɪdənts",
+          "us": "ˈæksɪdənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "But if you like a lively city environment surrounded by lots of people,",
+      "vietnamese": "Nhưng nếu bạn thích môi trường thành phố sôi động với đông người xung quanh,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/27.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lively",
+          "uk": "ˈlaɪvli",
+          "us": "ˈlaɪvli"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "environment",
+          "uk": "ɪnˈvaɪrənmənt",
+          "us": "ɪnˈvaɪrənmənt"
+        },
+        {
+          "word": "surrounded",
+          "uk": "səˈraʊndɪd",
+          "us": "səˈraʊndɪd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "lots",
+          "uk": "lɒts",
+          "us": "lɑːts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "these jobs are probably not for you -",
+      "vietnamese": "thì những công việc này có lẽ không dành cho bạn -",
+      "audio": "dictation/ielts/cam16-test-3-part-2/28.mp3",
+      "pronunciations": [
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "jobs",
+          "uk": "dʒɒbz",
+          "us": "dʒɑːbz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "probably",
+          "uk": "ˈprɒbəbli",
+          "us": "ˈprɑːbəbli"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "they're often in pretty remote areas.",
+      "vietnamese": "chúng thường ở những vùng khá hẻo lánh.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "pretty",
+          "uk": "ˈprɪti",
+          "us": "ˈprɪti"
+        },
+        {
+          "word": "remote",
+          "uk": "rɪˈməʊt",
+          "us": "rɪˈmoʊt"
+        },
+        {
+          "word": "areas",
+          "uk": "ˈeəriəz",
+          "us": "ˈeriəz"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "And some people worry about finding a suitable place to live,",
+      "vietnamese": "Và một số người lo lắng về việc tìm chỗ ở phù hợp,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/30.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "worry",
+          "uk": "ˈwʌri",
+          "us": "ˈwɝːi"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "finding",
+          "uk": "ˈfaɪndɪŋ",
+          "us": "ˈfaɪndɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "suitable",
+          "uk": "ˈsuːtəbl",
+          "us": "ˈsuːtəbl"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "live",
+          "uk": "lɪv",
+          "us": "lɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "but in our experience, this usually turns out fine.",
+      "vietnamese": "nhưng theo kinh nghiệm của chúng tôi, chuyện này thường ổn cả.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/31.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "usually",
+          "uk": "ˈjuːʒuəli",
+          "us": "ˈjuːʒuəli"
+        },
+        {
+          "word": "turns",
+          "uk": "tɜːnz",
+          "us": "tɝːnz"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "Now let me tell you about some of the exciting jobs that we have on our books right now.",
+      "vietnamese": "Giờ tôi xin giới thiệu một số công việc thú vị mà chúng tôi đang có.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/32.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we have",
+          "spelling": "we've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "exciting",
+          "uk": "ɪkˈsaɪtɪŋ",
+          "us": "ɪkˈsaɪtɪŋ"
+        },
+        {
+          "word": "jobs",
+          "uk": "dʒɒbz",
+          "us": "dʒɑːbz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "books",
+          "uk": "bʊks",
+          "us": "bʊks"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "One is for a fresh food commercial manager.",
+      "vietnamese": "Một là vị trí quản lý kinh doanh thực phẩm tươi.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/33.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "fresh",
+          "uk": "freʃ",
+          "us": "freʃ"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        },
+        {
+          "word": "commercial",
+          "uk": "kəˈmɜːʃl",
+          "us": "kəˈmɜːrʃl"
+        },
+        {
+          "word": "manager",
+          "uk": "ˈmænɪdʒə",
+          "us": "ˈmænɪdʒər"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "Our client here is a very large fresh food producer supplying a range of top supermarkets.",
+      "vietnamese": "Khách hàng của chúng tôi ở đây là một nhà sản xuất thực phẩm tươi rất lớn, cung cấp cho nhiều siêu thị hàng đầu.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/34.mp3",
+      "pronunciations": [
+        {
+          "word": "Our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "client",
+          "uk": "ˈklaɪənt",
+          "us": "ˈklaɪənt"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "large",
+          "uk": "lɑːdʒ",
+          "us": "lɑːrdʒ"
+        },
+        {
+          "word": "fresh",
+          "uk": "freʃ",
+          "us": "freʃ"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        },
+        {
+          "word": "producer",
+          "uk": "prəˈdjuːsə",
+          "us": "prəˈduːsər"
+        },
+        {
+          "word": "supplying",
+          "uk": "səˈplaɪɪŋ",
+          "us": "səˈplaɪɪŋ"
+        },
+        {
+          "word": "range",
+          "uk": "reɪndʒ",
+          "us": "reɪndʒ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "top",
+          "uk": "tɒp",
+          "us": "tɑːp"
+        },
+        {
+          "word": "supermarkets",
+          "uk": "ˈsuːpəmɑːkɪts",
+          "us": "ˈsuːpərmɑːrkɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "They operate in a very fast-paced environment with low profit margins -",
+      "vietnamese": "Họ hoạt động trong môi trường có nhịp độ rất nhanh với biên lợi nhuận thấp -",
+      "audio": "dictation/ielts/cam16-test-3-part-2/35.mp3",
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "operate",
+          "uk": "ˈɒpəreɪt",
+          "us": "ˈɑːpəreɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "fast",
+          "uk": "fɑːst",
+          "us": "fæst"
+        },
+        {
+          "word": "paced",
+          "uk": "peɪst",
+          "us": "peɪst"
+        },
+        {
+          "word": "environment",
+          "uk": "ɪnˈvaɪrənmənt",
+          "us": "ɪnˈvaɪrənmənt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "low",
+          "uk": "ləʊ",
+          "us": "loʊ"
+        },
+        {
+          "word": "profit",
+          "uk": "ˈprɒfɪt",
+          "us": "ˈprɑːfɪt"
+        },
+        {
+          "word": "margins",
+          "uk": "ˈmɑːdʒɪnz",
+          "us": "ˈmɑːrdʒɪnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "the staff there work hard,",
+      "vietnamese": "nhân viên ở đó làm việc chăm chỉ,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/36.mp3",
+      "pronunciations": [
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "hard",
+          "uk": "hɑːd",
+          "us": "hɑːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "but they play hard as well,",
+      "vietnamese": "nhưng cũng vui chơi hết mình,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/37.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "play",
+          "uk": "pleɪ",
+          "us": "pleɪ"
+        },
+        {
+          "word": "hard",
+          "uk": "hɑːd",
+          "us": "hɑːrd"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "so if you've a sociable personality this may be for you.",
+      "vietnamese": "nên nếu bạn có tính cách hòa đồng thì vị trí này có thể hợp với bạn.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/38.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you've",
+          "spelling": "You have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "sociable",
+          "uk": "ˈsəʊʃəbl",
+          "us": "ˈsoʊʃəbl"
+        },
+        {
+          "word": "personality",
+          "uk": "ˌpɜːsəˈnæləti",
+          "us": "ˌpɝːsəˈnæləti"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "We have an exciting post as an agronomist advising farmers on issues such as crop nutrition,",
+      "vietnamese": "Chúng tôi có một vị trí thú vị là kỹ sư nông học, tư vấn cho nông dân về các vấn đề như dinh dưỡng cây trồng,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/39.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We have",
+          "spelling": "we've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "exciting",
+          "uk": "ɪkˈsaɪtɪŋ",
+          "us": "ɪkˈsaɪtɪŋ"
+        },
+        {
+          "word": "post",
+          "uk": "pəʊst",
+          "us": "poʊst"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "agronomist",
+          "uk": "əˈɡrɒnəmɪst",
+          "us": "əˈɡrɑːnəmɪst"
+        },
+        {
+          "word": "advising",
+          "uk": "ədˈvaɪzɪŋ",
+          "us": "ədˈvaɪzɪŋ"
+        },
+        {
+          "word": "farmers",
+          "uk": "ˈfɑːməz",
+          "us": "ˈfɑːrmərz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "issues",
+          "uk": "ˈɪʃuːz",
+          "us": "ˈɪʃuːz"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "crop",
+          "uk": "krɒp",
+          "us": "krɑːp"
+        },
+        {
+          "word": "nutrition",
+          "uk": "njuˈtrɪʃn",
+          "us": "nuˈtrɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "protection against pests,",
+      "vietnamese": "phòng trừ sâu bệnh,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/40.mp3",
+      "pronunciations": [
+        {
+          "word": "protection",
+          "uk": "prəˈtekʃn",
+          "us": "prəˈtekʃn"
+        },
+        {
+          "word": "against",
+          "uk": "əˈɡenst",
+          "us": "əˈɡenst"
+        },
+        {
+          "word": "pests",
+          "uk": "pests",
+          "us": "pests"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "and the latest legislation on farming and agricultural practices.",
+      "vietnamese": "và luật mới nhất về canh tác và các hoạt động nông nghiệp.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/41.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "latest",
+          "uk": "ˈleɪtɪst",
+          "us": "ˈleɪtɪst"
+        },
+        {
+          "word": "legislation",
+          "uk": "ˌledʒɪsˈleɪʃn",
+          "us": "ˌledʒɪsˈleɪʃn"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "farming",
+          "uk": "ˈfɑːmɪŋ",
+          "us": "ˈfɑːrmɪŋ"
+        },
+        {
+          "word": "agricultural",
+          "uk": "ˌæɡrɪˈkʌltʃərəl",
+          "us": "ˌæɡrɪˈkʌltʃərəl"
+        },
+        {
+          "word": "practices",
+          "uk": "ˈpræktɪsɪz",
+          "us": "ˈpræktɪsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "There are good opportunities for the right person to quickly make their way up the career ladder,",
+      "vietnamese": "Có nhiều cơ hội cho người phù hợp thăng tiến nhanh trên nấc thang sự nghiệp,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/42.mp3",
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "opportunities",
+          "uk": "ˌɒpəˈtjuːnətiz",
+          "us": "ˌɑːpərˈtuːnətiz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "person",
+          "uk": "ˈpɜːsn",
+          "us": "ˈpɝːsn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "quickly",
+          "uk": "ˈkwɪkli",
+          "us": "ˈkwɪkli"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "career",
+          "uk": "kəˈrɪə",
+          "us": "kəˈrɪr"
+        },
+        {
+          "word": "ladder",
+          "uk": "ˈlædə",
+          "us": "ˈlædər"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "but a deep knowledge of the agricultural sector is expected of applicants.",
+      "vietnamese": "nhưng ứng viên được yêu cầu phải hiểu biết sâu về ngành nông nghiệp.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/43.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "deep",
+          "uk": "diːp",
+          "us": "diːp"
+        },
+        {
+          "word": "knowledge",
+          "uk": "ˈnɒlɪdʒ",
+          "us": "ˈnɑːlɪdʒ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "agricultural",
+          "uk": "ˌæɡrɪˈkʌltʃərəl",
+          "us": "ˌæɡrɪˈkʌltʃərəl"
+        },
+        {
+          "word": "sector",
+          "uk": "ˈsektə",
+          "us": "ˈsektɚ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "expected",
+          "uk": "ɪkˈspektɪd",
+          "us": "ɪkˈspektɪd"
+        },
+        {
+          "word": "applicants",
+          "uk": "ˈæplɪkənts",
+          "us": "ˈæplɪkənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "A leading supermarket is looking for a fresh produce buyer",
+      "vietnamese": "Một siêu thị hàng đầu đang tìm người thu mua nông sản tươi",
+      "audio": "dictation/ielts/cam16-test-3-part-2/44.mp3",
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "leading",
+          "uk": "ˈliːdɪŋ",
+          "us": "ˈliːdɪŋ"
+        },
+        {
+          "word": "supermarket",
+          "uk": "ˈsuːpəmɑːkɪt",
+          "us": "ˈsuːpərmɑːrkɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "fresh",
+          "uk": "freʃ",
+          "us": "freʃ"
+        },
+        {
+          "word": "produce",
+          "uk": "ˈprɒdjuːs",
+          "us": "ˈproʊduːs"
+        },
+        {
+          "word": "buyer",
+          "uk": "ˈbaɪə",
+          "us": "ˈbaɪɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "who is available for a 12-month maternity cover contract.",
+      "vietnamese": "có thể làm hợp đồng 12 tháng thay thế nhân viên nghỉ thai sản.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/45.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "who is",
+          "spelling": "who's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        },
+        {
+          "word": "maternity",
+          "uk": "məˈtɜːnəti",
+          "us": "məˈtɜːrnəti"
+        },
+        {
+          "word": "cover",
+          "uk": "ˈkʌvə",
+          "us": "ˈkʌvər"
+        },
+        {
+          "word": "contract",
+          "uk": "ˈkɒntrækt",
+          "us": "ˈkɑːntrækt"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "You need to have experience in administration,",
+      "vietnamese": "Bạn cần có kinh nghiệm về quản lý hành chính,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/46.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "administration",
+          "uk": "ədˌmɪnɪˈstreɪʃn",
+          "us": "ədˌmɪnɪˈstreɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "planning and buying in the fresh produce industry,",
+      "vietnamese": "lập kế hoạch và thu mua trong ngành nông sản tươi,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/47.mp3",
+      "pronunciations": [
+        {
+          "word": "planning",
+          "uk": "ˈplænɪŋ",
+          "us": "ˈplænɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "buying",
+          "uk": "ˈbaɪɪŋ",
+          "us": "ˈbaɪɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fresh",
+          "uk": "freʃ",
+          "us": "freʃ"
+        },
+        {
+          "word": "produce",
+          "uk": "ˈprɒdjuːs",
+          "us": "ˈproʊduːs"
+        },
+        {
+          "word": "industry",
+          "uk": "ˈɪndəstri",
+          "us": "ˈɪndəstri"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "and in return will receive a very competitive salary.",
+      "vietnamese": "và đổi lại sẽ được nhận mức lương rất cạnh tranh.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/48.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "return",
+          "uk": "rɪˈtɜːn",
+          "us": "rɪˈtɝːn"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "receive",
+          "uk": "rɪˈsiːv",
+          "us": "rɪˈsiːv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "competitive",
+          "uk": "kəmˈpetətɪv",
+          "us": "kəmˈpetətɪv"
+        },
+        {
+          "word": "salary",
+          "uk": "ˈsæləri",
+          "us": "ˈsæləri"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "We've also received a request for a sales manager for a chain of garden centres.",
+      "vietnamese": "Chúng tôi cũng nhận được yêu cầu tuyển quản lý bán hàng cho một chuỗi trung tâm cây cảnh.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/49.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We've",
+          "spelling": "We have"
+        },
+        {
+          "phrase": "centres",
+          "spelling": "centers"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "received",
+          "uk": "rɪˈsiːvd",
+          "us": "rɪˈsiːvd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "request",
+          "uk": "rɪˈkwest",
+          "us": "rɪˈkwest"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "sales",
+          "uk": "seɪlz",
+          "us": "seɪlz"
+        },
+        {
+          "word": "manager",
+          "uk": "ˈmænɪdʒə",
+          "us": "ˈmænɪdʒər"
+        },
+        {
+          "word": "chain",
+          "uk": "tʃeɪn",
+          "us": "tʃeɪn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        },
+        {
+          "word": "centres",
+          "uk": "ˈsentəz",
+          "us": "ˈsentərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "You will be visiting centres in the region",
+      "vietnamese": "Bạn sẽ đi thăm các trung tâm trong vùng",
+      "audio": "dictation/ielts/cam16-test-3-part-2/50.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You will",
+          "spelling": "you'll"
+        },
+        {
+          "phrase": "centres",
+          "spelling": "centers"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "visiting",
+          "uk": "ˈvɪzɪtɪŋ",
+          "us": "ˈvɪzɪtɪŋ"
+        },
+        {
+          "word": "centres",
+          "uk": "ˈsentəz",
+          "us": "ˈsentərz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "region",
+          "uk": "ˈriːdʒən",
+          "us": "ˈriːdʒən"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "to ensure their high levels of customer service are maintained.",
+      "vietnamese": "để đảm bảo duy trì chất lượng dịch vụ khách hàng cao.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/51.mp3",
+      "pronunciations": [
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "ensure",
+          "uk": "ɪnˈʃɔː",
+          "us": "ɪnˈʃʊr"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "high",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "levels",
+          "uk": "ˈlevlz",
+          "us": "ˈlevlz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "customer",
+          "uk": "ˈkʌstəmə",
+          "us": "ˈkʌstəmər"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "maintained",
+          "uk": "meɪnˈteɪnd",
+          "us": "meɪnˈteɪnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "This post is only suitable for someone who is prepared to live in the region.",
+      "vietnamese": "Vị trí này chỉ phù hợp với người sẵn sàng sống trong vùng.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/52.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "who is",
+          "spelling": "who's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "post",
+          "uk": "pəʊst",
+          "us": "poʊst"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "suitable",
+          "uk": "ˈsuːtəbl",
+          "us": "ˈsuːtəbl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "someone",
+          "uk": "ˈsʌmwʌn",
+          "us": "ˈsʌmwʌn"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "prepared",
+          "uk": "prɪˈpeəd",
+          "us": "prɪˈperd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "live",
+          "uk": "lɪv",
+          "us": "lɪv"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "region",
+          "uk": "ˈriːdʒən",
+          "us": "ˈriːdʒən"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "There is also a vacancy for a tree technician to carry out tree cutting,",
+      "vietnamese": "Cũng có một vị trí trống cho kỹ thuật viên cây xanh để làm công việc cắt tỉa cây,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/53.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There is",
+          "spelling": "there's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "vacancy",
+          "uk": "ˈveɪkənsi",
+          "us": "ˈveɪkənsi"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "tree",
+          "uk": "triː",
+          "us": "triː"
+        },
+        {
+          "word": "technician",
+          "uk": "tekˈnɪʃn",
+          "us": "tekˈnɪʃn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "carry",
+          "uk": "ˈkæri",
+          "us": "ˈkæri"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "cutting",
+          "uk": "ˈkʌtɪŋ",
+          "us": "ˈkʌtɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "forestry and conservation work.",
+      "vietnamese": "lâm nghiệp và bảo tồn.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/54.mp3",
+      "pronunciations": [
+        {
+          "word": "forestry",
+          "uk": "ˈfɒrɪstri",
+          "us": "ˈfɔːrɪstri"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "conservation",
+          "uk": "ˌkɒnsəˈveɪʃn",
+          "us": "ˌkɑːnsɚˈveɪʃn"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "Candidates must have a clean driving licence",
+      "vietnamese": "Ứng viên phải có bằng lái xe sạch, không vi phạm",
+      "audio": "dictation/ielts/cam16-test-3-part-2/55.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "must have",
+          "spelling": "must've"
+        },
+        {
+          "phrase": "licence",
+          "spelling": "license"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Candidates",
+          "uk": "ˈkændɪdəts",
+          "us": "ˈkændɪdəts"
+        },
+        {
+          "word": "must",
+          "uk": "mʌst",
+          "us": "mʌst"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "clean",
+          "uk": "kliːn",
+          "us": "kliːn"
+        },
+        {
+          "word": "driving",
+          "uk": "ˈdraɪvɪŋ",
+          "us": "ˈdraɪvɪŋ"
+        },
+        {
+          "word": "licence",
+          "uk": "ˈlaɪsns",
+          "us": "ˈlaɪsns"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "and have training in safety procedures.",
+      "vietnamese": "và được đào tạo về quy trình an toàn.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/56.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "safety",
+          "uk": "ˈseɪfti",
+          "us": "ˈseɪfti"
+        },
+        {
+          "word": "procedures",
+          "uk": "prəˈsiːdʒəz",
+          "us": "prəˈsiːdʒərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "A year's experience would be preferred",
+      "vietnamese": "Ưu tiên người có một năm kinh nghiệm",
+      "audio": "dictation/ielts/cam16-test-3-part-2/57.mp3",
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "year's",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "preferred",
+          "uk": "prɪˈfɜːd",
+          "us": "prɪˈfɝːd"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "but the company might be prepared to consider someone who has just completed an appropriate training course.",
+      "vietnamese": "nhưng công ty có thể sẵn sàng cân nhắc người vừa hoàn thành một khóa đào tạo phù hợp.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/58.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "prepared",
+          "uk": "prɪˈpeəd",
+          "us": "prɪˈperd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "consider",
+          "uk": "kənˈsɪdə",
+          "us": "kənˈsɪdər"
+        },
+        {
+          "word": "someone",
+          "uk": "ˈsʌmwʌn",
+          "us": "ˈsʌmwʌn"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "completed",
+          "uk": "kəmˈpliːtɪd",
+          "us": "kəmˈpliːtɪd"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "appropriate",
+          "uk": "əˈprəʊpriət",
+          "us": "əˈproʊpriət"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "Finally, we have a position for a farm worker.",
+      "vietnamese": "Cuối cùng, chúng tôi có một vị trí công nhân nông trại.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/59.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we have",
+          "spelling": "we've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Finally",
+          "uk": "ˈfaɪnəli",
+          "us": "ˈfaɪnəli"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "position",
+          "uk": "pəˈzɪʃn",
+          "us": "pəˈzɪʃn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "farm",
+          "uk": "fɑːm",
+          "us": "fɑːrm"
+        },
+        {
+          "word": "worker",
+          "uk": "ˈwɜːkə",
+          "us": "ˈwɝːkər"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "This will involve a wide range of farm duties",
+      "vietnamese": "Công việc gồm nhiều nhiệm vụ trong nông trại",
+      "audio": "dictation/ielts/cam16-test-3-part-2/60.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "involve",
+          "uk": "ɪnˈvɒlv",
+          "us": "ɪnˈvɑːlv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "wide",
+          "uk": "waɪd",
+          "us": "waɪd"
+        },
+        {
+          "word": "range",
+          "uk": "reɪndʒ",
+          "us": "reɪndʒ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "farm",
+          "uk": "fɑːm",
+          "us": "fɑːrm"
+        },
+        {
+          "word": "duties",
+          "uk": "ˈdjuːtiz",
+          "us": "ˈduːtiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "including crop sowing and harvesting,",
+      "vietnamese": "như gieo hạt và thu hoạch,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/61.mp3",
+      "pronunciations": [
+        {
+          "word": "including",
+          "uk": "ɪnˈkluːdɪŋ",
+          "us": "ɪnˈkluːdɪŋ"
+        },
+        {
+          "word": "crop",
+          "uk": "krɒp",
+          "us": "krɑːp"
+        },
+        {
+          "word": "sowing",
+          "uk": "ˈsəʊɪŋ",
+          "us": "ˈsoʊɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "harvesting",
+          "uk": "ˈhɑːvɪstɪŋ",
+          "us": "ˈhɑːrvɪstɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "machine maintenance and animal care.",
+      "vietnamese": "bảo dưỡng máy móc và chăm sóc vật nuôi.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/62.mp3",
+      "pronunciations": [
+        {
+          "word": "machine",
+          "uk": "məˈʃiːn",
+          "us": "məˈʃiːn"
+        },
+        {
+          "word": "maintenance",
+          "uk": "ˈmeɪntənəns",
+          "us": "ˈmeɪntənəns"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "animal",
+          "uk": "ˈænɪml",
+          "us": "ˈænɪml"
+        },
+        {
+          "word": "care",
+          "uk": "keə",
+          "us": "ker"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "Perks of the job include the possibility of renting a small cottage on the estate,",
+      "vietnamese": "Quyền lợi của công việc gồm khả năng thuê một căn nhà nhỏ trong trang trại,",
+      "audio": "dictation/ielts/cam16-test-3-part-2/63.mp3",
+      "pronunciations": [
+        {
+          "word": "Perks",
+          "uk": "pɜːks",
+          "us": "pɝːks"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "job",
+          "uk": "dʒɒb",
+          "us": "dʒɑːb"
+        },
+        {
+          "word": "include",
+          "uk": "ɪnˈkluːd",
+          "us": "ɪnˈkluːd"
+        },
+        {
+          "word": "possibility",
+          "uk": "ˌpɒsəˈbɪləti",
+          "us": "ˌpɑːsəˈbɪləti"
+        },
+        {
+          "word": "renting",
+          "uk": "ˈrentɪŋ",
+          "us": "ˈrentɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "small",
+          "uk": "smɔːl",
+          "us": "smɑːl"
+        },
+        {
+          "word": "cottage",
+          "uk": "ˈkɒtɪdʒ",
+          "us": "ˈkɑːtɪdʒ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "estate",
+          "uk": "ɪˈsteɪt",
+          "us": "ɪˈsteɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "and the chance to earn a competitive salary.",
+      "vietnamese": "và cơ hội nhận mức lương cạnh tranh.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/64.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "chance",
+          "uk": "tʃɑːns",
+          "us": "tʃæns"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "earn",
+          "uk": "ɜːn",
+          "us": "ɝːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "competitive",
+          "uk": "kəmˈpetətɪv",
+          "us": "kəmˈpetətɪv"
+        },
+        {
+          "word": "salary",
+          "uk": "ˈsæləri",
+          "us": "ˈsæləri"
+        }
+      ]
+    },
+    {
+      "speaker": "Megan Baker",
+      "voice": "female",
+      "english": "A driving licence and tractor driving experience are essential.",
+      "vietnamese": "Bắt buộc phải có bằng lái xe và kinh nghiệm lái máy kéo.",
+      "audio": "dictation/ielts/cam16-test-3-part-2/65.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "licence",
+          "spelling": "license"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "driving",
+          "uk": "ˈdraɪvɪŋ",
+          "us": "ˈdraɪvɪŋ"
+        },
+        {
+          "word": "licence",
+          "uk": "ˈlaɪsns",
+          "us": "ˈlaɪsns"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "tractor",
+          "uk": "ˈtræktə",
+          "us": "ˈtræktər"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "essential",
+          "uk": "ɪˈsenʃl",
+          "us": "ɪˈsenʃl"
+        }
+      ]
+    }
+  ]
+}
