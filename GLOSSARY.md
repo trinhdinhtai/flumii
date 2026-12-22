@@ -50,6 +50,14 @@ Kho dùng chung chứa mọi **Library Word**. Mỗi Word chuẩn chỉ có mộ
 
 Nơi **Learner** tra một từ tiếng Anh trong mọi **Library Word**, kể cả từ chưa nằm ở Curated Deck nào đã đăng, và trong **Personal Word** của chính mình, rồi lưu vào **Word List**. Lưu một Library Word là lưu chính Word đó, không tạo bản sao. Tra hay lưu không tạo **Card**. Mỗi từ tìm thấy có kèm trình độ CEFR (A1, A2…): trình độ thấp nhất trong các **Curated Deck** đã đăng có từ đó; từ không nằm ở Deck nào đã đăng thì không có trình độ. Thư viện chưa có từ đang tra thì Learner có thể nhờ AI soạn **Word Draft**, hoặc tự viết Personal Word.
 
+Learner cũng tra được ngay trên một **Dictation Line** đã xong, bằng cách bấm vào từ. Khi đó Dictionary chỉ đưa ra Word trùng hẳn với từ được bấm hoặc với **Base Form** của nó, từ trùng hẳn đứng trước.
+
+## Base Form (Từ gốc)
+
+Dạng của một từ tiếng Anh dùng để tra trong **Dictionary** khi từ gặp trong câu đã biến đổi: *went* → *go*, *children* → *child*, *stopped* → *stop*. Learner lưu Word của Base Form, không lưu dạng biến đổi, trừ khi chính dạng đó cũng là một Word (*left* vừa là một Word vừa là dạng của *leave*). Dạng viết tắt có nhiều Base Form, mỗi phần một từ: *don't* là *do* và *not*. Riêng *'s* và *'d* có nhiều nghĩa nên chỉ lấy từ đứng trước (*it's* → *it*, *people's* → *people*), trừ *let's* là *let* và *us*.
+
+_Tránh_: headword, lemma.
+
 ## Word Draft (Bản nháp từ)
 
 Nội dung AI soạn cho một từ tiếng Anh khi Learner yêu cầu, gồm đủ các phần của một **Word**, cho một loại từ và nghĩa phổ biến nhất của loại từ đó. Một từ có nhiều loại từ thì có nhiều Word Draft để Learner chọn. Word Draft chưa phải Word: nó chỉ thành **Personal Word** khi Learner lưu, sau khi xem và sửa nếu muốn. Mỗi Learner nhờ AI soạn được tối đa 30 lượt mỗi ngày, theo múi giờ của họ; lượt AI lỗi không tính, lượt nhờ soạn một từ không có trong tiếng Anh cũng không tính. Tra trong thư viện thì không giới hạn.
@@ -250,7 +258,9 @@ Dòng lặp của **Song Lesson** không có trạng thái nào trong ba trạng
 
 Tên riêng trong Dictation Line chỉ là tên phổ biến, nghe sao viết vậy (Tom, Anna, Ben): không có gợi ý tên riêng, nên Learner phải tự viết được mọi từ mình nghe.
 
-Mỗi từ của Dictation Line có thể kèm cách đọc: IPA giọng Anh và giọng Mỹ, cùng audio của riêng từ đó. Sau khi làm xong câu, Learner bấm vào từ để nghe và xem cả hai giọng. Audio từng từ là giọng đọc chung với **Word**: từ đã có trong Kho từ vựng thì dùng lại file của Word đó, nên có thể khác giọng người nói trong câu. Từ chỉ có trong Dictation Line không trở thành Word.
+Mỗi từ của Dictation Line có thể kèm cách đọc: IPA giọng Anh và giọng Mỹ, cùng audio của riêng từ đó. Khi câu đã xong (gõ đúng hoặc bỏ qua câu) hay là dòng lặp, Learner bấm vào từ để nghe, xem cả hai giọng (**Song Lesson** chỉ có một giọng), tra nghĩa trong **Dictionary** và lưu vào **Word List**. Câu chưa xong thì không tra được, để khỏi lộ đáp án. Số viết bằng chữ số (*26th*) chỉ có cách đọc, không tra nghĩa. Audio từng từ là giọng đọc chung với **Word**: từ đã có trong Kho từ vựng thì dùng lại file của Word đó, nên có thể khác giọng người nói trong câu. Từ chỉ có trong Dictation Line không tự trở thành Word; Learner có thể tự thêm nó thành **Personal Word**.
+
+Nghĩa tra được là nghĩa của Word, không phải nghĩa riêng trong câu, nên có thể khác nghĩa của từ trong câu đó; bản dịch của câu mới cho biết nghĩa trong câu.
 
 _Tránh_: Sentence (chỉ dùng cho Passage); Name Hint (gợi ý tên riêng, đã bỏ).
 
