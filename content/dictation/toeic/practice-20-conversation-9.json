@@ -1,0 +1,549 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 20 - Hội thoại 9",
+  "description": "Một nhân viên được đồng nghiệp khuyên đổi bài thuyết trình sang buổi trao đổi thoải mái.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "female",
+      "english": "Hi, Jack.",
+      "vietnamese": "Chào Jack.",
+      "audio": "dictation/toeic/practice-20-conversation-9/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Jack",
+          "uk": "dʒæk",
+          "us": "dʒæk"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "female",
+      "english": "Do you have a moment to discuss the presentation I'm working on for Thursday?",
+      "vietnamese": "Anh có chút thời gian bàn về bài thuyết trình thứ Năm của tôi không?",
+      "audio": "dictation/toeic/practice-20-conversation-9/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        },
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "moment",
+          "uk": "ˈməʊmənt",
+          "us": "ˈmoʊmənt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "discuss",
+          "uk": "dɪˈskʌs",
+          "us": "dɪˈskʌs"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "presentation",
+          "uk": "ˌpreznˈteɪʃn",
+          "us": "ˌpriːzenˈteɪʃn"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "Thursday",
+          "uk": "ˈθɜːzdeɪ",
+          "us": "ˈθɝːzdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "Oh, is that for Greenfield Books?",
+      "vietnamese": "À, cho Greenfield Books phải không?",
+      "audio": "dictation/toeic/practice-20-conversation-9/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "Greenfield",
+          "uk": "ˈɡriːnfiːld",
+          "us": "ˈɡriːnfiːld"
+        },
+        {
+          "word": "Books",
+          "uk": "bʊks",
+          "us": "bʊks"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "female",
+      "english": "Yes, I'll be presenting our updated marketing strategy for their bookstore chain.",
+      "vietnamese": "Đúng, tôi sẽ trình bày chiến lược tiếp thị mới cho chuỗi hiệu sách của họ.",
+      "audio": "dictation/toeic/practice-20-conversation-9/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "presenting",
+          "uk": "prɪˈzentɪŋ",
+          "us": "prɪˈzentɪŋ"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "updated",
+          "uk": "ˌʌpˈdeɪtɪd",
+          "us": "ˌʌpˈdeɪtɪd"
+        },
+        {
+          "word": "marketing",
+          "uk": "ˈmɑːkɪtɪŋ",
+          "us": "ˈmɑːrkɪtɪŋ"
+        },
+        {
+          "word": "strategy",
+          "uk": "ˈstrætədʒi",
+          "us": "ˈstrætədʒi"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "bookstore",
+          "uk": "ˈbʊkstɔː",
+          "us": "ˈbʊkstɔːr"
+        },
+        {
+          "word": "chain",
+          "uk": "tʃeɪn",
+          "us": "tʃeɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "You know, Greenfield Books prefers more laid-back meetings.",
+      "vietnamese": "Chị biết không, Greenfield Books thích những buổi họp thoải mái hơn.",
+      "audio": "dictation/toeic/practice-20-conversation-9/05.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "Greenfield",
+          "uk": "ˈɡriːnfiːld",
+          "us": "ˈɡriːnfiːld"
+        },
+        {
+          "word": "Books",
+          "uk": "bʊks",
+          "us": "bʊks"
+        },
+        {
+          "word": "prefers",
+          "uk": "prɪˈfɜːz",
+          "us": "prɪˈfɝːz"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "laid",
+          "uk": "leɪd",
+          "us": "leɪd"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "meetings",
+          "uk": "ˈmiːtɪŋz",
+          "us": "ˈmiːtɪŋz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "I think just a simple handout highlighting the benefits of our approach would be sufficient.",
+      "vietnamese": "Tôi nghĩ chỉ cần một tờ tài liệu đơn giản nêu bật lợi ích của cách làm của mình là đủ.",
+      "audio": "dictation/toeic/practice-20-conversation-9/06.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "simple",
+          "uk": "ˈsɪmpl",
+          "us": "ˈsɪmpl"
+        },
+        {
+          "word": "handout",
+          "uk": "ˈhændaʊt",
+          "us": "ˈhændaʊt"
+        },
+        {
+          "word": "highlighting",
+          "uk": "ˈhaɪlaɪtɪŋ",
+          "us": "ˈhaɪlaɪtɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "benefits",
+          "uk": "ˈbenɪfɪts",
+          "us": "ˈbenɪfɪts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "approach",
+          "uk": "əˈprəʊtʃ",
+          "us": "əˈproʊtʃ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "sufficient",
+          "uk": "səˈfɪʃnt",
+          "us": "səˈfɪʃnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "female",
+      "english": "Really? Thanks for letting me know.",
+      "vietnamese": "Thật sao? Cảm ơn anh đã cho tôi biết.",
+      "audio": "dictation/toeic/practice-20-conversation-9/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "letting",
+          "uk": "ˈletɪŋ",
+          "us": "ˈletɪŋ"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "female",
+      "english": "Do you really think that would resonate better with them?",
+      "vietnamese": "Anh thật sự nghĩ cách đó sẽ hợp với họ hơn à?",
+      "audio": "dictation/toeic/practice-20-conversation-9/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "resonate",
+          "uk": "ˈrezəneɪt",
+          "us": "ˈrezəneɪt"
+        },
+        {
+          "word": "better",
+          "uk": "ˈbetə",
+          "us": "ˈbetər"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "Absolutely!",
+      "vietnamese": "Chắc chắn rồi!",
+      "audio": "dictation/toeic/practice-20-conversation-9/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Absolutely",
+          "uk": "ˈæbsəluːtli",
+          "us": "ˈæbsəluːtli"
+        }
+      ]
+    },
+    {
+      "speaker": "Jack",
+      "voice": "male",
+      "english": "A conversation-focused format could make a stronger connection rather than a formal presentation.",
+      "vietnamese": "Một buổi trao đổi theo kiểu trò chuyện có thể tạo kết nối mạnh hơn một bài thuyết trình trang trọng.",
+      "audio": "dictation/toeic/practice-20-conversation-9/10.mp3",
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "conversation",
+          "uk": "ˌkɒnvəˈseɪʃn",
+          "us": "ˌkɑːnvərˈseɪʃn"
+        },
+        {
+          "word": "focused",
+          "uk": "ˈfəʊkəst",
+          "us": "ˈfoʊkəst"
+        },
+        {
+          "word": "format",
+          "uk": "ˈfɔːmæt",
+          "us": "ˈfɔːrmæt"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "stronger",
+          "uk": "ˈstrɒŋɡə",
+          "us": "ˈstrɔːŋɡər"
+        },
+        {
+          "word": "connection",
+          "uk": "kəˈnekʃn",
+          "us": "kəˈnekʃn"
+        },
+        {
+          "word": "rather",
+          "uk": "ˈrɑːðə",
+          "us": "ˈræðər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "formal",
+          "uk": "ˈfɔːml",
+          "us": "ˈfɔːrml"
+        },
+        {
+          "word": "presentation",
+          "uk": "ˌpreznˈteɪʃn",
+          "us": "ˌpriːzenˈteɪʃn"
+        }
+      ]
+    }
+  ]
+}
