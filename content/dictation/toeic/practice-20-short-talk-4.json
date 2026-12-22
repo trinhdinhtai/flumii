@@ -1,0 +1,448 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 20 - Bài nói ngắn 4",
+  "description": "Cơ trưởng chào hành khách và thông báo thời gian đến cùng thời tiết nơi đến.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Cơ trưởng Riley",
+      "voice": "male",
+      "english": "Good morning, and welcome aboard Flight 652 with service to Denver.",
+      "vietnamese": "Chào buổi sáng, chào mừng quý khách lên chuyến bay 652 đi Denver.",
+      "audio": "dictation/toeic/practice-20-short-talk-4/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "aboard",
+          "uk": "əˈbɔːd",
+          "us": "əˈbɔːrd"
+        },
+        {
+          "word": "Flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Denver",
+          "uk": "ˈdenvə",
+          "us": "ˈdenvɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Cơ trưởng Riley",
+      "voice": "male",
+      "english": "My name is Captain Riley, and I'll be your pilot for today's flight.",
+      "vietnamese": "Tôi là cơ trưởng Riley, và tôi sẽ là phi công của chuyến bay hôm nay.",
+      "audio": "dictation/toeic/practice-20-short-talk-4/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Captain",
+          "uk": "ˈkæptɪn",
+          "us": "ˈkæptɪn"
+        },
+        {
+          "word": "Riley",
+          "uk": "ˈraɪli",
+          "us": "ˈraɪli"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "pilot",
+          "uk": "ˈpaɪlət",
+          "us": "ˈpaɪlət"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "today's",
+          "uk": "təˈdeɪz",
+          "us": "təˈdeɪz"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Cơ trưởng Riley",
+      "voice": "male",
+      "english": "We're expecting a smooth trip with clear skies,",
+      "vietnamese": "Chúng ta dự kiến có một chuyến đi êm ả với bầu trời quang đãng,",
+      "audio": "dictation/toeic/practice-20-short-talk-4/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We're",
+          "spelling": "We are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "expecting",
+          "uk": "ɪkˈspektɪŋ",
+          "us": "ɪkˈspektɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "smooth",
+          "uk": "smuːð",
+          "us": "smuːð"
+        },
+        {
+          "word": "trip",
+          "uk": "trɪp",
+          "us": "trɪp"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "clear",
+          "uk": "klɪə",
+          "us": "klɪr"
+        },
+        {
+          "word": "skies",
+          "uk": "skaɪz",
+          "us": "skaɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Cơ trưởng Riley",
+      "voice": "male",
+      "english": "and our estimated arrival time is 3:15 pm local time.",
+      "vietnamese": "và giờ đến dự kiến là 3 giờ 15 chiều giờ địa phương.",
+      "audio": "dictation/toeic/practice-20-short-talk-4/04.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "estimated",
+          "uk": "ˈestɪmeɪtɪd",
+          "us": "ˈestɪmeɪtɪd"
+        },
+        {
+          "word": "arrival",
+          "uk": "əˈraɪvl",
+          "us": "əˈraɪvl"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        },
+        {
+          "word": "local",
+          "uk": "ˈləʊkl",
+          "us": "ˈloʊkl"
+        }
+      ]
+    },
+    {
+      "speaker": "Cơ trưởng Riley",
+      "voice": "male",
+      "english": "The weather in Denver is partly cloudy with a mild temperature of 68 degrees Fahrenheit.",
+      "vietnamese": "Thời tiết ở Denver có mây rải rác, nhiệt độ dễ chịu 68 độ F.",
+      "audio": "dictation/toeic/practice-20-short-talk-4/05.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "weather",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Denver",
+          "uk": "ˈdenvə",
+          "us": "ˈdenvɚ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "partly",
+          "uk": "ˈpɑːtli",
+          "us": "ˈpɑːrtli"
+        },
+        {
+          "word": "cloudy",
+          "uk": "ˈklaʊdi",
+          "us": "ˈklaʊdi"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "mild",
+          "uk": "maɪld",
+          "us": "maɪld"
+        },
+        {
+          "word": "temperature",
+          "uk": "ˈtemprətʃə",
+          "us": "ˈtemprətʃər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "degrees",
+          "uk": "dɪˈɡriːz",
+          "us": "dɪˈɡriːz"
+        },
+        {
+          "word": "Fahrenheit",
+          "uk": "ˈfærənhaɪt",
+          "us": "ˈfærənhaɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Cơ trưởng Riley",
+      "voice": "male",
+      "english": "Once we reach cruising altitude, the flight attendants will begin their service.",
+      "vietnamese": "Khi đạt độ cao bay ổn định, tiếp viên sẽ bắt đầu phục vụ.",
+      "audio": "dictation/toeic/practice-20-short-talk-4/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "reach",
+          "uk": "riːtʃ",
+          "us": "riːtʃ"
+        },
+        {
+          "word": "cruising",
+          "uk": "ˈkruːzɪŋ",
+          "us": "ˈkruːzɪŋ"
+        },
+        {
+          "word": "altitude",
+          "uk": "ˈæltɪtjuːd",
+          "us": "ˈæltɪtuːd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "attendants",
+          "uk": "əˈtendənts",
+          "us": "əˈtendənts"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "begin",
+          "uk": "bɪˈɡɪn",
+          "us": "bɪˈɡɪn"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Cơ trưởng Riley",
+      "voice": "male",
+      "english": "Please sit back, relax, and enjoy the flight!",
+      "vietnamese": "Xin mời quý khách ngồi thoải mái, thư giãn và tận hưởng chuyến bay!",
+      "audio": "dictation/toeic/practice-20-short-talk-4/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "sit",
+          "uk": "sɪt",
+          "us": "sɪt"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "relax",
+          "uk": "rɪˈlæks",
+          "us": "rɪˈlæks"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "enjoy",
+          "uk": "ɪnˈdʒɔɪ",
+          "us": "ɪnˈdʒɔɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        }
+      ]
+    }
+  ]
+}
