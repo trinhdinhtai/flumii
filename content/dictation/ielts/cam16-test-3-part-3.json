@@ -1,0 +1,4246 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 16 - Đề 3 - Phần 3",
+  "description": "Hai sinh viên trao đổi ý tưởng cho bài thuyết trình về chế độ ăn uống và béo phì.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "OK Rosie, shall we try to get some ideas together for our presentation on diet and obesity?",
+      "vietnamese": "Được rồi Rosie, mình cùng gom vài ý cho bài thuyết trình về chế độ ăn và béo phì nhé?",
+      "audio": "dictation/ielts/cam16-test-3-part-3/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "Rosie",
+          "uk": "ˈrəʊzi",
+          "us": "ˈroʊzi"
+        },
+        {
+          "word": "shall",
+          "uk": "ʃæl",
+          "us": "ʃæl"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "ideas",
+          "uk": "aɪˈdɪəz",
+          "us": "aɪˈdiːəz"
+        },
+        {
+          "word": "together",
+          "uk": "təˈɡeðə",
+          "us": "təˈɡeðər"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "presentation",
+          "uk": "ˌpreznˈteɪʃn",
+          "us": "ˌpriːzenˈteɪʃn"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "diet",
+          "uk": "ˈdaɪət",
+          "us": "ˈdaɪət"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "obesity",
+          "uk": "əʊˈbiːsəti",
+          "us": "oʊˈbiːsəti"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Sure.",
+      "vietnamese": "Ừ.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "I can talk about the experiment I did to see if people can tell the difference between real sugar and artificial sweeteners.",
+      "vietnamese": "Mình có thể nói về thí nghiệm mình làm để xem người ta có phân biệt được đường thật với chất tạo ngọt nhân tạo không.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/03.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "experiment",
+          "uk": "ɪkˈsperɪmənt",
+          "us": "ɪkˈsperɪmənt"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "difference",
+          "uk": "ˈdɪfrəns",
+          "us": "ˈdɪfrəns"
+        },
+        {
+          "word": "between",
+          "uk": "bɪˈtwiːn",
+          "us": "bɪˈtwiːn"
+        },
+        {
+          "word": "real",
+          "uk": "rɪəl",
+          "us": "riːl"
+        },
+        {
+          "word": "sugar",
+          "uk": "ˈʃʊɡə",
+          "us": "ˈʃʊɡər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "artificial",
+          "uk": "ˌɑːtɪˈfɪʃl",
+          "us": "ˌɑːrtɪˈfɪʃl"
+        },
+        {
+          "word": "sweeteners",
+          "uk": "ˈswiːtnəz",
+          "us": "ˈswiːtnərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Where you gave people drinks with either sugar or artificial sweeteners",
+      "vietnamese": "Cái mà cậu cho mọi người uống đồ uống có đường hoặc có chất tạo ngọt nhân tạo",
+      "audio": "dictation/ielts/cam16-test-3-part-3/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "gave",
+          "uk": "ɡeɪv",
+          "us": "ɡeɪv"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "drinks",
+          "uk": "drɪŋks",
+          "us": "drɪŋks"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "either",
+          "uk": "ˈaɪðə",
+          "us": "ˈiːðər"
+        },
+        {
+          "word": "sugar",
+          "uk": "ˈʃʊɡə",
+          "us": "ˈʃʊɡər"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "artificial",
+          "uk": "ˌɑːtɪˈfɪʃl",
+          "us": "ˌɑːrtɪˈfɪʃl"
+        },
+        {
+          "word": "sweeteners",
+          "uk": "ˈswiːtnəz",
+          "us": "ˈswiːtnərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "and they had to say which they thought it was?",
+      "vietnamese": "rồi họ phải nói xem họ nghĩ đó là loại nào ấy hả?",
+      "audio": "dictation/ielts/cam16-test-3-part-3/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they had",
+          "spelling": "They'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "thought",
+          "uk": "θɔːt",
+          "us": "θɔːt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "Yeah. It took me ages to decide exactly how I'd organise it,",
+      "vietnamese": "Ừ. Mình mất rất lâu mới quyết định được chính xác sẽ tổ chức thế nào,",
+      "audio": "dictation/ielts/cam16-test-3-part-3/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "organise",
+          "spelling": "organize"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "took",
+          "uk": "tʊk",
+          "us": "tʊk"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "ages",
+          "uk": "ˈeɪdʒɪz",
+          "us": "ˈeɪdʒɪz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "decide",
+          "uk": "dɪˈsaɪd",
+          "us": "dɪˈsaɪd"
+        },
+        {
+          "word": "exactly",
+          "uk": "ɪɡˈzæktli",
+          "us": "ɪɡˈzæktli"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "organise",
+          "uk": "ˈɔːɡənaɪz",
+          "us": "ˈɔːrɡənaɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "especially how I could make sure that people didn't know which drink I was giving them.",
+      "vietnamese": "nhất là làm sao để chắc mọi người không biết mình đang đưa họ đồ uống nào.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "didn't",
+          "spelling": "did not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "especially",
+          "uk": "ɪˈspeʃəli",
+          "us": "ɪˈspeʃəli"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "didn't",
+          "uk": "ˈdɪdnt",
+          "us": "ˈdɪdnt"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "drink",
+          "uk": "drɪŋk",
+          "us": "drɪŋk"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "giving",
+          "uk": "ˈɡɪvɪŋ",
+          "us": "ˈɡɪvɪŋ"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "It was hard to keep track of it all,",
+      "vietnamese": "Theo dõi hết mọi thứ thật khó,",
+      "audio": "dictation/ielts/cam16-test-3-part-3/08.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "hard",
+          "uk": "hɑːd",
+          "us": "hɑːrd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "track",
+          "uk": "træk",
+          "us": "træk"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "especially as I had so many people doing it -",
+      "vietnamese": "nhất là khi có quá nhiều người tham gia -",
+      "audio": "dictation/ielts/cam16-test-3-part-3/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I had",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "especially",
+          "uk": "ɪˈspeʃəli",
+          "us": "ɪˈspeʃəli"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "doing",
+          "uk": "ˈduːɪŋ",
+          "us": "ˈduːɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "I had to make sure I kept a proper record of what each person had had.",
+      "vietnamese": "mình phải đảm bảo ghi chép cẩn thận xem mỗi người đã uống gì.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I had",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "kept",
+          "uk": "kept",
+          "us": "kept"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "proper",
+          "uk": "ˈprɒpə",
+          "us": "ˈprɑːpər"
+        },
+        {
+          "word": "record",
+          "uk": "ˈrekɔːd",
+          "us": "ˈrekərd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "person",
+          "uk": "ˈpɜːsn",
+          "us": "ˈpɝːsn"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "So could most people tell the difference?",
+      "vietnamese": "Vậy hầu hết mọi người có phân biệt được không?",
+      "audio": "dictation/ielts/cam16-test-3-part-3/11.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "difference",
+          "uk": "ˈdɪfrəns",
+          "us": "ˈdɪfrəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "Yeah - I hadn't thought that they would be able to, but most people could.",
+      "vietnamese": "Có - mình không nghĩ họ làm được, nhưng hầu hết đều phân biệt được.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "hadn't",
+          "spelling": "had not"
+        },
+        {
+          "phrase": "they would",
+          "spelling": "They'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "hadn't",
+          "uk": "ˈhædnt",
+          "us": "ˈhædnt"
+        },
+        {
+          "word": "thought",
+          "uk": "θɔːt",
+          "us": "θɔːt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Then there's that experiment I did measuring the fat content of nuts,",
+      "vietnamese": "Rồi còn thí nghiệm mình làm để đo hàm lượng chất béo trong các loại hạt,",
+      "audio": "dictation/ielts/cam16-test-3-part-3/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "experiment",
+          "uk": "ɪkˈsperɪmənt",
+          "us": "ɪkˈsperɪmənt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "measuring",
+          "uk": "ˈmeʒərɪŋ",
+          "us": "ˈmeʒərɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fat",
+          "uk": "fæt",
+          "us": "fæt"
+        },
+        {
+          "word": "content",
+          "uk": "ˈkɒntent",
+          "us": "ˈkɑːntent"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "nuts",
+          "uk": "nʌts",
+          "us": "nʌts"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "to see if the nutritional information given on the packet was accurate.",
+      "vietnamese": "để xem thông tin dinh dưỡng ghi trên bao bì có chính xác không.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/14.mp3",
+      "pronunciations": [
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "nutritional",
+          "uk": "njuˈtrɪʃənl",
+          "us": "nuˈtrɪʃənl"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "given",
+          "uk": "ˈɡɪvn",
+          "us": "ˈɡɪvn"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "packet",
+          "uk": "ˈpækɪt",
+          "us": "ˈpækɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "accurate",
+          "uk": "ˈækjərət",
+          "us": "ˈækjərət"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "The one where you ground up the nuts and mixed them with a chemical to absorb the fat?",
+      "vietnamese": "Cái mà cậu nghiền hạt rồi trộn với một hóa chất để hút chất béo ấy hả?",
+      "audio": "dictation/ielts/cam16-test-3-part-3/15.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "ground",
+          "uk": "ɡraʊnd",
+          "us": "ɡraʊnd"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "nuts",
+          "uk": "nʌts",
+          "us": "nʌts"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "mixed",
+          "uk": "mɪkst",
+          "us": "mɪkst"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "chemical",
+          "uk": "ˈkemɪkl",
+          "us": "ˈkemɪkl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "absorb",
+          "uk": "əbˈzɔːb",
+          "us": "əbˈzɔːrb"
+        },
+        {
+          "word": "fat",
+          "uk": "fæt",
+          "us": "fæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Yes.",
+      "vietnamese": "Đúng.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/16.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "My results were a bit problematic -",
+      "vietnamese": "Kết quả của mình hơi có vấn đề -",
+      "audio": "dictation/ielts/cam16-test-3-part-3/17.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "results",
+          "uk": "rɪˈzʌlts",
+          "us": "rɪˈzʌlts"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "problematic",
+          "uk": "ˌprɒbləˈmætɪk",
+          "us": "ˌprɑːbləˈmætɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "the fat content for that type of nut seemed much lower than it said on the package.",
+      "vietnamese": "hàm lượng chất béo của loại hạt đó có vẻ thấp hơn nhiều so với ghi trên bao bì.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/18.mp3",
+      "pronunciations": [
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fat",
+          "uk": "fæt",
+          "us": "fæt"
+        },
+        {
+          "word": "content",
+          "uk": "ˈkɒntent",
+          "us": "ˈkɑːntent"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "type",
+          "uk": "taɪp",
+          "us": "taɪp"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "nut",
+          "uk": "nʌt",
+          "us": "nʌt"
+        },
+        {
+          "word": "seemed",
+          "uk": "siːmd",
+          "us": "siːmd"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "lower",
+          "uk": "ˈləʊə",
+          "us": "ˈloʊər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "package",
+          "uk": "ˈpækɪdʒ",
+          "us": "ˈpækɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "But I reckon the package information was right.",
+      "vietnamese": "Nhưng mình đoán thông tin trên bao bì là đúng.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/19.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "reckon",
+          "uk": "ˈrekən",
+          "us": "ˈrekən"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "package",
+          "uk": "ˈpækɪdʒ",
+          "us": "ˈpækɪdʒ"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "I think I should probably have ground up the nuts more than I did.",
+      "vietnamese": "Mình nghĩ lẽ ra mình nên nghiền hạt kỹ hơn.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/20.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "probably",
+          "uk": "ˈprɒbəbli",
+          "us": "ˈprɑːbəbli"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "ground",
+          "uk": "ɡraʊnd",
+          "us": "ɡraʊnd"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "nuts",
+          "uk": "nʌts",
+          "us": "nʌts"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "It's possible that the scales for weighing the fat weren't accurate enough, too.",
+      "vietnamese": "Cũng có thể cái cân để cân chất béo không đủ chính xác.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/21.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "weren't",
+          "spelling": "were not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "possible",
+          "uk": "ˈpɒsəbl",
+          "us": "ˈpɑːsəbl"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "scales",
+          "uk": "skeɪlz",
+          "us": "skeɪlz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "weighing",
+          "uk": "ˈweɪɪŋ",
+          "us": "ˈweɪɪŋ"
+        },
+        {
+          "word": "fat",
+          "uk": "fæt",
+          "us": "fæt"
+        },
+        {
+          "word": "weren't",
+          "uk": "wɜːnt",
+          "us": "wɝːnt"
+        },
+        {
+          "word": "accurate",
+          "uk": "ˈækjərət",
+          "us": "ˈækjərət"
+        },
+        {
+          "word": "enough",
+          "uk": "ɪˈnʌf",
+          "us": "ɪˈnʌf"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "I'd really like to try the experiment again some time.",
+      "vietnamese": "Mình rất muốn làm lại thí nghiệm lúc nào đó.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/22.mp3",
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "experiment",
+          "uk": "ɪkˈsperɪmənt",
+          "us": "ɪkˈsperɪmənt"
+        },
+        {
+          "word": "again",
+          "uk": "əˈɡen",
+          "us": "əˈɡen"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "So what can we say about helping people to lose weight?",
+      "vietnamese": "Vậy chúng ta có thể nói gì về việc giúp mọi người giảm cân?",
+      "audio": "dictation/ielts/cam16-test-3-part-3/23.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "helping",
+          "uk": "ˈhelpɪŋ",
+          "us": "ˈhelpɪŋ"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "lose",
+          "uk": "luːz",
+          "us": "luːz"
+        },
+        {
+          "word": "weight",
+          "uk": "weɪt",
+          "us": "weɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "There's a lot we could say about what restaurants could do to reduce obesity.",
+      "vietnamese": "Có nhiều điều để nói về những gì nhà hàng có thể làm để giảm béo phì.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/24.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "restaurants",
+          "uk": "ˈrestrɒnts",
+          "us": "ˈrestərɑːnts"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "reduce",
+          "uk": "rɪˈdjuːs",
+          "us": "rɪˈduːs"
+        },
+        {
+          "word": "obesity",
+          "uk": "əʊˈbiːsəti",
+          "us": "oʊˈbiːsəti"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "I read that the items at the start of a menu and the items at the end of a menu",
+      "vietnamese": "Mình đọc được rằng các món ở đầu thực đơn và các món ở cuối thực đơn",
+      "audio": "dictation/ielts/cam16-test-3-part-3/25.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "read",
+          "uk": "riːd",
+          "us": "riːd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "items",
+          "uk": "ˈaɪtəmz",
+          "us": "ˈaɪtəmz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "menu",
+          "uk": "ˈmenjuː",
+          "us": "ˈmenjuː"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "are much more likely to be chosen than the items in the middle.",
+      "vietnamese": "dễ được chọn hơn nhiều so với các món ở giữa.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/26.mp3",
+      "pronunciations": [
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "likely",
+          "uk": "ˈlaɪkli",
+          "us": "ˈlaɪkli"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "chosen",
+          "uk": "ˈtʃəʊzn",
+          "us": "ˈtʃoʊzn"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "items",
+          "uk": "ˈaɪtəmz",
+          "us": "ˈaɪtəmz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "middle",
+          "uk": "ˈmɪdl",
+          "us": "ˈmɪdl"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "So, if you put the low-calorie items at the beginning and end of the menu,",
+      "vietnamese": "Nên nếu đặt các món ít calo ở đầu và cuối thực đơn,",
+      "audio": "dictation/ielts/cam16-test-3-part-3/27.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "low",
+          "uk": "ləʊ",
+          "us": "loʊ"
+        },
+        {
+          "word": "calorie",
+          "uk": "ˈkæləri",
+          "us": "ˈkæləri"
+        },
+        {
+          "word": "items",
+          "uk": "ˈaɪtəmz",
+          "us": "ˈaɪtəmz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "beginning",
+          "uk": "bɪˈɡɪnɪŋ",
+          "us": "bɪˈɡɪnɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "menu",
+          "uk": "ˈmenjuː",
+          "us": "ˈmenjuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "people will probably go for the food with fewer calories, without even realising what they're doing.",
+      "vietnamese": "người ta có lẽ sẽ chọn món ít calo hơn mà không hề nhận ra mình đang làm vậy.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/28.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "realising",
+          "spelling": "realizing"
+        },
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "probably",
+          "uk": "ˈprɒbəbli",
+          "us": "ˈprɑːbəbli"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "fewer",
+          "uk": "ˈfjuːə",
+          "us": "ˈfjuːər"
+        },
+        {
+          "word": "calories",
+          "uk": "ˈkæləriz",
+          "us": "ˈkæləriz"
+        },
+        {
+          "word": "without",
+          "uk": "wɪˈðaʊt",
+          "us": "wɪˈðaʊt"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "realising",
+          "uk": "ˈriːəlaɪzɪŋ",
+          "us": "ˈriːəlaɪzɪŋ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "doing",
+          "uk": "ˈduːɪŋ",
+          "us": "ˈduːɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "I think food manufacturers could do more to encourage healthy eating.",
+      "vietnamese": "Mình nghĩ các nhà sản xuất thực phẩm có thể làm nhiều hơn để khuyến khích ăn uống lành mạnh.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/29.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        },
+        {
+          "word": "manufacturers",
+          "uk": "ˌmænjuˈfæktʃərəz",
+          "us": "ˌmænjuˈfæktʃərɚz"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "encourage",
+          "uk": "ɪnˈkʌrɪdʒ",
+          "us": "ɪnˈkɝːɪdʒ"
+        },
+        {
+          "word": "healthy",
+          "uk": "ˈhelθi",
+          "us": "ˈhelθi"
+        },
+        {
+          "word": "eating",
+          "uk": "ˈiːtɪŋ",
+          "us": "ˈiːtɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "How?",
+      "vietnamese": "Bằng cách nào?",
+      "audio": "dictation/ielts/cam16-test-3-part-3/30.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Well, when manufacturers put calorie counts of a food on the label,",
+      "vietnamese": "À, khi các nhà sản xuất ghi lượng calo của thực phẩm trên nhãn,",
+      "audio": "dictation/ielts/cam16-test-3-part-3/31.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "manufacturers",
+          "uk": "ˌmænjuˈfæktʃərəz",
+          "us": "ˌmænjuˈfæktʃərɚz"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "calorie",
+          "uk": "ˈkæləri",
+          "us": "ˈkæləri"
+        },
+        {
+          "word": "counts",
+          "uk": "kaʊnts",
+          "us": "kaʊnts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "label",
+          "uk": "ˈleɪbl",
+          "us": "ˈleɪbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "they're sometimes really confusing and I suspect they do it on purpose.",
+      "vietnamese": "đôi khi chúng thật sự rất khó hiểu và mình ngờ là họ cố ý làm vậy.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/32.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "sometimes",
+          "uk": "ˈsʌmtaɪmz",
+          "us": "ˈsʌmtaɪmz"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "confusing",
+          "uk": "kənˈfjuːzɪŋ",
+          "us": "kənˈfjuːzɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "suspect",
+          "uk": "səˈspekt",
+          "us": "səˈspekt"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "purpose",
+          "uk": "ˈpɜːpəs",
+          "us": "ˈpɜːrpəs"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Because food that's high in calories tastes better, and so they'll sell more.",
+      "vietnamese": "Vì thực phẩm nhiều calo ngon hơn, nên họ sẽ bán được nhiều hơn.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/33.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        },
+        {
+          "phrase": "they'll",
+          "spelling": "they will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "high",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "calories",
+          "uk": "ˈkæləriz",
+          "us": "ˈkæləriz"
+        },
+        {
+          "word": "tastes",
+          "uk": "teɪsts",
+          "us": "teɪsts"
+        },
+        {
+          "word": "better",
+          "uk": "ˈbetə",
+          "us": "ˈbetər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "they'll",
+          "uk": "ðeɪl",
+          "us": "ðeɪl"
+        },
+        {
+          "word": "sell",
+          "uk": "sel",
+          "us": "sel"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "Yeah, so if you look at the amount of calories in a pizza,",
+      "vietnamese": "Ừ, ví dụ nếu cậu xem lượng calo trong một cái pizza,",
+      "audio": "dictation/ielts/cam16-test-3-part-3/34.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "amount",
+          "uk": "əˈmaʊnt",
+          "us": "əˈmaʊnt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "calories",
+          "uk": "ˈkæləriz",
+          "us": "ˈkæləriz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "pizza",
+          "uk": "ˈpiːtsə",
+          "us": "ˈpiːtsə"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "they'll give you the calories per quarter pizza and you think, oh that's not too bad.",
+      "vietnamese": "họ sẽ ghi lượng calo cho một phần tư cái pizza và cậu nghĩ, ồ cũng không tệ lắm.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/35.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they'll",
+          "spelling": "they will"
+        },
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "they'll",
+          "uk": "ðeɪl",
+          "us": "ðeɪl"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "calories",
+          "uk": "ˈkæləriz",
+          "us": "ˈkæləriz"
+        },
+        {
+          "word": "per",
+          "uk": "pɜː",
+          "us": "pɜːr"
+        },
+        {
+          "word": "quarter",
+          "uk": "ˈkwɔːtə",
+          "us": "ˈkwɔːrtər"
+        },
+        {
+          "word": "pizza",
+          "uk": "ˈpiːtsə",
+          "us": "ˈpiːtsə"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "bad",
+          "uk": "bæd",
+          "us": "bæd"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "But who's going to eat a quarter pizza?",
+      "vietnamese": "Nhưng ai lại đi ăn một phần tư cái pizza chứ?",
+      "audio": "dictation/ielts/cam16-test-3-part-3/36.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "who's",
+          "uk": "huːz",
+          "us": "huːz"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "eat",
+          "uk": "iːt",
+          "us": "iːt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "quarter",
+          "uk": "ˈkwɔːtə",
+          "us": "ˈkwɔːrtər"
+        },
+        {
+          "word": "pizza",
+          "uk": "ˈpiːtsə",
+          "us": "ˈpiːtsə"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Exactly.",
+      "vietnamese": "Chính xác.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/37.mp3",
+      "pronunciations": [
+        {
+          "word": "Exactly",
+          "uk": "ɪɡˈzæktli",
+          "us": "ɪɡˈzæktli"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "I suppose another approach to this problem is to get people to exercise more.",
+      "vietnamese": "Mình nghĩ một cách khác để giải quyết vấn đề này là khiến mọi người tập thể dục nhiều hơn.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/38.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "suppose",
+          "uk": "səˈpəʊz",
+          "us": "səˈpoʊz"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "approach",
+          "uk": "əˈprəʊtʃ",
+          "us": "əˈproʊtʃ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "exercise",
+          "uk": "ˈeksəsaɪz",
+          "us": "ˈeksərsaɪz"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Right.",
+      "vietnamese": "Đúng.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/39.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "In England, the current guidelines are for at least 30 minutes of brisk walking, five days a week.",
+      "vietnamese": "Ở Anh, khuyến nghị hiện nay là đi bộ nhanh ít nhất 30 phút, năm ngày một tuần.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/40.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "30",
+          "spelling": "thirty"
+        },
+        {
+          "phrase": "five",
+          "spelling": "5"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "England",
+          "uk": "ˈɪŋɡlənd",
+          "us": "ˈɪŋɡlənd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "current",
+          "uk": "ˈkʌrənt",
+          "us": "ˈkɝːənt"
+        },
+        {
+          "word": "guidelines",
+          "uk": "ˈɡaɪdlaɪnz",
+          "us": "ˈɡaɪdlaɪnz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "least",
+          "uk": "liːst",
+          "us": "liːst"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "brisk",
+          "uk": "brɪsk",
+          "us": "brɪsk"
+        },
+        {
+          "word": "walking",
+          "uk": "ˈwɔːkɪŋ",
+          "us": "ˈwɔːkɪŋ"
+        },
+        {
+          "word": "five",
+          "uk": "faɪv",
+          "us": "faɪv"
+        },
+        {
+          "word": "days",
+          "uk": "deɪz",
+          "us": "deɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Now when you ask them, about 40% of men",
+      "vietnamese": "Khi hỏi thì khoảng 40% nam giới",
+      "audio": "dictation/ielts/cam16-test-3-part-3/41.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "40%",
+          "spelling": "40 percent"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "men",
+          "uk": "men",
+          "us": "men"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "and 30% of women say they do this,",
+      "vietnamese": "và 30% nữ giới nói họ làm vậy,",
+      "audio": "dictation/ielts/cam16-test-3-part-3/42.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "30%",
+          "spelling": "30 percent"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "women",
+          "uk": "ˈwɪmɪn",
+          "us": "ˈwɪmɪn"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "but when you objectively measure the amount of walking they do with motion sensors,",
+      "vietnamese": "nhưng khi đo lượng đi bộ một cách khách quan bằng cảm biến chuyển động,",
+      "audio": "dictation/ielts/cam16-test-3-part-3/43.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "objectively",
+          "uk": "əbˈdʒektɪvli",
+          "us": "əbˈdʒektɪvli"
+        },
+        {
+          "word": "measure",
+          "uk": "ˈmeʒə",
+          "us": "ˈmeʒər"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "amount",
+          "uk": "əˈmaʊnt",
+          "us": "əˈmaʊnt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "walking",
+          "uk": "ˈwɔːkɪŋ",
+          "us": "ˈwɔːkɪŋ"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "motion",
+          "uk": "ˈməʊʃn",
+          "us": "ˈmoʊʃn"
+        },
+        {
+          "word": "sensors",
+          "uk": "ˈsensəz",
+          "us": "ˈsensərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "you find that only 6% of men and 4% of women do the recommended amount of exercise.",
+      "vietnamese": "thì chỉ có 6% nam và 4% nữ tập đủ lượng khuyến nghị.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/44.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "6%",
+          "spelling": "6 percent"
+        },
+        {
+          "phrase": "4%",
+          "spelling": "4 percent"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "men",
+          "uk": "men",
+          "us": "men"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "women",
+          "uk": "ˈwɪmɪn",
+          "us": "ˈwɪmɪn"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "recommended",
+          "uk": "ˌrekəˈmendɪd",
+          "us": "ˌrekəˈmendɪd"
+        },
+        {
+          "word": "amount",
+          "uk": "əˈmaʊnt",
+          "us": "əˈmaʊnt"
+        },
+        {
+          "word": "exercise",
+          "uk": "ˈeksəsaɪz",
+          "us": "ˈeksərsaɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "So you can see why obesity is growing.",
+      "vietnamese": "Thế nên cũng dễ hiểu vì sao béo phì ngày càng tăng.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/45.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "obesity",
+          "uk": "əʊˈbiːsəti",
+          "us": "oʊˈbiːsəti"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "growing",
+          "uk": "ˈɡrəʊɪŋ",
+          "us": "ˈɡroʊɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "So how can people be encouraged to take more exercise?",
+      "vietnamese": "Vậy làm sao để khuyến khích mọi người tập thể dục nhiều hơn?",
+      "audio": "dictation/ielts/cam16-test-3-part-3/46.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "encouraged",
+          "uk": "ɪnˈkʌrɪdʒd",
+          "us": "ɪnˈkɝːɪdʒd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "exercise",
+          "uk": "ˈeksəsaɪz",
+          "us": "ˈeksərsaɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "Well, for example, think of the location of stairs in a train station.",
+      "vietnamese": "À, ví dụ hãy nghĩ đến vị trí cầu thang trong một nhà ga.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/47.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "example",
+          "uk": "ɪɡˈzɑːmpl",
+          "us": "ɪɡˈzæmpl"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "location",
+          "uk": "ləʊˈkeɪʃn",
+          "us": "loʊˈkeɪʃn"
+        },
+        {
+          "word": "stairs",
+          "uk": "steəz",
+          "us": "sterz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "train",
+          "uk": "treɪn",
+          "us": "treɪn"
+        },
+        {
+          "word": "station",
+          "uk": "ˈsteɪʃn",
+          "us": "ˈsteɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "if people reach the stairs before they reach the escalator when they're leaving the station,",
+      "vietnamese": "nếu người ta đến cầu thang trước khi đến thang cuốn lúc rời nhà ga,",
+      "audio": "dictation/ielts/cam16-test-3-part-3/48.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "reach",
+          "uk": "riːtʃ",
+          "us": "riːtʃ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "stairs",
+          "uk": "steəz",
+          "us": "sterz"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "escalator",
+          "uk": "ˈeskəleɪtə",
+          "us": "ˈeskəleɪtər"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "leaving",
+          "uk": "ˈliːvɪŋ",
+          "us": "ˈliːvɪŋ"
+        },
+        {
+          "word": "station",
+          "uk": "ˈsteɪʃn",
+          "us": "ˈsteɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "they're more likely to take the stairs.",
+      "vietnamese": "thì họ dễ đi cầu thang bộ hơn.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/49.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "likely",
+          "uk": "ˈlaɪkli",
+          "us": "ˈlaɪkli"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "stairs",
+          "uk": "steəz",
+          "us": "sterz"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "And if you increase the width of the stairs,",
+      "vietnamese": "Và nếu tăng độ rộng của cầu thang,",
+      "audio": "dictation/ielts/cam16-test-3-part-3/50.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "increase",
+          "uk": "ɪnˈkriːs",
+          "us": "ɪnˈkriːs"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "width",
+          "uk": "wɪdθ",
+          "us": "wɪdθ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "stairs",
+          "uk": "steəz",
+          "us": "sterz"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "you'll get more people using them at the same time.",
+      "vietnamese": "sẽ có nhiều người dùng nó cùng lúc hơn.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/51.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "It's an unconscious process and influenced by minor modifications in their environment.",
+      "vietnamese": "Đó là một quá trình vô thức và chịu ảnh hưởng của những thay đổi nhỏ trong môi trường.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/52.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "unconscious",
+          "uk": "ʌnˈkɒnʃəs",
+          "us": "ʌnˈkɑːnʃəs"
+        },
+        {
+          "word": "process",
+          "uk": "ˈprəʊses",
+          "us": "ˈprɑːses"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "influenced",
+          "uk": "ˈɪnfluənst",
+          "us": "ˈɪnfluənst"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "minor",
+          "uk": "ˈmaɪnə",
+          "us": "ˈmaɪnər"
+        },
+        {
+          "word": "modifications",
+          "uk": "ˌmɒdɪfɪˈkeɪʃnz",
+          "us": "ˌmɑːdɪfɪˈkeɪʃnz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "environment",
+          "uk": "ɪnˈvaɪrənmənt",
+          "us": "ɪnˈvaɪrənmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Right.",
+      "vietnamese": "Đúng vậy.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/53.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "And it might not be a big change,",
+      "vietnamese": "Và có thể đó không phải thay đổi lớn,",
+      "audio": "dictation/ielts/cam16-test-3-part-3/54.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "big",
+          "uk": "bɪɡ",
+          "us": "bɪɡ"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "but if it happens every day, it all adds up.",
+      "vietnamese": "nhưng nếu ngày nào cũng diễn ra thì cộng lại cũng nhiều.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/55.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "happens",
+          "uk": "ˈhæpənz",
+          "us": "ˈhæpənz"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "adds",
+          "uk": "ædz",
+          "us": "ædz"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "Yes.",
+      "vietnamese": "Ừ.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/56.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "But actually, I'm not sure if we should be talking about exercise in our presentation.",
+      "vietnamese": "Nhưng thật ra mình không chắc chúng ta có nên nói về tập thể dục trong bài thuyết trình không.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/57.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "talking",
+          "uk": "ˈtɔːkɪŋ",
+          "us": "ˈtɔːkɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "exercise",
+          "uk": "ˈeksəsaɪz",
+          "us": "ˈeksərsaɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "presentation",
+          "uk": "ˌpreznˈteɪʃn",
+          "us": "ˌpriːzenˈteɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Well, we've done quite a bit of reading about it.",
+      "vietnamese": "Ừm, chúng ta đã đọc khá nhiều về nó rồi.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/58.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "done",
+          "uk": "dʌn",
+          "us": "dʌn"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "reading",
+          "uk": "ˈriːdɪŋ",
+          "us": "ˈriːdɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "I know, but it's going to mean we have a very wide focus,",
+      "vietnamese": "Mình biết, nhưng như thế thì phạm vi của chúng ta sẽ quá rộng,",
+      "audio": "dictation/ielts/cam16-test-3-part-3/59.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        },
+        {
+          "phrase": "we have",
+          "spelling": "we've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "mean",
+          "uk": "miːn",
+          "us": "miːn"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "wide",
+          "uk": "waɪd",
+          "us": "waɪd"
+        },
+        {
+          "word": "focus",
+          "uk": "ˈfəʊkəs",
+          "us": "ˈfoʊkəs"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "and our tutor did say that we need to focus on causes and solutions in terms of nutrition.",
+      "vietnamese": "và thầy hướng dẫn có nói là chúng ta cần tập trung vào nguyên nhân và giải pháp về mặt dinh dưỡng.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/60.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "tutor",
+          "uk": "ˈtjuːtə",
+          "us": "ˈtuːtər"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "focus",
+          "uk": "ˈfəʊkəs",
+          "us": "ˈfoʊkəs"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "causes",
+          "uk": "ˈkɔːzɪz",
+          "us": "ˈkɔːzɪz"
+        },
+        {
+          "word": "solutions",
+          "uk": "səˈluːʃnz",
+          "us": "səˈluːʃnz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "terms",
+          "uk": "tɜːmz",
+          "us": "tɝːmz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "nutrition",
+          "uk": "njuˈtrɪʃn",
+          "us": "nuˈtrɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Oh, I suppose so.",
+      "vietnamese": "Ồ, chắc vậy.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/61.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "suppose",
+          "uk": "səˈpəʊz",
+          "us": "səˈpoʊz"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "And we've got plenty of information about that.",
+      "vietnamese": "Và chúng ta có rất nhiều thông tin về phần đó.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/62.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "plenty",
+          "uk": "ˈplenti",
+          "us": "ˈplenti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "OK, well that will be simpler.",
+      "vietnamese": "Được rồi, thế sẽ đơn giản hơn.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/63.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        },
+        {
+          "phrase": "that will",
+          "spelling": "that'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "simpler",
+          "uk": "ˈsɪmplə",
+          "us": "ˈsɪmplɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "So what shall we do now?",
+      "vietnamese": "Vậy giờ mình làm gì?",
+      "audio": "dictation/ielts/cam16-test-3-part-3/64.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "shall",
+          "uk": "ʃæl",
+          "us": "ʃæl"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "We've still got half an hour before our next lecture.",
+      "vietnamese": "Chúng ta vẫn còn nửa tiếng trước buổi giảng tiếp theo.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/65.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "half",
+          "uk": "hɑːf",
+          "us": "hæf"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "hour",
+          "uk": "ˈaʊə",
+          "us": "ˈaʊər"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "lecture",
+          "uk": "ˈlektʃə",
+          "us": "ˈlektʃər"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Let's think about what we're going to include and what will go where.",
+      "vietnamese": "Hãy nghĩ xem sẽ đưa những gì vào và phần nào đặt ở đâu.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/66.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "include",
+          "uk": "ɪnˈkluːd",
+          "us": "ɪnˈkluːd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        }
+      ]
+    },
+    {
+      "speaker": "Rosie",
+      "voice": "female",
+      "english": "Then we can decide what slides we need.",
+      "vietnamese": "Rồi mình sẽ quyết định cần những slide nào.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/67.mp3",
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "decide",
+          "uk": "dɪˈsaɪd",
+          "us": "dɪˈsaɪd"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "slides",
+          "uk": "slaɪdz",
+          "us": "slaɪdz"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        }
+      ]
+    },
+    {
+      "speaker": "Sinh viên nam",
+      "voice": "male",
+      "english": "OK, fine.",
+      "vietnamese": "Ừ, được.",
+      "audio": "dictation/ielts/cam16-test-3-part-3/68.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        }
+      ]
+    }
+  ]
+}
