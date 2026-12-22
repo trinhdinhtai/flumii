@@ -1,0 +1,570 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 24 - Hội thoại 2",
+  "description": "Một người cha nhờ nhân viên cửa hàng tư vấn mua máy tính xách tay nhẹ cho con gái đi học.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Hello, I noticed you're browsing our laptop section.",
+      "vietnamese": "Xin chào, tôi thấy anh đang xem khu máy tính xách tay của chúng tôi.",
+      "audio": "dictation/toeic/practice-24-conversation-2/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "noticed",
+          "uk": "ˈnəʊtɪst",
+          "us": "ˈnoʊtɪst"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "browsing",
+          "uk": "ˈbraʊzɪŋ",
+          "us": "ˈbraʊzɪŋ"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "laptop",
+          "uk": "ˈlæptɒp",
+          "us": "ˈlæptɑːp"
+        },
+        {
+          "word": "section",
+          "uk": "ˈsekʃn",
+          "us": "ˈsekʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Can I assist you with any questions?",
+      "vietnamese": "Anh có câu hỏi gì cần tôi giúp không?",
+      "audio": "dictation/toeic/practice-24-conversation-2/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "assist",
+          "uk": "əˈsɪst",
+          "us": "əˈsɪst"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "questions",
+          "uk": "ˈkwestʃənz",
+          "us": "ˈkwestʃənz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Yes, I'm looking for a lightweight laptop for my daughter.",
+      "vietnamese": "Vâng, tôi đang tìm một chiếc máy tính xách tay nhẹ cho con gái.",
+      "audio": "dictation/toeic/practice-24-conversation-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lightweight",
+          "uk": "ˈlaɪtweɪt",
+          "us": "ˈlaɪtweɪt"
+        },
+        {
+          "word": "laptop",
+          "uk": "ˈlæptɒp",
+          "us": "ˈlæptɑːp"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "daughter",
+          "uk": "ˈdɔːtə",
+          "us": "ˈdɔːtər"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "She needs something portable for schoolwork.",
+      "vietnamese": "Cháu cần thứ gì đó dễ mang theo để làm bài ở trường.",
+      "audio": "dictation/toeic/practice-24-conversation-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "needs",
+          "uk": "niːdz",
+          "us": "niːdz"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "portable",
+          "uk": "ˈpɔːtəbl",
+          "us": "ˈpɔːrtəbl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "schoolwork",
+          "uk": "ˈskuːlwɜːk",
+          "us": "ˈskuːlwɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I'd recommend the SwiftBook Pro.",
+      "vietnamese": "Tôi gợi ý chiếc SwiftBook Pro.",
+      "audio": "dictation/toeic/practice-24-conversation-2/05.mp3",
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "recommend",
+          "uk": "ˌrekəˈmend",
+          "us": "ˌrekəˈmend"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "SwiftBook",
+          "uk": "ˈswɪftbʊk",
+          "us": "ˈswɪftbʊk"
+        },
+        {
+          "word": "Pro",
+          "uk": "prəʊ",
+          "us": "proʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "It's very light, with long battery life, perfect for carrying around all day.",
+      "vietnamese": "Nó rất nhẹ, pin dùng lâu, rất hợp để mang theo cả ngày.",
+      "audio": "dictation/toeic/practice-24-conversation-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "light",
+          "uk": "laɪt",
+          "us": "laɪt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "battery",
+          "uk": "ˈbætri",
+          "us": "ˈbætəri"
+        },
+        {
+          "word": "life",
+          "uk": "laɪf",
+          "us": "laɪf"
+        },
+        {
+          "word": "perfect",
+          "uk": "ˈpɜːfɪkt",
+          "us": "ˈpɝːfɪkt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "carrying",
+          "uk": "ˈkæriɪŋ",
+          "us": "ˈkæriɪŋ"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "That sounds great.",
+      "vietnamese": "Nghe hay đấy.",
+      "audio": "dictation/toeic/practice-24-conversation-2/07.mp3",
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Is it on sale right now?",
+      "vietnamese": "Máy này có đang giảm giá không?",
+      "audio": "dictation/toeic/practice-24-conversation-2/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "sale",
+          "uk": "seɪl",
+          "us": "seɪl"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Actually yes! It's currently 15% off for students.",
+      "vietnamese": "Thật ra là có! Hiện đang giảm 15% cho học sinh, sinh viên.",
+      "audio": "dictation/toeic/practice-24-conversation-2/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "15%",
+          "spelling": "15 percent"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "currently",
+          "uk": "ˈkʌrəntli",
+          "us": "ˈkɝːəntli"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "students",
+          "uk": "ˈstjuːdnts",
+          "us": "ˈstuːdnts"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Just bring any student ID when you check out.",
+      "vietnamese": "Anh chỉ cần mang theo thẻ học sinh bất kỳ khi thanh toán.",
+      "audio": "dictation/toeic/practice-24-conversation-2/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "bring",
+          "uk": "brɪŋ",
+          "us": "brɪŋ"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "student",
+          "uk": "ˈstjuːdnt",
+          "us": "ˈstuːdnt"
+        },
+        {
+          "word": "ID",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Awesome, I'll definitely take a closer look at it.",
+      "vietnamese": "Tuyệt quá, tôi nhất định sẽ xem kỹ hơn.",
+      "audio": "dictation/toeic/practice-24-conversation-2/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Awesome",
+          "uk": "ˈɔːsəm",
+          "us": "ˈɑːsəm"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "definitely",
+          "uk": "ˈdefɪnətli",
+          "us": "ˈdefɪnətli"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "closer",
+          "uk": "ˈkləʊsə",
+          "us": "ˈkloʊsər"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Thanks for your help!",
+      "vietnamese": "Cảm ơn chị đã giúp!",
+      "audio": "dictation/toeic/practice-24-conversation-2/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        }
+      ]
+    }
+  ]
+}

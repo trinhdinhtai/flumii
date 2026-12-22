@@ -1,0 +1,691 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 24 - Hội thoại 6",
+  "description": "Công ty cho thuê nhà hỏi tiến độ kiểm tra một căn hộ trước khi khách thuê mới dọn vào.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Lisa",
+      "voice": "female",
+      "english": "Hi, Ben, it's Lisa from City Rentals.",
+      "vietnamese": "Chào Ben, Lisa bên City Rentals đây.",
+      "audio": "dictation/toeic/practice-24-conversation-6/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Ben",
+          "uk": "ben",
+          "us": "ben"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "Lisa",
+          "uk": "ˈliːzə",
+          "us": "ˈliːsə"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "City",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "Rentals",
+          "uk": "ˈrentlz",
+          "us": "ˈrentlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Lisa",
+      "voice": "female",
+      "english": "Has Unit 305 been inspected for any maintenance issues yet?",
+      "vietnamese": "Căn 305 đã được kiểm tra các vấn đề cần bảo trì chưa?",
+      "audio": "dictation/toeic/practice-24-conversation-6/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "Unit",
+          "uk": "ˈjuːnɪt",
+          "us": "ˈjuːnɪt"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "inspected",
+          "uk": "ɪnˈspektɪd",
+          "us": "ɪnˈspektɪd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "maintenance",
+          "uk": "ˈmeɪntənəns",
+          "us": "ˈmeɪntənəns"
+        },
+        {
+          "word": "issues",
+          "uk": "ˈɪʃuːz",
+          "us": "ˈɪʃuːz"
+        },
+        {
+          "word": "yet",
+          "uk": "jet",
+          "us": "jet"
+        }
+      ]
+    },
+    {
+      "speaker": "Ben",
+      "voice": "male",
+      "english": "Not completely.",
+      "vietnamese": "Chưa xong hết.",
+      "audio": "dictation/toeic/practice-24-conversation-6/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "completely",
+          "uk": "kəmˈpliːtli",
+          "us": "kəmˈpliːtli"
+        }
+      ]
+    },
+    {
+      "speaker": "Ben",
+      "voice": "male",
+      "english": "The electrician was supposed to come yesterday to fix a faulty light in the living room but had to reschedule for tomorrow.",
+      "vietnamese": "Thợ điện lẽ ra hôm qua đến sửa một bóng đèn hỏng ở phòng khách nhưng phải dời sang ngày mai.",
+      "audio": "dictation/toeic/practice-24-conversation-6/04.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "electrician",
+          "uk": "ɪˌlekˈtrɪʃn",
+          "us": "ɪˌlekˈtrɪʃn"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "supposed",
+          "uk": "səˈpəʊzd",
+          "us": "səˈpoʊzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "yesterday",
+          "uk": "ˈjestədeɪ",
+          "us": "ˈjestərdeɪ"
+        },
+        {
+          "word": "fix",
+          "uk": "fɪks",
+          "us": "fɪks"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "faulty",
+          "uk": "ˈfɔːlti",
+          "us": "ˈfɔːlti"
+        },
+        {
+          "word": "light",
+          "uk": "laɪt",
+          "us": "laɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "living",
+          "uk": "ˈlɪvɪŋ",
+          "us": "ˈlɪvɪŋ"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "reschedule",
+          "uk": "ˌriːˈʃedjuːl",
+          "us": "ˌriːˈskedʒuːl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Ben",
+      "voice": "male",
+      "english": "We've checked the plumbing and heating, and both are fine,",
+      "vietnamese": "Chúng tôi đã kiểm tra hệ thống nước và sưởi, cả hai đều ổn,",
+      "audio": "dictation/toeic/practice-24-conversation-6/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We've",
+          "spelling": "We have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "checked",
+          "uk": "tʃekt",
+          "us": "tʃekt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "plumbing",
+          "uk": "ˈplʌmɪŋ",
+          "us": "ˈplʌmɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "heating",
+          "uk": "ˈhiːtɪŋ",
+          "us": "ˈhiːtɪŋ"
+        },
+        {
+          "word": "both",
+          "uk": "bəʊθ",
+          "us": "boʊθ"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Ben",
+      "voice": "male",
+      "english": "but we're still waiting on the electrical work to be completed.",
+      "vietnamese": "nhưng vẫn đang chờ phần điện được làm xong.",
+      "audio": "dictation/toeic/practice-24-conversation-6/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "waiting",
+          "uk": "ˈweɪtɪŋ",
+          "us": "ˈweɪtɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "electrical",
+          "uk": "ɪˈlektrɪkl",
+          "us": "ɪˈlektrɪkl"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "completed",
+          "uk": "kəmˈpliːtɪd",
+          "us": "kəmˈpliːtɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Lisa",
+      "voice": "female",
+      "english": "That's cutting it close.",
+      "vietnamese": "Vậy là sát giờ quá.",
+      "audio": "dictation/toeic/practice-24-conversation-6/07.mp3",
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "cutting",
+          "uk": "ˈkʌtɪŋ",
+          "us": "ˈkʌtɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "close",
+          "uk": "kləʊz",
+          "us": "kloʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Lisa",
+      "voice": "female",
+      "english": "The new tenants are moving in next Tuesday, and I really don't want any delays.",
+      "vietnamese": "Khách thuê mới sẽ dọn vào thứ Ba tới, và tôi thật sự không muốn có chậm trễ nào.",
+      "audio": "dictation/toeic/practice-24-conversation-6/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "tenants",
+          "uk": "ˈtenənts",
+          "us": "ˈtenənts"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "moving",
+          "uk": "ˈmuːvɪŋ",
+          "us": "ˈmuːvɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "Tuesday",
+          "uk": "ˈtjuːzdeɪ",
+          "us": "ˈtuːzdeɪ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "delays",
+          "uk": "dɪˈleɪz",
+          "us": "dɪˈleɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Lisa",
+      "voice": "female",
+      "english": "It's important we stay on schedule.",
+      "vietnamese": "Điều quan trọng là phải đúng tiến độ.",
+      "audio": "dictation/toeic/practice-24-conversation-6/09.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "important",
+          "uk": "ɪmˈpɔːtnt",
+          "us": "ɪmˈpɔːrtnt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "stay",
+          "uk": "steɪ",
+          "us": "steɪ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Ben",
+      "voice": "male",
+      "english": "I understand.",
+      "vietnamese": "Tôi hiểu.",
+      "audio": "dictation/toeic/practice-24-conversation-6/10.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "understand",
+          "uk": "ˌʌndəˈstænd",
+          "us": "ˌʌndərˈstænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Ben",
+      "voice": "male",
+      "english": "I've already spoken to the electrician, and they assured me everything will be done by Friday.",
+      "vietnamese": "Tôi đã nói chuyện với thợ điện, và họ cam đoan mọi thứ sẽ xong trước thứ Sáu.",
+      "audio": "dictation/toeic/practice-24-conversation-6/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "spoken",
+          "uk": "ˈspəʊkən",
+          "us": "ˈspoʊkən"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "electrician",
+          "uk": "ɪˌlekˈtrɪʃn",
+          "us": "ɪˌlekˈtrɪʃn"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "assured",
+          "uk": "əˈʃʊəd",
+          "us": "əˈʃʊrd"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "everything",
+          "uk": "ˈevriθɪŋ",
+          "us": "ˈevriθɪŋ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "done",
+          "uk": "dʌn",
+          "us": "dʌn"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "Friday",
+          "uk": "ˈfraɪdeɪ",
+          "us": "ˈfraɪdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Ben",
+      "voice": "male",
+      "english": "We'll have it sorted in time for the move-in.",
+      "vietnamese": "Chúng tôi sẽ xử lý xong kịp lúc khách dọn vào.",
+      "audio": "dictation/toeic/practice-24-conversation-6/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We'll",
+          "spelling": "We will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "sorted",
+          "uk": "ˈsɔːtɪd",
+          "us": "ˈsɔːrtɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "move",
+          "uk": "muːv",
+          "us": "muːv"
+        }
+      ]
+    }
+  ]
+}
