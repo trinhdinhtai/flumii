@@ -1,0 +1,656 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 28 - Bài nói ngắn 7",
+  "description": "Người dẫn chương trình radio giới thiệu vị khách mời là một nhà cổ sinh vật học nổi tiếng.",
+  "level": "C1",
+  "lines": [
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "You're listening to Sydney Today on 92.7 FM.",
+      "vietnamese": "Bạn đang nghe chương trình Sydney Today trên tần số 92.7 FM.",
+      "audio": "dictation/toeic/practice-28-short-talk-7/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You're",
+          "spelling": "You are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "listening",
+          "uk": "ˈlɪsənɪŋ",
+          "us": "ˈlɪsənɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Sydney",
+          "uk": "ˈsɪdni",
+          "us": "ˈsɪdni"
+        },
+        {
+          "word": "Today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "FM",
+          "uk": "ˌef ˈem",
+          "us": "ˌef ˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "My guest this afternoon is Dr. James Franklin,",
+      "vietnamese": "Khách mời của tôi chiều nay là tiến sĩ James Franklin,",
+      "audio": "dictation/toeic/practice-28-short-talk-7/02.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "guest",
+          "uk": "ɡest",
+          "us": "ɡest"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Dr",
+          "uk": "ˈdɒktə",
+          "us": "ˈdɑːktər"
+        },
+        {
+          "word": "James",
+          "uk": "dʒeɪmz",
+          "us": "dʒeɪmz"
+        },
+        {
+          "word": "Franklin",
+          "uk": "ˈfræŋklɪn",
+          "us": "ˈfræŋklɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "a world-renowned paleontologist who has been featured on the Discovery Channel and the Science Network,",
+      "vietnamese": "một nhà cổ sinh vật học nổi tiếng thế giới từng xuất hiện trên Discovery Channel và Science Network,",
+      "audio": "dictation/toeic/practice-28-short-talk-7/03.mp3",
+      "pronunciations": [
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "world",
+          "uk": "wɜːld",
+          "us": "wɝːld"
+        },
+        {
+          "word": "renowned",
+          "uk": "rɪˈnaʊnd",
+          "us": "rɪˈnaʊnd"
+        },
+        {
+          "word": "paleontologist",
+          "uk": "ˌpæliɒnˈtɒlədʒɪst",
+          "us": "ˌpeɪliɑːnˈtɑːlədʒɪst"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "featured",
+          "uk": "ˈfiːtʃəd",
+          "us": "ˈfiːtʃɚd"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Discovery",
+          "uk": "dɪˈskʌvəri",
+          "us": "dɪˈskʌvəri"
+        },
+        {
+          "word": "Channel",
+          "uk": "ˈtʃænl",
+          "us": "ˈtʃænl"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Science",
+          "uk": "ˈsaɪəns",
+          "us": "ˈsaɪəns"
+        },
+        {
+          "word": "Network",
+          "uk": "ˈnetwɜːk",
+          "us": "ˈnetwɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "as well as in numerous scientific journals and publications.",
+      "vietnamese": "cũng như trên nhiều tạp chí và ấn phẩm khoa học.",
+      "audio": "dictation/toeic/practice-28-short-talk-7/04.mp3",
+      "pronunciations": [
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "numerous",
+          "uk": "ˈnjuːmərəs",
+          "us": "ˈnuːmərəs"
+        },
+        {
+          "word": "scientific",
+          "uk": "ˌsaɪənˈtɪfɪk",
+          "us": "ˌsaɪənˈtɪfɪk"
+        },
+        {
+          "word": "journals",
+          "uk": "ˈdʒɜːnlz",
+          "us": "ˈdʒɝːnlz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "publications",
+          "uk": "ˌpʌblɪˈkeɪʃnz",
+          "us": "ˌpʌblɪˈkeɪʃnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Over the past year, he's been traveling the globe",
+      "vietnamese": "Trong năm qua, ông đã đi khắp thế giới",
+      "audio": "dictation/toeic/practice-28-short-talk-7/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "traveling",
+          "spelling": "travelling"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "past",
+          "uk": "pɑːst",
+          "us": "pæst"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        },
+        {
+          "word": "he's",
+          "uk": "hiːz",
+          "us": "hiːz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "traveling",
+          "uk": "ˈtrævəlɪŋ",
+          "us": "ˈtrævəlɪŋ"
+        },
+        {
+          "word": "globe",
+          "uk": "ɡləʊb",
+          "us": "ɡloʊb"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "conducting groundbreaking research at various excavation sites.",
+      "vietnamese": "thực hiện những nghiên cứu đột phá tại nhiều điểm khai quật.",
+      "audio": "dictation/toeic/practice-28-short-talk-7/06.mp3",
+      "pronunciations": [
+        {
+          "word": "conducting",
+          "uk": "kənˈdʌktɪŋ",
+          "us": "kənˈdʌktɪŋ"
+        },
+        {
+          "word": "groundbreaking",
+          "uk": "ˈɡraʊndbreɪkɪŋ",
+          "us": "ˈɡraʊndbreɪkɪŋ"
+        },
+        {
+          "word": "research",
+          "uk": "rɪˈsɜːtʃ",
+          "us": "ˈriːsɝːtʃ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "various",
+          "uk": "ˈveəriəs",
+          "us": "ˈveriəs"
+        },
+        {
+          "word": "excavation",
+          "uk": "ˌekskəˈveɪʃn",
+          "us": "ˌekskəˈveɪʃn"
+        },
+        {
+          "word": "sites",
+          "uk": "saɪts",
+          "us": "saɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "He arrived in Australia yesterday and will depart for New Zealand the day after tomorrow.",
+      "vietnamese": "Ông đến Úc hôm qua và sẽ lên đường sang New Zealand vào ngày kia.",
+      "audio": "dictation/toeic/practice-28-short-talk-7/07.mp3",
+      "pronunciations": [
+        {
+          "word": "He",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "arrived",
+          "uk": "əˈraɪvd",
+          "us": "əˈraɪvd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Australia",
+          "uk": "ɒˈstreɪliə",
+          "us": "ɔːˈstreɪliə"
+        },
+        {
+          "word": "yesterday",
+          "uk": "ˈjestədeɪ",
+          "us": "ˈjestərdeɪ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "depart",
+          "uk": "dɪˈpɑːt",
+          "us": "dɪˈpɑːrt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "New",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "Zealand",
+          "uk": "ˈziːlənd",
+          "us": "ˈziːlənd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "I intend to ask Dr. Franklin about Earth Heritage,",
+      "vietnamese": "Tôi định hỏi tiến sĩ Franklin về Earth Heritage,",
+      "audio": "dictation/toeic/practice-28-short-talk-7/08.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "intend",
+          "uk": "ɪnˈtend",
+          "us": "ɪnˈtend"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "Dr",
+          "uk": "ˈdɒktə",
+          "us": "ˈdɑːktər"
+        },
+        {
+          "word": "Franklin",
+          "uk": "ˈfræŋklɪn",
+          "us": "ˈfræŋklɪn"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "Earth",
+          "uk": "ɜːθ",
+          "us": "ɝːθ"
+        },
+        {
+          "word": "Heritage",
+          "uk": "ˈherɪtɪdʒ",
+          "us": "ˈherɪtɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "a nonprofit organization he founded",
+      "vietnamese": "một tổ chức phi lợi nhuận do ông sáng lập",
+      "audio": "dictation/toeic/practice-28-short-talk-7/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "organization",
+          "spelling": "organisation"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "nonprofit",
+          "uk": "ˌnɒnˈprɒfɪt",
+          "us": "ˌnɑːnˈprɑːfɪt"
+        },
+        {
+          "word": "organization",
+          "uk": "ˌɔːɡənaɪˈzeɪʃn",
+          "us": "ˌɔːrɡənəˈzeɪʃn"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "founded",
+          "uk": "ˈfaʊndɪd",
+          "us": "ˈfaʊndɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "that is dedicated to preserving and studying prehistoric fossils and ecosystems.",
+      "vietnamese": "chuyên bảo tồn và nghiên cứu hóa thạch cùng hệ sinh thái thời tiền sử.",
+      "audio": "dictation/toeic/practice-28-short-talk-7/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that is",
+          "spelling": "that's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "dedicated",
+          "uk": "ˈdedɪkeɪtɪd",
+          "us": "ˈdedɪkeɪtɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "preserving",
+          "uk": "prɪˈzɜːvɪŋ",
+          "us": "prɪˈzɝːvɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "studying",
+          "uk": "ˈstʌdiɪŋ",
+          "us": "ˈstʌdiɪŋ"
+        },
+        {
+          "word": "prehistoric",
+          "uk": "ˌpriːhɪˈstɒrɪk",
+          "us": "ˌpriːhɪˈstɔːrɪk"
+        },
+        {
+          "word": "fossils",
+          "uk": "ˈfɒslz",
+          "us": "ˈfɑːslz"
+        },
+        {
+          "word": "ecosystems",
+          "uk": "ˈiːkəʊsɪstəmz",
+          "us": "ˈiːkoʊsɪstəmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "So, without further ado,",
+      "vietnamese": "Vậy, không để mất thêm thời gian,",
+      "audio": "dictation/toeic/practice-28-short-talk-7/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "further",
+          "spelling": "farther"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "without",
+          "uk": "wɪˈðaʊt",
+          "us": "wɪˈðaʊt"
+        },
+        {
+          "word": "further",
+          "uk": "ˈfɜːðə",
+          "us": "ˈfɝːðər"
+        },
+        {
+          "word": "ado",
+          "uk": "əˈduː",
+          "us": "əˈduː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "let's dive right into our conversation.",
+      "vietnamese": "chúng ta hãy bắt đầu cuộc trò chuyện ngay thôi.",
+      "audio": "dictation/toeic/practice-28-short-talk-7/12.mp3",
+      "pronunciations": [
+        {
+          "word": "let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "dive",
+          "uk": "daɪv",
+          "us": "daɪv"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "conversation",
+          "uk": "ˌkɒnvəˈseɪʃn",
+          "us": "ˌkɑːnvərˈseɪʃn"
+        }
+      ]
+    }
+  ]
+}

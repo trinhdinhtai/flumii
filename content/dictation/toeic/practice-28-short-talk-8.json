@@ -1,0 +1,725 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 28 - Bài nói ngắn 8",
+  "description": "Thông báo ở sân bay về giờ lên máy bay của một chuyến bay và việc một chuyến khác bị hoãn.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Người thông báo",
+      "voice": "female",
+      "english": "Ladies and gentlemen, may I have your attention, please?",
+      "vietnamese": "Thưa quý khách, xin quý khách vui lòng chú ý.",
+      "audio": "dictation/toeic/practice-28-short-talk-8/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Ladies",
+          "uk": "ˈleɪdiz",
+          "us": "ˈleɪdiz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "gentlemen",
+          "uk": "ˈdʒentlmən",
+          "us": "ˈdʒentlmən"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "attention",
+          "uk": "əˈtenʃn",
+          "us": "əˈtenʃn"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "female",
+      "english": "All passengers booked on Pacific Airlines Flight 452 to New York City should proceed to Gate 18 for boarding.",
+      "vietnamese": "Tất cả hành khách đã đặt chỗ trên chuyến bay 452 của Pacific Airlines đi thành phố New York vui lòng đến cửa 18 để lên máy bay.",
+      "audio": "dictation/toeic/practice-28-short-talk-8/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "18",
+          "spelling": "eighteen"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "All",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "passengers",
+          "uk": "ˈpæsɪndʒəz",
+          "us": "ˈpæsɪndʒərz"
+        },
+        {
+          "word": "booked",
+          "uk": "bʊkt",
+          "us": "bʊkt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Pacific",
+          "uk": "pəˈsɪfɪk",
+          "us": "pəˈsɪfɪk"
+        },
+        {
+          "word": "Airlines",
+          "uk": "ˈeəlaɪnz",
+          "us": "ˈerlaɪnz"
+        },
+        {
+          "word": "Flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "New",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "York",
+          "uk": "jɔːk",
+          "us": "jɔːrk"
+        },
+        {
+          "word": "City",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "proceed",
+          "uk": "prəˈsiːd",
+          "us": "proʊˈsiːd"
+        },
+        {
+          "word": "Gate",
+          "uk": "ɡeɪt",
+          "us": "ɡeɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "boarding",
+          "uk": "ˈbɔːdɪŋ",
+          "us": "ˈbɔːrdɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "female",
+      "english": "The aircraft is set to depart at 2:30 pm",
+      "vietnamese": "Máy bay dự kiến khởi hành lúc 2 giờ 30 chiều.",
+      "audio": "dictation/toeic/practice-28-short-talk-8/03.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "aircraft",
+          "uk": "ˈeəkrɑːft",
+          "us": "ˈerkræft"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "depart",
+          "uk": "dɪˈpɑːt",
+          "us": "dɪˈpɑːrt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "female",
+      "english": "Priority will be given to Premier Club members and first-class travelers,",
+      "vietnamese": "Hội viên Premier Club và hành khách hạng nhất sẽ được ưu tiên,",
+      "audio": "dictation/toeic/practice-28-short-talk-8/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "travelers",
+          "spelling": "travellers"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Priority",
+          "uk": "praɪˈɒrəti",
+          "us": "praɪˈɔːrəti"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "given",
+          "uk": "ˈɡɪvn",
+          "us": "ˈɡɪvn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Premier",
+          "uk": "ˈpremiə",
+          "us": "prɪˈmɪr"
+        },
+        {
+          "word": "Club",
+          "uk": "klʌb",
+          "us": "klʌb"
+        },
+        {
+          "word": "members",
+          "uk": "ˈmembəz",
+          "us": "ˈmembərz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "class",
+          "uk": "klɑːs",
+          "us": "klæs"
+        },
+        {
+          "word": "travelers",
+          "uk": "ˈtrævləz",
+          "us": "ˈtrævlərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "female",
+      "english": "who may start boarding at 1:55 pm,",
+      "vietnamese": "và có thể bắt đầu lên máy bay lúc 1 giờ 55 chiều,",
+      "audio": "dictation/toeic/practice-28-short-talk-8/05.mp3",
+      "pronunciations": [
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "boarding",
+          "uk": "ˈbɔːdɪŋ",
+          "us": "ˈbɔːrdɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "female",
+      "english": "while general boarding for all remaining passengers will begin at 2:10 pm.",
+      "vietnamese": "còn tất cả hành khách còn lại sẽ bắt đầu lên máy bay lúc 2 giờ 10 chiều.",
+      "audio": "dictation/toeic/practice-28-short-talk-8/06.mp3",
+      "pronunciations": [
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        },
+        {
+          "word": "general",
+          "uk": "ˈdʒenrəl",
+          "us": "ˈdʒenrəl"
+        },
+        {
+          "word": "boarding",
+          "uk": "ˈbɔːdɪŋ",
+          "us": "ˈbɔːrdɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "remaining",
+          "uk": "rɪˈmeɪnɪŋ",
+          "us": "rɪˈmeɪnɪŋ"
+        },
+        {
+          "word": "passengers",
+          "uk": "ˈpæsɪndʒəz",
+          "us": "ˈpæsɪndʒərz"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "begin",
+          "uk": "bɪˈɡɪn",
+          "us": "bɪˈɡɪn"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "female",
+      "english": "Additionally, please be informed that Continental Flyer Flight 209,",
+      "vietnamese": "Ngoài ra, xin lưu ý rằng chuyến bay 209 của Continental Flyer,",
+      "audio": "dictation/toeic/practice-28-short-talk-8/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Additionally",
+          "uk": "əˈdɪʃənəli",
+          "us": "əˈdɪʃənəli"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "informed",
+          "uk": "ɪnˈfɔːmd",
+          "us": "ɪnˈfɔːrmd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "Continental",
+          "uk": "ˌkɒntɪˈnentl",
+          "us": "ˌkɑːntɪˈnentl"
+        },
+        {
+          "word": "Flyer",
+          "uk": "ˈflaɪə",
+          "us": "ˈflaɪɚ"
+        },
+        {
+          "word": "Flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "female",
+      "english": "originally set to leave for Denver at 2:15 pm,",
+      "vietnamese": "ban đầu dự kiến cất cánh đi Denver lúc 2 giờ 15 chiều,",
+      "audio": "dictation/toeic/practice-28-short-talk-8/08.mp3",
+      "pronunciations": [
+        {
+          "word": "originally",
+          "uk": "əˈrɪdʒənəli",
+          "us": "əˈrɪdʒənəli"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "leave",
+          "uk": "liːv",
+          "us": "liːv"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "Denver",
+          "uk": "ˈdenvə",
+          "us": "ˈdenvɚ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "female",
+      "english": "is experiencing a delay due to unforeseen maintenance issues.",
+      "vietnamese": "đang bị hoãn do sự cố bảo dưỡng ngoài dự kiến.",
+      "audio": "dictation/toeic/practice-28-short-talk-8/09.mp3",
+      "pronunciations": [
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "experiencing",
+          "uk": "ɪkˈspɪəriənsɪŋ",
+          "us": "ɪkˈspɪriənsɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "delay",
+          "uk": "dɪˈleɪ",
+          "us": "dɪˈleɪ"
+        },
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "unforeseen",
+          "uk": "ˌʌnfɔːˈsiːn",
+          "us": "ˌʌnfɔːrˈsiːn"
+        },
+        {
+          "word": "maintenance",
+          "uk": "ˈmeɪntənəns",
+          "us": "ˈmeɪntənəns"
+        },
+        {
+          "word": "issues",
+          "uk": "ˈɪʃuːz",
+          "us": "ˈɪʃuːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "female",
+      "english": "The ground crew is currently assessing the situation to ensure your safety.",
+      "vietnamese": "Đội mặt đất đang đánh giá tình hình để đảm bảo an toàn cho quý khách.",
+      "audio": "dictation/toeic/practice-28-short-talk-8/10.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "ground",
+          "uk": "ɡraʊnd",
+          "us": "ɡraʊnd"
+        },
+        {
+          "word": "crew",
+          "uk": "kruː",
+          "us": "kruː"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "currently",
+          "uk": "ˈkʌrəntli",
+          "us": "ˈkɝːəntli"
+        },
+        {
+          "word": "assessing",
+          "uk": "əˈsesɪŋ",
+          "us": "əˈsesɪŋ"
+        },
+        {
+          "word": "situation",
+          "uk": "ˌsɪtʃuˈeɪʃn",
+          "us": "ˌsɪtʃuˈeɪʃn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "ensure",
+          "uk": "ɪnˈʃɔː",
+          "us": "ɪnˈʃʊr"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "safety",
+          "uk": "ˈseɪfti",
+          "us": "ˈseɪfti"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "female",
+      "english": "An update concerning Flight 209's new departure time will be provided at approximately 3 pm.",
+      "vietnamese": "Thông tin cập nhật về giờ khởi hành mới của chuyến bay 209 sẽ được thông báo vào khoảng 3 giờ chiều.",
+      "audio": "dictation/toeic/practice-28-short-talk-8/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "3",
+          "spelling": "three"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "An",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "update",
+          "uk": "ˈʌpdeɪt",
+          "us": "ˈʌpdeɪt"
+        },
+        {
+          "word": "concerning",
+          "uk": "kənˈsɜːnɪŋ",
+          "us": "kənˈsɝːnɪŋ"
+        },
+        {
+          "word": "Flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "209's",
+          "uk": "ˌtuː əʊ ˈnaɪnz",
+          "us": "ˌtuː oʊ ˈnaɪnz"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "departure",
+          "uk": "dɪˈpɑːtʃə",
+          "us": "dɪˈpɑːrtʃər"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "provided",
+          "uk": "prəˈvaɪdɪd",
+          "us": "prəˈvaɪdɪd"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "approximately",
+          "uk": "əˈprɒksɪmətli",
+          "us": "əˈprɑːksɪmətli"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Người thông báo",
+      "voice": "female",
+      "english": "Thank you for your patience.",
+      "vietnamese": "Cảm ơn quý khách đã kiên nhẫn chờ đợi.",
+      "audio": "dictation/toeic/practice-28-short-talk-8/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "patience",
+          "uk": "ˈpeɪʃns",
+          "us": "ˈpeɪʃns"
+        }
+      ]
+    }
+  ]
+}

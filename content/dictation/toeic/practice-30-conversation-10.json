@@ -1,0 +1,798 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 30 - Hội thoại 10",
+  "description": "Một khách hàng gọi đến công ty dịch vụ gia đình để đặt lịch dọn dẹp nhà cửa.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Thank you for contacting Swift Home Services.",
+      "vietnamese": "Cảm ơn anh đã liên hệ Swift Home Services.",
+      "audio": "dictation/toeic/practice-30-conversation-10/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "contacting",
+          "uk": "ˈkɒntæktɪŋ",
+          "us": "ˈkɑːntæktɪŋ"
+        },
+        {
+          "word": "Swift",
+          "uk": "swɪft",
+          "us": "swɪft"
+        },
+        {
+          "word": "Home",
+          "uk": "həʊm",
+          "us": "hoʊm"
+        },
+        {
+          "word": "Services",
+          "uk": "ˈsɜːvɪsɪz",
+          "us": "ˈsɝːvɪsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "How can I help you today?",
+      "vietnamese": "Hôm nay tôi có thể giúp gì cho anh?",
+      "audio": "dictation/toeic/practice-30-conversation-10/02.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I heard about your company from a friend.",
+      "vietnamese": "Tôi biết đến công ty chị qua một người bạn.",
+      "audio": "dictation/toeic/practice-30-conversation-10/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "heard",
+          "uk": "hɜːd",
+          "us": "hɝːd"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "friend",
+          "uk": "frend",
+          "us": "frend"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I'm interested in scheduling some cleaning.",
+      "vietnamese": "Tôi muốn đặt lịch dọn dẹp.",
+      "audio": "dictation/toeic/practice-30-conversation-10/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "scheduling",
+          "uk": "ˈʃedjuːlɪŋ",
+          "us": "ˈskedʒuːlɪŋ"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "cleaning",
+          "uk": "ˈkliːnɪŋ",
+          "us": "ˈkliːnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I need my kitchen floors mopped and the countertops cleaned.",
+      "vietnamese": "Tôi cần lau sàn bếp và làm sạch mặt bàn bếp.",
+      "audio": "dictation/toeic/practice-30-conversation-10/05.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "kitchen",
+          "uk": "ˈkɪtʃɪn",
+          "us": "ˈkɪtʃən"
+        },
+        {
+          "word": "floors",
+          "uk": "flɔːz",
+          "us": "flɔːrz"
+        },
+        {
+          "word": "mopped",
+          "uk": "mɒpt",
+          "us": "mɑːpt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "countertops",
+          "uk": "ˈkaʊntətɒps",
+          "us": "ˈkaʊntɚtɑːps"
+        },
+        {
+          "word": "cleaned",
+          "uk": "kliːnd",
+          "us": "kliːnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Additionally, I'm looking to have the bathrooms sanitized.",
+      "vietnamese": "Ngoài ra, tôi muốn khử khuẩn các phòng tắm.",
+      "audio": "dictation/toeic/practice-30-conversation-10/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Additionally",
+          "uk": "əˈdɪʃənəli",
+          "us": "əˈdɪʃənəli"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bathrooms",
+          "uk": "ˈbɑːθruːmz",
+          "us": "ˈbæθruːmz"
+        },
+        {
+          "word": "sanitized",
+          "uk": "ˈsænɪtaɪzd",
+          "us": "ˈsænətaɪzd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "We can definitely take care of those tasks.",
+      "vietnamese": "Chúng tôi chắc chắn lo được những việc đó.",
+      "audio": "dictation/toeic/practice-30-conversation-10/07.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "definitely",
+          "uk": "ˈdefɪnətli",
+          "us": "ˈdefɪnətli"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "care",
+          "uk": "keə",
+          "us": "ker"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "tasks",
+          "uk": "tɑːsks",
+          "us": "tæsks"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "If you're also interested in having the carpets shampooed,",
+      "vietnamese": "Nếu anh cũng muốn giặt thảm,",
+      "audio": "dictation/toeic/practice-30-conversation-10/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "having",
+          "uk": "ˈhævɪŋ",
+          "us": "ˈhævɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "carpets",
+          "uk": "ˈkɑːpɪts",
+          "us": "ˈkɑːrpɪts"
+        },
+        {
+          "word": "shampooed",
+          "uk": "ʃæmˈpuːd",
+          "us": "ʃæmˈpuːd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "that would be an additional 75 pounds.",
+      "vietnamese": "thì sẽ tính thêm 75 bảng.",
+      "audio": "dictation/toeic/practice-30-conversation-10/09.mp3",
+      "pronunciations": [
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "additional",
+          "uk": "əˈdɪʃənl",
+          "us": "əˈdɪʃənl"
+        },
+        {
+          "word": "pounds",
+          "uk": "paʊndz",
+          "us": "paʊndz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I appreciate the offer, but I'm just looking for basic cleaning at the moment.",
+      "vietnamese": "Cảm ơn chị đã gợi ý, nhưng hiện tại tôi chỉ cần dọn dẹp cơ bản thôi.",
+      "audio": "dictation/toeic/practice-30-conversation-10/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "appreciate",
+          "uk": "əˈpriːʃieɪt",
+          "us": "əˈpriːʃieɪt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "offer",
+          "uk": "ˈɒfə",
+          "us": "ˈɔːfər"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "basic",
+          "uk": "ˈbeɪsɪk",
+          "us": "ˈbeɪsɪk"
+        },
+        {
+          "word": "cleaning",
+          "uk": "ˈkliːnɪŋ",
+          "us": "ˈkliːnɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "moment",
+          "uk": "ˈməʊmənt",
+          "us": "ˈmoʊmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "No problem at all.",
+      "vietnamese": "Không sao cả.",
+      "audio": "dictation/toeic/practice-30-conversation-10/11.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "The next step would be to arrange an in-home estimate,",
+      "vietnamese": "Bước tiếp theo là sắp xếp một buổi đến tận nhà để báo giá,",
+      "audio": "dictation/toeic/practice-30-conversation-10/12.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "step",
+          "uk": "step",
+          "us": "step"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "arrange",
+          "uk": "əˈreɪndʒ",
+          "us": "əˈreɪndʒ"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "home",
+          "uk": "həʊm",
+          "us": "hoʊm"
+        },
+        {
+          "word": "estimate",
+          "uk": "ˈestɪmət",
+          "us": "ˈestɪmət"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "as our pricing is based on the size of the area to be cleaned.",
+      "vietnamese": "vì giá của chúng tôi dựa trên diện tích khu vực cần dọn.",
+      "audio": "dictation/toeic/practice-30-conversation-10/13.mp3",
+      "pronunciations": [
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "pricing",
+          "uk": "ˈpraɪsɪŋ",
+          "us": "ˈpraɪsɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "based",
+          "uk": "beɪst",
+          "us": "beɪst"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "size",
+          "uk": "saɪz",
+          "us": "saɪz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "cleaned",
+          "uk": "kliːnd",
+          "us": "kliːnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Would sometime next week suit you?",
+      "vietnamese": "Khoảng tuần sau có tiện cho anh không?",
+      "audio": "dictation/toeic/practice-30-conversation-10/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "sometime",
+          "uk": "ˈsʌmtaɪm",
+          "us": "ˈsʌmtaɪm"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        },
+        {
+          "word": "suit",
+          "uk": "suːt",
+          "us": "suːt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Yes.",
+      "vietnamese": "Có.",
+      "audio": "dictation/toeic/practice-30-conversation-10/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Thursday at 10 am would be ideal.",
+      "vietnamese": "10 giờ sáng thứ Năm là lý tưởng nhất.",
+      "audio": "dictation/toeic/practice-30-conversation-10/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "10",
+          "spelling": "ten"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Thursday",
+          "uk": "ˈθɜːzdeɪ",
+          "us": "ˈθɝːzdeɪ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "ideal",
+          "uk": "aɪˈdiːəl",
+          "us": "aɪˈdiːəl"
+        }
+      ]
+    }
+  ]
+}

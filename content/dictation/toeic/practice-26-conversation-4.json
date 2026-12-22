@@ -1,0 +1,595 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 26 - Hội thoại 4",
+  "description": "Một quản lý chỉ ra lỗi sai địa điểm triển lãm trong tờ giới thiệu do đồng nghiệp làm.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Hey, I wanted to talk about the project you worked on with the design team last week.",
+      "vietnamese": "Này, tôi muốn nói về dự án anh làm với nhóm thiết kế tuần trước.",
+      "audio": "dictation/toeic/practice-26-conversation-4/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hey",
+          "uk": "heɪ",
+          "us": "heɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "wanted",
+          "uk": "ˈwɒntɪd",
+          "us": "ˈwɑːntɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "worked",
+          "uk": "wɜːkt",
+          "us": "wɝːkt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "design",
+          "uk": "dɪˈzaɪn",
+          "us": "dɪˈzaɪn"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Of course, I'm all ears.",
+      "vietnamese": "Vâng, tôi nghe đây.",
+      "audio": "dictation/toeic/practice-26-conversation-4/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "ears",
+          "uk": "ɪəz",
+          "us": "ɪrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Is there something particular you need to go over?",
+      "vietnamese": "Có điều gì cụ thể chị cần xem lại không?",
+      "audio": "dictation/toeic/practice-26-conversation-4/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "particular",
+          "uk": "pəˈtɪkjələ",
+          "us": "pərˈtɪkjələr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Yes, there is.",
+      "vietnamese": "Có đấy.",
+      "audio": "dictation/toeic/practice-26-conversation-4/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there is",
+          "spelling": "there's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "I noticed that there's a mistake in the event details for the brochure.",
+      "vietnamese": "Tôi thấy có một lỗi trong thông tin sự kiện trên tờ giới thiệu.",
+      "audio": "dictation/toeic/practice-26-conversation-4/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "noticed",
+          "uk": "ˈnəʊtɪst",
+          "us": "ˈnoʊtɪst"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "mistake",
+          "uk": "mɪˈsteɪk",
+          "us": "mɪˈsteɪk"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "event",
+          "uk": "ɪˈvent",
+          "us": "ɪˈvent"
+        },
+        {
+          "word": "details",
+          "uk": "ˈdiːteɪlz",
+          "us": "dɪˈteɪlz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "brochure",
+          "uk": "ˈbrəʊʃə",
+          "us": "broʊˈʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "It mentions an exhibition at our Boston gallery on August 15th,",
+      "vietnamese": "Nó ghi có một cuộc triển lãm ở phòng trưng bày Boston của chúng ta vào ngày 15 tháng 8,",
+      "audio": "dictation/toeic/practice-26-conversation-4/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "15th",
+          "spelling": "fifteenth"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "mentions",
+          "uk": "ˈmenʃnz",
+          "us": "ˈmenʃnz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "exhibition",
+          "uk": "ˌeksɪˈbɪʃn",
+          "us": "ˌeksɪˈbɪʃn"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "Boston",
+          "uk": "ˈbɒstən",
+          "us": "ˈbɔːstən"
+        },
+        {
+          "word": "gallery",
+          "uk": "ˈɡæləri",
+          "us": "ˈɡæləri"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "August",
+          "uk": "ˈɔːɡəst",
+          "us": "ˈɔːɡəst"
+        },
+        {
+          "word": "15th",
+          "uk": "ˌfɪfˈtiːnθ",
+          "us": "ˌfɪfˈtiːnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "but the event is actually scheduled for our New York gallery.",
+      "vietnamese": "nhưng thật ra sự kiện được tổ chức ở phòng trưng bày New York.",
+      "audio": "dictation/toeic/practice-26-conversation-4/07.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "event",
+          "uk": "ɪˈvent",
+          "us": "ɪˈvent"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "scheduled",
+          "uk": "ˈʃedjuːld",
+          "us": "ˈskedʒuːld"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "New",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "York",
+          "uk": "jɔːk",
+          "us": "jɔːrk"
+        },
+        {
+          "word": "gallery",
+          "uk": "ˈɡæləri",
+          "us": "ˈɡæləri"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Oh no! I apologize for that oversight.",
+      "vietnamese": "Ôi không! Tôi xin lỗi vì sơ suất đó.",
+      "audio": "dictation/toeic/practice-26-conversation-4/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "apologize",
+          "spelling": "apologise"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "apologize",
+          "uk": "əˈpɒlədʒaɪz",
+          "us": "əˈpɑːlədʒaɪz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "oversight",
+          "uk": "ˈəʊvəsaɪt",
+          "us": "ˈoʊvɚsaɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I must have overlooked it during the final review.",
+      "vietnamese": "Chắc tôi đã bỏ sót trong lần duyệt cuối.",
+      "audio": "dictation/toeic/practice-26-conversation-4/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "must have",
+          "spelling": "must've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "must",
+          "uk": "mʌst",
+          "us": "mʌst"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "overlooked",
+          "uk": "ˌəʊvəˈlʊkt",
+          "us": "ˌoʊvɚˈlʊkt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "during",
+          "uk": "ˈdjʊərɪŋ",
+          "us": "ˈdʊrɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "final",
+          "uk": "ˈfaɪnl",
+          "us": "ˈfaɪnl"
+        },
+        {
+          "word": "review",
+          "uk": "rɪˈvjuː",
+          "us": "rɪˈvjuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I'll correct that in the brochure straight away.",
+      "vietnamese": "Tôi sẽ sửa lại tờ giới thiệu ngay.",
+      "audio": "dictation/toeic/practice-26-conversation-4/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "correct",
+          "uk": "kəˈrekt",
+          "us": "kəˈrekt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "brochure",
+          "uk": "ˈbrəʊʃə",
+          "us": "broʊˈʃʊr"
+        },
+        {
+          "word": "straight",
+          "uk": "streɪt",
+          "us": "streɪt"
+        },
+        {
+          "word": "away",
+          "uk": "əˈweɪ",
+          "us": "əˈweɪ"
+        }
+      ]
+    }
+  ]
+}

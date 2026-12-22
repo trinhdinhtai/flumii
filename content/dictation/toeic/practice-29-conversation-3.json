@@ -1,0 +1,573 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 29 - Hội thoại 3",
+  "description": "Nhân viên phục vụ và đầu bếp bàn cách xử lý khi một bàn khách phải chờ món quá lâu.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên phục vụ",
+      "voice": "female",
+      "english": "Eugene, do you know how much longer it will be for the appetizers for Table 3?",
+      "vietnamese": "Eugene, anh biết còn bao lâu nữa thì có món khai vị cho bàn 3 không?",
+      "audio": "dictation/toeic/practice-29-conversation-3/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it will",
+          "spelling": "it'll"
+        },
+        {
+          "phrase": "3",
+          "spelling": "three"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Eugene",
+          "uk": "ˈjuːdʒiːn",
+          "us": "juːˈdʒiːn"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "longer",
+          "uk": "ˈlɒŋɡə",
+          "us": "ˈlɔːŋɡər"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "appetizers",
+          "uk": "ˈæpɪtaɪzəz",
+          "us": "ˈæpɪtaɪzərz"
+        },
+        {
+          "word": "Table",
+          "uk": "ˈteɪbl",
+          "us": "ˈteɪbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Eugene",
+      "voice": "male",
+      "english": "It's looking like about 10 more minutes.",
+      "vietnamese": "Chắc khoảng 10 phút nữa.",
+      "audio": "dictation/toeic/practice-29-conversation-3/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "10",
+          "spelling": "ten"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Eugene",
+      "voice": "male",
+      "english": "I'm trying my best, but it's a hectic night with just two cooks.",
+      "vietnamese": "Tôi đang cố hết sức, nhưng tối nay bận tối mắt mà chỉ có hai đầu bếp.",
+      "audio": "dictation/toeic/practice-29-conversation-3/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "trying",
+          "uk": "ˈtraɪɪŋ",
+          "us": "ˈtraɪɪŋ"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "hectic",
+          "uk": "ˈhektɪk",
+          "us": "ˈhektɪk"
+        },
+        {
+          "word": "night",
+          "uk": "naɪt",
+          "us": "naɪt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "cooks",
+          "uk": "kʊks",
+          "us": "kʊks"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên phục vụ",
+      "voice": "female",
+      "english": "They've been waiting close to 45 minutes, and they're starting to get impatient.",
+      "vietnamese": "Họ đã chờ gần 45 phút rồi, và bắt đầu mất kiên nhẫn.",
+      "audio": "dictation/toeic/practice-29-conversation-3/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "They've",
+          "spelling": "They have"
+        },
+        {
+          "phrase": "45",
+          "spelling": "forty-five"
+        },
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They've",
+          "uk": "ðeɪv",
+          "us": "ðeɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "waiting",
+          "uk": "ˈweɪtɪŋ",
+          "us": "ˈweɪtɪŋ"
+        },
+        {
+          "word": "close",
+          "uk": "kləʊz",
+          "us": "kloʊz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "starting",
+          "uk": "ˈstɑːtɪŋ",
+          "us": "ˈstɑːrtɪŋ"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "impatient",
+          "uk": "ɪmˈpeɪʃnt",
+          "us": "ɪmˈpeɪʃnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Eugene",
+      "voice": "male",
+      "english": "I understand, and I'm really sorry.",
+      "vietnamese": "Tôi hiểu, và tôi thật sự xin lỗi.",
+      "audio": "dictation/toeic/practice-29-conversation-3/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "understand",
+          "uk": "ˌʌndəˈstænd",
+          "us": "ˌʌndərˈstænd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        }
+      ]
+    },
+    {
+      "speaker": "Eugene",
+      "voice": "male",
+      "english": "We're moving as quickly as we can.",
+      "vietnamese": "Chúng tôi đang làm nhanh nhất có thể.",
+      "audio": "dictation/toeic/practice-29-conversation-3/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We're",
+          "spelling": "We are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "moving",
+          "uk": "ˈmuːvɪŋ",
+          "us": "ˈmuːvɪŋ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "quickly",
+          "uk": "ˈkwɪkli",
+          "us": "ˈkwɪkli"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên phục vụ",
+      "voice": "female",
+      "english": "Maybe we should offer them a free dessert to smooth things over.",
+      "vietnamese": "Có lẽ mình nên tặng họ một món tráng miệng miễn phí cho êm chuyện.",
+      "audio": "dictation/toeic/practice-29-conversation-3/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Maybe",
+          "uk": "ˈmeɪbi",
+          "us": "ˈmeɪbi"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "offer",
+          "uk": "ˈɒfə",
+          "us": "ˈɔːfər"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        },
+        {
+          "word": "dessert",
+          "uk": "dɪˈzɜːt",
+          "us": "dɪˈzɝːt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "smooth",
+          "uk": "smuːð",
+          "us": "smuːð"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên phục vụ",
+      "voice": "female",
+      "english": "I'll check with the manager about it.",
+      "vietnamese": "Tôi sẽ hỏi quản lý về việc này.",
+      "audio": "dictation/toeic/practice-29-conversation-3/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "manager",
+          "uk": "ˈmænɪdʒə",
+          "us": "ˈmænɪdʒər"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Eugene",
+      "voice": "male",
+      "english": "Good call. I'll keep pushing on my end, too.",
+      "vietnamese": "Ý hay đấy. Tôi cũng sẽ tiếp tục đẩy nhanh phần mình.",
+      "audio": "dictation/toeic/practice-29-conversation-3/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "pushing",
+          "uk": "ˈpʊʃɪŋ",
+          "us": "ˈpʊʃɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    }
+  ]
+}

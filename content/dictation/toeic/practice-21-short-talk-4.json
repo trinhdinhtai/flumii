@@ -1,0 +1,655 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 21 - Bài nói ngắn 4",
+  "description": "Hướng dẫn viên chào khách lên du thuyền và giới thiệu hành trình ngắm cảnh ven biển.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Laura",
+      "voice": "female",
+      "english": "Welcome aboard, travelers, and thank you for choosing Sunshine Cruises.",
+      "vietnamese": "Chào mừng quý khách lên tàu, và cảm ơn quý khách đã chọn Sunshine Cruises.",
+      "audio": "dictation/toeic/practice-21-short-talk-4/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "travelers",
+          "spelling": "travellers"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "aboard",
+          "uk": "əˈbɔːd",
+          "us": "əˈbɔːrd"
+        },
+        {
+          "word": "travelers",
+          "uk": "ˈtrævləz",
+          "us": "ˈtrævlərz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "choosing",
+          "uk": "ˈtʃuːzɪŋ",
+          "us": "ˈtʃuːzɪŋ"
+        },
+        {
+          "word": "Sunshine",
+          "uk": "ˈsʌnʃaɪn",
+          "us": "ˈsʌnʃaɪn"
+        },
+        {
+          "word": "Cruises",
+          "uk": "ˈkruːzɪz",
+          "us": "ˈkruːzɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Laura",
+      "voice": "female",
+      "english": "My name is Laura, and I'll be your guide for this scenic tour.",
+      "vietnamese": "Tôi tên là Laura, và tôi sẽ là hướng dẫn viên cho chuyến tham quan ngắm cảnh này.",
+      "audio": "dictation/toeic/practice-21-short-talk-4/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Laura",
+          "uk": "ˈlɔːrə",
+          "us": "ˈlɔːrə"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "guide",
+          "uk": "ɡaɪd",
+          "us": "ɡaɪd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "scenic",
+          "uk": "ˈsiːnɪk",
+          "us": "ˈsiːnɪk"
+        },
+        {
+          "word": "tour",
+          "uk": "tʊə",
+          "us": "tʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Laura",
+      "voice": "female",
+      "english": "Today, we'll be sailing along the coast,",
+      "vietnamese": "Hôm nay, chúng ta sẽ đi dọc bờ biển,",
+      "audio": "dictation/toeic/practice-21-short-talk-4/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "sailing",
+          "uk": "ˈseɪlɪŋ",
+          "us": "ˈseɪlɪŋ"
+        },
+        {
+          "word": "along",
+          "uk": "əˈlɒŋ",
+          "us": "əˈlɔːŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "coast",
+          "uk": "kəʊst",
+          "us": "koʊst"
+        }
+      ]
+    },
+    {
+      "speaker": "Laura",
+      "voice": "female",
+      "english": "where you'll get a chance to see some of the region's most stunning landscapes,",
+      "vietnamese": "nơi quý khách có dịp ngắm một số cảnh quan đẹp nhất của vùng,",
+      "audio": "dictation/toeic/practice-21-short-talk-4/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "chance",
+          "uk": "tʃɑːns",
+          "us": "tʃæns"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "region's",
+          "uk": "ˈriːdʒənz",
+          "us": "ˈriːdʒənz"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "stunning",
+          "uk": "ˈstʌnɪŋ",
+          "us": "ˈstʌnɪŋ"
+        },
+        {
+          "word": "landscapes",
+          "uk": "ˈlændskeɪps",
+          "us": "ˈlændskeɪps"
+        }
+      ]
+    },
+    {
+      "speaker": "Laura",
+      "voice": "female",
+      "english": "including cliffs, hidden beaches, and even a few historic lighthouses.",
+      "vietnamese": "gồm những vách đá, những bãi biển ẩn mình, và cả vài ngọn hải đăng lịch sử.",
+      "audio": "dictation/toeic/practice-21-short-talk-4/05.mp3",
+      "pronunciations": [
+        {
+          "word": "including",
+          "uk": "ɪnˈkluːdɪŋ",
+          "us": "ɪnˈkluːdɪŋ"
+        },
+        {
+          "word": "cliffs",
+          "uk": "klɪfs",
+          "us": "klɪfs"
+        },
+        {
+          "word": "hidden",
+          "uk": "ˈhɪdn",
+          "us": "ˈhɪdn"
+        },
+        {
+          "word": "beaches",
+          "uk": "ˈbiːtʃɪz",
+          "us": "ˈbiːtʃɪz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "historic",
+          "uk": "hɪˈstɒrɪk",
+          "us": "hɪˈstɔːrɪk"
+        },
+        {
+          "word": "lighthouses",
+          "uk": "ˈlaɪthaʊzɪz",
+          "us": "ˈlaɪthaʊzɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Laura",
+      "voice": "female",
+      "english": "If we're lucky, we might spot some dolphins or sea turtles along the way!",
+      "vietnamese": "Nếu may mắn, chúng ta có thể thấy cá heo hoặc rùa biển dọc đường!",
+      "audio": "dictation/toeic/practice-21-short-talk-4/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "lucky",
+          "uk": "ˈlʌki",
+          "us": "ˈlʌki"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "spot",
+          "uk": "spɒt",
+          "us": "spɑːt"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "dolphins",
+          "uk": "ˈdɒlfɪnz",
+          "us": "ˈdɑːlfɪnz"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "sea",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "turtles",
+          "uk": "ˈtɜːtlz",
+          "us": "ˈtɝːtlz"
+        },
+        {
+          "word": "along",
+          "uk": "əˈlɒŋ",
+          "us": "əˈlɔːŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Laura",
+      "voice": "female",
+      "english": "I'll be pointing out key landmarks and sharing a bit of history as we go.",
+      "vietnamese": "Tôi sẽ chỉ ra những địa danh chính và kể đôi chút lịch sử trong lúc đi.",
+      "audio": "dictation/toeic/practice-21-short-talk-4/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "pointing",
+          "uk": "ˈpɔɪntɪŋ",
+          "us": "ˈpɔɪntɪŋ"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "key",
+          "uk": "kiː",
+          "us": "kiː"
+        },
+        {
+          "word": "landmarks",
+          "uk": "ˈlændmɑːks",
+          "us": "ˈlændmɑːrks"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "sharing",
+          "uk": "ˈʃeərɪŋ",
+          "us": "ˈʃerɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "history",
+          "uk": "ˈhɪstri",
+          "us": "ˈhɪstri"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Laura",
+      "voice": "female",
+      "english": "Please feel free to relax, grab a drink from the bar,",
+      "vietnamese": "Quý khách cứ thoải mái thư giãn, lấy đồ uống ở quầy bar,",
+      "audio": "dictation/toeic/practice-21-short-talk-4/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "feel",
+          "uk": "fiːl",
+          "us": "fiːl"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "relax",
+          "uk": "rɪˈlæks",
+          "us": "rɪˈlæks"
+        },
+        {
+          "word": "grab",
+          "uk": "ɡræb",
+          "us": "ɡræb"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "drink",
+          "uk": "drɪŋk",
+          "us": "drɪŋk"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bar",
+          "uk": "bɑː",
+          "us": "bɑːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Laura",
+      "voice": "female",
+      "english": "and don't hesitate to ask if you have any questions.",
+      "vietnamese": "và đừng ngần ngại hỏi nếu có câu hỏi nào.",
+      "audio": "dictation/toeic/practice-21-short-talk-4/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        },
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "hesitate",
+          "uk": "ˈhezɪteɪt",
+          "us": "ˈhezɪteɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "questions",
+          "uk": "ˈkwestʃənz",
+          "us": "ˈkwestʃənz"
+        }
+      ]
+    }
+  ]
+}

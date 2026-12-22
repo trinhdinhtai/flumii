@@ -1,0 +1,634 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 29 - Hội thoại 2",
+  "description": "Một khách hàng quay lại cửa hàng vì bộ đồ thủy tinh mới mua bị hỏng.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Hi. I bought this glassware set from your store on Tuesday.",
+      "vietnamese": "Chào anh. Tôi mua bộ đồ thủy tinh này ở cửa hàng anh hôm thứ Ba.",
+      "audio": "dictation/toeic/practice-29-conversation-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "bought",
+          "uk": "bɔːt",
+          "us": "bɑːt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "glassware",
+          "uk": "ˈɡlɑːsweə",
+          "us": "ˈɡlæswer"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "store",
+          "uk": "stɔː",
+          "us": "stɔːr"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Tuesday",
+          "uk": "ˈtjuːzdeɪ",
+          "us": "ˈtuːzdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "When I opened the box at home, I found that one of the glasses was chipped.",
+      "vietnamese": "Khi mở hộp ở nhà, tôi thấy một chiếc cốc bị mẻ.",
+      "audio": "dictation/toeic/practice-29-conversation-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "opened",
+          "uk": "ˈəʊpənd",
+          "us": "ˈoʊpənd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "box",
+          "uk": "bɒks",
+          "us": "bɑːks"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "home",
+          "uk": "həʊm",
+          "us": "hoʊm"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "glasses",
+          "uk": "ˈɡlɑːsɪz",
+          "us": "ˈɡlæsɪz"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "chipped",
+          "uk": "tʃɪpt",
+          "us": "tʃɪpt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I'm here to help with that.",
+      "vietnamese": "Tôi sẽ giúp chị việc này.",
+      "audio": "dictation/toeic/practice-29-conversation-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Could you show me the receipt?",
+      "vietnamese": "Chị cho tôi xem hóa đơn được không?",
+      "audio": "dictation/toeic/practice-29-conversation-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "receipt",
+          "uk": "rɪˈsiːt",
+          "us": "rɪˈsiːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I can either replace the set for you or issue a refund.",
+      "vietnamese": "Tôi có thể đổi bộ khác cho chị hoặc hoàn tiền.",
+      "audio": "dictation/toeic/practice-29-conversation-2/05.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "either",
+          "uk": "ˈaɪðə",
+          "us": "ˈiːðər"
+        },
+        {
+          "word": "replace",
+          "uk": "rɪˈpleɪs",
+          "us": "rɪˈpleɪs"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "issue",
+          "uk": "ˈɪʃuː",
+          "us": "ˈɪʃuː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "refund",
+          "uk": "ˈriːfʌnd",
+          "us": "ˈriːfʌnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Which option do you prefer?",
+      "vietnamese": "Chị muốn chọn cách nào?",
+      "audio": "dictation/toeic/practice-29-conversation-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "option",
+          "uk": "ˈɒpʃn",
+          "us": "ˈɑːpʃn"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "prefer",
+          "uk": "prɪˈfɜː",
+          "us": "prɪˈfɝː"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I'd like to exchange it for another set.",
+      "vietnamese": "Tôi muốn đổi lấy một bộ khác.",
+      "audio": "dictation/toeic/practice-29-conversation-2/07.mp3",
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "exchange",
+          "uk": "ɪksˈtʃeɪndʒ",
+          "us": "ɪksˈtʃeɪndʒ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "But before we finish up, I'd like to pick up a few kitchen towels.",
+      "vietnamese": "Nhưng trước khi xong, tôi muốn lấy thêm vài chiếc khăn bếp.",
+      "audio": "dictation/toeic/practice-29-conversation-2/08.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "finish",
+          "uk": "ˈfɪnɪʃ",
+          "us": "ˈfɪnɪʃ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "pick",
+          "uk": "pɪk",
+          "us": "pɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "kitchen",
+          "uk": "ˈkɪtʃɪn",
+          "us": "ˈkɪtʃən"
+        },
+        {
+          "word": "towels",
+          "uk": "ˈtaʊəlz",
+          "us": "ˈtaʊəlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Can I pay for those at the service desk too?",
+      "vietnamese": "Tôi trả tiền chỗ khăn đó ở quầy dịch vụ luôn được không?",
+      "audio": "dictation/toeic/practice-29-conversation-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "pay",
+          "uk": "peɪ",
+          "us": "peɪ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "desk",
+          "uk": "desk",
+          "us": "desk"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Of course.",
+      "vietnamese": "Tất nhiên rồi.",
+      "audio": "dictation/toeic/practice-29-conversation-2/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Just bring them back here when you're ready, and I'll handle everything for you.",
+      "vietnamese": "Chị cứ mang chúng lại đây khi xong, tôi sẽ lo hết cho chị.",
+      "audio": "dictation/toeic/practice-29-conversation-2/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        },
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "bring",
+          "uk": "brɪŋ",
+          "us": "brɪŋ"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "ready",
+          "uk": "ˈredi",
+          "us": "ˈredi"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "handle",
+          "uk": "ˈhændl",
+          "us": "ˈhændl"
+        },
+        {
+          "word": "everything",
+          "uk": "ˈevriθɪŋ",
+          "us": "ˈevriθɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    }
+  ]
+}

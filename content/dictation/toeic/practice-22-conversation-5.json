@@ -1,0 +1,658 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 22 - Hội thoại 5",
+  "description": "Sophie và một đồng nghiệp bàn cách cải thiện doanh số một dòng ba lô mới bán chậm.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Hey, Sophie. You asked to see me?",
+      "vietnamese": "Chào Sophie. Chị muốn gặp tôi à?",
+      "audio": "dictation/toeic/practice-22-conversation-5/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hey",
+          "uk": "heɪ",
+          "us": "heɪ"
+        },
+        {
+          "word": "Sophie",
+          "uk": "ˈsəʊfi",
+          "us": "ˈsoʊfi"
+        },
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "asked",
+          "uk": "ɑːskt",
+          "us": "æskt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophie",
+      "voice": "female",
+      "english": "Yes, I did.",
+      "vietnamese": "Đúng vậy.",
+      "audio": "dictation/toeic/practice-22-conversation-5/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophie",
+      "voice": "female",
+      "english": "I've been reviewing the sales reports for our new product line,",
+      "vietnamese": "Tôi đang xem lại các báo cáo doanh số cho dòng sản phẩm mới của chúng ta,",
+      "audio": "dictation/toeic/practice-22-conversation-5/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "reviewing",
+          "uk": "rɪˈvjuːɪŋ",
+          "us": "rɪˈvjuːɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sales",
+          "uk": "seɪlz",
+          "us": "seɪlz"
+        },
+        {
+          "word": "reports",
+          "uk": "rɪˈpɔːts",
+          "us": "rɪˈpɔːrts"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "product",
+          "uk": "ˈprɒdʌkt",
+          "us": "ˈprɑːdʌkt"
+        },
+        {
+          "word": "line",
+          "uk": "laɪn",
+          "us": "laɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophie",
+      "voice": "female",
+      "english": "and I noticed that the sales of the EcoSmart backpacks have been lower than expected.",
+      "vietnamese": "và tôi nhận thấy doanh số của ba lô EcoSmart thấp hơn dự kiến.",
+      "audio": "dictation/toeic/practice-22-conversation-5/04.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "noticed",
+          "uk": "ˈnəʊtɪst",
+          "us": "ˈnoʊtɪst"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sales",
+          "uk": "seɪlz",
+          "us": "seɪlz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "EcoSmart",
+          "uk": "ˈiːkəʊsmɑːt",
+          "us": "ˈiːkoʊsmɑːrt"
+        },
+        {
+          "word": "backpacks",
+          "uk": "ˈbækpæks",
+          "us": "ˈbækpæks"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "lower",
+          "uk": "ˈləʊə",
+          "us": "ˈloʊər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "expected",
+          "uk": "ɪkˈspektɪd",
+          "us": "ɪkˈspektɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Really? That's surprising.",
+      "vietnamese": "Thật sao? Bất ngờ đấy.",
+      "audio": "dictation/toeic/practice-22-conversation-5/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "surprising",
+          "uk": "səˈpraɪzɪŋ",
+          "us": "sərˈpraɪzɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "I thought the marketing campaign was effective.",
+      "vietnamese": "Tôi tưởng chiến dịch tiếp thị đã hiệu quả.",
+      "audio": "dictation/toeic/practice-22-conversation-5/06.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "thought",
+          "uk": "θɔːt",
+          "us": "θɔːt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "marketing",
+          "uk": "ˈmɑːkɪtɪŋ",
+          "us": "ˈmɑːrkɪtɪŋ"
+        },
+        {
+          "word": "campaign",
+          "uk": "kæmˈpeɪn",
+          "us": "kæmˈpeɪn"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "effective",
+          "uk": "ɪˈfektɪv",
+          "us": "ɪˈfektɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophie",
+      "voice": "female",
+      "english": "It was, but we're getting some comments from customers about the price.",
+      "vietnamese": "Đúng là hiệu quả, nhưng chúng ta đang nhận được một số phản hồi của khách hàng về giá.",
+      "audio": "dictation/toeic/practice-22-conversation-5/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "comments",
+          "uk": "ˈkɒments",
+          "us": "ˈkɑːments"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "price",
+          "uk": "praɪs",
+          "us": "praɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophie",
+      "voice": "female",
+      "english": "They feel it's a bit high compared to similar products.",
+      "vietnamese": "Họ thấy giá hơi cao so với các sản phẩm tương tự.",
+      "audio": "dictation/toeic/practice-22-conversation-5/08.mp3",
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "feel",
+          "uk": "fiːl",
+          "us": "fiːl"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "high",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "compared",
+          "uk": "kəmˈpeəd",
+          "us": "kəmˈperd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "similar",
+          "uk": "ˈsɪmələ",
+          "us": "ˈsɪmələr"
+        },
+        {
+          "word": "products",
+          "uk": "ˈprɒdʌkts",
+          "us": "ˈprɑːdʌkts"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Hmm, that's interesting.",
+      "vietnamese": "Hừm, thú vị đấy.",
+      "audio": "dictation/toeic/practice-22-conversation-5/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Hmm",
+          "uk": "hm",
+          "us": "hm"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "interesting",
+          "uk": "ˈɪntrəstɪŋ",
+          "us": "ˈɪntrəstɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Do you think we should consider a discount for a limited time?",
+      "vietnamese": "Chị có nghĩ chúng ta nên giảm giá trong một thời gian ngắn không?",
+      "audio": "dictation/toeic/practice-22-conversation-5/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "consider",
+          "uk": "kənˈsɪdə",
+          "us": "kənˈsɪdər"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "discount",
+          "uk": "ˈdɪskaʊnt",
+          "us": "ˈdɪskaʊnt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "limited",
+          "uk": "ˈlɪmɪtɪd",
+          "us": "ˈlɪmɪtɪd"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophie",
+      "voice": "female",
+      "english": "That might help,",
+      "vietnamese": "Có thể sẽ có ích,",
+      "audio": "dictation/toeic/practice-22-conversation-5/11.mp3",
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophie",
+      "voice": "female",
+      "english": "but I also think we should emphasize the unique features of the EcoSmart line,",
+      "vietnamese": "nhưng tôi cũng nghĩ chúng ta nên nhấn mạnh những điểm đặc biệt của dòng EcoSmart,",
+      "audio": "dictation/toeic/practice-22-conversation-5/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "emphasize",
+          "spelling": "emphasise"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "emphasize",
+          "uk": "ˈemfəsaɪz",
+          "us": "ˈemfəsaɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "unique",
+          "uk": "juˈniːk",
+          "us": "juˈniːk"
+        },
+        {
+          "word": "features",
+          "uk": "ˈfiːtʃəz",
+          "us": "ˈfiːtʃərz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "EcoSmart",
+          "uk": "ˈiːkəʊsmɑːt",
+          "us": "ˈiːkoʊsmɑːrt"
+        },
+        {
+          "word": "line",
+          "uk": "laɪn",
+          "us": "laɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophie",
+      "voice": "female",
+      "english": "like the recycled materials and durability.",
+      "vietnamese": "như vật liệu tái chế và độ bền.",
+      "audio": "dictation/toeic/practice-22-conversation-5/13.mp3",
+      "pronunciations": [
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "recycled",
+          "uk": "ˌriːˈsaɪkld",
+          "us": "ˌriːˈsaɪkld"
+        },
+        {
+          "word": "materials",
+          "uk": "məˈtɪəriəlz",
+          "us": "məˈtɪriəlz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "durability",
+          "uk": "ˌdjʊərəˈbɪləti",
+          "us": "ˌdʊrəˈbɪləti"
+        }
+      ]
+    }
+  ]
+}

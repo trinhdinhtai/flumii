@@ -1,0 +1,723 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 22 - Hội thoại 6",
+  "description": "Một khách hàng nhờ nhân viên tiệm in tư vấn loại giấy và báo giá in tờ rơi cho sự kiện từ thiện.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Hello! Can I help you with something today?",
+      "vietnamese": "Xin chào! Hôm nay tôi có thể giúp gì cho anh?",
+      "audio": "dictation/toeic/practice-22-conversation-6/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Yes, please.",
+      "vietnamese": "Vâng, nhờ chị.",
+      "audio": "dictation/toeic/practice-22-conversation-6/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I'm organizing a charity event and I need to print 200 flyers.",
+      "vietnamese": "Tôi đang tổ chức một sự kiện từ thiện và cần in 200 tờ rơi.",
+      "audio": "dictation/toeic/practice-22-conversation-6/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "organizing",
+          "spelling": "organising"
+        },
+        {
+          "phrase": "200",
+          "spelling": "two hundred"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "organizing",
+          "uk": "ˈɔːɡənaɪzɪŋ",
+          "us": "ˈɔːrɡənaɪzɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "charity",
+          "uk": "ˈtʃærəti",
+          "us": "ˈtʃærəti"
+        },
+        {
+          "word": "event",
+          "uk": "ɪˈvent",
+          "us": "ɪˈvent"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "print",
+          "uk": "prɪnt",
+          "us": "prɪnt"
+        },
+        {
+          "word": "flyers",
+          "uk": "ˈflaɪəz",
+          "us": "ˈflaɪɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I'm not sure which paper would be best",
+      "vietnamese": "Tôi không chắc loại giấy nào là tốt nhất",
+      "audio": "dictation/toeic/practice-22-conversation-6/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "paper",
+          "uk": "ˈpeɪpə",
+          "us": "ˈpeɪpɚ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "since I want them to stand out but also be affordable.",
+      "vietnamese": "vì tôi muốn chúng nổi bật nhưng cũng phải vừa túi tiền.",
+      "audio": "dictation/toeic/practice-22-conversation-6/05.mp3",
+      "pronunciations": [
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "stand",
+          "uk": "stænd",
+          "us": "stænd"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "affordable",
+          "uk": "əˈfɔːdəbl",
+          "us": "əˈfɔːrdəbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Any suggestions?",
+      "vietnamese": "Chị có gợi ý gì không?",
+      "audio": "dictation/toeic/practice-22-conversation-6/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "suggestions",
+          "uk": "səˈdʒestʃənz",
+          "us": "səɡˈdʒestʃənz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Certainly!",
+      "vietnamese": "Tất nhiên rồi!",
+      "audio": "dictation/toeic/practice-22-conversation-6/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Certainly",
+          "uk": "ˈsɜːtnli",
+          "us": "ˈsɝːtnli"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I would recommend our matte finish paper.",
+      "vietnamese": "Tôi khuyên anh dùng giấy mờ của chúng tôi.",
+      "audio": "dictation/toeic/practice-22-conversation-6/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I would",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "recommend",
+          "uk": "ˌrekəˈmend",
+          "us": "ˌrekəˈmend"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "matte",
+          "uk": "mæt",
+          "us": "mæt"
+        },
+        {
+          "word": "finish",
+          "uk": "ˈfɪnɪʃ",
+          "us": "ˈfɪnɪʃ"
+        },
+        {
+          "word": "paper",
+          "uk": "ˈpeɪpə",
+          "us": "ˈpeɪpɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "It's cost-effective and the colors really pop,",
+      "vietnamese": "Nó tiết kiệm chi phí và màu sắc thì rất nổi,",
+      "audio": "dictation/toeic/practice-22-conversation-6/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "colors",
+          "spelling": "colours"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        },
+        {
+          "word": "effective",
+          "uk": "ɪˈfektɪv",
+          "us": "ɪˈfektɪv"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "colors",
+          "uk": "ˈkʌləz",
+          "us": "ˈkʌlɚz"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "pop",
+          "uk": "pɒp",
+          "us": "pɑːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "making it perfect for eye-catching flyers.",
+      "vietnamese": "rất hợp để làm tờ rơi bắt mắt.",
+      "audio": "dictation/toeic/practice-22-conversation-6/10.mp3",
+      "pronunciations": [
+        {
+          "word": "making",
+          "uk": "ˈmeɪkɪŋ",
+          "us": "ˈmeɪkɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "perfect",
+          "uk": "ˈpɜːfɪkt",
+          "us": "ˈpɝːfɪkt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "eye",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "catching",
+          "uk": "ˈkætʃɪŋ",
+          "us": "ˈkætʃɪŋ"
+        },
+        {
+          "word": "flyers",
+          "uk": "ˈflaɪəz",
+          "us": "ˈflaɪɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "That sounds like a great option.",
+      "vietnamese": "Nghe là một lựa chọn tuyệt vời.",
+      "audio": "dictation/toeic/practice-22-conversation-6/11.mp3",
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "option",
+          "uk": "ˈɒpʃn",
+          "us": "ˈɑːpʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Could you tell me how much the total cost will be?",
+      "vietnamese": "Chị có thể cho tôi biết tổng chi phí là bao nhiêu không?",
+      "audio": "dictation/toeic/practice-22-conversation-6/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "total",
+          "uk": "ˈtəʊtl",
+          "us": "ˈtoʊtl"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Of course!",
+      "vietnamese": "Tất nhiên rồi!",
+      "audio": "dictation/toeic/practice-22-conversation-6/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Each sheet with the matte finish is 25 cents,",
+      "vietnamese": "Mỗi tờ giấy mờ giá 25 xu,",
+      "audio": "dictation/toeic/practice-22-conversation-6/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "25",
+          "spelling": "twenty-five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "sheet",
+          "uk": "ʃiːt",
+          "us": "ʃiːt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "matte",
+          "uk": "mæt",
+          "us": "mæt"
+        },
+        {
+          "word": "finish",
+          "uk": "ˈfɪnɪʃ",
+          "us": "ˈfɪnɪʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "cents",
+          "uk": "sents",
+          "us": "sents"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "and we can print two flyers per sheet.",
+      "vietnamese": "và chúng tôi có thể in hai tờ rơi trên một tờ giấy.",
+      "audio": "dictation/toeic/practice-22-conversation-6/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "print",
+          "uk": "prɪnt",
+          "us": "prɪnt"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "flyers",
+          "uk": "ˈflaɪəz",
+          "us": "ˈflaɪɚz"
+        },
+        {
+          "word": "per",
+          "uk": "pɜː",
+          "us": "pɜːr"
+        },
+        {
+          "word": "sheet",
+          "uk": "ʃiːt",
+          "us": "ʃiːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "So your total will be $25.",
+      "vietnamese": "Vậy tổng cộng của anh sẽ là 25 đô la.",
+      "audio": "dictation/toeic/practice-22-conversation-6/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$25",
+          "spelling": "25 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "total",
+          "uk": "ˈtəʊtl",
+          "us": "ˈtoʊtl"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        }
+      ]
+    }
+  ]
+}

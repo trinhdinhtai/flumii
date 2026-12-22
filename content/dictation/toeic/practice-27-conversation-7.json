@@ -1,0 +1,622 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 27 - Hội thoại 7",
+  "description": "Một quản lý nhờ nhân viên thuyết trình cho đoàn đối tác châu Âu dù cô đang bận dự án khác.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "We're hosting a delegation from our European partners next week.",
+      "vietnamese": "Tuần sau chúng ta sẽ tiếp một phái đoàn từ các đối tác châu Âu.",
+      "audio": "dictation/toeic/practice-27-conversation-7/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We're",
+          "spelling": "We are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "hosting",
+          "uk": "ˈhəʊstɪŋ",
+          "us": "ˈhoʊstɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "delegation",
+          "uk": "ˌdelɪˈɡeɪʃn",
+          "us": "ˌdelɪˈɡeɪʃn"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "European",
+          "uk": "ˌjʊərəˈpiːən",
+          "us": "ˌjʊrəˈpiːən"
+        },
+        {
+          "word": "partners",
+          "uk": "ˈpɑːtnəz",
+          "us": "ˈpɑːrtnərz"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "During their visit, I'd like someone to brief them on our new product line integration with the Asian supply chain.",
+      "vietnamese": "Trong chuyến thăm, tôi muốn có người trình bày cho họ về việc tích hợp dòng sản phẩm mới của chúng ta với chuỗi cung ứng châu Á.",
+      "audio": "dictation/toeic/practice-27-conversation-7/02.mp3",
+      "pronunciations": [
+        {
+          "word": "During",
+          "uk": "ˈdjʊərɪŋ",
+          "us": "ˈdʊrɪŋ"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "visit",
+          "uk": "ˈvɪzɪt",
+          "us": "ˈvɪzɪt"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "someone",
+          "uk": "ˈsʌmwʌn",
+          "us": "ˈsʌmwʌn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "brief",
+          "uk": "briːf",
+          "us": "briːf"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "product",
+          "uk": "ˈprɒdʌkt",
+          "us": "ˈprɑːdʌkt"
+        },
+        {
+          "word": "line",
+          "uk": "laɪn",
+          "us": "laɪn"
+        },
+        {
+          "word": "integration",
+          "uk": "ˌɪntɪˈɡreɪʃn",
+          "us": "ˌɪntəˈɡreɪʃn"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Asian",
+          "uk": "ˈeɪʒn",
+          "us": "ˈeɪʒn"
+        },
+        {
+          "word": "supply",
+          "uk": "səˈplaɪ",
+          "us": "səˈplaɪ"
+        },
+        {
+          "word": "chain",
+          "uk": "tʃeɪn",
+          "us": "tʃeɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Could you handle that task?",
+      "vietnamese": "Cô đảm nhận việc đó được không?",
+      "audio": "dictation/toeic/practice-27-conversation-7/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "handle",
+          "uk": "ˈhændl",
+          "us": "ˈhændl"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "task",
+          "uk": "tɑːsk",
+          "us": "tæsk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I would love to, but I'm currently leading a project that's wrapping up this week.",
+      "vietnamese": "Tôi rất muốn, nhưng hiện tôi đang phụ trách một dự án sẽ kết thúc trong tuần này.",
+      "audio": "dictation/toeic/practice-27-conversation-7/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I would",
+          "spelling": "I'd"
+        },
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "love",
+          "uk": "lʌv",
+          "us": "lʌv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "currently",
+          "uk": "ˈkʌrəntli",
+          "us": "ˈkɝːəntli"
+        },
+        {
+          "word": "leading",
+          "uk": "ˈliːdɪŋ",
+          "us": "ˈliːdɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "wrapping",
+          "uk": "ˈræpɪŋ",
+          "us": "ˈræpɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I'm worried I won't be able to juggle both responsibilities before their arrival.",
+      "vietnamese": "Tôi sợ mình không thể cáng đáng cả hai việc trước khi họ đến.",
+      "audio": "dictation/toeic/practice-27-conversation-7/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "worried",
+          "uk": "ˈwʌrid",
+          "us": "ˈwɝːid"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "juggle",
+          "uk": "ˈdʒʌɡl",
+          "us": "ˈdʒʌɡl"
+        },
+        {
+          "word": "both",
+          "uk": "bəʊθ",
+          "us": "boʊθ"
+        },
+        {
+          "word": "responsibilities",
+          "uk": "rɪˌspɒnsəˈbɪlətiz",
+          "us": "rɪˌspɑːnsəˈbɪlətiz"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "arrival",
+          "uk": "əˈraɪvl",
+          "us": "əˈraɪvl"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Ah, that's right!",
+      "vietnamese": "À, đúng rồi!",
+      "audio": "dictation/toeic/practice-27-conversation-7/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Ah",
+          "uk": "ɑː",
+          "us": "ɑː"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "I remember your team is finalizing the logistics strategy.",
+      "vietnamese": "Tôi nhớ nhóm của cô đang hoàn thiện chiến lược hậu cần.",
+      "audio": "dictation/toeic/practice-27-conversation-7/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "finalizing",
+          "spelling": "finalising"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "remember",
+          "uk": "rɪˈmembə",
+          "us": "rɪˈmembɚ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "finalizing",
+          "uk": "ˈfaɪnəlaɪzɪŋ",
+          "us": "ˈfaɪnəlaɪzɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "logistics",
+          "uk": "ləˈdʒɪstɪks",
+          "us": "ləˈdʒɪstɪks"
+        },
+        {
+          "word": "strategy",
+          "uk": "ˈstrætədʒi",
+          "us": "ˈstrætədʒi"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Well, the briefing is critical for this visit,",
+      "vietnamese": "Chà, buổi trình bày rất quan trọng cho chuyến thăm này,",
+      "audio": "dictation/toeic/practice-27-conversation-7/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "briefing",
+          "uk": "ˈbriːfɪŋ",
+          "us": "ˈbriːfɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "critical",
+          "uk": "ˈkrɪtɪkl",
+          "us": "ˈkrɪtɪkl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "visit",
+          "uk": "ˈvɪzɪt",
+          "us": "ˈvɪzɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "so please focus on preparing for that first.",
+      "vietnamese": "nên cô hãy tập trung chuẩn bị cho việc đó trước.",
+      "audio": "dictation/toeic/practice-27-conversation-7/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "focus",
+          "uk": "ˈfəʊkəs",
+          "us": "ˈfoʊkəs"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "preparing",
+          "uk": "prɪˈpeərɪŋ",
+          "us": "prɪˈperɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "You can revisit the logistics project afterward.",
+      "vietnamese": "Cô có thể quay lại dự án hậu cần sau.",
+      "audio": "dictation/toeic/practice-27-conversation-7/10.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "revisit",
+          "uk": "ˌriːˈvɪzɪt",
+          "us": "ˌriːˈvɪzɪt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "logistics",
+          "uk": "ləˈdʒɪstɪks",
+          "us": "ləˈdʒɪstɪks"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "afterward",
+          "uk": "ˈɑːftəwəd",
+          "us": "ˈæftɚwɚd"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,660 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 24 - Hội thoại 10",
+  "description": "Một quản lý muốn họp các trưởng nhóm về dự án cải tạo nhà hát và phản hồi của khách hàng gần nhất.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Later today, I want to gather all the team leaders for a briefing about the Grandview Theater,",
+      "vietnamese": "Cuối ngày hôm nay, tôi muốn tập hợp tất cả trưởng nhóm để họp về Nhà hát Grandview,",
+      "audio": "dictation/toeic/practice-24-conversation-10/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        },
+        {
+          "phrase": "Theater",
+          "spelling": "theatre"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "gather",
+          "uk": "ˈɡæðə",
+          "us": "ˈɡæðɚ"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        },
+        {
+          "word": "leaders",
+          "uk": "ˈliːdəz",
+          "us": "ˈliːdərz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "briefing",
+          "uk": "ˈbriːfɪŋ",
+          "us": "ˈbriːfɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "Grandview",
+          "uk": "ˈɡrændvjuː",
+          "us": "ˈɡrændvjuː"
+        },
+        {
+          "word": "Theater",
+          "uk": "ˈθɪətə",
+          "us": "ˈθiːətər"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "our next renovation project.",
+      "vietnamese": "dự án cải tạo tiếp theo của chúng ta.",
+      "audio": "dictation/toeic/practice-24-conversation-10/02.mp3",
+      "pronunciations": [
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "renovation",
+          "uk": "ˌrenəˈveɪʃn",
+          "us": "ˌrenəˈveɪʃn"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Some team leaders have been curious about the project timeline, so...",
+      "vietnamese": "Một số trưởng nhóm đang tò mò về tiến độ dự án, nên...",
+      "audio": "dictation/toeic/practice-24-conversation-10/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        },
+        {
+          "word": "leaders",
+          "uk": "ˈliːdəz",
+          "us": "ˈliːdərz"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "curious",
+          "uk": "ˈkjʊəriəs",
+          "us": "ˈkjʊriəs"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "timeline",
+          "uk": "ˈtaɪmlaɪn",
+          "us": "ˈtaɪmlaɪn"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "they'll be keen to get more details.",
+      "vietnamese": "họ sẽ rất muốn biết thêm chi tiết.",
+      "audio": "dictation/toeic/practice-24-conversation-10/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they'll",
+          "spelling": "they will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "they'll",
+          "uk": "ðeɪl",
+          "us": "ðeɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "keen",
+          "uk": "kiːn",
+          "us": "kiːn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "details",
+          "uk": "ˈdiːteɪlz",
+          "us": "dɪˈteɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Great.",
+      "vietnamese": "Tốt.",
+      "audio": "dictation/toeic/practice-24-conversation-10/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "I also want to discuss feedback from our last client.",
+      "vietnamese": "Tôi cũng muốn bàn về phản hồi từ khách hàng gần nhất.",
+      "audio": "dictation/toeic/practice-24-conversation-10/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "discuss",
+          "uk": "dɪˈskʌs",
+          "us": "dɪˈskʌs"
+        },
+        {
+          "word": "feedback",
+          "uk": "ˈfiːdbæk",
+          "us": "ˈfiːdbæk"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "client",
+          "uk": "ˈklaɪənt",
+          "us": "ˈklaɪənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Besides the issues with punctuality, which have already been addressed separately,",
+      "vietnamese": "Ngoài chuyện đúng giờ, vốn đã được giải quyết riêng,",
+      "audio": "dictation/toeic/practice-24-conversation-10/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Besides",
+          "uk": "bɪˈsaɪdz",
+          "us": "bɪˈsaɪdz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "issues",
+          "uk": "ˈɪʃuːz",
+          "us": "ˈɪʃuːz"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "punctuality",
+          "uk": "ˌpʌŋktʃuˈæləti",
+          "us": "ˌpʌŋktʃuˈæləti"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "addressed",
+          "uk": "əˈdrest",
+          "us": "əˈdrest"
+        },
+        {
+          "word": "separately",
+          "uk": "ˈseprətli",
+          "us": "ˈseprətli"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "it indicates another area needing improvement that I want to bring up.",
+      "vietnamese": "phản hồi còn chỉ ra một điểm khác cần cải thiện mà tôi muốn nêu ra.",
+      "audio": "dictation/toeic/practice-24-conversation-10/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "indicates",
+          "uk": "ˈɪndɪkeɪts",
+          "us": "ˈɪndɪkeɪts"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "needing",
+          "uk": "ˈniːdɪŋ",
+          "us": "ˈniːdɪŋ"
+        },
+        {
+          "word": "improvement",
+          "uk": "ɪmˈpruːvmənt",
+          "us": "ɪmˈpruːvmənt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "bring",
+          "uk": "brɪŋ",
+          "us": "brɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Understood.",
+      "vietnamese": "Tôi hiểu.",
+      "audio": "dictation/toeic/practice-24-conversation-10/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Understood",
+          "uk": "ˌʌndəˈstʊd",
+          "us": "ˌʌndərˈstʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I'll put up a notice about the meeting on our internal bulletin this afternoon.",
+      "vietnamese": "Chiều nay tôi sẽ đăng thông báo về cuộc họp lên bảng tin nội bộ.",
+      "audio": "dictation/toeic/practice-24-conversation-10/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "notice",
+          "uk": "ˈnəʊtɪs",
+          "us": "ˈnoʊtɪs"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "internal",
+          "uk": "ɪnˈtɜːnl",
+          "us": "ɪnˈtɝːnl"
+        },
+        {
+          "word": "bulletin",
+          "uk": "ˈbʊlətɪn",
+          "us": "ˈbʊlətn"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Excellent.",
+      "vietnamese": "Tuyệt.",
+      "audio": "dictation/toeic/practice-24-conversation-10/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Excellent",
+          "uk": "ˈeksələnt",
+          "us": "ˈeksələnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Also, let's aim to have the meeting at 3:30 pm if it fits everyone's schedule.",
+      "vietnamese": "Ngoài ra, hãy cố gắng họp lúc 3 giờ 30 chiều nếu mọi người đều sắp xếp được.",
+      "audio": "dictation/toeic/practice-24-conversation-10/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "aim",
+          "uk": "eɪm",
+          "us": "eɪm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "fits",
+          "uk": "fɪts",
+          "us": "fɪts"
+        },
+        {
+          "word": "everyone's",
+          "uk": "ˈevriwʌnz",
+          "us": "ˈevriwʌnz"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        }
+      ]
+    }
+  ]
+}

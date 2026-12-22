@@ -1,0 +1,830 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 22 - Bài nói ngắn 9",
+  "description": "Hướng dẫn viên bảo tàng nghệ thuật giải thích lý do chậm trễ và giới thiệu lộ trình tham quan.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Hướng dẫn viên",
+      "voice": "female",
+      "english": "Welcome, everyone, to our tour of Riverview Art Museum.",
+      "vietnamese": "Chào mừng mọi người đến với chuyến tham quan Bảo tàng Nghệ thuật Riverview.",
+      "audio": "dictation/toeic/practice-22-short-talk-9/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "tour",
+          "uk": "tʊə",
+          "us": "tʊr"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Riverview",
+          "uk": "ˈrɪvəvjuː",
+          "us": "ˈrɪvɚvjuː"
+        },
+        {
+          "word": "Art",
+          "uk": "ɑːt",
+          "us": "ɑːrt"
+        },
+        {
+          "word": "Museum",
+          "uk": "mjuˈziːəm",
+          "us": "mjuˈziːəm"
+        }
+      ]
+    },
+    {
+      "speaker": "Hướng dẫn viên",
+      "voice": "female",
+      "english": "Before we get started, I want to address the unexpected delay.",
+      "vietnamese": "Trước khi bắt đầu, tôi muốn nói về sự chậm trễ ngoài dự kiến.",
+      "audio": "dictation/toeic/practice-22-short-talk-9/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "started",
+          "uk": "ˈstɑːtɪd",
+          "us": "ˈstɑːrtɪd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "address",
+          "uk": "əˈdres",
+          "us": "əˈdres"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "unexpected",
+          "uk": "ˌʌnɪkˈspektɪd",
+          "us": "ˌʌnɪkˈspektɪd"
+        },
+        {
+          "word": "delay",
+          "uk": "dɪˈleɪ",
+          "us": "dɪˈleɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Hướng dẫn viên",
+      "voice": "female",
+      "english": "We had a minor technical issue with the audio guide devices,",
+      "vietnamese": "Chúng tôi gặp một sự cố kỹ thuật nhỏ với các thiết bị hướng dẫn âm thanh,",
+      "audio": "dictation/toeic/practice-22-short-talk-9/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We had",
+          "spelling": "We'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "minor",
+          "uk": "ˈmaɪnə",
+          "us": "ˈmaɪnər"
+        },
+        {
+          "word": "technical",
+          "uk": "ˈteknɪkl",
+          "us": "ˈteknɪkl"
+        },
+        {
+          "word": "issue",
+          "uk": "ˈɪʃuː",
+          "us": "ˈɪʃuː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "audio",
+          "uk": "ˈɔːdiəʊ",
+          "us": "ˈɑːdioʊ"
+        },
+        {
+          "word": "guide",
+          "uk": "ɡaɪd",
+          "us": "ɡaɪd"
+        },
+        {
+          "word": "devices",
+          "uk": "dɪˈvaɪsɪz",
+          "us": "dɪˈvaɪsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Hướng dẫn viên",
+      "voice": "female",
+      "english": "but they're all set and ready to go now.",
+      "vietnamese": "nhưng giờ chúng đã sẵn sàng hết rồi.",
+      "audio": "dictation/toeic/practice-22-short-talk-9/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "ready",
+          "uk": "ˈredi",
+          "us": "ˈredi"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Hướng dẫn viên",
+      "voice": "female",
+      "english": "Please take a look at the map included in your welcome packet as I explain our path today.",
+      "vietnamese": "Mời mọi người xem bản đồ trong túi tài liệu chào mừng khi tôi giải thích lộ trình hôm nay.",
+      "audio": "dictation/toeic/practice-22-short-talk-9/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "map",
+          "uk": "mæp",
+          "us": "mæp"
+        },
+        {
+          "word": "included",
+          "uk": "ɪnˈkluːdɪd",
+          "us": "ɪnˈkluːdɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "packet",
+          "uk": "ˈpækɪt",
+          "us": "ˈpækɪt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "explain",
+          "uk": "ɪkˈspleɪn",
+          "us": "ɪkˈspleɪn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "path",
+          "uk": "pɑːθ",
+          "us": "pæθ"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Hướng dẫn viên",
+      "voice": "female",
+      "english": "We will start from here at the main lobby,",
+      "vietnamese": "Chúng ta sẽ bắt đầu từ đây, tại sảnh chính,",
+      "audio": "dictation/toeic/practice-22-short-talk-9/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We will",
+          "spelling": "We'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "main",
+          "uk": "meɪn",
+          "us": "meɪn"
+        },
+        {
+          "word": "lobby",
+          "uk": "ˈlɒbi",
+          "us": "ˈlɑːbi"
+        }
+      ]
+    },
+    {
+      "speaker": "Hướng dẫn viên",
+      "voice": "female",
+      "english": "then proceed to the contemporary art wing,",
+      "vietnamese": "rồi đi tiếp đến khu nghệ thuật đương đại,",
+      "audio": "dictation/toeic/practice-22-short-talk-9/07.mp3",
+      "pronunciations": [
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "proceed",
+          "uk": "prəˈsiːd",
+          "us": "proʊˈsiːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "contemporary",
+          "uk": "kənˈtemprəri",
+          "us": "kənˈtempəreri"
+        },
+        {
+          "word": "art",
+          "uk": "ɑːt",
+          "us": "ɑːrt"
+        },
+        {
+          "word": "wing",
+          "uk": "wɪŋ",
+          "us": "wɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Hướng dẫn viên",
+      "voice": "female",
+      "english": "and later explore the sculpture garden and the impressionist exhibition.",
+      "vietnamese": "và sau đó tham quan vườn điêu khắc cùng phòng trưng bày tranh ấn tượng.",
+      "audio": "dictation/toeic/practice-22-short-talk-9/08.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        },
+        {
+          "word": "explore",
+          "uk": "ɪkˈsplɔː",
+          "us": "ɪkˈsplɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sculpture",
+          "uk": "ˈskʌlptʃə",
+          "us": "ˈskʌlptʃər"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        },
+        {
+          "word": "impressionist",
+          "uk": "ɪmˈpreʃənɪst",
+          "us": "ɪmˈpreʃənɪst"
+        },
+        {
+          "word": "exhibition",
+          "uk": "ˌeksɪˈbɪʃn",
+          "us": "ˌeksɪˈbɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Hướng dẫn viên",
+      "voice": "female",
+      "english": "Due to time constraints, we'll have to skip one of the remaining galleries,",
+      "vietnamese": "Do giới hạn thời gian, chúng ta sẽ phải bỏ qua một trong các phòng trưng bày còn lại,",
+      "audio": "dictation/toeic/practice-22-short-talk-9/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "constraints",
+          "uk": "kənˈstreɪnts",
+          "us": "kənˈstreɪnts"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "skip",
+          "uk": "skɪp",
+          "us": "skɪp"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "remaining",
+          "uk": "rɪˈmeɪnɪŋ",
+          "us": "rɪˈmeɪnɪŋ"
+        },
+        {
+          "word": "galleries",
+          "uk": "ˈɡæləriz",
+          "us": "ˈɡæləriz"
+        }
+      ]
+    },
+    {
+      "speaker": "Hướng dẫn viên",
+      "voice": "female",
+      "english": "so we'll take the quickest route back to the lobby.",
+      "vietnamese": "nên chúng ta sẽ đi đường nhanh nhất để quay về sảnh.",
+      "audio": "dictation/toeic/practice-22-short-talk-9/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "quickest",
+          "uk": "ˈkwɪkɪst",
+          "us": "ˈkwɪkɪst"
+        },
+        {
+          "word": "route",
+          "uk": "ruːt",
+          "us": "ruːt"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "lobby",
+          "uk": "ˈlɒbi",
+          "us": "ˈlɑːbi"
+        }
+      ]
+    },
+    {
+      "speaker": "Hướng dẫn viên",
+      "voice": "female",
+      "english": "As a token of our gratitude for your understanding,",
+      "vietnamese": "Để cảm ơn sự thông cảm của mọi người,",
+      "audio": "dictation/toeic/practice-22-short-talk-9/11.mp3",
+      "pronunciations": [
+        {
+          "word": "As",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "token",
+          "uk": "ˈtəʊkən",
+          "us": "ˈtoʊkən"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "gratitude",
+          "uk": "ˈɡrætɪtjuːd",
+          "us": "ˈɡrætɪtuːd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "understanding",
+          "uk": "ˌʌndəˈstændɪŋ",
+          "us": "ˌʌndərˈstændɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Hướng dẫn viên",
+      "voice": "female",
+      "english": "you'll each receive a voucher for a free beverage at the museum café.",
+      "vietnamese": "mỗi người sẽ nhận được một phiếu đổi một đồ uống miễn phí tại quán cà phê của bảo tàng.",
+      "audio": "dictation/toeic/practice-22-short-talk-9/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        },
+        {
+          "phrase": "café",
+          "spelling": "cafe"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "receive",
+          "uk": "rɪˈsiːv",
+          "us": "rɪˈsiːv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "voucher",
+          "uk": "ˈvaʊtʃə",
+          "us": "ˈvaʊtʃɚ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        },
+        {
+          "word": "beverage",
+          "uk": "ˈbevərɪdʒ",
+          "us": "ˈbevərɪdʒ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "museum",
+          "uk": "mjuˈziːəm",
+          "us": "mjuˈziːəm"
+        },
+        {
+          "word": "café",
+          "uk": "ˈkæfeɪ",
+          "us": "kæˈfeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Hướng dẫn viên",
+      "voice": "female",
+      "english": "Let's get started on our artistic journey!",
+      "vietnamese": "Hãy cùng bắt đầu hành trình nghệ thuật của chúng ta nào!",
+      "audio": "dictation/toeic/practice-22-short-talk-9/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "started",
+          "uk": "ˈstɑːtɪd",
+          "us": "ˈstɑːrtɪd"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "artistic",
+          "uk": "ɑːˈtɪstɪk",
+          "us": "ɑːrˈtɪstɪk"
+        },
+        {
+          "word": "journey",
+          "uk": "ˈdʒɜːni",
+          "us": "ˈdʒɜːrni"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,781 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 28 - Hội thoại 6",
+  "description": "Một trợ lý nghiên cứu đăng ký khóa học lập trình nâng cao tại một học viện.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Good afternoon.",
+      "vietnamese": "Chào buổi chiều.",
+      "audio": "dictation/toeic/practice-28-conversation-6/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I'm currently working as a research assistant at a tech company",
+      "vietnamese": "Tôi hiện đang làm trợ lý nghiên cứu ở một công ty công nghệ",
+      "audio": "dictation/toeic/practice-28-conversation-6/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "currently",
+          "uk": "ˈkʌrəntli",
+          "us": "ˈkɝːəntli"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "research",
+          "uk": "rɪˈsɜːtʃ",
+          "us": "ˈriːsɝːtʃ"
+        },
+        {
+          "word": "assistant",
+          "uk": "əˈsɪstənt",
+          "us": "əˈsɪstənt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "tech",
+          "uk": "tek",
+          "us": "tek"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "and I'm interested in signing up for the coding workshop your academy offers for software developers.",
+      "vietnamese": "và tôi muốn đăng ký khóa học lập trình mà học viện của chị mở cho lập trình viên phần mềm.",
+      "audio": "dictation/toeic/practice-28-conversation-6/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "signing",
+          "uk": "ˈsaɪnɪŋ",
+          "us": "ˈsaɪnɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "coding",
+          "uk": "ˈkəʊdɪŋ",
+          "us": "ˈkoʊdɪŋ"
+        },
+        {
+          "word": "workshop",
+          "uk": "ˈwɜːkʃɒp",
+          "us": "ˈwɝːkʃɑːp"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "academy",
+          "uk": "əˈkædəmi",
+          "us": "əˈkædəmi"
+        },
+        {
+          "word": "offers",
+          "uk": "ˈɒfəz",
+          "us": "ˈɔːfərz"
+        },
+        {
+          "word": "software",
+          "uk": "ˈsɒftweə",
+          "us": "ˈsɔːftwer"
+        },
+        {
+          "word": "developers",
+          "uk": "dɪˈveləpəz",
+          "us": "dɪˈveləpɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Okay. We have two workshops on that topic...",
+      "vietnamese": "Vâng. Chúng tôi có hai khóa học về chủ đề đó...",
+      "audio": "dictation/toeic/practice-28-conversation-6/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        },
+        {
+          "phrase": "We have",
+          "spelling": "We've"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "workshops",
+          "uk": "ˈwɜːkʃɒps",
+          "us": "ˈwɝːkʃɑːps"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "topic",
+          "uk": "ˈtɒpɪk",
+          "us": "ˈtɑːpɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Um... Coding Basics and Advanced Programming Techniques.",
+      "vietnamese": "Ừm... Lập trình Cơ bản và Kỹ thuật Lập trình Nâng cao.",
+      "audio": "dictation/toeic/practice-28-conversation-6/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Um",
+          "uk": "ʌm",
+          "us": "ʌm"
+        },
+        {
+          "word": "Coding",
+          "uk": "ˈkəʊdɪŋ",
+          "us": "ˈkoʊdɪŋ"
+        },
+        {
+          "word": "Basics",
+          "uk": "ˈbeɪsɪks",
+          "us": "ˈbeɪsɪks"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Advanced",
+          "uk": "ədˈvɑːnst",
+          "us": "ədˈvænst"
+        },
+        {
+          "word": "Programming",
+          "uk": "ˈprəʊɡræmɪŋ",
+          "us": "ˈproʊɡræmɪŋ"
+        },
+        {
+          "word": "Techniques",
+          "uk": "tekˈniːks",
+          "us": "tekˈniːks"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Yeah, I saw that when I looked through your online catalog earlier today.",
+      "vietnamese": "Vâng, tôi đã thấy khi xem danh mục trên mạng của các chị hồi sáng nay.",
+      "audio": "dictation/toeic/practice-28-conversation-6/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "saw",
+          "uk": "sɔː",
+          "us": "sɑː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "looked",
+          "uk": "lʊkt",
+          "us": "lʊkt"
+        },
+        {
+          "word": "through",
+          "uk": "θruː",
+          "us": "θruː"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "online",
+          "uk": "ˌɒnˈlaɪn",
+          "us": "ˌɑːnˈlaɪn"
+        },
+        {
+          "word": "catalog",
+          "uk": "ˈkætəlɒɡ",
+          "us": "ˈkætəlɔːɡ"
+        },
+        {
+          "word": "earlier",
+          "uk": "ˈɜːliə",
+          "us": "ˈɝːliər"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I'd like to take the advanced workshop",
+      "vietnamese": "Tôi muốn học khóa nâng cao",
+      "audio": "dictation/toeic/practice-28-conversation-6/07.mp3",
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "advanced",
+          "uk": "ədˈvɑːnst",
+          "us": "ədˈvænst"
+        },
+        {
+          "word": "workshop",
+          "uk": "ˈwɜːkʃɒp",
+          "us": "ˈwɝːkʃɑːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "because the basic one covers a lot of material that I'm already familiar with.",
+      "vietnamese": "vì khóa cơ bản có nhiều nội dung tôi đã quen thuộc rồi.",
+      "audio": "dictation/toeic/practice-28-conversation-6/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        },
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "basic",
+          "uk": "ˈbeɪsɪk",
+          "us": "ˈbeɪsɪk"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "covers",
+          "uk": "ˈkʌvəz",
+          "us": "ˈkʌvərz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "material",
+          "uk": "məˈtɪəriəl",
+          "us": "məˈtɪriəl"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "familiar",
+          "uk": "fəˈmɪliə",
+          "us": "fəˈmɪliər"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Will that be a problem?",
+      "vietnamese": "Như vậy có vấn đề gì không?",
+      "audio": "dictation/toeic/practice-28-conversation-6/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Not at all.",
+      "vietnamese": "Không sao cả.",
+      "audio": "dictation/toeic/practice-28-conversation-6/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I'll give you a few forms to fill out now,",
+      "vietnamese": "Tôi sẽ đưa anh vài mẫu đơn để điền ngay bây giờ,",
+      "audio": "dictation/toeic/practice-28-conversation-6/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "forms",
+          "uk": "fɔːmz",
+          "us": "fɔːrmz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "fill",
+          "uk": "fɪl",
+          "us": "fɪl"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "and then you'll have five days to make the payment for the workshop.",
+      "vietnamese": "rồi anh sẽ có năm ngày để thanh toán học phí.",
+      "audio": "dictation/toeic/practice-28-conversation-6/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        },
+        {
+          "phrase": "five",
+          "spelling": "5"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "five",
+          "uk": "faɪv",
+          "us": "faɪv"
+        },
+        {
+          "word": "days",
+          "uk": "deɪz",
+          "us": "deɪz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "payment",
+          "uk": "ˈpeɪmənt",
+          "us": "ˈpeɪmənt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "workshop",
+          "uk": "ˈwɜːkʃɒp",
+          "us": "ˈwɝːkʃɑːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Once you are registered, the instructor will e-mail you further information about the class.",
+      "vietnamese": "Khi anh đã đăng ký xong, giảng viên sẽ gửi email cho anh thêm thông tin về lớp học.",
+      "audio": "dictation/toeic/practice-28-conversation-6/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you are",
+          "spelling": "you're"
+        },
+        {
+          "phrase": "further",
+          "spelling": "farther"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "registered",
+          "uk": "ˈredʒɪstəd",
+          "us": "ˈredʒɪstɚd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "instructor",
+          "uk": "ɪnˈstrʌktə",
+          "us": "ɪnˈstrʌktər"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "e",
+          "uk": "iː",
+          "us": "iː"
+        },
+        {
+          "word": "mail",
+          "uk": "meɪl",
+          "us": "meɪl"
+        },
+        {
+          "word": "further",
+          "uk": "ˈfɜːðə",
+          "us": "ˈfɝːðər"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "class",
+          "uk": "klɑːs",
+          "us": "klæs"
+        }
+      ]
+    }
+  ]
+}

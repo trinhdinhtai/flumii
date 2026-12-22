@@ -1,0 +1,545 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 29 - Hội thoại 1",
+  "description": "Hai đồng nghiệp tìm người phụ trách thiết kế áp phích cho sự kiện ra mắt sản phẩm.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Do you happen to know who's in charge of designing the new poster for the product launch event?",
+      "vietnamese": "Anh có biết ai phụ trách thiết kế áp phích mới cho sự kiện ra mắt sản phẩm không?",
+      "audio": "dictation/toeic/practice-29-conversation-1/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "who's",
+          "spelling": "who is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "happen",
+          "uk": "ˈhæpən",
+          "us": "ˈhæpən"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "who's",
+          "uk": "huːz",
+          "us": "huːz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "charge",
+          "uk": "tʃɑːdʒ",
+          "us": "tʃɑːrdʒ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "designing",
+          "uk": "dɪˈzaɪnɪŋ",
+          "us": "dɪˈzaɪnɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "poster",
+          "uk": "ˈpəʊstə",
+          "us": "ˈpoʊstɚ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "product",
+          "uk": "ˈprɒdʌkt",
+          "us": "ˈprɑːdʌkt"
+        },
+        {
+          "word": "launch",
+          "uk": "lɔːntʃ",
+          "us": "lɔːntʃ"
+        },
+        {
+          "word": "event",
+          "uk": "ɪˈvent",
+          "us": "ɪˈvent"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "The director wants to update some of the visuals and asked me to communicate his request to the right person.",
+      "vietnamese": "Giám đốc muốn chỉnh lại một số hình ảnh và nhờ tôi chuyển yêu cầu của ông ấy đến đúng người.",
+      "audio": "dictation/toeic/practice-29-conversation-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "director",
+          "uk": "dəˈrektə",
+          "us": "dəˈrektər"
+        },
+        {
+          "word": "wants",
+          "uk": "wɒnts",
+          "us": "wɑːnts"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "update",
+          "uk": "ˈʌpdeɪt",
+          "us": "ˈʌpdeɪt"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "visuals",
+          "uk": "ˈvɪʒuəlz",
+          "us": "ˈvɪʒuəlz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "asked",
+          "uk": "ɑːskt",
+          "us": "æskt"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "communicate",
+          "uk": "kəˈmjuːnɪkeɪt",
+          "us": "kəˈmjuːnɪkeɪt"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "request",
+          "uk": "rɪˈkwest",
+          "us": "rɪˈkwest"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "person",
+          "uk": "ˈpɜːsn",
+          "us": "ˈpɝːsn"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "I'm not entirely sure, but you might want to check with Craig Cooper.",
+      "vietnamese": "Tôi không chắc lắm, nhưng chị nên hỏi thử Craig Cooper.",
+      "audio": "dictation/toeic/practice-29-conversation-1/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "entirely",
+          "uk": "ɪnˈtaɪəli",
+          "us": "ɪnˈtaɪərli"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "Craig",
+          "uk": "kreɪɡ",
+          "us": "kreɪɡ"
+        },
+        {
+          "word": "Cooper",
+          "uk": "ˈkuːpə",
+          "us": "ˈkuːpər"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "He's coordinating the entire event, so he should know who's handling the design work.",
+      "vietnamese": "Anh ấy điều phối toàn bộ sự kiện, nên chắc biết ai đang lo phần thiết kế.",
+      "audio": "dictation/toeic/practice-29-conversation-1/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "who's",
+          "spelling": "who is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "He's",
+          "uk": "hiːz",
+          "us": "hiːz"
+        },
+        {
+          "word": "coordinating",
+          "uk": "kəʊˈɔːdɪneɪtɪŋ",
+          "us": "koʊˈɔːrdɪneɪtɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "entire",
+          "uk": "ɪnˈtaɪə",
+          "us": "ɪnˈtaɪər"
+        },
+        {
+          "word": "event",
+          "uk": "ɪˈvent",
+          "us": "ɪˈvent"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "who's",
+          "uk": "huːz",
+          "us": "huːz"
+        },
+        {
+          "word": "handling",
+          "uk": "ˈhændlɪŋ",
+          "us": "ˈhændlɪŋ"
+        },
+        {
+          "word": "design",
+          "uk": "dɪˈzaɪn",
+          "us": "dɪˈzaɪn"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Okay, thanks for the tip.",
+      "vietnamese": "Được, cảm ơn anh đã mách.",
+      "audio": "dictation/toeic/practice-29-conversation-1/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "tip",
+          "uk": "tɪp",
+          "us": "tɪp"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "I think he has a meeting this morning,",
+      "vietnamese": "Hình như sáng nay anh ấy có cuộc họp,",
+      "audio": "dictation/toeic/practice-29-conversation-1/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "he has",
+          "spelling": "he's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "but I'll reach out to him as soon as he's available.",
+      "vietnamese": "nhưng tôi sẽ liên hệ ngay khi anh ấy rảnh.",
+      "audio": "dictation/toeic/practice-29-conversation-1/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "reach",
+          "uk": "riːtʃ",
+          "us": "riːtʃ"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "him",
+          "uk": "hɪm",
+          "us": "hɪm"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "soon",
+          "uk": "suːn",
+          "us": "suːn"
+        },
+        {
+          "word": "he's",
+          "uk": "hiːz",
+          "us": "hiːz"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Appreciate your help!",
+      "vietnamese": "Cảm ơn anh đã giúp!",
+      "audio": "dictation/toeic/practice-29-conversation-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Appreciate",
+          "uk": "əˈpriːʃieɪt",
+          "us": "əˈpriːʃieɪt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        }
+      ]
+    }
+  ]
+}

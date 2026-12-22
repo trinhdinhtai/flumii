@@ -1,0 +1,942 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 27 - Hội thoại 3",
+  "description": "Một khách đến nhận phòng ở nhà nghỉ nhưng lễ tân không tìm thấy đặt phòng của cô trên hệ thống.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Madeline Beck",
+      "voice": "female",
+      "english": "Good afternoon. I've got a reservation here at your inn.",
+      "vietnamese": "Chào buổi chiều. Tôi có đặt phòng ở nhà nghỉ của anh.",
+      "audio": "dictation/toeic/practice-27-conversation-3/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "reservation",
+          "uk": "ˌrezəˈveɪʃn",
+          "us": "ˌrezərˈveɪʃn"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "inn",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Madeline Beck",
+      "voice": "female",
+      "english": "My name is Madeline Beck.",
+      "vietnamese": "Tôi tên là Madeline Beck.",
+      "audio": "dictation/toeic/practice-27-conversation-3/02.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Madeline",
+          "uk": "ˈmædəlɪn",
+          "us": "ˈmædəlɪn"
+        },
+        {
+          "word": "Beck",
+          "uk": "bek",
+          "us": "bek"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "Hello and welcome to the Coastal Retreat.",
+      "vietnamese": "Xin chào và chào mừng chị đến với Coastal Retreat.",
+      "audio": "dictation/toeic/practice-27-conversation-3/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Coastal",
+          "uk": "ˈkəʊstl",
+          "us": "ˈkoʊstl"
+        },
+        {
+          "word": "Retreat",
+          "uk": "rɪˈtriːt",
+          "us": "rɪˈtriːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "Let me just pull up your reservation on our system...",
+      "vietnamese": "Để tôi mở đặt phòng của chị trên hệ thống...",
+      "audio": "dictation/toeic/practice-27-conversation-3/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "pull",
+          "uk": "pʊl",
+          "us": "pʊl"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "reservation",
+          "uk": "ˌrezəˈveɪʃn",
+          "us": "ˌrezərˈveɪʃn"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "system",
+          "uk": "ˈsɪstəm",
+          "us": "ˈsɪstəm"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "That's strange. I can't seem to find your name, Ms. Beck.",
+      "vietnamese": "Lạ thật. Tôi không tìm thấy tên chị, chị Beck.",
+      "audio": "dictation/toeic/practice-27-conversation-3/05.mp3",
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "strange",
+          "uk": "streɪndʒ",
+          "us": "streɪndʒ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "seem",
+          "uk": "siːm",
+          "us": "siːm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "Ms",
+          "uk": "mɪz",
+          "us": "mɪz"
+        },
+        {
+          "word": "Beck",
+          "uk": "bek",
+          "us": "bek"
+        }
+      ]
+    },
+    {
+      "speaker": "Madeline Beck",
+      "voice": "female",
+      "english": "That's odd.",
+      "vietnamese": "Kỳ lạ nhỉ.",
+      "audio": "dictation/toeic/practice-27-conversation-3/06.mp3",
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "odd",
+          "uk": "ɒd",
+          "us": "ɑːd"
+        }
+      ]
+    },
+    {
+      "speaker": "Madeline Beck",
+      "voice": "female",
+      "english": "I booked it this morning through your website from Seattle.",
+      "vietnamese": "Sáng nay tôi đã đặt qua trang web của các anh khi còn ở Seattle.",
+      "audio": "dictation/toeic/practice-27-conversation-3/07.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "booked",
+          "uk": "bʊkt",
+          "us": "bʊkt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "through",
+          "uk": "θruː",
+          "us": "θruː"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "website",
+          "uk": "ˈwebsaɪt",
+          "us": "ˈwebsaɪt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Seattle",
+          "uk": "siˈætl",
+          "us": "siˈætl"
+        }
+      ]
+    },
+    {
+      "speaker": "Madeline Beck",
+      "voice": "female",
+      "english": "Here's a copy of the confirmation email.",
+      "vietnamese": "Đây là bản sao email xác nhận.",
+      "audio": "dictation/toeic/practice-27-conversation-3/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Here's",
+          "uk": "hɪəz",
+          "us": "hɪrz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "copy",
+          "uk": "ˈkɒpi",
+          "us": "ˈkɑːpi"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "confirmation",
+          "uk": "ˌkɒnfəˈmeɪʃn",
+          "us": "ˌkɑːnfɚˈmeɪʃn"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "Let me have a look...",
+      "vietnamese": "Để tôi xem nào...",
+      "audio": "dictation/toeic/practice-27-conversation-3/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "Yes, everything seems to be in order here.",
+      "vietnamese": "Vâng, mọi thứ ở đây có vẻ đều đúng.",
+      "audio": "dictation/toeic/practice-27-conversation-3/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "everything",
+          "uk": "ˈevriθɪŋ",
+          "us": "ˈevriθɪŋ"
+        },
+        {
+          "word": "seems",
+          "uk": "siːmz",
+          "us": "siːmz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Madeline Beck",
+      "voice": "female",
+      "english": "So, why isn't it on your system?",
+      "vietnamese": "Vậy sao nó lại không có trên hệ thống của anh?",
+      "audio": "dictation/toeic/practice-27-conversation-3/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "isn't",
+          "spelling": "is not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "system",
+          "uk": "ˈsɪstəm",
+          "us": "ˈsɪstəm"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "Did you encounter any issues or receive any error messages during the booking process?",
+      "vietnamese": "Chị có gặp trục trặc gì hay nhận được thông báo lỗi nào khi đặt phòng không?",
+      "audio": "dictation/toeic/practice-27-conversation-3/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "encounter",
+          "uk": "ɪnˈkaʊntə",
+          "us": "ɪnˈkaʊntɚ"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "issues",
+          "uk": "ˈɪʃuːz",
+          "us": "ˈɪʃuːz"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "receive",
+          "uk": "rɪˈsiːv",
+          "us": "rɪˈsiːv"
+        },
+        {
+          "word": "error",
+          "uk": "ˈerə",
+          "us": "ˈerər"
+        },
+        {
+          "word": "messages",
+          "uk": "ˈmesɪdʒɪz",
+          "us": "ˈmesɪdʒɪz"
+        },
+        {
+          "word": "during",
+          "uk": "ˈdjʊərɪŋ",
+          "us": "ˈdʊrɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "booking",
+          "uk": "ˈbʊkɪŋ",
+          "us": "ˈbʊkɪŋ"
+        },
+        {
+          "word": "process",
+          "uk": "ˈprəʊses",
+          "us": "ˈprɑːses"
+        }
+      ]
+    },
+    {
+      "speaker": "Madeline Beck",
+      "voice": "female",
+      "english": "I'm not sure why this happened.",
+      "vietnamese": "Tôi không rõ sao lại xảy ra chuyện này.",
+      "audio": "dictation/toeic/practice-27-conversation-3/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "happened",
+          "uk": "ˈhæpənd",
+          "us": "ˈhæpənd"
+        }
+      ]
+    },
+    {
+      "speaker": "Madeline Beck",
+      "voice": "female",
+      "english": "No, I didn't receive any errors.",
+      "vietnamese": "Không, tôi không nhận được lỗi nào cả.",
+      "audio": "dictation/toeic/practice-27-conversation-3/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "didn't",
+          "spelling": "did not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "didn't",
+          "uk": "ˈdɪdnt",
+          "us": "ˈdɪdnt"
+        },
+        {
+          "word": "receive",
+          "uk": "rɪˈsiːv",
+          "us": "rɪˈsiːv"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "errors",
+          "uk": "ˈerəz",
+          "us": "ˈerərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Madeline Beck",
+      "voice": "female",
+      "english": "It's concerning because I've seen the charge on my credit card statement already.",
+      "vietnamese": "Điều này làm tôi lo vì tôi đã thấy khoản thanh toán trên sao kê thẻ tín dụng rồi.",
+      "audio": "dictation/toeic/practice-27-conversation-3/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "concerning",
+          "uk": "kənˈsɜːnɪŋ",
+          "us": "kənˈsɝːnɪŋ"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "seen",
+          "uk": "siːn",
+          "us": "siːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "charge",
+          "uk": "tʃɑːdʒ",
+          "us": "tʃɑːrdʒ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "credit",
+          "uk": "ˈkredɪt",
+          "us": "ˈkredɪt"
+        },
+        {
+          "word": "card",
+          "uk": "kɑːd",
+          "us": "kɑːrd"
+        },
+        {
+          "word": "statement",
+          "uk": "ˈsteɪtmənt",
+          "us": "ˈsteɪtmənt"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "I'll need to involve our supervisor in this.",
+      "vietnamese": "Tôi sẽ cần nhờ quản lý của chúng tôi xử lý việc này.",
+      "audio": "dictation/toeic/practice-27-conversation-3/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "involve",
+          "uk": "ɪnˈvɒlv",
+          "us": "ɪnˈvɑːlv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "supervisor",
+          "uk": "ˈsuːpəvaɪzə",
+          "us": "ˈsuːpɚvaɪzɚ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "It's a bit out of the ordinary, and she'll need to assist.",
+      "vietnamese": "Trường hợp này hơi bất thường, nên chị ấy sẽ cần hỗ trợ.",
+      "audio": "dictation/toeic/practice-27-conversation-3/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "she'll",
+          "spelling": "she will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "ordinary",
+          "uk": "ˈɔːdnri",
+          "us": "ˈɔːrdneri"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "she'll",
+          "uk": "ʃiːl",
+          "us": "ʃiːl"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "assist",
+          "uk": "əˈsɪst",
+          "us": "əˈsɪst"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "male",
+      "english": "Please hold on for a moment.",
+      "vietnamese": "Chị vui lòng chờ một lát.",
+      "audio": "dictation/toeic/practice-27-conversation-3/18.mp3",
+      "pronunciations": [
+        {
+          "word": "Please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "hold",
+          "uk": "həʊld",
+          "us": "hoʊld"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "moment",
+          "uk": "ˈməʊmənt",
+          "us": "ˈmoʊmənt"
+        }
+      ]
+    }
+  ]
+}

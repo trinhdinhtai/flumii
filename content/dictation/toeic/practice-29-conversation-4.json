@@ -1,0 +1,708 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 29 - Hội thoại 4",
+  "description": "Một công ty sản xuất phim báo tin nhận kịch bản và hẹn gặp tác giả để bàn chỉnh sửa.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Sandra",
+      "voice": "female",
+      "english": "Hello Mr. Greyson. It's Sandra Valdez from Blue Moon Productions.",
+      "vietnamese": "Chào ông Greyson. Tôi là Sandra Valdez ở Blue Moon Productions.",
+      "audio": "dictation/toeic/practice-29-conversation-4/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "Mr",
+          "uk": "ˈmɪstə",
+          "us": "ˈmɪstɚ"
+        },
+        {
+          "word": "Greyson",
+          "uk": "ˈɡreɪsən",
+          "us": "ˈɡreɪsən"
+        },
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "Sandra",
+          "uk": "ˈsændrə",
+          "us": "ˈsændrə"
+        },
+        {
+          "word": "Valdez",
+          "uk": "vælˈdez",
+          "us": "vælˈdez"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Blue",
+          "uk": "bluː",
+          "us": "bluː"
+        },
+        {
+          "word": "Moon",
+          "uk": "muːn",
+          "us": "muːn"
+        },
+        {
+          "word": "Productions",
+          "uk": "prəˈdʌkʃnz",
+          "us": "prəˈdʌkʃnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Greyson",
+      "voice": "male",
+      "english": "Hi, Sandra.",
+      "vietnamese": "Chào Sandra.",
+      "audio": "dictation/toeic/practice-29-conversation-4/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Sandra",
+          "uk": "ˈsændrə",
+          "us": "ˈsændrə"
+        }
+      ]
+    },
+    {
+      "speaker": "Greyson",
+      "voice": "male",
+      "english": "Are you calling about my screenplay?",
+      "vietnamese": "Chị gọi về kịch bản của tôi phải không?",
+      "audio": "dictation/toeic/practice-29-conversation-4/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "screenplay",
+          "uk": "ˈskriːnpleɪ",
+          "us": "ˈskriːnpleɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sandra",
+      "voice": "female",
+      "english": "Yes, I checked it out last week, and it's got a lot of promise.",
+      "vietnamese": "Vâng, tuần trước tôi đã đọc, và nó rất có triển vọng.",
+      "audio": "dictation/toeic/practice-29-conversation-4/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "checked",
+          "uk": "tʃekt",
+          "us": "tʃekt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "promise",
+          "uk": "ˈprɒmɪs",
+          "us": "ˈprɑːmɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Sandra",
+      "voice": "female",
+      "english": "We got a ton of submissions, but we want to go ahead with yours.",
+      "vietnamese": "Chúng tôi nhận được rất nhiều bài gửi, nhưng muốn chọn kịch bản của ông.",
+      "audio": "dictation/toeic/practice-29-conversation-4/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "ton",
+          "uk": "tʌn",
+          "us": "tʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "submissions",
+          "uk": "səbˈmɪʃənz",
+          "us": "səbˈmɪʃənz"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "ahead",
+          "uk": "əˈhed",
+          "us": "əˈhed"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "yours",
+          "uk": "jɔːz",
+          "us": "jʊrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Greyson",
+      "voice": "male",
+      "english": "That's awesome!",
+      "vietnamese": "Tuyệt quá!",
+      "audio": "dictation/toeic/practice-29-conversation-4/06.mp3",
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "awesome",
+          "uk": "ˈɔːsəm",
+          "us": "ˈɑːsəm"
+        }
+      ]
+    },
+    {
+      "speaker": "Greyson",
+      "voice": "male",
+      "english": "I'm really excited!",
+      "vietnamese": "Tôi thật sự rất vui!",
+      "audio": "dictation/toeic/practice-29-conversation-4/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "excited",
+          "uk": "ɪkˈsaɪtɪd",
+          "us": "ɪkˈsaɪtɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Sandra",
+      "voice": "female",
+      "english": "We're excited too, but there are a few things to tweak.",
+      "vietnamese": "Chúng tôi cũng vậy, nhưng có vài chỗ cần chỉnh.",
+      "audio": "dictation/toeic/practice-29-conversation-4/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We're",
+          "spelling": "We are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "excited",
+          "uk": "ɪkˈsaɪtɪd",
+          "us": "ɪkˈsaɪtɪd"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "tweak",
+          "uk": "twiːk",
+          "us": "twiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Sandra",
+      "voice": "female",
+      "english": "Nothing big, mostly just how it's structured.",
+      "vietnamese": "Không có gì lớn, chủ yếu là cách sắp xếp bố cục.",
+      "audio": "dictation/toeic/practice-29-conversation-4/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Nothing",
+          "uk": "ˈnʌθɪŋ",
+          "us": "ˈnʌθɪŋ"
+        },
+        {
+          "word": "big",
+          "uk": "bɪɡ",
+          "us": "bɪɡ"
+        },
+        {
+          "word": "mostly",
+          "uk": "ˈməʊstli",
+          "us": "ˈmoʊstli"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "structured",
+          "uk": "ˈstrʌktʃəd",
+          "us": "ˈstrʌktʃɚd"
+        }
+      ]
+    },
+    {
+      "speaker": "Greyson",
+      "voice": "male",
+      "english": "Got it.",
+      "vietnamese": "Tôi hiểu rồi.",
+      "audio": "dictation/toeic/practice-29-conversation-4/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Greyson",
+      "voice": "male",
+      "english": "Should we meet to talk it over?",
+      "vietnamese": "Chúng ta có nên gặp nhau để bàn không?",
+      "audio": "dictation/toeic/practice-29-conversation-4/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "meet",
+          "uk": "miːt",
+          "us": "miːt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sandra",
+      "voice": "female",
+      "english": "Yeah, that'd be great.",
+      "vietnamese": "Vâng, vậy thì tốt quá.",
+      "audio": "dictation/toeic/practice-29-conversation-4/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "that'd",
+          "uk": "ˈðætəd",
+          "us": "ˈðætəd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Sandra",
+      "voice": "female",
+      "english": "How about next Thursday at 11 am?",
+      "vietnamese": "Thứ Năm tới lúc 11 giờ sáng được không?",
+      "audio": "dictation/toeic/practice-29-conversation-4/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "11",
+          "spelling": "eleven"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "Thursday",
+          "uk": "ˈθɜːzdeɪ",
+          "us": "ˈθɝːzdeɪ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        }
+      ]
+    },
+    {
+      "speaker": "Sandra",
+      "voice": "female",
+      "english": "There's a nice little café near my office called The Writers' Corner.",
+      "vietnamese": "Gần văn phòng tôi có một quán cà phê nhỏ xinh tên là The Writers' Corner.",
+      "audio": "dictation/toeic/practice-29-conversation-4/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There's",
+          "spelling": "There is"
+        },
+        {
+          "phrase": "café",
+          "spelling": "cafe"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "nice",
+          "uk": "naɪs",
+          "us": "naɪs"
+        },
+        {
+          "word": "little",
+          "uk": "ˈlɪtl",
+          "us": "ˈlɪtl"
+        },
+        {
+          "word": "café",
+          "uk": "ˈkæfeɪ",
+          "us": "kæˈfeɪ"
+        },
+        {
+          "word": "near",
+          "uk": "nɪə",
+          "us": "nɪr"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Writers'",
+          "uk": "ˈraɪtəz",
+          "us": "ˈraɪtərz"
+        },
+        {
+          "word": "Corner",
+          "uk": "ˈkɔːnə",
+          "us": "ˈkɔːrnər"
+        }
+      ]
+    },
+    {
+      "speaker": "Greyson",
+      "voice": "male",
+      "english": "Sounds good. I'll see you there!",
+      "vietnamese": "Được đấy. Hẹn gặp chị ở đó!",
+      "audio": "dictation/toeic/practice-29-conversation-4/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    }
+  ]
+}

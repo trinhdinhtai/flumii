@@ -1,0 +1,551 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 21 - Hội thoại 9",
+  "description": "Một hành khách đi taxi đến rạp chiếu phim lo bị trễ vì con đường đang thi công.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Hành khách",
+      "voice": "female",
+      "english": "Hi! Can you take me to the Grand Cinema?",
+      "vietnamese": "Chào anh! Anh chở tôi đến rạp Grand Cinema được không?",
+      "audio": "dictation/toeic/practice-21-conversation-9/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Grand",
+          "uk": "ɡrænd",
+          "us": "ɡrænd"
+        },
+        {
+          "word": "Cinema",
+          "uk": "ˈsɪnəmə",
+          "us": "ˈsɪnəmə"
+        }
+      ]
+    },
+    {
+      "speaker": "Hành khách",
+      "voice": "female",
+      "english": "The address is 45 Maple Avenue.",
+      "vietnamese": "Địa chỉ là số 45 đại lộ Maple.",
+      "audio": "dictation/toeic/practice-21-conversation-9/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "45",
+          "spelling": "forty-five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "address",
+          "uk": "əˈdres",
+          "us": "əˈdres"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Maple",
+          "uk": "ˈmeɪpl",
+          "us": "ˈmeɪpl"
+        },
+        {
+          "word": "Avenue",
+          "uk": "ˈævənjuː",
+          "us": "ˈævənuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Tài xế",
+      "voice": "male",
+      "english": "Of course!",
+      "vietnamese": "Được chứ!",
+      "audio": "dictation/toeic/practice-21-conversation-9/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Tài xế",
+      "voice": "male",
+      "english": "But they're doing some construction on Maple Avenue right now.",
+      "vietnamese": "Nhưng hiện họ đang thi công trên đại lộ Maple.",
+      "audio": "dictation/toeic/practice-21-conversation-9/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "doing",
+          "uk": "ˈduːɪŋ",
+          "us": "ˈduːɪŋ"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "construction",
+          "uk": "kənˈstrʌkʃn",
+          "us": "kənˈstrʌkʃn"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Maple",
+          "uk": "ˈmeɪpl",
+          "us": "ˈmeɪpl"
+        },
+        {
+          "word": "Avenue",
+          "uk": "ˈævənjuː",
+          "us": "ˈævənuː"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tài xế",
+      "voice": "male",
+      "english": "I saw it while I was driving earlier.",
+      "vietnamese": "Tôi thấy lúc lái xe qua hồi nãy.",
+      "audio": "dictation/toeic/practice-21-conversation-9/05.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "saw",
+          "uk": "sɔː",
+          "us": "sɑː"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "driving",
+          "uk": "ˈdraɪvɪŋ",
+          "us": "ˈdraɪvɪŋ"
+        },
+        {
+          "word": "earlier",
+          "uk": "ˈɜːliə",
+          "us": "ˈɝːliər"
+        }
+      ]
+    },
+    {
+      "speaker": "Tài xế",
+      "voice": "male",
+      "english": "So it might take a little longer to get there.",
+      "vietnamese": "Nên có thể sẽ mất thêm chút thời gian mới đến nơi.",
+      "audio": "dictation/toeic/practice-21-conversation-9/06.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "little",
+          "uk": "ˈlɪtl",
+          "us": "ˈlɪtl"
+        },
+        {
+          "word": "longer",
+          "uk": "ˈlɒŋɡə",
+          "us": "ˈlɔːŋɡər"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Hành khách",
+      "voice": "female",
+      "english": "Oh no!",
+      "vietnamese": "Ôi không!",
+      "audio": "dictation/toeic/practice-21-conversation-9/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Hành khách",
+      "voice": "female",
+      "english": "I have a ticket for the 8 o'clock movie, and I really can't miss it.",
+      "vietnamese": "Tôi có vé suất chiếu 8 giờ, và tôi thật sự không thể bỏ lỡ.",
+      "audio": "dictation/toeic/practice-21-conversation-9/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        },
+        {
+          "phrase": "8",
+          "spelling": "eight"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "ticket",
+          "uk": "ˈtɪkɪt",
+          "us": "ˈtɪkɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "o'clock",
+          "uk": "əˈklɒk",
+          "us": "əˈklɑːk"
+        },
+        {
+          "word": "movie",
+          "uk": "ˈmuːvi",
+          "us": "ˈmuːvi"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "miss",
+          "uk": "mɪs",
+          "us": "mɪs"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Hành khách",
+      "voice": "female",
+      "english": "They don't let you in if you're late.",
+      "vietnamese": "Đến trễ là họ không cho vào.",
+      "audio": "dictation/toeic/practice-21-conversation-9/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        },
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "late",
+          "uk": "leɪt",
+          "us": "leɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Tài xế",
+      "voice": "male",
+      "english": "Don't worry.",
+      "vietnamese": "Đừng lo.",
+      "audio": "dictation/toeic/practice-21-conversation-9/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Don't",
+          "spelling": "Do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "worry",
+          "uk": "ˈwʌri",
+          "us": "ˈwɝːi"
+        }
+      ]
+    },
+    {
+      "speaker": "Tài xế",
+      "voice": "male",
+      "english": "It's just a little bit longer, you will get there on time.",
+      "vietnamese": "Chỉ lâu hơn một chút thôi, chị sẽ đến kịp giờ.",
+      "audio": "dictation/toeic/practice-21-conversation-9/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you will",
+          "spelling": "you'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "little",
+          "uk": "ˈlɪtl",
+          "us": "ˈlɪtl"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "longer",
+          "uk": "ˈlɒŋɡə",
+          "us": "ˈlɔːŋɡər"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    }
+  ]
+}
