@@ -1,0 +1,1184 @@
+{
+  "collection": "truyen-ngan",
+  "title": "Bác sĩ truyền giáo",
+  "description": "Bác sĩ Wilfred Grenfell và những ngư dân nghèo trên bờ biển băng giá.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Wilfred Grenfell was a young English doctor who loved the sea.",
+      "vietnamese": "Wilfred Grenfell là một bác sĩ trẻ người Anh yêu biển cả.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-01.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-01.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Wilfred",
+          "uk": "ˈwɪlfrɪd",
+          "us": "ˈwɪlfrɪd"
+        },
+        {
+          "word": "Grenfell",
+          "uk": "ˈɡrenfel",
+          "us": "ˈɡrenfel"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "young",
+          "uk": "jʌŋ",
+          "us": "jʌŋ"
+        },
+        {
+          "word": "English",
+          "uk": "ˈɪŋɡlɪʃ",
+          "us": "ˈɪŋɡlɪʃ"
+        },
+        {
+          "word": "doctor",
+          "uk": "ˈdɒktə",
+          "us": "ˈdɑːktər"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "loved",
+          "uk": "lʌvd",
+          "us": "lʌvd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sea",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "In 1892, he sailed to the cold coast of Labrador.",
+      "vietnamese": "Năm 1892, ông đi tàu tới bờ biển Labrador lạnh giá.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-02.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-02.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "1892",
+          "spelling": "eighteen ninety-two"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "sailed",
+          "uk": "seɪld",
+          "us": "seɪld"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "cold",
+          "uk": "kəʊld",
+          "us": "koʊld"
+        },
+        {
+          "word": "coast",
+          "uk": "kəʊst",
+          "us": "koʊst"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Labrador",
+          "uk": "ˈlæbrədɔː",
+          "us": "ˈlæbrədɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "He found thousands of fishermen living there without a doctor.",
+      "vietnamese": "Ông thấy hàng nghìn ngư dân sống ở đó mà không có bác sĩ.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-03.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-03.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "He",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "thousands",
+          "uk": "ˈθaʊzndz",
+          "us": "ˈθaʊzndz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "fishermen",
+          "uk": "ˈfɪʃəmən",
+          "us": "ˈfɪʃərmən"
+        },
+        {
+          "word": "living",
+          "uk": "ˈlɪvɪŋ",
+          "us": "ˈlɪvɪŋ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "without",
+          "uk": "wɪˈðaʊt",
+          "us": "wɪˈðaʊt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "doctor",
+          "uk": "ˈdɒktə",
+          "us": "ˈdɑːktər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Their houses were poor, and many of the children were hungry.",
+      "vietnamese": "Nhà cửa của họ tồi tàn, và nhiều đứa trẻ bị đói.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-04.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-04.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "houses",
+          "uk": "ˈhaʊzɪz",
+          "us": "ˈhaʊzɪz"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "poor",
+          "uk": "pɔː",
+          "us": "pʊr"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "children",
+          "uk": "ˈtʃɪldrən",
+          "us": "ˈtʃɪldrən"
+        },
+        {
+          "word": "hungry",
+          "uk": "ˈhʌŋɡri",
+          "us": "ˈhʌŋɡri"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Grenfell was a religious man, and he decided to stay and help.",
+      "vietnamese": "Grenfell là người mộ đạo, và ông quyết định ở lại giúp đỡ.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-05.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-05.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Grenfell",
+          "uk": "ˈɡrenfel",
+          "us": "ˈɡrenfel"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "religious",
+          "uk": "rɪˈlɪdʒəs",
+          "us": "rɪˈlɪdʒəs"
+        },
+        {
+          "word": "man",
+          "uk": "mæn",
+          "us": "mæn"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "decided",
+          "uk": "dɪˈsaɪdɪd",
+          "us": "dɪˈsaɪdɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "stay",
+          "uk": "steɪ",
+          "us": "steɪ"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "He built hospitals, schools and an orphanage.",
+      "vietnamese": "Ông xây bệnh viện, trường học và một trại trẻ mồ côi.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-06.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-06.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "He",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "built",
+          "uk": "bɪlt",
+          "us": "bɪlt"
+        },
+        {
+          "word": "hospitals",
+          "uk": "ˈhɒspɪtlz",
+          "us": "ˈhɑːspɪtlz"
+        },
+        {
+          "word": "schools",
+          "uk": "skuːlz",
+          "us": "skuːlz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "orphanage",
+          "uk": "ˈɔːfənɪdʒ",
+          "us": "ˈɔːrfənɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "In summer he visited his patients by boat.",
+      "vietnamese": "Mùa hè ông đi thuyền thăm bệnh nhân.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-07.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-07.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "summer",
+          "uk": "ˈsʌmə",
+          "us": "ˈsʌmɚ"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "visited",
+          "uk": "ˈvɪzɪtɪd",
+          "us": "ˈvɪzɪtɪd"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "patients",
+          "uk": "ˈpeɪʃnts",
+          "us": "ˈpeɪʃnts"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "boat",
+          "uk": "bəʊt",
+          "us": "boʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "In winter he travelled with a team of dogs.",
+      "vietnamese": "Mùa đông ông đi lại bằng một đàn chó kéo xe.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-08.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-08.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "travelled",
+          "spelling": "traveled"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "winter",
+          "uk": "ˈwɪntə",
+          "us": "ˈwɪntɚ"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "travelled",
+          "uk": "ˈtrævld",
+          "us": "ˈtrævld"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "dogs",
+          "uk": "dɒɡz",
+          "us": "dɔːɡz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "One spring day in 1908, he hurried to reach a sick boy.",
+      "vietnamese": "Một ngày mùa xuân năm 1908, ông vội vã đến với một cậu bé bị bệnh.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-09.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-09.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "1908",
+          "spelling": "nineteen oh eight"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "spring",
+          "uk": "sprɪŋ",
+          "us": "sprɪŋ"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "hurried",
+          "uk": "ˈhʌrid",
+          "us": "ˈhɜːrid"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "reach",
+          "uk": "riːtʃ",
+          "us": "riːtʃ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "sick",
+          "uk": "sɪk",
+          "us": "sɪk"
+        },
+        {
+          "word": "boy",
+          "uk": "bɔɪ",
+          "us": "bɔɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "To save time, he crossed a frozen bay.",
+      "vietnamese": "Để tiết kiệm thời gian, ông băng qua một vịnh đóng băng.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-10.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-10.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "To",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "save",
+          "uk": "seɪv",
+          "us": "seɪv"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "crossed",
+          "uk": "krɒst",
+          "us": "krɔːst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "frozen",
+          "uk": "ˈfrəʊzn",
+          "us": "ˈfroʊzn"
+        },
+        {
+          "word": "bay",
+          "uk": "beɪ",
+          "us": "beɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The ice broke, and he fell into the freezing water.",
+      "vietnamese": "Băng vỡ, và ông rơi xuống làn nước buốt giá.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-11.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-11.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "ice",
+          "uk": "aɪs",
+          "us": "aɪs"
+        },
+        {
+          "word": "broke",
+          "uk": "brəʊk",
+          "us": "broʊk"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "fell",
+          "uk": "fel",
+          "us": "fel"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "freezing",
+          "uk": "ˈfriːzɪŋ",
+          "us": "ˈfriːzɪŋ"
+        },
+        {
+          "word": "water",
+          "uk": "ˈwɔːtə",
+          "us": "ˈwɑːt̬ɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "He climbed onto a piece of ice with his dogs and floated out to sea.",
+      "vietnamese": "Ông trèo lên một tảng băng cùng đàn chó và trôi ra biển.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-12.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-12.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "He",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "climbed",
+          "uk": "klaɪmd",
+          "us": "klaɪmd"
+        },
+        {
+          "word": "onto",
+          "uk": "ˈɒntə",
+          "us": "ˈɑːntə"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "piece",
+          "uk": "piːs",
+          "us": "piːs"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "ice",
+          "uk": "aɪs",
+          "us": "aɪs"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "dogs",
+          "uk": "dɒɡz",
+          "us": "dɔːɡz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "floated",
+          "uk": "ˈfləʊtɪd",
+          "us": "ˈfloʊtɪd"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "sea",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "To stay alive, he had to kill three of the dogs and wear their skins.",
+      "vietnamese": "Để sống sót, ông phải giết ba con chó và khoác da của chúng.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-13.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-13.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "three",
+          "spelling": "3"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "To",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "stay",
+          "uk": "steɪ",
+          "us": "steɪ"
+        },
+        {
+          "word": "alive",
+          "uk": "əˈlaɪv",
+          "us": "əˈlaɪv"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "kill",
+          "uk": "kɪl",
+          "us": "kɪl"
+        },
+        {
+          "word": "three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "dogs",
+          "uk": "dɒɡz",
+          "us": "dɔːɡz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "wear",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "skins",
+          "uk": "skɪnz",
+          "us": "skɪnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The next morning, some brave men rowed out and saved him.",
+      "vietnamese": "Sáng hôm sau, mấy người đàn ông dũng cảm chèo thuyền ra cứu ông.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-14.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-14.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "brave",
+          "uk": "breɪv",
+          "us": "breɪv"
+        },
+        {
+          "word": "men",
+          "uk": "men",
+          "us": "men"
+        },
+        {
+          "word": "rowed",
+          "uk": "rəʊd",
+          "us": "roʊd"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "saved",
+          "uk": "seɪvd",
+          "us": "seɪvd"
+        },
+        {
+          "word": "him",
+          "uk": "hɪm",
+          "us": "hɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "He never forgot the animals that had died for him.",
+      "vietnamese": "Ông không bao giờ quên những con vật đã chết vì mình.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-15.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-15.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "He",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "forgot",
+          "uk": "fəˈɡɒt",
+          "us": "fɚˈɡɑːt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "animals",
+          "uk": "ˈænɪməlz",
+          "us": "ˈænɪməlz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "died",
+          "uk": "daɪd",
+          "us": "daɪd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "him",
+          "uk": "hɪm",
+          "us": "hɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Grenfell wrote books and gave talks to raise money for his work.",
+      "vietnamese": "Grenfell viết sách và đi nói chuyện để gây quỹ cho công việc của mình.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-16.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-16.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Grenfell",
+          "uk": "ˈɡrenfel",
+          "us": "ˈɡrenfel"
+        },
+        {
+          "word": "wrote",
+          "uk": "rəʊt",
+          "us": "roʊt"
+        },
+        {
+          "word": "books",
+          "uk": "bʊks",
+          "us": "bʊks"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "gave",
+          "uk": "ɡeɪv",
+          "us": "ɡeɪv"
+        },
+        {
+          "word": "talks",
+          "uk": "tɔːks",
+          "us": "tɔːks"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "raise",
+          "uk": "reɪz",
+          "us": "reɪz"
+        },
+        {
+          "word": "money",
+          "uk": "ˈmʌni",
+          "us": "ˈmʌni"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Nurses, teachers and students came to help him without pay.",
+      "vietnamese": "Y tá, giáo viên và sinh viên đến giúp ông mà không nhận lương.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-17.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-17.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Nurses",
+          "uk": "ˈnɜːsɪz",
+          "us": "ˈnɝːsɪz"
+        },
+        {
+          "word": "teachers",
+          "uk": "ˈtiːtʃəz",
+          "us": "ˈtiːtʃərz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "students",
+          "uk": "ˈstjuːdnts",
+          "us": "ˈstuːdnts"
+        },
+        {
+          "word": "came",
+          "uk": "keɪm",
+          "us": "keɪm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "him",
+          "uk": "hɪm",
+          "us": "hɪm"
+        },
+        {
+          "word": "without",
+          "uk": "wɪˈðaʊt",
+          "us": "wɪˈðaʊt"
+        },
+        {
+          "word": "pay",
+          "uk": "peɪ",
+          "us": "peɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "When he died in 1940, the coast had become a healthier place.",
+      "vietnamese": "Khi ông mất năm 1940, vùng bờ biển ấy đã trở thành một nơi khỏe mạnh hơn.",
+      "audio": {
+        "uk": "dictation/short-stories/248-medical-missionary/uk-18.mp3",
+        "us": "dictation/short-stories/248-medical-missionary/us-18.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "1940",
+          "spelling": "nineteen forty"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "died",
+          "uk": "daɪd",
+          "us": "daɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "coast",
+          "uk": "kəʊst",
+          "us": "koʊst"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "become",
+          "uk": "bɪˈkʌm",
+          "us": "bɪˈkʌm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "healthier",
+          "uk": "ˈhelθiə",
+          "us": "ˈhelθiər"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        }
+      ]
+    }
+  ]
+}
