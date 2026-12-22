@@ -1,0 +1,730 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 30 - Bài nói ngắn 7",
+  "description": "Nhân viên công ty du lịch gọi lại báo cho khách các lựa chọn chuyến bay gấp đi London.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Philip",
+      "voice": "male",
+      "english": "Hello, Mrs. Dickinson.",
+      "vietnamese": "Chào bà Dickinson.",
+      "audio": "dictation/toeic/practice-30-short-talk-7/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "Mrs",
+          "uk": "ˈmɪsɪz",
+          "us": "ˈmɪsɪz"
+        },
+        {
+          "word": "Dickinson",
+          "uk": "ˈdɪkɪnsn",
+          "us": "ˈdɪkɪnsn"
+        }
+      ]
+    },
+    {
+      "speaker": "Philip",
+      "voice": "male",
+      "english": "This is Philip from Global Getaways returning your call about a last-minute flight to London tomorrow.",
+      "vietnamese": "Tôi là Philip ở Global Getaways, gọi lại cho bà về chuyến bay gấp đi London ngày mai.",
+      "audio": "dictation/toeic/practice-30-short-talk-7/02.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Philip",
+          "uk": "ˈfɪlɪp",
+          "us": "ˈfɪlɪp"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Global",
+          "uk": "ˈɡləʊbl",
+          "us": "ˈɡloʊbl"
+        },
+        {
+          "word": "Getaways",
+          "uk": "ˈɡetəweɪz",
+          "us": "ˈɡetəweɪz"
+        },
+        {
+          "word": "returning",
+          "uk": "rɪˈtɜːnɪŋ",
+          "us": "rɪˈtɝːnɪŋ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "minute",
+          "uk": "ˈmɪnɪt",
+          "us": "ˈmɪnɪt"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Philip",
+      "voice": "male",
+      "english": "Unfortunately, there are only two options available.",
+      "vietnamese": "Rất tiếc là chỉ còn hai lựa chọn.",
+      "audio": "dictation/toeic/practice-30-short-talk-7/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Unfortunately",
+          "uk": "ʌnˈfɔːtʃənətli",
+          "us": "ʌnˈfɔːrtʃənətli"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "options",
+          "uk": "ˈɒpʃnz",
+          "us": "ˈɑːpʃnz"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Philip",
+      "voice": "male",
+      "english": "The first is a direct flight that takes off at 9 pm and lands at 10 am local time.",
+      "vietnamese": "Lựa chọn thứ nhất là chuyến bay thẳng cất cánh lúc 9 giờ tối và hạ cánh lúc 10 giờ sáng giờ địa phương.",
+      "audio": "dictation/toeic/practice-30-short-talk-7/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        },
+        {
+          "phrase": "9",
+          "spelling": "nine"
+        },
+        {
+          "phrase": "10",
+          "spelling": "ten"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "direct",
+          "uk": "dəˈrekt",
+          "us": "dəˈrekt"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "takes",
+          "uk": "teɪks",
+          "us": "teɪks"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "lands",
+          "uk": "lændz",
+          "us": "lændz"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "local",
+          "uk": "ˈləʊkl",
+          "us": "ˈloʊkl"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Philip",
+      "voice": "male",
+      "english": "The second option is a flight leaving at 3 pm with a two-hour layover in Los Angeles,",
+      "vietnamese": "Lựa chọn thứ hai là chuyến bay khởi hành lúc 3 giờ chiều, quá cảnh hai tiếng ở Los Angeles,",
+      "audio": "dictation/toeic/practice-30-short-talk-7/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "3",
+          "spelling": "three"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "second",
+          "uk": "ˈsekənd",
+          "us": "ˈsekənd"
+        },
+        {
+          "word": "option",
+          "uk": "ˈɒpʃn",
+          "us": "ˈɑːpʃn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "leaving",
+          "uk": "ˈliːvɪŋ",
+          "us": "ˈliːvɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hour",
+          "uk": "ˈaʊə",
+          "us": "ˈaʊər"
+        },
+        {
+          "word": "layover",
+          "uk": "ˈleɪəʊvə",
+          "us": "ˈleɪoʊvɚ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Los",
+          "uk": "lɒs",
+          "us": "lɔːs"
+        },
+        {
+          "word": "Angeles",
+          "uk": "ˈændʒəliːz",
+          "us": "ˈændʒələs"
+        }
+      ]
+    },
+    {
+      "speaker": "Philip",
+      "voice": "male",
+      "english": "arriving in London at 5 am.",
+      "vietnamese": "đến London lúc 5 giờ sáng.",
+      "audio": "dictation/toeic/practice-30-short-talk-7/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "5",
+          "spelling": "five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "arriving",
+          "uk": "əˈraɪvɪŋ",
+          "us": "əˈraɪvɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        }
+      ]
+    },
+    {
+      "speaker": "Philip",
+      "voice": "male",
+      "english": "I understand these times aren't what you were hoping for,",
+      "vietnamese": "Tôi hiểu những giờ này không như bà mong muốn,",
+      "audio": "dictation/toeic/practice-30-short-talk-7/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "aren't",
+          "spelling": "are not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "understand",
+          "uk": "ˌʌndəˈstænd",
+          "us": "ˌʌndərˈstænd"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "times",
+          "uk": "taɪmz",
+          "us": "taɪmz"
+        },
+        {
+          "word": "aren't",
+          "uk": "ɑːnt",
+          "us": "ɑːrnt"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "hoping",
+          "uk": "ˈhəʊpɪŋ",
+          "us": "ˈhoʊpɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Philip",
+      "voice": "male",
+      "english": "especially given your preference for a morning departure,",
+      "vietnamese": "nhất là khi bà thích khởi hành vào buổi sáng,",
+      "audio": "dictation/toeic/practice-30-short-talk-7/08.mp3",
+      "pronunciations": [
+        {
+          "word": "especially",
+          "uk": "ɪˈspeʃəli",
+          "us": "ɪˈspeʃəli"
+        },
+        {
+          "word": "given",
+          "uk": "ˈɡɪvn",
+          "us": "ˈɡɪvn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "preference",
+          "uk": "ˈprefrəns",
+          "us": "ˈprefrəns"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "departure",
+          "uk": "dɪˈpɑːtʃə",
+          "us": "dɪˈpɑːrtʃər"
+        }
+      ]
+    },
+    {
+      "speaker": "Philip",
+      "voice": "male",
+      "english": "but these are the best I could find at such short notice.",
+      "vietnamese": "nhưng đây là những chuyến tốt nhất tôi tìm được trong thời gian gấp như vậy.",
+      "audio": "dictation/toeic/practice-30-short-talk-7/09.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "short",
+          "uk": "ʃɔːt",
+          "us": "ʃɔːrt"
+        },
+        {
+          "word": "notice",
+          "uk": "ˈnəʊtɪs",
+          "us": "ˈnoʊtɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Philip",
+      "voice": "male",
+      "english": "I'll be in a meeting until 1 pm,",
+      "vietnamese": "Tôi sẽ họp đến 1 giờ chiều,",
+      "audio": "dictation/toeic/practice-30-short-talk-7/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        },
+        {
+          "phrase": "1",
+          "spelling": "one"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Philip",
+      "voice": "male",
+      "english": "so please get back to me anytime afterwards to confirm which flight you'd like to book.",
+      "vietnamese": "nên sau giờ đó bà cứ gọi lại cho tôi bất cứ lúc nào để xác nhận bà muốn đặt chuyến nào.",
+      "audio": "dictation/toeic/practice-30-short-talk-7/11.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "anytime",
+          "uk": "ˈenitaɪm",
+          "us": "ˈenitaɪm"
+        },
+        {
+          "word": "afterwards",
+          "uk": "ˈɑːftəwədz",
+          "us": "ˈæftərwərdz"
+        },
+        {
+          "word": "confirm",
+          "uk": "kənˈfɜːm",
+          "us": "kənˈfɜːrm"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "you'd",
+          "uk": "juːd",
+          "us": "juːd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "book",
+          "uk": "bʊk",
+          "us": "bʊk"
+        }
+      ]
+    }
+  ]
+}
