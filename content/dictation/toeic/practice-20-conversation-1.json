@@ -1,0 +1,929 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 20 - Hội thoại 1",
+  "description": "Hai đồng nghiệp không gửi được email vì sự cố mạng khi sắp đến hạn chót.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "female",
+      "english": "Billy, are you able to send emails?",
+      "vietnamese": "Billy, anh gửi email được không?",
+      "audio": "dictation/toeic/practice-20-conversation-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Billy",
+          "uk": "ˈbɪli",
+          "us": "ˈbɪli"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "emails",
+          "uk": "ˈiːmeɪlz",
+          "us": "ˈiːmeɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "female",
+      "english": "I can't connect to my account.",
+      "vietnamese": "Tôi không kết nối được tài khoản.",
+      "audio": "dictation/toeic/practice-20-conversation-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "connect",
+          "uk": "kəˈnekt",
+          "us": "kəˈnekt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "account",
+          "uk": "əˈkaʊnt",
+          "us": "əˈkaʊnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Billy",
+      "voice": "male",
+      "english": "The same thing is happening to me!",
+      "vietnamese": "Tôi cũng bị y như vậy!",
+      "audio": "dictation/toeic/practice-20-conversation-1/03.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "happening",
+          "uk": "ˈhæpənɪŋ",
+          "us": "ˈhæpənɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Billy",
+      "voice": "male",
+      "english": "An error message keeps popping up that says \"Unable to connect\".",
+      "vietnamese": "Cứ hiện thông báo lỗi \"Không thể kết nối\".",
+      "audio": "dictation/toeic/practice-20-conversation-1/04.mp3",
+      "pronunciations": [
+        {
+          "word": "An",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "error",
+          "uk": "ˈerə",
+          "us": "ˈerər"
+        },
+        {
+          "word": "message",
+          "uk": "ˈmesɪdʒ",
+          "us": "ˈmesɪdʒ"
+        },
+        {
+          "word": "keeps",
+          "uk": "kiːps",
+          "us": "kiːps"
+        },
+        {
+          "word": "popping",
+          "uk": "ˈpɒpɪŋ",
+          "us": "ˈpɑːpɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "says",
+          "uk": "sez",
+          "us": "sez"
+        },
+        {
+          "word": "Unable",
+          "uk": "ʌnˈeɪbl",
+          "us": "ʌnˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "connect",
+          "uk": "kəˈnekt",
+          "us": "kəˈnekt"
+        }
+      ]
+    },
+    {
+      "speaker": "Billy",
+      "voice": "male",
+      "english": "I just called down to the IT Department.",
+      "vietnamese": "Tôi vừa gọi xuống phòng IT.",
+      "audio": "dictation/toeic/practice-20-conversation-1/05.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "IT",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "Department",
+          "uk": "dɪˈpɑːtmənt",
+          "us": "dɪˈpɑːrtmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Billy",
+      "voice": "male",
+      "english": "The technician explained that sometimes there are outages and they are controlled locally.",
+      "vietnamese": "Kỹ thuật viên giải thích là đôi khi có sự cố mất kết nối và nó chỉ xảy ra trong khu vực này.",
+      "audio": "dictation/toeic/practice-20-conversation-1/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they are",
+          "spelling": "they're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "technician",
+          "uk": "tekˈnɪʃn",
+          "us": "tekˈnɪʃn"
+        },
+        {
+          "word": "explained",
+          "uk": "ɪkˈspleɪnd",
+          "us": "ɪkˈspleɪnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "sometimes",
+          "uk": "ˈsʌmtaɪmz",
+          "us": "ˈsʌmtaɪmz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "outages",
+          "uk": "ˈaʊtɪdʒɪz",
+          "us": "ˈaʊtɪdʒɪz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "controlled",
+          "uk": "kənˈtrəʊld",
+          "us": "kənˈtroʊld"
+        },
+        {
+          "word": "locally",
+          "uk": "ˈləʊkəli",
+          "us": "ˈloʊkəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Billy",
+      "voice": "male",
+      "english": "It should be fixed by tomorrow,",
+      "vietnamese": "Chắc mai sẽ sửa xong,",
+      "audio": "dictation/toeic/practice-20-conversation-1/07.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "fixed",
+          "uk": "fɪkst",
+          "us": "fɪkst"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Billy",
+      "voice": "male",
+      "english": "but if we go off campus, the problem should be fixed.",
+      "vietnamese": "nhưng nếu mình ra khỏi khuôn viên công ty thì sẽ không bị lỗi.",
+      "audio": "dictation/toeic/practice-20-conversation-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "campus",
+          "uk": "ˈkæmpəs",
+          "us": "ˈkæmpəs"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "fixed",
+          "uk": "fɪkst",
+          "us": "fɪkst"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "female",
+      "english": "Well, that doesn't help me.",
+      "vietnamese": "Vậy thì chẳng giúp gì được tôi.",
+      "audio": "dictation/toeic/practice-20-conversation-1/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "doesn't",
+          "spelling": "does not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "doesn't",
+          "uk": "ˈdʌznt",
+          "us": "ˈdʌzənt"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "female",
+      "english": "I have a deadline coming up in ten minutes.",
+      "vietnamese": "Mười phút nữa là đến hạn chót của tôi rồi.",
+      "audio": "dictation/toeic/practice-20-conversation-1/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        },
+        {
+          "phrase": "ten",
+          "spelling": "10"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "deadline",
+          "uk": "ˈdedlaɪn",
+          "us": "ˈdedlaɪn"
+        },
+        {
+          "word": "coming",
+          "uk": "ˈkʌmɪŋ",
+          "us": "ˈkʌmɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "ten",
+          "uk": "ten",
+          "us": "ten"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "female",
+      "english": "My client is not going to be happy.",
+      "vietnamese": "Khách hàng của tôi sẽ không vui đâu.",
+      "audio": "dictation/toeic/practice-20-conversation-1/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "is not",
+          "spelling": "isn't"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "client",
+          "uk": "ˈklaɪənt",
+          "us": "ˈklaɪənt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "happy",
+          "uk": "ˈhæpi",
+          "us": "ˈhæpi"
+        }
+      ]
+    },
+    {
+      "speaker": "Billy",
+      "voice": "male",
+      "english": "Oh no.",
+      "vietnamese": "Ôi không.",
+      "audio": "dictation/toeic/practice-20-conversation-1/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Billy",
+      "voice": "male",
+      "english": "Can you call the client to explain?",
+      "vietnamese": "Chị gọi giải thích cho khách được không?",
+      "audio": "dictation/toeic/practice-20-conversation-1/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "client",
+          "uk": "ˈklaɪənt",
+          "us": "ˈklaɪənt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "explain",
+          "uk": "ɪkˈspleɪn",
+          "us": "ɪkˈspleɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "female",
+      "english": "That's a good idea.",
+      "vietnamese": "Ý hay đấy.",
+      "audio": "dictation/toeic/practice-20-conversation-1/14.mp3",
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "idea",
+          "uk": "aɪˈdɪə",
+          "us": "aɪˈdiːə"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "female",
+      "english": "I will still need to send this email out.",
+      "vietnamese": "Nhưng tôi vẫn phải gửi email này đi.",
+      "audio": "dictation/toeic/practice-20-conversation-1/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Billy",
+      "voice": "male",
+      "english": "You should call them and then go to the coffee shop across the street.",
+      "vietnamese": "Chị gọi cho họ rồi sang quán cà phê bên kia đường.",
+      "audio": "dictation/toeic/practice-20-conversation-1/16.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "coffee",
+          "uk": "ˈkɒfi",
+          "us": "ˈkɔːfi"
+        },
+        {
+          "word": "shop",
+          "uk": "ʃɒp",
+          "us": "ʃɑːp"
+        },
+        {
+          "word": "across",
+          "uk": "əˈkrɒs",
+          "us": "əˈkrɔːs"
+        },
+        {
+          "word": "street",
+          "uk": "striːt",
+          "us": "striːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Billy",
+      "voice": "male",
+      "english": "You should be able to connect there,",
+      "vietnamese": "Ở đó chắc chị kết nối được,",
+      "audio": "dictation/toeic/practice-20-conversation-1/17.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "connect",
+          "uk": "kəˈnekt",
+          "us": "kəˈnekt"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Billy",
+      "voice": "male",
+      "english": "and then you will only be a few minutes behind schedule.",
+      "vietnamese": "và chị sẽ chỉ chậm vài phút thôi.",
+      "audio": "dictation/toeic/practice-20-conversation-1/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you will",
+          "spelling": "you'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        },
+        {
+          "word": "behind",
+          "uk": "bɪˈhaɪnd",
+          "us": "bɪˈhaɪnd"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        }
+      ]
+    }
+  ]
+}
