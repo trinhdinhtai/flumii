@@ -1,0 +1,839 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 18 - Hội thoại 7",
+  "description": "Một khách tìm mua bộ cọ vẽ cho người mới và được gói quà miễn phí.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Welcome to Chapman Store.",
+      "vietnamese": "Chào mừng chị đến với cửa hàng Chapman.",
+      "audio": "dictation/toeic/practice-18-conversation-7/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Chapman",
+          "uk": "ˈtʃæpmən",
+          "us": "ˈtʃæpmən"
+        },
+        {
+          "word": "Store",
+          "uk": "stɔː",
+          "us": "stɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Is there anything that I can help you with today?",
+      "vietnamese": "Hôm nay tôi có thể giúp gì cho chị?",
+      "audio": "dictation/toeic/practice-18-conversation-7/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Hi, I'm looking for paintbrushes for my nephew.",
+      "vietnamese": "Chào anh, tôi đang tìm cọ vẽ cho cháu trai.",
+      "audio": "dictation/toeic/practice-18-conversation-7/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "paintbrushes",
+          "uk": "ˈpeɪntbrʌʃɪz",
+          "us": "ˈpeɪntbrʌʃɪz"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "nephew",
+          "uk": "ˈnefjuː",
+          "us": "ˈnefjuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Do you mean those with large handles for kids?",
+      "vietnamese": "Ý chị là loại cán to dành cho trẻ em à?",
+      "audio": "dictation/toeic/practice-18-conversation-7/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "mean",
+          "uk": "miːn",
+          "us": "miːn"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "large",
+          "uk": "lɑːdʒ",
+          "us": "lɑːrdʒ"
+        },
+        {
+          "word": "handles",
+          "uk": "ˈhændlz",
+          "us": "ˈhændlz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "kids",
+          "uk": "kɪdz",
+          "us": "kɪdz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Hmm... I'm not sure if we have them in stock.",
+      "vietnamese": "Hừm... Tôi không chắc mình còn hàng không.",
+      "audio": "dictation/toeic/practice-18-conversation-7/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "we have",
+          "spelling": "we've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hmm",
+          "uk": "hm",
+          "us": "hm"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "stock",
+          "uk": "stɒk",
+          "us": "stɑːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Not really, no.",
+      "vietnamese": "Không hẳn vậy.",
+      "audio": "dictation/toeic/practice-18-conversation-7/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "It's more of a paintbrush set for beginners.",
+      "vietnamese": "Đúng hơn là một bộ cọ vẽ cho người mới học.",
+      "audio": "dictation/toeic/practice-18-conversation-7/07.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "paintbrush",
+          "uk": "ˈpeɪntbrʌʃ",
+          "us": "ˈpeɪntbrʌʃ"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "beginners",
+          "uk": "bɪˈɡɪnəz",
+          "us": "bɪˈɡɪnərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "As far as I know, we only have those sets for professionals.",
+      "vietnamese": "Theo tôi biết, chúng tôi chỉ có bộ dành cho người chuyên nghiệp.",
+      "audio": "dictation/toeic/practice-18-conversation-7/08.mp3",
+      "pronunciations": [
+        {
+          "word": "As",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "far",
+          "uk": "fɑː",
+          "us": "fɑːr"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "sets",
+          "uk": "sets",
+          "us": "sets"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "professionals",
+          "uk": "prəˈfeʃənlz",
+          "us": "prəˈfeʃənlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "But let me check in the back.",
+      "vietnamese": "Nhưng để tôi vào kho xem.",
+      "audio": "dictation/toeic/practice-18-conversation-7/09.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Hey, John, do we have beginner paintbrush kits?",
+      "vietnamese": "Này John, mình có bộ cọ vẽ cho người mới không?",
+      "audio": "dictation/toeic/practice-18-conversation-7/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we have",
+          "spelling": "we've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hey",
+          "uk": "heɪ",
+          "us": "heɪ"
+        },
+        {
+          "word": "John",
+          "uk": "dʒɒn",
+          "us": "dʒɑːn"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "beginner",
+          "uk": "bɪˈɡɪnə",
+          "us": "bɪˈɡɪnər"
+        },
+        {
+          "word": "paintbrush",
+          "uk": "ˈpeɪntbrʌʃ",
+          "us": "ˈpeɪntbrʌʃ"
+        },
+        {
+          "word": "kits",
+          "uk": "kɪts",
+          "us": "kɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "John",
+      "voice": "male",
+      "english": "Yeah, we do, but not on this floor.",
+      "vietnamese": "Có, nhưng không ở tầng này.",
+      "audio": "dictation/toeic/practice-18-conversation-7/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "floor",
+          "uk": "flɔː",
+          "us": "flɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "John",
+      "voice": "male",
+      "english": "I think they're in the basement.",
+      "vietnamese": "Tôi nghĩ chúng ở tầng hầm.",
+      "audio": "dictation/toeic/practice-18-conversation-7/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "basement",
+          "uk": "ˈbeɪsmənt",
+          "us": "ˈbeɪsmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "John",
+      "voice": "male",
+      "english": "Let me show you.",
+      "vietnamese": "Để tôi chỉ chị.",
+      "audio": "dictation/toeic/practice-18-conversation-7/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Fantastic.",
+      "vietnamese": "Tuyệt quá.",
+      "audio": "dictation/toeic/practice-18-conversation-7/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Fantastic",
+          "uk": "fænˈtæstɪk",
+          "us": "fænˈtæstɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Is there any way I can get them gift-wrapped?",
+      "vietnamese": "Có cách nào gói quà giúp tôi không?",
+      "audio": "dictation/toeic/practice-18-conversation-7/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "gift",
+          "uk": "ɡɪft",
+          "us": "ɡɪft"
+        },
+        {
+          "word": "wrapped",
+          "uk": "ræpt",
+          "us": "ræpt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "I'm pretty bad at that.",
+      "vietnamese": "Tôi gói dở lắm.",
+      "audio": "dictation/toeic/practice-18-conversation-7/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "pretty",
+          "uk": "ˈprɪti",
+          "us": "ˈprɪti"
+        },
+        {
+          "word": "bad",
+          "uk": "bæd",
+          "us": "bæd"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "John",
+      "voice": "male",
+      "english": "Actually, the gift-wrapping service comes free with any purchase at our store.",
+      "vietnamese": "Thật ra dịch vụ gói quà được miễn phí với mọi đơn hàng ở cửa hàng chúng tôi.",
+      "audio": "dictation/toeic/practice-18-conversation-7/17.mp3",
+      "pronunciations": [
+        {
+          "word": "Actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "gift",
+          "uk": "ɡɪft",
+          "us": "ɡɪft"
+        },
+        {
+          "word": "wrapping",
+          "uk": "ˈræpɪŋ",
+          "us": "ˈræpɪŋ"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "comes",
+          "uk": "kʌmz",
+          "us": "kʌmz"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "purchase",
+          "uk": "ˈpɜːtʃəs",
+          "us": "ˈpɝːtʃəs"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "store",
+          "uk": "stɔː",
+          "us": "stɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "That's awesome. Thanks!",
+      "vietnamese": "Tuyệt vời. Cảm ơn anh!",
+      "audio": "dictation/toeic/practice-18-conversation-7/18.mp3",
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "awesome",
+          "uk": "ˈɔːsəm",
+          "us": "ˈɔːsəm"
+        },
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        }
+      ]
+    }
+  ]
+}
