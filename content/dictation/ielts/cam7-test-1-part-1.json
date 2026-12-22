@@ -1,0 +1,4702 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 7 - Đề 1 - Phần 1",
+  "description": "Một phụ nữ gọi đến quầy thông tin giao thông ở sân bay Toronto hỏi cách đến một thị trấn và đặt chỗ xe.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Hello, this is Land Transport Information at Toronto Airport.",
+      "vietnamese": "Xin chào, đây là quầy Thông tin Giao thông Mặt đất tại sân bay Toronto.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Land",
+          "uk": "lænd",
+          "us": "lænd"
+        },
+        {
+          "word": "Transport",
+          "uk": "ˈtrænspɔːt",
+          "us": "ˈtrænspɔːrt"
+        },
+        {
+          "word": "Information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "Toronto",
+          "uk": "təˈrɒntəʊ",
+          "us": "təˈrɑːntoʊ"
+        },
+        {
+          "word": "Airport",
+          "uk": "ˈeəpɔːt",
+          "us": "ˈerpɔːrt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "How may I help you?",
+      "vietnamese": "Tôi có thể giúp gì cho chị?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Oh, good morning.",
+      "vietnamese": "À, chào buổi sáng.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "I'm flying to Toronto Airport next week, and I need to get to a town called um, Milton.",
+      "vietnamese": "Tuần sau tôi sẽ bay đến sân bay Toronto và tôi cần đến một thị trấn tên là, ừm, Milton.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "flying",
+          "uk": "ˈflaɪɪŋ",
+          "us": "ˈflaɪɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Toronto",
+          "uk": "təˈrɒntəʊ",
+          "us": "təˈrɑːntoʊ"
+        },
+        {
+          "word": "Airport",
+          "uk": "ˈeəpɔːt",
+          "us": "ˈerpɔːrt"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "um",
+          "uk": "ʌm",
+          "us": "ʌm"
+        },
+        {
+          "word": "Milton",
+          "uk": "ˈmɪltən",
+          "us": "ˈmɪltən"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Could you tell me how I can get there?",
+      "vietnamese": "Anh có thể cho tôi biết làm thế nào để đến đó không?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Milton, did you say?",
+      "vietnamese": "Milton phải không chị?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Milton",
+          "uk": "ˈmɪltən",
+          "us": "ˈmɪltən"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Let me see.",
+      "vietnamese": "Để tôi xem.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I think that's about 150 miles southwest of here.",
+      "vietnamese": "Tôi nghĩ chỗ đó cách đây khoảng 150 dặm về phía tây nam.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "miles",
+          "uk": "maɪlz",
+          "us": "maɪlz"
+        },
+        {
+          "word": "southwest",
+          "uk": "ˌsaʊθˈwest",
+          "us": "ˌsaʊθˈwest"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "In fact, it's 147 miles to be exact,",
+      "vietnamese": "Thật ra, chính xác là 147 dặm,",
+      "audio": "dictation/ielts/cam7-test-1-part-1/09.mp3",
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "fact",
+          "uk": "fækt",
+          "us": "fækt"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "miles",
+          "uk": "maɪlz",
+          "us": "maɪlz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "exact",
+          "uk": "ɪɡˈzækt",
+          "us": "ɪɡˈzækt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "so it'll take you at least - say, three to four hours by road.",
+      "vietnamese": "nên đi đường bộ chị sẽ mất ít nhất, chẳng hạn, ba đến bốn tiếng.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it'll",
+          "spelling": "it will"
+        },
+        {
+          "phrase": "three",
+          "spelling": "3"
+        },
+        {
+          "phrase": "four",
+          "spelling": "4"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it'll",
+          "uk": "ˈɪtl",
+          "us": "ˈɪtl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "least",
+          "uk": "liːst",
+          "us": "liːst"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "four",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "road",
+          "uk": "rəʊd",
+          "us": "roʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Wow! Is it as far as that?",
+      "vietnamese": "Trời! Xa đến vậy sao?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Wow",
+          "uk": "waʊ",
+          "us": "waʊ"
+        },
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "far",
+          "uk": "fɑː",
+          "us": "fɑːr"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Yes, I'm afraid so.",
+      "vietnamese": "Vâng, e là vậy.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "afraid",
+          "uk": "əˈfreɪd",
+          "us": "əˈfreɪd"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "But you have a number of options to get you there",
+      "vietnamese": "Nhưng chị có một vài lựa chọn để đến đó",
+      "audio": "dictation/ielts/cam7-test-1-part-1/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "options",
+          "uk": "ˈɒpʃnz",
+          "us": "ˈɑːpʃnz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "and you can always rent a car right here at the airport, of course.",
+      "vietnamese": "và tất nhiên chị luôn có thể thuê xe ô tô ngay tại sân bay này.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/14.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "rent",
+          "uk": "rent",
+          "us": "rent"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "car",
+          "uk": "kɑː",
+          "us": "kɑːr"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "airport",
+          "uk": "ˈeəpɔːt",
+          "us": "ˈerpɔːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Right.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Well, I don't really want to drive myself, so...",
+      "vietnamese": "À, tôi không muốn tự lái xe lắm, nên...",
+      "audio": "dictation/ielts/cam7-test-1-part-1/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        },
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "drive",
+          "uk": "draɪv",
+          "us": "draɪv"
+        },
+        {
+          "word": "myself",
+          "uk": "maɪˈself",
+          "us": "maɪˈself"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "I'd like more information about public transport.",
+      "vietnamese": "Tôi muốn biết thêm thông tin về phương tiện công cộng.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/17.mp3",
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "public",
+          "uk": "ˈpʌblɪk",
+          "us": "ˈpʌblɪk"
+        },
+        {
+          "word": "transport",
+          "uk": "ˈtrænspɔːt",
+          "us": "ˈtrænspɔːrt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "OK.",
+      "vietnamese": "Được.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "In that case the quickest and most comfortable is a cab",
+      "vietnamese": "Nếu vậy thì nhanh và thoải mái nhất là đi taxi",
+      "audio": "dictation/ielts/cam7-test-1-part-1/19.mp3",
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "case",
+          "uk": "keɪs",
+          "us": "keɪs"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "quickest",
+          "uk": "ˈkwɪkɪst",
+          "us": "ˈkwɪkɪst"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "comfortable",
+          "uk": "ˈkʌmftəbl",
+          "us": "ˈkʌmftərbl"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "cab",
+          "uk": "kæb",
+          "us": "kæb"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "and of course there are always plenty available.",
+      "vietnamese": "và tất nhiên lúc nào cũng có rất nhiều xe sẵn.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/20.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "plenty",
+          "uk": "ˈplenti",
+          "us": "ˈplenti"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "But it'll cost you.",
+      "vietnamese": "Nhưng sẽ tốn tiền đấy.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/21.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it'll",
+          "spelling": "it will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it'll",
+          "uk": "ˈɪtl",
+          "us": "ˈɪtl"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "You can also take a Greyhound bus or there's an Airport Shuttle Service to Milton.",
+      "vietnamese": "Chị cũng có thể đi xe buýt Greyhound, hoặc có Dịch vụ Xe đưa đón Sân bay đi Milton.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/22.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "Greyhound",
+          "uk": "ˈɡreɪhaʊnd",
+          "us": "ˈɡreɪhaʊnd"
+        },
+        {
+          "word": "bus",
+          "uk": "bʌs",
+          "us": "bʌs"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "Airport",
+          "uk": "ˈeəpɔːt",
+          "us": "ˈerpɔːrt"
+        },
+        {
+          "word": "Shuttle",
+          "uk": "ˈʃʌtl",
+          "us": "ˈʃʌtl"
+        },
+        {
+          "word": "Service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Milton",
+          "uk": "ˈmɪltən",
+          "us": "ˈmɪltən"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Uh, I think for that kind of distance a cab would be way beyond my budget.",
+      "vietnamese": "Ừm, tôi nghĩ với quãng đường như vậy thì taxi vượt xa ngân sách của tôi.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/23.mp3",
+      "pronunciations": [
+        {
+          "word": "Uh",
+          "uk": "ʌ",
+          "us": "ʌ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "kind",
+          "uk": "kaɪnd",
+          "us": "kaɪnd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "distance",
+          "uk": "ˈdɪstəns",
+          "us": "ˈdɪstəns"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "cab",
+          "uk": "kæb",
+          "us": "kæb"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "beyond",
+          "uk": "bɪˈjɒnd",
+          "us": "bɪˈjɑːnd"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "budget",
+          "uk": "ˈbʌdʒɪt",
+          "us": "ˈbʌdʒɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "But the bus sounds OK.",
+      "vietnamese": "Nhưng xe buýt nghe có vẻ ổn.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/24.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bus",
+          "uk": "bʌs",
+          "us": "bʌs"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Can you tell me how much that would cost?",
+      "vietnamese": "Anh có thể cho tôi biết giá bao nhiêu không?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/25.mp3",
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Sure.",
+      "vietnamese": "Được chứ.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/26.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Let's see, that would be $15 one way,",
+      "vietnamese": "Để xem, giá là 15 đô la một chiều,",
+      "audio": "dictation/ielts/cam7-test-1-part-1/27.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$15",
+          "spelling": "15 dollars"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "or 27.50 return...",
+      "vietnamese": "hoặc 27,50 khứ hồi...",
+      "audio": "dictation/ielts/cam7-test-1-part-1/28.mp3",
+      "pronunciations": [
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "return",
+          "uk": "rɪˈtɜːn",
+          "us": "rɪˈtɝːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "that's on the Greyhound.",
+      "vietnamese": "đó là đi xe Greyhound.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Greyhound",
+          "uk": "ˈɡreɪhaʊnd",
+          "us": "ˈɡreɪhaʊnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Oh, that's quite cheap - great!",
+      "vietnamese": "Ồ, rẻ thật đấy, tuyệt quá!",
+      "audio": "dictation/ielts/cam7-test-1-part-1/30.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "cheap",
+          "uk": "tʃiːp",
+          "us": "tʃiːp"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Uh... but whereabouts does it stop in Milton?",
+      "vietnamese": "Ừm... nhưng xe dừng ở chỗ nào ở Milton?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/31.mp3",
+      "pronunciations": [
+        {
+          "word": "Uh",
+          "uk": "ʌ",
+          "us": "ʌ"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "whereabouts",
+          "uk": "ˌweərəˈbaʊts",
+          "us": "ˌwerəˈbaʊts"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "stop",
+          "uk": "stɒp",
+          "us": "stɑːp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Milton",
+          "uk": "ˈmɪltən",
+          "us": "ˈmɪltən"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "It goes directly from the airport here to the City Centre, and it's pretty fast.",
+      "vietnamese": "Xe đi thẳng từ sân bay đến trung tâm thành phố, và khá nhanh.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/32.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "goes",
+          "uk": "ɡəʊz",
+          "us": "ɡoʊz"
+        },
+        {
+          "word": "directly",
+          "uk": "dəˈrektli",
+          "us": "dəˈrektli"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "airport",
+          "uk": "ˈeəpɔːt",
+          "us": "ˈerpɔːrt"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "City",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "Centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "pretty",
+          "uk": "ˈprɪti",
+          "us": "ˈprɪti"
+        },
+        {
+          "word": "fast",
+          "uk": "fɑːst",
+          "us": "fæst"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "But you have to bear in mind that there is only one departure a day,",
+      "vietnamese": "Nhưng chị cần nhớ là mỗi ngày chỉ có một chuyến,",
+      "audio": "dictation/ielts/cam7-test-1-part-1/33.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        },
+        {
+          "phrase": "there is",
+          "spelling": "there's"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "bear",
+          "uk": "beə",
+          "us": "ber"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "mind",
+          "uk": "maɪnd",
+          "us": "maɪnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "departure",
+          "uk": "dɪˈpɑːtʃə",
+          "us": "dɪˈpɑːrtʃər"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "so it depends what time your flight gets in.",
+      "vietnamese": "nên còn tùy chuyến bay của chị đến lúc mấy giờ.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/34.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "depends",
+          "uk": "dɪˈpendz",
+          "us": "dɪˈpendz"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "gets",
+          "uk": "ɡets",
+          "us": "ɡets"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Oh, of course.",
+      "vietnamese": "Ồ, đúng rồi.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/35.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Hang on, we're due to get there at 11.30 am.",
+      "vietnamese": "Khoan đã, chúng tôi dự kiến đến nơi lúc 11 giờ 30 sáng.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/36.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hang",
+          "uk": "hæŋ",
+          "us": "hæŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Hmmm, too bad,",
+      "vietnamese": "Hừm, tiếc quá,",
+      "audio": "dictation/ielts/cam7-test-1-part-1/37.mp3",
+      "pronunciations": [
+        {
+          "word": "Hmmm",
+          "uk": "həm",
+          "us": "həm"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "bad",
+          "uk": "bæd",
+          "us": "bæd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "the bus leaves at 3.45,",
+      "vietnamese": "xe buýt chạy lúc 3 giờ 45,",
+      "audio": "dictation/ielts/cam7-test-1-part-1/38.mp3",
+      "pronunciations": [
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bus",
+          "uk": "bʌs",
+          "us": "bʌs"
+        },
+        {
+          "word": "leaves",
+          "uk": "liːvz",
+          "us": "liːvz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "so you would have quite a wait - more than 4 hours.",
+      "vietnamese": "nên chị sẽ phải chờ khá lâu, hơn 4 tiếng.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/39.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you would",
+          "spelling": "You'd"
+        },
+        {
+          "phrase": "4",
+          "spelling": "four"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "wait",
+          "uk": "weɪt",
+          "us": "weɪt"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Oh, I see.",
+      "vietnamese": "Ồ, tôi hiểu rồi.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/40.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Well, what about the shuttle you mentioned?",
+      "vietnamese": "Vậy còn xe đưa đón anh vừa nhắc thì sao?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/41.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "shuttle",
+          "uk": "ˈʃʌtl",
+          "us": "ˈʃʌtl"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "mentioned",
+          "uk": "ˈmenʃnd",
+          "us": "ˈmenʃnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "OK.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/42.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "That's the Airport Shuttle that will take you from the airport right to your hotel or private address.",
+      "vietnamese": "Đó là xe Đưa đón Sân bay, sẽ chở chị từ sân bay đến tận khách sạn hoặc nhà riêng.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/43.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        },
+        {
+          "phrase": "that will",
+          "spelling": "that'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Airport",
+          "uk": "ˈeəpɔːt",
+          "us": "ˈerpɔːrt"
+        },
+        {
+          "word": "Shuttle",
+          "uk": "ˈʃʌtl",
+          "us": "ˈʃʌtl"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "hotel",
+          "uk": "həʊˈtel",
+          "us": "hoʊˈtel"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "private",
+          "uk": "ˈpraɪvət",
+          "us": "ˈpraɪvət"
+        },
+        {
+          "word": "address",
+          "uk": "əˈdres",
+          "us": "əˈdres"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "It's a door-to-door service and it would suit you much better, because there's one every two hours.",
+      "vietnamese": "Đó là dịch vụ đưa đón tận nơi và sẽ hợp với chị hơn nhiều, vì cứ hai tiếng lại có một chuyến.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/44.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it would",
+          "spelling": "It'd"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "door",
+          "uk": "dɔː",
+          "us": "dɔːr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "suit",
+          "uk": "suːt",
+          "us": "suːt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "better",
+          "uk": "ˈbetə",
+          "us": "ˈbetər"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "So how much does that cost?",
+      "vietnamese": "Vậy giá bao nhiêu?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/45.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Let's see.",
+      "vietnamese": "Để tôi xem.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/46.mp3",
+      "pronunciations": [
+        {
+          "word": "Let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Yeah, that's $35 one way, $65 return,",
+      "vietnamese": "Vâng, giá là 35 đô la một chiều, 65 đô la khứ hồi,",
+      "audio": "dictation/ielts/cam7-test-1-part-1/47.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$35",
+          "spelling": "35 dollars"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        },
+        {
+          "phrase": "$65",
+          "spelling": "65 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "return",
+          "uk": "rɪˈtɜːn",
+          "us": "rɪˈtɝːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "so I guess it's a bit more expensive than the Greyhound.",
+      "vietnamese": "nên tôi đoán là đắt hơn xe Greyhound một chút.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/48.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "guess",
+          "uk": "ɡes",
+          "us": "ɡes"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "expensive",
+          "uk": "ɪkˈspensɪv",
+          "us": "ɪkˈspensɪv"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Greyhound",
+          "uk": "ˈɡreɪhaʊnd",
+          "us": "ˈɡreɪhaʊnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Oh, that doesn't sound too bad,",
+      "vietnamese": "Ồ, nghe cũng không tệ lắm,",
+      "audio": "dictation/ielts/cam7-test-1-part-1/49.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "doesn't",
+          "spelling": "does not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "doesn't",
+          "uk": "ˈdʌznt",
+          "us": "ˈdʌzənt"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "bad",
+          "uk": "bæd",
+          "us": "bæd"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "especially if it'll take me straight to the hotel.",
+      "vietnamese": "nhất là nếu xe đưa tôi thẳng đến khách sạn.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/50.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it'll",
+          "spelling": "it will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "especially",
+          "uk": "ɪˈspeʃəli",
+          "us": "ɪˈspeʃəli"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "it'll",
+          "uk": "ˈɪtl",
+          "us": "ˈɪtl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "straight",
+          "uk": "streɪt",
+          "us": "streɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "hotel",
+          "uk": "həʊˈtel",
+          "us": "hoʊˈtel"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "But you do need to reserve a seat.",
+      "vietnamese": "Nhưng chị cần đặt chỗ trước.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/51.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "reserve",
+          "uk": "rɪˈzɜːv",
+          "us": "rɪˈzɝːv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "seat",
+          "uk": "siːt",
+          "us": "siːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "OK,",
+      "vietnamese": "Được,",
+      "audio": "dictation/ielts/cam7-test-1-part-1/52.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "is it possible to make a booking right now? Through you?",
+      "vietnamese": "tôi có thể đặt chỗ ngay bây giờ không? Qua anh luôn?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/53.mp3",
+      "pronunciations": [
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "possible",
+          "uk": "ˈpɒsəbl",
+          "us": "ˈpɑːsəbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "booking",
+          "uk": "ˈbʊkɪŋ",
+          "us": "ˈbʊkɪŋ"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "Through",
+          "uk": "θruː",
+          "us": "θruː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Sure.",
+      "vietnamese": "Được chứ.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/54.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "OK, I just have to fill this form out for you.",
+      "vietnamese": "Vâng, tôi chỉ cần điền mẫu đơn này cho chị.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/55.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "fill",
+          "uk": "fɪl",
+          "us": "fɪl"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "form",
+          "uk": "fɔːm",
+          "us": "fɔːrm"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "So what date do you want to book this for?",
+      "vietnamese": "Vậy chị muốn đặt cho ngày nào?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/56.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "date",
+          "uk": "deɪt",
+          "us": "deɪt"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "book",
+          "uk": "bʊk",
+          "us": "bʊk"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "The 16th of October.",
+      "vietnamese": "Ngày 16 tháng Mười.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/57.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "16th",
+          "spelling": "sixteenth"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "16th",
+          "uk": "ˌsɪksˈtiːnθ",
+          "us": "ˌsɪksˈtiːnθ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "October",
+          "uk": "ɒkˈtəʊbə",
+          "us": "ɑːkˈtoʊbər"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Oh, oh, no, sorry, that's my departure date.",
+      "vietnamese": "Ồ, ôi không, xin lỗi, đó là ngày tôi khởi hành.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/58.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "departure",
+          "uk": "dɪˈpɑːtʃə",
+          "us": "dɪˈpɑːrtʃər"
+        },
+        {
+          "word": "date",
+          "uk": "deɪt",
+          "us": "deɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "I arrive on the 17th, so book it for then, please.",
+      "vietnamese": "Tôi đến nơi vào ngày 17, nên anh đặt cho ngày đó nhé.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/59.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "17th",
+          "spelling": "seventeenth"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "arrive",
+          "uk": "əˈraɪv",
+          "us": "əˈraɪv"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "17th",
+          "uk": "ˌsevnˈtiːnθ",
+          "us": "ˌsevnˈtiːnθ"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "book",
+          "uk": "bʊk",
+          "us": "bʊk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "So, that's the Toronto Airport Shuttle to Milton.",
+      "vietnamese": "Vậy là xe Đưa đón Sân bay Toronto đi Milton.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/60.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Toronto",
+          "uk": "təˈrɒntəʊ",
+          "us": "təˈrɑːntoʊ"
+        },
+        {
+          "word": "Airport",
+          "uk": "ˈeəpɔːt",
+          "us": "ˈerpɔːrt"
+        },
+        {
+          "word": "Shuttle",
+          "uk": "ˈʃʌtl",
+          "us": "ˈʃʌtl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Milton",
+          "uk": "ˈmɪltən",
+          "us": "ˈmɪltən"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "And this is for just one person or...?",
+      "vietnamese": "Và chỉ cho một người hay...?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/61.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "person",
+          "uk": "ˈpɜːsn",
+          "us": "ˈpɝːsn"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Yeah, just me, please.",
+      "vietnamese": "Vâng, chỉ mình tôi thôi.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/62.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Right.",
+      "vietnamese": "Được rồi.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/63.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "And you said your expected time of arrival was 11.30?",
+      "vietnamese": "Và chị nói giờ dự kiến đến là 11 giờ 30?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/64.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "expected",
+          "uk": "ɪkˈspektɪd",
+          "us": "ɪkˈspektɪd"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "arrival",
+          "uk": "əˈraɪvl",
+          "us": "əˈraɪvl"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "So if I book your Shuttle for after 12.00 - let's say 12.30,",
+      "vietnamese": "Vậy nếu tôi đặt xe đưa đón cho chị sau 12 giờ, chẳng hạn 12 giờ 30,",
+      "audio": "dictation/ielts/cam7-test-1-part-1/65.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "book",
+          "uk": "bʊk",
+          "us": "bʊk"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "Shuttle",
+          "uk": "ˈʃʌtl",
+          "us": "ˈʃʌtl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "that should give you plenty of time to, you know, collect your baggage, maybe grab a coffee?",
+      "vietnamese": "thì chị sẽ có thừa thời gian để, chị biết đấy, lấy hành lý, có thể uống một tách cà phê?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/66.mp3",
+      "pronunciations": [
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "plenty",
+          "uk": "ˈplenti",
+          "us": "ˈplenti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "collect",
+          "uk": "kəˈlekt",
+          "us": "kəˈlekt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "baggage",
+          "uk": "ˈbæɡɪdʒ",
+          "us": "ˈbæɡɪdʒ"
+        },
+        {
+          "word": "maybe",
+          "uk": "ˈmeɪbi",
+          "us": "ˈmeɪbi"
+        },
+        {
+          "word": "grab",
+          "uk": "ɡræb",
+          "us": "ɡræb"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "coffee",
+          "uk": "ˈkɒfi",
+          "us": "ˈkɔːfi"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Yeah, that sounds fine, as long as we land on time!",
+      "vietnamese": "Vâng, nghe ổn đấy, miễn là máy bay hạ cánh đúng giờ!",
+      "audio": "dictation/ielts/cam7-test-1-part-1/67.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "land",
+          "uk": "lænd",
+          "us": "lænd"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Well, we'll take your flight details so you don't need to worry too much about that.",
+      "vietnamese": "À, chúng tôi sẽ ghi lại thông tin chuyến bay nên chị không cần lo lắng quá về chuyện đó.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/68.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        },
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "details",
+          "uk": "ˈdiːteɪlz",
+          "us": "dɪˈteɪlz"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "worry",
+          "uk": "ˈwʌri",
+          "us": "ˈwɝːi"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Now, what about the fare?",
+      "vietnamese": "Giờ thì về giá vé.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/69.mp3",
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fare",
+          "uk": "feə",
+          "us": "fer"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "What sort of ticket do you want?",
+      "vietnamese": "Chị muốn loại vé nào?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/70.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "sort",
+          "uk": "sɔːt",
+          "us": "sɔːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "ticket",
+          "uk": "ˈtɪkɪt",
+          "us": "ˈtɪkɪt"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "One way or...?",
+      "vietnamese": "Một chiều hay...?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/71.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Yeah, that'll be fine, provided I can book the return trip once I'm there.",
+      "vietnamese": "Vâng, một chiều là được, miễn là tôi có thể đặt chuyến về khi đã đến đó.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/72.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that'll",
+          "spelling": "that will"
+        },
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "that'll",
+          "uk": "ˈðætl",
+          "us": "ˈðætl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        },
+        {
+          "word": "provided",
+          "uk": "prəˈvaɪdɪd",
+          "us": "prəˈvaɪdɪd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "book",
+          "uk": "bʊk",
+          "us": "bʊk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "return",
+          "uk": "rɪˈtɜːn",
+          "us": "rɪˈtɝːn"
+        },
+        {
+          "word": "trip",
+          "uk": "trɪp",
+          "us": "trɪp"
+        },
+        {
+          "word": "once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "No problem - just allow a couple of days in advance to make sure you get a seat.",
+      "vietnamese": "Không vấn đề gì, chị chỉ cần đặt trước vài ngày để chắc chắn có chỗ.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/73.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "allow",
+          "uk": "əˈlaʊ",
+          "us": "əˈlaʊ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "couple",
+          "uk": "ˈkʌpl",
+          "us": "ˈkʌpl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "days",
+          "uk": "deɪz",
+          "us": "deɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "advance",
+          "uk": "ədˈvɑːns",
+          "us": "ədˈvæns"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "seat",
+          "uk": "siːt",
+          "us": "siːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "And what is your name, please?",
+      "vietnamese": "Và chị tên là gì?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/74.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "what is",
+          "spelling": "what's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Janet, Janet Thomson.",
+      "vietnamese": "Janet, Janet Thomson.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/75.mp3",
+      "pronunciations": [
+        {
+          "word": "Janet",
+          "uk": "ˈdʒænɪt",
+          "us": "ˈdʒænɪt"
+        },
+        {
+          "word": "Thomson",
+          "uk": "ˈtɒmsən",
+          "us": "ˈtɑːmsən"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Is that Thompson spelt with a 'p'?",
+      "vietnamese": "Thompson có chữ 'p' phải không?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/76.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "spelt",
+          "spelling": "spelled"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "Thompson",
+          "uk": "ˈtɒmpsn",
+          "us": "ˈtɑːmpsn"
+        },
+        {
+          "word": "spelt",
+          "uk": "spelt",
+          "us": "spelt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "'p'",
+          "uk": "piː",
+          "us": "piː"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "No, it's THOMSON.",
+      "vietnamese": "Không, là T-H-O-M-S-O-N.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/77.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "THOMSON",
+          "uk": "ˈtɒmsən",
+          "us": "ˈtɑːmsən"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "OK.",
+      "vietnamese": "Được.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/78.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "And you'll be coming from the UK?",
+      "vietnamese": "Và chị sẽ đến từ Anh phải không?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/79.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "coming",
+          "uk": "ˈkʌmɪŋ",
+          "us": "ˈkʌmɪŋ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "UK",
+          "uk": "ˌjuː ˈkeɪ",
+          "us": "ˌjuː ˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "What flight will you be traveling on?",
+      "vietnamese": "Chị sẽ đi chuyến bay nào?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/80.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "traveling",
+          "spelling": "travelling"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "traveling",
+          "uk": "ˈtrævəlɪŋ",
+          "us": "ˈtrævəlɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Oh, it's Air Canada flight number AC936, from London Heathrow.",
+      "vietnamese": "À, chuyến bay số AC936 của Air Canada, từ sân bay London Heathrow.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/81.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "Air",
+          "uk": "eə",
+          "us": "er"
+        },
+        {
+          "word": "Canada",
+          "uk": "ˈkænədə",
+          "us": "ˈkænədə"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "AC936",
+          "uk": "eɪ siː naɪn θriː sɪks",
+          "us": "eɪ siː naɪn θriː sɪks"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "London",
+          "uk": "ˈlʌndən",
+          "us": "ˈlʌndən"
+        },
+        {
+          "word": "Heathrow",
+          "uk": "ˌhiːθˈrəʊ",
+          "us": "ˌhiːθˈroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Right.",
+      "vietnamese": "Được rồi.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/82.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Now, do you know where you'll be staying?",
+      "vietnamese": "Giờ thì, chị có biết mình sẽ ở đâu không?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/83.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "staying",
+          "uk": "ˈsteɪɪŋ",
+          "us": "ˈsteɪɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "We need to give the driver an address.",
+      "vietnamese": "Chúng tôi cần đưa địa chỉ cho tài xế.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/84.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "driver",
+          "uk": "ˈdraɪvə",
+          "us": "ˈdraɪvər"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "address",
+          "uk": "əˈdres",
+          "us": "əˈdres"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Yes, it's called the Vacation Motel",
+      "vietnamese": "Có, chỗ đó tên là Vacation Motel",
+      "audio": "dictation/ielts/cam7-test-1-part-1/85.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Vacation",
+          "uk": "vəˈkeɪʃn",
+          "us": "veɪˈkeɪʃn"
+        },
+        {
+          "word": "Motel",
+          "uk": "məʊˈtel",
+          "us": "moʊˈtel"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "and I think it's near the town centre.",
+      "vietnamese": "và tôi nghĩ nó ở gần trung tâm thị trấn.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/86.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "near",
+          "uk": "nɪə",
+          "us": "nɪr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Anyway, the address is 24, Kitchener Street -",
+      "vietnamese": "Dù sao thì địa chỉ là số 24, đường Kitchener,",
+      "audio": "dictation/ielts/cam7-test-1-part-1/87.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "24",
+          "spelling": "twenty-four"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Anyway",
+          "uk": "ˈeniweɪ",
+          "us": "ˈeniweɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "address",
+          "uk": "əˈdres",
+          "us": "əˈdres"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Kitchener",
+          "uk": "ˈkɪtʃənə",
+          "us": "ˈkɪtʃənər"
+        },
+        {
+          "word": "Street",
+          "uk": "striːt",
+          "us": "striːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "that's KITCHENER Street.",
+      "vietnamese": "tức là đường K-I-T-C-H-E-N-E-R.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/88.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "KITCHENER",
+          "uk": "ˈkɪtʃənə",
+          "us": "ˈkɪtʃənər"
+        },
+        {
+          "word": "Street",
+          "uk": "striːt",
+          "us": "striːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "That's fine.",
+      "vietnamese": "Được rồi.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/89.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Right, so that's $35 to pay, please. Have you got your credit card number there?",
+      "vietnamese": "Vâng, vậy chị cần trả 35 đô la. Chị có sẵn số thẻ tín dụng ở đó không?",
+      "audio": "dictation/ielts/cam7-test-1-part-1/90.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$35",
+          "spelling": "35 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "pay",
+          "uk": "peɪ",
+          "us": "peɪ"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "Have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "credit",
+          "uk": "ˈkredɪt",
+          "us": "ˈkredɪt"
+        },
+        {
+          "word": "card",
+          "uk": "kɑːd",
+          "us": "kɑːrd"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Yes, it's a VISA card,",
+      "vietnamese": "Có, là thẻ VISA,",
+      "audio": "dictation/ielts/cam7-test-1-part-1/91.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "VISA",
+          "uk": "ˈviːzə",
+          "us": "ˈviːzə"
+        },
+        {
+          "word": "card",
+          "uk": "kɑːd",
+          "us": "kɑːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "and the number is 3303 8450 2045 6837.",
+      "vietnamese": "và số thẻ là 3303 8450 2045 6837.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/92.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "3303 8450 2045 6837",
+          "spelling": "3303845020456837"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "OK. Well, that seems to be everything.",
+      "vietnamese": "Được. Vậy là xong hết rồi.",
+      "audio": "dictation/ielts/cam7-test-1-part-1/93.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "seems",
+          "uk": "siːmz",
+          "us": "siːmz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "everything",
+          "uk": "ˈevriθɪŋ",
+          "us": "ˈevriθɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Have a good trip and we'll see you in Toronto next week!",
+      "vietnamese": "Chúc chị chuyến đi vui vẻ và hẹn gặp chị ở Toronto tuần sau!",
+      "audio": "dictation/ielts/cam7-test-1-part-1/94.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "trip",
+          "uk": "trɪp",
+          "us": "trɪp"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Toronto",
+          "uk": "təˈrɒntəʊ",
+          "us": "təˈrɑːntoʊ"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Janet",
+      "voice": "female",
+      "english": "Yes, bye. Oh, thanks for your help!",
+      "vietnamese": "Vâng, chào anh. À, cảm ơn anh đã giúp!",
+      "audio": "dictation/ielts/cam7-test-1-part-1/95.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "bye",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        }
+      ]
+    }
+  ]
+}
