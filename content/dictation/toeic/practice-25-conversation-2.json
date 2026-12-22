@@ -1,0 +1,559 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 25 - Hội thoại 2",
+  "description": "Hai nhân viên phòng tranh bàn cách xử lý một bộ tác phẩm bán chậm.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Over the last month, our art gallery has only sold a few pieces from the Modern Expressions exhibit.",
+      "vietnamese": "Tháng vừa rồi, phòng tranh của mình chỉ bán được vài tác phẩm trong triển lãm Modern Expressions.",
+      "audio": "dictation/toeic/practice-25-conversation-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "art",
+          "uk": "ɑːt",
+          "us": "ɑːrt"
+        },
+        {
+          "word": "gallery",
+          "uk": "ˈɡæləri",
+          "us": "ˈɡæləri"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "sold",
+          "uk": "səʊld",
+          "us": "soʊld"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "pieces",
+          "uk": "ˈpiːsɪz",
+          "us": "ˈpiːsɪz"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Modern",
+          "uk": "ˈmɒdn",
+          "us": "ˈmɑːdərn"
+        },
+        {
+          "word": "Expressions",
+          "uk": "ɪkˈspreʃənz",
+          "us": "ɪkˈspreʃənz"
+        },
+        {
+          "word": "exhibit",
+          "uk": "ɪɡˈzɪbɪt",
+          "us": "ɪɡˈzɪbɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Given our limited display space, we might want to consider showcasing work from different artists.",
+      "vietnamese": "Vì chỗ trưng bày có hạn, có lẽ mình nên tính đến việc giới thiệu tác phẩm của các họa sĩ khác.",
+      "audio": "dictation/toeic/practice-25-conversation-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Given",
+          "uk": "ˈɡɪvn",
+          "us": "ˈɡɪvn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "limited",
+          "uk": "ˈlɪmɪtɪd",
+          "us": "ˈlɪmɪtɪd"
+        },
+        {
+          "word": "display",
+          "uk": "dɪˈspleɪ",
+          "us": "dɪˈspleɪ"
+        },
+        {
+          "word": "space",
+          "uk": "speɪs",
+          "us": "speɪs"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "consider",
+          "uk": "kənˈsɪdə",
+          "us": "kənˈsɪdər"
+        },
+        {
+          "word": "showcasing",
+          "uk": "ˈʃəʊkeɪsɪŋ",
+          "us": "ˈʃoʊkeɪsɪŋ"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "artists",
+          "uk": "ˈɑːtɪsts",
+          "us": "ˈɑːrtɪsts"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I agree the sales have been low, but I believe it's due to a lack of visibility.",
+      "vietnamese": "Tôi đồng ý là doanh số thấp, nhưng tôi tin là do các tác phẩm chưa được chú ý đến.",
+      "audio": "dictation/toeic/practice-25-conversation-2/03.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "agree",
+          "uk": "əˈɡriː",
+          "us": "əˈɡriː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sales",
+          "uk": "seɪlz",
+          "us": "seɪlz"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "low",
+          "uk": "ləʊ",
+          "us": "loʊ"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "believe",
+          "uk": "bɪˈliːv",
+          "us": "bɪˈliːv"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lack",
+          "uk": "læk",
+          "us": "læk"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "visibility",
+          "uk": "ˌvɪzəˈbɪləti",
+          "us": "ˌvɪzəˈbɪləti"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "The pieces are quite striking and should attract more attention from our patrons than they have been.",
+      "vietnamese": "Những tác phẩm đó rất ấn tượng và lẽ ra phải thu hút khách hơn nhiều so với hiện nay.",
+      "audio": "dictation/toeic/practice-25-conversation-2/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they have",
+          "spelling": "they've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "pieces",
+          "uk": "ˈpiːsɪz",
+          "us": "ˈpiːsɪz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "striking",
+          "uk": "ˈstraɪkɪŋ",
+          "us": "ˈstraɪkɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "attract",
+          "uk": "əˈtrækt",
+          "us": "əˈtrækt"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "attention",
+          "uk": "əˈtenʃn",
+          "us": "əˈtenʃn"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "patrons",
+          "uk": "ˈpeɪtrənz",
+          "us": "ˈpeɪtrənz"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "How about we set up a feature display near the entrance to highlight them?",
+      "vietnamese": "Hay mình dựng một khu trưng bày đặc biệt gần lối vào để làm nổi bật chúng?",
+      "audio": "dictation/toeic/practice-25-conversation-2/05.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "feature",
+          "uk": "ˈfiːtʃə",
+          "us": "ˈfiːtʃər"
+        },
+        {
+          "word": "display",
+          "uk": "dɪˈspleɪ",
+          "us": "dɪˈspleɪ"
+        },
+        {
+          "word": "near",
+          "uk": "nɪə",
+          "us": "nɪr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "entrance",
+          "uk": "ˈentrəns",
+          "us": "ˈentrəns"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "highlight",
+          "uk": "ˈhaɪlaɪt",
+          "us": "ˈhaɪlaɪt"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Could you create a layout plan after you complete the catalog update for the new arrivals we got this morning?",
+      "vietnamese": "Anh lập giúp tôi sơ đồ bố trí sau khi cập nhật xong danh mục cho số tác phẩm mới về sáng nay được không?",
+      "audio": "dictation/toeic/practice-25-conversation-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "create",
+          "uk": "kriˈeɪt",
+          "us": "kriˈeɪt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "layout",
+          "uk": "ˈleɪaʊt",
+          "us": "ˈleɪaʊt"
+        },
+        {
+          "word": "plan",
+          "uk": "plæn",
+          "us": "plæn"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "complete",
+          "uk": "kəmˈpliːt",
+          "us": "kəmˈpliːt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "catalog",
+          "uk": "ˈkætəlɒɡ",
+          "us": "ˈkætəlɔːɡ"
+        },
+        {
+          "word": "update",
+          "uk": "ˈʌpdeɪt",
+          "us": "ˈʌpdeɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "arrivals",
+          "uk": "əˈraɪvəlz",
+          "us": "əˈraɪvəlz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    }
+  ]
+}
