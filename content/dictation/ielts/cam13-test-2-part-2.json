@@ -1,0 +1,4306 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 13 - Đề 2 - Phần 2",
+  "description": "Một người quản lý giới thiệu chương trình tình nguyện của công ty cho nhân viên mới trong buổi họp.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Thanks for coming everyone.",
+      "vietnamese": "Cảm ơn mọi người đã đến.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "coming",
+          "uk": "ˈkʌmɪŋ",
+          "us": "ˈkʌmɪŋ"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "OK, so this meeting is for new staff and staff who haven't been involved with our volunteering projects yet.",
+      "vietnamese": "Được rồi, buổi họp này dành cho nhân viên mới và những nhân viên chưa tham gia các dự án tình nguyện của chúng ta.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        },
+        {
+          "phrase": "haven't",
+          "spelling": "have not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "haven't",
+          "uk": "ˈhævnt",
+          "us": "ˈhævnt"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "involved",
+          "uk": "ɪnˈvɒlvd",
+          "us": "ɪnˈvɑːlvd"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "volunteering",
+          "uk": "ˌvɒlənˈtɪərɪŋ",
+          "us": "ˌvɑːlənˈtɪrɪŋ"
+        },
+        {
+          "word": "projects",
+          "uk": "ˈprɒdʒekts",
+          "us": "ˈprɑːdʒekts"
+        },
+        {
+          "word": "yet",
+          "uk": "jet",
+          "us": "jet"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "So basically, the idea is that we allow staff to give up some of their work time",
+      "vietnamese": "Về cơ bản, ý tưởng là chúng ta cho phép nhân viên dành ra một phần thời gian làm việc",
+      "audio": "dictation/ielts/cam13-test-2-part-2/03.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "basically",
+          "uk": "ˈbeɪsɪkli",
+          "us": "ˈbeɪsɪkli"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "idea",
+          "uk": "aɪˈdɪə",
+          "us": "aɪˈdiːə"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "allow",
+          "uk": "əˈlaʊ",
+          "us": "əˈlaʊ"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "to help on various charity projects to benefit the local community.",
+      "vietnamese": "để giúp đỡ các dự án từ thiện khác nhau nhằm mang lại lợi ích cho cộng đồng địa phương.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "various",
+          "uk": "ˈveəriəs",
+          "us": "ˈveriəs"
+        },
+        {
+          "word": "charity",
+          "uk": "ˈtʃærəti",
+          "us": "ˈtʃærəti"
+        },
+        {
+          "word": "projects",
+          "uk": "ˈprɒdʒekts",
+          "us": "ˈprɑːdʒekts"
+        },
+        {
+          "word": "benefit",
+          "uk": "ˈbenɪfɪt",
+          "us": "ˈbenɪfɪt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "local",
+          "uk": "ˈləʊkl",
+          "us": "ˈloʊkl"
+        },
+        {
+          "word": "community",
+          "uk": "kəˈmjuːnəti",
+          "us": "kəˈmjuːnəti"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "We've been doing this for the last five years and it's been very successful.",
+      "vietnamese": "Chúng ta đã làm việc này trong năm năm qua và nó rất thành công.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We've",
+          "spelling": "we have"
+        },
+        {
+          "phrase": "five",
+          "spelling": "5"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "doing",
+          "uk": "ˈduːɪŋ",
+          "us": "ˈduːɪŋ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "five",
+          "uk": "faɪv",
+          "us": "faɪv"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "successful",
+          "uk": "səkˈsesfl",
+          "us": "səkˈsesfl"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Participating doesn't necessarily involve a huge time commitment.",
+      "vietnamese": "Tham gia không nhất thiết đòi hỏi phải bỏ ra rất nhiều thời gian.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "doesn't",
+          "spelling": "does not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Participating",
+          "uk": "pɑːˈtɪsɪpeɪtɪŋ",
+          "us": "pɑːrˈtɪsɪpeɪtɪŋ"
+        },
+        {
+          "word": "doesn't",
+          "uk": "ˈdʌznt",
+          "us": "ˈdʌzənt"
+        },
+        {
+          "word": "necessarily",
+          "uk": "ˌnesəˈserəli",
+          "us": "ˌnesəˈserəli"
+        },
+        {
+          "word": "involve",
+          "uk": "ɪnˈvɒlv",
+          "us": "ɪnˈvɑːlv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "huge",
+          "uk": "hjuːdʒ",
+          "us": "hjuːdʒ"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "commitment",
+          "uk": "kəˈmɪtmənt",
+          "us": "kəˈmɪtmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "The company will pay for eight hours of your time.",
+      "vietnamese": "Công ty sẽ trả lương cho tám giờ làm của các bạn.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "eight",
+          "spelling": "8"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "pay",
+          "uk": "peɪ",
+          "us": "peɪ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "eight",
+          "uk": "eɪt",
+          "us": "eɪt"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "That can be used over one or two days all at once,",
+      "vietnamese": "Số giờ đó có thể dùng hết một lần trong một hoặc hai ngày,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "used",
+          "uk": "juːzd",
+          "us": "juːzd"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "days",
+          "uk": "deɪz",
+          "us": "deɪz"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "or spread over several months throughout the year.",
+      "vietnamese": "hoặc rải đều trong vài tháng suốt năm.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "spread",
+          "uk": "spred",
+          "us": "spred"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "several",
+          "uk": "ˈsevrəl",
+          "us": "ˈsevrəl"
+        },
+        {
+          "word": "months",
+          "uk": "mʌnθs",
+          "us": "mʌnθs"
+        },
+        {
+          "word": "throughout",
+          "uk": "θruːˈaʊt",
+          "us": "θruːˈaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "There are some staff who enjoy volunteering so much",
+      "vietnamese": "Có những nhân viên thích làm tình nguyện đến mức",
+      "audio": "dictation/ielts/cam13-test-2-part-2/10.mp3",
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "enjoy",
+          "uk": "ɪnˈdʒɔɪ",
+          "us": "ɪnˈdʒɔɪ"
+        },
+        {
+          "word": "volunteering",
+          "uk": "ˌvɒlənˈtɪərɪŋ",
+          "us": "ˌvɑːlənˈtɪrɪŋ"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "they also give up their own free time for a couple of hours every week.",
+      "vietnamese": "họ còn dành cả thời gian rảnh riêng của mình, vài tiếng mỗi tuần.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/11.mp3",
+      "pronunciations": [
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "own",
+          "uk": "əʊn",
+          "us": "oʊn"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "couple",
+          "uk": "ˈkʌpl",
+          "us": "ˈkʌpl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "It's completely up to you.",
+      "vietnamese": "Việc đó hoàn toàn tùy các bạn.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/12.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "completely",
+          "uk": "kəmˈpliːtli",
+          "us": "kəmˈpliːtli"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Obviously, many people will have family commitments and aren't as available as other members of staff.",
+      "vietnamese": "Dĩ nhiên, nhiều người có trách nhiệm gia đình và không rảnh bằng những nhân viên khác.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "aren't",
+          "spelling": "are not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Obviously",
+          "uk": "ˈɒbviəsli",
+          "us": "ˈɑːbviəsli"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "family",
+          "uk": "ˈfæməli",
+          "us": "ˈfæməli"
+        },
+        {
+          "word": "commitments",
+          "uk": "kəˈmɪtmənts",
+          "us": "kəˈmɪtmənts"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "aren't",
+          "uk": "ɑːnt",
+          "us": "ɑːrnt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "members",
+          "uk": "ˈmembəz",
+          "us": "ˈmembərz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Feedback from staff has been overwhelmingly positive.",
+      "vietnamese": "Phản hồi từ nhân viên hết sức tích cực.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Feedback",
+          "uk": "ˈfiːdbæk",
+          "us": "ˈfiːdbæk"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "overwhelmingly",
+          "uk": "ˌəʊvəˈwelmɪŋli",
+          "us": "ˌoʊvərˈwelmɪŋli"
+        },
+        {
+          "word": "positive",
+          "uk": "ˈpɒzətɪv",
+          "us": "ˈpɑːzətɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Because they felt they were doing something really useful,",
+      "vietnamese": "Vì cảm thấy mình đang làm một việc thật sự có ích,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "felt",
+          "uk": "felt",
+          "us": "felt"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "doing",
+          "uk": "ˈduːɪŋ",
+          "us": "ˈduːɪŋ"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "useful",
+          "uk": "ˈjuːsfl",
+          "us": "ˈjuːsfl"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "nearly everyone agreed that volunteering made them feel more motivated at work.",
+      "vietnamese": "hầu như ai cũng đồng ý rằng làm tình nguyện khiến họ có thêm động lực trong công việc.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/16.mp3",
+      "pronunciations": [
+        {
+          "word": "nearly",
+          "uk": "ˈnɪəli",
+          "us": "ˈnɪrli"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "agreed",
+          "uk": "əˈɡriːd",
+          "us": "əˈɡriːd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "volunteering",
+          "uk": "ˌvɒlənˈtɪərɪŋ",
+          "us": "ˌvɑːlənˈtɪrɪŋ"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "feel",
+          "uk": "fiːl",
+          "us": "fiːl"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "motivated",
+          "uk": "ˈməʊtɪveɪtɪd",
+          "us": "ˈmoʊtɪveɪtɪd"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "They also liked building relationships with the people in the local community and felt valued by them.",
+      "vietnamese": "Họ cũng thích xây dựng mối quan hệ với người dân trong cộng đồng địa phương và cảm thấy được họ trân trọng.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/17.mp3",
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "liked",
+          "uk": "laɪkt",
+          "us": "laɪkt"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        },
+        {
+          "word": "relationships",
+          "uk": "rɪˈleɪʃnʃɪps",
+          "us": "rɪˈleɪʃnʃɪps"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "local",
+          "uk": "ˈləʊkl",
+          "us": "ˈloʊkl"
+        },
+        {
+          "word": "community",
+          "uk": "kəˈmjuːnəti",
+          "us": "kəˈmjuːnəti"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "felt",
+          "uk": "felt",
+          "us": "felt"
+        },
+        {
+          "word": "valued",
+          "uk": "ˈvæljuːd",
+          "us": "ˈvæljuːd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "One or two people also said it was a good thing to have on their CVs.",
+      "vietnamese": "Một vài người cũng nói đây là điều tốt để ghi vào hồ sơ xin việc.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "CVs",
+          "uk": "ˌsiːˈviːz",
+          "us": "ˌsiːˈviːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "One particularly successful project last year was the Get Working Project.",
+      "vietnamese": "Một dự án đặc biệt thành công năm ngoái là Dự án Get Working.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/19.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "particularly",
+          "uk": "pəˈtɪkjələli",
+          "us": "pərˈtɪkjələrli"
+        },
+        {
+          "word": "successful",
+          "uk": "səkˈsesfl",
+          "us": "səkˈsesfl"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "Working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "This was aimed at helping unemployed people in the area get back to work.",
+      "vietnamese": "Dự án này nhằm giúp những người thất nghiệp trong khu vực quay lại làm việc.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/20.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "aimed",
+          "uk": "eɪmd",
+          "us": "eɪmd"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "helping",
+          "uk": "ˈhelpɪŋ",
+          "us": "ˈhelpɪŋ"
+        },
+        {
+          "word": "unemployed",
+          "uk": "ˌʌnɪmˈplɔɪd",
+          "us": "ˌʌnɪmˈplɔɪd"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Our staff were able to help them improve their telephone skills,",
+      "vietnamese": "Nhân viên của chúng ta đã giúp họ cải thiện kỹ năng giao tiếp qua điện thoại,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/21.mp3",
+      "pronunciations": [
+        {
+          "word": "Our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "improve",
+          "uk": "ɪmˈpruːv",
+          "us": "ɪmˈpruːv"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "telephone",
+          "uk": "ˈtelɪfəʊn",
+          "us": "ˈtelɪfoʊn"
+        },
+        {
+          "word": "skills",
+          "uk": "skɪlz",
+          "us": "skɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "such as writing down messages and speaking with confidence to potential customers,",
+      "vietnamese": "chẳng hạn như ghi lại lời nhắn và nói chuyện tự tin với khách hàng tiềm năng,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/22.mp3",
+      "pronunciations": [
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "writing",
+          "uk": "ˈraɪtɪŋ",
+          "us": "ˈraɪtɪŋ"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "messages",
+          "uk": "ˈmesɪdʒɪz",
+          "us": "ˈmesɪdʒɪz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "speaking",
+          "uk": "ˈspiːkɪŋ",
+          "us": "ˈspiːkɪŋ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "confidence",
+          "uk": "ˈkɒnfɪdəns",
+          "us": "ˈkɑːnfɪdəns"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "potential",
+          "uk": "pəˈtenʃl",
+          "us": "pəˈtenʃl"
+        },
+        {
+          "word": "customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "which they had found quite difficult.",
+      "vietnamese": "những việc mà trước đó họ thấy khá khó khăn.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/23.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they had",
+          "spelling": "They'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "difficult",
+          "uk": "ˈdɪfɪkəlt",
+          "us": "ˈdɪfɪkəlt"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "This is something many employers look for in job applicants -",
+      "vietnamese": "Đây là điều mà nhiều nhà tuyển dụng tìm kiếm ở người xin việc -",
+      "audio": "dictation/ielts/cam13-test-2-part-2/24.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "employers",
+          "uk": "ɪmˈplɔɪəz",
+          "us": "ɪmˈplɔɪərz"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "job",
+          "uk": "dʒɒb",
+          "us": "dʒɑːb"
+        },
+        {
+          "word": "applicants",
+          "uk": "ˈæplɪkənts",
+          "us": "ˈæplɪkənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "and something we all do without even thinking about, every day at work.",
+      "vietnamese": "và là việc mà tất cả chúng ta đều làm hằng ngày ở chỗ làm mà chẳng cần suy nghĩ.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/25.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "without",
+          "uk": "wɪˈðaʊt",
+          "us": "wɪˈðaʊt"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "thinking",
+          "uk": "ˈθɪŋkɪŋ",
+          "us": "ˈθɪŋkɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "We've got an exciting new project starting this year.",
+      "vietnamese": "Năm nay chúng ta có một dự án mới đầy hứng khởi sắp bắt đầu.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/26.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "exciting",
+          "uk": "ɪkˈsaɪtɪŋ",
+          "us": "ɪkˈsaɪtɪŋ"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "starting",
+          "uk": "ˈstɑːtɪŋ",
+          "us": "ˈstɑːrtɪŋ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Up until now, we've mainly focused on projects to do with education and training.",
+      "vietnamese": "Từ trước đến nay, chúng ta chủ yếu tập trung vào các dự án liên quan đến giáo dục và đào tạo.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/27.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "mainly",
+          "uk": "ˈmeɪnli",
+          "us": "ˈmeɪnli"
+        },
+        {
+          "word": "focused",
+          "uk": "ˈfəʊkəst",
+          "us": "ˈfoʊkəst"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "projects",
+          "uk": "ˈprɒdʒekts",
+          "us": "ˈprɑːdʒekts"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "education",
+          "uk": "ˌedʒuˈkeɪʃn",
+          "us": "ˌedʒuˈkeɪʃn"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "And we'll continue with our reading project in schools and our work with local charities.",
+      "vietnamese": "Và chúng ta sẽ tiếp tục dự án đọc sách ở các trường học và công việc với các tổ chức từ thiện địa phương.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/28.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "continue",
+          "uk": "kənˈtɪnjuː",
+          "us": "kənˈtɪnjuː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "reading",
+          "uk": "ˈriːdɪŋ",
+          "us": "ˈriːdɪŋ"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "schools",
+          "uk": "skuːlz",
+          "us": "skuːlz"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "local",
+          "uk": "ˈləʊkl",
+          "us": "ˈloʊkl"
+        },
+        {
+          "word": "charities",
+          "uk": "ˈtʃærətiz",
+          "us": "ˈtʃerətiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "But we've also agreed to help out on a conservation project in Redfern Park.",
+      "vietnamese": "Nhưng chúng ta cũng đã đồng ý giúp một dự án bảo tồn ở Công viên Redfern.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "agreed",
+          "uk": "əˈɡriːd",
+          "us": "əˈɡriːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "conservation",
+          "uk": "ˌkɒnsəˈveɪʃn",
+          "us": "ˌkɑːnsɚˈveɪʃn"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Redfern",
+          "uk": "ˈredfɜːn",
+          "us": "ˈredfɜːrn"
+        },
+        {
+          "word": "Park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "So if any of you fancy being outside and getting your hands dirty, this is the project for you.",
+      "vietnamese": "Vậy nếu bạn nào thích ở ngoài trời và lao động chân tay thì đây chính là dự án dành cho bạn.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/30.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "fancy",
+          "uk": "ˈfænsi",
+          "us": "ˈfænsi"
+        },
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "outside",
+          "uk": "ˌaʊtˈsaɪd",
+          "us": "ˌaʊtˈsaɪd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "hands",
+          "uk": "hændz",
+          "us": "hændz"
+        },
+        {
+          "word": "dirty",
+          "uk": "ˈdɜːti",
+          "us": "ˈdɝːti"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "I also want to mention the annual Digital Inclusion Day, which is coming up next month.",
+      "vietnamese": "Tôi cũng muốn nhắc đến Ngày Hòa nhập Kỹ thuật số thường niên, sẽ diễn ra vào tháng tới.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/31.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "mention",
+          "uk": "ˈmenʃn",
+          "us": "ˈmenʃn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "annual",
+          "uk": "ˈænjuəl",
+          "us": "ˈænjuəl"
+        },
+        {
+          "word": "Digital",
+          "uk": "ˈdɪdʒɪtl",
+          "us": "ˈdɪdʒɪtl"
+        },
+        {
+          "word": "Inclusion",
+          "uk": "ɪnˈkluːʒn",
+          "us": "ɪnˈkluːʒn"
+        },
+        {
+          "word": "Day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "coming",
+          "uk": "ˈkʌmɪŋ",
+          "us": "ˈkʌmɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "The aim of this is to help older people keep up with technology.",
+      "vietnamese": "Mục đích của ngày này là giúp người lớn tuổi theo kịp công nghệ.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/32.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "aim",
+          "uk": "eɪm",
+          "us": "eɪm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "older",
+          "uk": "ˈəʊldə",
+          "us": "ˈoʊldər"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "technology",
+          "uk": "tekˈnɒlədʒi",
+          "us": "tekˈnɑːlədʒi"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "And this year, instead of hosting the event in our own training facility,",
+      "vietnamese": "Và năm nay, thay vì tổ chức sự kiện ở cơ sở đào tạo của chính chúng ta,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/33.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        },
+        {
+          "word": "instead",
+          "uk": "ɪnˈsted",
+          "us": "ɪnˈsted"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "hosting",
+          "uk": "ˈhəʊstɪŋ",
+          "us": "ˈhoʊstɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "event",
+          "uk": "ɪˈvent",
+          "us": "ɪˈvent"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "own",
+          "uk": "əʊn",
+          "us": "oʊn"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "facility",
+          "uk": "fəˈsɪləti",
+          "us": "fəˈsɪləti"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "we're using the ICT suite at Hill College,",
+      "vietnamese": "chúng ta sẽ dùng phòng máy tính ở Trường Cao đẳng Hill,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/34.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "ICT",
+          "uk": "ˌaɪ siː ˈtiː",
+          "us": "ˌaɪ siː ˈtiː"
+        },
+        {
+          "word": "suite",
+          "uk": "swiːt",
+          "us": "swiːt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "Hill",
+          "uk": "hɪl",
+          "us": "hɪl"
+        },
+        {
+          "word": "College",
+          "uk": "ˈkɒlɪdʒ",
+          "us": "ˈkɑːlɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "as it can hold far more people.",
+      "vietnamese": "vì nơi đó chứa được nhiều người hơn hẳn.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/35.mp3",
+      "pronunciations": [
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "hold",
+          "uk": "həʊld",
+          "us": "hoʊld"
+        },
+        {
+          "word": "far",
+          "uk": "fɑː",
+          "us": "fɑːr"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "We've invited over 60 people from the Silver Age Community Centre to take part,",
+      "vietnamese": "Chúng ta đã mời hơn 60 người từ Trung tâm Cộng đồng Silver Age đến tham gia,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/36.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We've",
+          "spelling": "we have"
+        },
+        {
+          "phrase": "60",
+          "spelling": "sixty"
+        },
+        {
+          "phrase": "Centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "invited",
+          "uk": "ɪnˈvaɪtɪd",
+          "us": "ɪnˈvaɪtɪd"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Silver",
+          "uk": "ˈsɪlvə",
+          "us": "ˈsɪlvər"
+        },
+        {
+          "word": "Age",
+          "uk": "eɪdʒ",
+          "us": "eɪdʒ"
+        },
+        {
+          "word": "Community",
+          "uk": "kəˈmjuːnəti",
+          "us": "kəˈmjuːnəti"
+        },
+        {
+          "word": "Centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "so we'll need a lot of volunteers to help with this event.",
+      "vietnamese": "nên chúng ta sẽ cần rất nhiều tình nguyện viên giúp sự kiện này.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/37.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "volunteers",
+          "uk": "ˌvɒlənˈtɪəz",
+          "us": "ˌvɑːlənˈtɪrz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "event",
+          "uk": "ɪˈvent",
+          "us": "ɪˈvent"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "If you're interested in taking part,",
+      "vietnamese": "Nếu bạn muốn tham gia,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/38.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "taking",
+          "uk": "ˈteɪkɪŋ",
+          "us": "ˈteɪkɪŋ"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "please go to the volunteering section of our website and complete the relevant form.",
+      "vietnamese": "hãy vào mục tình nguyện trên trang web của chúng ta và điền vào mẫu đơn tương ứng.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/39.mp3",
+      "pronunciations": [
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "volunteering",
+          "uk": "ˌvɒlənˈtɪərɪŋ",
+          "us": "ˌvɑːlənˈtɪrɪŋ"
+        },
+        {
+          "word": "section",
+          "uk": "ˈsekʃn",
+          "us": "ˈsekʃn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "website",
+          "uk": "ˈwebsaɪt",
+          "us": "ˈwebsaɪt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "complete",
+          "uk": "kəmˈpliːt",
+          "us": "kəmˈpliːt"
+        },
+        {
+          "word": "relevant",
+          "uk": "ˈreləvənt",
+          "us": "ˈreləvənt"
+        },
+        {
+          "word": "form",
+          "uk": "fɔːm",
+          "us": "fɔːrm"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "We won't be providing any training for this",
+      "vietnamese": "Chúng ta sẽ không tổ chức buổi đào tạo nào cho việc này",
+      "audio": "dictation/ielts/cam13-test-2-part-2/40.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "providing",
+          "uk": "prəˈvaɪdɪŋ",
+          "us": "prəˈvaɪdɪŋ"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "but you'll be paired with an experienced volunteer if you've never done it before.",
+      "vietnamese": "nhưng bạn sẽ được ghép cặp với một tình nguyện viên có kinh nghiệm nếu bạn chưa từng làm việc này.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/41.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        },
+        {
+          "phrase": "you've",
+          "spelling": "You have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "paired",
+          "uk": "peəd",
+          "us": "perd"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "experienced",
+          "uk": "ɪkˈspɪəriənst",
+          "us": "ɪkˈspɪriənst"
+        },
+        {
+          "word": "volunteer",
+          "uk": "ˌvɒlənˈtɪə",
+          "us": "ˌvɑːlənˈtɪr"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "done",
+          "uk": "dʌn",
+          "us": "dʌn"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "By the way, don't forget to tell your manager about any volunteering activities you decide to do.",
+      "vietnamese": "Nhân tiện, đừng quên báo với quản lý của bạn về bất kỳ hoạt động tình nguyện nào bạn quyết định tham gia.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/42.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "By",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "forget",
+          "uk": "fəˈɡet",
+          "us": "fərˈɡet"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "manager",
+          "uk": "ˈmænɪdʒə",
+          "us": "ˈmænɪdʒər"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "volunteering",
+          "uk": "ˌvɒlənˈtɪərɪŋ",
+          "us": "ˌvɑːlənˈtɪrɪŋ"
+        },
+        {
+          "word": "activities",
+          "uk": "ækˈtɪvətiz",
+          "us": "ækˈtɪvətiz"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "decide",
+          "uk": "dɪˈsaɪd",
+          "us": "dɪˈsaɪd"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "The participants on the Digital Inclusion Day really benefited.",
+      "vietnamese": "Những người tham gia Ngày Hòa nhập Kỹ thuật số thật sự được hưởng lợi nhiều.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/43.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "participants",
+          "uk": "pɑːˈtɪsɪpənts",
+          "us": "pɑːrˈtɪsɪpənts"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Digital",
+          "uk": "ˈdɪdʒɪtl",
+          "us": "ˈdɪdʒɪtl"
+        },
+        {
+          "word": "Inclusion",
+          "uk": "ɪnˈkluːʒn",
+          "us": "ɪnˈkluːʒn"
+        },
+        {
+          "word": "Day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "benefited",
+          "uk": "ˈbenɪfɪtɪd",
+          "us": "ˈbenɪfɪtɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "The majority were in their seventies,",
+      "vietnamese": "Phần lớn họ ở độ tuổi bảy mươi,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/44.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "seventies",
+          "spelling": "70s"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "majority",
+          "uk": "məˈdʒɒrəti",
+          "us": "məˈdʒɔːrəti"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "seventies",
+          "uk": "ˈsevntiz",
+          "us": "ˈsevntiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "though some were younger and a few were even in their nineties!",
+      "vietnamese": "dù có một số người trẻ hơn và vài người thậm chí đã ngoài chín mươi!",
+      "audio": "dictation/ielts/cam13-test-2-part-2/45.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "nineties",
+          "spelling": "90s"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "though",
+          "uk": "ðəʊ",
+          "us": "ðoʊ"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "younger",
+          "uk": "ˈjʌŋɡə",
+          "us": "ˈjʌŋɡər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "nineties",
+          "uk": "ˈnaɪntiz",
+          "us": "ˈnaɪntiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Quite a few owned both a computer and a mobile phone,",
+      "vietnamese": "Khá nhiều người có cả máy tính lẫn điện thoại di động,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/46.mp3",
+      "pronunciations": [
+        {
+          "word": "Quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "owned",
+          "uk": "əʊnd",
+          "us": "oʊnd"
+        },
+        {
+          "word": "both",
+          "uk": "bəʊθ",
+          "us": "boʊθ"
+        },
+        {
+          "word": "computer",
+          "uk": "kəmˈpjuːtə",
+          "us": "kəmˈpjuːtər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "mobile",
+          "uk": "ˈməʊbaɪl",
+          "us": "ˈmoʊbl"
+        },
+        {
+          "word": "phone",
+          "uk": "fəʊn",
+          "us": "foʊn"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "but these tended to be outdated models.",
+      "vietnamese": "nhưng đó thường là những mẫu đã lỗi thời.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/47.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "tended",
+          "uk": "ˈtendɪd",
+          "us": "ˈtendɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "outdated",
+          "uk": "ˌaʊtˈdeɪtɪd",
+          "us": "ˌaʊtˈdeɪtɪd"
+        },
+        {
+          "word": "models",
+          "uk": "ˈmɒdlz",
+          "us": "ˈmɑːdlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "They generally knew how to do simple things, like send texts,",
+      "vietnamese": "Nhìn chung họ biết làm những việc đơn giản, như gửi tin nhắn,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/48.mp3",
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "generally",
+          "uk": "ˈdʒenrəli",
+          "us": "ˈdʒenrəli"
+        },
+        {
+          "word": "knew",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "simple",
+          "uk": "ˈsɪmpl",
+          "us": "ˈsɪmpl"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "texts",
+          "uk": "teksts",
+          "us": "teksts"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "but weren't aware of recent developments in mobile phone technology.",
+      "vietnamese": "nhưng không biết đến những phát triển gần đây của công nghệ điện thoại di động.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/49.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "weren't",
+          "spelling": "were not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "weren't",
+          "uk": "wɜːnt",
+          "us": "wɝːnt"
+        },
+        {
+          "word": "aware",
+          "uk": "əˈweə",
+          "us": "əˈwer"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "recent",
+          "uk": "ˈriːsnt",
+          "us": "ˈriːsnt"
+        },
+        {
+          "word": "developments",
+          "uk": "dɪˈveləpmənts",
+          "us": "dɪˈveləpmənts"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "mobile",
+          "uk": "ˈməʊbaɪl",
+          "us": "ˈmoʊbl"
+        },
+        {
+          "word": "phone",
+          "uk": "fəʊn",
+          "us": "foʊn"
+        },
+        {
+          "word": "technology",
+          "uk": "tekˈnɒlədʒi",
+          "us": "tekˈnɑːlədʒi"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "A few were keen to learn but most were quite dismissive at first -",
+      "vietnamese": "Một số người háo hức muốn học nhưng ban đầu hầu hết đều khá thờ ơ -",
+      "audio": "dictation/ielts/cam13-test-2-part-2/50.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "keen",
+          "uk": "kiːn",
+          "us": "kiːn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "learn",
+          "uk": "lɜːn",
+          "us": "lɝːn"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "dismissive",
+          "uk": "dɪsˈmɪsɪv",
+          "us": "dɪsˈmɪsɪv"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "they couldn't see the point of updating their skills.",
+      "vietnamese": "họ không thấy cần phải cập nhật kỹ năng của mình.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/51.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "couldn't",
+          "spelling": "could not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "couldn't",
+          "uk": "ˈkʊdnt",
+          "us": "ˈkʊdnt"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "point",
+          "uk": "pɔɪnt",
+          "us": "pɔɪnt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "updating",
+          "uk": "ʌpˈdeɪtɪŋ",
+          "us": "ʌpˈdeɪtɪŋ"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "skills",
+          "uk": "skɪlz",
+          "us": "skɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "But that soon changed.",
+      "vietnamese": "Nhưng điều đó sớm thay đổi.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/52.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "soon",
+          "uk": "suːn",
+          "us": "suːn"
+        },
+        {
+          "word": "changed",
+          "uk": "tʃeɪndʒd",
+          "us": "tʃeɪndʒd"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "The feedback was very positive.",
+      "vietnamese": "Phản hồi rất tích cực.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/53.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "feedback",
+          "uk": "ˈfiːdbæk",
+          "us": "ˈfiːdbæk"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "positive",
+          "uk": "ˈpɒzətɪv",
+          "us": "ˈpɑːzətɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "The really encouraging thing was that participants all said",
+      "vietnamese": "Điều thật sự đáng mừng là tất cả người tham gia đều nói",
+      "audio": "dictation/ielts/cam13-test-2-part-2/54.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "encouraging",
+          "uk": "ɪnˈkʌrɪdʒɪŋ",
+          "us": "ɪnˈkɜːrɪdʒɪŋ"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "participants",
+          "uk": "pɑːˈtɪsɪpənts",
+          "us": "pɑːrˈtɪsɪpənts"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "they felt much more confident about using social media to keep in touch with their grandchildren,",
+      "vietnamese": "họ cảm thấy tự tin hơn nhiều khi dùng mạng xã hội để giữ liên lạc với các cháu,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/55.mp3",
+      "pronunciations": [
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "felt",
+          "uk": "felt",
+          "us": "felt"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "confident",
+          "uk": "ˈkɒnfɪdənt",
+          "us": "ˈkɑːnfɪdənt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "social",
+          "uk": "ˈsəʊʃl",
+          "us": "ˈsoʊʃl"
+        },
+        {
+          "word": "media",
+          "uk": "ˈmiːdiə",
+          "us": "ˈmiːdiə"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "touch",
+          "uk": "tʌtʃ",
+          "us": "tʌtʃ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "grandchildren",
+          "uk": "ˈɡræntʃɪldrən",
+          "us": "ˈɡræntʃɪldrən"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "who prefer this form of communication to phoning or sending emails.",
+      "vietnamese": "những người thích hình thức giao tiếp này hơn là gọi điện hay gửi email.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/56.mp3",
+      "pronunciations": [
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "prefer",
+          "uk": "prɪˈfɜː",
+          "us": "prɪˈfɝː"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "form",
+          "uk": "fɔːm",
+          "us": "fɔːrm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "communication",
+          "uk": "kəˌmjuːnɪˈkeɪʃn",
+          "us": "kəˌmjuːnɪˈkeɪʃn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "phoning",
+          "uk": "ˈfəʊnɪŋ",
+          "us": "ˈfoʊnɪŋ"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "sending",
+          "uk": "ˈsendɪŋ",
+          "us": "ˈsendɪŋ"
+        },
+        {
+          "word": "emails",
+          "uk": "ˈiːmeɪlz",
+          "us": "ˈiːmeɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "A lot of them also said playing online games would help them make new friends and keep their brains active.",
+      "vietnamese": "Nhiều người cũng nói chơi trò chơi trực tuyến sẽ giúp họ kết bạn mới và giữ cho trí óc minh mẫn.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/57.mp3",
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "playing",
+          "uk": "ˈpleɪɪŋ",
+          "us": "ˈpleɪɪŋ"
+        },
+        {
+          "word": "online",
+          "uk": "ˌɒnˈlaɪn",
+          "us": "ˌɑːnˈlaɪn"
+        },
+        {
+          "word": "games",
+          "uk": "ɡeɪmz",
+          "us": "ɡeɪmz"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "friends",
+          "uk": "frendz",
+          "us": "frendz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "brains",
+          "uk": "breɪnz",
+          "us": "breɪnz"
+        },
+        {
+          "word": "active",
+          "uk": "ˈæktɪv",
+          "us": "ˈæktɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "They weren't that impressed with being able to order their groceries online,",
+      "vietnamese": "Họ không mấy ấn tượng với việc có thể đặt mua thực phẩm trên mạng,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/58.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "weren't",
+          "spelling": "were not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "weren't",
+          "uk": "wɜːnt",
+          "us": "wɝːnt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "impressed",
+          "uk": "ɪmˈprest",
+          "us": "ɪmˈprest"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "groceries",
+          "uk": "ˈɡrəʊsəriz",
+          "us": "ˈɡroʊsəriz"
+        },
+        {
+          "word": "online",
+          "uk": "ˌɒnˈlaɪn",
+          "us": "ˌɑːnˈlaɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "as they liked going out to the shops,",
+      "vietnamese": "vì họ thích ra ngoài đi chợ,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/59.mp3",
+      "pronunciations": [
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "liked",
+          "uk": "laɪkt",
+          "us": "laɪkt"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "shops",
+          "uk": "ʃɒps",
+          "us": "ʃɑːps"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "but some said it would come in handy if they were ill or the weather was really bad.",
+      "vietnamese": "nhưng một số người nói việc đó sẽ có ích khi họ bị ốm hoặc thời tiết quá xấu.",
+      "audio": "dictation/ielts/cam13-test-2-part-2/60.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it would",
+          "spelling": "It'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "handy",
+          "uk": "ˈhændi",
+          "us": "ˈhændi"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "ill",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "weather",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "bad",
+          "uk": "bæd",
+          "us": "bæd"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "One thing they asked about was using tablets for things like reading newspapers -",
+      "vietnamese": "Một điều họ hỏi đến là dùng máy tính bảng cho những việc như đọc báo -",
+      "audio": "dictation/ielts/cam13-test-2-part-2/61.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "asked",
+          "uk": "ɑːskt",
+          "us": "æskt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "tablets",
+          "uk": "ˈtæbləts",
+          "us": "ˈtæbləts"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "reading",
+          "uk": "ˈriːdɪŋ",
+          "us": "ˈriːdɪŋ"
+        },
+        {
+          "word": "newspapers",
+          "uk": "ˈnjuːzpeɪpəz",
+          "us": "ˈnuːzpeɪpərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "some people had been given tablets as presents but had never used them,",
+      "vietnamese": "một số người đã được tặng máy tính bảng nhưng chưa bao giờ dùng,",
+      "audio": "dictation/ielts/cam13-test-2-part-2/62.mp3",
+      "pronunciations": [
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "given",
+          "uk": "ˈɡɪvn",
+          "us": "ˈɡɪvn"
+        },
+        {
+          "word": "tablets",
+          "uk": "ˈtæbləts",
+          "us": "ˈtæbləts"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "presents",
+          "uk": "ˈprezənts",
+          "us": "ˈprezənts"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "used",
+          "uk": "juːzd",
+          "us": "juːzd"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "so that's something we'll make sure we include this time...",
+      "vietnamese": "nên đó là điều chúng ta sẽ đảm bảo đưa vào lần này...",
+      "audio": "dictation/ielts/cam13-test-2-part-2/63.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        },
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "include",
+          "uk": "ɪnˈkluːd",
+          "us": "ɪnˈkluːd"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    }
+  ]
+}
