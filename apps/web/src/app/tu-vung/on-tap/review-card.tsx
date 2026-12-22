@@ -17,6 +17,21 @@ import { useRoundXp } from "./round-xp";
 const face =
   "relative flex flex-col overflow-hidden rounded-2xl bg-card text-center ring-1 ring-foreground/10 backface-hidden";
 
+/**
+ * Hides the side facing away outright: Safari on iOS can leave what is on it
+ * showing, mirrored, through the other side, whatever backface-hidden says.
+ * With `animate`, the sides change over as the Card stands edge-on, which
+ * ease-out reaches 100ms into its 500ms turn. Buttons and badges animate
+ * every property, so they would fade out late: here, only their colours do.
+ */
+function faceShown(shown: boolean, animate: boolean) {
+  return cn(
+    !shown && "invisible",
+    "[&_[data-slot=badge]]:transition-colors [&_[data-slot=button]]:transition-colors",
+    animate && "transition-[visibility] delay-100 duration-0 motion-reduce:transition-none",
+  );
+}
+
 /** Content over a face's FlipButton, so its own buttons stay on top. */
 const onTop = "relative z-10";
 
@@ -127,7 +142,7 @@ function Card({ item }: { item: ReviewItem }) {
           <section
             aria-hidden={flipped}
             inert={flipped}
-            className={cn(face, "items-center justify-center px-5 py-8 sm:px-8")}
+            className={cn(face, "items-center justify-center px-5 py-8 sm:px-8", faceShown(!flipped, animate))}
           >
             <FlipButton label="Lật thẻ" />
             <Fragment key={showings}>{wordFace(false)}</Fragment>
@@ -137,7 +152,7 @@ function Card({ item }: { item: ReviewItem }) {
             aria-hidden={!flipped}
             aria-live="polite"
             inert={!flipped}
-            className={cn(face, "rotate-y-180")}
+            className={cn(face, "rotate-y-180", faceShown(flipped, animate))}
           >
             <FlipButton label="Lật lại mặt trước" />
             <div className="flex flex-1 flex-col items-center justify-center px-5 py-5 sm:px-8 sm:py-6">
