@@ -71,7 +71,9 @@ async function Collection({ params, searchParams }: Pick<Props, "params" | "sear
           ) : (
             <ul className={TOPIC_GRID}>
               {lessons.map(({ id, title, description, level, runCount, ...progress }) => (
-                <li key={id}>
+                // Cards off screen are not drawn, as a Collection can have hundreds. That clips each
+                // to its box, so the padding leaves room for the card's ring.
+                <li key={id} className="-m-1 p-1 [contain-intrinsic-size:auto_10rem] [content-visibility:auto]">
                   <DictationCard
                     href={`/luyen-nghe/${collection.slug}/${id}`}
                     title={title}
