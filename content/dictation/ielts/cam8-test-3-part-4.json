@@ -1,0 +1,4103 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 8 - Đề 3 - Phần 4",
+  "description": "Một bài giảng về những khó khăn khi doanh nghiệp cố lặp lại các quy trình thành công của chính mình.",
+  "level": "C1",
+  "lines": [
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Good morning, everyone.",
+      "vietnamese": "Chào buổi sáng các bạn.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "In the last few lectures, I've been dealing with business finance,",
+      "vietnamese": "Trong vài bài giảng vừa qua, tôi đã nói về tài chính doanh nghiệp,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "lectures",
+          "uk": "ˈlektʃəz",
+          "us": "ˈlektʃərz"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "dealing",
+          "uk": "ˈdiːlɪŋ",
+          "us": "ˈdiːlɪŋ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "finance",
+          "uk": "ˈfaɪnæns",
+          "us": "ˈfaɪnæns"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "but now I'm going to move on to business systems.",
+      "vietnamese": "nhưng giờ tôi sẽ chuyển sang hệ thống doanh nghiệp.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "move",
+          "uk": "muːv",
+          "us": "muːv"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "systems",
+          "uk": "ˈsɪstəmz",
+          "us": "ˈsɪstəmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "And in today's lecture,",
+      "vietnamese": "Và trong bài giảng hôm nay,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/04.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "today's",
+          "uk": "təˈdeɪz",
+          "us": "təˈdeɪz"
+        },
+        {
+          "word": "lecture",
+          "uk": "ˈlektʃə",
+          "us": "ˈlektʃər"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "I'm going to talk about what can go wrong when businesses try to copy their own best practices.",
+      "vietnamese": "tôi sẽ nói về những gì có thể sai khi doanh nghiệp cố sao chép những cách làm tốt nhất của chính họ.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "wrong",
+          "uk": "rɒŋ",
+          "us": "rɔːŋ"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "businesses",
+          "uk": "ˈbɪznəsɪz",
+          "us": "ˈbɪznəsɪz"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "copy",
+          "uk": "ˈkɒpi",
+          "us": "ˈkɑːpi"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "own",
+          "uk": "əʊn",
+          "us": "oʊn"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "practices",
+          "uk": "ˈpræktɪsɪz",
+          "us": "ˈpræktɪsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Once a business has successfully introduced a new process -",
+      "vietnamese": "Một khi doanh nghiệp đã áp dụng thành công một quy trình mới -",
+      "audio": "dictation/ielts/cam8-test-3-part-4/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "successfully",
+          "uk": "səkˈsesfəli",
+          "us": "səkˈsesfəli"
+        },
+        {
+          "word": "introduced",
+          "uk": "ˌɪntrəˈdjuːst",
+          "us": "ˌɪntrəˈduːst"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "process",
+          "uk": "ˈprəʊses",
+          "us": "ˈprɑːses"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "managing a branch bank, say, or selling a new product -",
+      "vietnamese": "chẳng hạn như quản lý một chi nhánh ngân hàng, hay bán một sản phẩm mới -",
+      "audio": "dictation/ielts/cam8-test-3-part-4/07.mp3",
+      "pronunciations": [
+        {
+          "word": "managing",
+          "uk": "ˈmænɪdʒɪŋ",
+          "us": "ˈmænɪdʒɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "branch",
+          "uk": "brɑːntʃ",
+          "us": "bræntʃ"
+        },
+        {
+          "word": "bank",
+          "uk": "bæŋk",
+          "us": "bæŋk"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "selling",
+          "uk": "ˈselɪŋ",
+          "us": "ˈselɪŋ"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "product",
+          "uk": "ˈprɒdʌkt",
+          "us": "ˈprɑːdʌkt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "the parent organisation naturally wants to repeat that success,",
+      "vietnamese": "thì tổ chức mẹ đương nhiên muốn lặp lại thành công đó,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "organisation",
+          "spelling": "organization"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "parent",
+          "uk": "ˈpeərənt",
+          "us": "ˈperənt"
+        },
+        {
+          "word": "organisation",
+          "uk": "ˌɔːɡənaɪˈzeɪʃn",
+          "us": "ˌɔːrɡənəˈzeɪʃn"
+        },
+        {
+          "word": "naturally",
+          "uk": "ˈnætʃrəli",
+          "us": "ˈnætʃrəli"
+        },
+        {
+          "word": "wants",
+          "uk": "wɒnts",
+          "us": "wɑːnts"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "repeat",
+          "uk": "rɪˈpiːt",
+          "us": "rɪˈpiːt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "success",
+          "uk": "səkˈses",
+          "us": "səkˈses"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "and capture it if possible on a bigger scale.",
+      "vietnamese": "và nếu có thể thì nắm bắt nó ở quy mô lớn hơn.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/09.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "capture",
+          "uk": "ˈkæptʃə",
+          "us": "ˈkæptʃər"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "possible",
+          "uk": "ˈpɒsəbl",
+          "us": "ˈpɑːsəbl"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bigger",
+          "uk": "ˈbɪɡə",
+          "us": "ˈbɪɡər"
+        },
+        {
+          "word": "scale",
+          "uk": "skeɪl",
+          "us": "skeɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "The goal, then, is to utilise existing knowledge",
+      "vietnamese": "Vậy mục tiêu là tận dụng kiến thức sẵn có",
+      "audio": "dictation/ielts/cam8-test-3-part-4/10.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "goal",
+          "uk": "ɡəʊl",
+          "us": "ɡoʊl"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "utilise",
+          "uk": "ˈjuːtəlaɪz",
+          "us": "ˈjuːtəlaɪz"
+        },
+        {
+          "word": "existing",
+          "uk": "ɪɡˈzɪstɪŋ",
+          "us": "ɪɡˈzɪstɪŋ"
+        },
+        {
+          "word": "knowledge",
+          "uk": "ˈnɒlɪdʒ",
+          "us": "ˈnɑːlɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "and not to generate new knowledge.",
+      "vietnamese": "chứ không phải tạo ra kiến thức mới.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/11.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "generate",
+          "uk": "ˈdʒenəreɪt",
+          "us": "ˈdʒenəreɪt"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "knowledge",
+          "uk": "ˈnɒlɪdʒ",
+          "us": "ˈnɑːlɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "It's a less glamorous activity than pure innovation,",
+      "vietnamese": "Đó là một hoạt động kém hào nhoáng hơn so với đổi mới thuần túy,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/12.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "less",
+          "uk": "les",
+          "us": "les"
+        },
+        {
+          "word": "glamorous",
+          "uk": "ˈɡlæmərəs",
+          "us": "ˈɡlæmərəs"
+        },
+        {
+          "word": "activity",
+          "uk": "ækˈtɪvəti",
+          "us": "ækˈtɪvəti"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "pure",
+          "uk": "pjʊə",
+          "us": "pjʊr"
+        },
+        {
+          "word": "innovation",
+          "uk": "ˌɪnəˈveɪʃn",
+          "us": "ˌɪnəˈveɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "but it actually happens more often, as a matter of fact.",
+      "vietnamese": "nhưng thực tế thì nó lại diễn ra thường xuyên hơn.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/13.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "happens",
+          "uk": "ˈhæpənz",
+          "us": "ˈhæpənz"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "matter",
+          "uk": "ˈmætə",
+          "us": "ˈmætər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "fact",
+          "uk": "fækt",
+          "us": "fækt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "However, surprisingly,",
+      "vietnamese": "Tuy nhiên, đáng ngạc nhiên là,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/14.mp3",
+      "pronunciations": [
+        {
+          "word": "However",
+          "uk": "haʊˈevə",
+          "us": "haʊˈevər"
+        },
+        {
+          "word": "surprisingly",
+          "uk": "səˈpraɪzɪŋli",
+          "us": "sərˈpraɪzɪŋli"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "getting things right the second time is not necessarily any simpler than it was the first time.",
+      "vietnamese": "làm đúng lần thứ hai không hẳn đã đơn giản hơn lần đầu.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "is not",
+          "spelling": "isn't"
+        },
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "second",
+          "uk": "ˈsekənd",
+          "us": "ˈsekənd"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "necessarily",
+          "uk": "ˌnesəˈserəli",
+          "us": "ˌnesəˈserəli"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "simpler",
+          "uk": "ˈsɪmplə",
+          "us": "ˈsɪmplɚ"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Now, there's been a lot of research into how companies can repeat their previous successes,",
+      "vietnamese": "Hiện đã có rất nhiều nghiên cứu về cách các công ty có thể lặp lại thành công trước đây của mình,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "research",
+          "uk": "rɪˈsɜːtʃ",
+          "us": "ˈriːsɝːtʃ"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "companies",
+          "uk": "ˈkʌmpəniz",
+          "us": "ˈkʌmpəniz"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "repeat",
+          "uk": "rɪˈpiːt",
+          "us": "rɪˈpiːt"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "previous",
+          "uk": "ˈpriːviəs",
+          "us": "ˈpriːviəs"
+        },
+        {
+          "word": "successes",
+          "uk": "səkˈsesɪz",
+          "us": "səkˈsesɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "and it certainly hasn't been confined to the United States.",
+      "vietnamese": "và chắc chắn chúng không chỉ giới hạn ở Hoa Kỳ.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "hasn't",
+          "spelling": "has not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "certainly",
+          "uk": "ˈsɜːtnli",
+          "us": "ˈsɝːtnli"
+        },
+        {
+          "word": "hasn't",
+          "uk": "ˈhæznt",
+          "us": "ˈhæznt"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "confined",
+          "uk": "kənˈfaɪnd",
+          "us": "kənˈfaɪnd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "United",
+          "uk": "juˈnaɪtɪd",
+          "us": "juˈnaɪtɪd"
+        },
+        {
+          "word": "States",
+          "uk": "steɪts",
+          "us": "steɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "It seems that most large industries are trying to repeat their own successes,",
+      "vietnamese": "Có vẻ như hầu hết các ngành công nghiệp lớn đều đang cố lặp lại thành công của chính mình,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/18.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "seems",
+          "uk": "siːmz",
+          "us": "siːmz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "large",
+          "uk": "lɑːdʒ",
+          "us": "lɑːrdʒ"
+        },
+        {
+          "word": "industries",
+          "uk": "ˈɪndəstriz",
+          "us": "ˈɪndəstriz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "trying",
+          "uk": "ˈtraɪɪŋ",
+          "us": "ˈtraɪɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "repeat",
+          "uk": "rɪˈpiːt",
+          "us": "rɪˈpiːt"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "own",
+          "uk": "əʊn",
+          "us": "oʊn"
+        },
+        {
+          "word": "successes",
+          "uk": "səkˈsesɪz",
+          "us": "səkˈsesɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "and manage the knowledge they've acquired -",
+      "vietnamese": "và quản lý kiến thức mà họ đã tích lũy được -",
+      "audio": "dictation/ielts/cam8-test-3-part-4/19.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they've",
+          "spelling": "they have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "manage",
+          "uk": "ˈmænɪdʒ",
+          "us": "ˈmænɪdʒ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "knowledge",
+          "uk": "ˈnɒlɪdʒ",
+          "us": "ˈnɑːlɪdʒ"
+        },
+        {
+          "word": "they've",
+          "uk": "ðeɪv",
+          "us": "ðeɪv"
+        },
+        {
+          "word": "acquired",
+          "uk": "əˈkwaɪəd",
+          "us": "əˈkwaɪɚd"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "but even so, it has been shown that the overwhelming majority of attempts fail.",
+      "vietnamese": "nhưng dù vậy, người ta đã chứng minh rằng phần lớn áp đảo các nỗ lực đều thất bại.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/20.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it has",
+          "spelling": "it's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "shown",
+          "uk": "ʃəʊn",
+          "us": "ʃoʊn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "overwhelming",
+          "uk": "ˌəʊvəˈwelmɪŋ",
+          "us": "ˌoʊvərˈwelmɪŋ"
+        },
+        {
+          "word": "majority",
+          "uk": "məˈdʒɒrəti",
+          "us": "məˈdʒɔːrəti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "attempts",
+          "uk": "əˈtempts",
+          "us": "əˈtempts"
+        },
+        {
+          "word": "fail",
+          "uk": "feɪl",
+          "us": "feɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "A host of studies confirm this,",
+      "vietnamese": "Rất nhiều nghiên cứu xác nhận điều này,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/21.mp3",
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "host",
+          "uk": "həʊst",
+          "us": "hoʊst"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "studies",
+          "uk": "ˈstʌdiz",
+          "us": "ˈstʌdiz"
+        },
+        {
+          "word": "confirm",
+          "uk": "kənˈfɜːm",
+          "us": "kənˈfɜːrm"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "covering a wide range of business settings:",
+      "vietnamese": "bao quát nhiều môi trường kinh doanh khác nhau:",
+      "audio": "dictation/ielts/cam8-test-3-part-4/22.mp3",
+      "pronunciations": [
+        {
+          "word": "covering",
+          "uk": "ˈkʌvərɪŋ",
+          "us": "ˈkʌvərɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "wide",
+          "uk": "waɪd",
+          "us": "waɪd"
+        },
+        {
+          "word": "range",
+          "uk": "reɪndʒ",
+          "us": "reɪndʒ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "settings",
+          "uk": "ˈsetɪŋz",
+          "us": "ˈsetɪŋz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "branch banks, retail stores, real estate agencies,",
+      "vietnamese": "chi nhánh ngân hàng, cửa hàng bán lẻ, công ty bất động sản,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/23.mp3",
+      "pronunciations": [
+        {
+          "word": "branch",
+          "uk": "brɑːntʃ",
+          "us": "bræntʃ"
+        },
+        {
+          "word": "banks",
+          "uk": "bæŋks",
+          "us": "bæŋks"
+        },
+        {
+          "word": "retail",
+          "uk": "ˈriːteɪl",
+          "us": "ˈriːteɪl"
+        },
+        {
+          "word": "stores",
+          "uk": "stɔːz",
+          "us": "stɔːrz"
+        },
+        {
+          "word": "real",
+          "uk": "rɪəl",
+          "us": "riːl"
+        },
+        {
+          "word": "estate",
+          "uk": "ɪˈsteɪt",
+          "us": "ɪˈsteɪt"
+        },
+        {
+          "word": "agencies",
+          "uk": "ˈeɪdʒənsiz",
+          "us": "ˈeɪdʒənsiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "factories, call centres... to name but a few.",
+      "vietnamese": "nhà máy, tổng đài chăm sóc khách hàng... đó chỉ là vài ví dụ.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/24.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "centres",
+          "spelling": "centers"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "factories",
+          "uk": "ˈfæktəriz",
+          "us": "ˈfæktəriz"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "centres",
+          "uk": "ˈsentəz",
+          "us": "ˈsentərz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "So why do so few managers get things right the second or third time?",
+      "vietnamese": "Vậy tại sao lại có quá ít nhà quản lý làm đúng ở lần thứ hai hay thứ ba?",
+      "audio": "dictation/ielts/cam8-test-3-part-4/25.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "managers",
+          "uk": "ˈmænɪdʒəz",
+          "us": "ˈmænɪdʒərz"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "second",
+          "uk": "ˈsekənd",
+          "us": "ˈsekənd"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "third",
+          "uk": "θɜːd",
+          "us": "θɝːd"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Let's consider one reason for failure -",
+      "vietnamese": "Hãy xem xét một lý do dẫn đến thất bại -",
+      "audio": "dictation/ielts/cam8-test-3-part-4/26.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "consider",
+          "uk": "kənˈsɪdə",
+          "us": "kənˈsɪdər"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "reason",
+          "uk": "ˈriːzn",
+          "us": "ˈriːzn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "failure",
+          "uk": "ˈfeɪljə",
+          "us": "ˈfeɪljɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "placing too much trust in the people who are running the successful operation,",
+      "vietnamese": "quá tin tưởng vào những người đang điều hành hoạt động thành công,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/27.mp3",
+      "pronunciations": [
+        {
+          "word": "placing",
+          "uk": "ˈpleɪsɪŋ",
+          "us": "ˈpleɪsɪŋ"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "trust",
+          "uk": "trʌst",
+          "us": "trʌst"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "successful",
+          "uk": "səkˈsesfl",
+          "us": "səkˈsesfl"
+        },
+        {
+          "word": "operation",
+          "uk": "ˌɒpəˈreɪʃn",
+          "us": "ˌɑːpəˈreɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "the 'experts' shall we say.",
+      "vietnamese": "có thể gọi là các 'chuyên gia'.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/28.mp3",
+      "pronunciations": [
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "'experts'",
+          "uk": "ˈekspɜːts",
+          "us": "ˈekspɝːts"
+        },
+        {
+          "word": "shall",
+          "uk": "ʃæl",
+          "us": "ʃæl"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Managers who want to apply existing knowledge typically start off by going to an expert -",
+      "vietnamese": "Những nhà quản lý muốn áp dụng kiến thức sẵn có thường bắt đầu bằng việc tìm đến một chuyên gia -",
+      "audio": "dictation/ielts/cam8-test-3-part-4/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Managers",
+          "uk": "ˈmænɪdʒəz",
+          "us": "ˈmænɪdʒərz"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "apply",
+          "uk": "əˈplaɪ",
+          "us": "əˈplaɪ"
+        },
+        {
+          "word": "existing",
+          "uk": "ɪɡˈzɪstɪŋ",
+          "us": "ɪɡˈzɪstɪŋ"
+        },
+        {
+          "word": "knowledge",
+          "uk": "ˈnɒlɪdʒ",
+          "us": "ˈnɑːlɪdʒ"
+        },
+        {
+          "word": "typically",
+          "uk": "ˈtɪpɪkli",
+          "us": "ˈtɪpɪkli"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "expert",
+          "uk": "ˈekspɜːt",
+          "us": "ˈekspɝːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "such as the person who designed and is running a successful department store -",
+      "vietnamese": "chẳng hạn như người đã thiết kế và đang điều hành một cửa hàng bách hóa thành công -",
+      "audio": "dictation/ielts/cam8-test-3-part-4/30.mp3",
+      "pronunciations": [
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "person",
+          "uk": "ˈpɜːsn",
+          "us": "ˈpɝːsn"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "designed",
+          "uk": "dɪˈzaɪnd",
+          "us": "dɪˈzaɪnd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "successful",
+          "uk": "səkˈsesfl",
+          "us": "səkˈsesfl"
+        },
+        {
+          "word": "department",
+          "uk": "dɪˈpɑːtmənt",
+          "us": "dɪˈpɑːrtmənt"
+        },
+        {
+          "word": "store",
+          "uk": "stɔː",
+          "us": "stɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "and picking their brains.",
+      "vietnamese": "và khai thác hiểu biết của họ.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/31.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "picking",
+          "uk": "ˈpɪkɪŋ",
+          "us": "ˈpɪkɪŋ"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "brains",
+          "uk": "breɪnz",
+          "us": "breɪnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Now, this approach can be used if you want to gain a rough understanding of a particular system,",
+      "vietnamese": "Cách tiếp cận này có thể dùng được nếu bạn muốn có hiểu biết sơ bộ về một hệ thống cụ thể,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/32.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "approach",
+          "uk": "əˈprəʊtʃ",
+          "us": "əˈproʊtʃ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "used",
+          "uk": "juːzd",
+          "us": "juːzd"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "gain",
+          "uk": "ɡeɪn",
+          "us": "ɡeɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "rough",
+          "uk": "rʌf",
+          "us": "rʌf"
+        },
+        {
+          "word": "understanding",
+          "uk": "ˌʌndəˈstændɪŋ",
+          "us": "ˌʌndərˈstændɪŋ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "particular",
+          "uk": "pəˈtɪkjələ",
+          "us": "pərˈtɪkjələr"
+        },
+        {
+          "word": "system",
+          "uk": "ˈsɪstəm",
+          "us": "ˈsɪstəm"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "or understand smaller, isolated problems.",
+      "vietnamese": "hoặc để hiểu những vấn đề nhỏ hơn, riêng lẻ.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/33.mp3",
+      "pronunciations": [
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "understand",
+          "uk": "ˌʌndəˈstænd",
+          "us": "ˌʌndərˈstænd"
+        },
+        {
+          "word": "smaller",
+          "uk": "ˈsmɔːlə",
+          "us": "ˈsmɔːlər"
+        },
+        {
+          "word": "isolated",
+          "uk": "ˈaɪsəleɪtɪd",
+          "us": "ˈaɪsəleɪtɪd"
+        },
+        {
+          "word": "problems",
+          "uk": "ˈprɒbləmz",
+          "us": "ˈprɑːbləmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "The trouble is, even the expert doesn't fully grasp the whole thing",
+      "vietnamese": "Vấn đề là, ngay cả chuyên gia cũng không nắm bắt được toàn bộ",
+      "audio": "dictation/ielts/cam8-test-3-part-4/34.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "doesn't",
+          "spelling": "does not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "trouble",
+          "uk": "ˈtrʌbl",
+          "us": "ˈtrʌbl"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "expert",
+          "uk": "ˈekspɜːt",
+          "us": "ˈekspɝːt"
+        },
+        {
+          "word": "doesn't",
+          "uk": "ˈdʌznt",
+          "us": "ˈdʌzənt"
+        },
+        {
+          "word": "fully",
+          "uk": "ˈfʊli",
+          "us": "ˈfʊli"
+        },
+        {
+          "word": "grasp",
+          "uk": "ɡrɑːsp",
+          "us": "ɡræsp"
+        },
+        {
+          "word": "whole",
+          "uk": "həʊl",
+          "us": "hoʊl"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "because when it comes to complex systems,",
+      "vietnamese": "vì khi nói đến các hệ thống phức tạp,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/35.mp3",
+      "pronunciations": [
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "comes",
+          "uk": "kʌmz",
+          "us": "kʌmz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "complex",
+          "uk": "ˈkɒmpleks",
+          "us": "kəmˈpleks"
+        },
+        {
+          "word": "systems",
+          "uk": "ˈsɪstəmz",
+          "us": "ˈsɪstəmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "the individual components of the process are interwoven with one another.",
+      "vietnamese": "các thành phần riêng lẻ của quy trình đan xen với nhau.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/36.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "individual",
+          "uk": "ˌɪndɪˈvɪdʒuəl",
+          "us": "ˌɪndɪˈvɪdʒuəl"
+        },
+        {
+          "word": "components",
+          "uk": "kəmˈpəʊnənts",
+          "us": "kəmˈpoʊnənts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "process",
+          "uk": "ˈprəʊses",
+          "us": "ˈprɑːses"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "interwoven",
+          "uk": "ˌɪntəˈwəʊvn",
+          "us": "ˌɪntərˈwoʊvn"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "The expert never has complete access to the necessary information.",
+      "vietnamese": "Chuyên gia không bao giờ tiếp cận được đầy đủ thông tin cần thiết.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/37.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "expert",
+          "uk": "ˈekspɜːt",
+          "us": "ˈekspɝːt"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "complete",
+          "uk": "kəmˈpliːt",
+          "us": "kəmˈpliːt"
+        },
+        {
+          "word": "access",
+          "uk": "ˈækses",
+          "us": "ˈækses"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "necessary",
+          "uk": "ˈnesəsəri",
+          "us": "ˈnesəseri"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "And the situation's complicated even further",
+      "vietnamese": "Và tình hình còn phức tạp hơn nữa",
+      "audio": "dictation/ielts/cam8-test-3-part-4/38.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "situation's",
+          "uk": "ˌsɪtʃuˈeɪʃnz",
+          "us": "ˌsɪtʃuˈeɪʃnz"
+        },
+        {
+          "word": "complicated",
+          "uk": "ˈkɒmplɪkeɪtɪd",
+          "us": "ˈkɑːmplɪkeɪtɪd"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "further",
+          "uk": "ˈfɜːðə",
+          "us": "ˈfɝːðər"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "by the fact that experts are usually not aware of their own ignorance.",
+      "vietnamese": "bởi thực tế là các chuyên gia thường không nhận ra sự thiếu hiểu biết của chính mình.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/39.mp3",
+      "pronunciations": [
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fact",
+          "uk": "fækt",
+          "us": "fækt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "experts",
+          "uk": "ˈekspɜːts",
+          "us": "ˈekspɝːts"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "usually",
+          "uk": "ˈjuːʒuəli",
+          "us": "ˈjuːʒuəli"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "aware",
+          "uk": "əˈweə",
+          "us": "əˈwer"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "own",
+          "uk": "əʊn",
+          "us": "oʊn"
+        },
+        {
+          "word": "ignorance",
+          "uk": "ˈɪɡnərəns",
+          "us": "ˈɪɡnərəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "The ignorance can take various forms.",
+      "vietnamese": "Sự thiếu hiểu biết này có thể ở nhiều dạng.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/40.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "ignorance",
+          "uk": "ˈɪɡnərəns",
+          "us": "ˈɪɡnərəns"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "various",
+          "uk": "ˈveəriəs",
+          "us": "ˈveriəs"
+        },
+        {
+          "word": "forms",
+          "uk": "fɔːmz",
+          "us": "fɔːrmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "For instance, a lot of details of the system are invisible to managers.",
+      "vietnamese": "Ví dụ, rất nhiều chi tiết của hệ thống là vô hình đối với các nhà quản lý.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/41.mp3",
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "instance",
+          "uk": "ˈɪnstəns",
+          "us": "ˈɪnstəns"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "details",
+          "uk": "ˈdiːteɪlz",
+          "us": "dɪˈteɪlz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "system",
+          "uk": "ˈsɪstəm",
+          "us": "ˈsɪstəm"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "invisible",
+          "uk": "ɪnˈvɪzəbl",
+          "us": "ɪnˈvɪzəbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "managers",
+          "uk": "ˈmænɪdʒəz",
+          "us": "ˈmænɪdʒərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Some may be difficult to describe -",
+      "vietnamese": "Một số có thể khó mô tả -",
+      "audio": "dictation/ielts/cam8-test-3-part-4/42.mp3",
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "difficult",
+          "uk": "ˈdɪfɪkəlt",
+          "us": "ˈdɪfɪkəlt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "describe",
+          "uk": "dɪˈskraɪb",
+          "us": "dɪˈskraɪb"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "learned on the job and well known by workers perhaps,",
+      "vietnamese": "có lẽ được học qua công việc và được công nhân biết rõ,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/43.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "learned",
+          "spelling": "learnt"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "learned",
+          "uk": "lɜːnd",
+          "us": "lɝːnd"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "job",
+          "uk": "dʒɒb",
+          "us": "dʒɑːb"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "known",
+          "uk": "nəʊn",
+          "us": "noʊn"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "workers",
+          "uk": "ˈwɜːkəz",
+          "us": "ˈwɝːkərz"
+        },
+        {
+          "word": "perhaps",
+          "uk": "pəˈhæps",
+          "us": "pərˈhæps"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "but impossible to describe in a way that's helpful.",
+      "vietnamese": "nhưng không thể mô tả theo cách hữu ích.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/44.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "impossible",
+          "uk": "ɪmˈpɒsəbl",
+          "us": "ɪmˈpɑːsəbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "describe",
+          "uk": "dɪˈskraɪb",
+          "us": "dɪˈskraɪb"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "helpful",
+          "uk": "ˈhelpfl",
+          "us": "ˈhelpfl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "And there are some things that people know or do that they're not even aware of.",
+      "vietnamese": "Và có những điều người ta biết hoặc làm mà chính họ cũng không nhận ra.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/45.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "aware",
+          "uk": "əˈweə",
+          "us": "əˈwer"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Now, let's consider two types of mistake",
+      "vietnamese": "Giờ, hãy xem xét hai loại sai lầm",
+      "audio": "dictation/ielts/cam8-test-3-part-4/46.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "consider",
+          "uk": "kənˈsɪdə",
+          "us": "kənˈsɪdər"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "types",
+          "uk": "taɪps",
+          "us": "taɪps"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "mistake",
+          "uk": "mɪˈsteɪk",
+          "us": "mɪˈsteɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "that can occur when a manager actually starts to set up a duplicate system to replicate a successful process.",
+      "vietnamese": "có thể xảy ra khi một nhà quản lý thực sự bắt đầu xây dựng một hệ thống bản sao để tái tạo một quy trình thành công.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/47.mp3",
+      "pronunciations": [
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "occur",
+          "uk": "əˈkɜː",
+          "us": "əˈkɝː"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "manager",
+          "uk": "ˈmænɪdʒə",
+          "us": "ˈmænɪdʒər"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "starts",
+          "uk": "stɑːts",
+          "us": "stɑːrts"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "duplicate",
+          "uk": "ˈdjuːplɪkət",
+          "us": "ˈduːplɪkət"
+        },
+        {
+          "word": "system",
+          "uk": "ˈsɪstəm",
+          "us": "ˈsɪstəm"
+        },
+        {
+          "word": "replicate",
+          "uk": "ˈreplɪkeɪt",
+          "us": "ˈreplɪkeɪt"
+        },
+        {
+          "word": "successful",
+          "uk": "səkˈsesfl",
+          "us": "səkˈsesfl"
+        },
+        {
+          "word": "process",
+          "uk": "ˈprəʊses",
+          "us": "ˈprɑːses"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Firstly, perhaps he forgets that he was just trying to copy another process,",
+      "vietnamese": "Thứ nhất, có thể anh ta quên rằng mình chỉ đang cố sao chép một quy trình khác,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/48.mp3",
+      "pronunciations": [
+        {
+          "word": "Firstly",
+          "uk": "ˈfɜːstli",
+          "us": "ˈfɝːstli"
+        },
+        {
+          "word": "perhaps",
+          "uk": "pəˈhæps",
+          "us": "pərˈhæps"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "forgets",
+          "uk": "fəˈɡets",
+          "us": "fərˈɡets"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "trying",
+          "uk": "ˈtraɪɪŋ",
+          "us": "ˈtraɪɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "copy",
+          "uk": "ˈkɒpi",
+          "us": "ˈkɑːpi"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "process",
+          "uk": "ˈprəʊses",
+          "us": "ˈprɑːses"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "and starts trying to improve on it.",
+      "vietnamese": "và bắt đầu tìm cách cải tiến nó.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/49.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "starts",
+          "uk": "stɑːts",
+          "us": "stɑːrts"
+        },
+        {
+          "word": "trying",
+          "uk": "ˈtraɪɪŋ",
+          "us": "ˈtraɪɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "improve",
+          "uk": "ɪmˈpruːv",
+          "us": "ɪmˈpruːv"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Another mistake is trying to use the best parts of various different systems,",
+      "vietnamese": "Một sai lầm khác là cố dùng những phần tốt nhất của nhiều hệ thống khác nhau,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/50.mp3",
+      "pronunciations": [
+        {
+          "word": "Another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "mistake",
+          "uk": "mɪˈsteɪk",
+          "us": "mɪˈsteɪk"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "trying",
+          "uk": "ˈtraɪɪŋ",
+          "us": "ˈtraɪɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "parts",
+          "uk": "pɑːts",
+          "us": "pɑːrts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "various",
+          "uk": "ˈveəriəs",
+          "us": "ˈveriəs"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "systems",
+          "uk": "ˈsɪstəmz",
+          "us": "ˈsɪstəmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "in the hope of creating the perfect combination.",
+      "vietnamese": "với hy vọng tạo ra sự kết hợp hoàn hảo.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/51.mp3",
+      "pronunciations": [
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "hope",
+          "uk": "həʊp",
+          "us": "hoʊp"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "creating",
+          "uk": "kriˈeɪtɪŋ",
+          "us": "kriˈeɪtɪŋ"
+        },
+        {
+          "word": "perfect",
+          "uk": "ˈpɜːfɪkt",
+          "us": "ˈpɝːfɪkt"
+        },
+        {
+          "word": "combination",
+          "uk": "ˌkɒmbɪˈneɪʃn",
+          "us": "ˌkɑːmbɪˈneɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Unfortunately, attempts like these usually turn out to be misguided and lead to problems.",
+      "vietnamese": "Đáng tiếc là những nỗ lực như vậy thường hóa ra là sai lầm và dẫn đến rắc rối.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/52.mp3",
+      "pronunciations": [
+        {
+          "word": "Unfortunately",
+          "uk": "ʌnˈfɔːtʃənətli",
+          "us": "ʌnˈfɔːrtʃənətli"
+        },
+        {
+          "word": "attempts",
+          "uk": "əˈtempts",
+          "us": "əˈtempts"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "usually",
+          "uk": "ˈjuːʒuəli",
+          "us": "ˈjuːʒuəli"
+        },
+        {
+          "word": "turn",
+          "uk": "tɜːn",
+          "us": "tɝːn"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "misguided",
+          "uk": "ˌmɪsˈɡaɪdɪd",
+          "us": "ˌmɪsˈɡaɪdɪd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "lead",
+          "uk": "liːd",
+          "us": "liːd"
+        },
+        {
+          "word": "problems",
+          "uk": "ˈprɒbləmz",
+          "us": "ˈprɑːbləmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Why?",
+      "vietnamese": "Tại sao?",
+      "audio": "dictation/ielts/cam8-test-3-part-4/53.mp3",
+      "pronunciations": [
+        {
+          "word": "Why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Well, for various reasons.",
+      "vietnamese": "À, vì nhiều lý do.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/54.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "various",
+          "uk": "ˈveəriəs",
+          "us": "ˈveriəs"
+        },
+        {
+          "word": "reasons",
+          "uk": "ˈriːznz",
+          "us": "ˈriːznz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Perhaps there weren't really any advantages after all,",
+      "vietnamese": "Có lẽ rốt cuộc chẳng hề có ưu điểm nào,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/55.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "weren't",
+          "spelling": "were not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Perhaps",
+          "uk": "pəˈhæps",
+          "us": "pərˈhæps"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "weren't",
+          "uk": "wɜːnt",
+          "us": "wɝːnt"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "advantages",
+          "uk": "ədˈvɑːntɪdʒɪz",
+          "us": "ədˈvæntɪdʒɪz"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "because the information wasn't accurate.",
+      "vietnamese": "vì thông tin không chính xác.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/56.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wasn't",
+          "spelling": "was not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "wasn't",
+          "uk": "ˈwɒznt",
+          "us": "ˈwʌznt"
+        },
+        {
+          "word": "accurate",
+          "uk": "ˈækjərət",
+          "us": "ˈækjərət"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Or perhaps the business settings weren't really comparable.",
+      "vietnamese": "Hoặc có lẽ các môi trường kinh doanh không thật sự tương đồng.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/57.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "weren't",
+          "spelling": "were not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "perhaps",
+          "uk": "pəˈhæps",
+          "us": "pərˈhæps"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "settings",
+          "uk": "ˈsetɪŋz",
+          "us": "ˈsetɪŋz"
+        },
+        {
+          "word": "weren't",
+          "uk": "wɜːnt",
+          "us": "wɝːnt"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "comparable",
+          "uk": "ˈkɒmpərəbl",
+          "us": "ˈkɑːmpərəbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "More typically, the advantages are real enough,",
+      "vietnamese": "Thường gặp hơn là các ưu điểm có thật,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/58.mp3",
+      "pronunciations": [
+        {
+          "word": "More",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "typically",
+          "uk": "ˈtɪpɪkli",
+          "us": "ˈtɪpɪkli"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "advantages",
+          "uk": "ədˈvɑːntɪdʒɪz",
+          "us": "ədˈvæntɪdʒɪz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "real",
+          "uk": "rɪəl",
+          "us": "riːl"
+        },
+        {
+          "word": "enough",
+          "uk": "ɪˈnʌf",
+          "us": "ɪˈnʌf"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "but there are also disadvantages that have been overlooked.",
+      "vietnamese": "nhưng cũng có những nhược điểm đã bị bỏ qua.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/59.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "disadvantages",
+          "uk": "ˌdɪsədˈvɑːntɪdʒɪz",
+          "us": "ˌdɪsədˈvæntɪdʒɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "overlooked",
+          "uk": "ˌəʊvəˈlʊkt",
+          "us": "ˌoʊvɚˈlʊkt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "For example, the modifications might compromise safety in some way.",
+      "vietnamese": "Ví dụ, những thay đổi đó có thể làm ảnh hưởng đến an toàn theo cách nào đó.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/60.mp3",
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "example",
+          "uk": "ɪɡˈzɑːmpl",
+          "us": "ɪɡˈzæmpl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "modifications",
+          "uk": "ˌmɒdɪfɪˈkeɪʃnz",
+          "us": "ˌmɑːdɪfɪˈkeɪʃnz"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "compromise",
+          "uk": "ˈkɒmprəmaɪz",
+          "us": "ˈkɑːmprəmaɪz"
+        },
+        {
+          "word": "safety",
+          "uk": "ˈseɪfti",
+          "us": "ˈseɪfti"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "So, what's the solution?",
+      "vietnamese": "Vậy, giải pháp là gì?",
+      "audio": "dictation/ielts/cam8-test-3-part-4/61.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "what's",
+          "spelling": "what is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "what's",
+          "uk": "wɒts",
+          "us": "wʌts"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "solution",
+          "uk": "səˈluːʃn",
+          "us": "səˈluːʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Well, I don't intend to suggest that it's easy to get things right the second time...",
+      "vietnamese": "À, tôi không có ý nói rằng làm đúng lần thứ hai là dễ...",
+      "audio": "dictation/ielts/cam8-test-3-part-4/62.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "intend",
+          "uk": "ɪnˈtend",
+          "us": "ɪnˈtend"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "suggest",
+          "uk": "səˈdʒest",
+          "us": "səɡˈdʒest"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "easy",
+          "uk": "ˈiːzi",
+          "us": "ˈiːzi"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "second",
+          "uk": "ˈsekənd",
+          "us": "ˈsekənd"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "it's not.",
+      "vietnamese": "không dễ đâu.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/63.mp3",
+      "pronunciations": [
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "But the underlying problem has more to do with attitudes than the actual difficulty of the task,",
+      "vietnamese": "Nhưng vấn đề cốt lõi liên quan đến thái độ nhiều hơn là độ khó thực sự của nhiệm vụ,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/64.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "underlying",
+          "uk": "ˌʌndəˈlaɪɪŋ",
+          "us": "ˌʌndərˈlaɪɪŋ"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "attitudes",
+          "uk": "ˈætɪtjuːdz",
+          "us": "ˈætɪtuːdz"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "actual",
+          "uk": "ˈæktʃuəl",
+          "us": "ˈæktʃuəl"
+        },
+        {
+          "word": "difficulty",
+          "uk": "ˈdɪfɪkəlti",
+          "us": "ˈdɪfɪkəlti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "task",
+          "uk": "tɑːsk",
+          "us": "tæsk"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "and there are ways of getting it right.",
+      "vietnamese": "và có những cách để làm đúng.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/65.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "ways",
+          "uk": "weɪz",
+          "us": "weɪz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "These involve adjusting attitudes, first of all...",
+      "vietnamese": "Những cách này trước hết là điều chỉnh thái độ...",
+      "audio": "dictation/ielts/cam8-test-3-part-4/66.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "These",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "involve",
+          "uk": "ɪnˈvɒlv",
+          "us": "ɪnˈvɑːlv"
+        },
+        {
+          "word": "adjusting",
+          "uk": "əˈdʒʌstɪŋ",
+          "us": "əˈdʒʌstɪŋ"
+        },
+        {
+          "word": "attitudes",
+          "uk": "ˈætɪtjuːdz",
+          "us": "ˈætɪtuːdz"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "being more realistic and cautious really.",
+      "vietnamese": "thực tế hơn và thận trọng hơn.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/67.mp3",
+      "pronunciations": [
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "realistic",
+          "uk": "ˌriːəˈlɪstɪk",
+          "us": "ˌriːəˈlɪstɪk"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "cautious",
+          "uk": "ˈkɔːʃəs",
+          "us": "ˈkɔːʃəs"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Secondly, they involve exerting strict controls on the organisational and operational systems.",
+      "vietnamese": "Thứ hai, chúng đòi hỏi kiểm soát chặt chẽ các hệ thống tổ chức và vận hành.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/68.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "organisational",
+          "spelling": "organizational"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Secondly",
+          "uk": "ˈsekəndli",
+          "us": "ˈsekəndli"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "involve",
+          "uk": "ɪnˈvɒlv",
+          "us": "ɪnˈvɑːlv"
+        },
+        {
+          "word": "exerting",
+          "uk": "ɪɡˈzɜːtɪŋ",
+          "us": "ɪɡˈzɜːrtɪŋ"
+        },
+        {
+          "word": "strict",
+          "uk": "strɪkt",
+          "us": "strɪkt"
+        },
+        {
+          "word": "controls",
+          "uk": "kənˈtrəʊlz",
+          "us": "kənˈtroʊlz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "organisational",
+          "uk": "ˌɔːɡənaɪˈzeɪʃənl",
+          "us": "ˌɔːrɡənəˈzeɪʃənl"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "operational",
+          "uk": "ˌɒpəˈreɪʃənl",
+          "us": "ˌɑːpəˈreɪʃənl"
+        },
+        {
+          "word": "systems",
+          "uk": "ˈsɪstəmz",
+          "us": "ˈsɪstəmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "And this, in turn, means copying the original as closely as possible.",
+      "vietnamese": "Và điều này, đến lượt nó, có nghĩa là sao chép bản gốc càng sát càng tốt.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/69.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "turn",
+          "uk": "tɜːn",
+          "us": "tɝːn"
+        },
+        {
+          "word": "means",
+          "uk": "miːnz",
+          "us": "miːnz"
+        },
+        {
+          "word": "copying",
+          "uk": "ˈkɒpiɪŋ",
+          "us": "ˈkɑːpiɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "original",
+          "uk": "əˈrɪdʒənl",
+          "us": "əˈrɪdʒənl"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "closely",
+          "uk": "ˈkləʊsli",
+          "us": "ˈkloʊsli"
+        },
+        {
+          "word": "possible",
+          "uk": "ˈpɒsəbl",
+          "us": "ˈpɑːsəbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Not merely duplicating the physical characteristics of the factory,",
+      "vietnamese": "Không chỉ đơn thuần sao chép các đặc điểm vật chất của nhà máy,",
+      "audio": "dictation/ielts/cam8-test-3-part-4/70.mp3",
+      "pronunciations": [
+        {
+          "word": "Not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "merely",
+          "uk": "ˈmɪəli",
+          "us": "ˈmɪrli"
+        },
+        {
+          "word": "duplicating",
+          "uk": "ˈdjuːplɪkeɪtɪŋ",
+          "us": "ˈduːplɪkeɪtɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "physical",
+          "uk": "ˈfɪzɪkl",
+          "us": "ˈfɪzɪkl"
+        },
+        {
+          "word": "characteristics",
+          "uk": "ˌkærəktəˈrɪstɪks",
+          "us": "ˌkærəktəˈrɪstɪks"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "factory",
+          "uk": "ˈfæktəri",
+          "us": "ˈfæktəri"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "but also duplicating the skills that the original employees had.",
+      "vietnamese": "mà còn sao chép cả những kỹ năng mà nhân viên ban đầu có.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/71.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "duplicating",
+          "uk": "ˈdjuːplɪkeɪtɪŋ",
+          "us": "ˈduːplɪkeɪtɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "skills",
+          "uk": "skɪlz",
+          "us": "skɪlz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "original",
+          "uk": "əˈrɪdʒənl",
+          "us": "əˈrɪdʒənl"
+        },
+        {
+          "word": "employees",
+          "uk": "ɪmˈplɔɪiːz",
+          "us": "ɪmˈplɔɪiːz"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Reliance on a template like this offers the huge advantage of built-in consistency.",
+      "vietnamese": "Dựa vào một khuôn mẫu như thế mang lại lợi thế rất lớn là tính nhất quán có sẵn.",
+      "audio": "dictation/ielts/cam8-test-3-part-4/72.mp3",
+      "pronunciations": [
+        {
+          "word": "Reliance",
+          "uk": "rɪˈlaɪəns",
+          "us": "rɪˈlaɪəns"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "template",
+          "uk": "ˈtempleɪt",
+          "us": "ˈtempleɪt"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "offers",
+          "uk": "ˈɒfəz",
+          "us": "ˈɔːfərz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "huge",
+          "uk": "hjuːdʒ",
+          "us": "hjuːdʒ"
+        },
+        {
+          "word": "advantage",
+          "uk": "ədˈvɑːntɪdʒ",
+          "us": "ədˈvæntɪdʒ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "built",
+          "uk": "bɪlt",
+          "us": "bɪlt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "consistency",
+          "uk": "kənˈsɪstənsi",
+          "us": "kənˈsɪstənsi"
+        }
+      ]
+    }
+  ]
+}
