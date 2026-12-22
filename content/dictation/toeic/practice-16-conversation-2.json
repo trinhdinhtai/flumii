@@ -1,0 +1,788 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 16 - Hội thoại 2",
+  "description": "Một người đến khám hỏi lễ tân cách trả phí đỗ xe và vị trí phòng bác sĩ.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "Hello, I was wondering if you would be able to help.",
+      "vietnamese": "Xin chào, chị giúp tôi được không?",
+      "audio": "dictation/toeic/practice-16-conversation-2/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you would",
+          "spelling": "you'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "wondering",
+          "uk": "ˈwʌndərɪŋ",
+          "us": "ˈwʌndərɪŋ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "I have a meeting with a therapist that is scheduled for 4:20 pm",
+      "vietnamese": "Tôi có hẹn với chuyên gia trị liệu lúc 4 giờ 20 chiều.",
+      "audio": "dictation/toeic/practice-16-conversation-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        },
+        {
+          "phrase": "that is",
+          "spelling": "that's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "therapist",
+          "uk": "ˈθerəpɪst",
+          "us": "ˈθerəpɪst"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "scheduled",
+          "uk": "ˈʃedjuːld",
+          "us": "ˈskedʒuːld"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "I am currently parked in the parking garage attached to the building",
+      "vietnamese": "Hiện tôi đang đỗ xe ở bãi đỗ nối với tòa nhà",
+      "audio": "dictation/toeic/practice-16-conversation-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "currently",
+          "uk": "ˈkʌrəntli",
+          "us": "ˈkɝːəntli"
+        },
+        {
+          "word": "parked",
+          "uk": "pɑːkt",
+          "us": "pɑːrkt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "parking",
+          "uk": "ˈpɑːkɪŋ",
+          "us": "ˈpɑːrkɪŋ"
+        },
+        {
+          "word": "garage",
+          "uk": "ˈɡærɑːʒ",
+          "us": "ɡəˈrɑːʒ"
+        },
+        {
+          "word": "attached",
+          "uk": "əˈtætʃt",
+          "us": "əˈtætʃt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "and I am wondering if I can pay with cash when I finish my appointment?",
+      "vietnamese": "và tôi muốn hỏi khám xong có trả bằng tiền mặt được không?",
+      "audio": "dictation/toeic/practice-16-conversation-2/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "wondering",
+          "uk": "ˈwʌndərɪŋ",
+          "us": "ˈwʌndərɪŋ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "pay",
+          "uk": "peɪ",
+          "us": "peɪ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "cash",
+          "uk": "kæʃ",
+          "us": "kæʃ"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "finish",
+          "uk": "ˈfɪnɪʃ",
+          "us": "ˈfɪnɪʃ"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "appointment",
+          "uk": "əˈpɔɪntmənt",
+          "us": "əˈpɔɪntmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Well, the machine takes cash or card,",
+      "vietnamese": "À, máy nhận cả tiền mặt lẫn thẻ,",
+      "audio": "dictation/toeic/practice-16-conversation-2/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "machine",
+          "uk": "məˈʃiːn",
+          "us": "məˈʃiːn"
+        },
+        {
+          "word": "takes",
+          "uk": "teɪks",
+          "us": "teɪks"
+        },
+        {
+          "word": "cash",
+          "uk": "kæʃ",
+          "us": "kæʃ"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "card",
+          "uk": "kɑːd",
+          "us": "kɑːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "but luckily if you use a service in our building, it is free parking.",
+      "vietnamese": "nhưng may là nếu anh dùng dịch vụ trong tòa nhà của chúng tôi thì được đỗ xe miễn phí.",
+      "audio": "dictation/toeic/practice-16-conversation-2/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it is",
+          "spelling": "it's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "luckily",
+          "uk": "ˈlʌkɪli",
+          "us": "ˈlʌkɪli"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        },
+        {
+          "word": "parking",
+          "uk": "ˈpɑːkɪŋ",
+          "us": "ˈpɑːrkɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "I just need to validate your ticket.",
+      "vietnamese": "Tôi chỉ cần xác nhận vé cho anh.",
+      "audio": "dictation/toeic/practice-16-conversation-2/07.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "validate",
+          "uk": "ˈvælɪdeɪt",
+          "us": "ˈvælɪdeɪt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "ticket",
+          "uk": "ˈtɪkɪt",
+          "us": "ˈtɪkɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Do you have it on hand?",
+      "vietnamese": "Anh có mang theo vé không?",
+      "audio": "dictation/toeic/practice-16-conversation-2/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "hand",
+          "uk": "hænd",
+          "us": "hænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "Oh, great!",
+      "vietnamese": "Ồ, tuyệt quá!",
+      "audio": "dictation/toeic/practice-16-conversation-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "Here you go, thanks!",
+      "vietnamese": "Đây ạ, cảm ơn chị!",
+      "audio": "dictation/toeic/practice-16-conversation-2/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "I have never been here before.",
+      "vietnamese": "Tôi chưa đến đây bao giờ.",
+      "audio": "dictation/toeic/practice-16-conversation-2/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "Do you happen to know where Dr. Foster's office is?",
+      "vietnamese": "Chị có biết phòng khám của bác sĩ Foster ở đâu không?",
+      "audio": "dictation/toeic/practice-16-conversation-2/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "happen",
+          "uk": "ˈhæpən",
+          "us": "ˈhæpən"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "Dr",
+          "uk": "ˈdɒktə",
+          "us": "ˈdɑːktər"
+        },
+        {
+          "word": "Foster's",
+          "uk": "ˈfɒstəz",
+          "us": "ˈfɑːstɚz"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Yes, let me just look.",
+      "vietnamese": "Có, để tôi xem.",
+      "audio": "dictation/toeic/practice-16-conversation-2/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "She is quite new and she is..... on the fourth floor!",
+      "vietnamese": "Bà ấy khá mới và phòng ở..... tầng bốn!",
+      "audio": "dictation/toeic/practice-16-conversation-2/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "She is",
+          "spelling": "She's"
+        },
+        {
+          "phrase": "she is",
+          "spelling": "she's"
+        },
+        {
+          "phrase": "fourth",
+          "spelling": "4th"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fourth",
+          "uk": "fɔːθ",
+          "us": "fɔːrθ"
+        },
+        {
+          "word": "floor",
+          "uk": "flɔː",
+          "us": "flɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Office 406.",
+      "vietnamese": "Phòng 406.",
+      "audio": "dictation/toeic/practice-16-conversation-2/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        }
+      ]
+    }
+  ]
+}

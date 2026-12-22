@@ -1,0 +1,633 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 16 - Hội thoại 8",
+  "description": "Hai người bạn hẹn đi xem phim mới và rủ thêm dì của một người đi cùng.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Bạn nam",
+      "voice": "male",
+      "english": "Hey, Emma.",
+      "vietnamese": "Này Emma.",
+      "audio": "dictation/toeic/practice-16-conversation-8/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hey",
+          "uk": "heɪ",
+          "us": "heɪ"
+        },
+        {
+          "word": "Emma",
+          "uk": "ˈemə",
+          "us": "ˈemə"
+        }
+      ]
+    },
+    {
+      "speaker": "Bạn nam",
+      "voice": "male",
+      "english": "The new Anthony Eyre movie just came out last weekend.",
+      "vietnamese": "Phim mới của Anthony Eyre vừa ra cuối tuần trước.",
+      "audio": "dictation/toeic/practice-16-conversation-8/02.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "Anthony",
+          "uk": "ˈæntəni",
+          "us": "ˈænθəni"
+        },
+        {
+          "word": "Eyre",
+          "uk": "eə",
+          "us": "er"
+        },
+        {
+          "word": "movie",
+          "uk": "ˈmuːvi",
+          "us": "ˈmuːvi"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "came",
+          "uk": "keɪm",
+          "us": "keɪm"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "weekend",
+          "uk": "ˌwiːkˈend",
+          "us": "ˈwiːkend"
+        }
+      ]
+    },
+    {
+      "speaker": "Bạn nam",
+      "voice": "male",
+      "english": "Are you interested?",
+      "vietnamese": "Cậu có muốn đi xem không?",
+      "audio": "dictation/toeic/practice-16-conversation-8/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "voice": "female",
+      "english": "Ha! Thought you would never ask.",
+      "vietnamese": "Ha! Tưởng cậu sẽ chẳng bao giờ rủ chứ.",
+      "audio": "dictation/toeic/practice-16-conversation-8/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you would",
+          "spelling": "you'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Ha",
+          "uk": "hɑː",
+          "us": "hɑː"
+        },
+        {
+          "word": "Thought",
+          "uk": "θɔːt",
+          "us": "θɔːt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "voice": "female",
+      "english": "But my aunt's coming for a visit,",
+      "vietnamese": "Nhưng dì mình sắp đến chơi,",
+      "audio": "dictation/toeic/practice-16-conversation-8/05.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "aunt's",
+          "uk": "ɑːnts",
+          "us": "ænts"
+        },
+        {
+          "word": "coming",
+          "uk": "ˈkʌmɪŋ",
+          "us": "ˈkʌmɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "visit",
+          "uk": "ˈvɪzɪt",
+          "us": "ˈvɪzɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "voice": "female",
+      "english": "and I'm supposed to pick her up at the airport around 6 pm.",
+      "vietnamese": "và mình phải đón dì ở sân bay khoảng 6 giờ tối.",
+      "audio": "dictation/toeic/practice-16-conversation-8/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "6",
+          "spelling": "six"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "supposed",
+          "uk": "səˈpəʊzd",
+          "us": "səˈpoʊzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "pick",
+          "uk": "pɪk",
+          "us": "pɪk"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "airport",
+          "uk": "ˈeəpɔːt",
+          "us": "ˈerpɔːrt"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "voice": "female",
+      "english": "However, she loves watching movies,",
+      "vietnamese": "Tuy vậy, dì rất thích xem phim,",
+      "audio": "dictation/toeic/practice-16-conversation-8/07.mp3",
+      "pronunciations": [
+        {
+          "word": "However",
+          "uk": "haʊˈevə",
+          "us": "haʊˈevər"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "loves",
+          "uk": "lʌvz",
+          "us": "lʌvz"
+        },
+        {
+          "word": "watching",
+          "uk": "ˈwɒtʃɪŋ",
+          "us": "ˈwɑːtʃɪŋ"
+        },
+        {
+          "word": "movies",
+          "uk": "ˈmuːviz",
+          "us": "ˈmuːviz"
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "voice": "female",
+      "english": "so why don't we invite her and watch the new movie together?",
+      "vietnamese": "nên sao mình không rủ dì cùng xem phim mới nhỉ?",
+      "audio": "dictation/toeic/practice-16-conversation-8/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "invite",
+          "uk": "ɪnˈvaɪt",
+          "us": "ɪnˈvaɪt"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "watch",
+          "uk": "wɒtʃ",
+          "us": "wɑːtʃ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "movie",
+          "uk": "ˈmuːvi",
+          "us": "ˈmuːvi"
+        },
+        {
+          "word": "together",
+          "uk": "təˈɡeðə",
+          "us": "təˈɡeðər"
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "voice": "female",
+      "english": "You've met her, right?",
+      "vietnamese": "Cậu gặp dì rồi, đúng không?",
+      "audio": "dictation/toeic/practice-16-conversation-8/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You've",
+          "spelling": "You have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "met",
+          "uk": "met",
+          "us": "met"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Bạn nam",
+      "voice": "male",
+      "english": "Of course, she's so much fun.",
+      "vietnamese": "Tất nhiên, dì vui tính lắm.",
+      "audio": "dictation/toeic/practice-16-conversation-8/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "she's",
+          "uk": "ʃiːz",
+          "us": "ʃiːz"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "fun",
+          "uk": "fʌn",
+          "us": "fʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Bạn nam",
+      "voice": "male",
+      "english": "And I seem to remember she's a huge fan of Anthony Eyre.",
+      "vietnamese": "Hình như mình nhớ dì rất mê Anthony Eyre.",
+      "audio": "dictation/toeic/practice-16-conversation-8/11.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "seem",
+          "uk": "siːm",
+          "us": "siːm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "remember",
+          "uk": "rɪˈmembə",
+          "us": "rɪˈmembɚ"
+        },
+        {
+          "word": "she's",
+          "uk": "ʃiːz",
+          "us": "ʃiːz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "huge",
+          "uk": "hjuːdʒ",
+          "us": "hjuːdʒ"
+        },
+        {
+          "word": "fan",
+          "uk": "fæn",
+          "us": "fæn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Anthony",
+          "uk": "ˈæntəni",
+          "us": "ˈænθəni"
+        },
+        {
+          "word": "Eyre",
+          "uk": "eə",
+          "us": "er"
+        }
+      ]
+    },
+    {
+      "speaker": "Bạn nam",
+      "voice": "male",
+      "english": "Well, drive safe.",
+      "vietnamese": "Thôi, lái xe cẩn thận nhé.",
+      "audio": "dictation/toeic/practice-16-conversation-8/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "drive",
+          "uk": "draɪv",
+          "us": "draɪv"
+        },
+        {
+          "word": "safe",
+          "uk": "seɪf",
+          "us": "seɪf"
+        }
+      ]
+    },
+    {
+      "speaker": "Bạn nam",
+      "voice": "male",
+      "english": "I'll meet you at the movie theater on Burrard and Cambie Street.",
+      "vietnamese": "Mình gặp cậu ở rạp chiếu phim góc đường Burrard và Cambie.",
+      "audio": "dictation/toeic/practice-16-conversation-8/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        },
+        {
+          "phrase": "theater",
+          "spelling": "theatre"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "meet",
+          "uk": "miːt",
+          "us": "miːt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "movie",
+          "uk": "ˈmuːvi",
+          "us": "ˈmuːvi"
+        },
+        {
+          "word": "theater",
+          "uk": "ˈθɪətə",
+          "us": "ˈθiːətər"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Burrard",
+          "uk": "bəˈrɑːd",
+          "us": "bəˈrɑːrd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Cambie",
+          "uk": "ˈkæmbi",
+          "us": "ˈkæmbi"
+        },
+        {
+          "word": "Street",
+          "uk": "striːt",
+          "us": "striːt"
+        }
+      ]
+    }
+  ]
+}

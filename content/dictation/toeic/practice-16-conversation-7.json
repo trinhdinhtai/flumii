@@ -1,0 +1,658 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 16 - Hội thoại 7",
+  "description": "Quản lý muốn xem trước lịch họp quý mà một nhân viên đang hoàn thiện.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Good afternoon, Rachel.",
+      "vietnamese": "Chào buổi chiều, Rachel.",
+      "audio": "dictation/toeic/practice-16-conversation-7/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        },
+        {
+          "word": "Rachel",
+          "uk": "ˈreɪtʃl",
+          "us": "ˈreɪtʃl"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "You are putting together the schedule for Friday's quarterly meeting, correct?",
+      "vietnamese": "Chị đang soạn lịch cho buổi họp quý vào thứ Sáu, đúng không?",
+      "audio": "dictation/toeic/practice-16-conversation-7/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You are",
+          "spelling": "You're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "putting",
+          "uk": "ˈpʊtɪŋ",
+          "us": "ˈpʊtɪŋ"
+        },
+        {
+          "word": "together",
+          "uk": "təˈɡeðə",
+          "us": "təˈɡeðər"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "Friday's",
+          "uk": "ˈfraɪdeɪz",
+          "us": "ˈfraɪdeɪz"
+        },
+        {
+          "word": "quarterly",
+          "uk": "ˈkwɔːtəli",
+          "us": "ˈkwɔːrtərli"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "correct",
+          "uk": "kəˈrekt",
+          "us": "kəˈrekt"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "I really want to read over it before you send it to the team managers.",
+      "vietnamese": "Tôi rất muốn đọc qua trước khi chị gửi cho các trưởng nhóm.",
+      "audio": "dictation/toeic/practice-16-conversation-7/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "read",
+          "uk": "riːd",
+          "us": "riːd"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        },
+        {
+          "word": "managers",
+          "uk": "ˈmænɪdʒəz",
+          "us": "ˈmænɪdʒərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel",
+      "voice": "female",
+      "english": "Okay, but I am still working on the finishing touches and waiting for Bob.",
+      "vietnamese": "Vâng, nhưng tôi vẫn đang hoàn thiện nốt và chờ Bob.",
+      "audio": "dictation/toeic/practice-16-conversation-7/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        },
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "finishing",
+          "uk": "ˈfɪnɪʃɪŋ",
+          "us": "ˈfɪnɪʃɪŋ"
+        },
+        {
+          "word": "touches",
+          "uk": "ˈtʌtʃɪz",
+          "us": "ˈtʌtʃɪz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "waiting",
+          "uk": "ˈweɪtɪŋ",
+          "us": "ˈweɪtɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "Bob",
+          "uk": "bɒb",
+          "us": "bɑːb"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel",
+      "voice": "female",
+      "english": "He said he was going to send over the outline for his speech on this quarter's growth figures.",
+      "vietnamese": "Anh ấy nói sẽ gửi dàn ý bài phát biểu về số liệu tăng trưởng quý này.",
+      "audio": "dictation/toeic/practice-16-conversation-7/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "He",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "outline",
+          "uk": "ˈaʊtlaɪn",
+          "us": "ˈaʊtlaɪn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "speech",
+          "uk": "spiːtʃ",
+          "us": "spiːtʃ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "quarter's",
+          "uk": "ˈkwɔːtəz",
+          "us": "ˈkwɔːrtərz"
+        },
+        {
+          "word": "growth",
+          "uk": "ɡrəʊθ",
+          "us": "ɡroʊθ"
+        },
+        {
+          "word": "figures",
+          "uk": "ˈfɪɡəz",
+          "us": "ˈfɪɡjərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel",
+      "voice": "female",
+      "english": "Once he gets that to me,",
+      "vietnamese": "Khi anh ấy gửi xong,",
+      "audio": "dictation/toeic/practice-16-conversation-7/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "gets",
+          "uk": "ɡets",
+          "us": "ɡets"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel",
+      "voice": "female",
+      "english": "the schedule will be ready and I will email it to you.",
+      "vietnamese": "lịch sẽ hoàn tất và tôi sẽ gửi email cho anh.",
+      "audio": "dictation/toeic/practice-16-conversation-7/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "ready",
+          "uk": "ˈredi",
+          "us": "ˈredi"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel",
+      "voice": "female",
+      "english": "It should be ready by 3 pm, latest.",
+      "vietnamese": "Muộn nhất là 3 giờ chiều sẽ xong.",
+      "audio": "dictation/toeic/practice-16-conversation-7/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "3",
+          "spelling": "three"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "ready",
+          "uk": "ˈredi",
+          "us": "ˈredi"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        },
+        {
+          "word": "latest",
+          "uk": "ˈleɪtɪst",
+          "us": "ˈleɪtɪst"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Okay, no problem.",
+      "vietnamese": "Được, không vấn đề gì.",
+      "audio": "dictation/toeic/practice-16-conversation-7/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Can you make sure the schedule lists who will be presenting each piece?",
+      "vietnamese": "Chị nhớ ghi rõ trong lịch ai sẽ trình bày phần nào nhé?",
+      "audio": "dictation/toeic/practice-16-conversation-7/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        },
+        {
+          "word": "lists",
+          "uk": "lɪsts",
+          "us": "lɪsts"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "presenting",
+          "uk": "prɪˈzentɪŋ",
+          "us": "prɪˈzentɪŋ"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "piece",
+          "uk": "piːs",
+          "us": "piːs"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "I appreciate it.",
+      "vietnamese": "Cảm ơn chị.",
+      "audio": "dictation/toeic/practice-16-conversation-7/11.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "appreciate",
+          "uk": "əˈpriːʃieɪt",
+          "us": "əˈpriːʃieɪt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    }
+  ]
+}
