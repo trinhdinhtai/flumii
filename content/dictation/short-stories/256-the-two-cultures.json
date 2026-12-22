@@ -1,0 +1,1122 @@
+{
+  "collection": "truyen-ngan",
+  "title": "Hai nền văn hóa",
+  "description": "Vì sao giới khoa học và giới văn chương khó hiểu nhau.",
+  "level": "C1",
+  "lines": [
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "In 1959, C. P. Snow gave a famous lecture at Cambridge.",
+      "vietnamese": "Năm 1959, C. P. Snow có một bài giảng nổi tiếng tại Cambridge.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-01.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-01.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "1959",
+          "spelling": "nineteen fifty-nine"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "C",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "P",
+          "uk": "piː",
+          "us": "piː"
+        },
+        {
+          "word": "Snow",
+          "uk": "snəʊ",
+          "us": "snoʊ"
+        },
+        {
+          "word": "gave",
+          "uk": "ɡeɪv",
+          "us": "ɡeɪv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "famous",
+          "uk": "ˈfeɪməs",
+          "us": "ˈfeɪməs"
+        },
+        {
+          "word": "lecture",
+          "uk": "ˈlektʃə",
+          "us": "ˈlektʃər"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "Cambridge",
+          "uk": "ˈkeɪmbrɪdʒ",
+          "us": "ˈkeɪmbrɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Snow was unusual, because he was both a scientist and a novelist.",
+      "vietnamese": "Snow là người khác thường, vì ông vừa là nhà khoa học vừa là tiểu thuyết gia.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-02.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-02.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Snow",
+          "uk": "snəʊ",
+          "us": "snoʊ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "unusual",
+          "uk": "ʌnˈjuːʒuəl",
+          "us": "ʌnˈjuːʒuəl"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "both",
+          "uk": "bəʊθ",
+          "us": "boʊθ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "scientist",
+          "uk": "ˈsaɪəntɪst",
+          "us": "ˈsaɪəntɪst"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "novelist",
+          "uk": "ˈnɒvəlɪst",
+          "us": "ˈnɑːvəlɪst"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "He spent his days with scientists and his evenings with writers.",
+      "vietnamese": "Ban ngày ông ở cùng các nhà khoa học, buổi tối ở cùng các nhà văn.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-03.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-03.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "He",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "spent",
+          "uk": "spent",
+          "us": "spent"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "days",
+          "uk": "deɪz",
+          "us": "deɪz"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "scientists",
+          "uk": "ˈsaɪəntɪsts",
+          "us": "ˈsaɪəntɪsts"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "evenings",
+          "uk": "ˈiːvnɪŋz",
+          "us": "ˈiːvnɪŋz"
+        },
+        {
+          "word": "writers",
+          "uk": "ˈraɪtəz",
+          "us": "ˈraɪtərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "He noticed that the two groups hardly ever spoke to each other.",
+      "vietnamese": "Ông nhận thấy hai nhóm này hầu như không bao giờ nói chuyện với nhau.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-04.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-04.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "He",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "noticed",
+          "uk": "ˈnəʊtɪst",
+          "us": "ˈnoʊtɪst"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "groups",
+          "uk": "ɡruːps",
+          "us": "ɡruːps"
+        },
+        {
+          "word": "hardly",
+          "uk": "ˈhɑːdli",
+          "us": "ˈhɑːrdli"
+        },
+        {
+          "word": "ever",
+          "uk": "ˈevə",
+          "us": "ˈevər"
+        },
+        {
+          "word": "spoke",
+          "uk": "spəʊk",
+          "us": "spoʊk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "They were equally intelligent, but they lived in separate worlds.",
+      "vietnamese": "Họ thông minh như nhau, nhưng sống trong hai thế giới tách biệt.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-05.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-05.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "equally",
+          "uk": "ˈiːkwəli",
+          "us": "ˈiːkwəli"
+        },
+        {
+          "word": "intelligent",
+          "uk": "ɪnˈtelɪdʒənt",
+          "us": "ɪnˈtelɪdʒənt"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "lived",
+          "uk": "lɪvd",
+          "us": "lɪvd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "separate",
+          "uk": "ˈseprət",
+          "us": "ˈseprət"
+        },
+        {
+          "word": "worlds",
+          "uk": "wɜːldz",
+          "us": "wɝːldz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Writers laughed at scientists who had never read a play by Shakespeare.",
+      "vietnamese": "Các nhà văn cười những nhà khoa học chưa từng đọc vở kịch nào của Shakespeare.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-06.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-06.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Writers",
+          "uk": "ˈraɪtəz",
+          "us": "ˈraɪtərz"
+        },
+        {
+          "word": "laughed",
+          "uk": "lɑːft",
+          "us": "læft"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "scientists",
+          "uk": "ˈsaɪəntɪsts",
+          "us": "ˈsaɪəntɪsts"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "read",
+          "uk": "red",
+          "us": "red"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "play",
+          "uk": "pleɪ",
+          "us": "pleɪ"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "Shakespeare",
+          "uk": "ˈʃeɪkspɪə",
+          "us": "ˈʃeɪkspɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Snow then asked the writers to explain a basic law of physics.",
+      "vietnamese": "Snow bèn đề nghị các nhà văn giải thích một định luật vật lý cơ bản.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-07.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-07.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Snow",
+          "uk": "snəʊ",
+          "us": "snoʊ"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "asked",
+          "uk": "ɑːskt",
+          "us": "æskt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "writers",
+          "uk": "ˈraɪtəz",
+          "us": "ˈraɪtərz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "explain",
+          "uk": "ɪkˈspleɪn",
+          "us": "ɪkˈspleɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "basic",
+          "uk": "ˈbeɪsɪk",
+          "us": "ˈbeɪsɪk"
+        },
+        {
+          "word": "law",
+          "uk": "lɔː",
+          "us": "lɔː"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "physics",
+          "uk": "ˈfɪzɪks",
+          "us": "ˈfɪzɪks"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The response was cold, and usually nobody could answer.",
+      "vietnamese": "Phản ứng thật lạnh nhạt, và thường không ai trả lời được.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-08.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-08.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "response",
+          "uk": "rɪˈspɒns",
+          "us": "rɪˈspɑːns"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "cold",
+          "uk": "kəʊld",
+          "us": "koʊld"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "usually",
+          "uk": "ˈjuːʒuəli",
+          "us": "ˈjuːʒuəli"
+        },
+        {
+          "word": "nobody",
+          "uk": "ˈnəʊbədi",
+          "us": "ˈnoʊbɑːdi"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "answer",
+          "uk": "ˈɑːnsə",
+          "us": "ˈænsər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "He called this division the two cultures.",
+      "vietnamese": "Ông gọi sự chia cách này là hai nền văn hóa.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-09.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-09.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "He",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "division",
+          "uk": "dɪˈvɪʒn",
+          "us": "dɪˈvɪʒn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "cultures",
+          "uk": "ˈkʌltʃəz",
+          "us": "ˈkʌltʃərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Snow thought that it was a serious danger.",
+      "vietnamese": "Snow cho rằng đó là một mối nguy nghiêm trọng.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-10.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-10.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Snow",
+          "uk": "snəʊ",
+          "us": "snoʊ"
+        },
+        {
+          "word": "thought",
+          "uk": "θɔːt",
+          "us": "θɔːt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "serious",
+          "uk": "ˈsɪəriəs",
+          "us": "ˈsɪriəs"
+        },
+        {
+          "word": "danger",
+          "uk": "ˈdeɪndʒə",
+          "us": "ˈdeɪndʒər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Science could help to feed the hungry and cure the sick.",
+      "vietnamese": "Khoa học có thể giúp nuôi người đói và chữa người bệnh.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-11.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-11.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Science",
+          "uk": "ˈsaɪəns",
+          "us": "ˈsaɪəns"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "feed",
+          "uk": "fiːd",
+          "us": "fiːd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "hungry",
+          "uk": "ˈhʌŋɡri",
+          "us": "ˈhʌŋɡri"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "cure",
+          "uk": "kjʊə",
+          "us": "kjʊr"
+        },
+        {
+          "word": "sick",
+          "uk": "sɪk",
+          "us": "sɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "However, many politicians had studied only history or literature.",
+      "vietnamese": "Tuy nhiên, nhiều chính trị gia chỉ học lịch sử hoặc văn học.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-12.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-12.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "However",
+          "uk": "haʊˈevə",
+          "us": "haʊˈevər"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "politicians",
+          "uk": "ˌpɒləˈtɪʃnz",
+          "us": "ˌpɑːləˈtɪʃnz"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "studied",
+          "uk": "ˈstʌdid",
+          "us": "ˈstʌdid"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "history",
+          "uk": "ˈhɪstri",
+          "us": "ˈhɪstri"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "literature",
+          "uk": "ˈlɪtrətʃə",
+          "us": "ˈlɪtrətʃər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "They made decisions about things that they did not understand.",
+      "vietnamese": "Họ đưa ra quyết định về những điều họ không hiểu.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-13.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-13.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        },
+        {
+          "word": "decisions",
+          "uk": "dɪˈsɪʒnz",
+          "us": "dɪˈsɪʒnz"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "understand",
+          "uk": "ˌʌndəˈstænd",
+          "us": "ˌʌndərˈstænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Some critics attacked Snow and said that his argument was too simple.",
+      "vietnamese": "Một số nhà phê bình công kích Snow và nói lập luận của ông quá đơn giản.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-14.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-14.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "critics",
+          "uk": "ˈkrɪtɪks",
+          "us": "ˈkrɪtɪks"
+        },
+        {
+          "word": "attacked",
+          "uk": "əˈtækt",
+          "us": "əˈtækt"
+        },
+        {
+          "word": "Snow",
+          "uk": "snəʊ",
+          "us": "snoʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "argument",
+          "uk": "ˈɑːɡjumənt",
+          "us": "ˈɑːrɡjumənt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "simple",
+          "uk": "ˈsɪmpl",
+          "us": "ˈsɪmpl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Yet people are still discussing the question today.",
+      "vietnamese": "Thế nhưng đến nay người ta vẫn bàn về câu hỏi này.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-15.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-15.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Yet",
+          "uk": "jet",
+          "us": "jet"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "discussing",
+          "uk": "dɪˈskʌsɪŋ",
+          "us": "dɪˈskʌsɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "question",
+          "uk": "ˈkwestʃən",
+          "us": "ˈkwestʃən"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Students often have to choose between arts and science while they are very young.",
+      "vietnamese": "Học sinh thường phải chọn giữa khối xã hội và khối tự nhiên khi còn rất trẻ.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-16.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-16.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Students",
+          "uk": "ˈstjuːdnts",
+          "us": "ˈstuːdnts"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "choose",
+          "uk": "tʃuːz",
+          "us": "tʃuːz"
+        },
+        {
+          "word": "between",
+          "uk": "bɪˈtwiːn",
+          "us": "bɪˈtwiːn"
+        },
+        {
+          "word": "arts",
+          "uk": "ɑːts",
+          "us": "ɑːrts"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "science",
+          "uk": "ˈsaɪəns",
+          "us": "ˈsaɪəns"
+        },
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "young",
+          "uk": "jʌŋ",
+          "us": "jʌŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Perhaps an engineer should read more poetry.",
+      "vietnamese": "Có lẽ một kỹ sư nên đọc thơ nhiều hơn.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-17.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-17.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Perhaps",
+          "uk": "pəˈhæps",
+          "us": "pərˈhæps"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "engineer",
+          "uk": "ˌendʒɪˈnɪə",
+          "us": "ˌendʒɪˈnɪr"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "read",
+          "uk": "riːd",
+          "us": "riːd"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "poetry",
+          "uk": "ˈpəʊətri",
+          "us": "ˈpoʊətri"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "And perhaps a poet should learn how a computer works.",
+      "vietnamese": "Và có lẽ một nhà thơ nên tìm hiểu máy tính hoạt động ra sao.",
+      "audio": {
+        "uk": "dictation/short-stories/256-the-two-cultures/uk-18.mp3",
+        "us": "dictation/short-stories/256-the-two-cultures/us-18.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "perhaps",
+          "uk": "pəˈhæps",
+          "us": "pərˈhæps"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "poet",
+          "uk": "ˈpəʊɪt",
+          "us": "ˈpoʊət"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "learn",
+          "uk": "lɜːn",
+          "us": "lɝːn"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "computer",
+          "uk": "kəmˈpjuːtə",
+          "us": "kəmˈpjuːtər"
+        },
+        {
+          "word": "works",
+          "uk": "wɜːks",
+          "us": "wɝːks"
+        }
+      ]
+    }
+  ]
+}
