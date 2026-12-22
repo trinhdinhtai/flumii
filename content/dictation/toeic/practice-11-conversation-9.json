@@ -1,0 +1,843 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 11 - Hội thoại 9",
+  "description": "Một người kể về việc thuê công ty thiết kế lại văn phòng trong lúc đi châu Âu.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Hey Miriam! How are you?",
+      "vietnamese": "Chào Miriam! Chị khỏe không?",
+      "audio": "dictation/toeic/practice-11-conversation-9/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hey",
+          "uk": "heɪ",
+          "us": "heɪ"
+        },
+        {
+          "word": "Miriam",
+          "uk": "ˈmɪriəm",
+          "us": "ˈmɪriəm"
+        },
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "I know you were debating getting some outside help to redesign your office.",
+      "vietnamese": "Tôi biết chị đang cân nhắc thuê người ngoài thiết kế lại văn phòng.",
+      "audio": "dictation/toeic/practice-11-conversation-9/02.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "debating",
+          "uk": "dɪˈbeɪtɪŋ",
+          "us": "dɪˈbeɪtɪŋ"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "outside",
+          "uk": "ˌaʊtˈsaɪd",
+          "us": "ˌaʊtˈsaɪd"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "redesign",
+          "uk": "ˌriːdɪˈzaɪn",
+          "us": "ˌriːdɪˈzaɪn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Have you made any decisions yet?",
+      "vietnamese": "Chị đã quyết định chưa?",
+      "audio": "dictation/toeic/practice-11-conversation-9/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "decisions",
+          "uk": "dɪˈsɪʒnz",
+          "us": "dɪˈsɪʒnz"
+        },
+        {
+          "word": "yet",
+          "uk": "jet",
+          "us": "jet"
+        }
+      ]
+    },
+    {
+      "speaker": "Miriam",
+      "voice": "female",
+      "english": "Hi! Yes, I am going to take the plunge and just do it!",
+      "vietnamese": "Chào anh! Rồi, tôi sẽ liều một phen và làm luôn!",
+      "audio": "dictation/toeic/practice-11-conversation-9/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "plunge",
+          "uk": "plʌndʒ",
+          "us": "plʌndʒ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Miriam",
+      "voice": "female",
+      "english": "I reached out to a firm my sister worked with called Everyday.",
+      "vietnamese": "Tôi đã liên hệ một công ty tên Everyday mà chị tôi từng làm việc cùng.",
+      "audio": "dictation/toeic/practice-11-conversation-9/05.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "reached",
+          "uk": "riːtʃt",
+          "us": "riːtʃt"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "firm",
+          "uk": "fɜːm",
+          "us": "fɜːrm"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "sister",
+          "uk": "ˈsɪstə",
+          "us": "ˈsɪstɚ"
+        },
+        {
+          "word": "worked",
+          "uk": "wɜːkt",
+          "us": "wɝːkt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "Everyday",
+          "uk": "ˈevrideɪ",
+          "us": "ˈevrideɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Miriam",
+      "voice": "female",
+      "english": "Since my sister was super happy with her office designed by Everyday,",
+      "vietnamese": "Vì chị tôi rất hài lòng với văn phòng do Everyday thiết kế,",
+      "audio": "dictation/toeic/practice-11-conversation-9/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "sister",
+          "uk": "ˈsɪstə",
+          "us": "ˈsɪstɚ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "super",
+          "uk": "ˈsuːpə",
+          "us": "ˈsuːpər"
+        },
+        {
+          "word": "happy",
+          "uk": "ˈhæpi",
+          "us": "ˈhæpi"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "designed",
+          "uk": "dɪˈzaɪnd",
+          "us": "dɪˈzaɪnd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "Everyday",
+          "uk": "ˈevrideɪ",
+          "us": "ˈevrideɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Miriam",
+      "voice": "female",
+      "english": "I decided to go with them.",
+      "vietnamese": "nên tôi quyết định chọn họ.",
+      "audio": "dictation/toeic/practice-11-conversation-9/07.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "decided",
+          "uk": "dɪˈsaɪdɪd",
+          "us": "dɪˈsaɪdɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "Oh, awesome news!",
+      "vietnamese": "Ồ, tin tuyệt quá!",
+      "audio": "dictation/toeic/practice-11-conversation-9/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "awesome",
+          "uk": "ˈɔːsəm",
+          "us": "ˈɑːsəm"
+        },
+        {
+          "word": "news",
+          "uk": "njuːz",
+          "us": "nuːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "I knew you'd be away in Europe for the next month,",
+      "vietnamese": "Tôi biết tháng tới chị sẽ đi châu Âu,",
+      "audio": "dictation/toeic/practice-11-conversation-9/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'd",
+          "spelling": "you would"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "knew",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "you'd",
+          "uk": "juːd",
+          "us": "juːd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "away",
+          "uk": "əˈweɪ",
+          "us": "əˈweɪ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Europe",
+          "uk": "ˈjʊərəp",
+          "us": "ˈjʊrəp"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người nói 1",
+      "voice": "male",
+      "english": "so I wasn't sure if you decided to postpone the plan.",
+      "vietnamese": "nên không chắc chị có định hoãn kế hoạch không.",
+      "audio": "dictation/toeic/practice-11-conversation-9/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wasn't",
+          "spelling": "was not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "wasn't",
+          "uk": "ˈwɒznt",
+          "us": "ˈwʌznt"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "decided",
+          "uk": "dɪˈsaɪdɪd",
+          "us": "dɪˈsaɪdɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "postpone",
+          "uk": "pəˈspəʊn",
+          "us": "poʊstˈpoʊn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "plan",
+          "uk": "plæn",
+          "us": "plæn"
+        }
+      ]
+    },
+    {
+      "speaker": "Miriam",
+      "voice": "female",
+      "english": "Actually, Everyday was super open to working with me via video conference,",
+      "vietnamese": "Thật ra Everyday rất sẵn lòng làm việc với tôi qua họp trực tuyến,",
+      "audio": "dictation/toeic/practice-11-conversation-9/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "Everyday",
+          "uk": "ˈevrideɪ",
+          "us": "ˈevrideɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "super",
+          "uk": "ˈsuːpə",
+          "us": "ˈsuːpər"
+        },
+        {
+          "word": "open",
+          "uk": "ˈəʊpən",
+          "us": "ˈoʊpən"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "via",
+          "uk": "ˈvaɪə",
+          "us": "ˈviːə"
+        },
+        {
+          "word": "video",
+          "uk": "ˈvɪdiəʊ",
+          "us": "ˈvɪdioʊ"
+        },
+        {
+          "word": "conference",
+          "uk": "ˈkɒnfərəns",
+          "us": "ˈkɑːnfərəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Miriam",
+      "voice": "female",
+      "english": "so it seems like the project should be finished by the time I get back.",
+      "vietnamese": "nên có vẻ dự án sẽ xong khi tôi về.",
+      "audio": "dictation/toeic/practice-11-conversation-9/12.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "seems",
+          "uk": "siːmz",
+          "us": "siːmz"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "finished",
+          "uk": "ˈfɪnɪʃt",
+          "us": "ˈfɪnɪʃt"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        }
+      ]
+    },
+    {
+      "speaker": "Miriam",
+      "voice": "female",
+      "english": "That will be great because it means I won't have to work out of the conference room as I originally planned.",
+      "vietnamese": "Như vậy thì tốt quá vì tôi sẽ không phải làm việc ở phòng họp như kế hoạch ban đầu.",
+      "audio": "dictation/toeic/practice-11-conversation-9/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That will",
+          "spelling": "That'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "means",
+          "uk": "miːnz",
+          "us": "miːnz"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "conference",
+          "uk": "ˈkɒnfərəns",
+          "us": "ˈkɑːnfərəns"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "originally",
+          "uk": "əˈrɪdʒənəli",
+          "us": "əˈrɪdʒənəli"
+        },
+        {
+          "word": "planned",
+          "uk": "plænd",
+          "us": "plænd"
+        }
+      ]
+    }
+  ]
+}
