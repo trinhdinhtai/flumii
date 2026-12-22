@@ -1,0 +1,931 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 14 - Hội thoại 2",
+  "description": "Một nhà thiết kế nhờ đồng nghiệp đi giao mẫu vải và được khuyên dùng dịch vụ chuyển phát.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Hailey, can I ask you a favor?",
+      "vietnamese": "Hailey, chị giúp tôi một việc được không?",
+      "audio": "dictation/toeic/practice-14-conversation-2/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "favor",
+          "spelling": "favour"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hailey",
+          "uk": "ˈheɪli",
+          "us": "ˈheɪli"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "favor",
+          "uk": "ˈfeɪvə",
+          "us": "ˈfeɪvər"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "I need someone to drop off these fabric swatches at SunRay Hotel for me.",
+      "vietnamese": "Tôi cần người mang mấy mẫu vải này đến khách sạn SunRay giúp tôi.",
+      "audio": "dictation/toeic/practice-14-conversation-2/02.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "someone",
+          "uk": "ˈsʌmwʌn",
+          "us": "ˈsʌmwʌn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "drop",
+          "uk": "drɒp",
+          "us": "drɑːp"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "fabric",
+          "uk": "ˈfæbrɪk",
+          "us": "ˈfæbrɪk"
+        },
+        {
+          "word": "swatches",
+          "uk": "ˈswɒtʃɪz",
+          "us": "ˈswɑːtʃɪz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "SunRay",
+          "uk": "ˈsʌnreɪ",
+          "us": "ˈsʌnreɪ"
+        },
+        {
+          "word": "Hotel",
+          "uk": "həʊˈtel",
+          "us": "hoʊˈtel"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "The thing is, I have a consultation with another client this afternoon.",
+      "vietnamese": "Chả là chiều nay tôi có buổi tư vấn với một khách hàng khác.",
+      "audio": "dictation/toeic/practice-14-conversation-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "consultation",
+          "uk": "ˌkɒnslˈteɪʃn",
+          "us": "ˌkɑːnslˈteɪʃn"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "client",
+          "uk": "ˈklaɪənt",
+          "us": "ˈklaɪənt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Hailey",
+      "voice": "female",
+      "english": "Sorry, I can't help you with that.",
+      "vietnamese": "Xin lỗi, tôi không giúp được.",
+      "audio": "dictation/toeic/practice-14-conversation-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Hailey",
+      "voice": "female",
+      "english": "I'm working on a 3D rendering project that is due today.",
+      "vietnamese": "Tôi đang làm một dự án dựng hình 3D phải nộp hôm nay.",
+      "audio": "dictation/toeic/practice-14-conversation-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "that is",
+          "spelling": "that's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "3D",
+          "uk": "ˌθriː ˈdiː",
+          "us": "ˌθriː ˈdiː"
+        },
+        {
+          "word": "rendering",
+          "uk": "ˈrendərɪŋ",
+          "us": "ˈrendərɪŋ"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Wait a minute. Didn't you finish it already?",
+      "vietnamese": "Khoan đã. Chẳng phải chị làm xong rồi sao?",
+      "audio": "dictation/toeic/practice-14-conversation-2/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Didn't",
+          "spelling": "Did not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Wait",
+          "uk": "weɪt",
+          "us": "weɪt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "minute",
+          "uk": "ˈmɪnɪt",
+          "us": "ˈmɪnɪt"
+        },
+        {
+          "word": "Didn't",
+          "uk": "ˈdɪdnt",
+          "us": "ˈdɪdnt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "finish",
+          "uk": "ˈfɪnɪʃ",
+          "us": "ˈfɪnɪʃ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        }
+      ]
+    },
+    {
+      "speaker": "Hailey",
+      "voice": "female",
+      "english": "Right, but I wasn't happy with the scene's lighting,",
+      "vietnamese": "Đúng, nhưng tôi chưa hài lòng với ánh sáng của khung cảnh,",
+      "audio": "dictation/toeic/practice-14-conversation-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wasn't",
+          "spelling": "was not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "wasn't",
+          "uk": "ˈwɒznt",
+          "us": "ˈwʌznt"
+        },
+        {
+          "word": "happy",
+          "uk": "ˈhæpi",
+          "us": "ˈhæpi"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "scene's",
+          "uk": "siːnz",
+          "us": "siːnz"
+        },
+        {
+          "word": "lighting",
+          "uk": "ˈlaɪtɪŋ",
+          "us": "ˈlaɪtɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Hailey",
+      "voice": "female",
+      "english": "so I decided to make some last-minute tweaks.",
+      "vietnamese": "nên quyết định chỉnh sửa vào phút chót.",
+      "audio": "dictation/toeic/practice-14-conversation-2/08.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "decided",
+          "uk": "dɪˈsaɪdɪd",
+          "us": "dɪˈsaɪdɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "minute",
+          "uk": "ˈmɪnɪt",
+          "us": "ˈmɪnɪt"
+        },
+        {
+          "word": "tweaks",
+          "uk": "twiːks",
+          "us": "twiːks"
+        }
+      ]
+    },
+    {
+      "speaker": "Hailey",
+      "voice": "female",
+      "english": "After that, I have to start the conceptual process for giving a kitchen a makeover.",
+      "vietnamese": "Sau đó, tôi phải bắt đầu lên ý tưởng cải tạo một gian bếp.",
+      "audio": "dictation/toeic/practice-14-conversation-2/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "After",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "conceptual",
+          "uk": "kənˈseptʃuəl",
+          "us": "kənˈseptʃuəl"
+        },
+        {
+          "word": "process",
+          "uk": "ˈprəʊses",
+          "us": "ˈprɑːses"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "giving",
+          "uk": "ˈɡɪvɪŋ",
+          "us": "ˈɡɪvɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "kitchen",
+          "uk": "ˈkɪtʃɪn",
+          "us": "ˈkɪtʃən"
+        },
+        {
+          "word": "makeover",
+          "uk": "ˈmeɪkəʊvə",
+          "us": "ˈmeɪkoʊvɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Hailey",
+      "voice": "female",
+      "english": "Why don't you just send the swatches by a courier service?",
+      "vietnamese": "Sao anh không gửi mẫu vải qua dịch vụ chuyển phát?",
+      "audio": "dictation/toeic/practice-14-conversation-2/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "swatches",
+          "uk": "ˈswɒtʃɪz",
+          "us": "ˈswɑːtʃɪz"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "courier",
+          "uk": "ˈkʊriə",
+          "us": "ˈkʊriɚ"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Mhm, I should probably do that.",
+      "vietnamese": "Ừm, chắc tôi nên làm vậy.",
+      "audio": "dictation/toeic/practice-14-conversation-2/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Mhm",
+          "uk": "əˈhə",
+          "us": "əˈhə"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "probably",
+          "uk": "ˈprɒbəbli",
+          "us": "ˈprɑːbəbli"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "But does the courier company provide same-day delivery service?",
+      "vietnamese": "Nhưng công ty chuyển phát có giao trong ngày không?",
+      "audio": "dictation/toeic/practice-14-conversation-2/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "courier",
+          "uk": "ˈkʊriə",
+          "us": "ˈkʊriɚ"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "provide",
+          "uk": "prəˈvaɪd",
+          "us": "prəˈvaɪd"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "delivery",
+          "uk": "dɪˈlɪvəri",
+          "us": "dɪˈlɪvəri"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Hailey",
+      "voice": "female",
+      "english": "Yeah, I'm pretty sure they do.",
+      "vietnamese": "Có, tôi khá chắc là có.",
+      "audio": "dictation/toeic/practice-14-conversation-2/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "pretty",
+          "uk": "ˈprɪti",
+          "us": "ˈprɪti"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        }
+      ]
+    },
+    {
+      "speaker": "Hailey",
+      "voice": "female",
+      "english": "Just go to their website and schedule a pickup.",
+      "vietnamese": "Anh cứ vào trang web của họ và đặt lịch lấy hàng.",
+      "audio": "dictation/toeic/practice-14-conversation-2/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "website",
+          "uk": "ˈwebsaɪt",
+          "us": "ˈwebsaɪt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "pickup",
+          "uk": "ˈpɪkʌp",
+          "us": "ˈpɪkʌp"
+        }
+      ]
+    },
+    {
+      "speaker": "Hailey",
+      "voice": "female",
+      "english": "A courier will pick up the shipment from our office in no time.",
+      "vietnamese": "Người giao hàng sẽ đến văn phòng mình lấy hàng ngay thôi.",
+      "audio": "dictation/toeic/practice-14-conversation-2/15.mp3",
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "courier",
+          "uk": "ˈkʊriə",
+          "us": "ˈkʊriɚ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "pick",
+          "uk": "pɪk",
+          "us": "pɪk"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "shipment",
+          "uk": "ˈʃɪpmənt",
+          "us": "ˈʃɪpmənt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    }
+  ]
+}
