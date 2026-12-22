@@ -1,0 +1,776 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 13 - Hội thoại 9",
+  "description": "Hai khán giả ở rạp chiếu phim nhầm ghế và quyết định đổi chỗ cho nhau.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khán giả nam",
+      "voice": "male",
+      "english": "Excuse me, ma'am.",
+      "vietnamese": "Xin lỗi chị.",
+      "audio": "dictation/toeic/practice-13-conversation-9/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Excuse",
+          "uk": "ɪkˈskjuːz",
+          "us": "ɪkˈskjuːz"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "ma'am",
+          "uk": "mæm",
+          "us": "mæm"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nam",
+      "voice": "male",
+      "english": "I'm afraid you are in my seat.",
+      "vietnamese": "E là chị đang ngồi ghế của tôi.",
+      "audio": "dictation/toeic/practice-13-conversation-9/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "you are",
+          "spelling": "you're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "afraid",
+          "uk": "əˈfreɪd",
+          "us": "əˈfreɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "seat",
+          "uk": "siːt",
+          "us": "siːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nữ",
+      "voice": "female",
+      "english": "My ticket says 4F.",
+      "vietnamese": "Vé của tôi ghi 4F.",
+      "audio": "dictation/toeic/practice-13-conversation-9/03.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "ticket",
+          "uk": "ˈtɪkɪt",
+          "us": "ˈtɪkɪt"
+        },
+        {
+          "word": "says",
+          "uk": "sez",
+          "us": "sez"
+        },
+        {
+          "word": "4F",
+          "uk": "ˌfɔːr ˈef",
+          "us": "ˌfɔːr ˈef"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nữ",
+      "voice": "female",
+      "english": "Do you mind checking your ticket again?",
+      "vietnamese": "Anh xem lại vé giúp tôi được không?",
+      "audio": "dictation/toeic/practice-13-conversation-9/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "mind",
+          "uk": "maɪnd",
+          "us": "maɪnd"
+        },
+        {
+          "word": "checking",
+          "uk": "ˈtʃekɪŋ",
+          "us": "ˈtʃekɪŋ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "ticket",
+          "uk": "ˈtɪkɪt",
+          "us": "ˈtɪkɪt"
+        },
+        {
+          "word": "again",
+          "uk": "əˈɡen",
+          "us": "əˈɡen"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nam",
+      "voice": "male",
+      "english": "Sure. Let's take a look.",
+      "vietnamese": "Được. Để xem nào.",
+      "audio": "dictation/toeic/practice-13-conversation-9/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "Let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nữ",
+      "voice": "female",
+      "english": "Wait a minute...",
+      "vietnamese": "Khoan đã...",
+      "audio": "dictation/toeic/practice-13-conversation-9/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Wait",
+          "uk": "weɪt",
+          "us": "weɪt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "minute",
+          "uk": "ˈmɪnɪt",
+          "us": "ˈmɪnɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nữ",
+      "voice": "female",
+      "english": "I see what happened.",
+      "vietnamese": "Tôi hiểu chuyện gì rồi.",
+      "audio": "dictation/toeic/practice-13-conversation-9/07.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "happened",
+          "uk": "ˈhæpənd",
+          "us": "ˈhæpənd"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nữ",
+      "voice": "female",
+      "english": "I missed the double letters.",
+      "vietnamese": "Tôi không để ý chữ cái kép.",
+      "audio": "dictation/toeic/practice-13-conversation-9/08.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "missed",
+          "uk": "mɪst",
+          "us": "mɪst"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "double",
+          "uk": "ˈdʌbl",
+          "us": "ˈdʌbl"
+        },
+        {
+          "word": "letters",
+          "uk": "ˈletəz",
+          "us": "ˈlet̬ɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nữ",
+      "voice": "female",
+      "english": "My assigned seat's all the way down there.",
+      "vietnamese": "Ghế của tôi ở tít dưới kia.",
+      "audio": "dictation/toeic/practice-13-conversation-9/09.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "assigned",
+          "uk": "əˈsaɪnd",
+          "us": "əˈsaɪnd"
+        },
+        {
+          "word": "seat's",
+          "uk": "siːts",
+          "us": "siːts"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nữ",
+      "voice": "female",
+      "english": "I'm so sorry about that.",
+      "vietnamese": "Tôi thật sự xin lỗi.",
+      "audio": "dictation/toeic/practice-13-conversation-9/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nam",
+      "voice": "male",
+      "english": "No worries.",
+      "vietnamese": "Không sao đâu.",
+      "audio": "dictation/toeic/practice-13-conversation-9/11.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "worries",
+          "uk": "ˈwʌriz",
+          "us": "ˈwɝːiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nam",
+      "voice": "male",
+      "english": "Actually, I prefer seats closer to the screen in a movie theater.",
+      "vietnamese": "Thật ra ở rạp chiếu phim tôi thích ngồi gần màn hình hơn.",
+      "audio": "dictation/toeic/practice-13-conversation-9/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "theater",
+          "spelling": "theatre"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "prefer",
+          "uk": "prɪˈfɜː",
+          "us": "prɪˈfɝː"
+        },
+        {
+          "word": "seats",
+          "uk": "siːts",
+          "us": "siːts"
+        },
+        {
+          "word": "closer",
+          "uk": "ˈkləʊsə",
+          "us": "ˈkloʊsər"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "screen",
+          "uk": "skriːn",
+          "us": "skriːn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "movie",
+          "uk": "ˈmuːvi",
+          "us": "ˈmuːvi"
+        },
+        {
+          "word": "theater",
+          "uk": "ˈθɪətə",
+          "us": "ˈθiːətər"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nữ",
+      "voice": "female",
+      "english": "Well, if it's not too much to ask, can we switch seats?",
+      "vietnamese": "Vậy nếu không phiền, mình đổi ghế cho nhau được không?",
+      "audio": "dictation/toeic/practice-13-conversation-9/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "switch",
+          "uk": "swɪtʃ",
+          "us": "swɪtʃ"
+        },
+        {
+          "word": "seats",
+          "uk": "siːts",
+          "us": "siːts"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nam",
+      "voice": "male",
+      "english": "It couldn't have gone better.",
+      "vietnamese": "Còn gì bằng nữa.",
+      "audio": "dictation/toeic/practice-13-conversation-9/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "couldn't",
+          "spelling": "could not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "couldn't",
+          "uk": "ˈkʊdnt",
+          "us": "ˈkʊdnt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "gone",
+          "uk": "ɡɒn",
+          "us": "ɡɔːn"
+        },
+        {
+          "word": "better",
+          "uk": "ˈbetə",
+          "us": "ˈbetər"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nữ",
+      "voice": "female",
+      "english": "I like this seat anyway.",
+      "vietnamese": "Dù sao tôi cũng thích ghế này.",
+      "audio": "dictation/toeic/practice-13-conversation-9/15.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "seat",
+          "uk": "siːt",
+          "us": "siːt"
+        },
+        {
+          "word": "anyway",
+          "uk": "ˈeniweɪ",
+          "us": "ˈeniweɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nữ",
+      "voice": "female",
+      "english": "It's just that I've ordered some snacks using the in-seat delivery service.",
+      "vietnamese": "Chỉ là tôi đã gọi đồ ăn vặt qua dịch vụ giao tận ghế.",
+      "audio": "dictation/toeic/practice-13-conversation-9/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "ordered",
+          "uk": "ˈɔːdəd",
+          "us": "ˈɔːrdərd"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "snacks",
+          "uk": "snæks",
+          "us": "snæks"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "seat",
+          "uk": "siːt",
+          "us": "siːt"
+        },
+        {
+          "word": "delivery",
+          "uk": "dɪˈlɪvəri",
+          "us": "dɪˈlɪvəri"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Khán giả nữ",
+      "voice": "female",
+      "english": "Could you kindly inform the theater attendant to send the food up here once it arrives?",
+      "vietnamese": "Anh có thể nhờ nhân viên rạp mang đồ ăn lên đây khi họ tới không?",
+      "audio": "dictation/toeic/practice-13-conversation-9/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "theater",
+          "spelling": "theatre"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "kindly",
+          "uk": "ˈkaɪndli",
+          "us": "ˈkaɪndli"
+        },
+        {
+          "word": "inform",
+          "uk": "ɪnˈfɔːm",
+          "us": "ɪnˈfɔːrm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "theater",
+          "uk": "ˈθɪətə",
+          "us": "ˈθiːətər"
+        },
+        {
+          "word": "attendant",
+          "uk": "əˈtendənt",
+          "us": "əˈtendənt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "arrives",
+          "uk": "əˈraɪvz",
+          "us": "əˈraɪvz"
+        }
+      ]
+    }
+  ]
+}

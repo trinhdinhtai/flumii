@@ -1,0 +1,744 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 13 - Hội thoại 2",
+  "description": "Quản lý hỏi hai nhân viên về việc kiểm kê hàng tồn kho chưa xong.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Will you be able to finish taking inventory today?",
+      "vietnamese": "Hôm nay các bạn kiểm kê xong được không?",
+      "audio": "dictation/toeic/practice-13-conversation-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "finish",
+          "uk": "ˈfɪnɪʃ",
+          "us": "ˈfɪnɪʃ"
+        },
+        {
+          "word": "taking",
+          "uk": "ˈteɪkɪŋ",
+          "us": "ˈteɪkɪŋ"
+        },
+        {
+          "word": "inventory",
+          "uk": "ˈɪnvəntri",
+          "us": "ˈɪnvəntɔːri"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên 1",
+      "voice": "male",
+      "english": "No, it's been a hectic day.",
+      "vietnamese": "Không ạ, hôm nay bận tối mặt.",
+      "audio": "dictation/toeic/practice-13-conversation-2/02.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "hectic",
+          "uk": "ˈhektɪk",
+          "us": "ˈhektɪk"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên 1",
+      "voice": "male",
+      "english": "We have had to tally up the products and reconcile the data in the system while assisting customers.",
+      "vietnamese": "Chúng tôi vừa phải đếm sản phẩm, đối chiếu dữ liệu trên hệ thống, vừa phải hỗ trợ khách hàng.",
+      "audio": "dictation/toeic/practice-13-conversation-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We have",
+          "spelling": "We've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "tally",
+          "uk": "ˈtæli",
+          "us": "ˈtæli"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "products",
+          "uk": "ˈprɒdʌkts",
+          "us": "ˈprɑːdʌkts"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "reconcile",
+          "uk": "ˈrekənsaɪl",
+          "us": "ˈrekənsaɪl"
+        },
+        {
+          "word": "data",
+          "uk": "ˈdeɪtə",
+          "us": "ˈdeɪtə"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "system",
+          "uk": "ˈsɪstəm",
+          "us": "ˈsɪstəm"
+        },
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        },
+        {
+          "word": "assisting",
+          "uk": "əˈsɪstɪŋ",
+          "us": "əˈsɪstɪŋ"
+        },
+        {
+          "word": "customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên 2",
+      "voice": "male",
+      "english": "Yeah, some of the shoppers even got antsy while waiting at the checkout.",
+      "vietnamese": "Đúng vậy, có khách còn sốt ruột khi chờ ở quầy thanh toán.",
+      "audio": "dictation/toeic/practice-13-conversation-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "shoppers",
+          "uk": "ˈʃɒpəz",
+          "us": "ˈʃɑːpɚz"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "antsy",
+          "uk": "ˈæntsi",
+          "us": "ˈæntsi"
+        },
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        },
+        {
+          "word": "waiting",
+          "uk": "ˈweɪtɪŋ",
+          "us": "ˈweɪtɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "checkout",
+          "uk": "ˈtʃekaʊt",
+          "us": "ˈtʃekaʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên 2",
+      "voice": "male",
+      "english": "You should've seen the look on their faces.",
+      "vietnamese": "Chị mà thấy vẻ mặt họ lúc đó.",
+      "audio": "dictation/toeic/practice-13-conversation-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "should've",
+          "spelling": "should have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "should've",
+          "uk": "ˈʃʊdəv",
+          "us": "ˈʃʊdəv"
+        },
+        {
+          "word": "seen",
+          "uk": "siːn",
+          "us": "siːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "faces",
+          "uk": "ˈfeɪsɪz",
+          "us": "ˈfeɪsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Don't beat yourselves up.",
+      "vietnamese": "Đừng tự trách mình.",
+      "audio": "dictation/toeic/practice-13-conversation-2/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Don't",
+          "spelling": "Do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "beat",
+          "uk": "biːt",
+          "us": "biːt"
+        },
+        {
+          "word": "yourselves",
+          "uk": "jɔːˈselvz",
+          "us": "jʊrˈselvz"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "I have to say, I'm impressed that you two are already halfway through.",
+      "vietnamese": "Phải nói là tôi rất ấn tượng khi hai bạn đã làm được nửa rồi.",
+      "audio": "dictation/toeic/practice-13-conversation-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        },
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "impressed",
+          "uk": "ɪmˈprest",
+          "us": "ɪmˈprest"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "halfway",
+          "uk": "ˌhɑːfˈweɪ",
+          "us": "ˌhæfˈweɪ"
+        },
+        {
+          "word": "through",
+          "uk": "θruː",
+          "us": "θruː"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Say we close early tomorrow, would you be able to finish it up?",
+      "vietnamese": "Giả sử mai mình đóng cửa sớm, các bạn có làm xong được không?",
+      "audio": "dictation/toeic/practice-13-conversation-2/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "close",
+          "uk": "kləʊz",
+          "us": "kloʊz"
+        },
+        {
+          "word": "early",
+          "uk": "ˈɜːli",
+          "us": "ˈɝːli"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "finish",
+          "uk": "ˈfɪnɪʃ",
+          "us": "ˈfɪnɪʃ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên 1",
+      "voice": "male",
+      "english": "It should be fine. The beginning of the week is typically slow.",
+      "vietnamese": "Chắc là được ạ. Đầu tuần thường vắng khách.",
+      "audio": "dictation/toeic/practice-13-conversation-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        },
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "beginning",
+          "uk": "bɪˈɡɪnɪŋ",
+          "us": "bɪˈɡɪnɪŋ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "typically",
+          "uk": "ˈtɪpɪkli",
+          "us": "ˈtɪpɪkli"
+        },
+        {
+          "word": "slow",
+          "uk": "sləʊ",
+          "us": "sloʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên 2",
+      "voice": "male",
+      "english": "There are indeed far fewer customers on Mondays.",
+      "vietnamese": "Thứ Hai đúng là ít khách hơn hẳn.",
+      "audio": "dictation/toeic/practice-13-conversation-2/10.mp3",
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "indeed",
+          "uk": "ɪnˈdiːd",
+          "us": "ɪnˈdiːd"
+        },
+        {
+          "word": "far",
+          "uk": "fɑː",
+          "us": "fɑːr"
+        },
+        {
+          "word": "fewer",
+          "uk": "ˈfjuːə",
+          "us": "ˈfjuːər"
+        },
+        {
+          "word": "customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Mondays",
+          "uk": "ˈmʌndeɪz",
+          "us": "ˈmʌndeɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên 2",
+      "voice": "male",
+      "english": "Why don't we see how many items we can count, though,",
+      "vietnamese": "Nhưng sao mình không xem đếm được bao nhiêu món đã,",
+      "audio": "dictation/toeic/practice-13-conversation-2/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "items",
+          "uk": "ˈaɪtəmz",
+          "us": "ˈaɪtəmz"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "count",
+          "uk": "kaʊnt",
+          "us": "kaʊnt"
+        },
+        {
+          "word": "though",
+          "uk": "ðəʊ",
+          "us": "ðoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên 2",
+      "voice": "male",
+      "english": "before we decide to shorten our business hours?",
+      "vietnamese": "rồi hãy quyết định rút ngắn giờ mở cửa?",
+      "audio": "dictation/toeic/practice-13-conversation-2/12.mp3",
+      "pronunciations": [
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "decide",
+          "uk": "dɪˈsaɪd",
+          "us": "dɪˈsaɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "shorten",
+          "uk": "ˈʃɔːtn",
+          "us": "ˈʃɔːrtn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        }
+      ]
+    }
+  ]
+}

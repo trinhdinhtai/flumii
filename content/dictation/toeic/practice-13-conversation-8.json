@@ -1,0 +1,715 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 13 - Hội thoại 8",
+  "description": "Một hành khách biết chuyến bay bị hoãn và xin đổi sang chuyến kế tiếp.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Hành khách",
+      "voice": "male",
+      "english": "Excuse me,",
+      "vietnamese": "Xin lỗi,",
+      "audio": "dictation/toeic/practice-13-conversation-8/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Excuse",
+          "uk": "ɪkˈskjuːz",
+          "us": "ɪkˈskjuːz"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Hành khách",
+      "voice": "male",
+      "english": "is this the check-in counter for Jetstars Airlines?",
+      "vietnamese": "đây có phải quầy làm thủ tục của hãng Jetstars Airlines không?",
+      "audio": "dictation/toeic/practice-13-conversation-8/02.mp3",
+      "pronunciations": [
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "counter",
+          "uk": "ˈkaʊntə",
+          "us": "ˈkaʊntər"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "Jetstars",
+          "uk": "ˈdʒetstɑːz",
+          "us": "ˈdʒetstɑːrz"
+        },
+        {
+          "word": "Airlines",
+          "uk": "ˈeəlaɪnz",
+          "us": "ˈerlaɪnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Hành khách",
+      "voice": "male",
+      "english": "I'm flying to Sydney.",
+      "vietnamese": "Tôi bay đi Sydney.",
+      "audio": "dictation/toeic/practice-13-conversation-8/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "flying",
+          "uk": "ˈflaɪɪŋ",
+          "us": "ˈflaɪɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Sydney",
+          "uk": "ˈsɪdni",
+          "us": "ˈsɪdni"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "My apology, sir.",
+      "vietnamese": "Tôi rất tiếc, thưa anh.",
+      "audio": "dictation/toeic/practice-13-conversation-8/04.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "apology",
+          "uk": "əˈpɒlədʒi",
+          "us": "əˈpɑːlədʒi"
+        },
+        {
+          "word": "sir",
+          "uk": "sɜː",
+          "us": "sɜːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "The flight has been delayed due to a mechanical problem with the plane.",
+      "vietnamese": "Chuyến bay đã bị hoãn do máy bay gặp trục trặc kỹ thuật.",
+      "audio": "dictation/toeic/practice-13-conversation-8/05.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "delayed",
+          "uk": "dɪˈleɪd",
+          "us": "dɪˈleɪd"
+        },
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "mechanical",
+          "uk": "məˈkænɪkl",
+          "us": "məˈkænɪkl"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "plane",
+          "uk": "pleɪn",
+          "us": "pleɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "According to the technicians, the estimated wait time is around 5 hours.",
+      "vietnamese": "Theo kỹ thuật viên, thời gian chờ dự kiến khoảng 5 tiếng.",
+      "audio": "dictation/toeic/practice-13-conversation-8/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "5",
+          "spelling": "five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "According",
+          "uk": "əˈkɔːdɪŋ",
+          "us": "əˈkɔːrdɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "technicians",
+          "uk": "tekˈnɪʃnz",
+          "us": "tekˈnɪʃnz"
+        },
+        {
+          "word": "estimated",
+          "uk": "ˈestɪmeɪtɪd",
+          "us": "ˈestɪmeɪtɪd"
+        },
+        {
+          "word": "wait",
+          "uk": "weɪt",
+          "us": "weɪt"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Hành khách",
+      "voice": "male",
+      "english": "Umm... That's not good.",
+      "vietnamese": "Ừm... Không ổn rồi.",
+      "audio": "dictation/toeic/practice-13-conversation-8/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Umm",
+          "uk": "əm",
+          "us": "əm"
+        },
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Hành khách",
+      "voice": "male",
+      "english": "I have to make it to a fundraiser for a wildlife foundation in Australia this evening.",
+      "vietnamese": "Tối nay tôi phải đến kịp buổi gây quỹ cho một quỹ bảo tồn động vật hoang dã ở Úc.",
+      "audio": "dictation/toeic/practice-13-conversation-8/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "fundraiser",
+          "uk": "ˈfʌndreɪzə",
+          "us": "ˈfʌndreɪzɚ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "wildlife",
+          "uk": "ˈwaɪldlaɪf",
+          "us": "ˈwaɪldlaɪf"
+        },
+        {
+          "word": "foundation",
+          "uk": "faʊnˈdeɪʃn",
+          "us": "faʊnˈdeɪʃn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Australia",
+          "uk": "ɒˈstreɪliə",
+          "us": "ɔːˈstreɪliə"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "evening",
+          "uk": "ˈiːvnɪŋ",
+          "us": "ˈiːvnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Hành khách",
+      "voice": "male",
+      "english": "Can you put me on the next flight?",
+      "vietnamese": "Chị xếp cho tôi chuyến bay kế tiếp được không?",
+      "audio": "dictation/toeic/practice-13-conversation-8/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Of course.",
+      "vietnamese": "Tất nhiên.",
+      "audio": "dictation/toeic/practice-13-conversation-8/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "May I see your passport and ticket?",
+      "vietnamese": "Cho tôi xem hộ chiếu và vé của anh được không?",
+      "audio": "dictation/toeic/practice-13-conversation-8/11.mp3",
+      "pronunciations": [
+        {
+          "word": "May",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "passport",
+          "uk": "ˈpɑːspɔːt",
+          "us": "ˈpæspɔːrt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "ticket",
+          "uk": "ˈtɪkɪt",
+          "us": "ˈtɪkɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Hành khách",
+      "voice": "male",
+      "english": "Here you go.",
+      "vietnamese": "Đây ạ.",
+      "audio": "dictation/toeic/practice-13-conversation-8/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Hành khách",
+      "voice": "male",
+      "english": "I prefer a flight that arrives before noon and a business class seat.",
+      "vietnamese": "Tôi muốn chuyến bay đến nơi trước 12 giờ trưa và ghế hạng thương gia.",
+      "audio": "dictation/toeic/practice-13-conversation-8/13.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "prefer",
+          "uk": "prɪˈfɜː",
+          "us": "prɪˈfɝː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "flight",
+          "uk": "flaɪt",
+          "us": "flaɪt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "arrives",
+          "uk": "əˈraɪvz",
+          "us": "əˈraɪvz"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "noon",
+          "uk": "nuːn",
+          "us": "nuːn"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "class",
+          "uk": "klɑːs",
+          "us": "klæs"
+        },
+        {
+          "word": "seat",
+          "uk": "siːt",
+          "us": "siːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Thanks!",
+      "vietnamese": "Cảm ơn anh!",
+      "audio": "dictation/toeic/practice-13-conversation-8/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Certainly.",
+      "vietnamese": "Chắc chắn rồi.",
+      "audio": "dictation/toeic/practice-13-conversation-8/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Certainly",
+          "uk": "ˈsɜːtnli",
+          "us": "ˈsɝːtnli"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Just one moment....",
+      "vietnamese": "Xin chờ một chút...",
+      "audio": "dictation/toeic/practice-13-conversation-8/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "moment",
+          "uk": "ˈməʊmənt",
+          "us": "ˈmoʊmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "let me check your booking and see what I can do.",
+      "vietnamese": "để tôi kiểm tra đặt chỗ của anh và xem có thể làm gì.",
+      "audio": "dictation/toeic/practice-13-conversation-8/17.mp3",
+      "pronunciations": [
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "booking",
+          "uk": "ˈbʊkɪŋ",
+          "us": "ˈbʊkɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        }
+      ]
+    }
+  ]
+}
