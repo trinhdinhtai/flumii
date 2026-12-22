@@ -4,15 +4,15 @@ services:
     image: postgres:17-alpine
     container_name: flumii-postgres
     environment:
-      POSTGRES_USER: lutrish
-      POSTGRES_PASSWORD: lutrish
-      POSTGRES_DB: lutrish
+      POSTGRES_USER: flumii
+      POSTGRES_PASSWORD: flumii
+      POSTGRES_DB: flumii
     ports:
       - "5432:5432"
     volumes:
       - postgres-data:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U lutrish -d lutrish"]
+      test: ["CMD-SHELL", "pg_isready -U flumii -d flumii"]
       interval: 2s
       timeout: 5s
       retries: 15
@@ -27,3 +27,5 @@ services:
 
 volumes:
   postgres-data:
+    # Fixed, so every checkout and worktree shares one database.
+    name: flumii_postgres-data
