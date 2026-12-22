@@ -1,0 +1,679 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 21 - Hội thoại 1",
+  "description": "Một khách hàng đến nhà hàng dùng bữa trưa với đối tác và hỏi chỗ đỗ xe cho khách.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Samantha",
+      "voice": "female",
+      "english": "Hi there.",
+      "vietnamese": "Xin chào.",
+      "audio": "dictation/toeic/practice-21-conversation-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Samantha",
+      "voice": "female",
+      "english": "I've arranged a meeting with some clients for lunch today.",
+      "vietnamese": "Tôi đã hẹn gặp vài khách hàng ăn trưa hôm nay.",
+      "audio": "dictation/toeic/practice-21-conversation-1/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "arranged",
+          "uk": "əˈreɪndʒd",
+          "us": "əˈreɪndʒd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "clients",
+          "uk": "ˈklaɪənts",
+          "us": "ˈklaɪənts"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "lunch",
+          "uk": "lʌntʃ",
+          "us": "lʌntʃ"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Samantha",
+      "voice": "female",
+      "english": "It's under the name Samantha.",
+      "vietnamese": "Đặt chỗ dưới tên Samantha.",
+      "audio": "dictation/toeic/practice-21-conversation-1/03.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "under",
+          "uk": "ˈʌndə",
+          "us": "ˈʌndɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "Samantha",
+          "uk": "səˈmænθə",
+          "us": "səˈmænθə"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "male",
+      "english": "Oh, yes.",
+      "vietnamese": "À, vâng.",
+      "audio": "dictation/toeic/practice-21-conversation-1/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "yes",
+          "uk": "jes",
+          "us": "jes"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "male",
+      "english": "I see your reservation.",
+      "vietnamese": "Tôi thấy chỗ đặt của chị rồi.",
+      "audio": "dictation/toeic/practice-21-conversation-1/05.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "reservation",
+          "uk": "ˌrezəˈveɪʃn",
+          "us": "ˌrezərˈveɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "male",
+      "english": "Welcome, Ms. Samantha.",
+      "vietnamese": "Chào mừng chị Samantha.",
+      "audio": "dictation/toeic/practice-21-conversation-1/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "Ms",
+          "uk": "mɪz",
+          "us": "mɪz"
+        },
+        {
+          "word": "Samantha",
+          "uk": "səˈmænθə",
+          "us": "səˈmænθə"
+        }
+      ]
+    },
+    {
+      "speaker": "Samantha",
+      "voice": "female",
+      "english": "I know I requested to sit on your lovely terrace, but it's quite stuffy today.",
+      "vietnamese": "Tôi biết là tôi đã xin ngồi ở sân hiên xinh xắn của anh chị, nhưng hôm nay trời khá ngột ngạt.",
+      "audio": "dictation/toeic/practice-21-conversation-1/07.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "requested",
+          "uk": "rɪˈkwestɪd",
+          "us": "rɪˈkwestɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "sit",
+          "uk": "sɪt",
+          "us": "sɪt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "lovely",
+          "uk": "ˈlʌvli",
+          "us": "ˈlʌvli"
+        },
+        {
+          "word": "terrace",
+          "uk": "ˈterəs",
+          "us": "ˈterəs"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "stuffy",
+          "uk": "ˈstʌfi",
+          "us": "ˈstʌfi"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "male",
+      "english": "No problem. I can seat you at a table inside.",
+      "vietnamese": "Không sao ạ. Tôi có thể xếp chị ngồi bàn bên trong.",
+      "audio": "dictation/toeic/practice-21-conversation-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "seat",
+          "uk": "siːt",
+          "us": "siːt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "table",
+          "uk": "ˈteɪbl",
+          "us": "ˈteɪbl"
+        },
+        {
+          "word": "inside",
+          "uk": "ˌɪnˈsaɪd",
+          "us": "ˌɪnˈsaɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "male",
+      "english": "Would you mind waiting a moment?",
+      "vietnamese": "Chị có phiền đợi một chút không?",
+      "audio": "dictation/toeic/practice-21-conversation-1/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "mind",
+          "uk": "maɪnd",
+          "us": "maɪnd"
+        },
+        {
+          "word": "waiting",
+          "uk": "ˈweɪtɪŋ",
+          "us": "ˈweɪtɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "moment",
+          "uk": "ˈməʊmənt",
+          "us": "ˈmoʊmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Samantha",
+      "voice": "female",
+      "english": "Not at all.",
+      "vietnamese": "Không sao đâu.",
+      "audio": "dictation/toeic/practice-21-conversation-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Samantha",
+      "voice": "female",
+      "english": "By the way, your parking lot is almost full.",
+      "vietnamese": "Nhân tiện, bãi đỗ xe của anh chị gần kín chỗ rồi.",
+      "audio": "dictation/toeic/practice-21-conversation-1/11.mp3",
+      "pronunciations": [
+        {
+          "word": "By",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "parking",
+          "uk": "ˈpɑːkɪŋ",
+          "us": "ˈpɑːrkɪŋ"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "almost",
+          "uk": "ˈɔːlməʊst",
+          "us": "ˈɔːlmoʊst"
+        },
+        {
+          "word": "full",
+          "uk": "fʊl",
+          "us": "fʊl"
+        }
+      ]
+    },
+    {
+      "speaker": "Samantha",
+      "voice": "female",
+      "english": "Where should I tell my clients to park?",
+      "vietnamese": "Tôi nên bảo khách của mình đỗ xe ở đâu?",
+      "audio": "dictation/toeic/practice-21-conversation-1/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "clients",
+          "uk": "ˈklaɪənts",
+          "us": "ˈklaɪənts"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "male",
+      "english": "Our guests can park at no charge in the lot behind the building.",
+      "vietnamese": "Khách của chúng tôi có thể đỗ xe miễn phí ở bãi phía sau tòa nhà.",
+      "audio": "dictation/toeic/practice-21-conversation-1/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "guests",
+          "uk": "ɡests",
+          "us": "ɡests"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "charge",
+          "uk": "tʃɑːdʒ",
+          "us": "tʃɑːrdʒ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "behind",
+          "uk": "bɪˈhaɪnd",
+          "us": "bɪˈhaɪnd"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên nhà hàng",
+      "voice": "male",
+      "english": "The attendant will validate their parking tickets.",
+      "vietnamese": "Nhân viên trông xe sẽ xác nhận vé gửi xe cho họ.",
+      "audio": "dictation/toeic/practice-21-conversation-1/14.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "attendant",
+          "uk": "əˈtendənt",
+          "us": "əˈtendənt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "validate",
+          "uk": "ˈvælɪdeɪt",
+          "us": "ˈvælɪdeɪt"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "parking",
+          "uk": "ˈpɑːkɪŋ",
+          "us": "ˈpɑːrkɪŋ"
+        },
+        {
+          "word": "tickets",
+          "uk": "ˈtɪkɪts",
+          "us": "ˈtɪkɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Samantha",
+      "voice": "female",
+      "english": "That's perfect.",
+      "vietnamese": "Thế thì tuyệt quá.",
+      "audio": "dictation/toeic/practice-21-conversation-1/15.mp3",
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "perfect",
+          "uk": "ˈpɜːfɪkt",
+          "us": "ˈpɝːfɪkt"
+        }
+      ]
+    },
+    {
+      "speaker": "Samantha",
+      "voice": "female",
+      "english": "I'll call them now and inform them.",
+      "vietnamese": "Tôi sẽ gọi báo cho họ ngay bây giờ.",
+      "audio": "dictation/toeic/practice-21-conversation-1/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "inform",
+          "uk": "ɪnˈfɔːm",
+          "us": "ɪnˈfɔːrm"
+        }
+      ]
+    }
+  ]
+}

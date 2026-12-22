@@ -1,0 +1,630 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 21 - Hội thoại 3",
+  "description": "Chủ một công ty tiếp thị gọi mời một người phụ trách chiến dịch cho khách hàng mới.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Chủ công ty",
+      "voice": "male",
+      "english": "Hi, Liz. I'm calling to see if you'd have time to work on a project for my marketing firm.",
+      "vietnamese": "Chào Liz. Tôi gọi để hỏi xem chị có thời gian làm một dự án cho công ty tiếp thị của tôi không.",
+      "audio": "dictation/toeic/practice-21-conversation-3/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Liz",
+          "uk": "lɪz",
+          "us": "lɪz"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you'd",
+          "uk": "juːd",
+          "us": "juːd"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "marketing",
+          "uk": "ˈmɑːkɪtɪŋ",
+          "us": "ˈmɑːrkɪtɪŋ"
+        },
+        {
+          "word": "firm",
+          "uk": "fɜːm",
+          "us": "fɜːrm"
+        }
+      ]
+    },
+    {
+      "speaker": "Chủ công ty",
+      "voice": "male",
+      "english": "We've expanded a lot in the past year, and we need some help.",
+      "vietnamese": "Năm qua chúng tôi mở rộng rất nhiều, và chúng tôi cần người giúp.",
+      "audio": "dictation/toeic/practice-21-conversation-3/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We've",
+          "spelling": "We have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "expanded",
+          "uk": "ɪkˈspændɪd",
+          "us": "ɪkˈspændɪd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "past",
+          "uk": "pɑːst",
+          "us": "pæst"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Thanks for thinking of me.",
+      "vietnamese": "Cảm ơn anh đã nghĩ đến tôi.",
+      "audio": "dictation/toeic/practice-21-conversation-3/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "thinking",
+          "uk": "ˈθɪŋkɪŋ",
+          "us": "ˈθɪŋkɪŋ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "What type of work would I be doing?",
+      "vietnamese": "Tôi sẽ làm loại công việc gì?",
+      "audio": "dictation/toeic/practice-21-conversation-3/04.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "type",
+          "uk": "taɪp",
+          "us": "taɪp"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "doing",
+          "uk": "ˈduːɪŋ",
+          "us": "ˈduːɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Chủ công ty",
+      "voice": "male",
+      "english": "Well, we have a new client in Brazil",
+      "vietnamese": "À, chúng tôi có một khách hàng mới ở Brazil",
+      "audio": "dictation/toeic/practice-21-conversation-3/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we have",
+          "spelling": "we've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "client",
+          "uk": "ˈklaɪənt",
+          "us": "ˈklaɪənt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Brazil",
+          "uk": "brəˈzɪl",
+          "us": "brəˈzɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Chủ công ty",
+      "voice": "male",
+      "english": "who's interested in creating a marketing campaign for social media sites.",
+      "vietnamese": "muốn làm một chiến dịch tiếp thị trên các trang mạng xã hội.",
+      "audio": "dictation/toeic/practice-21-conversation-3/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "who's",
+          "spelling": "who is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "who's",
+          "uk": "huːz",
+          "us": "huːz"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "creating",
+          "uk": "kriˈeɪtɪŋ",
+          "us": "kriˈeɪtɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "marketing",
+          "uk": "ˈmɑːkɪtɪŋ",
+          "us": "ˈmɑːrkɪtɪŋ"
+        },
+        {
+          "word": "campaign",
+          "uk": "kæmˈpeɪn",
+          "us": "kæmˈpeɪn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "social",
+          "uk": "ˈsəʊʃl",
+          "us": "ˈsoʊʃl"
+        },
+        {
+          "word": "media",
+          "uk": "ˈmiːdiə",
+          "us": "ˈmiːdiə"
+        },
+        {
+          "word": "sites",
+          "uk": "saɪts",
+          "us": "saɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Chủ công ty",
+      "voice": "male",
+      "english": "You'd be overseeing the campaign.",
+      "vietnamese": "Chị sẽ giám sát chiến dịch đó.",
+      "audio": "dictation/toeic/practice-21-conversation-3/07.mp3",
+      "pronunciations": [
+        {
+          "word": "You'd",
+          "uk": "juːd",
+          "us": "juːd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "overseeing",
+          "uk": "ˌəʊvəˈsiːɪŋ",
+          "us": "ˌoʊvɚˈsiːɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "campaign",
+          "uk": "kæmˈpeɪn",
+          "us": "kæmˈpeɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Oh, I have experience with that.",
+      "vietnamese": "Ồ, tôi có kinh nghiệm việc đó.",
+      "audio": "dictation/toeic/practice-21-conversation-3/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Why don't you send me a detailed description of the work?",
+      "vietnamese": "Sao anh không gửi cho tôi bản mô tả chi tiết công việc nhỉ?",
+      "audio": "dictation/toeic/practice-21-conversation-3/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "detailed",
+          "uk": "ˈdiːteɪld",
+          "us": "dɪˈteɪld"
+        },
+        {
+          "word": "description",
+          "uk": "dɪˈskrɪpʃn",
+          "us": "dɪˈskrɪpʃn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "That'll give me an idea of how much time this project will take.",
+      "vietnamese": "Như vậy tôi sẽ hình dung được dự án này mất bao nhiêu thời gian.",
+      "audio": "dictation/toeic/practice-21-conversation-3/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That'll",
+          "spelling": "That will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That'll",
+          "uk": "ˈðætl",
+          "us": "ˈðætl"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "idea",
+          "uk": "aɪˈdɪə",
+          "us": "aɪˈdiːə"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        }
+      ]
+    }
+  ]
+}
