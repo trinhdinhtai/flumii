@@ -1,0 +1,607 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 25 - Bài nói ngắn 1",
+  "description": "Quảng cáo chuỗi khách sạn giới thiệu khu tiện ích dành cho khách đi công tác.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Người đọc quảng cáo",
+      "voice": "male",
+      "english": "At Marquis Inns, we recognize the expectations of today's modern business travelers.",
+      "vietnamese": "Tại Marquis Inns, chúng tôi hiểu mong đợi của những người đi công tác hiện đại ngày nay.",
+      "audio": "dictation/toeic/practice-25-short-talk-1/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "recognize",
+          "spelling": "recognise"
+        },
+        {
+          "phrase": "travelers",
+          "spelling": "travellers"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "At",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "Marquis",
+          "uk": "ˈmɑːkwɪs",
+          "us": "ˈmɑːrkwɪs"
+        },
+        {
+          "word": "Inns",
+          "uk": "ɪnz",
+          "us": "ɪnz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "recognize",
+          "uk": "ˈrekəɡnaɪz",
+          "us": "ˈrekəɡnaɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "expectations",
+          "uk": "ˌekspekˈteɪʃnz",
+          "us": "ˌekspekˈteɪʃnz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "today's",
+          "uk": "təˈdeɪz",
+          "us": "təˈdeɪz"
+        },
+        {
+          "word": "modern",
+          "uk": "ˈmɒdn",
+          "us": "ˈmɑːdərn"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "travelers",
+          "uk": "ˈtrævləz",
+          "us": "ˈtrævlərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc quảng cáo",
+      "voice": "male",
+      "english": "With hotels spread across more than 45 international cities,",
+      "vietnamese": "Với các khách sạn trải khắp hơn 45 thành phố trên thế giới,",
+      "audio": "dictation/toeic/practice-25-short-talk-1/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "45",
+          "spelling": "forty-five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "With",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "hotels",
+          "uk": "həʊˈtelz",
+          "us": "hoʊˈtelz"
+        },
+        {
+          "word": "spread",
+          "uk": "spred",
+          "us": "spred"
+        },
+        {
+          "word": "across",
+          "uk": "əˈkrɒs",
+          "us": "əˈkrɔːs"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "international",
+          "uk": "ˌɪntəˈnæʃnəl",
+          "us": "ˌɪntərˈnæʃnəl"
+        },
+        {
+          "word": "cities",
+          "uk": "ˈsɪtiz",
+          "us": "ˈsɪtiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc quảng cáo",
+      "voice": "male",
+      "english": "Marquis Inns is renowned for its outstanding service and meticulous attention to detail.",
+      "vietnamese": "Marquis Inns nổi tiếng với dịch vụ xuất sắc và sự chu đáo đến từng chi tiết.",
+      "audio": "dictation/toeic/practice-25-short-talk-1/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Marquis",
+          "uk": "ˈmɑːkwɪs",
+          "us": "ˈmɑːrkwɪs"
+        },
+        {
+          "word": "Inns",
+          "uk": "ɪnz",
+          "us": "ɪnz"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "renowned",
+          "uk": "rɪˈnaʊnd",
+          "us": "rɪˈnaʊnd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "outstanding",
+          "uk": "aʊtˈstændɪŋ",
+          "us": "aʊtˈstændɪŋ"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "meticulous",
+          "uk": "məˈtɪkjələs",
+          "us": "məˈtɪkjələs"
+        },
+        {
+          "word": "attention",
+          "uk": "əˈtenʃn",
+          "us": "əˈtenʃn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "detail",
+          "uk": "ˈdiːteɪl",
+          "us": "dɪˈteɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc quảng cáo",
+      "voice": "male",
+      "english": "We have now introduced dedicated business facilities at all our locations globally.",
+      "vietnamese": "Giờ đây chúng tôi đã có khu tiện ích dành riêng cho công việc tại mọi cơ sở trên toàn cầu.",
+      "audio": "dictation/toeic/practice-25-short-talk-1/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We have",
+          "spelling": "We've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "introduced",
+          "uk": "ˌɪntrəˈdjuːst",
+          "us": "ˌɪntrəˈduːst"
+        },
+        {
+          "word": "dedicated",
+          "uk": "ˈdedɪkeɪtɪd",
+          "us": "ˈdedɪkeɪtɪd"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "facilities",
+          "uk": "fəˈsɪlətiz",
+          "us": "fəˈsɪlətiz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "locations",
+          "uk": "ləʊˈkeɪʃnz",
+          "us": "loʊˈkeɪʃnz"
+        },
+        {
+          "word": "globally",
+          "uk": "ˈɡləʊbəli",
+          "us": "ˈɡloʊbəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc quảng cáo",
+      "voice": "male",
+      "english": "These centers provide free Internet access,",
+      "vietnamese": "Các khu này có Internet miễn phí,",
+      "audio": "dictation/toeic/practice-25-short-talk-1/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "centers",
+          "spelling": "centres"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "These",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "centers",
+          "uk": "ˈsentəz",
+          "us": "ˈsentərz"
+        },
+        {
+          "word": "provide",
+          "uk": "prəˈvaɪd",
+          "us": "prəˈvaɪd"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        },
+        {
+          "word": "Internet",
+          "uk": "ˈɪntənet",
+          "us": "ˈɪntərnet"
+        },
+        {
+          "word": "access",
+          "uk": "ˈækses",
+          "us": "ˈækses"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc quảng cáo",
+      "voice": "male",
+      "english": "fully equipped conference and meeting rooms, and printing services.",
+      "vietnamese": "phòng hội nghị và phòng họp đầy đủ trang thiết bị, cùng dịch vụ in ấn.",
+      "audio": "dictation/toeic/practice-25-short-talk-1/06.mp3",
+      "pronunciations": [
+        {
+          "word": "fully",
+          "uk": "ˈfʊli",
+          "us": "ˈfʊli"
+        },
+        {
+          "word": "equipped",
+          "uk": "ɪˈkwɪpt",
+          "us": "ɪˈkwɪpt"
+        },
+        {
+          "word": "conference",
+          "uk": "ˈkɒnfərəns",
+          "us": "ˈkɑːnfərəns"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "rooms",
+          "uk": "ruːmz",
+          "us": "ruːmz"
+        },
+        {
+          "word": "printing",
+          "uk": "ˈprɪntɪŋ",
+          "us": "ˈprɪntɪŋ"
+        },
+        {
+          "word": "services",
+          "uk": "ˈsɜːvɪsɪz",
+          "us": "ˈsɝːvɪsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc quảng cáo",
+      "voice": "male",
+      "english": "Additionally, regular guests can take advantage of our loyalty program,",
+      "vietnamese": "Ngoài ra, khách quen có thể tham gia chương trình khách hàng thân thiết,",
+      "audio": "dictation/toeic/practice-25-short-talk-1/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "program",
+          "spelling": "programme"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Additionally",
+          "uk": "əˈdɪʃənəli",
+          "us": "əˈdɪʃənəli"
+        },
+        {
+          "word": "regular",
+          "uk": "ˈreɡjələ",
+          "us": "ˈreɡjələr"
+        },
+        {
+          "word": "guests",
+          "uk": "ɡests",
+          "us": "ɡests"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "advantage",
+          "uk": "ədˈvɑːntɪdʒ",
+          "us": "ədˈvæntɪdʒ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "loyalty",
+          "uk": "ˈlɔɪəlti",
+          "us": "ˈlɔɪəlti"
+        },
+        {
+          "word": "program",
+          "uk": "ˈprəʊɡræm",
+          "us": "ˈproʊɡræm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc quảng cáo",
+      "voice": "male",
+      "english": "earning points for room upgrades and car rentals.",
+      "vietnamese": "tích điểm để nâng hạng phòng và thuê xe.",
+      "audio": "dictation/toeic/practice-25-short-talk-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "earning",
+          "uk": "ˈɜːnɪŋ",
+          "us": "ˈɜːrnɪŋ"
+        },
+        {
+          "word": "points",
+          "uk": "pɔɪnts",
+          "us": "pɔɪnts"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        },
+        {
+          "word": "upgrades",
+          "uk": "ˈʌpɡreɪdz",
+          "us": "ˈʌpɡreɪdz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "car",
+          "uk": "kɑː",
+          "us": "kɑːr"
+        },
+        {
+          "word": "rentals",
+          "uk": "ˈrentəlz",
+          "us": "ˈrentəlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc quảng cáo",
+      "voice": "male",
+      "english": "For more information about Marquis Inns or to make a reservation,",
+      "vietnamese": "Để biết thêm về Marquis Inns hoặc đặt phòng,",
+      "audio": "dictation/toeic/practice-25-short-talk-1/09.mp3",
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "Marquis",
+          "uk": "ˈmɑːkwɪs",
+          "us": "ˈmɑːrkwɪs"
+        },
+        {
+          "word": "Inns",
+          "uk": "ɪnz",
+          "us": "ɪnz"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "reservation",
+          "uk": "ˌrezəˈveɪʃn",
+          "us": "ˌrezərˈveɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người đọc quảng cáo",
+      "voice": "male",
+      "english": "visit our website at www.marquisinns.com.",
+      "vietnamese": "hãy truy cập trang web www.marquisinns.com.",
+      "audio": "dictation/toeic/practice-25-short-talk-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "visit",
+          "uk": "ˈvɪzɪt",
+          "us": "ˈvɪzɪt"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "website",
+          "uk": "ˈwebsaɪt",
+          "us": "ˈwebsaɪt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "www",
+          "uk": "ˌdʌbljuːˌdʌbljuːˈdʌbljuː",
+          "us": "ˌdʌbljuːˌdʌbljuːˈdʌbljuː"
+        },
+        {
+          "word": "marquisinns",
+          "uk": "ˈmɑːkwɪsɪnz",
+          "us": "ˈmɑːrkwɪsɪnz"
+        },
+        {
+          "word": "com",
+          "uk": "kɒm",
+          "us": "kɑːm"
+        }
+      ]
+    }
+  ]
+}

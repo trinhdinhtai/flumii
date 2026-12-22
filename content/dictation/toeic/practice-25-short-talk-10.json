@@ -1,0 +1,686 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 25 - Bài nói ngắn 10",
+  "description": "Một tư vấn viên gọi báo đã dời lịch hẹn và dặn khách về văn phòng tạm thời.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Rachel Taylor",
+      "voice": "female",
+      "english": "Hello, Mr. Hersey.",
+      "vietnamese": "Chào ông Hersey.",
+      "audio": "dictation/toeic/practice-25-short-talk-10/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "Mr",
+          "uk": "ˈmɪstə",
+          "us": "ˈmɪstɚ"
+        },
+        {
+          "word": "Hersey",
+          "uk": "ˈhɜːsi",
+          "us": "ˈhɝːsi"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel Taylor",
+      "voice": "female",
+      "english": "This is Rachel Taylor from Gibson and Associates.",
+      "vietnamese": "Tôi là Rachel Taylor từ Gibson and Associates.",
+      "audio": "dictation/toeic/practice-25-short-talk-10/02.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Rachel",
+          "uk": "ˈreɪtʃl",
+          "us": "ˈreɪtʃl"
+        },
+        {
+          "word": "Taylor",
+          "uk": "ˈteɪlə",
+          "us": "ˈteɪlər"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Gibson",
+          "uk": "ˈɡɪbsən",
+          "us": "ˈɡɪbsən"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Associates",
+          "uk": "əˈsəʊsiəts",
+          "us": "əˈsoʊsiəts"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel Taylor",
+      "voice": "female",
+      "english": "I'm getting back to you about your call.",
+      "vietnamese": "Tôi gọi lại về cuộc gọi của ông.",
+      "audio": "dictation/toeic/practice-25-short-talk-10/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel Taylor",
+      "voice": "female",
+      "english": "I've moved our meeting about your business idea from 10 am Tuesday to 3 pm Wednesday, just like you asked.",
+      "vietnamese": "Tôi đã dời buổi gặp bàn về ý tưởng kinh doanh của ông từ 10 giờ sáng thứ Ba sang 3 giờ chiều thứ Tư, đúng như ông yêu cầu.",
+      "audio": "dictation/toeic/practice-25-short-talk-10/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        },
+        {
+          "phrase": "10",
+          "spelling": "ten"
+        },
+        {
+          "phrase": "3",
+          "spelling": "three"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "moved",
+          "uk": "muːvd",
+          "us": "muːvd"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "idea",
+          "uk": "aɪˈdɪə",
+          "us": "aɪˈdiːə"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "Tuesday",
+          "uk": "ˈtjuːzdeɪ",
+          "us": "ˈtuːzdeɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        },
+        {
+          "word": "Wednesday",
+          "uk": "ˈwenzdeɪ",
+          "us": "ˈwenzdeɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "asked",
+          "uk": "ɑːskt",
+          "us": "æskt"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel Taylor",
+      "voice": "female",
+      "english": "This gives me extra time to prepare some useful information for our talk.",
+      "vietnamese": "Như vậy tôi có thêm thời gian chuẩn bị một số thông tin hữu ích cho buổi nói chuyện.",
+      "audio": "dictation/toeic/practice-25-short-talk-10/05.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "gives",
+          "uk": "ɡɪvz",
+          "us": "ɡɪvz"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "extra",
+          "uk": "ˈekstrə",
+          "us": "ˈekstrə"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "prepare",
+          "uk": "prɪˈpeə",
+          "us": "prɪˈper"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "useful",
+          "uk": "ˈjuːsfl",
+          "us": "ˈjuːsfl"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel Taylor",
+      "voice": "female",
+      "english": "I'm excited to discuss some ideas that might help with your proposal.",
+      "vietnamese": "Tôi rất mong được bàn vài ý tưởng có thể giúp ích cho đề xuất của ông.",
+      "audio": "dictation/toeic/practice-25-short-talk-10/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "excited",
+          "uk": "ɪkˈsaɪtɪd",
+          "us": "ɪkˈsaɪtɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "discuss",
+          "uk": "dɪˈskʌs",
+          "us": "dɪˈskʌs"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "ideas",
+          "uk": "aɪˈdɪəz",
+          "us": "aɪˈdiːəz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "proposal",
+          "uk": "prəˈpəʊzl",
+          "us": "prəˈpoʊzl"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel Taylor",
+      "voice": "female",
+      "english": "Just a quick note: our office is being renovated,",
+      "vietnamese": "Xin lưu ý nhanh: văn phòng chúng tôi đang được sửa sang,",
+      "audio": "dictation/toeic/practice-25-short-talk-10/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "quick",
+          "uk": "kwɪk",
+          "us": "kwɪk"
+        },
+        {
+          "word": "note",
+          "uk": "nəʊt",
+          "us": "noʊt"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "renovated",
+          "uk": "ˈrenəveɪtɪd",
+          "us": "ˈrenəveɪtɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel Taylor",
+      "voice": "female",
+      "english": "so we're temporarily in a different space on the third floor.",
+      "vietnamese": "nên tạm thời chúng tôi chuyển sang một chỗ khác ở tầng ba.",
+      "audio": "dictation/toeic/practice-25-short-talk-10/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "temporarily",
+          "uk": "ˈtemprərəli",
+          "us": "ˌtempəˈrerəli"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "space",
+          "uk": "speɪs",
+          "us": "speɪs"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "third",
+          "uk": "θɜːd",
+          "us": "θɝːd"
+        },
+        {
+          "word": "floor",
+          "uk": "flɔː",
+          "us": "flɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel Taylor",
+      "voice": "female",
+      "english": "It used to belong to a marketing company, and their name is still on the door.",
+      "vietnamese": "Chỗ đó trước đây là của một công ty tiếp thị, và tên họ vẫn còn trên cửa.",
+      "audio": "dictation/toeic/practice-25-short-talk-10/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "used",
+          "uk": "juːzd",
+          "us": "juːzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "belong",
+          "uk": "bɪˈlɒŋ",
+          "us": "bɪˈlɔːŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "marketing",
+          "uk": "ˈmɑːkɪtɪŋ",
+          "us": "ˈmɑːrkɪtɪŋ"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "door",
+          "uk": "dɔː",
+          "us": "dɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel Taylor",
+      "voice": "female",
+      "english": "Don't let that confuse you.",
+      "vietnamese": "Ông đừng để điều đó làm mình bối rối nhé.",
+      "audio": "dictation/toeic/practice-25-short-talk-10/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Don't",
+          "spelling": "Do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "confuse",
+          "uk": "kənˈfjuːz",
+          "us": "kənˈfjuːz"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachel Taylor",
+      "voice": "female",
+      "english": "See you soon, and thanks!",
+      "vietnamese": "Hẹn sớm gặp ông, và cảm ơn ông!",
+      "audio": "dictation/toeic/practice-25-short-talk-10/11.mp3",
+      "pronunciations": [
+        {
+          "word": "See",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "soon",
+          "uk": "suːn",
+          "us": "suːn"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        }
+      ]
+    }
+  ]
+}
