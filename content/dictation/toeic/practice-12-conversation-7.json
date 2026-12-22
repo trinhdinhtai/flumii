@@ -1,0 +1,792 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 12 - Hội thoại 7",
+  "description": "Kỹ thuật viên gọi báo đến muộn để cài phần mềm, nhưng văn phòng lại vắng người.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Good morning.",
+      "vietnamese": "Chào buổi sáng.",
+      "audio": "dictation/toeic/practice-12-conversation-7/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "William Geard",
+      "voice": "male",
+      "english": "This is William Geard, I am calling from Advanced Metrics.",
+      "vietnamese": "Tôi là William Geard, gọi từ công ty Advanced Metrics.",
+      "audio": "dictation/toeic/practice-12-conversation-7/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "William",
+          "uk": "ˈwɪljəm",
+          "us": "ˈwɪljəm"
+        },
+        {
+          "word": "Geard",
+          "uk": "ɡɪəd",
+          "us": "ɡɪrd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Advanced",
+          "uk": "ədˈvɑːnst",
+          "us": "ədˈvænst"
+        },
+        {
+          "word": "Metrics",
+          "uk": "ˈmetrɪks",
+          "us": "ˈmetrɪks"
+        }
+      ]
+    },
+    {
+      "speaker": "William Geard",
+      "voice": "male",
+      "english": "I was due to stop in your office this morning to install software on the computers,",
+      "vietnamese": "Sáng nay tôi định ghé văn phòng chị để cài phần mềm cho các máy tính,",
+      "audio": "dictation/toeic/practice-12-conversation-7/03.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "stop",
+          "uk": "stɒp",
+          "us": "stɑːp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "install",
+          "uk": "ɪnˈstɔːl",
+          "us": "ɪnˈstɔːl"
+        },
+        {
+          "word": "software",
+          "uk": "ˈsɒftweə",
+          "us": "ˈsɔːftwer"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "computers",
+          "uk": "kəmˈpjuːtəz",
+          "us": "kəmˈpjuːtərz"
+        }
+      ]
+    },
+    {
+      "speaker": "William Geard",
+      "voice": "male",
+      "english": "but I had something pop up with another client",
+      "vietnamese": "nhưng tôi có việc đột xuất với một khách hàng khác",
+      "audio": "dictation/toeic/practice-12-conversation-7/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I had",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "pop",
+          "uk": "pɒp",
+          "us": "pɑːp"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "client",
+          "uk": "ˈklaɪənt",
+          "us": "ˈklaɪənt"
+        }
+      ]
+    },
+    {
+      "speaker": "William Geard",
+      "voice": "male",
+      "english": "and I am not able to make it until later this afternoon, around 1 to 2 pm.",
+      "vietnamese": "nên phải chiều nay mới đến được, khoảng 1 đến 2 giờ.",
+      "audio": "dictation/toeic/practice-12-conversation-7/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        },
+        {
+          "phrase": "1",
+          "spelling": "one"
+        },
+        {
+          "phrase": "2",
+          "spelling": "two"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Thanks for letting us know.",
+      "vietnamese": "Cảm ơn anh đã báo.",
+      "audio": "dictation/toeic/practice-12-conversation-7/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "letting",
+          "uk": "ˈletɪŋ",
+          "us": "ˈletɪŋ"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Unfortunately, we are having a company-wide lunch today from 12 pm to 2 pm,",
+      "vietnamese": "Tiếc là hôm nay toàn công ty ăn trưa chung từ 12 giờ đến 2 giờ chiều,",
+      "audio": "dictation/toeic/practice-12-conversation-7/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we are",
+          "spelling": "we're"
+        },
+        {
+          "phrase": "12",
+          "spelling": "twelve"
+        },
+        {
+          "phrase": "2",
+          "spelling": "two"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Unfortunately",
+          "uk": "ʌnˈfɔːtʃənətli",
+          "us": "ʌnˈfɔːrtʃənətli"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "having",
+          "uk": "ˈhævɪŋ",
+          "us": "ˈhævɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "wide",
+          "uk": "waɪd",
+          "us": "waɪd"
+        },
+        {
+          "word": "lunch",
+          "uk": "lʌntʃ",
+          "us": "lʌntʃ"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "so no one will be in the office.",
+      "vietnamese": "nên sẽ không có ai ở văn phòng.",
+      "audio": "dictation/toeic/practice-12-conversation-7/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "I can see if the building secretary is able to let you know.",
+      "vietnamese": "Tôi có thể hỏi xem thư ký tòa nhà có mở cửa cho anh được không.",
+      "audio": "dictation/toeic/practice-12-conversation-7/09.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        },
+        {
+          "word": "secretary",
+          "uk": "ˈsekrətri",
+          "us": "ˈsekrəteri"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "William Geard",
+      "voice": "male",
+      "english": "Okay, that would be great.",
+      "vietnamese": "Vâng, thế thì tốt quá.",
+      "audio": "dictation/toeic/practice-12-conversation-7/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "William Geard",
+      "voice": "male",
+      "english": "Can you call me back on this number after you speak to her?",
+      "vietnamese": "Chị nói chuyện với cô ấy xong thì gọi lại cho tôi theo số này được không?",
+      "audio": "dictation/toeic/practice-12-conversation-7/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "speak",
+          "uk": "spiːk",
+          "us": "spiːk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Sure, no problem.",
+      "vietnamese": "Được, không vấn đề gì.",
+      "audio": "dictation/toeic/practice-12-conversation-7/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "I will also leave the payment details with her if she is available.",
+      "vietnamese": "Nếu cô ấy rảnh, tôi cũng sẽ gửi cô ấy thông tin thanh toán.",
+      "audio": "dictation/toeic/practice-12-conversation-7/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        },
+        {
+          "phrase": "she is",
+          "spelling": "she's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "leave",
+          "uk": "liːv",
+          "us": "liːv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "payment",
+          "uk": "ˈpeɪmənt",
+          "us": "ˈpeɪmənt"
+        },
+        {
+          "word": "details",
+          "uk": "ˈdiːteɪlz",
+          "us": "dɪˈteɪlz"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        }
+      ]
+    }
+  ]
+}

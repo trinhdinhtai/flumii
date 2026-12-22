@@ -1,0 +1,773 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 12 - Bài nói ngắn 2",
+  "description": "Quản lý nhắc nhân viên hội nghị tiếp thị đã đổi địa điểm và giờ bắt đầu.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "To begin, everyone needs to remember that we are holding the marketing conference this Thursday at the Hilton Hotel.",
+      "vietnamese": "Đầu tiên, mọi người nhớ là thứ Năm này chúng ta tổ chức hội nghị tiếp thị ở khách sạn Hilton.",
+      "audio": "dictation/toeic/practice-12-short-talk-2/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we are",
+          "spelling": "we're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "To",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "begin",
+          "uk": "bɪˈɡɪn",
+          "us": "bɪˈɡɪn"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "needs",
+          "uk": "niːdz",
+          "us": "niːdz"
+        },
+        {
+          "word": "remember",
+          "uk": "rɪˈmembə",
+          "us": "rɪˈmembɚ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "holding",
+          "uk": "ˈhəʊldɪŋ",
+          "us": "ˈhoʊldɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "marketing",
+          "uk": "ˈmɑːkɪtɪŋ",
+          "us": "ˈmɑːrkɪtɪŋ"
+        },
+        {
+          "word": "conference",
+          "uk": "ˈkɒnfərəns",
+          "us": "ˈkɑːnfərəns"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "Thursday",
+          "uk": "ˈθɜːzdeɪ",
+          "us": "ˈθɝːzdeɪ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "Hilton",
+          "uk": "ˈhɪltən",
+          "us": "ˈhɪltən"
+        },
+        {
+          "word": "Hotel",
+          "uk": "həʊˈtel",
+          "us": "hoʊˈtel"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "I know we had previously discussed holding the event at River Suites,",
+      "vietnamese": "Tôi biết trước đây chúng ta đã bàn tổ chức ở River Suites,",
+      "audio": "dictation/toeic/practice-12-short-talk-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we had",
+          "spelling": "We'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "previously",
+          "uk": "ˈpriːviəsli",
+          "us": "ˈpriːviəsli"
+        },
+        {
+          "word": "discussed",
+          "uk": "dɪˈskʌst",
+          "us": "dɪˈskʌst"
+        },
+        {
+          "word": "holding",
+          "uk": "ˈhəʊldɪŋ",
+          "us": "ˈhoʊldɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "event",
+          "uk": "ɪˈvent",
+          "us": "ɪˈvent"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "River",
+          "uk": "ˈrɪvə",
+          "us": "ˈrɪvər"
+        },
+        {
+          "word": "Suites",
+          "uk": "swiːts",
+          "us": "swiːts"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "but they recently experienced some sewage issues,",
+      "vietnamese": "nhưng gần đây họ gặp sự cố đường cống,",
+      "audio": "dictation/toeic/practice-12-short-talk-2/03.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "recently",
+          "uk": "ˈriːsntli",
+          "us": "ˈriːsntli"
+        },
+        {
+          "word": "experienced",
+          "uk": "ɪkˈspɪəriənst",
+          "us": "ɪkˈspɪriənst"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "sewage",
+          "uk": "ˈsuːɪdʒ",
+          "us": "ˈsuːɪdʒ"
+        },
+        {
+          "word": "issues",
+          "uk": "ˈɪʃuːz",
+          "us": "ˈɪʃuːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "so we've had to move the location.",
+      "vietnamese": "nên chúng ta phải đổi địa điểm.",
+      "audio": "dictation/toeic/practice-12-short-talk-2/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "move",
+          "uk": "muːv",
+          "us": "muːv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "location",
+          "uk": "ləʊˈkeɪʃn",
+          "us": "loʊˈkeɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Unfortunately, the Hilton is an older hotel,",
+      "vietnamese": "Tiếc là Hilton là khách sạn khá cũ,",
+      "audio": "dictation/toeic/practice-12-short-talk-2/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Unfortunately",
+          "uk": "ʌnˈfɔːtʃənətli",
+          "us": "ʌnˈfɔːrtʃənətli"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Hilton",
+          "uk": "ˈhɪltən",
+          "us": "ˈhɪltən"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "older",
+          "uk": "ˈəʊldə",
+          "us": "ˈoʊldər"
+        },
+        {
+          "word": "hotel",
+          "uk": "həʊˈtel",
+          "us": "hoʊˈtel"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "but the events planner told me we'll be in the best hall - The Blue Room,",
+      "vietnamese": "nhưng người lên kế hoạch sự kiện nói chúng ta sẽ ở sảnh đẹp nhất, phòng Blue Room,",
+      "audio": "dictation/toeic/practice-12-short-talk-2/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "events",
+          "uk": "ɪˈvents",
+          "us": "ɪˈvents"
+        },
+        {
+          "word": "planner",
+          "uk": "ˈplænə",
+          "us": "ˈplænɚ"
+        },
+        {
+          "word": "told",
+          "uk": "təʊld",
+          "us": "toʊld"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "hall",
+          "uk": "hɔːl",
+          "us": "hɔːl"
+        },
+        {
+          "word": "Blue",
+          "uk": "bluː",
+          "us": "bluː"
+        },
+        {
+          "word": "Room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "so it's going to have to work.",
+      "vietnamese": "nên cũng phải chấp nhận thôi.",
+      "audio": "dictation/toeic/practice-12-short-talk-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "One more thing.",
+      "vietnamese": "Thêm một điều nữa.",
+      "audio": "dictation/toeic/practice-12-short-talk-2/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "Originally, we were supposed to begin with a light lunch at 11 am",
+      "vietnamese": "Ban đầu chúng ta định bắt đầu bằng bữa trưa nhẹ lúc 11 giờ sáng,",
+      "audio": "dictation/toeic/practice-12-short-talk-2/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "11",
+          "spelling": "eleven"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Originally",
+          "uk": "əˈrɪdʒənəli",
+          "us": "əˈrɪdʒənəli"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "supposed",
+          "uk": "səˈpəʊzd",
+          "us": "səˈpoʊzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "begin",
+          "uk": "bɪˈɡɪn",
+          "us": "bɪˈɡɪn"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "light",
+          "uk": "laɪt",
+          "us": "laɪt"
+        },
+        {
+          "word": "lunch",
+          "uk": "lʌntʃ",
+          "us": "lʌntʃ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "but we are now going to have a full lunch and begin at noon.",
+      "vietnamese": "nhưng giờ chúng ta sẽ ăn trưa đầy đủ và bắt đầu lúc 12 giờ trưa.",
+      "audio": "dictation/toeic/practice-12-short-talk-2/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we are",
+          "spelling": "we're"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "full",
+          "uk": "fʊl",
+          "us": "fʊl"
+        },
+        {
+          "word": "lunch",
+          "uk": "lʌntʃ",
+          "us": "lʌntʃ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "begin",
+          "uk": "bɪˈɡɪn",
+          "us": "bɪˈɡɪn"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "noon",
+          "uk": "nuːn",
+          "us": "nuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "If we have to change anything else, I will let you know via email,",
+      "vietnamese": "Nếu phải thay đổi gì nữa, tôi sẽ báo các bạn qua email,",
+      "audio": "dictation/toeic/practice-12-short-talk-2/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we have",
+          "spelling": "we've"
+        },
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "else",
+          "uk": "els",
+          "us": "els"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "via",
+          "uk": "ˈvaɪə",
+          "us": "ˈviːə"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "male",
+      "english": "but this should be the final plan.",
+      "vietnamese": "nhưng đây hẳn là kế hoạch cuối cùng.",
+      "audio": "dictation/toeic/practice-12-short-talk-2/12.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "final",
+          "uk": "ˈfaɪnl",
+          "us": "ˈfaɪnl"
+        },
+        {
+          "word": "plan",
+          "uk": "plæn",
+          "us": "plæn"
+        }
+      ]
+    }
+  ]
+}
