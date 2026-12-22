@@ -1,0 +1,771 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 17 - Hội thoại 3",
+  "description": "Hai đồng nghiệp bàn về thông báo đổi giờ bắt đầu làm việc muộn hơn.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Hey, what do you think of the memo?",
+      "vietnamese": "Này, anh thấy bản thông báo thế nào?",
+      "audio": "dictation/toeic/practice-17-conversation-3/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hey",
+          "uk": "heɪ",
+          "us": "heɪ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "memo",
+          "uk": "ˈmeməʊ",
+          "us": "ˈmemoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "What memo?",
+      "vietnamese": "Thông báo nào?",
+      "audio": "dictation/toeic/practice-17-conversation-3/02.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "memo",
+          "uk": "ˈmeməʊ",
+          "us": "ˈmemoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "I've been swamped with work all morning.",
+      "vietnamese": "Cả sáng nay tôi ngập trong việc.",
+      "audio": "dictation/toeic/practice-17-conversation-3/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "swamped",
+          "uk": "swɒmpt",
+          "us": "swɑːmpt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "I haven't gotten the chance to check my email yet.",
+      "vietnamese": "Tôi chưa kịp xem email.",
+      "audio": "dictation/toeic/practice-17-conversation-3/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "haven't",
+          "spelling": "have not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "haven't",
+          "uk": "ˈhævnt",
+          "us": "ˈhævnt"
+        },
+        {
+          "word": "gotten",
+          "uk": "ˈɡɒtn",
+          "us": "ˈɡɑːtn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "chance",
+          "uk": "tʃɑːns",
+          "us": "tʃæns"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        },
+        {
+          "word": "yet",
+          "uk": "jet",
+          "us": "jet"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "It says that from July on, all employees are expected to begin work an hour and a half later.",
+      "vietnamese": "Trong đó nói từ tháng Bảy, toàn bộ nhân viên sẽ bắt đầu làm muộn hơn một tiếng rưỡi.",
+      "audio": "dictation/toeic/practice-17-conversation-3/05.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "says",
+          "uk": "sez",
+          "us": "sez"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "July",
+          "uk": "dʒuˈlaɪ",
+          "us": "dʒuˈlaɪ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "employees",
+          "uk": "ɪmˈplɔɪiːz",
+          "us": "ɪmˈplɔɪiːz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "expected",
+          "uk": "ɪkˈspektɪd",
+          "us": "ɪkˈspektɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "begin",
+          "uk": "bɪˈɡɪn",
+          "us": "bɪˈɡɪn"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "hour",
+          "uk": "ˈaʊə",
+          "us": "ˈaʊər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "half",
+          "uk": "hɑːf",
+          "us": "hæf"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "Isn't that great?",
+      "vietnamese": "Thế chẳng tuyệt sao?",
+      "audio": "dictation/toeic/practice-17-conversation-3/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Isn't",
+          "spelling": "Is not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "I've always wanted to start my morning yoga routine but never had the time.",
+      "vietnamese": "Tôi luôn muốn bắt đầu tập yoga buổi sáng mà chưa bao giờ có thời gian.",
+      "audio": "dictation/toeic/practice-17-conversation-3/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "wanted",
+          "uk": "ˈwɒntɪd",
+          "us": "ˈwɑːntɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "yoga",
+          "uk": "ˈjəʊɡə",
+          "us": "ˈjoʊɡə"
+        },
+        {
+          "word": "routine",
+          "uk": "ruːˈtiːn",
+          "us": "ruːˈtiːn"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Well, I just don't think it would work.",
+      "vietnamese": "Ừm, tôi không nghĩ là sẽ ổn.",
+      "audio": "dictation/toeic/practice-17-conversation-3/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        },
+        {
+          "phrase": "it would",
+          "spelling": "it'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "The official end of the workday is at five,",
+      "vietnamese": "Giờ tan làm chính thức là năm giờ,",
+      "audio": "dictation/toeic/practice-17-conversation-3/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "five",
+          "spelling": "5"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "official",
+          "uk": "əˈfɪʃl",
+          "us": "əˈfɪʃl"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "workday",
+          "uk": "ˈwɜːkdeɪ",
+          "us": "ˈwɝːkdeɪ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "five",
+          "uk": "faɪv",
+          "us": "faɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "but a lot of us end up sticking around until seven most days.",
+      "vietnamese": "nhưng hầu hết các ngày nhiều người trong chúng ta ở lại đến bảy giờ.",
+      "audio": "dictation/toeic/practice-17-conversation-3/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "seven",
+          "spelling": "7"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "sticking",
+          "uk": "ˈstɪkɪŋ",
+          "us": "ˈstɪkɪŋ"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "seven",
+          "uk": "ˈsevn",
+          "us": "ˈsevn"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "days",
+          "uk": "deɪz",
+          "us": "deɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "And now we are never gonna get home before nine!",
+      "vietnamese": "Giờ thì chẳng bao giờ về nhà được trước chín giờ!",
+      "audio": "dictation/toeic/practice-17-conversation-3/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we are",
+          "spelling": "we're"
+        },
+        {
+          "phrase": "gonna",
+          "spelling": "going to"
+        },
+        {
+          "phrase": "nine",
+          "spelling": "9"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "gonna",
+          "uk": "ˈɡɒnə",
+          "us": "ˈɡɑːnə"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "home",
+          "uk": "həʊm",
+          "us": "hoʊm"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "nine",
+          "uk": "naɪn",
+          "us": "naɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Some of our colleagues are not thrilled about it either,",
+      "vietnamese": "Một số đồng nghiệp cũng không vui với chuyện này,",
+      "audio": "dictation/toeic/practice-17-conversation-3/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "are not",
+          "spelling": "aren't"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "colleagues",
+          "uk": "ˈkɒliːɡz",
+          "us": "ˈkɑːliːɡz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "thrilled",
+          "uk": "θrɪld",
+          "us": "θrɪld"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "either",
+          "uk": "ˈaɪðə",
+          "us": "ˈiːðər"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "especially the accounting department.",
+      "vietnamese": "nhất là phòng kế toán.",
+      "audio": "dictation/toeic/practice-17-conversation-3/13.mp3",
+      "pronunciations": [
+        {
+          "word": "especially",
+          "uk": "ɪˈspeʃəli",
+          "us": "ɪˈspeʃəli"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "accounting",
+          "uk": "əˈkaʊntɪŋ",
+          "us": "əˈkaʊntɪŋ"
+        },
+        {
+          "word": "department",
+          "uk": "dɪˈpɑːtmənt",
+          "us": "dɪˈpɑːrtmənt"
+        }
+      ]
+    }
+  ]
+}
