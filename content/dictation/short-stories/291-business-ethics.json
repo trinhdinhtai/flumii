@@ -1,0 +1,1132 @@
+{
+  "collection": "truyen-ngan",
+  "title": "Đạo đức kinh doanh",
+  "description": "Một vụ thu hồi thuốc giảm đau và câu hỏi về lợi nhuận.",
+  "level": "C1",
+  "lines": [
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Is a company responsible only for making money?",
+      "vietnamese": "Có phải công ty chỉ có trách nhiệm kiếm tiền?",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-01.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-01.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "responsible",
+          "uk": "rɪˈspɒnsəbl",
+          "us": "rɪˈspɑːnsəbl"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "making",
+          "uk": "ˈmeɪkɪŋ",
+          "us": "ˈmeɪkɪŋ"
+        },
+        {
+          "word": "money",
+          "uk": "ˈmʌni",
+          "us": "ˈmʌni"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Some people think so, as long as it obeys the law.",
+      "vietnamese": "Một số người nghĩ vậy, miễn là nó tuân thủ luật pháp.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-02.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-02.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "obeys",
+          "uk": "əˈbeɪz",
+          "us": "əˈbeɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "law",
+          "uk": "lɔː",
+          "us": "lɔː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Others believe that a business also has duties to its customers and workers.",
+      "vietnamese": "Người khác tin rằng doanh nghiệp còn có bổn phận với khách hàng và người lao động.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-03.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-03.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Others",
+          "uk": "ˈʌðəz",
+          "us": "ˈʌðərz"
+        },
+        {
+          "word": "believe",
+          "uk": "bɪˈliːv",
+          "us": "bɪˈliːv"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "duties",
+          "uk": "ˈdjuːtiz",
+          "us": "ˈduːtiz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "workers",
+          "uk": "ˈwɜːkəz",
+          "us": "ˈwɝːkərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "A famous case from 1982 shows how difficult the choice can be.",
+      "vietnamese": "Một vụ nổi tiếng năm 1982 cho thấy sự lựa chọn có thể khó khăn đến đâu.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-04.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-04.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "1982",
+          "spelling": "nineteen eighty-two"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "famous",
+          "uk": "ˈfeɪməs",
+          "us": "ˈfeɪməs"
+        },
+        {
+          "word": "case",
+          "uk": "keɪs",
+          "us": "keɪs"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "shows",
+          "uk": "ʃəʊz",
+          "us": "ʃoʊz"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "difficult",
+          "uk": "ˈdɪfɪkəlt",
+          "us": "ˈdɪfɪkəlt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "choice",
+          "uk": "tʃɔɪs",
+          "us": "tʃɔɪs"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Seven people near Chicago died after taking a common medicine for headaches.",
+      "vietnamese": "Bảy người gần Chicago chết sau khi uống một loại thuốc đau đầu phổ biến.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-05.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-05.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "Seven",
+          "spelling": "7"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Seven",
+          "uk": "ˈsevn",
+          "us": "ˈsevn"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "near",
+          "uk": "nɪə",
+          "us": "nɪr"
+        },
+        {
+          "word": "Chicago",
+          "uk": "ʃɪˈkɑːɡəʊ",
+          "us": "ʃɪˈkɑːɡoʊ"
+        },
+        {
+          "word": "died",
+          "uk": "daɪd",
+          "us": "daɪd"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "taking",
+          "uk": "ˈteɪkɪŋ",
+          "us": "ˈteɪkɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "common",
+          "uk": "ˈkɒmən",
+          "us": "ˈkɑːmən"
+        },
+        {
+          "word": "medicine",
+          "uk": "ˈmedsn",
+          "us": "ˈmedɪsn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "headaches",
+          "uk": "ˈhedeɪks",
+          "us": "ˈhedeɪks"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Somebody had opened the bottles in the shops and added poison.",
+      "vietnamese": "Ai đó đã mở các lọ thuốc trong cửa hàng và cho thêm chất độc.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-06.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-06.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Somebody",
+          "uk": "ˈsʌmbədi",
+          "us": "ˈsʌmbɑːdi"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "opened",
+          "uk": "ˈəʊpənd",
+          "us": "ˈoʊpənd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bottles",
+          "uk": "ˈbɒtlz",
+          "us": "ˈbɑːtlz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "shops",
+          "uk": "ʃɒps",
+          "us": "ʃɑːps"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "added",
+          "uk": "ˈædɪd",
+          "us": "ˈædɪd"
+        },
+        {
+          "word": "poison",
+          "uk": "ˈpɔɪzn",
+          "us": "ˈpɔɪzn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "The company had done nothing wrong.",
+      "vietnamese": "Công ty không làm gì sai cả.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-07.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-07.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "done",
+          "uk": "dʌn",
+          "us": "dʌn"
+        },
+        {
+          "word": "nothing",
+          "uk": "ˈnʌθɪŋ",
+          "us": "ˈnʌθɪŋ"
+        },
+        {
+          "word": "wrong",
+          "uk": "rɒŋ",
+          "us": "rɔːŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "It could have blamed the shops or stayed silent.",
+      "vietnamese": "Họ có thể đổ lỗi cho các cửa hàng hoặc im lặng.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-08.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-08.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "blamed",
+          "uk": "bleɪmd",
+          "us": "bleɪmd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "shops",
+          "uk": "ʃɒps",
+          "us": "ʃɑːps"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "stayed",
+          "uk": "steɪd",
+          "us": "steɪd"
+        },
+        {
+          "word": "silent",
+          "uk": "ˈsaɪlənt",
+          "us": "ˈsaɪlənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Instead, it told the whole country to stop using its product.",
+      "vietnamese": "Thay vào đó, họ bảo cả nước ngừng dùng sản phẩm của mình.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-09.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-09.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Instead",
+          "uk": "ɪnˈsted",
+          "us": "ɪnˈsted"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "told",
+          "uk": "təʊld",
+          "us": "toʊld"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "whole",
+          "uk": "həʊl",
+          "us": "hoʊl"
+        },
+        {
+          "word": "country",
+          "uk": "ˈkʌntri",
+          "us": "ˈkʌntri"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "stop",
+          "uk": "stɒp",
+          "us": "stɑːp"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "product",
+          "uk": "ˈprɒdʌkt",
+          "us": "ˈprɑːdʌkt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "It took back more than thirty million bottles, which cost a fortune.",
+      "vietnamese": "Họ thu hồi hơn ba mươi triệu lọ, tốn cả một gia tài.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-10.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-10.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "thirty",
+          "spelling": "30"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "took",
+          "uk": "tʊk",
+          "us": "tʊk"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "thirty",
+          "uk": "ˈθɜːti",
+          "us": "ˈθɜːrti"
+        },
+        {
+          "word": "million",
+          "uk": "ˈmɪljən",
+          "us": "ˈmɪljən"
+        },
+        {
+          "word": "bottles",
+          "uk": "ˈbɒtlz",
+          "us": "ˈbɑːtlz"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "fortune",
+          "uk": "ˈfɔːtʃuːn",
+          "us": "ˈfɔːrtʃuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Many experts thought that the brand was finished.",
+      "vietnamese": "Nhiều chuyên gia nghĩ thương hiệu này đã tiêu tan.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-11.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-11.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "experts",
+          "uk": "ˈekspɜːts",
+          "us": "ˈekspɝːts"
+        },
+        {
+          "word": "thought",
+          "uk": "θɔːt",
+          "us": "θɔːt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "brand",
+          "uk": "brænd",
+          "us": "brænd"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "finished",
+          "uk": "ˈfɪnɪʃt",
+          "us": "ˈfɪnɪʃt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "A few weeks later, the medicine returned in a much safer package.",
+      "vietnamese": "Vài tuần sau, thuốc trở lại trong bao bì an toàn hơn nhiều.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-12.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-12.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "weeks",
+          "uk": "wiːks",
+          "us": "wiːks"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "medicine",
+          "uk": "ˈmedsn",
+          "us": "ˈmedɪsn"
+        },
+        {
+          "word": "returned",
+          "uk": "rɪˈtɜːnd",
+          "us": "rɪˈtɝːnd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "safer",
+          "uk": "ˈseɪfə",
+          "us": "ˈseɪfər"
+        },
+        {
+          "word": "package",
+          "uk": "ˈpækɪdʒ",
+          "us": "ˈpækɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Customers trusted the company, and sales soon recovered.",
+      "vietnamese": "Khách hàng tin tưởng công ty, và doanh số sớm phục hồi.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-13.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-13.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        },
+        {
+          "word": "trusted",
+          "uk": "ˈtrʌstɪd",
+          "us": "ˈtrʌstɪd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "sales",
+          "uk": "seɪlz",
+          "us": "seɪlz"
+        },
+        {
+          "word": "soon",
+          "uk": "suːn",
+          "us": "suːn"
+        },
+        {
+          "word": "recovered",
+          "uk": "rɪˈkʌvəd",
+          "us": "rɪˈkʌvərd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Honesty does not always bring such a quick reward.",
+      "vietnamese": "Sự trung thực không phải lúc nào cũng được đền đáp nhanh như vậy.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-14.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-14.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Honesty",
+          "uk": "ˈɒnəsti",
+          "us": "ˈɑːnəsti"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "bring",
+          "uk": "brɪŋ",
+          "us": "brɪŋ"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "quick",
+          "uk": "kwɪk",
+          "us": "kwɪk"
+        },
+        {
+          "word": "reward",
+          "uk": "rɪˈwɔːd",
+          "us": "rɪˈwɔːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Managers who tell the truth sometimes lose their jobs.",
+      "vietnamese": "Những quản lý nói sự thật đôi khi mất việc.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-15.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-15.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Managers",
+          "uk": "ˈmænɪdʒəz",
+          "us": "ˈmænɪdʒərz"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "truth",
+          "uk": "truːθ",
+          "us": "truːθ"
+        },
+        {
+          "word": "sometimes",
+          "uk": "ˈsʌmtaɪmz",
+          "us": "ˈsʌmtaɪmz"
+        },
+        {
+          "word": "lose",
+          "uk": "luːz",
+          "us": "luːz"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "jobs",
+          "uk": "dʒɒbz",
+          "us": "dʒɑːbz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "That is why the subject is now taught in business schools.",
+      "vietnamese": "Đó là lý do môn này nay được dạy ở các trường kinh doanh.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-16.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-16.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "subject",
+          "uk": "ˈsʌbdʒɪkt",
+          "us": "ˈsʌbdʒekt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "taught",
+          "uk": "tɔːt",
+          "us": "tɔːt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "schools",
+          "uk": "skuːlz",
+          "us": "skuːlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Students learn to ask a simple question before they act.",
+      "vietnamese": "Sinh viên học cách tự hỏi một câu đơn giản trước khi hành động.",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-17.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-17.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Students",
+          "uk": "ˈstjuːdnts",
+          "us": "ˈstuːdnts"
+        },
+        {
+          "word": "learn",
+          "uk": "lɜːn",
+          "us": "lɝːn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "simple",
+          "uk": "ˈsɪmpl",
+          "us": "ˈsɪmpl"
+        },
+        {
+          "word": "question",
+          "uk": "ˈkwestʃən",
+          "us": "ˈkwestʃən"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "act",
+          "uk": "ækt",
+          "us": "ækt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Would I be happy to read about this in tomorrow's newspaper?",
+      "vietnamese": "Liệu tôi có vui khi đọc về chuyện này trên báo ngày mai?",
+      "audio": {
+        "uk": "dictation/short-stories/291-business-ethics/uk-18.mp3",
+        "us": "dictation/short-stories/291-business-ethics/us-18.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "happy",
+          "uk": "ˈhæpi",
+          "us": "ˈhæpi"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "read",
+          "uk": "riːd",
+          "us": "riːd"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "tomorrow's",
+          "uk": "təˈmɒrəʊz",
+          "us": "təˈmɑːroʊz"
+        },
+        {
+          "word": "newspaper",
+          "uk": "ˈnjuːzpeɪpə",
+          "us": "ˈnuːzpeɪpɚ"
+        }
+      ]
+    }
+  ]
+}
