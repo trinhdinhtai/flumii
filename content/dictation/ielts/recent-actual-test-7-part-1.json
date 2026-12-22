@@ -1,0 +1,3706 @@
+{
+  "collection": "ielts",
+  "title": "Đề thi thật gần đây 7 - Phần 1",
+  "description": "Nhân viên một công ty du lịch gọi điện khảo sát một khách hàng về chuyến nghỉ dưỡng gần đây của anh ấy.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "Hello?",
+      "vietnamese": "Alô?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Hi, good morning, this is Talia from Parrot Bay Travel Agency.",
+      "vietnamese": "Chào anh, chào buổi sáng, tôi là Talia từ Công ty Du lịch Parrot Bay.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Talia",
+          "uk": "ˈtɑːliə",
+          "us": "ˈtɑːliə"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Parrot",
+          "uk": "ˈpærət",
+          "us": "ˈpærət"
+        },
+        {
+          "word": "Bay",
+          "uk": "beɪ",
+          "us": "beɪ"
+        },
+        {
+          "word": "Travel",
+          "uk": "ˈtrævl",
+          "us": "ˈtrævl"
+        },
+        {
+          "word": "Agency",
+          "uk": "ˈeɪdʒənsi",
+          "us": "ˈeɪdʒənsi"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Is Robert Goddard there?",
+      "vietnamese": "Cho tôi gặp anh Robert Goddard được không ạ?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Robert",
+          "uk": "ˈrɒbət",
+          "us": "ˈrɑːbərt"
+        },
+        {
+          "word": "Goddard",
+          "uk": "ˈɡɒdɑːd",
+          "us": "ˈɡɑːdɑːrd"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "Yes, speaking.",
+      "vietnamese": "Vâng, tôi đây.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "speaking",
+          "uk": "ˈspiːkɪŋ",
+          "us": "ˈspiːkɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "I'm so sorry that I made such an early phone call,",
+      "vietnamese": "Thật xin lỗi vì đã gọi điện sớm như vậy,",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "early",
+          "uk": "ˈɜːli",
+          "us": "ˈɝːli"
+        },
+        {
+          "word": "phone",
+          "uk": "fəʊn",
+          "us": "foʊn"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "and I'm calling to ask a few questions about your most recent vacation.",
+      "vietnamese": "tôi gọi để hỏi anh vài câu về chuyến nghỉ dưỡng gần đây nhất của anh.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "questions",
+          "uk": "ˈkwestʃənz",
+          "us": "ˈkwestʃənz"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "recent",
+          "uk": "ˈriːsnt",
+          "us": "ˈriːsnt"
+        },
+        {
+          "word": "vacation",
+          "uk": "vəˈkeɪʃn",
+          "us": "veɪˈkeɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Could I have five minutes of your time?",
+      "vietnamese": "Anh có thể dành cho tôi năm phút được không?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        },
+        {
+          "phrase": "five",
+          "spelling": "5"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "five",
+          "uk": "faɪv",
+          "us": "faɪv"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "Sure thing.",
+      "vietnamese": "Được chứ.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Great, thanks.",
+      "vietnamese": "Tuyệt quá, cảm ơn anh.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Now, I see here that you visited Melbourne.",
+      "vietnamese": "Tôi thấy ở đây là anh đã đến Melbourne.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "visited",
+          "uk": "ˈvɪzɪtɪd",
+          "us": "ˈvɪzɪtɪd"
+        },
+        {
+          "word": "Melbourne",
+          "uk": "ˈmelbən",
+          "us": "ˈmelbərn"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Was this your first visit to Melbourne?",
+      "vietnamese": "Đây có phải lần đầu anh đến Melbourne không?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "visit",
+          "uk": "ˈvɪzɪt",
+          "us": "ˈvɪzɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Melbourne",
+          "uk": "ˈmelbən",
+          "us": "ˈmelbərn"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "No, I have actually been there twice before.",
+      "vietnamese": "Không, thật ra tôi đã đến đó hai lần trước rồi.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "twice",
+          "uk": "twaɪs",
+          "us": "twaɪs"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "I see.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/13.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Now, what would you say was your favorite part about Melbourne?",
+      "vietnamese": "Vậy anh thấy điều anh thích nhất ở Melbourne là gì?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "favorite",
+          "spelling": "favourite"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "favorite",
+          "uk": "ˈfeɪvərɪt",
+          "us": "ˈfeɪvərɪt"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "Melbourne",
+          "uk": "ˈmelbən",
+          "us": "ˈmelbərn"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "Well, I did like seeing the exotic wildlife,",
+      "vietnamese": "À, tôi rất thích ngắm động vật hoang dã kỳ lạ,",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "seeing",
+          "uk": "ˈsiːɪŋ",
+          "us": "ˈsiːɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "exotic",
+          "uk": "ɪɡˈzɒtɪk",
+          "us": "ɪɡˈzɑːtɪk"
+        },
+        {
+          "word": "wildlife",
+          "uk": "ˈwaɪldlaɪf",
+          "us": "ˈwaɪldlaɪf"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "and there are great sites to see,",
+      "vietnamese": "và ở đó có nhiều địa điểm tuyệt vời để tham quan,",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/16.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "sites",
+          "uk": "saɪts",
+          "us": "saɪts"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "but I have to say I was most impressed by the amazing weather.",
+      "vietnamese": "nhưng phải nói là tôi ấn tượng nhất với thời tiết tuyệt vời.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "impressed",
+          "uk": "ɪmˈprest",
+          "us": "ɪmˈprest"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "amazing",
+          "uk": "əˈmeɪzɪŋ",
+          "us": "əˈmeɪzɪŋ"
+        },
+        {
+          "word": "weather",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Yeah, the weather there is amazing.",
+      "vietnamese": "Vâng, thời tiết ở đó tuyệt lắm.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there is",
+          "spelling": "there's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "weather",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "amazing",
+          "uk": "əˈmeɪzɪŋ",
+          "us": "əˈmeɪzɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Which of the sites listed as part of our official tour did you see,",
+      "vietnamese": "Trong các địa điểm thuộc tour chính thức của chúng tôi, anh đã xem những nơi nào,",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/19.mp3",
+      "pronunciations": [
+        {
+          "word": "Which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sites",
+          "uk": "saɪts",
+          "us": "saɪts"
+        },
+        {
+          "word": "listed",
+          "uk": "ˈlɪstɪd",
+          "us": "ˈlɪstɪd"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "official",
+          "uk": "əˈfɪʃl",
+          "us": "əˈfɪʃl"
+        },
+        {
+          "word": "tour",
+          "uk": "tʊə",
+          "us": "tʊr"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "and of those, which was your favorite?",
+      "vietnamese": "và trong số đó, anh thích nơi nào nhất?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/20.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "favorite",
+          "spelling": "favourite"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "favorite",
+          "uk": "ˈfeɪvərɪt",
+          "us": "ˈfeɪvərɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "First I saw the theatre, which was beautifully designed.",
+      "vietnamese": "Đầu tiên tôi xem nhà hát, được thiết kế rất đẹp.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/21.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "First",
+          "spelling": "1st"
+        },
+        {
+          "phrase": "theatre",
+          "spelling": "theater"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "First",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "saw",
+          "uk": "sɔː",
+          "us": "sɑː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "theatre",
+          "uk": "ˈθɪətə",
+          "us": "ˈθiːətər"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "beautifully",
+          "uk": "ˈbjuːtɪfli",
+          "us": "ˈbjuːtɪfli"
+        },
+        {
+          "word": "designed",
+          "uk": "dɪˈzaɪnd",
+          "us": "dɪˈzaɪnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "It was not nearly as cool as the Town Hall though -",
+      "vietnamese": "Nhưng nó không thú vị bằng Tòa thị chính,",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/22.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "was not",
+          "spelling": "wasn't"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "nearly",
+          "uk": "ˈnɪəli",
+          "us": "ˈnɪrli"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "cool",
+          "uk": "kuːl",
+          "us": "kuːl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        },
+        {
+          "word": "Hall",
+          "uk": "hɔːl",
+          "us": "hɔːl"
+        },
+        {
+          "word": "though",
+          "uk": "ðəʊ",
+          "us": "ðoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "the building is a huge part of Melbourne's history.",
+      "vietnamese": "tòa nhà đó là một phần rất lớn trong lịch sử của Melbourne.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/23.mp3",
+      "pronunciations": [
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "huge",
+          "uk": "hjuːdʒ",
+          "us": "hjuːdʒ"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Melbourne's",
+          "uk": "ˈmelbənz",
+          "us": "ˈmelbərnz"
+        },
+        {
+          "word": "history",
+          "uk": "ˈhɪstri",
+          "us": "ˈhɪstri"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "Definitely my favourite.",
+      "vietnamese": "Chắc chắn là nơi tôi thích nhất.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/24.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "favourite",
+          "spelling": "favorite"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Definitely",
+          "uk": "ˈdefɪnətli",
+          "us": "ˈdefɪnətli"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "favourite",
+          "uk": "ˈfeɪvərɪt",
+          "us": "ˈfeɪvərɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "I saw the aquarium too, but wasn't too impressed.",
+      "vietnamese": "Tôi cũng xem thủy cung, nhưng không ấn tượng lắm.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/25.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wasn't",
+          "spelling": "was not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "saw",
+          "uk": "sɔː",
+          "us": "sɑː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "aquarium",
+          "uk": "əˈkweəriəm",
+          "us": "əˈkweriəm"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "wasn't",
+          "uk": "ˈwɒznt",
+          "us": "ˈwʌznt"
+        },
+        {
+          "word": "impressed",
+          "uk": "ɪmˈprest",
+          "us": "ɪmˈprest"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "I see.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/26.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Yes, people often have great reviews of Town Hall.",
+      "vietnamese": "Đúng vậy, mọi người thường đánh giá rất cao Tòa thị chính.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/27.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "reviews",
+          "uk": "rɪˈvjuːz",
+          "us": "rɪˈvjuːz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        },
+        {
+          "word": "Hall",
+          "uk": "hɔːl",
+          "us": "hɔːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Now I would like to ask you about your dining experience.",
+      "vietnamese": "Giờ tôi muốn hỏi anh về trải nghiệm ăn uống.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/28.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I would",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "dining",
+          "uk": "ˈdaɪnɪŋ",
+          "us": "ˈdaɪnɪŋ"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Did you enjoy the food there?",
+      "vietnamese": "Anh có thích đồ ăn ở đó không?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/29.mp3",
+      "pronunciations": [
+        {
+          "word": "Did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "enjoy",
+          "uk": "ɪnˈdʒɔɪ",
+          "us": "ɪnˈdʒɔɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "Absolutely, I loved it!",
+      "vietnamese": "Tất nhiên rồi, tôi rất thích!",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/30.mp3",
+      "pronunciations": [
+        {
+          "word": "Absolutely",
+          "uk": "ˈæbsəluːtli",
+          "us": "ˈæbsəluːtli"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "loved",
+          "uk": "lʌvd",
+          "us": "lʌvd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "I'm glad to hear it.",
+      "vietnamese": "Tôi rất vui khi nghe vậy.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/31.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "glad",
+          "uk": "ɡlæd",
+          "us": "ɡlæd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hear",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Could you tell me a little bit about what you most enjoyed about the food?",
+      "vietnamese": "Anh có thể kể một chút về điều anh thích nhất ở đồ ăn không?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/32.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "little",
+          "uk": "ˈlɪtl",
+          "us": "ˈlɪtl"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "enjoyed",
+          "uk": "ɪnˈdʒɔɪd",
+          "us": "ɪnˈdʒɔɪd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "Being such an international city, I loved the variety -",
+      "vietnamese": "Vì là một thành phố quốc tế nên tôi thích sự đa dạng,",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/33.mp3",
+      "pronunciations": [
+        {
+          "word": "Being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "international",
+          "uk": "ˌɪntəˈnæʃnəl",
+          "us": "ˌɪntərˈnæʃnəl"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "loved",
+          "uk": "lʌvd",
+          "us": "lʌvd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "variety",
+          "uk": "vəˈraɪəti",
+          "us": "vəˈraɪəti"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "I could find any type of food I wanted.",
+      "vietnamese": "tôi có thể tìm được bất cứ loại đồ ăn nào tôi muốn.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/34.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "type",
+          "uk": "taɪp",
+          "us": "taɪp"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        },
+        {
+          "word": "wanted",
+          "uk": "ˈwɒntɪd",
+          "us": "ˈwɑːntɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "Whether I wanted seafood, burgers, or anything else, you name it and they had it.",
+      "vietnamese": "Dù tôi muốn hải sản, bánh burger hay bất cứ thứ gì khác, cứ nói ra là họ có.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/35.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they had",
+          "spelling": "They'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Whether",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "wanted",
+          "uk": "ˈwɒntɪd",
+          "us": "ˈwɑːntɪd"
+        },
+        {
+          "word": "seafood",
+          "uk": "ˈsiːfuːd",
+          "us": "ˈsiːfuːd"
+        },
+        {
+          "word": "burgers",
+          "uk": "ˈbɜːɡəz",
+          "us": "ˈbɜːrɡərz"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "else",
+          "uk": "els",
+          "us": "els"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Did you drive to Melbourne?",
+      "vietnamese": "Anh có lái xe đến Melbourne không?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/36.mp3",
+      "pronunciations": [
+        {
+          "word": "Did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "drive",
+          "uk": "draɪv",
+          "us": "draɪv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Melbourne",
+          "uk": "ˈmelbən",
+          "us": "ˈmelbərn"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "No, I flew.",
+      "vietnamese": "Không, tôi đi máy bay.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/37.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "flew",
+          "uk": "fluː",
+          "us": "fluː"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "I thought about going by train,",
+      "vietnamese": "Tôi đã nghĩ đến việc đi tàu,",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/38.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "thought",
+          "uk": "θɔːt",
+          "us": "θɔːt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "train",
+          "uk": "treɪn",
+          "us": "treɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "but in the interest of time I decided to go by plane.",
+      "vietnamese": "nhưng để tiết kiệm thời gian, tôi quyết định đi máy bay.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/39.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "interest",
+          "uk": "ˈɪntrəst",
+          "us": "ˈɪntrəst"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "decided",
+          "uk": "dɪˈsaɪdɪd",
+          "us": "dɪˈsaɪdɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "plane",
+          "uk": "pleɪn",
+          "us": "pleɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Right, I see.",
+      "vietnamese": "Vâng, tôi hiểu rồi.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/40.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "And would you mind telling me whether you are under 20,",
+      "vietnamese": "Anh có phiền cho tôi biết anh dưới 20 tuổi,",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/41.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you are",
+          "spelling": "you're"
+        },
+        {
+          "phrase": "20",
+          "spelling": "twenty"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "mind",
+          "uk": "maɪnd",
+          "us": "maɪnd"
+        },
+        {
+          "word": "telling",
+          "uk": "ˈtelɪŋ",
+          "us": "ˈtelɪŋ"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "whether",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "under",
+          "uk": "ˈʌndə",
+          "us": "ˈʌndɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "between the ages of 20 and 40, or older than 40?",
+      "vietnamese": "từ 20 đến 40 tuổi, hay trên 40 tuổi không?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/42.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "20",
+          "spelling": "twenty"
+        },
+        {
+          "phrase": "40",
+          "spelling": "forty"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "between",
+          "uk": "bɪˈtwiːn",
+          "us": "bɪˈtwiːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "ages",
+          "uk": "ˈeɪdʒɪz",
+          "us": "ˈeɪdʒɪz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "older",
+          "uk": "ˈəʊldə",
+          "us": "ˈoʊldər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "Er, it would be nice if I were still under 20.",
+      "vietnamese": "Ờ, giá mà tôi vẫn còn dưới 20 thì hay biết mấy.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/43.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it would",
+          "spelling": "It'd"
+        },
+        {
+          "phrase": "20",
+          "spelling": "twenty"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Er",
+          "uk": "ɜː",
+          "us": "ɜːr"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "nice",
+          "uk": "naɪs",
+          "us": "naɪs"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "under",
+          "uk": "ˈʌndə",
+          "us": "ˈʌndɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "My vacation probably would have been quite different.",
+      "vietnamese": "Chắc chuyến nghỉ của tôi đã khác hẳn.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/44.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "would have",
+          "spelling": "would've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "vacation",
+          "uk": "vəˈkeɪʃn",
+          "us": "veɪˈkeɪʃn"
+        },
+        {
+          "word": "probably",
+          "uk": "ˈprɒbəbli",
+          "us": "ˈprɑːbəbli"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "Actually though, I just turned 41 last week.",
+      "vietnamese": "Thật ra thì tôi vừa tròn 41 tuổi tuần trước.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/45.mp3",
+      "pronunciations": [
+        {
+          "word": "Actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "though",
+          "uk": "ðəʊ",
+          "us": "ðoʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "turned",
+          "uk": "tɜːnd",
+          "us": "tɝːnd"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Oh, happy birthday!",
+      "vietnamese": "Ồ, chúc mừng sinh nhật anh!",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/46.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "happy",
+          "uk": "ˈhæpi",
+          "us": "ˈhæpi"
+        },
+        {
+          "word": "birthday",
+          "uk": "ˈbɜːθdeɪ",
+          "us": "ˈbɝːθdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "So did you treat yourself and fly first class?",
+      "vietnamese": "Vậy anh có tự thưởng cho mình bằng vé hạng nhất không?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/47.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "treat",
+          "uk": "triːt",
+          "us": "triːt"
+        },
+        {
+          "word": "yourself",
+          "uk": "jɔːˈself",
+          "us": "jʊrˈself"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "fly",
+          "uk": "flaɪ",
+          "us": "flaɪ"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "class",
+          "uk": "klɑːs",
+          "us": "klæs"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "Ha! No way.",
+      "vietnamese": "Ha! Làm gì có.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/48.mp3",
+      "pronunciations": [
+        {
+          "word": "Ha",
+          "uk": "hɑː",
+          "us": "hɑː"
+        },
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "I would love to have a budget that high.",
+      "vietnamese": "Tôi cũng muốn có ngân sách cao như vậy lắm.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/49.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I would",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "love",
+          "uk": "lʌv",
+          "us": "lʌv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "budget",
+          "uk": "ˈbʌdʒɪt",
+          "us": "ˈbʌdʒɪt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "high",
+          "uk": "haɪ",
+          "us": "haɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "I'm more in the mid-range income level.",
+      "vietnamese": "Tôi thuộc mức thu nhập trung bình.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/50.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "mid",
+          "uk": "mɪd",
+          "us": "mɪd"
+        },
+        {
+          "word": "range",
+          "uk": "reɪndʒ",
+          "us": "reɪndʒ"
+        },
+        {
+          "word": "income",
+          "uk": "ˈɪnkʌm",
+          "us": "ˈɪnkʌm"
+        },
+        {
+          "word": "level",
+          "uk": "ˈlevl",
+          "us": "ˈlevl"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "I wasn't always though - I spent much of my life in a low-income household.",
+      "vietnamese": "Nhưng không phải lúc nào cũng vậy, phần lớn cuộc đời tôi sống trong một gia đình thu nhập thấp.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/51.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wasn't",
+          "spelling": "was not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "wasn't",
+          "uk": "ˈwɒznt",
+          "us": "ˈwʌznt"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "though",
+          "uk": "ðəʊ",
+          "us": "ðoʊ"
+        },
+        {
+          "word": "spent",
+          "uk": "spent",
+          "us": "spent"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "life",
+          "uk": "laɪf",
+          "us": "laɪf"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "low",
+          "uk": "ləʊ",
+          "us": "loʊ"
+        },
+        {
+          "word": "income",
+          "uk": "ˈɪnkʌm",
+          "us": "ˈɪnkʌm"
+        },
+        {
+          "word": "household",
+          "uk": "ˈhaʊshəʊld",
+          "us": "ˈhaʊshoʊld"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "I see.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/52.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "That answers my next question then, of income level.",
+      "vietnamese": "Vậy là anh đã trả lời luôn câu hỏi tiếp theo của tôi, về mức thu nhập.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/53.mp3",
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "answers",
+          "uk": "ˈɑːnsəz",
+          "us": "ˈænsərz"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "question",
+          "uk": "ˈkwestʃən",
+          "us": "ˈkwestʃən"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "income",
+          "uk": "ˈɪnkʌm",
+          "us": "ˈɪnkʌm"
+        },
+        {
+          "word": "level",
+          "uk": "ˈlevl",
+          "us": "ˈlevl"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "And what was the purpose of this visit?",
+      "vietnamese": "Còn mục đích của chuyến đi này là gì?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/54.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "purpose",
+          "uk": "ˈpɜːpəs",
+          "us": "ˈpɜːrpəs"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "visit",
+          "uk": "ˈvɪzɪt",
+          "us": "ˈvɪzɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "I had to go there on business a lot before and decided I would go there for tourism this time.",
+      "vietnamese": "Trước đây tôi phải đến đó công tác nhiều lần và lần này tôi quyết định đến đó để du lịch.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/55.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I had",
+          "spelling": "I'd"
+        },
+        {
+          "phrase": "I would",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "business",
+          "uk": "ˈbɪznəs",
+          "us": "ˈbɪznəs"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "decided",
+          "uk": "dɪˈsaɪdɪd",
+          "us": "dɪˈsaɪdɪd"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "tourism",
+          "uk": "ˈtʊərɪzəm",
+          "us": "ˈtʊrɪzəm"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "I see.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/56.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "And what is your occupation?",
+      "vietnamese": "Còn nghề nghiệp của anh là gì?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/57.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "what is",
+          "spelling": "what's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "occupation",
+          "uk": "ˌɒkjuˈpeɪʃn",
+          "us": "ˌɑːkjuˈpeɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "I am mainly a computer programmer.",
+      "vietnamese": "Tôi chủ yếu là lập trình viên máy tính.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/58.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "mainly",
+          "uk": "ˈmeɪnli",
+          "us": "ˈmeɪnli"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "computer",
+          "uk": "kəmˈpjuːtə",
+          "us": "kəmˈpjuːtər"
+        },
+        {
+          "word": "programmer",
+          "uk": "ˈprəʊɡræmə",
+          "us": "ˈproʊɡræmər"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "I also write for a travel magazine on the side,",
+      "vietnamese": "Tôi cũng viết bài thêm cho một tạp chí du lịch,",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/59.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "write",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "travel",
+          "uk": "ˈtrævl",
+          "us": "ˈtrævl"
+        },
+        {
+          "word": "magazine",
+          "uk": "ˌmæɡəˈziːn",
+          "us": "ˈmæɡəziːn"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "side",
+          "uk": "saɪd",
+          "us": "saɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "which is why I visited Melbourne before,",
+      "vietnamese": "đó là lý do trước đây tôi đến Melbourne,",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/60.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "visited",
+          "uk": "ˈvɪzɪtɪd",
+          "us": "ˈvɪzɪtɪd"
+        },
+        {
+          "word": "Melbourne",
+          "uk": "ˈmelbən",
+          "us": "ˈmelbərn"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "but it's not my main source of income.",
+      "vietnamese": "nhưng đó không phải nguồn thu nhập chính của tôi.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/61.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "main",
+          "uk": "meɪn",
+          "us": "meɪn"
+        },
+        {
+          "word": "source",
+          "uk": "sɔːs",
+          "us": "sɔːrs"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "income",
+          "uk": "ˈɪnkʌm",
+          "us": "ˈɪnkʌm"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "I see.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/62.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Wow, it sounds like you work a lot!",
+      "vietnamese": "Chà, nghe có vẻ anh làm việc nhiều thật!",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/63.mp3",
+      "pronunciations": [
+        {
+          "word": "Wow",
+          "uk": "waʊ",
+          "us": "waʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "Yes, I am very busy,",
+      "vietnamese": "Đúng vậy, tôi rất bận,",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/64.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "busy",
+          "uk": "ˈbɪzi",
+          "us": "ˈbɪzi"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "which is exactly why I took a nice week-long vacation to Melbourne.",
+      "vietnamese": "đó chính là lý do tôi có một kỳ nghỉ dài một tuần thật dễ chịu ở Melbourne.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/65.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "exactly",
+          "uk": "ɪɡˈzæktli",
+          "us": "ɪɡˈzæktli"
+        },
+        {
+          "word": "why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "took",
+          "uk": "tʊk",
+          "us": "tʊk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "nice",
+          "uk": "naɪs",
+          "us": "naɪs"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "vacation",
+          "uk": "vəˈkeɪʃn",
+          "us": "veɪˈkeɪʃn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Melbourne",
+          "uk": "ˈmelbən",
+          "us": "ˈmelbərn"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "I completely agree.",
+      "vietnamese": "Tôi hoàn toàn đồng ý.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/66.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "completely",
+          "uk": "kəmˈpliːtli",
+          "us": "kəmˈpliːtli"
+        },
+        {
+          "word": "agree",
+          "uk": "əˈɡriː",
+          "us": "əˈɡriː"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Would you care to comment on your accommodation?",
+      "vietnamese": "Anh có muốn nhận xét gì về chỗ ở không?",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/67.mp3",
+      "pronunciations": [
+        {
+          "word": "Would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "care",
+          "uk": "keə",
+          "us": "ker"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "comment",
+          "uk": "ˈkɒment",
+          "us": "ˈkɑːment"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "accommodation",
+          "uk": "əˌkɒməˈdeɪʃn",
+          "us": "əˌkɑːməˈdeɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "My hotel was a good value.",
+      "vietnamese": "Khách sạn của tôi rất đáng tiền.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/68.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "hotel",
+          "uk": "həʊˈtel",
+          "us": "hoʊˈtel"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "value",
+          "uk": "ˈvæljuː",
+          "us": "ˈvæljuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "Staying in the city can get really expensive,",
+      "vietnamese": "Ở trong thành phố có thể rất đắt,",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/69.mp3",
+      "pronunciations": [
+        {
+          "word": "Staying",
+          "uk": "ˈsteɪɪŋ",
+          "us": "ˈsteɪɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "expensive",
+          "uk": "ɪkˈspensɪv",
+          "us": "ɪkˈspensɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "so it was nice to find such a good price for the location and quality.",
+      "vietnamese": "nên thật tốt khi tìm được giá hời như vậy so với vị trí và chất lượng.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/70.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "nice",
+          "uk": "naɪs",
+          "us": "naɪs"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "price",
+          "uk": "praɪs",
+          "us": "praɪs"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "location",
+          "uk": "ləʊˈkeɪʃn",
+          "us": "loʊˈkeɪʃn"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "quality",
+          "uk": "ˈkwɒləti",
+          "us": "ˈkwɑːləti"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "I'm glad I didn't end up in some cheap motel in the middle of nowhere.",
+      "vietnamese": "Tôi mừng là mình không phải ở một nhà nghỉ rẻ tiền nào đó giữa chốn đồng không mông quạnh.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/71.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "didn't",
+          "spelling": "did not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "glad",
+          "uk": "ɡlæd",
+          "us": "ɡlæd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "didn't",
+          "uk": "ˈdɪdnt",
+          "us": "ˈdɪdnt"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "cheap",
+          "uk": "tʃiːp",
+          "us": "tʃiːp"
+        },
+        {
+          "word": "motel",
+          "uk": "məʊˈtel",
+          "us": "moʊˈtel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "middle",
+          "uk": "ˈmɪdl",
+          "us": "ˈmɪdl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "nowhere",
+          "uk": "ˈnəʊweə",
+          "us": "ˈnoʊwer"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "I'm glad you didn't either.",
+      "vietnamese": "Tôi cũng mừng là anh không phải ở đó.",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/72.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "didn't",
+          "spelling": "did not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "glad",
+          "uk": "ɡlæd",
+          "us": "ɡlæd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "didn't",
+          "uk": "ˈdɪdnt",
+          "us": "ˈdɪdnt"
+        },
+        {
+          "word": "either",
+          "uk": "ˈaɪðə",
+          "us": "ˈiːðər"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "Well, thank you for taking part in our survey,",
+      "vietnamese": "Vâng, cảm ơn anh đã tham gia khảo sát của chúng tôi,",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/73.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "taking",
+          "uk": "ˈteɪkɪŋ",
+          "us": "ˈteɪkɪŋ"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "survey",
+          "uk": "ˈsɜːveɪ",
+          "us": "ˈsɜːrveɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Talia",
+      "voice": "female",
+      "english": "and I'm glad you enjoyed your vacation!",
+      "vietnamese": "và tôi rất vui vì anh đã có một kỳ nghỉ vui vẻ!",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/74.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "glad",
+          "uk": "ɡlæd",
+          "us": "ɡlæd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "enjoyed",
+          "uk": "ɪnˈdʒɔɪd",
+          "us": "ɪnˈdʒɔɪd"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "vacation",
+          "uk": "vəˈkeɪʃn",
+          "us": "veɪˈkeɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Robert",
+      "voice": "male",
+      "english": "No problem. Take care!",
+      "vietnamese": "Không có gì. Chúc chị mọi điều tốt đẹp!",
+      "audio": "dictation/ielts/recent-actual-test-7-part-1/75.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "Take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "care",
+          "uk": "keə",
+          "us": "ker"
+        }
+      ]
+    }
+  ]
+}
