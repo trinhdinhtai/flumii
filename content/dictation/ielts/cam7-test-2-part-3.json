@@ -1,0 +1,4311 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 7 - Đề 2 - Phần 3",
+  "description": "Một cuộc phỏng vấn với nhà khoa học về vai trò của một trung tâm nghiên cứu Nam Cực và Hiệp ước Nam Cực.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "We're pleased to welcome Dr Martin Merrywhether of the Antarctic Centre in Christchurch, New Zealand",
+      "vietnamese": "Chúng tôi rất vui được chào đón Tiến sĩ Martin Merrywhether của Trung tâm Nam Cực ở Christchurch, New Zealand",
+      "audio": "dictation/ielts/cam7-test-2-part-3/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We're",
+          "spelling": "we are"
+        },
+        {
+          "phrase": "Centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "pleased",
+          "uk": "pliːzd",
+          "us": "pliːzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "Dr",
+          "uk": "ˈdɒktə",
+          "us": "ˈdɑːktər"
+        },
+        {
+          "word": "Martin",
+          "uk": "ˈmɑːtɪn",
+          "us": "ˈmɑːrtn"
+        },
+        {
+          "word": "Merrywhether",
+          "uk": "ˈmeriweðə",
+          "us": "ˈmeriweðər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Antarctic",
+          "uk": "ænˈtɑːktɪk",
+          "us": "ænˈtɑːrktɪk"
+        },
+        {
+          "word": "Centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Christchurch",
+          "uk": "ˈkraɪsttʃɜːtʃ",
+          "us": "ˈkraɪsttʃɜːrtʃ"
+        },
+        {
+          "word": "New",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "Zealand",
+          "uk": "ˈziːlənd",
+          "us": "ˈziːlənd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "who has come along to talk to us today about the role of the Centre and the Antarctic Treaty.",
+      "vietnamese": "người hôm nay đến đây để nói với chúng ta về vai trò của Trung tâm và Hiệp ước Nam Cực.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "along",
+          "uk": "əˈlɒŋ",
+          "us": "əˈlɔːŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "role",
+          "uk": "rəʊl",
+          "us": "roʊl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Antarctic",
+          "uk": "ænˈtɑːktɪk",
+          "us": "ænˈtɑːrktɪk"
+        },
+        {
+          "word": "Treaty",
+          "uk": "ˈtriːti",
+          "us": "ˈtriːti"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Now my first question is about the choice of location for the centre.",
+      "vietnamese": "Câu hỏi đầu tiên của tôi là về việc chọn địa điểm cho trung tâm.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        },
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "question",
+          "uk": "ˈkwestʃən",
+          "us": "ˈkwestʃən"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "choice",
+          "uk": "tʃɔɪs",
+          "us": "tʃɔɪs"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "location",
+          "uk": "ləʊˈkeɪʃn",
+          "us": "loʊˈkeɪʃn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Why Christchurch? Was it because of the climate?",
+      "vietnamese": "Tại sao lại là Christchurch? Có phải vì khí hậu không?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "Christchurch",
+          "uk": "ˈkraɪsttʃɜːtʃ",
+          "us": "ˈkraɪsttʃɜːrtʃ"
+        },
+        {
+          "word": "Was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "climate",
+          "uk": "ˈklaɪmət",
+          "us": "ˈklaɪmət"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Well, actually, New Zealand is the second closest country to Antarctica",
+      "vietnamese": "À, thật ra New Zealand là quốc gia gần Nam Cực thứ hai",
+      "audio": "dictation/ielts/cam7-test-2-part-3/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "New",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "Zealand",
+          "uk": "ˈziːlənd",
+          "us": "ˈziːlənd"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "second",
+          "uk": "ˈsekənd",
+          "us": "ˈsekənd"
+        },
+        {
+          "word": "closest",
+          "uk": "ˈkləʊsɪst",
+          "us": "ˈkloʊsɪst"
+        },
+        {
+          "word": "country",
+          "uk": "ˈkʌntri",
+          "us": "ˈkʌntri"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Antarctica",
+          "uk": "ænˈtɑːktɪkə",
+          "us": "ænˈtɑːrktɪkə"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "and Christchurch is often used on Antarctic expeditions.",
+      "vietnamese": "và Christchurch thường được dùng cho các chuyến thám hiểm Nam Cực.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/06.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Christchurch",
+          "uk": "ˈkraɪsttʃɜːtʃ",
+          "us": "ˈkraɪsttʃɜːrtʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "used",
+          "uk": "juːzd",
+          "us": "juːzd"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Antarctic",
+          "uk": "ænˈtɑːktɪk",
+          "us": "ænˈtɑːrktɪk"
+        },
+        {
+          "word": "expeditions",
+          "uk": "ˌekspəˈdɪʃnz",
+          "us": "ˌekspəˈdɪʃnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Right, so it's because of where we are... coupled with our historical role.",
+      "vietnamese": "À, vậy là vì vị trí của chúng ta... cộng thêm vai trò lịch sử của chúng ta.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "coupled",
+          "uk": "ˈkʌpld",
+          "us": "ˈkʌpld"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "historical",
+          "uk": "hɪˈstɒrɪkl",
+          "us": "hɪˈstɔːrɪkl"
+        },
+        {
+          "word": "role",
+          "uk": "rəʊl",
+          "us": "roʊl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "So tell us - what is the main purpose of the centre?",
+      "vietnamese": "Vậy ông hãy cho chúng tôi biết, mục đích chính của trung tâm là gì?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "what is",
+          "spelling": "what's"
+        },
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "main",
+          "uk": "meɪn",
+          "us": "meɪn"
+        },
+        {
+          "word": "purpose",
+          "uk": "ˈpɜːpəs",
+          "us": "ˈpɜːrpəs"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Oh well... we have two complementary roles.",
+      "vietnamese": "À... chúng tôi có hai vai trò bổ sung cho nhau.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "complementary",
+          "uk": "ˌkɒmplɪˈmentri",
+          "us": "ˌkɑːmplɪˈmentri"
+        },
+        {
+          "word": "roles",
+          "uk": "rəʊlz",
+          "us": "roʊlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "One is as a scientific base for expeditions and research",
+      "vietnamese": "Một là làm căn cứ khoa học cho các chuyến thám hiểm và nghiên cứu",
+      "audio": "dictation/ielts/cam7-test-2-part-3/10.mp3",
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "scientific",
+          "uk": "ˌsaɪənˈtɪfɪk",
+          "us": "ˌsaɪənˈtɪfɪk"
+        },
+        {
+          "word": "base",
+          "uk": "beɪs",
+          "us": "beɪs"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "expeditions",
+          "uk": "ˌekspəˈdɪʃnz",
+          "us": "ˌekspəˈdɪʃnz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "research",
+          "uk": "rɪˈsɜːtʃ",
+          "us": "ˈriːsɝːtʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "and the other is as an information centre.",
+      "vietnamese": "và vai trò kia là làm trung tâm thông tin.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Tell us something about the role as a scientific base.",
+      "vietnamese": "Ông hãy nói cho chúng tôi biết đôi chút về vai trò căn cứ khoa học.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "role",
+          "uk": "rəʊl",
+          "us": "roʊl"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "scientific",
+          "uk": "ˌsaɪənˈtɪfɪk",
+          "us": "ˌsaɪənˈtɪfɪk"
+        },
+        {
+          "word": "base",
+          "uk": "beɪs",
+          "us": "beɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "We're able to provide information about what scientists should take with them to the South Pole -",
+      "vietnamese": "Chúng tôi có thể cung cấp thông tin về những gì các nhà khoa học nên mang theo đến Nam Cực,",
+      "audio": "dictation/ielts/cam7-test-2-part-3/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "provide",
+          "uk": "prəˈvaɪd",
+          "us": "prəˈvaɪd"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "scientists",
+          "uk": "ˈsaɪəntɪsts",
+          "us": "ˈsaɪəntɪsts"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "South",
+          "uk": "saʊθ",
+          "us": "saʊθ"
+        },
+        {
+          "word": "Pole",
+          "uk": "pəʊl",
+          "us": "poʊl"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "for example, the centre contains a clothing warehouse",
+      "vietnamese": "chẳng hạn, trung tâm có một kho quần áo",
+      "audio": "dictation/ielts/cam7-test-2-part-3/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "example",
+          "uk": "ɪɡˈzɑːmpl",
+          "us": "ɪɡˈzæmpl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "contains",
+          "uk": "kənˈteɪnz",
+          "us": "kənˈteɪnz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "clothing",
+          "uk": "ˈkləʊðɪŋ",
+          "us": "ˈkloʊðɪŋ"
+        },
+        {
+          "word": "warehouse",
+          "uk": "ˈweəhaʊs",
+          "us": "ˈwerhaʊs"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "where expeditions are supplied with suitable clothing for the extreme conditions.",
+      "vietnamese": "nơi các đoàn thám hiểm được cấp quần áo phù hợp với điều kiện khắc nghiệt.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/15.mp3",
+      "pronunciations": [
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "expeditions",
+          "uk": "ˌekspəˈdɪʃnz",
+          "us": "ˌekspəˈdɪʃnz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "supplied",
+          "uk": "səˈplaɪd",
+          "us": "səˈplaɪd"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "suitable",
+          "uk": "ˈsuːtəbl",
+          "us": "ˈsuːtəbl"
+        },
+        {
+          "word": "clothing",
+          "uk": "ˈkləʊðɪŋ",
+          "us": "ˈkloʊðɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "extreme",
+          "uk": "ɪkˈstriːm",
+          "us": "ɪkˈstriːm"
+        },
+        {
+          "word": "conditions",
+          "uk": "kənˈdɪʃnz",
+          "us": "kənˈdɪʃnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "I suppose you need a bit more than your normal winter coat!",
+      "vietnamese": "Tôi đoán là cần nhiều hơn một chiếc áo khoác mùa đông bình thường!",
+      "audio": "dictation/ielts/cam7-test-2-part-3/16.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "suppose",
+          "uk": "səˈpəʊz",
+          "us": "səˈpoʊz"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "normal",
+          "uk": "ˈnɔːml",
+          "us": "ˈnɔːrml"
+        },
+        {
+          "word": "winter",
+          "uk": "ˈwɪntə",
+          "us": "ˈwɪntɚ"
+        },
+        {
+          "word": "coat",
+          "uk": "kəʊt",
+          "us": "koʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Yes, exactly",
+      "vietnamese": "Đúng vậy",
+      "audio": "dictation/ielts/cam7-test-2-part-3/17.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "exactly",
+          "uk": "ɪɡˈzæktli",
+          "us": "ɪɡˈzæktli"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "and then there's also the specialist library and mapping services.",
+      "vietnamese": "và còn có thư viện chuyên ngành và dịch vụ lập bản đồ.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "specialist",
+          "uk": "ˈspeʃəlɪst",
+          "us": "ˈspeʃəlɪst"
+        },
+        {
+          "word": "library",
+          "uk": "ˈlaɪbrəri",
+          "us": "ˈlaɪbreri"
+        },
+        {
+          "word": "mapping",
+          "uk": "ˈmæpɪŋ",
+          "us": "ˈmæpɪŋ"
+        },
+        {
+          "word": "services",
+          "uk": "ˈsɜːvɪsɪz",
+          "us": "ˈsɝːvɪsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Right.",
+      "vietnamese": "Ra vậy.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/19.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "And which countries are actually located at the centre?",
+      "vietnamese": "Và thực ra những quốc gia nào đặt cơ sở tại trung tâm?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/20.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "countries",
+          "uk": "ˈkʌntriz",
+          "us": "ˈkʌntriz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "located",
+          "uk": "ləʊˈkeɪtɪd",
+          "us": "ˈloʊkeɪtɪd"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Well... the centre houses research programmes for New Zealand,",
+      "vietnamese": "À... trung tâm có các chương trình nghiên cứu của New Zealand,",
+      "audio": "dictation/ielts/cam7-test-2-part-3/21.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        },
+        {
+          "phrase": "programmes",
+          "spelling": "programs"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "houses",
+          "uk": "ˈhaʊzɪz",
+          "us": "ˈhaʊzɪz"
+        },
+        {
+          "word": "research",
+          "uk": "rɪˈsɜːtʃ",
+          "us": "ˈriːsɝːtʃ"
+        },
+        {
+          "word": "programmes",
+          "uk": "ˈprəʊɡræmz",
+          "us": "ˈproʊɡræmz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "New",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "Zealand",
+          "uk": "ˈziːlənd",
+          "us": "ˈziːlənd"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "for The United States as well as for Italy...",
+      "vietnamese": "của Hoa Kỳ và cả của Ý...",
+      "audio": "dictation/ielts/cam7-test-2-part-3/22.mp3",
+      "pronunciations": [
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "United",
+          "uk": "juˈnaɪtɪd",
+          "us": "juˈnaɪtɪd"
+        },
+        {
+          "word": "States",
+          "uk": "steɪts",
+          "us": "steɪts"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "Italy",
+          "uk": "ˈɪtəli",
+          "us": "ˈɪtəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "there's even a US post office at the American airforce base here.",
+      "vietnamese": "thậm chí còn có một bưu điện Mỹ ở căn cứ không quân Mỹ tại đây.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/23.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "US",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "post",
+          "uk": "pəʊst",
+          "us": "poʊst"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "American",
+          "uk": "əˈmerɪkən",
+          "us": "əˈmerɪkən"
+        },
+        {
+          "word": "airforce",
+          "uk": "ˈeəfɔːs",
+          "us": "ˈerfɔːrs"
+        },
+        {
+          "word": "base",
+          "uk": "beɪs",
+          "us": "beɪs"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Really?",
+      "vietnamese": "Thật sao?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/24.mp3",
+      "pronunciations": [
+        {
+          "word": "Really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "And what does the visitors' centre offer?",
+      "vietnamese": "Và trung tâm du khách có gì?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/25.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "visitors'",
+          "uk": "ˈvɪzɪtəz",
+          "us": "ˈvɪzɪtərz"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "offer",
+          "uk": "ˈɒfə",
+          "us": "ˈɔːfər"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Well, since very few people will ever experience the Antarctic first hand,",
+      "vietnamese": "À, vì rất ít người sẽ được tận mắt trải nghiệm Nam Cực,",
+      "audio": "dictation/ielts/cam7-test-2-part-3/26.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "ever",
+          "uk": "ˈevə",
+          "us": "ˈevər"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Antarctic",
+          "uk": "ænˈtɑːktɪk",
+          "us": "ænˈtɑːrktɪk"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "hand",
+          "uk": "hænd",
+          "us": "hænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "the visitors' centre aims to recreate the atmosphere of Antarctica.",
+      "vietnamese": "trung tâm du khách hướng đến việc tái tạo bầu không khí của Nam Cực.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/27.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "visitors'",
+          "uk": "ˈvɪzɪtəz",
+          "us": "ˈvɪzɪtərz"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "aims",
+          "uk": "eɪmz",
+          "us": "eɪmz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "recreate",
+          "uk": "ˌriːkriˈeɪt",
+          "us": "ˌriːkriˈeɪt"
+        },
+        {
+          "word": "atmosphere",
+          "uk": "ˈætməsfɪə",
+          "us": "ˈætməsfɪr"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Antarctica",
+          "uk": "ænˈtɑːktɪkə",
+          "us": "ænˈtɑːrktɪkə"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "There's a mock camp site where you can see inside an Antarctic tent and imagine yourself sleeping there.",
+      "vietnamese": "Có một khu cắm trại mô phỏng, nơi bạn có thể nhìn vào bên trong một chiếc lều Nam Cực và tưởng tượng mình đang ngủ ở đó.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/28.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "mock",
+          "uk": "mɒk",
+          "us": "mɑːk"
+        },
+        {
+          "word": "camp",
+          "uk": "kæmp",
+          "us": "kæmp"
+        },
+        {
+          "word": "site",
+          "uk": "saɪt",
+          "us": "saɪt"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "inside",
+          "uk": "ˌɪnˈsaɪd",
+          "us": "ˌɪnˈsaɪd"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "Antarctic",
+          "uk": "ænˈtɑːktɪk",
+          "us": "ænˈtɑːrktɪk"
+        },
+        {
+          "word": "tent",
+          "uk": "tent",
+          "us": "tent"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "imagine",
+          "uk": "ɪˈmædʒɪn",
+          "us": "ɪˈmædʒɪn"
+        },
+        {
+          "word": "yourself",
+          "uk": "jɔːˈself",
+          "us": "jʊrˈself"
+        },
+        {
+          "word": "sleeping",
+          "uk": "ˈsliːpɪŋ",
+          "us": "ˈsliːpɪŋ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "And the centre also acts as a showcase for the unique international co-operation",
+      "vietnamese": "Và trung tâm cũng là nơi trưng bày sự hợp tác quốc tế độc đáo",
+      "audio": "dictation/ielts/cam7-test-2-part-3/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "acts",
+          "uk": "ækts",
+          "us": "ækts"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "showcase",
+          "uk": "ˈʃəʊkeɪs",
+          "us": "ˈʃoʊkeɪs"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "unique",
+          "uk": "juˈniːk",
+          "us": "juˈniːk"
+        },
+        {
+          "word": "international",
+          "uk": "ˌɪntəˈnæʃnəl",
+          "us": "ˌɪntərˈnæʃnəl"
+        },
+        {
+          "word": "co",
+          "uk": "kəʊ",
+          "us": "koʊ"
+        },
+        {
+          "word": "operation",
+          "uk": "ˌɒpəˈreɪʃn",
+          "us": "ˌɑːpəˈreɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "which exists in Antarctica today.",
+      "vietnamese": "đang tồn tại ở Nam Cực ngày nay.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/30.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "exists",
+          "uk": "ɪɡˈzɪsts",
+          "us": "ɪɡˈzɪsts"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Antarctica",
+          "uk": "ænˈtɑːktɪkə",
+          "us": "ænˈtɑːrktɪkə"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "What is it actually like at the South Pole?",
+      "vietnamese": "Thực tế ở Nam Cực như thế nào?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/31.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "What is",
+          "spelling": "what's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "South",
+          "uk": "saʊθ",
+          "us": "saʊθ"
+        },
+        {
+          "word": "Pole",
+          "uk": "pəʊl",
+          "us": "poʊl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "I know you've been there on a number of occasions.",
+      "vietnamese": "Tôi biết ông đã đến đó nhiều lần.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/32.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you've",
+          "spelling": "You have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "occasions",
+          "uk": "əˈkeɪʒnz",
+          "us": "əˈkeɪʒnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Yes, I have and each time I'm struck by the awesome beauty of the place.",
+      "vietnamese": "Vâng, đúng vậy, và mỗi lần tôi đều choáng ngợp trước vẻ đẹp kỳ vĩ của nơi đó.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/33.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "struck",
+          "uk": "strʌk",
+          "us": "strʌk"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "awesome",
+          "uk": "ˈɔːsəm",
+          "us": "ˈɑːsəm"
+        },
+        {
+          "word": "beauty",
+          "uk": "ˈbjuːti",
+          "us": "ˈbjuːti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "It's magnificent",
+      "vietnamese": "Nó thật tráng lệ",
+      "audio": "dictation/ielts/cam7-test-2-part-3/34.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "magnificent",
+          "uk": "mæɡˈnɪfɪsnt",
+          "us": "mæɡˈnɪfɪsnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "but you can really only visit it in the summer months.",
+      "vietnamese": "nhưng thực sự bạn chỉ có thể đến đó vào những tháng mùa hè.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/35.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "visit",
+          "uk": "ˈvɪzɪt",
+          "us": "ˈvɪzɪt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "summer",
+          "uk": "ˈsʌmə",
+          "us": "ˈsʌmɚ"
+        },
+        {
+          "word": "months",
+          "uk": "mʌnθs",
+          "us": "mʌnθs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "October to March.",
+      "vietnamese": "Từ tháng Mười đến tháng Ba.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/36.mp3",
+      "pronunciations": [
+        {
+          "word": "October",
+          "uk": "ɒkˈtəʊbə",
+          "us": "ɑːkˈtoʊbər"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "March",
+          "uk": "mɑːtʃ",
+          "us": "mɑːrtʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Yes, because it's completely dark for four months of the year...",
+      "vietnamese": "Đúng, vì nơi đó tối hoàn toàn trong bốn tháng mỗi năm...",
+      "audio": "dictation/ielts/cam7-test-2-part-3/37.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "four",
+          "spelling": "4"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "completely",
+          "uk": "kəmˈpliːtli",
+          "us": "kəmˈpliːtli"
+        },
+        {
+          "word": "dark",
+          "uk": "dɑːk",
+          "us": "dɑːrk"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "four",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "months",
+          "uk": "mʌnθs",
+          "us": "mʌnθs"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "and, in addition, it has to be the coldest place on earth.",
+      "vietnamese": "và hơn nữa, chắc chắn đó là nơi lạnh nhất trên trái đất.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/38.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "addition",
+          "uk": "əˈdɪʃn",
+          "us": "əˈdɪʃn"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "coldest",
+          "uk": "ˈkəʊldɪst",
+          "us": "ˈkoʊldɪst"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "earth",
+          "uk": "ɜːθ",
+          "us": "ɝːθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Colder than the North Pole?",
+      "vietnamese": "Lạnh hơn cả Bắc Cực ư?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/39.mp3",
+      "pronunciations": [
+        {
+          "word": "Colder",
+          "uk": "ˈkəʊldə",
+          "us": "ˈkoʊldər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "North",
+          "uk": "nɔːθ",
+          "us": "nɔːrθ"
+        },
+        {
+          "word": "Pole",
+          "uk": "pəʊl",
+          "us": "poʊl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Why's that?",
+      "vietnamese": "Tại sao vậy?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/40.mp3",
+      "pronunciations": [
+        {
+          "word": "Why's",
+          "uk": "waɪz",
+          "us": "waɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Well, unlike the North Pole, which is actually a frozen sea,",
+      "vietnamese": "À, khác với Bắc Cực, vốn thực ra là một vùng biển đóng băng,",
+      "audio": "dictation/ielts/cam7-test-2-part-3/41.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "unlike",
+          "uk": "ˌʌnˈlaɪk",
+          "us": "ˌʌnˈlaɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "North",
+          "uk": "nɔːθ",
+          "us": "nɔːrθ"
+        },
+        {
+          "word": "Pole",
+          "uk": "pəʊl",
+          "us": "poʊl"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "frozen",
+          "uk": "ˈfrəʊzn",
+          "us": "ˈfroʊzn"
+        },
+        {
+          "word": "sea",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Antarctica is a land mass shaped like a dome,",
+      "vietnamese": "Nam Cực là một khối đất liền có hình mái vòm,",
+      "audio": "dictation/ielts/cam7-test-2-part-3/42.mp3",
+      "pronunciations": [
+        {
+          "word": "Antarctica",
+          "uk": "ænˈtɑːktɪkə",
+          "us": "ænˈtɑːrktɪkə"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "land",
+          "uk": "lænd",
+          "us": "lænd"
+        },
+        {
+          "word": "mass",
+          "uk": "mæs",
+          "us": "mæs"
+        },
+        {
+          "word": "shaped",
+          "uk": "ʃeɪpt",
+          "us": "ʃeɪpt"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "dome",
+          "uk": "dəʊm",
+          "us": "doʊm"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "with the result that the winds blow down the slopes at speeds of up to 150 km an hour",
+      "vietnamese": "kết quả là gió thổi xuống các sườn dốc với tốc độ lên đến 150 km một giờ",
+      "audio": "dictation/ielts/cam7-test-2-part-3/43.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "km",
+          "spelling": "kilometers"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "result",
+          "uk": "rɪˈzʌlt",
+          "us": "rɪˈzʌlt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "winds",
+          "uk": "wɪndz",
+          "us": "wɪndz"
+        },
+        {
+          "word": "blow",
+          "uk": "bləʊ",
+          "us": "bloʊ"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "slopes",
+          "uk": "sləʊps",
+          "us": "sloʊps"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "speeds",
+          "uk": "spiːdz",
+          "us": "spiːdz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "km",
+          "uk": "ˈkɪləmiːtəz",
+          "us": "kɪˈlɑːmətərz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "hour",
+          "uk": "ˈaʊə",
+          "us": "ˈaʊər"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "and that's what makes it so cold.",
+      "vietnamese": "và đó là điều khiến nó lạnh đến vậy.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/44.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "makes",
+          "uk": "meɪks",
+          "us": "meɪks"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "cold",
+          "uk": "kəʊld",
+          "us": "koʊld"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "And one other interesting thing is that Antarctica is the driest continent on earth,",
+      "vietnamese": "Và một điều thú vị khác là Nam Cực là lục địa khô nhất trên trái đất,",
+      "audio": "dictation/ielts/cam7-test-2-part-3/45.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "interesting",
+          "uk": "ˈɪntrəstɪŋ",
+          "us": "ˈɪntrəstɪŋ"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "Antarctica",
+          "uk": "ænˈtɑːktɪkə",
+          "us": "ænˈtɑːrktɪkə"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "driest",
+          "uk": "ˈdraɪɪst",
+          "us": "ˈdraɪɪst"
+        },
+        {
+          "word": "continent",
+          "uk": "ˈkɒntɪnənt",
+          "us": "ˈkɑːntɪnənt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "earth",
+          "uk": "ɜːθ",
+          "us": "ɝːθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "surprisingly, and so you have to drink large amounts of water when you're there.",
+      "vietnamese": "thật đáng ngạc nhiên, nên bạn phải uống rất nhiều nước khi ở đó.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/46.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "surprisingly",
+          "uk": "səˈpraɪzɪŋli",
+          "us": "sərˈpraɪzɪŋli"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "drink",
+          "uk": "drɪŋk",
+          "us": "drɪŋk"
+        },
+        {
+          "word": "large",
+          "uk": "lɑːdʒ",
+          "us": "lɑːrdʒ"
+        },
+        {
+          "word": "amounts",
+          "uk": "əˈmaʊnts",
+          "us": "əˈmaʊnts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "water",
+          "uk": "ˈwɔːtə",
+          "us": "ˈwɑːt̬ɚ"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "How old is Antarctica?",
+      "vietnamese": "Nam Cực bao nhiêu tuổi?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/47.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "old",
+          "uk": "əʊld",
+          "us": "oʊld"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Antarctica",
+          "uk": "ænˈtɑːktɪkə",
+          "us": "ænˈtɑːrktɪkə"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Oh, we're pretty sure it was part of a larger land mass but it broke away from the rest of the continent...",
+      "vietnamese": "Ồ, chúng tôi khá chắc rằng nó từng là một phần của một khối đất liền lớn hơn nhưng đã tách khỏi phần còn lại của lục địa...",
+      "audio": "dictation/ielts/cam7-test-2-part-3/48.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "pretty",
+          "uk": "ˈprɪti",
+          "us": "ˈprɪti"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "larger",
+          "uk": "ˈlɑːdʒə",
+          "us": "ˈlɑːrdʒər"
+        },
+        {
+          "word": "land",
+          "uk": "lænd",
+          "us": "lænd"
+        },
+        {
+          "word": "mass",
+          "uk": "mæs",
+          "us": "mæs"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "broke",
+          "uk": "brəʊk",
+          "us": "broʊk"
+        },
+        {
+          "word": "away",
+          "uk": "əˈweɪ",
+          "us": "əˈweɪ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "rest",
+          "uk": "rest",
+          "us": "rest"
+        },
+        {
+          "word": "continent",
+          "uk": "ˈkɒntɪnənt",
+          "us": "ˈkɑːntɪnənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "170 million years ago.",
+      "vietnamese": "cách đây 170 triệu năm.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/49.mp3",
+      "pronunciations": [
+        {
+          "word": "million",
+          "uk": "ˈmɪljən",
+          "us": "ˈmɪljən"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "ago",
+          "uk": "əˈɡəʊ",
+          "us": "əˈɡoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "How can you be certain of this?",
+      "vietnamese": "Làm sao ông có thể chắc chắn về điều này?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/50.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "certain",
+          "uk": "ˈsɜːtn",
+          "us": "ˈsɝːtn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Because fossils and rocks have been discovered in Antarctica",
+      "vietnamese": "Vì người ta đã phát hiện ở Nam Cực những hóa thạch và đá",
+      "audio": "dictation/ielts/cam7-test-2-part-3/51.mp3",
+      "pronunciations": [
+        {
+          "word": "Because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "fossils",
+          "uk": "ˈfɒslz",
+          "us": "ˈfɑːslz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "rocks",
+          "uk": "rɒks",
+          "us": "rɑːks"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "discovered",
+          "uk": "dɪˈskʌvəd",
+          "us": "dɪˈskʌvərd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Antarctica",
+          "uk": "ænˈtɑːktɪkə",
+          "us": "ænˈtɑːrktɪkə"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "which are the same as those found in places such as Africa and Australia.",
+      "vietnamese": "giống với những hóa thạch và đá tìm thấy ở những nơi như châu Phi và Úc.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/52.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "places",
+          "uk": "ˈpleɪsɪz",
+          "us": "ˈpleɪsɪz"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "Africa",
+          "uk": "ˈæfrɪkə",
+          "us": "ˈæfrɪkə"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Australia",
+          "uk": "ɒˈstreɪliə",
+          "us": "ɔːˈstreɪliə"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Amazing... to think that it was once attached to Africa...",
+      "vietnamese": "Thật kinh ngạc... khi nghĩ rằng nó từng gắn liền với châu Phi...",
+      "audio": "dictation/ielts/cam7-test-2-part-3/53.mp3",
+      "pronunciations": [
+        {
+          "word": "Amazing",
+          "uk": "əˈmeɪzɪŋ",
+          "us": "əˈmeɪzɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "attached",
+          "uk": "əˈtætʃt",
+          "us": "əˈtætʃt"
+        },
+        {
+          "word": "Africa",
+          "uk": "ˈæfrɪkə",
+          "us": "ˈæfrɪkə"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Now let's just have a look at the Antarctic Treaty.",
+      "vietnamese": "Giờ chúng ta hãy cùng xem qua Hiệp ước Nam Cực.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/54.mp3",
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Antarctic",
+          "uk": "ænˈtɑːktɪk",
+          "us": "ænˈtɑːrktɪk"
+        },
+        {
+          "word": "Treaty",
+          "uk": "ˈtriːti",
+          "us": "ˈtriːti"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "How far back does the idea of an international treaty go?",
+      "vietnamese": "Ý tưởng về một hiệp ước quốc tế có từ bao giờ?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/55.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "far",
+          "uk": "fɑː",
+          "us": "fɑːr"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "idea",
+          "uk": "aɪˈdɪə",
+          "us": "aɪˈdiːə"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "international",
+          "uk": "ˌɪntəˈnæʃnəl",
+          "us": "ˌɪntərˈnæʃnəl"
+        },
+        {
+          "word": "treaty",
+          "uk": "ˈtriːti",
+          "us": "ˈtriːti"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Well, as far back as the 19th century,",
+      "vietnamese": "À, từ tận thế kỷ 19,",
+      "audio": "dictation/ielts/cam7-test-2-part-3/56.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "19th",
+          "spelling": "nineteenth"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "far",
+          "uk": "fɑː",
+          "us": "fɑːr"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "19th",
+          "uk": "ˌnaɪnˈtiːnθ",
+          "us": "ˌnaɪnˈtiːnθ"
+        },
+        {
+          "word": "century",
+          "uk": "ˈsentʃəri",
+          "us": "ˈsentʃəri"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "when 11 nations organised an international event.",
+      "vietnamese": "khi 11 quốc gia tổ chức một sự kiện quốc tế.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/57.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "11",
+          "spelling": "eleven"
+        },
+        {
+          "phrase": "organised",
+          "spelling": "organized"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "nations",
+          "uk": "ˈneɪʃnz",
+          "us": "ˈneɪʃnz"
+        },
+        {
+          "word": "organised",
+          "uk": "ˈɔːɡənaɪzd",
+          "us": "ˈɔːrɡənaɪzd"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "international",
+          "uk": "ˌɪntəˈnæʃnəl",
+          "us": "ˌɪntərˈnæʃnəl"
+        },
+        {
+          "word": "event",
+          "uk": "ɪˈvent",
+          "us": "ɪˈvent"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "When was that exactly?",
+      "vietnamese": "Chính xác là khi nào?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/58.mp3",
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "exactly",
+          "uk": "ɪɡˈzæktli",
+          "us": "ɪɡˈzæktli"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "In 1870.",
+      "vietnamese": "Vào năm 1870.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/59.mp3",
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "And it was called the Polar Research Meeting.",
+      "vietnamese": "Và nó được gọi là Hội nghị Nghiên cứu Địa cực.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/60.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Polar",
+          "uk": "ˈpəʊlə",
+          "us": "ˈpoʊlər"
+        },
+        {
+          "word": "Research",
+          "uk": "rɪˈsɜːtʃ",
+          "us": "ˈriːsɝːtʃ"
+        },
+        {
+          "word": "Meeting",
+          "uk": "ˈmiːtɪŋ",
+          "us": "ˈmiːtɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "And then, not long after that,",
+      "vietnamese": "Và rồi, không lâu sau đó,",
+      "audio": "dictation/ielts/cam7-test-2-part-3/61.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "they organised something called the First International Polar Year.",
+      "vietnamese": "họ tổ chức một sự kiện gọi là Năm Địa cực Quốc tế lần thứ nhất.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/62.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "organised",
+          "spelling": "organized"
+        },
+        {
+          "phrase": "First",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "organised",
+          "uk": "ˈɔːɡənaɪzd",
+          "us": "ˈɔːrɡənaɪzd"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "First",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "International",
+          "uk": "ˌɪntəˈnæʃnəl",
+          "us": "ˌɪntərˈnæʃnəl"
+        },
+        {
+          "word": "Polar",
+          "uk": "ˈpəʊlə",
+          "us": "ˈpoʊlər"
+        },
+        {
+          "word": "Year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "And that took place when exactly?",
+      "vietnamese": "Và sự kiện đó diễn ra chính xác vào khi nào?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/63.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "took",
+          "uk": "tʊk",
+          "us": "tʊk"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "exactly",
+          "uk": "ɪɡˈzæktli",
+          "us": "ɪɡˈzæktli"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Over two years from 1882 to 1883.",
+      "vietnamese": "Kéo dài hai năm, từ 1882 đến 1883.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/64.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "But it wasn't until the 1950s that the idea of an international treaty was proposed.",
+      "vietnamese": "Nhưng phải đến thập niên 1950, ý tưởng về một hiệp ước quốc tế mới được đề xuất.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/65.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wasn't",
+          "spelling": "was not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "wasn't",
+          "uk": "ˈwɒznt",
+          "us": "ˈwʌznt"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "1950s",
+          "uk": "ˌnaɪnˈtiːn ˈfɪftiz",
+          "us": "ˌnaɪnˈtiːn ˈfɪftiz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "idea",
+          "uk": "aɪˈdɪə",
+          "us": "aɪˈdiːə"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "international",
+          "uk": "ˌɪntəˈnæʃnəl",
+          "us": "ˌɪntərˈnæʃnəl"
+        },
+        {
+          "word": "treaty",
+          "uk": "ˈtriːti",
+          "us": "ˈtriːti"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "proposed",
+          "uk": "prəˈpəʊzd",
+          "us": "prəˈpoʊzd"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "And in 1959, the Treaty was actually signed.",
+      "vietnamese": "Và vào năm 1959, Hiệp ước thực sự được ký kết.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/66.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Treaty",
+          "uk": "ˈtriːti",
+          "us": "ˈtriːti"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "signed",
+          "uk": "saɪnd",
+          "us": "saɪnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "What do you see as the main achievements of the treaty?",
+      "vietnamese": "Ông thấy đâu là những thành tựu chính của hiệp ước?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/67.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "main",
+          "uk": "meɪn",
+          "us": "meɪn"
+        },
+        {
+          "word": "achievements",
+          "uk": "əˈtʃiːvmənts",
+          "us": "əˈtʃiːvmənts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "treaty",
+          "uk": "ˈtriːti",
+          "us": "ˈtriːti"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Well, firstly, it means that the continent is reserved for peaceful use.",
+      "vietnamese": "À, trước hết, nó có nghĩa là lục địa này được dành cho mục đích hòa bình.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/68.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "firstly",
+          "uk": "ˈfɜːstli",
+          "us": "ˈfɝːstli"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "means",
+          "uk": "miːnz",
+          "us": "miːnz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "continent",
+          "uk": "ˈkɒntɪnənt",
+          "us": "ˈkɑːntɪnənt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "reserved",
+          "uk": "rɪˈzɜːvd",
+          "us": "rɪˈzɝːvd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "peaceful",
+          "uk": "ˈpiːsfl",
+          "us": "ˈpiːsfl"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "That's Article 1, isn't it?",
+      "vietnamese": "Đó là Điều 1, phải không?",
+      "audio": "dictation/ielts/cam7-test-2-part-3/69.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        },
+        {
+          "phrase": "1",
+          "spelling": "one"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "Article",
+          "uk": "ˈɑːtɪkl",
+          "us": "ˈɑːrtɪkl"
+        },
+        {
+          "word": "isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Yes...",
+      "vietnamese": "Đúng vậy...",
+      "audio": "dictation/ielts/cam7-test-2-part-3/70.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "That's important since the territory belongs to everyone.",
+      "vietnamese": "Điều đó quan trọng vì vùng lãnh thổ này thuộc về tất cả mọi người.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/71.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "important",
+          "uk": "ɪmˈpɔːtnt",
+          "us": "ɪmˈpɔːrtnt"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "territory",
+          "uk": "ˈterətri",
+          "us": "ˈterətɔːri"
+        },
+        {
+          "word": "belongs",
+          "uk": "bɪˈlɒŋz",
+          "us": "bɪˈlɔːŋz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "Yes but not as important as Article 5,",
+      "vietnamese": "Đúng, nhưng không quan trọng bằng Điều 5,",
+      "audio": "dictation/ielts/cam7-test-2-part-3/72.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "5",
+          "spelling": "five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "important",
+          "uk": "ɪmˈpɔːtnt",
+          "us": "ɪmˈpɔːrtnt"
+        },
+        {
+          "word": "Article",
+          "uk": "ˈɑːtɪkl",
+          "us": "ˈɑːrtɪkl"
+        }
+      ]
+    },
+    {
+      "speaker": "Tiến sĩ Merrywhether",
+      "voice": "male",
+      "english": "which prohibits any nuclear explosions or waste disposal.",
+      "vietnamese": "điều cấm mọi vụ nổ hạt nhân hay việc thải bỏ chất thải.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/73.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "prohibits",
+          "uk": "prəˈhɪbɪts",
+          "us": "proʊˈhɪbɪts"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "nuclear",
+          "uk": "ˈnjuːkliə",
+          "us": "ˈnuːkliər"
+        },
+        {
+          "word": "explosions",
+          "uk": "ɪkˈspləʊʒnz",
+          "us": "ɪkˈsploʊʒnz"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "waste",
+          "uk": "weɪst",
+          "us": "weɪst"
+        },
+        {
+          "word": "disposal",
+          "uk": "dɪˈspəʊzl",
+          "us": "dɪˈspoʊzl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Which is marvellous.",
+      "vietnamese": "Điều đó thật tuyệt vời.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/74.mp3",
+      "pronunciations": [
+        {
+          "word": "Which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "marvellous",
+          "uk": "ˈmɑːvələs",
+          "us": "ˈmɑːrvələs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Well, I'm afraid we're going to have to stop there because I'm afraid we've run out of time.",
+      "vietnamese": "Chà, tôi e là chúng ta phải dừng ở đây vì tôi e là chúng ta đã hết thời gian.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/75.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        },
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "afraid",
+          "uk": "əˈfreɪd",
+          "us": "əˈfreɪd"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "stop",
+          "uk": "stɒp",
+          "us": "stɑːp"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "run",
+          "uk": "rʌn",
+          "us": "rʌn"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Thanks for coming along today and telling us all about the centre and its work.",
+      "vietnamese": "Cảm ơn ông hôm nay đã đến và kể cho chúng tôi nghe về trung tâm và công việc của nó.",
+      "audio": "dictation/ielts/cam7-test-2-part-3/76.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "coming",
+          "uk": "ˈkʌmɪŋ",
+          "us": "ˈkʌmɪŋ"
+        },
+        {
+          "word": "along",
+          "uk": "əˈlɒŋ",
+          "us": "əˈlɔːŋ"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "telling",
+          "uk": "ˈtelɪŋ",
+          "us": "ˈtelɪŋ"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    }
+  ]
+}
