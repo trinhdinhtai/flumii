@@ -18,7 +18,16 @@ async function setup(words: (string | ReturnType<typeof wordInput>)[]) {
     return (guessed ? [] : words).map((w) => `${w.term} (${w.partOfSpeech})`);
   }
 
-  return { ...test, learner, saved: saved.id, found };
+  /** What a press on `word` gives the Learner, each Word as "book (n)". */
+  async function pressed(word: string, learnerId = learner.id) {
+    const parts = await test.core.lookUpPressedWord(learnerId, word);
+    return parts.map(({ text, words }) => ({
+      text,
+      words: words.map((w) => `${w.term} (${w.partOfSpeech})`),
+    }));
+  }
+
+  return { ...test, learner, saved: saved.id, found, pressed };
 }
 
 describe("Dictionary", () => {
@@ -223,5 +232,68 @@ describe("Dictionary", () => {
     expect(await levelOf("minutes")).toBe("B2");
     expect(await levelOf("budget")).toBeNull();
     expect(await levelOf("onboarding")).toBeNull();
+  });
+});
+
+describe("A word pressed in a line", () => {
+  it("gives the Words that are exactly it, one for each part of speech, and none only starting with it", async () => {
+    const { pressed } = await setup([
+      wordInput("book", { partOfSpeech: "v" }),
+      "book",
+      "booking",
+      "check book",
+    ]);
+
+    expect(await pressed("book")).toEqual([{ text: "book", words: ["book (n)", "book (v)"] }]);
+  });
+
+  it("ignores case, the punctuation around it and which apostrophe is written", async () => {
+    const { pressed } = await setup(["snow", "o'clock", "Mr.", "p.m."]);
+
+    expect(await pressed("“Snow,”")).toEqual([{ text: "snow", words: ["snow (n)"] }]);
+    expect(await pressed("o’clock.")).toEqual([{ text: "o'clock", words: ["o'clock (n)"] }]);
+    expect(await pressed("Mr.")).toEqual([{ text: "mr", words: ["Mr. (n)"] }]);
+    expect(await pressed("p.m.")).toEqual([{ text: "p.m", words: ["p.m. (n)"] }]);
+  });
+
+  it("gives a part without Words for a word the library does not have, guessing none", async () => {
+    const { pressed } = await setup(["agenda"]);
+
+    expect(await pressed("agneda")).toEqual([{ text: "agneda", words: [] }]);
+    expect(await pressed("%")).toEqual([]);
+  });
+
+  it("looks up nothing for a number in digits or a blank", async () => {
+    const { pressed } = await setup(["agenda"]);
+
+    expect(await pressed("26th")).toEqual([]);
+    expect(await pressed("$1,500.")).toEqual([]);
+    expect(await pressed(" — ")).toEqual([]);
+    expect(await pressed("")).toEqual([]);
+  });
+
+  it("finds the Learner's own Personal Words, and never another Learner's", async () => {
+    const { core, learner, saved, signUp, pressed } = await setup(["board"]);
+    const other = await core.ensureLearner(await signUp("minh@example.com"));
+    await core.addPersonalWord(learner.id, saved, {
+      term: "onboarding",
+      partOfSpeech: "n",
+      meaning: "hội nhập",
+    });
+
+    const [mine] = await core.lookUpPressedWord(learner.id, "Onboarding");
+    expect(mine.words).toMatchObject([{ meaning: "hội nhập", personal: true, listIds: [saved] }]);
+    expect(await pressed("onboarding", other.id)).toEqual([{ text: "onboarding", words: [] }]);
+  });
+
+  it("says whether the Learner learned the Word, and its CEFR level", async () => {
+    const { core, learner } = await setup(["memo"]);
+    const press = async () => (await core.lookUpPressedWord(learner.id, "memo"))[0].words;
+    const [memo] = await press();
+    expect(memo).toMatchObject({ learned: false, level: "B1" });
+
+    await core.finishLesson(learner.id, [{ wordId: memo.id, missed: false }]);
+
+    expect(await press()).toMatchObject([{ learned: true }]);
   });
 });
