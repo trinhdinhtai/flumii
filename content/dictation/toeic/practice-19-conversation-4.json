@@ -1,0 +1,917 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 19 - Hội thoại 4",
+  "description": "Một quán cà phê gọi nhà cung cấp xin đặt thêm nguyên liệu làm bánh trong ngày.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên quán",
+      "voice": "female",
+      "english": "Good afternoon.",
+      "vietnamese": "Chào buổi chiều.",
+      "audio": "dictation/toeic/practice-19-conversation-4/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên quán",
+      "voice": "female",
+      "english": "I am calling from Chrissy's Cafe with a special order.",
+      "vietnamese": "Tôi gọi từ quán Chrissy's Cafe để đặt một đơn đặc biệt.",
+      "audio": "dictation/toeic/practice-19-conversation-4/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        },
+        {
+          "phrase": "Cafe",
+          "spelling": "café"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Chrissy's",
+          "uk": "ˈkrɪsiz",
+          "us": "ˈkrɪsiz"
+        },
+        {
+          "word": "Cafe",
+          "uk": "ˈkæfeɪ",
+          "us": "kæˈfeɪ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "special",
+          "uk": "ˈspeʃl",
+          "us": "ˈspeʃl"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên quán",
+      "voice": "female",
+      "english": "I am wondering if it is possible to add a couple of baking ingredients to our typical order.",
+      "vietnamese": "Tôi muốn hỏi có thể thêm vài nguyên liệu làm bánh vào đơn hàng thường lệ không.",
+      "audio": "dictation/toeic/practice-19-conversation-4/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        },
+        {
+          "phrase": "it is",
+          "spelling": "it's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "wondering",
+          "uk": "ˈwʌndərɪŋ",
+          "us": "ˈwʌndərɪŋ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "possible",
+          "uk": "ˈpɒsəbl",
+          "us": "ˈpɑːsəbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "add",
+          "uk": "æd",
+          "us": "æd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "couple",
+          "uk": "ˈkʌpl",
+          "us": "ˈkʌpl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "baking",
+          "uk": "ˈbeɪkɪŋ",
+          "us": "ˈbeɪkɪŋ"
+        },
+        {
+          "word": "ingredients",
+          "uk": "ɪnˈɡriːdiənts",
+          "us": "ɪnˈɡriːdiənts"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "typical",
+          "uk": "ˈtɪpɪkl",
+          "us": "ˈtɪpɪkl"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên quán",
+      "voice": "female",
+      "english": "We received a request for cupcakes that we would like to fill.",
+      "vietnamese": "Chúng tôi nhận được yêu cầu làm bánh cupcake và muốn nhận đơn này.",
+      "audio": "dictation/toeic/practice-19-conversation-4/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we would",
+          "spelling": "we'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "received",
+          "uk": "rɪˈsiːvd",
+          "us": "rɪˈsiːvd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "request",
+          "uk": "rɪˈkwest",
+          "us": "rɪˈkwest"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "cupcakes",
+          "uk": "ˈkʌpkeɪks",
+          "us": "ˈkʌpkeɪks"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "fill",
+          "uk": "fɪl",
+          "us": "fɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhà cung cấp",
+      "voice": "male",
+      "english": "That won't be a problem.",
+      "vietnamese": "Không vấn đề gì.",
+      "audio": "dictation/toeic/practice-19-conversation-4/05.mp3",
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhà cung cấp",
+      "voice": "male",
+      "english": "I just have a couple of questions.",
+      "vietnamese": "Tôi chỉ có vài câu hỏi.",
+      "audio": "dictation/toeic/practice-19-conversation-4/06.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "couple",
+          "uk": "ˈkʌpl",
+          "us": "ˈkʌpl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "questions",
+          "uk": "ˈkwestʃənz",
+          "us": "ˈkwestʃənz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhà cung cấp",
+      "voice": "male",
+      "english": "What additional items would you like,",
+      "vietnamese": "Chị muốn thêm những món gì,",
+      "audio": "dictation/toeic/practice-19-conversation-4/07.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "additional",
+          "uk": "əˈdɪʃənl",
+          "us": "əˈdɪʃənl"
+        },
+        {
+          "word": "items",
+          "uk": "ˈaɪtəmz",
+          "us": "ˈaɪtəmz"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhà cung cấp",
+      "voice": "male",
+      "english": "and how much of each item?",
+      "vietnamese": "và mỗi món bao nhiêu?",
+      "audio": "dictation/toeic/practice-19-conversation-4/08.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "item",
+          "uk": "ˈaɪtəm",
+          "us": "ˈaɪtəm"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên quán",
+      "voice": "female",
+      "english": "We just need an additional kilogram of milk chocolate, flour, and caster sugar.",
+      "vietnamese": "Chúng tôi chỉ cần thêm mỗi loại một ký sô-cô-la sữa, bột mì và đường bột mịn.",
+      "audio": "dictation/toeic/practice-19-conversation-4/09.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "additional",
+          "uk": "əˈdɪʃənl",
+          "us": "əˈdɪʃənl"
+        },
+        {
+          "word": "kilogram",
+          "uk": "ˈkɪləɡræm",
+          "us": "ˈkɪləɡræm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "milk",
+          "uk": "mɪlk",
+          "us": "mɪlk"
+        },
+        {
+          "word": "chocolate",
+          "uk": "ˈtʃɒklət",
+          "us": "ˈtʃɑːklət"
+        },
+        {
+          "word": "flour",
+          "uk": "ˈflaʊə",
+          "us": "ˈflaʊər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "caster",
+          "uk": "ˈkɑːstə",
+          "us": "ˈkæstɚ"
+        },
+        {
+          "word": "sugar",
+          "uk": "ˈʃʊɡə",
+          "us": "ˈʃʊɡər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên quán",
+      "voice": "female",
+      "english": "Will the order still be delivered by the end of the day?",
+      "vietnamese": "Đơn hàng vẫn được giao trước cuối ngày chứ?",
+      "audio": "dictation/toeic/practice-19-conversation-4/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "order",
+          "uk": "ˈɔːdə",
+          "us": "ˈɔːrdər"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "delivered",
+          "uk": "dɪˈlɪvəd",
+          "us": "dɪˈlɪvərd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên quán",
+      "voice": "female",
+      "english": "Ideally, we would like to get started right away,",
+      "vietnamese": "Lý tưởng nhất là chúng tôi muốn bắt tay làm ngay,",
+      "audio": "dictation/toeic/practice-19-conversation-4/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we would",
+          "spelling": "we'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Ideally",
+          "uk": "aɪˈdiːəli",
+          "us": "aɪˈdiːəli"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "started",
+          "uk": "ˈstɑːtɪd",
+          "us": "ˈstɑːrtɪd"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "away",
+          "uk": "əˈweɪ",
+          "us": "əˈweɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên quán",
+      "voice": "female",
+      "english": "as pick-up for the items is tomorrow at 8 am.",
+      "vietnamese": "vì khách sẽ đến lấy hàng lúc 8 giờ sáng mai.",
+      "audio": "dictation/toeic/practice-19-conversation-4/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "8",
+          "spelling": "eight"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "pick",
+          "uk": "pɪk",
+          "us": "pɪk"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "items",
+          "uk": "ˈaɪtəmz",
+          "us": "ˈaɪtəmz"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "tomorrow",
+          "uk": "təˈmɒrəʊ",
+          "us": "təˈmɑːroʊ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhà cung cấp",
+      "voice": "male",
+      "english": "It shouldn't be a problem.",
+      "vietnamese": "Chắc là không vấn đề gì.",
+      "audio": "dictation/toeic/practice-19-conversation-4/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "shouldn't",
+          "spelling": "should not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "shouldn't",
+          "uk": "ˈʃʊdnt",
+          "us": "ˈʃʊdnt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhà cung cấp",
+      "voice": "male",
+      "english": "The trucks are already loaded to go out for the day,",
+      "vietnamese": "Xe tải đã chất hàng sẵn để đi giao trong ngày,",
+      "audio": "dictation/toeic/practice-19-conversation-4/14.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "trucks",
+          "uk": "trʌks",
+          "us": "trʌks"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "loaded",
+          "uk": "ˈləʊdɪd",
+          "us": "ˈloʊdɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhà cung cấp",
+      "voice": "male",
+      "english": "so I will personally go add the additional items right now.",
+      "vietnamese": "nên tôi sẽ tự đi thêm các món đó ngay bây giờ.",
+      "audio": "dictation/toeic/practice-19-conversation-4/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "personally",
+          "uk": "ˈpɜːsənəli",
+          "us": "ˈpɜːrsənəli"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "add",
+          "uk": "æd",
+          "us": "æd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "additional",
+          "uk": "əˈdɪʃənl",
+          "us": "əˈdɪʃənl"
+        },
+        {
+          "word": "items",
+          "uk": "ˈaɪtəmz",
+          "us": "ˈaɪtəmz"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhà cung cấp",
+      "voice": "male",
+      "english": "I can ask your delivery driver to make your stop a priority.",
+      "vietnamese": "Tôi có thể nhờ tài xế ưu tiên giao cho quán chị trước.",
+      "audio": "dictation/toeic/practice-19-conversation-4/16.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "delivery",
+          "uk": "dɪˈlɪvəri",
+          "us": "dɪˈlɪvəri"
+        },
+        {
+          "word": "driver",
+          "uk": "ˈdraɪvə",
+          "us": "ˈdraɪvər"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "stop",
+          "uk": "stɒp",
+          "us": "stɑːp"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "priority",
+          "uk": "praɪˈɒrəti",
+          "us": "praɪˈɔːrəti"
+        }
+      ]
+    }
+  ]
+}

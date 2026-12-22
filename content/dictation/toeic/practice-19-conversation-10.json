@@ -1,0 +1,962 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 19 - Hội thoại 10",
+  "description": "Một khách hàng hỏi về các gói bảo hiểm sức khỏe và mức khấu trừ.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I was interested in learning about your different insurance plans.",
+      "vietnamese": "Tôi muốn tìm hiểu về các gói bảo hiểm khác nhau của chị.",
+      "audio": "dictation/toeic/practice-19-conversation-10/01.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "learning",
+          "uk": "ˈlɜːnɪŋ",
+          "us": "ˈlɝːnɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "insurance",
+          "uk": "ɪnˈʃʊərəns",
+          "us": "ɪnˈʃʊrəns"
+        },
+        {
+          "word": "plans",
+          "uk": "plænz",
+          "us": "plænz"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "For reference, I am a 56 year old, non-smoking male.",
+      "vietnamese": "Để chị tham khảo, tôi là nam, 56 tuổi, không hút thuốc.",
+      "audio": "dictation/toeic/practice-19-conversation-10/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "reference",
+          "uk": "ˈrefrəns",
+          "us": "ˈrefrəns"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        },
+        {
+          "word": "old",
+          "uk": "əʊld",
+          "us": "oʊld"
+        },
+        {
+          "word": "non",
+          "uk": "nɒn",
+          "us": "nɑːn"
+        },
+        {
+          "word": "smoking",
+          "uk": "ˈsməʊkɪŋ",
+          "us": "ˈsmoʊkɪŋ"
+        },
+        {
+          "word": "male",
+          "uk": "meɪl",
+          "us": "meɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "We have several different plans available to a man your age.",
+      "vietnamese": "Chúng tôi có nhiều gói khác nhau dành cho nam giới ở độ tuổi của anh.",
+      "audio": "dictation/toeic/practice-19-conversation-10/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We have",
+          "spelling": "We've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "several",
+          "uk": "ˈsevrəl",
+          "us": "ˈsevrəl"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "plans",
+          "uk": "plænz",
+          "us": "plænz"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "man",
+          "uk": "mæn",
+          "us": "mæn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "age",
+          "uk": "eɪdʒ",
+          "us": "eɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "We have three options for the lowest level of coverage, each with a different deductible.",
+      "vietnamese": "Có ba lựa chọn cho mức bảo hiểm thấp nhất, mỗi lựa chọn có mức khấu trừ khác nhau.",
+      "audio": "dictation/toeic/practice-19-conversation-10/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We have",
+          "spelling": "We've"
+        },
+        {
+          "phrase": "three",
+          "spelling": "3"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "options",
+          "uk": "ˈɒpʃnz",
+          "us": "ˈɑːpʃnz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "lowest",
+          "uk": "ˈləʊɪst",
+          "us": "ˈloʊɪst"
+        },
+        {
+          "word": "level",
+          "uk": "ˈlevl",
+          "us": "ˈlevl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "coverage",
+          "uk": "ˈkʌvərɪdʒ",
+          "us": "ˈkʌvərɪdʒ"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "deductible",
+          "uk": "dɪˈdʌktəbl",
+          "us": "dɪˈdʌktəbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "The deductibles range from $500 to $1500.",
+      "vietnamese": "Mức khấu trừ từ 500 đến 1500 đô la.",
+      "audio": "dictation/toeic/practice-19-conversation-10/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$500",
+          "spelling": "500 dollars"
+        },
+        {
+          "phrase": "$1500",
+          "spelling": "1500 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "deductibles",
+          "uk": "dɪˈdʌktəblz",
+          "us": "dɪˈdʌktəblz"
+        },
+        {
+          "word": "range",
+          "uk": "reɪndʒ",
+          "us": "reɪndʒ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "So, what does that mean for my monthly cost?",
+      "vietnamese": "Vậy chi phí hằng tháng của tôi sẽ thế nào?",
+      "audio": "dictation/toeic/practice-19-conversation-10/06.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "mean",
+          "uk": "miːn",
+          "us": "miːn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "monthly",
+          "uk": "ˈmʌnθli",
+          "us": "ˈmʌnθli"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "The lower the deductible, the more expensive your monthly payments will be.",
+      "vietnamese": "Mức khấu trừ càng thấp thì phí hằng tháng càng cao.",
+      "audio": "dictation/toeic/practice-19-conversation-10/07.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "lower",
+          "uk": "ˈləʊə",
+          "us": "ˈloʊər"
+        },
+        {
+          "word": "deductible",
+          "uk": "dɪˈdʌktəbl",
+          "us": "dɪˈdʌktəbl"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "expensive",
+          "uk": "ɪkˈspensɪv",
+          "us": "ɪkˈspensɪv"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "monthly",
+          "uk": "ˈmʌnθli",
+          "us": "ˈmʌnθli"
+        },
+        {
+          "word": "payments",
+          "uk": "ˈpeɪmənts",
+          "us": "ˈpeɪmənts"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Do you have those numbers at hand?",
+      "vietnamese": "Chị có sẵn số liệu không?",
+      "audio": "dictation/toeic/practice-19-conversation-10/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "numbers",
+          "uk": "ˈnʌmbəz",
+          "us": "ˈnʌmbɚz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "hand",
+          "uk": "hænd",
+          "us": "hænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Sure.",
+      "vietnamese": "Có ạ.",
+      "audio": "dictation/toeic/practice-19-conversation-10/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "For a $500 deductible your total will be $350 a month.",
+      "vietnamese": "Với mức khấu trừ 500 đô la, tổng phí của anh là 350 đô la mỗi tháng.",
+      "audio": "dictation/toeic/practice-19-conversation-10/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$500",
+          "spelling": "500 dollars"
+        },
+        {
+          "phrase": "$350",
+          "spelling": "350 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "deductible",
+          "uk": "dɪˈdʌktəbl",
+          "us": "dɪˈdʌktəbl"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "total",
+          "uk": "ˈtəʊtl",
+          "us": "ˈtoʊtl"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "For a $1500 deductible, you will pay $175 per month.",
+      "vietnamese": "Với mức khấu trừ 1500 đô la, anh sẽ trả 175 đô la mỗi tháng.",
+      "audio": "dictation/toeic/practice-19-conversation-10/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$1500",
+          "spelling": "1500 dollars"
+        },
+        {
+          "phrase": "you will",
+          "spelling": "you'll"
+        },
+        {
+          "phrase": "$175",
+          "spelling": "175 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "deductible",
+          "uk": "dɪˈdʌktəbl",
+          "us": "dɪˈdʌktəbl"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "pay",
+          "uk": "peɪ",
+          "us": "peɪ"
+        },
+        {
+          "word": "per",
+          "uk": "pɜː",
+          "us": "pɜːr"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Payments for a $1000 deductible are somewhere in the middle of those two amounts.",
+      "vietnamese": "Phí cho mức khấu trừ 1000 đô la nằm ở khoảng giữa hai mức đó.",
+      "audio": "dictation/toeic/practice-19-conversation-10/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$1000",
+          "spelling": "1000 dollars"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Payments",
+          "uk": "ˈpeɪmənts",
+          "us": "ˈpeɪmənts"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "deductible",
+          "uk": "dɪˈdʌktəbl",
+          "us": "dɪˈdʌktəbl"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "somewhere",
+          "uk": "ˈsʌmweə",
+          "us": "ˈsʌmwer"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "middle",
+          "uk": "ˈmɪdl",
+          "us": "ˈmɪdl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "amounts",
+          "uk": "əˈmaʊnts",
+          "us": "əˈmaʊnts"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Oh, I can afford those payments.",
+      "vietnamese": "Ồ, mức phí đó tôi trả được.",
+      "audio": "dictation/toeic/practice-19-conversation-10/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "afford",
+          "uk": "əˈfɔːd",
+          "us": "əˈfɔːrd"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "payments",
+          "uk": "ˈpeɪmənts",
+          "us": "ˈpeɪmənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "But can you tell me more about the coverage and what is included?",
+      "vietnamese": "Nhưng chị nói thêm về phạm vi bảo hiểm và những gì được chi trả được không?",
+      "audio": "dictation/toeic/practice-19-conversation-10/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "what is",
+          "spelling": "what's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "coverage",
+          "uk": "ˈkʌvərɪdʒ",
+          "us": "ˈkʌvərɪdʒ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "included",
+          "uk": "ɪnˈkluːdɪd",
+          "us": "ɪnˈkluːdɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "My friend has to travel 45 minutes to see a doctor in her network.",
+      "vietnamese": "Bạn tôi phải đi 45 phút mới đến được bác sĩ trong mạng lưới của cô ấy.",
+      "audio": "dictation/toeic/practice-19-conversation-10/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "45",
+          "spelling": "forty-five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "friend",
+          "uk": "frend",
+          "us": "frend"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "travel",
+          "uk": "ˈtrævl",
+          "us": "ˈtrævl"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "doctor",
+          "uk": "ˈdɒktə",
+          "us": "ˈdɑːktər"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "network",
+          "uk": "ˈnetwɜːk",
+          "us": "ˈnetwɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I don't want anything like that!",
+      "vietnamese": "Tôi không muốn như vậy đâu!",
+      "audio": "dictation/toeic/practice-19-conversation-10/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    }
+  ]
+}

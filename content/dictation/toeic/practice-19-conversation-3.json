@@ -1,0 +1,757 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 19 - Hội thoại 3",
+  "description": "Một khách khách sạn nhờ lễ tân đặt vé xem nhạc kịch tối nay.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "Hello, I'm a guest in room 3110.",
+      "vietnamese": "Xin chào, tôi là khách ở phòng 3110.",
+      "audio": "dictation/toeic/practice-19-conversation-3/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "guest",
+          "uk": "ɡest",
+          "us": "ɡest"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "I'd like to know if there are any tickets available for The Lion King this evening.",
+      "vietnamese": "Tôi muốn hỏi tối nay còn vé xem vở The Lion King không.",
+      "audio": "dictation/toeic/practice-19-conversation-3/02.mp3",
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "tickets",
+          "uk": "ˈtɪkɪts",
+          "us": "ˈtɪkɪts"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Lion",
+          "uk": "ˈlaɪən",
+          "us": "ˈlaɪən"
+        },
+        {
+          "word": "King",
+          "uk": "kɪŋ",
+          "us": "kɪŋ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "evening",
+          "uk": "ˈiːvnɪŋ",
+          "us": "ˈiːvnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Certainly.",
+      "vietnamese": "Chắc chắn rồi.",
+      "audio": "dictation/toeic/practice-19-conversation-3/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Certainly",
+          "uk": "ˈsɜːtnli",
+          "us": "ˈsɝːtnli"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "They have quite a few orchestra seats left,",
+      "vietnamese": "Họ còn khá nhiều ghế khu dàn nhạc,",
+      "audio": "dictation/toeic/practice-19-conversation-3/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "They have",
+          "spelling": "They've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "orchestra",
+          "uk": "ˈɔːkɪstrə",
+          "us": "ˈɔːrkɪstrə"
+        },
+        {
+          "word": "seats",
+          "uk": "siːts",
+          "us": "siːts"
+        },
+        {
+          "word": "left",
+          "uk": "left",
+          "us": "left"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "which range from $80 to $220 each.",
+      "vietnamese": "giá từ 80 đến 220 đô la mỗi ghế.",
+      "audio": "dictation/toeic/practice-19-conversation-3/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$80",
+          "spelling": "80 dollars"
+        },
+        {
+          "phrase": "$220",
+          "spelling": "220 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "range",
+          "uk": "reɪndʒ",
+          "us": "reɪndʒ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "I would recommend seats in the center orchestra.",
+      "vietnamese": "Tôi khuyên anh chọn ghế ở khu dàn nhạc chính giữa.",
+      "audio": "dictation/toeic/practice-19-conversation-3/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I would",
+          "spelling": "I'd"
+        },
+        {
+          "phrase": "center",
+          "spelling": "centre"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "recommend",
+          "uk": "ˌrekəˈmend",
+          "us": "ˌrekəˈmend"
+        },
+        {
+          "word": "seats",
+          "uk": "siːts",
+          "us": "siːts"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "center",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "orchestra",
+          "uk": "ˈɔːkɪstrə",
+          "us": "ˈɔːrkɪstrə"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "They are arguably the best in the theater.",
+      "vietnamese": "Có thể nói đó là những ghế đẹp nhất rạp.",
+      "audio": "dictation/toeic/practice-19-conversation-3/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "They are",
+          "spelling": "They're"
+        },
+        {
+          "phrase": "theater",
+          "spelling": "theatre"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "arguably",
+          "uk": "ˈɑːɡjuəbli",
+          "us": "ˈɑːrɡjuəbli"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "theater",
+          "uk": "ˈθɪətə",
+          "us": "ˈθiːətər"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "Uh, remind me again...",
+      "vietnamese": "Ờ, nhắc lại giúp tôi...",
+      "audio": "dictation/toeic/practice-19-conversation-3/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Uh",
+          "uk": "ʌ",
+          "us": "ʌ"
+        },
+        {
+          "word": "remind",
+          "uk": "rɪˈmaɪnd",
+          "us": "rɪˈmaɪnd"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "again",
+          "uk": "əˈɡen",
+          "us": "əˈɡen"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "Orchestra seats are the seats on the ground floor, right?",
+      "vietnamese": "Ghế khu dàn nhạc là ghế ở tầng trệt, đúng không?",
+      "audio": "dictation/toeic/practice-19-conversation-3/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Orchestra",
+          "uk": "ˈɔːkɪstrə",
+          "us": "ˈɔːrkɪstrə"
+        },
+        {
+          "word": "seats",
+          "uk": "siːts",
+          "us": "siːts"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "ground",
+          "uk": "ɡraʊnd",
+          "us": "ɡraʊnd"
+        },
+        {
+          "word": "floor",
+          "uk": "flɔː",
+          "us": "flɔːr"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "I'd like two seats not too close to the stage.",
+      "vietnamese": "Tôi muốn hai ghế không quá gần sân khấu.",
+      "audio": "dictation/toeic/practice-19-conversation-3/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "seats",
+          "uk": "siːts",
+          "us": "siːts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "close",
+          "uk": "kləʊz",
+          "us": "kloʊz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "stage",
+          "uk": "steɪdʒ",
+          "us": "steɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "How much are they?",
+      "vietnamese": "Giá bao nhiêu vậy?",
+      "audio": "dictation/toeic/practice-19-conversation-3/11.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Right, two seats in Row Q will be $240, sir.",
+      "vietnamese": "Đúng vậy, hai ghế ở hàng Q giá 240 đô la, thưa anh.",
+      "audio": "dictation/toeic/practice-19-conversation-3/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        },
+        {
+          "phrase": "$240",
+          "spelling": "240 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "seats",
+          "uk": "siːts",
+          "us": "siːts"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Row",
+          "uk": "rəʊ",
+          "us": "roʊ"
+        },
+        {
+          "word": "Q",
+          "uk": "kjuː",
+          "us": "kjuː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "sir",
+          "uk": "sɜː",
+          "us": "sɜːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "The show starts at 8 pm.",
+      "vietnamese": "Vở diễn bắt đầu lúc 8 giờ tối.",
+      "audio": "dictation/toeic/practice-19-conversation-3/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "8",
+          "spelling": "eight"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        },
+        {
+          "word": "starts",
+          "uk": "stɑːts",
+          "us": "stɑːrts"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "I'll have your tickets here at the desk by 4 pm.",
+      "vietnamese": "Tôi sẽ để vé của anh ở quầy này trước 4 giờ chiều.",
+      "audio": "dictation/toeic/practice-19-conversation-3/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        },
+        {
+          "phrase": "4",
+          "spelling": "four"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "tickets",
+          "uk": "ˈtɪkɪts",
+          "us": "ˈtɪkɪts"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "desk",
+          "uk": "desk",
+          "us": "desk"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách",
+      "voice": "male",
+      "english": "Thank you very much. I appreciate it.",
+      "vietnamese": "Cảm ơn chị rất nhiều.",
+      "audio": "dictation/toeic/practice-19-conversation-3/15.mp3",
+      "pronunciations": [
+        {
+          "word": "Thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "appreciate",
+          "uk": "əˈpriːʃieɪt",
+          "us": "əˈpriːʃieɪt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    }
+  ]
+}
