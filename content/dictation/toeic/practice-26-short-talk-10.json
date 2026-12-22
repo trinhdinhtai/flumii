@@ -1,0 +1,551 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 26 - Bài nói ngắn 10",
+  "description": "Bản tin đài phát thanh báo lễ hội mùa thu ở công viên sẽ thu gọn vì thời tiết.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "Good evening, and thank you for tuning in to KWXL Radio's nightly news update.",
+      "vietnamese": "Chào buổi tối, cảm ơn quý vị đã theo dõi bản tin tối của Đài KWXL.",
+      "audio": "dictation/toeic/practice-26-short-talk-10/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "evening",
+          "uk": "ˈiːvnɪŋ",
+          "us": "ˈiːvnɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "tuning",
+          "uk": "ˈtjuːnɪŋ",
+          "us": "ˈtuːnɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "KWXL",
+          "uk": "ˌkeɪ ˌdʌbəljuː ˌeks ˈel",
+          "us": "ˌkeɪ ˌdʌbəljuː ˌeks ˈel"
+        },
+        {
+          "word": "Radio's",
+          "uk": "ˈreɪdiəʊz",
+          "us": "ˈreɪdioʊz"
+        },
+        {
+          "word": "nightly",
+          "uk": "ˈnaɪtli",
+          "us": "ˈnaɪtli"
+        },
+        {
+          "word": "news",
+          "uk": "njuːz",
+          "us": "nuːz"
+        },
+        {
+          "word": "update",
+          "uk": "ˈʌpdeɪt",
+          "us": "ˈʌpdeɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "In community news, the eagerly awaited fall festival is set to take place at the City Park this Sunday,",
+      "vietnamese": "Về tin cộng đồng, lễ hội mùa thu được mong đợi sẽ diễn ra tại Công viên Thành phố vào Chủ nhật này,",
+      "audio": "dictation/toeic/practice-26-short-talk-10/02.mp3",
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "community",
+          "uk": "kəˈmjuːnəti",
+          "us": "kəˈmjuːnəti"
+        },
+        {
+          "word": "news",
+          "uk": "njuːz",
+          "us": "nuːz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "eagerly",
+          "uk": "ˈiːɡəli",
+          "us": "ˈiːɡərli"
+        },
+        {
+          "word": "awaited",
+          "uk": "əˈweɪtɪd",
+          "us": "əˈweɪtɪd"
+        },
+        {
+          "word": "fall",
+          "uk": "fɔːl",
+          "us": "fɑːl"
+        },
+        {
+          "word": "festival",
+          "uk": "ˈfestɪvl",
+          "us": "ˈfestɪvl"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "City",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "Park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "Sunday",
+          "uk": "ˈsʌndeɪ",
+          "us": "ˈsʌndeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "starting at 11 am.",
+      "vietnamese": "bắt đầu lúc 11 giờ sáng.",
+      "audio": "dictation/toeic/practice-26-short-talk-10/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "11",
+          "spelling": "eleven"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "starting",
+          "uk": "ˈstɑːtɪŋ",
+          "us": "ˈstɑːrtɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "However, we'd like to inform you of an essential update.",
+      "vietnamese": "Tuy nhiên, chúng tôi xin thông báo một cập nhật quan trọng.",
+      "audio": "dictation/toeic/practice-26-short-talk-10/04.mp3",
+      "pronunciations": [
+        {
+          "word": "However",
+          "uk": "haʊˈevə",
+          "us": "haʊˈevər"
+        },
+        {
+          "word": "we'd",
+          "uk": "wiːd",
+          "us": "wiːd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "inform",
+          "uk": "ɪnˈfɔːm",
+          "us": "ɪnˈfɔːrm"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "essential",
+          "uk": "ɪˈsenʃl",
+          "us": "ɪˈsenʃl"
+        },
+        {
+          "word": "update",
+          "uk": "ˈʌpdeɪt",
+          "us": "ˈʌpdeɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "The festival was initially scheduled to include activities across several areas of the park,",
+      "vietnamese": "Lễ hội ban đầu dự kiến có các hoạt động ở nhiều khu vực trong công viên,",
+      "audio": "dictation/toeic/practice-26-short-talk-10/05.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "festival",
+          "uk": "ˈfestɪvl",
+          "us": "ˈfestɪvl"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "initially",
+          "uk": "ɪˈnɪʃəli",
+          "us": "ɪˈnɪʃəli"
+        },
+        {
+          "word": "scheduled",
+          "uk": "ˈʃedjuːld",
+          "us": "ˈskedʒuːld"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "include",
+          "uk": "ɪnˈkluːd",
+          "us": "ɪnˈkluːd"
+        },
+        {
+          "word": "activities",
+          "uk": "ækˈtɪvətiz",
+          "us": "ækˈtɪvətiz"
+        },
+        {
+          "word": "across",
+          "uk": "əˈkrɒs",
+          "us": "əˈkrɔːs"
+        },
+        {
+          "word": "several",
+          "uk": "ˈsevrəl",
+          "us": "ˈsevrəl"
+        },
+        {
+          "word": "areas",
+          "uk": "ˈeəriəz",
+          "us": "ˈeriəz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "but due to weather considerations, the festivities will now be condensed to the central lawn.",
+      "vietnamese": "nhưng do cân nhắc về thời tiết, các hoạt động sẽ được gom lại ở bãi cỏ trung tâm.",
+      "audio": "dictation/toeic/practice-26-short-talk-10/06.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "weather",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "considerations",
+          "uk": "kənˌsɪdəˈreɪʃnz",
+          "us": "kənˌsɪdəˈreɪʃnz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "festivities",
+          "uk": "feˈstɪvətiz",
+          "us": "feˈstɪvətiz"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "condensed",
+          "uk": "kənˈdenst",
+          "us": "kənˈdenst"
+        },
+        {
+          "word": "central",
+          "uk": "ˈsentrəl",
+          "us": "ˈsentrəl"
+        },
+        {
+          "word": "lawn",
+          "uk": "lɔːn",
+          "us": "lɑːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "For those curious about the weather conditions for this weekend's celebration,",
+      "vietnamese": "Quý vị nào muốn biết thời tiết cho lễ hội cuối tuần này,",
+      "audio": "dictation/toeic/practice-26-short-talk-10/07.mp3",
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "curious",
+          "uk": "ˈkjʊəriəs",
+          "us": "ˈkjʊriəs"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "weather",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "conditions",
+          "uk": "kənˈdɪʃnz",
+          "us": "kənˈdɪʃnz"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "weekend's",
+          "uk": "ˌwiːkˈendz",
+          "us": "ˈwiːkendz"
+        },
+        {
+          "word": "celebration",
+          "uk": "ˌselɪˈbreɪʃn",
+          "us": "ˌselɪˈbreɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Phát thanh viên",
+      "voice": "male",
+      "english": "please stay with us after this brief message for a detailed forecast.",
+      "vietnamese": "xin hãy ở lại với chúng tôi sau đoạn quảng cáo ngắn để nghe dự báo chi tiết.",
+      "audio": "dictation/toeic/practice-26-short-talk-10/08.mp3",
+      "pronunciations": [
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "stay",
+          "uk": "steɪ",
+          "us": "steɪ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "brief",
+          "uk": "briːf",
+          "us": "briːf"
+        },
+        {
+          "word": "message",
+          "uk": "ˈmesɪdʒ",
+          "us": "ˈmesɪdʒ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "detailed",
+          "uk": "ˈdiːteɪld",
+          "us": "dɪˈteɪld"
+        },
+        {
+          "word": "forecast",
+          "uk": "ˈfɔːkɑːst",
+          "us": "ˈfɔːrkæst"
+        }
+      ]
+    }
+  ]
+}
