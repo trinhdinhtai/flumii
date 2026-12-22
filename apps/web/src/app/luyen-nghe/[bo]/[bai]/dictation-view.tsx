@@ -497,6 +497,7 @@ export function DictationView({
                     <div className="mt-4 flex flex-col items-center gap-2">
                       {speaker}
                       <SaidLine
+                        key={line.position}
                         english={line.english}
                         pronunciations={line.pronunciations}
                         accent={lesson.accent}
