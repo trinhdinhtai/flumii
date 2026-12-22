@@ -1,0 +1,856 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 15 - Hội thoại 9",
+  "description": "Một nhân viên cần gấp báo cáo hàng tháng nhưng đồng nghiệp đang bị chậm tiến độ.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Sally",
+      "voice": "female",
+      "english": "Hey, Toby.",
+      "vietnamese": "Này Toby.",
+      "audio": "dictation/toeic/practice-15-conversation-9/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hey",
+          "uk": "heɪ",
+          "us": "heɪ"
+        },
+        {
+          "word": "Toby",
+          "uk": "ˈtəʊbi",
+          "us": "ˈtoʊbi"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally",
+      "voice": "female",
+      "english": "I really need to complete the monthly stock report as soon as possible.",
+      "vietnamese": "Tôi rất cần hoàn thành báo cáo chứng khoán hàng tháng càng sớm càng tốt.",
+      "audio": "dictation/toeic/practice-15-conversation-9/02.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "complete",
+          "uk": "kəmˈpliːt",
+          "us": "kəmˈpliːt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "monthly",
+          "uk": "ˈmʌnθli",
+          "us": "ˈmʌnθli"
+        },
+        {
+          "word": "stock",
+          "uk": "stɒk",
+          "us": "stɑːk"
+        },
+        {
+          "word": "report",
+          "uk": "rɪˈpɔːt",
+          "us": "rɪˈpɔːrt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "soon",
+          "uk": "suːn",
+          "us": "suːn"
+        },
+        {
+          "word": "possible",
+          "uk": "ˈpɒsəbl",
+          "us": "ˈpɑːsəbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally",
+      "voice": "female",
+      "english": "I will present it to the stakeholders on Friday morning.",
+      "vietnamese": "Sáng thứ Sáu tôi sẽ trình bày nó với các bên liên quan.",
+      "audio": "dictation/toeic/practice-15-conversation-9/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "present",
+          "uk": "ˈpreznt",
+          "us": "ˈpreznt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "stakeholders",
+          "uk": "ˈsteɪkhəʊldəz",
+          "us": "ˈsteɪkhoʊldɚz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Friday",
+          "uk": "ˈfraɪdeɪ",
+          "us": "ˈfraɪdeɪ"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally",
+      "voice": "female",
+      "english": "Could you look over it to see if anything needs to be changed.",
+      "vietnamese": "Anh xem qua giúp tôi có gì cần sửa không nhé.",
+      "audio": "dictation/toeic/practice-15-conversation-9/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "needs",
+          "uk": "niːdz",
+          "us": "niːdz"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "changed",
+          "uk": "tʃeɪndʒd",
+          "us": "tʃeɪndʒd"
+        }
+      ]
+    },
+    {
+      "speaker": "Toby",
+      "voice": "male",
+      "english": "Oh, sorry Sally.",
+      "vietnamese": "Ôi, xin lỗi Sally.",
+      "audio": "dictation/toeic/practice-15-conversation-9/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "Sally",
+          "uk": "ˈsæli",
+          "us": "ˈsæli"
+        }
+      ]
+    },
+    {
+      "speaker": "Toby",
+      "voice": "male",
+      "english": "To be honest, I am a little behind and still running numbers.",
+      "vietnamese": "Nói thật là tôi hơi chậm và vẫn đang tính số liệu.",
+      "audio": "dictation/toeic/practice-15-conversation-9/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "To",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "honest",
+          "uk": "ˈɒnɪst",
+          "us": "ˈɑːnɪst"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "little",
+          "uk": "ˈlɪtl",
+          "us": "ˈlɪtl"
+        },
+        {
+          "word": "behind",
+          "uk": "bɪˈhaɪnd",
+          "us": "bɪˈhaɪnd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "numbers",
+          "uk": "ˈnʌmbəz",
+          "us": "ˈnʌmbɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Toby",
+      "voice": "male",
+      "english": "The courier was late delivering the documents I needed,",
+      "vietnamese": "Bên chuyển phát giao muộn những tài liệu tôi cần,",
+      "audio": "dictation/toeic/practice-15-conversation-9/07.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "courier",
+          "uk": "ˈkʊriə",
+          "us": "ˈkʊriɚ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "late",
+          "uk": "leɪt",
+          "us": "leɪt"
+        },
+        {
+          "word": "delivering",
+          "uk": "dɪˈlɪvərɪŋ",
+          "us": "dɪˈlɪvərɪŋ"
+        },
+        {
+          "word": "documents",
+          "uk": "ˈdɒkjumənts",
+          "us": "ˈdɑːkjumənts"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "needed",
+          "uk": "ˈniːdɪd",
+          "us": "ˈniːdɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Toby",
+      "voice": "male",
+      "english": "so it's put me even further behind.",
+      "vietnamese": "nên tôi còn chậm hơn nữa.",
+      "audio": "dictation/toeic/practice-15-conversation-9/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it's",
+          "spelling": "it has"
+        },
+        {
+          "phrase": "further",
+          "spelling": "farther"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "further",
+          "uk": "ˈfɜːðə",
+          "us": "ˈfɝːðər"
+        },
+        {
+          "word": "behind",
+          "uk": "bɪˈhaɪnd",
+          "us": "bɪˈhaɪnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Toby",
+      "voice": "male",
+      "english": "When is the latest I can give it to you?",
+      "vietnamese": "Muộn nhất là khi nào tôi phải đưa chị?",
+      "audio": "dictation/toeic/practice-15-conversation-9/09.mp3",
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "latest",
+          "uk": "ˈleɪtɪst",
+          "us": "ˈleɪtɪst"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally",
+      "voice": "female",
+      "english": "I really need it by this afternoon, or this evening,",
+      "vietnamese": "Tôi thật sự cần nó trước chiều nay, hoặc tối nay,",
+      "audio": "dictation/toeic/practice-15-conversation-9/10.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "evening",
+          "uk": "ˈiːvnɪŋ",
+          "us": "ˈiːvnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally",
+      "voice": "female",
+      "english": "as it normally takes me a full day to get the presentation ready.",
+      "vietnamese": "vì thường tôi mất cả ngày để chuẩn bị bài thuyết trình.",
+      "audio": "dictation/toeic/practice-15-conversation-9/11.mp3",
+      "pronunciations": [
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "normally",
+          "uk": "ˈnɔːməli",
+          "us": "ˈnɔːrməli"
+        },
+        {
+          "word": "takes",
+          "uk": "teɪks",
+          "us": "teɪks"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "full",
+          "uk": "fʊl",
+          "us": "fʊl"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "presentation",
+          "uk": "ˌpreznˈteɪʃn",
+          "us": "ˌpriːzenˈteɪʃn"
+        },
+        {
+          "word": "ready",
+          "uk": "ˈredi",
+          "us": "ˈredi"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally",
+      "voice": "female",
+      "english": "Is there anything I can do to help you out?",
+      "vietnamese": "Tôi có giúp được gì cho anh không?",
+      "audio": "dictation/toeic/practice-15-conversation-9/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Sally",
+      "voice": "female",
+      "english": "I have some extra time in my schedule this morning.",
+      "vietnamese": "Sáng nay tôi có chút thời gian rảnh.",
+      "audio": "dictation/toeic/practice-15-conversation-9/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "extra",
+          "uk": "ˈekstrə",
+          "us": "ˈekstrə"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Toby",
+      "voice": "male",
+      "english": "Actually, if you'd be able to highlight any growth figures over 5%,",
+      "vietnamese": "Thật ra, nếu chị có thể đánh dấu các số liệu tăng trưởng trên 5%,",
+      "audio": "dictation/toeic/practice-15-conversation-9/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'd",
+          "spelling": "you would"
+        },
+        {
+          "phrase": "5%",
+          "spelling": "5 percent"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you'd",
+          "uk": "juːd",
+          "us": "juːd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "highlight",
+          "uk": "ˈhaɪlaɪt",
+          "us": "ˈhaɪlaɪt"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "growth",
+          "uk": "ɡrəʊθ",
+          "us": "ɡroʊθ"
+        },
+        {
+          "word": "figures",
+          "uk": "ˈfɪɡəz",
+          "us": "ˈfɪɡjərz"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Toby",
+      "voice": "male",
+      "english": "that would help me out, immensely.",
+      "vietnamese": "thì sẽ giúp tôi rất nhiều.",
+      "audio": "dictation/toeic/practice-15-conversation-9/15.mp3",
+      "pronunciations": [
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "immensely",
+          "uk": "ɪˈmensli",
+          "us": "ɪˈmensli"
+        }
+      ]
+    }
+  ]
+}

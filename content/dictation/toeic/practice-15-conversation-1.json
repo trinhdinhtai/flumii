@@ -1,0 +1,979 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 15 - Hội thoại 1",
+  "description": "Hai đồng nghiệp tranh luận về khả năng sáp nhập với một công ty đầu tư khác.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Good morning, Sarah.",
+      "vietnamese": "Chào buổi sáng, Sarah.",
+      "audio": "dictation/toeic/practice-15-conversation-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "Sarah",
+          "uk": "ˈseərə",
+          "us": "ˈserə"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "I just looked over the M&A report.",
+      "vietnamese": "Tôi vừa xem qua báo cáo mua bán và sáp nhập.",
+      "audio": "dictation/toeic/practice-15-conversation-1/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "M&A",
+          "spelling": "M and A"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "looked",
+          "uk": "lʊkt",
+          "us": "lʊkt"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "M",
+          "uk": "em",
+          "us": "em"
+        },
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "report",
+          "uk": "rɪˈpɔːt",
+          "us": "rɪˈpɔːrt"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Have you had a chance to look at it?",
+      "vietnamese": "Chị đã kịp xem chưa?",
+      "audio": "dictation/toeic/practice-15-conversation-1/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you had",
+          "spelling": "you'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "chance",
+          "uk": "tʃɑːns",
+          "us": "tʃæns"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "It seems we considered merging with Hastings Investments last month.",
+      "vietnamese": "Có vẻ tháng trước mình đã cân nhắc sáp nhập với Hastings Investments.",
+      "audio": "dictation/toeic/practice-15-conversation-1/04.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "seems",
+          "uk": "siːmz",
+          "us": "siːmz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "considered",
+          "uk": "kənˈsɪdəd",
+          "us": "kənˈsɪdərd"
+        },
+        {
+          "word": "merging",
+          "uk": "ˈmɜːdʒɪŋ",
+          "us": "ˈmɝːdʒɪŋ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "Hastings",
+          "uk": "ˈheɪstɪŋz",
+          "us": "ˈheɪstɪŋz"
+        },
+        {
+          "word": "Investments",
+          "uk": "ɪnˈvestmənts",
+          "us": "ɪnˈvestmənts"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "You are kidding me!",
+      "vietnamese": "Anh đùa à!",
+      "audio": "dictation/toeic/practice-15-conversation-1/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You are",
+          "spelling": "You're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "kidding",
+          "uk": "ˈkɪdɪŋ",
+          "us": "ˈkɪdɪŋ"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "Does it say anything else that is interesting?",
+      "vietnamese": "Trong đó có nói gì thú vị nữa không?",
+      "audio": "dictation/toeic/practice-15-conversation-1/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that is",
+          "spelling": "that's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "else",
+          "uk": "els",
+          "us": "els"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "interesting",
+          "uk": "ˈɪntrəstɪŋ",
+          "us": "ˈɪntrəstɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "The biggest point was our businesses' stock value.",
+      "vietnamese": "Điểm quan trọng nhất là giá trị cổ phiếu của công ty mình.",
+      "audio": "dictation/toeic/practice-15-conversation-1/07.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "biggest",
+          "uk": "ˈbɪɡɪst",
+          "us": "ˈbɪɡɪst"
+        },
+        {
+          "word": "point",
+          "uk": "pɔɪnt",
+          "us": "pɔɪnt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "businesses'",
+          "uk": "ˈbɪznəsɪz",
+          "us": "ˈbɪznəsɪz"
+        },
+        {
+          "word": "stock",
+          "uk": "stɒk",
+          "us": "stɑːk"
+        },
+        {
+          "word": "value",
+          "uk": "ˈvæljuː",
+          "us": "ˈvæljuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "We have never had the biggest value,",
+      "vietnamese": "Mình chưa bao giờ có giá trị lớn nhất,",
+      "audio": "dictation/toeic/practice-15-conversation-1/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We have",
+          "spelling": "We've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "biggest",
+          "uk": "ˈbɪɡɪst",
+          "us": "ˈbɪɡɪst"
+        },
+        {
+          "word": "value",
+          "uk": "ˈvæljuː",
+          "us": "ˈvæljuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "but we always are trying to get our numbers up to keep in line with our competitors.",
+      "vietnamese": "nhưng mình luôn cố gắng nâng các con số lên để theo kịp đối thủ.",
+      "audio": "dictation/toeic/practice-15-conversation-1/09.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "trying",
+          "uk": "ˈtraɪɪŋ",
+          "us": "ˈtraɪɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "numbers",
+          "uk": "ˈnʌmbəz",
+          "us": "ˈnʌmbɚz"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "line",
+          "uk": "laɪn",
+          "us": "laɪn"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "competitors",
+          "uk": "kəmˈpetɪtəz",
+          "us": "kəmˈpetɪtərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "Well, we are already the second biggest firm in the country,",
+      "vietnamese": "À, mình đã là công ty lớn thứ hai cả nước rồi,",
+      "audio": "dictation/toeic/practice-15-conversation-1/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we are",
+          "spelling": "we're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "second",
+          "uk": "ˈsekənd",
+          "us": "ˈsekənd"
+        },
+        {
+          "word": "biggest",
+          "uk": "ˈbɪɡɪst",
+          "us": "ˈbɪɡɪst"
+        },
+        {
+          "word": "firm",
+          "uk": "fɜːm",
+          "us": "fɜːrm"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "country",
+          "uk": "ˈkʌntri",
+          "us": "ˈkʌntri"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "and if we could acquire Hastings Investments,",
+      "vietnamese": "và nếu mua lại được Hastings Investments,",
+      "audio": "dictation/toeic/practice-15-conversation-1/11.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "acquire",
+          "uk": "əˈkwaɪə",
+          "us": "əˈkwaɪɚ"
+        },
+        {
+          "word": "Hastings",
+          "uk": "ˈheɪstɪŋz",
+          "us": "ˈheɪstɪŋz"
+        },
+        {
+          "word": "Investments",
+          "uk": "ɪnˈvestmənts",
+          "us": "ɪnˈvestmənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "we would likely move up to overtake the first spot.",
+      "vietnamese": "nhiều khả năng mình sẽ vượt lên chiếm vị trí số một.",
+      "audio": "dictation/toeic/practice-15-conversation-1/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we would",
+          "spelling": "we'd"
+        },
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "likely",
+          "uk": "ˈlaɪkli",
+          "us": "ˈlaɪkli"
+        },
+        {
+          "word": "move",
+          "uk": "muːv",
+          "us": "muːv"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "overtake",
+          "uk": "ˌəʊvəˈteɪk",
+          "us": "ˌoʊvɚˈteɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "spot",
+          "uk": "spɒt",
+          "us": "spɑːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Sarah",
+      "voice": "female",
+      "english": "I think it is a great idea.",
+      "vietnamese": "Tôi thấy đó là ý tưởng hay.",
+      "audio": "dictation/toeic/practice-15-conversation-1/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it is",
+          "spelling": "it's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "idea",
+          "uk": "aɪˈdɪə",
+          "us": "aɪˈdiːə"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Hmm.. I don't know.",
+      "vietnamese": "Hừm... Tôi không chắc.",
+      "audio": "dictation/toeic/practice-15-conversation-1/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hmm",
+          "uk": "hm",
+          "us": "hm"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "I don't think it would be what is best for our company.",
+      "vietnamese": "Tôi không nghĩ đó là điều tốt nhất cho công ty mình.",
+      "audio": "dictation/toeic/practice-15-conversation-1/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        },
+        {
+          "phrase": "it would",
+          "spelling": "it'd"
+        },
+        {
+          "phrase": "what is",
+          "spelling": "what's"
+        },
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "I am reading the latest report now.",
+      "vietnamese": "Tôi đang đọc báo cáo mới nhất đây.",
+      "audio": "dictation/toeic/practice-15-conversation-1/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "reading",
+          "uk": "ˈriːdɪŋ",
+          "us": "ˈriːdɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "latest",
+          "uk": "ˈleɪtɪst",
+          "us": "ˈleɪtɪst"
+        },
+        {
+          "word": "report",
+          "uk": "rɪˈpɔːt",
+          "us": "rɪˈpɔːrt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "It seems that Hastings Investments has reported a drop in their profits over the last three quarters.",
+      "vietnamese": "Có vẻ Hastings Investments đã báo lợi nhuận giảm suốt ba quý qua.",
+      "audio": "dictation/toeic/practice-15-conversation-1/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "three",
+          "spelling": "3"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "seems",
+          "uk": "siːmz",
+          "us": "siːmz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "Hastings",
+          "uk": "ˈheɪstɪŋz",
+          "us": "ˈheɪstɪŋz"
+        },
+        {
+          "word": "Investments",
+          "uk": "ɪnˈvestmənts",
+          "us": "ɪnˈvestmənts"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "reported",
+          "uk": "rɪˈpɔːtɪd",
+          "us": "rɪˈpɔːrtɪd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "drop",
+          "uk": "drɒp",
+          "us": "drɑːp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "profits",
+          "uk": "ˈprɒfɪts",
+          "us": "ˈprɑːfɪts"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "quarters",
+          "uk": "ˈkwɔːtəz",
+          "us": "ˈkwɔːrtərz"
+        }
+      ]
+    }
+  ]
+}
