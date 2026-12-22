@@ -1,0 +1,703 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 28 - Hội thoại 3",
+  "description": "Một công nhân kho đi khám vì đau đầu gối và được bác sĩ khuyên điều chỉnh công việc.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Bác sĩ",
+      "voice": "female",
+      "english": "Alright, Mr. Johnson, what's going on with your knee?",
+      "vietnamese": "Nào, anh Johnson, đầu gối của anh bị sao vậy?",
+      "audio": "dictation/toeic/practice-28-conversation-3/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Alright",
+          "spelling": "all right"
+        },
+        {
+          "phrase": "what's",
+          "spelling": "what is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Alright",
+          "uk": "ɔːlˈraɪt",
+          "us": "ɔːlˈraɪt"
+        },
+        {
+          "word": "Mr",
+          "uk": "ˈmɪstə",
+          "us": "ˈmɪstɚ"
+        },
+        {
+          "word": "Johnson",
+          "uk": "ˈdʒɒnsn",
+          "us": "ˈdʒɑːnsn"
+        },
+        {
+          "word": "what's",
+          "uk": "wɒts",
+          "us": "wʌts"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "knee",
+          "uk": "niː",
+          "us": "niː"
+        }
+      ]
+    },
+    {
+      "speaker": "Mr. Johnson",
+      "voice": "male",
+      "english": "It's been giving me a lot of trouble, especially at work.",
+      "vietnamese": "Nó làm tôi khổ sở lắm, nhất là lúc đi làm.",
+      "audio": "dictation/toeic/practice-28-conversation-3/02.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "giving",
+          "uk": "ˈɡɪvɪŋ",
+          "us": "ˈɡɪvɪŋ"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "trouble",
+          "uk": "ˈtrʌbl",
+          "us": "ˈtrʌbl"
+        },
+        {
+          "word": "especially",
+          "uk": "ɪˈspeʃəli",
+          "us": "ɪˈspeʃəli"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Mr. Johnson",
+      "voice": "male",
+      "english": "I'm on my feet most of the day at the warehouse, lifting and moving heavy boxes.",
+      "vietnamese": "Tôi đứng gần như cả ngày ở nhà kho, nâng và chuyển những thùng hàng nặng.",
+      "audio": "dictation/toeic/practice-28-conversation-3/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "feet",
+          "uk": "fiːt",
+          "us": "fiːt"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "warehouse",
+          "uk": "ˈweəhaʊs",
+          "us": "ˈwerhaʊs"
+        },
+        {
+          "word": "lifting",
+          "uk": "ˈlɪftɪŋ",
+          "us": "ˈlɪftɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "moving",
+          "uk": "ˈmuːvɪŋ",
+          "us": "ˈmuːvɪŋ"
+        },
+        {
+          "word": "heavy",
+          "uk": "ˈhevi",
+          "us": "ˈhevi"
+        },
+        {
+          "word": "boxes",
+          "uk": "ˈbɒksɪz",
+          "us": "ˈbɑːksɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Mr. Johnson",
+      "voice": "male",
+      "english": "I think all that repetitive lifting is what's causing the pain and swelling in my knee.",
+      "vietnamese": "Tôi nghĩ việc nâng đi nâng lại đó là nguyên nhân gây đau và sưng ở đầu gối.",
+      "audio": "dictation/toeic/practice-28-conversation-3/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "what's",
+          "spelling": "what is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "repetitive",
+          "uk": "rɪˈpetətɪv",
+          "us": "rɪˈpetətɪv"
+        },
+        {
+          "word": "lifting",
+          "uk": "ˈlɪftɪŋ",
+          "us": "ˈlɪftɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "what's",
+          "uk": "wɒts",
+          "us": "wʌts"
+        },
+        {
+          "word": "causing",
+          "uk": "ˈkɔːzɪŋ",
+          "us": "ˈkɔːzɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "pain",
+          "uk": "peɪn",
+          "us": "peɪn"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "swelling",
+          "uk": "ˈswelɪŋ",
+          "us": "ˈswelɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "knee",
+          "uk": "niː",
+          "us": "niː"
+        }
+      ]
+    },
+    {
+      "speaker": "Mr. Johnson",
+      "voice": "male",
+      "english": "By the end of my shift, it gets really stiff and sore.",
+      "vietnamese": "Đến cuối ca, nó cứng đờ và đau nhức lắm.",
+      "audio": "dictation/toeic/practice-28-conversation-3/05.mp3",
+      "pronunciations": [
+        {
+          "word": "By",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "shift",
+          "uk": "ʃɪft",
+          "us": "ʃɪft"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "gets",
+          "uk": "ɡets",
+          "us": "ɡets"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "stiff",
+          "uk": "stɪf",
+          "us": "stɪf"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "sore",
+          "uk": "sɔː",
+          "us": "sɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Bác sĩ",
+      "voice": "female",
+      "english": "Got it.",
+      "vietnamese": "Tôi hiểu rồi.",
+      "audio": "dictation/toeic/practice-28-conversation-3/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Bác sĩ",
+      "voice": "female",
+      "english": "I'll prescribe some anti-inflammatory meds to help with that.",
+      "vietnamese": "Tôi sẽ kê một ít thuốc kháng viêm để đỡ hơn.",
+      "audio": "dictation/toeic/practice-28-conversation-3/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "prescribe",
+          "uk": "prɪˈskraɪb",
+          "us": "prɪˈskraɪb"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "anti",
+          "uk": "ˈænti",
+          "us": "ˈænti"
+        },
+        {
+          "word": "inflammatory",
+          "uk": "ɪnˈflæmətri",
+          "us": "ɪnˈflæmətɔːri"
+        },
+        {
+          "word": "meds",
+          "uk": "medz",
+          "us": "medz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Bác sĩ",
+      "voice": "female",
+      "english": "You should also talk to your boss to see if there's a way to adjust your tasks,",
+      "vietnamese": "Anh cũng nên nói chuyện với sếp xem có cách nào điều chỉnh công việc không,",
+      "audio": "dictation/toeic/practice-28-conversation-3/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "boss",
+          "uk": "bɒs",
+          "us": "bɔːs"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "adjust",
+          "uk": "əˈdʒʌst",
+          "us": "əˈdʒʌst"
+        },
+        {
+          "word": "tasks",
+          "uk": "tɑːsks",
+          "us": "tæsks"
+        }
+      ]
+    },
+    {
+      "speaker": "Bác sĩ",
+      "voice": "female",
+      "english": "maybe alternate with lighter duties, or build in some breaks.",
+      "vietnamese": "có thể xen kẽ với những việc nhẹ hơn, hoặc sắp xếp thời gian nghỉ.",
+      "audio": "dictation/toeic/practice-28-conversation-3/09.mp3",
+      "pronunciations": [
+        {
+          "word": "maybe",
+          "uk": "ˈmeɪbi",
+          "us": "ˈmeɪbi"
+        },
+        {
+          "word": "alternate",
+          "uk": "ɔːlˈtɜːnət",
+          "us": "ˈɑːltɚnət"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "lighter",
+          "uk": "ˈlaɪtə",
+          "us": "ˈlaɪtɚ"
+        },
+        {
+          "word": "duties",
+          "uk": "ˈdjuːtiz",
+          "us": "ˈduːtiz"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "build",
+          "uk": "bɪld",
+          "us": "bɪld"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "breaks",
+          "uk": "breɪks",
+          "us": "breɪks"
+        }
+      ]
+    },
+    {
+      "speaker": "Bác sĩ",
+      "voice": "female",
+      "english": "That way, you can ease up on the strain and prevent aggravating it further.",
+      "vietnamese": "Như vậy anh có thể giảm áp lực lên đầu gối và tránh làm nó nặng thêm.",
+      "audio": "dictation/toeic/practice-28-conversation-3/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "further",
+          "spelling": "farther"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "ease",
+          "uk": "iːz",
+          "us": "iːz"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "strain",
+          "uk": "streɪn",
+          "us": "streɪn"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "prevent",
+          "uk": "prɪˈvent",
+          "us": "prɪˈvent"
+        },
+        {
+          "word": "aggravating",
+          "uk": "ˈæɡrəveɪtɪŋ",
+          "us": "ˈæɡrəveɪtɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "further",
+          "uk": "ˈfɜːðə",
+          "us": "ˈfɝːðər"
+        }
+      ]
+    }
+  ]
+}

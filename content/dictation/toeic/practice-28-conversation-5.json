@@ -1,0 +1,557 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 28 - Hội thoại 5",
+  "description": "Ba người bàn chuyện chuyển văn phòng vì lượng khách tăng mà vẫn muốn giữ khách quen.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Lucas and Mia, we've been receiving more clients than we can handle at our current office.",
+      "vietnamese": "Lucas và Mia này, chúng ta đang nhận nhiều khách hơn mức văn phòng hiện tại có thể đáp ứng.",
+      "audio": "dictation/toeic/practice-28-conversation-5/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Lucas",
+          "uk": "ˈluːkəs",
+          "us": "ˈluːkəs"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Mia",
+          "uk": "ˈmiːə",
+          "us": "ˈmiːə"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "receiving",
+          "uk": "rɪˈsiːvɪŋ",
+          "us": "rɪˈsiːvɪŋ"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "clients",
+          "uk": "ˈklaɪənts",
+          "us": "ˈklaɪənts"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "handle",
+          "uk": "ˈhændl",
+          "us": "ˈhændl"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "current",
+          "uk": "ˈkʌrənt",
+          "us": "ˈkɝːənt"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "How about we consider moving to a bigger space?",
+      "vietnamese": "Hay là chúng ta tính chuyện chuyển sang chỗ rộng hơn?",
+      "audio": "dictation/toeic/practice-28-conversation-5/02.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "consider",
+          "uk": "kənˈsɪdə",
+          "us": "kənˈsɪdər"
+        },
+        {
+          "word": "moving",
+          "uk": "ˈmuːvɪŋ",
+          "us": "ˈmuːvɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bigger",
+          "uk": "ˈbɪɡə",
+          "us": "ˈbɪɡər"
+        },
+        {
+          "word": "space",
+          "uk": "speɪs",
+          "us": "speɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Lucas",
+      "voice": "male",
+      "english": "I don't know...",
+      "vietnamese": "Tôi không chắc lắm...",
+      "audio": "dictation/toeic/practice-28-conversation-5/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Lucas",
+      "voice": "male",
+      "english": "Relocation might mean losing some of our customers who find this area convenient.",
+      "vietnamese": "Chuyển chỗ có thể khiến ta mất một số khách thấy khu này thuận tiện.",
+      "audio": "dictation/toeic/practice-28-conversation-5/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Relocation",
+          "uk": "ˌriːləʊˈkeɪʃn",
+          "us": "ˌriːloʊˈkeɪʃn"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "mean",
+          "uk": "miːn",
+          "us": "miːn"
+        },
+        {
+          "word": "losing",
+          "uk": "ˈluːzɪŋ",
+          "us": "ˈluːzɪŋ"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "convenient",
+          "uk": "kənˈviːniənt",
+          "us": "kənˈviːniənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Lucas",
+      "voice": "male",
+      "english": "It could be risky.",
+      "vietnamese": "Như vậy có thể rủi ro.",
+      "audio": "dictation/toeic/practice-28-conversation-5/05.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "risky",
+          "uk": "ˈrɪski",
+          "us": "ˈrɪski"
+        }
+      ]
+    },
+    {
+      "speaker": "Mia",
+      "voice": "female",
+      "english": "There's actually an office building just down the street that's being listed for lease.",
+      "vietnamese": "Thật ra có một tòa văn phòng ngay cuối phố đang được rao cho thuê.",
+      "audio": "dictation/toeic/practice-28-conversation-5/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There's",
+          "spelling": "There is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "street",
+          "uk": "striːt",
+          "us": "striːt"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "listed",
+          "uk": "ˈlɪstɪd",
+          "us": "ˈlɪstɪd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "lease",
+          "uk": "liːs",
+          "us": "liːs"
+        }
+      ]
+    },
+    {
+      "speaker": "Mia",
+      "voice": "female",
+      "english": "We could move our entire operation there and not disrupt our client base.",
+      "vietnamese": "Chúng ta có thể chuyển toàn bộ hoạt động sang đó mà không ảnh hưởng đến lượng khách hiện có.",
+      "audio": "dictation/toeic/practice-28-conversation-5/07.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "move",
+          "uk": "muːv",
+          "us": "muːv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "entire",
+          "uk": "ɪnˈtaɪə",
+          "us": "ɪnˈtaɪər"
+        },
+        {
+          "word": "operation",
+          "uk": "ˌɒpəˈreɪʃn",
+          "us": "ˌɑːpəˈreɪʃn"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "disrupt",
+          "uk": "dɪsˈrʌpt",
+          "us": "dɪsˈrʌpt"
+        },
+        {
+          "word": "client",
+          "uk": "ˈklaɪənt",
+          "us": "ˈklaɪənt"
+        },
+        {
+          "word": "base",
+          "uk": "beɪs",
+          "us": "beɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "That sounds like an ideal solution!",
+      "vietnamese": "Nghe như một giải pháp lý tưởng!",
+      "audio": "dictation/toeic/practice-28-conversation-5/08.mp3",
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "ideal",
+          "uk": "aɪˈdiːəl",
+          "us": "aɪˈdiːəl"
+        },
+        {
+          "word": "solution",
+          "uk": "səˈluːʃn",
+          "us": "səˈluːʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Quản lý",
+      "voice": "female",
+      "english": "Let's inquire about the leasing terms and see if it fits our budget.",
+      "vietnamese": "Hãy hỏi về điều khoản thuê và xem có hợp với ngân sách không.",
+      "audio": "dictation/toeic/practice-28-conversation-5/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "inquire",
+          "uk": "ɪnˈkwaɪə",
+          "us": "ɪnˈkwaɪər"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "leasing",
+          "uk": "ˈliːsɪŋ",
+          "us": "ˈliːsɪŋ"
+        },
+        {
+          "word": "terms",
+          "uk": "tɜːmz",
+          "us": "tɝːmz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "fits",
+          "uk": "fɪts",
+          "us": "fɪts"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "budget",
+          "uk": "ˈbʌdʒɪt",
+          "us": "ˈbʌdʒɪt"
+        }
+      ]
+    }
+  ]
+}

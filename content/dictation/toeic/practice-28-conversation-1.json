@@ -1,0 +1,878 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 28 - Hội thoại 1",
+  "description": "Một khách hàng trả xe thuê và được thông báo về các khoản phí phát sinh trước khi nhận hóa đơn.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Rebecca Robinson",
+      "voice": "female",
+      "english": "Hi, I'm here to return the rental car.",
+      "vietnamese": "Chào anh, tôi đến trả xe thuê.",
+      "audio": "dictation/toeic/practice-28-conversation-1/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "return",
+          "uk": "rɪˈtɜːn",
+          "us": "rɪˈtɝːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "rental",
+          "uk": "ˈrentl",
+          "us": "ˈrentl"
+        },
+        {
+          "word": "car",
+          "uk": "kɑː",
+          "us": "kɑːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Rebecca Robinson",
+      "voice": "female",
+      "english": "It's the Compact 270, booked under the name Rebecca Robinson.",
+      "vietnamese": "Đó là chiếc Compact 270, đặt dưới tên Rebecca Robinson.",
+      "audio": "dictation/toeic/practice-28-conversation-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Compact",
+          "uk": "ˈkɒmpækt",
+          "us": "ˈkɑːmpækt"
+        },
+        {
+          "word": "booked",
+          "uk": "bʊkt",
+          "us": "bʊkt"
+        },
+        {
+          "word": "under",
+          "uk": "ˈʌndə",
+          "us": "ˈʌndɚ"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "Rebecca",
+          "uk": "rɪˈbekə",
+          "us": "rɪˈbɛkə"
+        },
+        {
+          "word": "Robinson",
+          "uk": "ˈrɒbɪnsn",
+          "us": "ˈrɑːbɪnsn"
+        }
+      ]
+    },
+    {
+      "speaker": "Rebecca Robinson",
+      "voice": "female",
+      "english": "I rented it for a week.",
+      "vietnamese": "Tôi thuê nó trong một tuần.",
+      "audio": "dictation/toeic/practice-28-conversation-1/03.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "rented",
+          "uk": "ˈrentɪd",
+          "us": "ˈrentɪd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Sure, let me bring up your booking details.",
+      "vietnamese": "Vâng, để tôi mở thông tin đặt xe của chị.",
+      "audio": "dictation/toeic/practice-28-conversation-1/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "bring",
+          "uk": "brɪŋ",
+          "us": "brɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "booking",
+          "uk": "ˈbʊkɪŋ",
+          "us": "ˈbʊkɪŋ"
+        },
+        {
+          "word": "details",
+          "uk": "ˈdiːteɪlz",
+          "us": "dɪˈteɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Was everything okay during your rental period?",
+      "vietnamese": "Trong thời gian thuê mọi thứ có ổn không ạ?",
+      "audio": "dictation/toeic/practice-28-conversation-1/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "everything",
+          "uk": "ˈevriθɪŋ",
+          "us": "ˈevriθɪŋ"
+        },
+        {
+          "word": "okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "during",
+          "uk": "ˈdjʊərɪŋ",
+          "us": "ˈdʊrɪŋ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "rental",
+          "uk": "ˈrentl",
+          "us": "ˈrentl"
+        },
+        {
+          "word": "period",
+          "uk": "ˈpɪəriəd",
+          "us": "ˈpɪriəd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Any issues or damage I should be aware of?",
+      "vietnamese": "Có vấn đề hay hư hỏng nào tôi cần biết không?",
+      "audio": "dictation/toeic/practice-28-conversation-1/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "issues",
+          "uk": "ˈɪʃuːz",
+          "us": "ˈɪʃuːz"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "damage",
+          "uk": "ˈdæmɪdʒ",
+          "us": "ˈdæmɪdʒ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "aware",
+          "uk": "əˈweə",
+          "us": "əˈwer"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        }
+      ]
+    },
+    {
+      "speaker": "Rebecca Robinson",
+      "voice": "female",
+      "english": "No issues at all.",
+      "vietnamese": "Không có vấn đề gì cả.",
+      "audio": "dictation/toeic/practice-28-conversation-1/07.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "issues",
+          "uk": "ˈɪʃuːz",
+          "us": "ˈɪʃuːz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Rebecca Robinson",
+      "voice": "female",
+      "english": "The car ran smoothly, and I had no problems.",
+      "vietnamese": "Xe chạy êm, và tôi không gặp trục trặc nào.",
+      "audio": "dictation/toeic/practice-28-conversation-1/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I had",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "car",
+          "uk": "kɑː",
+          "us": "kɑːr"
+        },
+        {
+          "word": "ran",
+          "uk": "ræn",
+          "us": "ræn"
+        },
+        {
+          "word": "smoothly",
+          "uk": "ˈsmuːðli",
+          "us": "ˈsmuːðli"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "problems",
+          "uk": "ˈprɒbləmz",
+          "us": "ˈprɑːbləmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Rebecca Robinson",
+      "voice": "female",
+      "english": "But I couldn't get it washed before dropping it off,",
+      "vietnamese": "Nhưng tôi không kịp rửa xe trước khi đem trả,",
+      "audio": "dictation/toeic/practice-28-conversation-1/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "couldn't",
+          "spelling": "could not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "couldn't",
+          "uk": "ˈkʊdnt",
+          "us": "ˈkʊdnt"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "washed",
+          "uk": "wɒʃt",
+          "us": "wɑːʃt"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "dropping",
+          "uk": "ˈdrɒpɪŋ",
+          "us": "ˈdrɑːpɪŋ"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        }
+      ]
+    },
+    {
+      "speaker": "Rebecca Robinson",
+      "voice": "female",
+      "english": "and I didn't have time to refuel it either.",
+      "vietnamese": "và tôi cũng không có thời gian đổ xăng lại.",
+      "audio": "dictation/toeic/practice-28-conversation-1/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "didn't",
+          "spelling": "did not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "didn't",
+          "uk": "ˈdɪdnt",
+          "us": "ˈdɪdnt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "refuel",
+          "uk": "ˌriːˈfjuːəl",
+          "us": "ˌriːˈfjuːəl"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "either",
+          "uk": "ˈaɪðə",
+          "us": "ˈiːðər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "That's alright.",
+      "vietnamese": "Không sao đâu ạ.",
+      "audio": "dictation/toeic/practice-28-conversation-1/11.mp3",
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "alright",
+          "uk": "ɔːlˈraɪt",
+          "us": "ɔːlˈraɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Just so you know, there's a cleaning fee and a refueling charge.",
+      "vietnamese": "Xin lưu ý là sẽ có phí vệ sinh và phí đổ xăng.",
+      "audio": "dictation/toeic/practice-28-conversation-1/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "cleaning",
+          "uk": "ˈkliːnɪŋ",
+          "us": "ˈkliːnɪŋ"
+        },
+        {
+          "word": "fee",
+          "uk": "fiː",
+          "us": "fiː"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "refueling",
+          "uk": "ˌriːˈfjuːəlɪŋ",
+          "us": "ˌriːˈfjuːəlɪŋ"
+        },
+        {
+          "word": "charge",
+          "uk": "tʃɑːdʒ",
+          "us": "tʃɑːrdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I'll add those to your total.",
+      "vietnamese": "Tôi sẽ cộng các khoản đó vào tổng tiền của chị.",
+      "audio": "dictation/toeic/practice-28-conversation-1/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "add",
+          "uk": "æd",
+          "us": "æd"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "total",
+          "uk": "ˈtəʊtl",
+          "us": "ˈtoʊtl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Would you like a printed receipt or prefer an email copy for your records?",
+      "vietnamese": "Chị muốn nhận biên lai in hay bản qua email để lưu lại?",
+      "audio": "dictation/toeic/practice-28-conversation-1/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "printed",
+          "uk": "ˈprɪntɪd",
+          "us": "ˈprɪntɪd"
+        },
+        {
+          "word": "receipt",
+          "uk": "rɪˈsiːt",
+          "us": "rɪˈsiːt"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "prefer",
+          "uk": "prɪˈfɜː",
+          "us": "prɪˈfɝː"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        },
+        {
+          "word": "copy",
+          "uk": "ˈkɒpi",
+          "us": "ˈkɑːpi"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "records",
+          "uk": "ˈrekɔːdz",
+          "us": "ˈrekərdz"
+        }
+      ]
+    },
+    {
+      "speaker": "Rebecca Robinson",
+      "voice": "female",
+      "english": "An email copy would be great, thanks.",
+      "vietnamese": "Bản qua email là tốt rồi, cảm ơn anh.",
+      "audio": "dictation/toeic/practice-28-conversation-1/15.mp3",
+      "pronunciations": [
+        {
+          "word": "An",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        },
+        {
+          "word": "copy",
+          "uk": "ˈkɒpi",
+          "us": "ˈkɑːpi"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        }
+      ]
+    },
+    {
+      "speaker": "Rebecca Robinson",
+      "voice": "female",
+      "english": "Oh, and when can I expect the final bill?",
+      "vietnamese": "À, khi nào tôi sẽ nhận được hóa đơn cuối cùng?",
+      "audio": "dictation/toeic/practice-28-conversation-1/16.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "expect",
+          "uk": "ɪkˈspekt",
+          "us": "ɪkˈspekt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "final",
+          "uk": "ˈfaɪnl",
+          "us": "ˈfaɪnl"
+        },
+        {
+          "word": "bill",
+          "uk": "bɪl",
+          "us": "bɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "You'll receive it within the next 10 minutes.",
+      "vietnamese": "Chị sẽ nhận được trong vòng 10 phút tới.",
+      "audio": "dictation/toeic/practice-28-conversation-1/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You'll",
+          "spelling": "You will"
+        },
+        {
+          "phrase": "10",
+          "spelling": "ten"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "receive",
+          "uk": "rɪˈsiːv",
+          "us": "rɪˈsiːv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "within",
+          "uk": "wɪˈðɪn",
+          "us": "wɪˈðɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        }
+      ]
+    }
+  ]
+}
