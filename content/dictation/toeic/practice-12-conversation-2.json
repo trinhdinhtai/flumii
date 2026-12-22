@@ -1,0 +1,850 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 12 - Hội thoại 2",
+  "description": "Một khách đến phòng tranh hỏi về các buổi tham quan có hướng dẫn viên.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách tham quan",
+      "voice": "female",
+      "english": "Good morning, I'm here for Anne-Marie Kidman's first solo show.",
+      "vietnamese": "Chào anh, tôi đến xem triển lãm cá nhân đầu tiên của Anne-Marie Kidman.",
+      "audio": "dictation/toeic/practice-12-conversation-2/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "Anne",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "Marie",
+          "uk": "məˈriː",
+          "us": "məˈriː"
+        },
+        {
+          "word": "Kidman's",
+          "uk": "ˈkɪdmənz",
+          "us": "ˈkɪdmənz"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "solo",
+          "uk": "ˈsəʊləʊ",
+          "us": "ˈsoʊloʊ"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách tham quan",
+      "voice": "female",
+      "english": "I'm wondering if the gallery offers any tours.",
+      "vietnamese": "Tôi muốn hỏi phòng tranh có tổ chức tham quan không?",
+      "audio": "dictation/toeic/practice-12-conversation-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "wondering",
+          "uk": "ˈwʌndərɪŋ",
+          "us": "ˈwʌndərɪŋ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "gallery",
+          "uk": "ˈɡæləri",
+          "us": "ˈɡæləri"
+        },
+        {
+          "word": "offers",
+          "uk": "ˈɒfəz",
+          "us": "ˈɔːfərz"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "tours",
+          "uk": "tʊəz",
+          "us": "tʊrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "The next available guided tour starts at 6 pm.",
+      "vietnamese": "Buổi tham quan có hướng dẫn viên gần nhất bắt đầu lúc 6 giờ tối.",
+      "audio": "dictation/toeic/practice-12-conversation-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "6",
+          "spelling": "six"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        },
+        {
+          "word": "guided",
+          "uk": "ˈɡaɪdɪd",
+          "us": "ˈɡaɪdɪd"
+        },
+        {
+          "word": "tour",
+          "uk": "tʊə",
+          "us": "tʊr"
+        },
+        {
+          "word": "starts",
+          "uk": "stɑːts",
+          "us": "stɑːrts"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Would you like me to book you in?",
+      "vietnamese": "Chị có muốn tôi đặt chỗ cho chị không?",
+      "audio": "dictation/toeic/practice-12-conversation-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "book",
+          "uk": "bʊk",
+          "us": "bʊk"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách tham quan",
+      "voice": "female",
+      "english": "I don't think I can hang around until the evening.",
+      "vietnamese": "Tôi nghĩ mình không nán lại đến tối được.",
+      "audio": "dictation/toeic/practice-12-conversation-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "hang",
+          "uk": "hæŋ",
+          "us": "hæŋ"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "evening",
+          "uk": "ˈiːvnɪŋ",
+          "us": "ˈiːvnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách tham quan",
+      "voice": "female",
+      "english": "That's a shame, as I've been looking forward to viewing art with an expert guide.",
+      "vietnamese": "Tiếc thật, vì tôi rất mong được xem tranh cùng một hướng dẫn viên am hiểu.",
+      "audio": "dictation/toeic/practice-12-conversation-2/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        },
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "shame",
+          "uk": "ʃeɪm",
+          "us": "ʃeɪm"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "forward",
+          "uk": "ˈfɔːwəd",
+          "us": "ˈfɔːrwərd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "viewing",
+          "uk": "ˈvjuːɪŋ",
+          "us": "ˈvjuːɪŋ"
+        },
+        {
+          "word": "art",
+          "uk": "ɑːt",
+          "us": "ɑːrt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "expert",
+          "uk": "ˈekspɜːt",
+          "us": "ˈekspɝːt"
+        },
+        {
+          "word": "guide",
+          "uk": "ɡaɪd",
+          "us": "ɡaɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I'm sorry, all the other sessions are fully booked.",
+      "vietnamese": "Rất tiếc, tất cả các buổi khác đã kín chỗ.",
+      "audio": "dictation/toeic/practice-12-conversation-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "sessions",
+          "uk": "ˈseʃnz",
+          "us": "ˈseʃnz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "fully",
+          "uk": "ˈfʊli",
+          "us": "ˈfʊli"
+        },
+        {
+          "word": "booked",
+          "uk": "bʊkt",
+          "us": "bʊkt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "The exhibit has been a huge success",
+      "vietnamese": "Triển lãm đã rất thành công",
+      "audio": "dictation/toeic/practice-12-conversation-2/08.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "exhibit",
+          "uk": "ɪɡˈzɪbɪt",
+          "us": "ɪɡˈzɪbɪt"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "huge",
+          "uk": "hjuːdʒ",
+          "us": "hjuːdʒ"
+        },
+        {
+          "word": "success",
+          "uk": "səkˈses",
+          "us": "səkˈses"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "since it's not common to see free contemporary art exhibitions in this town.",
+      "vietnamese": "vì ở thị trấn này hiếm khi có triển lãm nghệ thuật đương đại miễn phí.",
+      "audio": "dictation/toeic/practice-12-conversation-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "common",
+          "uk": "ˈkɒmən",
+          "us": "ˈkɑːmən"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        },
+        {
+          "word": "contemporary",
+          "uk": "kənˈtemprəri",
+          "us": "kənˈtempəreri"
+        },
+        {
+          "word": "art",
+          "uk": "ɑːt",
+          "us": "ɑːrt"
+        },
+        {
+          "word": "exhibitions",
+          "uk": "ˌeksɪˈbɪʃnz",
+          "us": "ˌeksɪˈbɪʃnz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "However, there are self-guided tours if you're interested.",
+      "vietnamese": "Tuy nhiên, nếu chị quan tâm thì có hình thức tự tham quan.",
+      "audio": "dictation/toeic/practice-12-conversation-2/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "However",
+          "uk": "haʊˈevə",
+          "us": "haʊˈevər"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "self",
+          "uk": "self",
+          "us": "self"
+        },
+        {
+          "word": "guided",
+          "uk": "ˈɡaɪdɪd",
+          "us": "ˈɡaɪdɪd"
+        },
+        {
+          "word": "tours",
+          "uk": "tʊəz",
+          "us": "tʊrz"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách tham quan",
+      "voice": "female",
+      "english": "Is there any additional charge?",
+      "vietnamese": "Có mất thêm phí gì không?",
+      "audio": "dictation/toeic/practice-12-conversation-2/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "additional",
+          "uk": "əˈdɪʃənl",
+          "us": "əˈdɪʃənl"
+        },
+        {
+          "word": "charge",
+          "uk": "tʃɑːdʒ",
+          "us": "tʃɑːrdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "No, self-guided tours are free,",
+      "vietnamese": "Không, tự tham quan thì miễn phí,",
+      "audio": "dictation/toeic/practice-12-conversation-2/12.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "self",
+          "uk": "self",
+          "us": "self"
+        },
+        {
+          "word": "guided",
+          "uk": "ˈɡaɪdɪd",
+          "us": "ˈɡaɪdɪd"
+        },
+        {
+          "word": "tours",
+          "uk": "tʊəz",
+          "us": "tʊrz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "but you must have a smartphone or a computer.",
+      "vietnamese": "nhưng chị phải có điện thoại thông minh hoặc máy tính.",
+      "audio": "dictation/toeic/practice-12-conversation-2/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "must have",
+          "spelling": "must've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "must",
+          "uk": "mʌst",
+          "us": "mʌst"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "smartphone",
+          "uk": "ˈsmɑːtfəʊn",
+          "us": "ˈsmɑːrtfoʊn"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "computer",
+          "uk": "kəmˈpjuːtə",
+          "us": "kəmˈpjuːtər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "You can get more information from our customer service.",
+      "vietnamese": "Chị có thể hỏi thêm thông tin ở quầy chăm sóc khách hàng.",
+      "audio": "dictation/toeic/practice-12-conversation-2/14.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "customer",
+          "uk": "ˈkʌstəmə",
+          "us": "ˈkʌstəmər"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách tham quan",
+      "voice": "female",
+      "english": "Perfect. I'll look into that.",
+      "vietnamese": "Tuyệt. Tôi sẽ tìm hiểu xem.",
+      "audio": "dictation/toeic/practice-12-conversation-2/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Perfect",
+          "uk": "ˈpɜːfɪkt",
+          "us": "ˈpɝːfɪkt"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    }
+  ]
+}

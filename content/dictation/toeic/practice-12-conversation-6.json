@@ -1,0 +1,955 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 12 - Hội thoại 6",
+  "description": "Một người rủ đồng nghiệp vào câu lạc bộ bowling và chỉ đường đến sân gần nhà cô.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Hey, Amanda.",
+      "vietnamese": "Này Amanda.",
+      "audio": "dictation/toeic/practice-12-conversation-6/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hey",
+          "uk": "heɪ",
+          "us": "heɪ"
+        },
+        {
+          "word": "Amanda",
+          "uk": "əˈmændə",
+          "us": "əˈmændə"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Bella tells me you used to be the best bowler in your team back in high school.",
+      "vietnamese": "Bella kể hồi cấp ba bạn là người chơi bowling giỏi nhất đội.",
+      "audio": "dictation/toeic/practice-12-conversation-6/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Bella",
+          "uk": "ˈbelə",
+          "us": "ˈbelə"
+        },
+        {
+          "word": "tells",
+          "uk": "telz",
+          "us": "telz"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "used",
+          "uk": "juːzd",
+          "us": "juːzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "bowler",
+          "uk": "ˈbəʊlə",
+          "us": "ˈboʊlɚ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "high",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "school",
+          "uk": "skuːl",
+          "us": "skuːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Are you interested in joining our bowling club?",
+      "vietnamese": "Bạn có muốn vào câu lạc bộ bowling của bọn mình không?",
+      "audio": "dictation/toeic/practice-12-conversation-6/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "joining",
+          "uk": "ˈdʒɔɪnɪŋ",
+          "us": "ˈdʒɔɪnɪŋ"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "bowling",
+          "uk": "ˈbəʊlɪŋ",
+          "us": "ˈboʊlɪŋ"
+        },
+        {
+          "word": "club",
+          "uk": "klʌb",
+          "us": "klʌb"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "We play at the bowling center near Boyd Elementary School.",
+      "vietnamese": "Bọn mình chơi ở sân bowling gần trường tiểu học Boyd.",
+      "audio": "dictation/toeic/practice-12-conversation-6/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "center",
+          "spelling": "centre"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "play",
+          "uk": "pleɪ",
+          "us": "pleɪ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bowling",
+          "uk": "ˈbəʊlɪŋ",
+          "us": "ˈboʊlɪŋ"
+        },
+        {
+          "word": "center",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "near",
+          "uk": "nɪə",
+          "us": "nɪr"
+        },
+        {
+          "word": "Boyd",
+          "uk": "bɔɪd",
+          "us": "bɔɪd"
+        },
+        {
+          "word": "Elementary",
+          "uk": "ˌelɪˈmentri",
+          "us": "ˌelɪˈmentri"
+        },
+        {
+          "word": "School",
+          "uk": "skuːl",
+          "us": "skuːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Amanda",
+      "voice": "female",
+      "english": "Well, as much as I'd like to take you up on your offer,",
+      "vietnamese": "Ừm, dù rất muốn nhận lời,",
+      "audio": "dictation/toeic/practice-12-conversation-6/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "offer",
+          "uk": "ˈɒfə",
+          "us": "ˈɔːfər"
+        }
+      ]
+    },
+    {
+      "speaker": "Amanda",
+      "voice": "female",
+      "english": "I still have to think it over since I've just moved out recently.",
+      "vietnamese": "mình vẫn phải suy nghĩ thêm vì mình vừa chuyển nhà.",
+      "audio": "dictation/toeic/practice-12-conversation-6/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "moved",
+          "uk": "muːvd",
+          "us": "muːvd"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "recently",
+          "uk": "ˈriːsntli",
+          "us": "ˈriːsntli"
+        }
+      ]
+    },
+    {
+      "speaker": "Amanda",
+      "voice": "female",
+      "english": "That place is too far from my new home.",
+      "vietnamese": "Chỗ đó xa nhà mới của mình quá.",
+      "audio": "dictation/toeic/practice-12-conversation-6/07.mp3",
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "far",
+          "uk": "fɑː",
+          "us": "fɑːr"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "home",
+          "uk": "həʊm",
+          "us": "hoʊm"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Well, there's a bowling center affiliated with River Rock Casino near your place.",
+      "vietnamese": "À, gần chỗ bạn có một sân bowling thuộc River Rock Casino.",
+      "audio": "dictation/toeic/practice-12-conversation-6/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        },
+        {
+          "phrase": "center",
+          "spelling": "centre"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bowling",
+          "uk": "ˈbəʊlɪŋ",
+          "us": "ˈboʊlɪŋ"
+        },
+        {
+          "word": "center",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "affiliated",
+          "uk": "əˈfɪlieɪtɪd",
+          "us": "əˈfɪlieɪtɪd"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "River",
+          "uk": "ˈrɪvə",
+          "us": "ˈrɪvər"
+        },
+        {
+          "word": "Rock",
+          "uk": "rɒk",
+          "us": "rɑːk"
+        },
+        {
+          "word": "Casino",
+          "uk": "kəˈsiːnəʊ",
+          "us": "kəˈsiːnoʊ"
+        },
+        {
+          "word": "near",
+          "uk": "nɪə",
+          "us": "nɪr"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Our team can play over there.",
+      "vietnamese": "Đội mình có thể chơi ở đó.",
+      "audio": "dictation/toeic/practice-12-conversation-6/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "play",
+          "uk": "pleɪ",
+          "us": "pleɪ"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Amanda",
+      "voice": "female",
+      "english": "Oh really?",
+      "vietnamese": "Ồ thật à?",
+      "audio": "dictation/toeic/practice-12-conversation-6/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Amanda",
+      "voice": "female",
+      "english": "Is it within walking distance?",
+      "vietnamese": "Có đi bộ đến được không?",
+      "audio": "dictation/toeic/practice-12-conversation-6/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "within",
+          "uk": "wɪˈðɪn",
+          "us": "wɪˈðɪn"
+        },
+        {
+          "word": "walking",
+          "uk": "ˈwɔːkɪŋ",
+          "us": "ˈwɔːkɪŋ"
+        },
+        {
+          "word": "distance",
+          "uk": "ˈdɪstəns",
+          "us": "ˈdɪstəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Yes! The bowling center is right next to Blundell Mall.",
+      "vietnamese": "Có! Sân bowling nằm ngay cạnh Blundell Mall.",
+      "audio": "dictation/toeic/practice-12-conversation-6/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "center",
+          "spelling": "centre"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bowling",
+          "uk": "ˈbəʊlɪŋ",
+          "us": "ˈboʊlɪŋ"
+        },
+        {
+          "word": "center",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Blundell",
+          "uk": "ˈblʌndl",
+          "us": "ˈblʌndl"
+        },
+        {
+          "word": "Mall",
+          "uk": "mɔːl",
+          "us": "mɔːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Amanda",
+      "voice": "female",
+      "english": "I haven't spent enough time getting to know the neighborhood ever since I moved in.",
+      "vietnamese": "Từ lúc chuyển đến, mình chưa có nhiều thời gian tìm hiểu khu này.",
+      "audio": "dictation/toeic/practice-12-conversation-6/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "haven't",
+          "spelling": "have not"
+        },
+        {
+          "phrase": "neighborhood",
+          "spelling": "neighbourhood"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "haven't",
+          "uk": "ˈhævnt",
+          "us": "ˈhævnt"
+        },
+        {
+          "word": "spent",
+          "uk": "spent",
+          "us": "spent"
+        },
+        {
+          "word": "enough",
+          "uk": "ɪˈnʌf",
+          "us": "ɪˈnʌf"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "neighborhood",
+          "uk": "ˈneɪbəhʊd",
+          "us": "ˈneɪbərhʊd"
+        },
+        {
+          "word": "ever",
+          "uk": "ˈevə",
+          "us": "ˈevər"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "moved",
+          "uk": "muːvd",
+          "us": "muːvd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Amanda",
+      "voice": "female",
+      "english": "Is it on Amadeus Street?",
+      "vietnamese": "Có phải trên đường Amadeus không?",
+      "audio": "dictation/toeic/practice-12-conversation-6/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Amadeus",
+          "uk": "ˌæməˈdeɪəs",
+          "us": "ˌɑːməˈdeɪəs"
+        },
+        {
+          "word": "Street",
+          "uk": "striːt",
+          "us": "striːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "No, it's the grand building opposite Oakridge Convention Center.",
+      "vietnamese": "Không, đó là tòa nhà lớn đối diện Trung tâm Hội nghị Oakridge.",
+      "audio": "dictation/toeic/practice-12-conversation-6/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Center",
+          "spelling": "centre"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "grand",
+          "uk": "ɡrænd",
+          "us": "ɡrænd"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        },
+        {
+          "word": "opposite",
+          "uk": "ˈɒpəzɪt",
+          "us": "ˈɑːpəzɪt"
+        },
+        {
+          "word": "Oakridge",
+          "uk": "ˈəʊkrɪdʒ",
+          "us": "ˈoʊkrɪdʒ"
+        },
+        {
+          "word": "Convention",
+          "uk": "kənˈvenʃn",
+          "us": "kənˈvenʃn"
+        },
+        {
+          "word": "Center",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "It's facing Georgia Street.",
+      "vietnamese": "Nó quay mặt ra đường Georgia.",
+      "audio": "dictation/toeic/practice-12-conversation-6/16.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "facing",
+          "uk": "ˈfeɪsɪŋ",
+          "us": "ˈfeɪsɪŋ"
+        },
+        {
+          "word": "Georgia",
+          "uk": "ˈdʒɔːdʒə",
+          "us": "ˈdʒɔːrdʒə"
+        },
+        {
+          "word": "Street",
+          "uk": "striːt",
+          "us": "striːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Amanda",
+      "voice": "female",
+      "english": "Thanks, I think I got it.",
+      "vietnamese": "Cảm ơn nhé, chắc mình biết chỗ rồi.",
+      "audio": "dictation/toeic/practice-12-conversation-6/17.mp3",
+      "pronunciations": [
+        {
+          "word": "Thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Amanda",
+      "voice": "female",
+      "english": "We'll keep in touch.",
+      "vietnamese": "Giữ liên lạc nhé.",
+      "audio": "dictation/toeic/practice-12-conversation-6/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "touch",
+          "uk": "tʌtʃ",
+          "us": "tʌtʃ"
+        }
+      ]
+    }
+  ]
+}
