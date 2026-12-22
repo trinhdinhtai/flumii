@@ -1,0 +1,3883 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 17 - Đề 4 - Phần 1",
+  "description": "Một người đàn ông gọi đến công ty dịch vụ dọn dẹp để hỏi về các gói dọn căn hộ và đội ngũ nhân viên.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Hello, Easy Life Cleaning Services, Jacinta speaking.",
+      "vietnamese": "Xin chào, Dịch vụ Dọn dẹp Easy Life, Jacinta xin nghe.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "Easy",
+          "uk": "ˈiːzi",
+          "us": "ˈiːzi"
+        },
+        {
+          "word": "Life",
+          "uk": "laɪf",
+          "us": "laɪf"
+        },
+        {
+          "word": "Cleaning",
+          "uk": "ˈkliːnɪŋ",
+          "us": "ˈkliːnɪŋ"
+        },
+        {
+          "word": "Services",
+          "uk": "ˈsɜːvɪsɪz",
+          "us": "ˈsɝːvɪsɪz"
+        },
+        {
+          "word": "Jacinta",
+          "uk": "dʒəˈsɪntə",
+          "us": "dʒəˈsɪntə"
+        },
+        {
+          "word": "speaking",
+          "uk": "ˈspiːkɪŋ",
+          "us": "ˈspiːkɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Oh hello.",
+      "vietnamese": "À xin chào.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I'm looking for a cleaning service for my apartment,",
+      "vietnamese": "Tôi đang tìm một dịch vụ dọn dẹp cho căn hộ của mình,",
+      "audio": "dictation/ielts/cam17-test-4-part-1/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "cleaning",
+          "uk": "ˈkliːnɪŋ",
+          "us": "ˈkliːnɪŋ"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "apartment",
+          "uk": "əˈpɑːtmənt",
+          "us": "əˈpɑːrtmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "do you do domestic cleaning?",
+      "vietnamese": "bên chị có dọn nhà ở không?",
+      "audio": "dictation/ielts/cam17-test-4-part-1/04.mp3",
+      "pronunciations": [
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "domestic",
+          "uk": "dəˈmestɪk",
+          "us": "dəˈmestɪk"
+        },
+        {
+          "word": "cleaning",
+          "uk": "ˈkliːnɪŋ",
+          "us": "ˈkliːnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Sure.",
+      "vietnamese": "Có chứ.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Well, it's just a one-bedroom flat.",
+      "vietnamese": "À, chỉ là một căn hộ một phòng ngủ thôi.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "bedroom",
+          "uk": "ˈbedruːm",
+          "us": "ˈbedruːm"
+        },
+        {
+          "word": "flat",
+          "uk": "flæt",
+          "us": "flæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Do you have a basic cleaning package?",
+      "vietnamese": "Bên chị có gói dọn dẹp cơ bản không?",
+      "audio": "dictation/ielts/cam17-test-4-part-1/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "basic",
+          "uk": "ˈbeɪsɪk",
+          "us": "ˈbeɪsɪk"
+        },
+        {
+          "word": "cleaning",
+          "uk": "ˈkliːnɪŋ",
+          "us": "ˈkliːnɪŋ"
+        },
+        {
+          "word": "package",
+          "uk": "ˈpækɪdʒ",
+          "us": "ˈpækɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Yes.",
+      "vietnamese": "Có.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "For a one-bedroom flat we're probably looking at about two hours for a clean.",
+      "vietnamese": "Với căn hộ một phòng ngủ thì có lẽ mất khoảng hai tiếng cho một lần dọn.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "bedroom",
+          "uk": "ˈbedruːm",
+          "us": "ˈbedruːm"
+        },
+        {
+          "word": "flat",
+          "uk": "flæt",
+          "us": "flæt"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "probably",
+          "uk": "ˈprɒbəbli",
+          "us": "ˈprɑːbəbli"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        },
+        {
+          "word": "clean",
+          "uk": "kliːn",
+          "us": "kliːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "So we'd do a thorough clean of all surfaces in each room,",
+      "vietnamese": "Chúng tôi sẽ lau chùi kỹ mọi bề mặt trong từng phòng,",
+      "audio": "dictation/ielts/cam17-test-4-part-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "we'd",
+          "uk": "wiːd",
+          "us": "wiːd"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "thorough",
+          "uk": "ˈθʌrə",
+          "us": "ˈθɝːoʊ"
+        },
+        {
+          "word": "clean",
+          "uk": "kliːn",
+          "us": "kliːn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "surfaces",
+          "uk": "ˈsɜːfɪsɪz",
+          "us": "ˈsɝːfɪsɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "and polish them where necessary.",
+      "vietnamese": "và đánh bóng chúng ở những chỗ cần thiết.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/11.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "polish",
+          "uk": "ˈpɒlɪʃ",
+          "us": "ˈpɑːlɪʃ"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "necessary",
+          "uk": "ˈnesəsəri",
+          "us": "ˈnesəseri"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Does your apartment have carpets?",
+      "vietnamese": "Căn hộ của anh có trải thảm không?",
+      "audio": "dictation/ielts/cam17-test-4-part-1/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "apartment",
+          "uk": "əˈpɑːtmənt",
+          "us": "əˈpɑːrtmənt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "carpets",
+          "uk": "ˈkɑːpɪts",
+          "us": "ˈkɑːrpɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "No, I don't have any, but the floor would need cleaning.",
+      "vietnamese": "Không, tôi không có tấm thảm nào, nhưng sàn nhà thì cần được lau dọn.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "floor",
+          "uk": "flɔː",
+          "us": "flɔːr"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "cleaning",
+          "uk": "ˈkliːnɪŋ",
+          "us": "ˈkliːnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Of course, we'd do that in every room.",
+      "vietnamese": "Tất nhiên rồi, chúng tôi sẽ lau sàn ở mọi phòng.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "we'd",
+          "uk": "wiːd",
+          "us": "wiːd"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "And we'd do a thorough clean of the kitchen and bathroom.",
+      "vietnamese": "Và chúng tôi sẽ dọn kỹ nhà bếp và phòng tắm.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/15.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we'd",
+          "uk": "wiːd",
+          "us": "wiːd"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "thorough",
+          "uk": "ˈθʌrə",
+          "us": "ˈθɝːoʊ"
+        },
+        {
+          "word": "clean",
+          "uk": "kliːn",
+          "us": "kliːn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "kitchen",
+          "uk": "ˈkɪtʃɪn",
+          "us": "ˈkɪtʃən"
+        },
+        {
+          "word": "bathroom",
+          "uk": "ˈbɑːθruːm",
+          "us": "ˈbæθruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "OK.",
+      "vietnamese": "Được.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Then we have some additional services which you can request if you want,",
+      "vietnamese": "Ngoài ra chúng tôi còn có một số dịch vụ bổ sung mà anh có thể yêu cầu nếu muốn,",
+      "audio": "dictation/ielts/cam17-test-4-part-1/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we have",
+          "spelling": "we've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "additional",
+          "uk": "əˈdɪʃənl",
+          "us": "əˈdɪʃənl"
+        },
+        {
+          "word": "services",
+          "uk": "ˈsɜːvɪsɪz",
+          "us": "ˈsɝːvɪsɪz"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "request",
+          "uk": "rɪˈkwest",
+          "us": "rɪˈkwest"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "so for example, we can clean your oven for you every week.",
+      "vietnamese": "chẳng hạn chúng tôi có thể lau lò nướng cho anh mỗi tuần.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/18.mp3",
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "example",
+          "uk": "ɪɡˈzɑːmpl",
+          "us": "ɪɡˈzæmpl"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "clean",
+          "uk": "kliːn",
+          "us": "kliːn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "oven",
+          "uk": "ˈʌvn",
+          "us": "ˈʌvn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Actually, I hardly ever use that,",
+      "vietnamese": "Thật ra tôi hầu như chẳng bao giờ dùng đến nó,",
+      "audio": "dictation/ielts/cam17-test-4-part-1/19.mp3",
+      "pronunciations": [
+        {
+          "word": "Actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "hardly",
+          "uk": "ˈhɑːdli",
+          "us": "ˈhɑːrdli"
+        },
+        {
+          "word": "ever",
+          "uk": "ˈevə",
+          "us": "ˈevər"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "but can you do the fridge?",
+      "vietnamese": "nhưng bên chị có thể dọn tủ lạnh được không?",
+      "audio": "dictation/ielts/cam17-test-4-part-1/20.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fridge",
+          "uk": "frɪdʒ",
+          "us": "frɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Sure.",
+      "vietnamese": "Được chứ.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/21.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Would you like that done every week?",
+      "vietnamese": "Anh có muốn làm việc đó mỗi tuần không?",
+      "audio": "dictation/ielts/cam17-test-4-part-1/22.mp3",
+      "pronunciations": [
+        {
+          "word": "Would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "done",
+          "uk": "dʌn",
+          "us": "dʌn"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Yes, definitely.",
+      "vietnamese": "Có, chắc chắn rồi.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/23.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "definitely",
+          "uk": "ˈdefɪnətli",
+          "us": "ˈdefɪnətli"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "And would ironing clothes be an additional service you can do?",
+      "vietnamese": "Thế còn ủi quần áo, đó có phải là một dịch vụ bổ sung mà bên chị làm được không?",
+      "audio": "dictation/ielts/cam17-test-4-part-1/24.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "ironing",
+          "uk": "ˈaɪənɪŋ",
+          "us": "ˈaɪərnɪŋ"
+        },
+        {
+          "word": "clothes",
+          "uk": "kləʊðz",
+          "us": "kloʊðz"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "additional",
+          "uk": "əˈdɪʃənl",
+          "us": "əˈdɪʃənl"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Yes, of course.",
+      "vietnamese": "Vâng, tất nhiên rồi.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/25.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "It wouldn't be much, just my shirts for work that week.",
+      "vietnamese": "Cũng không nhiều đâu, chỉ là mấy cái áo sơ mi tôi mặc đi làm trong tuần đó thôi.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/26.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wouldn't",
+          "spelling": "would not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "wouldn't",
+          "uk": "ˈwʊdnt",
+          "us": "ˈwʊdnt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "shirts",
+          "uk": "ʃɜːts",
+          "us": "ʃɝːts"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "That's fine.",
+      "vietnamese": "Không sao cả.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/27.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "And we could also clean your microwave if you want.",
+      "vietnamese": "Và chúng tôi cũng có thể lau lò vi sóng cho anh nếu anh muốn.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/28.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "clean",
+          "uk": "kliːn",
+          "us": "kliːn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "microwave",
+          "uk": "ˈmaɪkrəweɪv",
+          "us": "ˈmaɪkrəweɪv"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "No, I wipe that out pretty regularly so there's no need for that.",
+      "vietnamese": "Không, tôi lau nó khá thường xuyên nên không cần đâu.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "wipe",
+          "uk": "waɪp",
+          "us": "waɪp"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "pretty",
+          "uk": "ˈprɪti",
+          "us": "ˈprɪti"
+        },
+        {
+          "word": "regularly",
+          "uk": "ˈreɡjələli",
+          "us": "ˈreɡjəlɚli"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "We also offer additional services that you might want a bit less often, say every month.",
+      "vietnamese": "Chúng tôi cũng có những dịch vụ bổ sung mà có thể anh sẽ muốn làm thưa hơn, chẳng hạn mỗi tháng một lần.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/30.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "offer",
+          "uk": "ˈɒfə",
+          "us": "ˈɔːfər"
+        },
+        {
+          "word": "additional",
+          "uk": "əˈdɪʃənl",
+          "us": "əˈdɪʃənl"
+        },
+        {
+          "word": "services",
+          "uk": "ˈsɜːvɪsɪz",
+          "us": "ˈsɝːvɪsɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "less",
+          "uk": "les",
+          "us": "les"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "So for example, if the inside of your windows need cleaning, we could do that.",
+      "vietnamese": "Ví dụ, nếu mặt trong cửa sổ nhà anh cần lau, chúng tôi có thể làm việc đó.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/31.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "example",
+          "uk": "ɪɡˈzɑːmpl",
+          "us": "ɪɡˈzæmpl"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "inside",
+          "uk": "ˌɪnˈsaɪd",
+          "us": "ˌɪnˈsaɪd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "windows",
+          "uk": "ˈwɪndəʊz",
+          "us": "ˈwɪndoʊz"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "cleaning",
+          "uk": "ˈkliːnɪŋ",
+          "us": "ˈkliːnɪŋ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Yes, that'd be good.",
+      "vietnamese": "Vâng, thế thì tốt.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/32.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "that'd",
+          "uk": "ˈðætəd",
+          "us": "ˈðætəd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I'm on the fifteenth floor, so the outside gets done regularly by specialists,",
+      "vietnamese": "Tôi ở tầng mười lăm, nên mặt ngoài thường xuyên được các thợ chuyên nghiệp lau,",
+      "audio": "dictation/ielts/cam17-test-4-part-1/33.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "fifteenth",
+          "spelling": "15th"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fifteenth",
+          "uk": "ˌfɪfˈtiːnθ",
+          "us": "ˌfɪfˈtiːnθ"
+        },
+        {
+          "word": "floor",
+          "uk": "flɔː",
+          "us": "flɔːr"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "outside",
+          "uk": "ˌaʊtˈsaɪd",
+          "us": "ˌaʊtˈsaɪd"
+        },
+        {
+          "word": "gets",
+          "uk": "ɡets",
+          "us": "ɡets"
+        },
+        {
+          "word": "done",
+          "uk": "dʌn",
+          "us": "dʌn"
+        },
+        {
+          "word": "regularly",
+          "uk": "ˈreɡjələli",
+          "us": "ˈreɡjəlɚli"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "specialists",
+          "uk": "ˈspeʃəlɪsts",
+          "us": "ˈspeʃəlɪsts"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "but the inside does get a bit grubby.",
+      "vietnamese": "nhưng mặt trong thì đúng là hơi bẩn.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/34.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "inside",
+          "uk": "ˌɪnˈsaɪd",
+          "us": "ˌɪnˈsaɪd"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "grubby",
+          "uk": "ˈɡrʌbi",
+          "us": "ˈɡrʌbi"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "And we could arrange for your curtains to get cleaned if necessary.",
+      "vietnamese": "Và chúng tôi có thể sắp xếp giặt rèm cửa cho anh nếu cần.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/35.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "arrange",
+          "uk": "əˈreɪndʒ",
+          "us": "əˈreɪndʒ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "curtains",
+          "uk": "ˈkɜːtnz",
+          "us": "ˈkɝːtnz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "cleaned",
+          "uk": "kliːnd",
+          "us": "kliːnd"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "necessary",
+          "uk": "ˈnesəsəri",
+          "us": "ˈnesəseri"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "No, they're OK.",
+      "vietnamese": "Không, rèm vẫn ổn.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/36.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "But would you be able to do something about the balcony?",
+      "vietnamese": "Nhưng bên chị có thể làm gì đó với cái ban công không?",
+      "audio": "dictation/ielts/cam17-test-4-part-1/37.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "balcony",
+          "uk": "ˈbælkəni",
+          "us": "ˈbælkəni"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "It's quite small and I don't use it much,",
+      "vietnamese": "Nó khá nhỏ và tôi không dùng nhiều,",
+      "audio": "dictation/ielts/cam17-test-4-part-1/38.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "small",
+          "uk": "smɔːl",
+          "us": "smɑːl"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "but it could do with a wash every month or so.",
+      "vietnamese": "nhưng cũng nên được rửa khoảng mỗi tháng một lần.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/39.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "wash",
+          "uk": "wɒʃ",
+          "us": "wɑːʃ"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Yes, we can get the pressure washer onto that.",
+      "vietnamese": "Được, chúng tôi có thể dùng máy phun áp lực để rửa nó.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/40.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "pressure",
+          "uk": "ˈpreʃə",
+          "us": "ˈpreʃər"
+        },
+        {
+          "word": "washer",
+          "uk": "ˈwɒʃə",
+          "us": "ˈwɑːʃər"
+        },
+        {
+          "word": "onto",
+          "uk": "ˈɒntə",
+          "us": "ˈɑːntə"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Now if you're interested,",
+      "vietnamese": "Còn nếu anh quan tâm,",
+      "audio": "dictation/ielts/cam17-test-4-part-1/41.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "we do offer some other possibilities to do with general maintenance.",
+      "vietnamese": "chúng tôi cũng có một số dịch vụ khác liên quan đến bảo trì nói chung.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/42.mp3",
+      "pronunciations": [
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "offer",
+          "uk": "ˈɒfə",
+          "us": "ˈɔːfər"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "possibilities",
+          "uk": "ˌpɒsəˈbɪlətiz",
+          "us": "ˌpɑːsəˈbɪlətiz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "general",
+          "uk": "ˈdʒenrəl",
+          "us": "ˈdʒenrəl"
+        },
+        {
+          "word": "maintenance",
+          "uk": "ˈmeɪntənəns",
+          "us": "ˈmeɪntənəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "For example, if you have a problem with water and you need a plumber in a hurry,",
+      "vietnamese": "Ví dụ, nếu anh gặp sự cố về nước và cần thợ sửa ống nước gấp,",
+      "audio": "dictation/ielts/cam17-test-4-part-1/43.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "example",
+          "uk": "ɪɡˈzɑːmpl",
+          "us": "ɪɡˈzæmpl"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "water",
+          "uk": "ˈwɔːtə",
+          "us": "ˈwɑːt̬ɚ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "plumber",
+          "uk": "ˈplʌmə",
+          "us": "ˈplʌmər"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "hurry",
+          "uk": "ˈhʌri",
+          "us": "ˈhɝːi"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "we can put you in touch with a reliable one who can come out straightaway.",
+      "vietnamese": "chúng tôi có thể giới thiệu cho anh một người đáng tin cậy có thể đến ngay lập tức.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/44.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "touch",
+          "uk": "tʌtʃ",
+          "us": "tʌtʃ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "reliable",
+          "uk": "rɪˈlaɪəbl",
+          "us": "rɪˈlaɪəbl"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "straightaway",
+          "uk": "ˌstreɪtəˈweɪ",
+          "us": "ˌstreɪtəˈweɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "And the same thing if you need an electrician.",
+      "vietnamese": "Và tương tự nếu anh cần thợ điện.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/45.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "electrician",
+          "uk": "ɪˌlekˈtrɪʃn",
+          "us": "ɪˌlekˈtrɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Right. That's good to know.",
+      "vietnamese": "Vâng. Biết vậy thật tốt.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/46.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I've only just moved here so I don't have any of those sorts of contacts.",
+      "vietnamese": "Tôi mới chuyển đến đây nên chưa có số liên lạc của những người như thế.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/47.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        },
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "moved",
+          "uk": "muːvd",
+          "us": "muːvd"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "sorts",
+          "uk": "sɔːts",
+          "us": "sɔːrts"
+        },
+        {
+          "word": "contacts",
+          "uk": "ˈkɒntækts",
+          "us": "ˈkɑːntækts"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "And I don't know if this is of interest to you,",
+      "vietnamese": "Và tôi không biết anh có quan tâm không,",
+      "audio": "dictation/ielts/cam17-test-4-part-1/48.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "interest",
+          "uk": "ˈɪntrəst",
+          "us": "ˈɪntrəst"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "but we also offer a special vacuum cleaning system",
+      "vietnamese": "nhưng chúng tôi cũng có một hệ thống hút bụi đặc biệt",
+      "audio": "dictation/ielts/cam17-test-4-part-1/49.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "offer",
+          "uk": "ˈɒfə",
+          "us": "ˈɔːfər"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "special",
+          "uk": "ˈspeʃl",
+          "us": "ˈspeʃl"
+        },
+        {
+          "word": "vacuum",
+          "uk": "ˈvækjuːm",
+          "us": "ˈvækjuːm"
+        },
+        {
+          "word": "cleaning",
+          "uk": "ˈkliːnɪŋ",
+          "us": "ˈkliːnɪŋ"
+        },
+        {
+          "word": "system",
+          "uk": "ˈsɪstəm",
+          "us": "ˈsɪstəm"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "which can improve the indoor air quality of your home by capturing up to 99% of all the dust in the air.",
+      "vietnamese": "có thể cải thiện chất lượng không khí trong nhà anh bằng cách giữ lại đến 99% bụi trong không khí.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/50.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "99%",
+          "spelling": "99 percent"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "improve",
+          "uk": "ɪmˈpruːv",
+          "us": "ɪmˈpruːv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "indoor",
+          "uk": "ˈɪndɔː",
+          "us": "ˈɪndɔːr"
+        },
+        {
+          "word": "air",
+          "uk": "eə",
+          "us": "er"
+        },
+        {
+          "word": "quality",
+          "uk": "ˈkwɒləti",
+          "us": "ˈkwɑːləti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "home",
+          "uk": "həʊm",
+          "us": "hoʊm"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "capturing",
+          "uk": "ˈkæptʃərɪŋ",
+          "us": "ˈkæptʃərɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "dust",
+          "uk": "dʌst",
+          "us": "dʌst"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "So if you're troubled by allergies, this can make a big difference.",
+      "vietnamese": "Nên nếu anh bị dị ứng làm phiền, cái này có thể tạo ra khác biệt lớn.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/51.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "troubled",
+          "uk": "ˈtrʌbld",
+          "us": "ˈtrʌbld"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "allergies",
+          "uk": "ˈælədʒiz",
+          "us": "ˈælərdʒiz"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "big",
+          "uk": "bɪɡ",
+          "us": "bɪɡ"
+        },
+        {
+          "word": "difference",
+          "uk": "ˈdɪfrəns",
+          "us": "ˈdɪfrəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Right. In fact, I don't have that sort of problem, but I'll bear it in mind.",
+      "vietnamese": "Vâng. Thật ra tôi không gặp vấn đề đó, nhưng tôi sẽ ghi nhớ.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/52.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        },
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "fact",
+          "uk": "fækt",
+          "us": "fækt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "sort",
+          "uk": "sɔːt",
+          "us": "sɔːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "bear",
+          "uk": "beə",
+          "us": "ber"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "mind",
+          "uk": "maɪnd",
+          "us": "maɪnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Now can you tell me a bit about your cleaning staff?",
+      "vietnamese": "Giờ chị có thể kể cho tôi một chút về nhân viên dọn dẹp bên chị không?",
+      "audio": "dictation/ielts/cam17-test-4-part-1/53.mp3",
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "cleaning",
+          "uk": "ˈkliːnɪŋ",
+          "us": "ˈkliːnɪŋ"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Of course.",
+      "vietnamese": "Tất nhiên rồi.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/54.mp3",
+      "pronunciations": [
+        {
+          "word": "Of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "So all our cleaners are very carefully selected.",
+      "vietnamese": "Tất cả nhân viên dọn dẹp của chúng tôi đều được tuyển chọn rất kỹ lưỡng.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/55.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "cleaners",
+          "uk": "ˈkliːnəz",
+          "us": "ˈkliːnərz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "carefully",
+          "uk": "ˈkeəfəli",
+          "us": "ˈkerfəli"
+        },
+        {
+          "word": "selected",
+          "uk": "sɪˈlektɪd",
+          "us": "sɪˈlektɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "When they apply to us, they have to undergo a security check with the police",
+      "vietnamese": "Khi nộp đơn vào công ty, họ phải trải qua kiểm tra an ninh với cảnh sát",
+      "audio": "dictation/ielts/cam17-test-4-part-1/56.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they have",
+          "spelling": "they've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "apply",
+          "uk": "əˈplaɪ",
+          "us": "əˈplaɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "undergo",
+          "uk": "ˌʌndəˈɡəʊ",
+          "us": "ˌʌndərˈɡoʊ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "security",
+          "uk": "sɪˈkjʊərəti",
+          "us": "səˈkjʊrəti"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "police",
+          "uk": "pəˈliːs",
+          "us": "pəˈliːs"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "to make sure they don't have any sort of criminal background,",
+      "vietnamese": "để chắc chắn rằng họ không có bất kỳ tiền án tiền sự nào,",
+      "audio": "dictation/ielts/cam17-test-4-part-1/57.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "sort",
+          "uk": "sɔːt",
+          "us": "sɔːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "criminal",
+          "uk": "ˈkrɪmɪnl",
+          "us": "ˈkrɪmɪnl"
+        },
+        {
+          "word": "background",
+          "uk": "ˈbækɡraʊnd",
+          "us": "ˈbækɡraʊnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "and, of course, they have to provide references as well.",
+      "vietnamese": "và tất nhiên họ cũng phải cung cấp thư giới thiệu.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/58.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they have",
+          "spelling": "they've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "provide",
+          "uk": "prəˈvaɪd",
+          "us": "prəˈvaɪd"
+        },
+        {
+          "word": "references",
+          "uk": "ˈrefrənsɪz",
+          "us": "ˈrefrənsɪz"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Then if we think they might be suitable for the job, we give them training for it.",
+      "vietnamese": "Sau đó nếu chúng tôi thấy họ có thể phù hợp với công việc, chúng tôi sẽ đào tạo họ.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/59.mp3",
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "suitable",
+          "uk": "ˈsuːtəbl",
+          "us": "ˈsuːtəbl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "job",
+          "uk": "dʒɒb",
+          "us": "dʒɑːb"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "That lasts for two weeks so it's very thorough,",
+      "vietnamese": "Khóa đào tạo kéo dài hai tuần nên rất kỹ lưỡng,",
+      "audio": "dictation/ielts/cam17-test-4-part-1/60.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "lasts",
+          "uk": "lɑːsts",
+          "us": "læsts"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "weeks",
+          "uk": "wiːks",
+          "us": "wiːks"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "thorough",
+          "uk": "ˈθʌrə",
+          "us": "ˈθɝːoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "and at the end of it, they have a test.",
+      "vietnamese": "và cuối khóa họ phải làm một bài kiểm tra.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/61.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they have",
+          "spelling": "they've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "test",
+          "uk": "test",
+          "us": "test"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "If they pass that, we take them on,",
+      "vietnamese": "Nếu họ đạt, chúng tôi sẽ nhận họ vào làm,",
+      "audio": "dictation/ielts/cam17-test-4-part-1/62.mp3",
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "pass",
+          "uk": "pɑːs",
+          "us": "pæs"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "but we monitor them very carefully,",
+      "vietnamese": "nhưng chúng tôi theo dõi họ rất sát sao,",
+      "audio": "dictation/ielts/cam17-test-4-part-1/63.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "monitor",
+          "uk": "ˈmɒnɪtə",
+          "us": "ˈmɑːnɪtɚ"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "carefully",
+          "uk": "ˈkeəfəli",
+          "us": "ˈkerfəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "we ask all our clients to complete a review of their performance after every visit and to email it to us.",
+      "vietnamese": "chúng tôi đề nghị mọi khách hàng điền một bản đánh giá về công việc của họ sau mỗi lần đến và gửi email cho chúng tôi.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/64.mp3",
+      "pronunciations": [
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "clients",
+          "uk": "ˈklaɪənts",
+          "us": "ˈklaɪənts"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "complete",
+          "uk": "kəmˈpliːt",
+          "us": "kəmˈpliːt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "review",
+          "uk": "rɪˈvjuː",
+          "us": "rɪˈvjuː"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "performance",
+          "uk": "pəˈfɔːməns",
+          "us": "pərˈfɔːrməns"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "visit",
+          "uk": "ˈvɪzɪt",
+          "us": "ˈvɪzɪt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "So we can pick up any problems straightaway and deal with them.",
+      "vietnamese": "Nhờ vậy chúng tôi có thể phát hiện mọi vấn đề ngay lập tức và xử lý chúng.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/65.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "pick",
+          "uk": "pɪk",
+          "us": "pɪk"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "problems",
+          "uk": "ˈprɒbləmz",
+          "us": "ˈprɑːbləmz"
+        },
+        {
+          "word": "straightaway",
+          "uk": "ˌstreɪtəˈweɪ",
+          "us": "ˌstreɪtəˈweɪ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "deal",
+          "uk": "diːl",
+          "us": "diːl"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "OK, well that all sounds good.",
+      "vietnamese": "Vâng, nghe đều ổn cả.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/66.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "And will I always have the same cleaner?",
+      "vietnamese": "Và tôi có luôn được cùng một người dọn dẹp không?",
+      "audio": "dictation/ielts/cam17-test-4-part-1/67.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "cleaner",
+          "uk": "ˈkliːnə",
+          "us": "ˈkliːnər"
+        }
+      ]
+    },
+    {
+      "speaker": "Jacinta",
+      "voice": "female",
+      "english": "Yes, we do our best to organise it that way, and we usually manage it.",
+      "vietnamese": "Có, chúng tôi cố gắng hết sức để sắp xếp như vậy, và thường thì chúng tôi làm được.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/68.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "organise",
+          "spelling": "organize"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "organise",
+          "uk": "ˈɔːɡənaɪz",
+          "us": "ˈɔːrɡənaɪz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "usually",
+          "uk": "ˈjuːʒuəli",
+          "us": "ˈjuːʒuəli"
+        },
+        {
+          "word": "manage",
+          "uk": "ˈmænɪdʒ",
+          "us": "ˈmænɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Good. That's fine.",
+      "vietnamese": "Tốt. Vậy là ổn.",
+      "audio": "dictation/ielts/cam17-test-4-part-1/69.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Right, so I'd like to go ahead and...",
+      "vietnamese": "Được rồi, vậy tôi muốn tiến hành và...",
+      "audio": "dictation/ielts/cam17-test-4-part-1/70.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "ahead",
+          "uk": "əˈhed",
+          "us": "əˈhed"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        }
+      ]
+    }
+  ]
+}
