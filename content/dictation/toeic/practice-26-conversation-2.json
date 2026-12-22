@@ -1,0 +1,648 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 26 - Hội thoại 2",
+  "description": "Một khách gọi đến công ty dọn dẹp để hỏi giá dọn căn hộ một phòng ngủ.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Sabrina",
+      "voice": "female",
+      "english": "Good afternoon, Green Clean Services. This is Sabrina speaking.",
+      "vietnamese": "Chào buổi chiều, Green Clean Services xin nghe. Tôi là Sabrina.",
+      "audio": "dictation/toeic/practice-26-conversation-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        },
+        {
+          "word": "Green",
+          "uk": "ɡriːn",
+          "us": "ɡriːn"
+        },
+        {
+          "word": "Clean",
+          "uk": "kliːn",
+          "us": "kliːn"
+        },
+        {
+          "word": "Services",
+          "uk": "ˈsɜːvɪsɪz",
+          "us": "ˈsɝːvɪsɪz"
+        },
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Sabrina",
+          "uk": "səˈbriːnə",
+          "us": "səˈbriːnə"
+        },
+        {
+          "word": "speaking",
+          "uk": "ˈspiːkɪŋ",
+          "us": "ˈspiːkɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Sabrina",
+      "voice": "female",
+      "english": "How can I assist you today?",
+      "vietnamese": "Hôm nay tôi có thể giúp gì cho anh?",
+      "audio": "dictation/toeic/practice-26-conversation-2/02.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "assist",
+          "uk": "əˈsɪst",
+          "us": "əˈsɪst"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Hi, I'm looking to get a quote for having my apartment cleaned.",
+      "vietnamese": "Chào chị, tôi muốn hỏi báo giá dọn dẹp căn hộ của tôi.",
+      "audio": "dictation/toeic/practice-26-conversation-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "quote",
+          "uk": "kwəʊt",
+          "us": "kwoʊt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "having",
+          "uk": "ˈhævɪŋ",
+          "us": "ˈhævɪŋ"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "apartment",
+          "uk": "əˈpɑːtmənt",
+          "us": "əˈpɑːrtmənt"
+        },
+        {
+          "word": "cleaned",
+          "uk": "kliːnd",
+          "us": "kliːnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Could you tell me what your rates are?",
+      "vietnamese": "Chị cho tôi biết giá bên chị được không?",
+      "audio": "dictation/toeic/practice-26-conversation-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "rates",
+          "uk": "reɪts",
+          "us": "reɪts"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Sabrina",
+      "voice": "female",
+      "english": "Sure!",
+      "vietnamese": "Dạ được!",
+      "audio": "dictation/toeic/practice-26-conversation-2/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Sabrina",
+      "voice": "female",
+      "english": "Our pricing depends on the number of rooms and the level of cleaning you'd like:",
+      "vietnamese": "Giá của chúng tôi tùy vào số phòng và mức độ dọn dẹp anh muốn:",
+      "audio": "dictation/toeic/practice-26-conversation-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "pricing",
+          "uk": "ˈpraɪsɪŋ",
+          "us": "ˈpraɪsɪŋ"
+        },
+        {
+          "word": "depends",
+          "uk": "dɪˈpendz",
+          "us": "dɪˈpendz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "rooms",
+          "uk": "ruːmz",
+          "us": "ruːmz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "level",
+          "uk": "ˈlevl",
+          "us": "ˈlevl"
+        },
+        {
+          "word": "cleaning",
+          "uk": "ˈkliːnɪŋ",
+          "us": "ˈkliːnɪŋ"
+        },
+        {
+          "word": "you'd",
+          "uk": "juːd",
+          "us": "juːd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Sabrina",
+      "voice": "female",
+      "english": "basic, deep, or custom.",
+      "vietnamese": "cơ bản, kỹ lưỡng, hoặc theo yêu cầu.",
+      "audio": "dictation/toeic/practice-26-conversation-2/07.mp3",
+      "pronunciations": [
+        {
+          "word": "basic",
+          "uk": "ˈbeɪsɪk",
+          "us": "ˈbeɪsɪk"
+        },
+        {
+          "word": "deep",
+          "uk": "diːp",
+          "us": "diːp"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "custom",
+          "uk": "ˈkʌstəm",
+          "us": "ˈkʌstəm"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I'd say a basic clean should be fine.",
+      "vietnamese": "Tôi nghĩ dọn cơ bản là được.",
+      "audio": "dictation/toeic/practice-26-conversation-2/08.mp3",
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "basic",
+          "uk": "ˈbeɪsɪk",
+          "us": "ˈbeɪsɪk"
+        },
+        {
+          "word": "clean",
+          "uk": "kliːn",
+          "us": "kliːn"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "It's a one-bedroom place.",
+      "vietnamese": "Nhà tôi chỉ có một phòng ngủ.",
+      "audio": "dictation/toeic/practice-26-conversation-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "bedroom",
+          "uk": "ˈbedruːm",
+          "us": "ˈbedruːm"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Sabrina",
+      "voice": "female",
+      "english": "Great, for a one-bedroom apartment with basic cleaning, it's typically around $80.",
+      "vietnamese": "Tốt quá, với căn hộ một phòng ngủ dọn cơ bản thì thường khoảng 80 đô.",
+      "audio": "dictation/toeic/practice-26-conversation-2/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$80",
+          "spelling": "80 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "bedroom",
+          "uk": "ˈbedruːm",
+          "us": "ˈbedruːm"
+        },
+        {
+          "word": "apartment",
+          "uk": "əˈpɑːtmənt",
+          "us": "əˈpɑːrtmənt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "basic",
+          "uk": "ˈbeɪsɪk",
+          "us": "ˈbeɪsɪk"
+        },
+        {
+          "word": "cleaning",
+          "uk": "ˈkliːnɪŋ",
+          "us": "ˈkliːnɪŋ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "typically",
+          "uk": "ˈtɪpɪkli",
+          "us": "ˈtɪpɪkli"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Sabrina",
+      "voice": "female",
+      "english": "Would you like to schedule a time?",
+      "vietnamese": "Anh có muốn đặt lịch luôn không?",
+      "audio": "dictation/toeic/practice-26-conversation-2/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Not just yet.",
+      "vietnamese": "Chưa đâu.",
+      "audio": "dictation/toeic/practice-26-conversation-2/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "yet",
+          "uk": "jet",
+          "us": "jet"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I'll need to double-check my schedule and call you back later today.",
+      "vietnamese": "Tôi cần xem lại lịch rồi gọi lại cho chị trong hôm nay.",
+      "audio": "dictation/toeic/practice-26-conversation-2/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "double",
+          "uk": "ˈdʌbl",
+          "us": "ˈdʌbl"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "call",
+          "uk": "kɔːl",
+          "us": "kɑːl"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    }
+  ]
+}

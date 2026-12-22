@@ -1,0 +1,696 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 26 - Hội thoại 1",
+  "description": "Một khách nhận phòng khách sạn, xin đổi sang phòng nhìn ra thành phố và hỏi về Wi-Fi.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Ông Thomas",
+      "voice": "male",
+      "english": "Hi, I'd like to check in.",
+      "vietnamese": "Chào cô, tôi muốn nhận phòng.",
+      "audio": "dictation/toeic/practice-26-conversation-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Ông Thomas",
+      "voice": "male",
+      "english": "I have a reservation under the name Thomas.",
+      "vietnamese": "Tôi có đặt phòng dưới tên Thomas.",
+      "audio": "dictation/toeic/practice-26-conversation-1/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "reservation",
+          "uk": "ˌrezəˈveɪʃn",
+          "us": "ˌrezərˈveɪʃn"
+        },
+        {
+          "word": "under",
+          "uk": "ˈʌndə",
+          "us": "ˈʌndɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "Thomas",
+          "uk": "ˈtɒməs",
+          "us": "ˈtɑːməs"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Welcome, Mr. Thomas! Let me pull up your reservation.",
+      "vietnamese": "Chào mừng ông Thomas! Để tôi mở thông tin đặt phòng của ông.",
+      "audio": "dictation/toeic/practice-26-conversation-1/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "Mr",
+          "uk": "ˈmɪstə",
+          "us": "ˈmɪstɚ"
+        },
+        {
+          "word": "Thomas",
+          "uk": "ˈtɒməs",
+          "us": "ˈtɑːməs"
+        },
+        {
+          "word": "Let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "pull",
+          "uk": "pʊl",
+          "us": "pʊl"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "reservation",
+          "uk": "ˌrezəˈveɪʃn",
+          "us": "ˌrezərˈveɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Looks like you've booked a queen room for three nights.",
+      "vietnamese": "Có vẻ ông đã đặt một phòng giường queen trong ba đêm.",
+      "audio": "dictation/toeic/practice-26-conversation-1/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you've",
+          "spelling": "you have"
+        },
+        {
+          "phrase": "three",
+          "spelling": "3"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Looks",
+          "uk": "lʊks",
+          "us": "lʊks"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "booked",
+          "uk": "bʊkt",
+          "us": "bʊkt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "queen",
+          "uk": "kwiːn",
+          "us": "kwiːn"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "nights",
+          "uk": "naɪts",
+          "us": "naɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Ông Thomas",
+      "voice": "male",
+      "english": "That's right.",
+      "vietnamese": "Đúng vậy.",
+      "audio": "dictation/toeic/practice-26-conversation-1/05.mp3",
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Ông Thomas",
+      "voice": "male",
+      "english": "Is it possible to get a room with a city view?",
+      "vietnamese": "Tôi có thể lấy phòng nhìn ra thành phố được không?",
+      "audio": "dictation/toeic/practice-26-conversation-1/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "possible",
+          "uk": "ˈpɒsəbl",
+          "us": "ˈpɑːsəbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "view",
+          "uk": "vjuː",
+          "us": "vjuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "I can arrange that.",
+      "vietnamese": "Tôi có thể sắp xếp được.",
+      "audio": "dictation/toeic/practice-26-conversation-1/07.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "arrange",
+          "uk": "əˈreɪndʒ",
+          "us": "əˈreɪndʒ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "We have a room on the tenth floor with a nice view of downtown.",
+      "vietnamese": "Chúng tôi có một phòng ở tầng mười với tầm nhìn đẹp ra trung tâm thành phố.",
+      "audio": "dictation/toeic/practice-26-conversation-1/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We have",
+          "spelling": "We've"
+        },
+        {
+          "phrase": "tenth",
+          "spelling": "10th"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "tenth",
+          "uk": "tenθ",
+          "us": "tenθ"
+        },
+        {
+          "word": "floor",
+          "uk": "flɔː",
+          "us": "flɔːr"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "nice",
+          "uk": "naɪs",
+          "us": "naɪs"
+        },
+        {
+          "word": "view",
+          "uk": "vjuː",
+          "us": "vjuː"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "downtown",
+          "uk": "ˌdaʊnˈtaʊn",
+          "us": "ˌdaʊnˈtaʊn"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Will that work?",
+      "vietnamese": "Như vậy được không ạ?",
+      "audio": "dictation/toeic/practice-26-conversation-1/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Ông Thomas",
+      "voice": "male",
+      "english": "Sounds perfect.",
+      "vietnamese": "Nghe tuyệt lắm.",
+      "audio": "dictation/toeic/practice-26-conversation-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "perfect",
+          "uk": "ˈpɜːfɪkt",
+          "us": "ˈpɝːfɪkt"
+        }
+      ]
+    },
+    {
+      "speaker": "Ông Thomas",
+      "voice": "male",
+      "english": "What's the Wi-Fi situation here?",
+      "vietnamese": "Wi-Fi ở đây thế nào?",
+      "audio": "dictation/toeic/practice-26-conversation-1/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "What's",
+          "spelling": "What is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "What's",
+          "uk": "wɒts",
+          "us": "wʌts"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Wi",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "Fi",
+          "uk": "faɪ",
+          "us": "faɪ"
+        },
+        {
+          "word": "situation",
+          "uk": "ˌsɪtʃuˈeɪʃn",
+          "us": "ˌsɪtʃuˈeɪʃn"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "We offer free high-speed Wi-Fi.",
+      "vietnamese": "Chúng tôi có Wi-Fi tốc độ cao miễn phí.",
+      "audio": "dictation/toeic/practice-26-conversation-1/12.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "offer",
+          "uk": "ˈɒfə",
+          "us": "ˈɔːfər"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        },
+        {
+          "word": "high",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "speed",
+          "uk": "spiːd",
+          "us": "spiːd"
+        },
+        {
+          "word": "Wi",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "Fi",
+          "uk": "faɪ",
+          "us": "faɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "Just use your room number to connect.",
+      "vietnamese": "Ông chỉ cần dùng số phòng để kết nối.",
+      "audio": "dictation/toeic/practice-26-conversation-1/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "connect",
+          "uk": "kəˈnekt",
+          "us": "kəˈnekt"
+        }
+      ]
+    },
+    {
+      "speaker": "Lễ tân",
+      "voice": "female",
+      "english": "If you're all set, I'll just need an ID and credit card to complete your check-in.",
+      "vietnamese": "Nếu ông đã sẵn sàng, tôi chỉ cần giấy tờ tùy thân và thẻ tín dụng để hoàn tất thủ tục nhận phòng.",
+      "audio": "dictation/toeic/practice-26-conversation-1/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        },
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "ID",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "credit",
+          "uk": "ˈkredɪt",
+          "us": "ˈkredɪt"
+        },
+        {
+          "word": "card",
+          "uk": "kɑːd",
+          "us": "kɑːrd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "complete",
+          "uk": "kəmˈpliːt",
+          "us": "kəmˈpliːt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    }
+  ]
+}
