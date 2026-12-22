@@ -1,0 +1,781 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 19 - Hội thoại 7",
+  "description": "Hai đồng nghiệp bàn việc nhà kho quá chật và nên xây thêm kho mới.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "Have you noticed that pallet movements have become very restricted?",
+      "vietnamese": "Chị có để ý việc di chuyển pallet đã trở nên rất khó khăn không?",
+      "audio": "dictation/toeic/practice-19-conversation-7/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "noticed",
+          "uk": "ˈnəʊtɪst",
+          "us": "ˈnoʊtɪst"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "pallet",
+          "uk": "ˈpælɪt",
+          "us": "ˈpælɪt"
+        },
+        {
+          "word": "movements",
+          "uk": "ˈmuːvmənts",
+          "us": "ˈmuːvmənts"
+        },
+        {
+          "word": "become",
+          "uk": "bɪˈkʌm",
+          "us": "bɪˈkʌm"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "restricted",
+          "uk": "rɪˈstrɪktɪd",
+          "us": "rɪˈstrɪktɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "Our current warehouse doesn't have enough space.",
+      "vietnamese": "Nhà kho hiện tại của mình không đủ chỗ.",
+      "audio": "dictation/toeic/practice-19-conversation-7/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "doesn't",
+          "spelling": "does not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "current",
+          "uk": "ˈkʌrənt",
+          "us": "ˈkɝːənt"
+        },
+        {
+          "word": "warehouse",
+          "uk": "ˈweəhaʊs",
+          "us": "ˈwerhaʊs"
+        },
+        {
+          "word": "doesn't",
+          "uk": "ˈdʌznt",
+          "us": "ˈdʌzənt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "enough",
+          "uk": "ɪˈnʌf",
+          "us": "ɪˈnʌf"
+        },
+        {
+          "word": "space",
+          "uk": "speɪs",
+          "us": "speɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "You don't say.",
+      "vietnamese": "Còn phải nói.",
+      "audio": "dictation/toeic/practice-19-conversation-7/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Lately, moving and replenishing pallets have been a hassle.",
+      "vietnamese": "Dạo này việc di chuyển và bổ sung pallet rất phiền phức.",
+      "audio": "dictation/toeic/practice-19-conversation-7/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Lately",
+          "uk": "ˈleɪtli",
+          "us": "ˈleɪtli"
+        },
+        {
+          "word": "moving",
+          "uk": "ˈmuːvɪŋ",
+          "us": "ˈmuːvɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "replenishing",
+          "uk": "rɪˈplenɪʃɪŋ",
+          "us": "rɪˈplenɪʃɪŋ"
+        },
+        {
+          "word": "pallets",
+          "uk": "ˈpælɪts",
+          "us": "ˈpælɪts"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "hassle",
+          "uk": "ˈhæsl",
+          "us": "ˈhæsl"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "I'm afraid the added cost is going to take its toll on the company.",
+      "vietnamese": "Tôi e là chi phí phát sinh sẽ ảnh hưởng nặng đến công ty.",
+      "audio": "dictation/toeic/practice-19-conversation-7/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        },
+        {
+          "phrase": "company",
+          "spelling": "Co"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "afraid",
+          "uk": "əˈfreɪd",
+          "us": "əˈfreɪd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "added",
+          "uk": "ˈædɪd",
+          "us": "ˈædɪd"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "toll",
+          "uk": "təʊl",
+          "us": "toʊl"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "Are you suggesting that we build another storage facility?",
+      "vietnamese": "Chị đang đề xuất mình xây thêm một kho chứa hàng à?",
+      "audio": "dictation/toeic/practice-19-conversation-7/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "suggesting",
+          "uk": "səˈdʒestɪŋ",
+          "us": "səɡˈdʒestɪŋ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "build",
+          "uk": "bɪld",
+          "us": "bɪld"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "storage",
+          "uk": "ˈstɔːrɪdʒ",
+          "us": "ˈstɔːrɪdʒ"
+        },
+        {
+          "word": "facility",
+          "uk": "fəˈsɪləti",
+          "us": "fəˈsɪləti"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "What about adding pallet rack shelves?",
+      "vietnamese": "Thế còn lắp thêm giá kệ pallet thì sao?",
+      "audio": "dictation/toeic/practice-19-conversation-7/07.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "adding",
+          "uk": "ˈædɪŋ",
+          "us": "ˈædɪŋ"
+        },
+        {
+          "word": "pallet",
+          "uk": "ˈpælɪt",
+          "us": "ˈpælɪt"
+        },
+        {
+          "word": "rack",
+          "uk": "ræk",
+          "us": "ræk"
+        },
+        {
+          "word": "shelves",
+          "uk": "ʃelvz",
+          "us": "ʃelvz"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Given the expected rise in the number of orders this year,",
+      "vietnamese": "Với số đơn hàng dự kiến tăng trong năm nay,",
+      "audio": "dictation/toeic/practice-19-conversation-7/08.mp3",
+      "pronunciations": [
+        {
+          "word": "Given",
+          "uk": "ˈɡɪvn",
+          "us": "ˈɡɪvn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "expected",
+          "uk": "ɪkˈspektɪd",
+          "us": "ɪkˈspektɪd"
+        },
+        {
+          "word": "rise",
+          "uk": "raɪz",
+          "us": "raɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "orders",
+          "uk": "ˈɔːdəz",
+          "us": "ˈɔːrdərz"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "I think a new building is our only option.",
+      "vietnamese": "tôi nghĩ xây tòa nhà mới là lựa chọn duy nhất.",
+      "audio": "dictation/toeic/practice-19-conversation-7/09.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "option",
+          "uk": "ˈɒpʃn",
+          "us": "ˈɑːpʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "But we should consult with the manager to determine the appropriate building size.",
+      "vietnamese": "Nhưng mình nên hỏi ý kiến quản lý để xác định quy mô tòa nhà phù hợp.",
+      "audio": "dictation/toeic/practice-19-conversation-7/10.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "consult",
+          "uk": "kənˈsʌlt",
+          "us": "kənˈsʌlt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "manager",
+          "uk": "ˈmænɪdʒə",
+          "us": "ˈmænɪdʒər"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "determine",
+          "uk": "dɪˈtɜːmɪn",
+          "us": "dɪˈtɜːrmɪn"
+        },
+        {
+          "word": "appropriate",
+          "uk": "əˈprəʊpriət",
+          "us": "əˈproʊpriət"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        },
+        {
+          "word": "size",
+          "uk": "saɪz",
+          "us": "saɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "Why don't you do that, and I will contact a few construction companies to get some estimates.",
+      "vietnamese": "Chị làm việc đó nhé, còn tôi sẽ liên hệ vài công ty xây dựng để lấy báo giá.",
+      "audio": "dictation/toeic/practice-19-conversation-7/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        },
+        {
+          "phrase": "I will",
+          "spelling": "I'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "contact",
+          "uk": "ˈkɒntækt",
+          "us": "ˈkɑːntækt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "construction",
+          "uk": "kənˈstrʌkʃn",
+          "us": "kənˈstrʌkʃn"
+        },
+        {
+          "word": "companies",
+          "uk": "ˈkʌmpəniz",
+          "us": "ˈkʌmpəniz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "estimates",
+          "uk": "ˈestɪməts",
+          "us": "ˈestɪməts"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Sounds great.",
+      "vietnamese": "Nghe hay đấy.",
+      "audio": "dictation/toeic/practice-19-conversation-7/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Let's meet again the same time next week.",
+      "vietnamese": "Tuần sau mình gặp lại vào giờ này nhé.",
+      "audio": "dictation/toeic/practice-19-conversation-7/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "meet",
+          "uk": "miːt",
+          "us": "miːt"
+        },
+        {
+          "word": "again",
+          "uk": "əˈɡen",
+          "us": "əˈɡen"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "And we'll look over the estimates together.",
+      "vietnamese": "Rồi mình cùng xem các báo giá.",
+      "audio": "dictation/toeic/practice-19-conversation-7/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "estimates",
+          "uk": "ˈestɪməts",
+          "us": "ˈestɪməts"
+        },
+        {
+          "word": "together",
+          "uk": "təˈɡeðə",
+          "us": "təˈɡeðər"
+        }
+      ]
+    }
+  ]
+}

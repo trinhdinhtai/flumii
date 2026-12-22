@@ -1,0 +1,955 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 19 - Hội thoại 8",
+  "description": "Một nhân viên giải thích quy định đỗ xe mới với chỗ đỗ được chỉ định cho từng người.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Have you heard about the new parking procedures?",
+      "vietnamese": "Anh đã nghe về quy định đỗ xe mới chưa?",
+      "audio": "dictation/toeic/practice-19-conversation-8/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "heard",
+          "uk": "hɜːd",
+          "us": "hɝːd"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "parking",
+          "uk": "ˈpɑːkɪŋ",
+          "us": "ˈpɑːrkɪŋ"
+        },
+        {
+          "word": "procedures",
+          "uk": "prəˈsiːdʒəz",
+          "us": "prəˈsiːdʒərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Our boss wanted me to make sure you were aware of the new guidelines.",
+      "vietnamese": "Sếp muốn tôi đảm bảo anh biết các hướng dẫn mới.",
+      "audio": "dictation/toeic/practice-19-conversation-8/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "boss",
+          "uk": "bɒs",
+          "us": "bɔːs"
+        },
+        {
+          "word": "wanted",
+          "uk": "ˈwɒntɪd",
+          "us": "ˈwɑːntɪd"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "aware",
+          "uk": "əˈweə",
+          "us": "əˈwer"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "guidelines",
+          "uk": "ˈɡaɪdlaɪnz",
+          "us": "ˈɡaɪdlaɪnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "Well, I've heard rumors, but I haven't heard anything set in stone.",
+      "vietnamese": "À, tôi có nghe đồn, nhưng chưa nghe gì chắc chắn.",
+      "audio": "dictation/toeic/practice-19-conversation-8/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        },
+        {
+          "phrase": "rumors",
+          "spelling": "rumours"
+        },
+        {
+          "phrase": "haven't",
+          "spelling": "have not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "heard",
+          "uk": "hɜːd",
+          "us": "hɝːd"
+        },
+        {
+          "word": "rumors",
+          "uk": "ˈruːməz",
+          "us": "ˈruːmərz"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "haven't",
+          "uk": "ˈhævnt",
+          "us": "ˈhævnt"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "stone",
+          "uk": "stəʊn",
+          "us": "stoʊn"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "We are going to have assigned parking spaces from now on, is that right?",
+      "vietnamese": "Từ giờ mình sẽ có chỗ đỗ xe được chỉ định, đúng không?",
+      "audio": "dictation/toeic/practice-19-conversation-8/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We are",
+          "spelling": "We're"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "assigned",
+          "uk": "əˈsaɪnd",
+          "us": "əˈsaɪnd"
+        },
+        {
+          "word": "parking",
+          "uk": "ˈpɑːkɪŋ",
+          "us": "ˈpɑːrkɪŋ"
+        },
+        {
+          "word": "spaces",
+          "uk": "ˈspeɪsɪz",
+          "us": "ˈspeɪsɪz"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Yes, everyone will be assigned a parking spot.",
+      "vietnamese": "Đúng, mỗi người sẽ được chỉ định một chỗ đỗ.",
+      "audio": "dictation/toeic/practice-19-conversation-8/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "assigned",
+          "uk": "əˈsaɪnd",
+          "us": "əˈsaɪnd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "parking",
+          "uk": "ˈpɑːkɪŋ",
+          "us": "ˈpɑːrkɪŋ"
+        },
+        {
+          "word": "spot",
+          "uk": "spɒt",
+          "us": "spɑːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "We will also have short-term staff parking if you need to go to the office quickly.",
+      "vietnamese": "Cũng sẽ có chỗ đỗ ngắn hạn cho nhân viên nếu anh cần ghé văn phòng nhanh.",
+      "audio": "dictation/toeic/practice-19-conversation-8/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We will",
+          "spelling": "We'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "short",
+          "uk": "ʃɔːt",
+          "us": "ʃɔːrt"
+        },
+        {
+          "word": "term",
+          "uk": "tɜːm",
+          "us": "tɝːm"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        },
+        {
+          "word": "parking",
+          "uk": "ˈpɑːkɪŋ",
+          "us": "ˈpɑːrkɪŋ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "quickly",
+          "uk": "ˈkwɪkli",
+          "us": "ˈkwɪkli"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Everyone will also be assigned a parking pass they need to display on the rearview mirror.",
+      "vietnamese": "Mỗi người cũng sẽ được cấp một thẻ đỗ xe cần treo ở gương chiếu hậu.",
+      "audio": "dictation/toeic/practice-19-conversation-8/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "assigned",
+          "uk": "əˈsaɪnd",
+          "us": "əˈsaɪnd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "parking",
+          "uk": "ˈpɑːkɪŋ",
+          "us": "ˈpɑːrkɪŋ"
+        },
+        {
+          "word": "pass",
+          "uk": "pɑːs",
+          "us": "pæs"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "display",
+          "uk": "dɪˈspleɪ",
+          "us": "dɪˈspleɪ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "rearview",
+          "uk": "ˈrɪəvjuː",
+          "us": "ˈrɪrvjuː"
+        },
+        {
+          "word": "mirror",
+          "uk": "ˈmɪrə",
+          "us": "ˈmɪrər"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "How will they decide our parking space?",
+      "vietnamese": "Họ sẽ quyết định chỗ đỗ của mình thế nào?",
+      "audio": "dictation/toeic/practice-19-conversation-8/08.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "decide",
+          "uk": "dɪˈsaɪd",
+          "us": "dɪˈsaɪd"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "parking",
+          "uk": "ˈpɑːkɪŋ",
+          "us": "ˈpɑːrkɪŋ"
+        },
+        {
+          "word": "space",
+          "uk": "speɪs",
+          "us": "speɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "It is mostly based on seniority,",
+      "vietnamese": "Chủ yếu dựa vào thâm niên,",
+      "audio": "dictation/toeic/practice-19-conversation-8/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "It is",
+          "spelling": "It's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "mostly",
+          "uk": "ˈməʊstli",
+          "us": "ˈmoʊstli"
+        },
+        {
+          "word": "based",
+          "uk": "beɪst",
+          "us": "beɪst"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "seniority",
+          "uk": "ˌsiːniˈɒrəti",
+          "us": "ˌsiːniˈɔːrəti"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "but other factors, such as how often you are in the office will play a part in the decision.",
+      "vietnamese": "nhưng các yếu tố khác, như mức độ thường xuyên có mặt ở văn phòng, cũng được tính đến.",
+      "audio": "dictation/toeic/practice-19-conversation-8/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you are",
+          "spelling": "you're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "factors",
+          "uk": "ˈfæktəz",
+          "us": "ˈfæktərz"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "play",
+          "uk": "pleɪ",
+          "us": "pleɪ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        },
+        {
+          "word": "decision",
+          "uk": "dɪˈsɪʒn",
+          "us": "dɪˈsɪʒn"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nữ",
+      "voice": "female",
+      "english": "Do you have any other questions?",
+      "vietnamese": "Anh còn câu hỏi nào khác không?",
+      "audio": "dictation/toeic/practice-19-conversation-8/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "questions",
+          "uk": "ˈkwestʃənz",
+          "us": "ˈkwestʃənz"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "I don't think so.",
+      "vietnamese": "Chắc là không.",
+      "audio": "dictation/toeic/practice-19-conversation-8/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "It will be nice to have an assigned spot,",
+      "vietnamese": "Có chỗ đỗ cố định thì hay đấy,",
+      "audio": "dictation/toeic/practice-19-conversation-8/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "It will",
+          "spelling": "It'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "nice",
+          "uk": "naɪs",
+          "us": "naɪs"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "assigned",
+          "uk": "əˈsaɪnd",
+          "us": "əˈsaɪnd"
+        },
+        {
+          "word": "spot",
+          "uk": "spɒt",
+          "us": "spɑːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp nam",
+      "voice": "male",
+      "english": "it will take the stress out of trying to find a new space every day.",
+      "vietnamese": "đỡ căng thẳng vì ngày nào cũng phải tìm chỗ mới.",
+      "audio": "dictation/toeic/practice-19-conversation-8/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it will",
+          "spelling": "it'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "stress",
+          "uk": "stres",
+          "us": "stres"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "trying",
+          "uk": "ˈtraɪɪŋ",
+          "us": "ˈtraɪɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "space",
+          "uk": "speɪs",
+          "us": "speɪs"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    }
+  ]
+}

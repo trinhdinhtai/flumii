@@ -1,0 +1,668 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 19 - Hội thoại 1",
+  "description": "Một khách tìm khăn ướt diệt khuẩn đã hết hàng và được chỉ đến cửa hàng khác.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Hi there, I can't find disinfecting wipes.",
+      "vietnamese": "Chào anh, tôi không tìm thấy khăn ướt diệt khuẩn.",
+      "audio": "dictation/toeic/practice-19-conversation-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "disinfecting",
+          "uk": "ˌdɪsɪnˈfektɪŋ",
+          "us": "ˌdɪsɪnˈfektɪŋ"
+        },
+        {
+          "word": "wipes",
+          "uk": "waɪps",
+          "us": "waɪps"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Am I in the wrong aisle?",
+      "vietnamese": "Có phải tôi đi nhầm dãy hàng không?",
+      "audio": "dictation/toeic/practice-19-conversation-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Am",
+          "uk": "æm",
+          "us": "æm"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "wrong",
+          "uk": "rɒŋ",
+          "us": "rɔːŋ"
+        },
+        {
+          "word": "aisle",
+          "uk": "aɪl",
+          "us": "aɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "No, you are in the right place.",
+      "vietnamese": "Không, chị đến đúng chỗ rồi.",
+      "audio": "dictation/toeic/practice-19-conversation-1/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you are",
+          "spelling": "you're"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Hmm... It looks like they're out of stock.",
+      "vietnamese": "Hừm... Có vẻ hết hàng rồi.",
+      "audio": "dictation/toeic/practice-19-conversation-1/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hmm",
+          "uk": "hm",
+          "us": "hm"
+        },
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "looks",
+          "uk": "lʊks",
+          "us": "lʊks"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "stock",
+          "uk": "stɒk",
+          "us": "stɑːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "We should get another shipment next week.",
+      "vietnamese": "Tuần sau chúng tôi sẽ nhận lô hàng mới.",
+      "audio": "dictation/toeic/practice-19-conversation-1/05.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "shipment",
+          "uk": "ˈʃɪpmənt",
+          "us": "ˈʃɪpmənt"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Well, I guess everyone's busy preparing for the upcoming flu season.",
+      "vietnamese": "Chắc ai cũng đang bận chuẩn bị cho mùa cúm sắp tới.",
+      "audio": "dictation/toeic/practice-19-conversation-1/06.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "guess",
+          "uk": "ɡes",
+          "us": "ɡes"
+        },
+        {
+          "word": "everyone's",
+          "uk": "ˈevriwʌnz",
+          "us": "ˈevriwʌnz"
+        },
+        {
+          "word": "busy",
+          "uk": "ˈbɪzi",
+          "us": "ˈbɪzi"
+        },
+        {
+          "word": "preparing",
+          "uk": "prɪˈpeərɪŋ",
+          "us": "prɪˈperɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "upcoming",
+          "uk": "ˈʌpkʌmɪŋ",
+          "us": "ˈʌpkʌmɪŋ"
+        },
+        {
+          "word": "flu",
+          "uk": "fluː",
+          "us": "fluː"
+        },
+        {
+          "word": "season",
+          "uk": "ˈsiːzn",
+          "us": "ˈsiːzn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Uh-huh.",
+      "vietnamese": "Ừm.",
+      "audio": "dictation/toeic/practice-19-conversation-1/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Uh",
+          "uk": "ʌ",
+          "us": "ʌ"
+        },
+        {
+          "word": "huh",
+          "uk": "hʌ",
+          "us": "hʌ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "They've been in demand ever since the temperature went below zero.",
+      "vietnamese": "Từ khi nhiệt độ xuống dưới không độ, mặt hàng này bán rất chạy.",
+      "audio": "dictation/toeic/practice-19-conversation-1/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "They've",
+          "spelling": "They have"
+        },
+        {
+          "phrase": "zero",
+          "spelling": "0"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They've",
+          "uk": "ðeɪv",
+          "us": "ðeɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "demand",
+          "uk": "dɪˈmɑːnd",
+          "us": "dɪˈmænd"
+        },
+        {
+          "word": "ever",
+          "uk": "ˈevə",
+          "us": "ˈevər"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "temperature",
+          "uk": "ˈtemprətʃə",
+          "us": "ˈtemprətʃər"
+        },
+        {
+          "word": "went",
+          "uk": "went",
+          "us": "went"
+        },
+        {
+          "word": "below",
+          "uk": "bɪˈləʊ",
+          "us": "bɪˈloʊ"
+        },
+        {
+          "word": "zero",
+          "uk": "ˈzɪərəʊ",
+          "us": "ˈzɪroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Right.",
+      "vietnamese": "Đúng vậy.",
+      "audio": "dictation/toeic/practice-19-conversation-1/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "female",
+      "english": "Do you happen to know another store that sells them?",
+      "vietnamese": "Anh có biết cửa hàng nào khác bán không?",
+      "audio": "dictation/toeic/practice-19-conversation-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "happen",
+          "uk": "ˈhæpən",
+          "us": "ˈhæpən"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "store",
+          "uk": "stɔː",
+          "us": "stɔːr"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "sells",
+          "uk": "selz",
+          "us": "selz"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Yeah, try the one at the corner of Athena Avenue and Courtway Street.",
+      "vietnamese": "Có, chị thử cửa hàng ở góc đại lộ Athena và đường Courtway.",
+      "audio": "dictation/toeic/practice-19-conversation-1/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "corner",
+          "uk": "ˈkɔːnə",
+          "us": "ˈkɔːrnər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Athena",
+          "uk": "əˈθiːnə",
+          "us": "əˈθiːnə"
+        },
+        {
+          "word": "Avenue",
+          "uk": "ˈævənjuː",
+          "us": "ˈævənuː"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Courtway",
+          "uk": "ˈkɔːtweɪ",
+          "us": "ˈkɔːrtweɪ"
+        },
+        {
+          "word": "Street",
+          "uk": "striːt",
+          "us": "striːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "When you leave Waves Supermarket, walk across the street and take a left.",
+      "vietnamese": "Ra khỏi siêu thị Waves, chị đi qua đường rồi rẽ trái.",
+      "audio": "dictation/toeic/practice-19-conversation-1/12.mp3",
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "leave",
+          "uk": "liːv",
+          "us": "liːv"
+        },
+        {
+          "word": "Waves",
+          "uk": "weɪvz",
+          "us": "weɪvz"
+        },
+        {
+          "word": "Supermarket",
+          "uk": "ˈsuːpəmɑːkɪt",
+          "us": "ˈsuːpərmɑːrkɪt"
+        },
+        {
+          "word": "walk",
+          "uk": "wɔːk",
+          "us": "wɑːk"
+        },
+        {
+          "word": "across",
+          "uk": "əˈkrɒs",
+          "us": "əˈkrɔːs"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "street",
+          "uk": "striːt",
+          "us": "striːt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "left",
+          "uk": "left",
+          "us": "left"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "The store's just two doors down.",
+      "vietnamese": "Cửa hàng đó cách đó chỉ hai căn.",
+      "audio": "dictation/toeic/practice-19-conversation-1/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "store's",
+          "spelling": "store is"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "store's",
+          "uk": "stɔːz",
+          "us": "stɔːrz"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "doors",
+          "uk": "dɔːz",
+          "us": "dɔːrz"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,744 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 19 - Hội thoại 6",
+  "description": "Một nhân viên phải hủy chuyến đi hội chợ vì sự kiện bị dời sang tháng sau.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "What are you still doing here, Lauren?",
+      "vietnamese": "Chị còn làm gì ở đây vậy, Lauren?",
+      "audio": "dictation/toeic/practice-19-conversation-6/01.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "doing",
+          "uk": "ˈduːɪŋ",
+          "us": "ˈduːɪŋ"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "Lauren",
+          "uk": "ˈlɔːrən",
+          "us": "ˈlɔːrən"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Aren't you supposed to be at the trade show in Chicago?",
+      "vietnamese": "Chẳng phải chị phải đi hội chợ thương mại ở Chicago sao?",
+      "audio": "dictation/toeic/practice-19-conversation-6/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Aren't",
+          "spelling": "Are not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Aren't",
+          "uk": "ɑːnt",
+          "us": "ɑːrnt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "supposed",
+          "uk": "səˈpəʊzd",
+          "us": "səˈpoʊzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "trade",
+          "uk": "treɪd",
+          "us": "treɪd"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Chicago",
+          "uk": "ʃɪˈkɑːɡəʊ",
+          "us": "ʃɪˈkɑːɡoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Lauren",
+      "voice": "female",
+      "english": "I am!",
+      "vietnamese": "Đúng vậy!",
+      "audio": "dictation/toeic/practice-19-conversation-6/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I am",
+          "spelling": "I'm"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "am",
+          "uk": "æm",
+          "us": "æm"
+        }
+      ]
+    },
+    {
+      "speaker": "Lauren",
+      "voice": "female",
+      "english": "I had to cancel the trip last minute,",
+      "vietnamese": "Tôi phải hủy chuyến đi vào phút chót,",
+      "audio": "dictation/toeic/practice-19-conversation-6/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I had",
+          "spelling": "I'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "cancel",
+          "uk": "ˈkænsl",
+          "us": "ˈkænsl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "trip",
+          "uk": "trɪp",
+          "us": "trɪp"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "minute",
+          "uk": "ˈmɪnɪt",
+          "us": "ˈmɪnɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Lauren",
+      "voice": "female",
+      "english": "as several of the key speakers came down with the flu.",
+      "vietnamese": "vì nhiều diễn giả chính bị cúm.",
+      "audio": "dictation/toeic/practice-19-conversation-6/05.mp3",
+      "pronunciations": [
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "several",
+          "uk": "ˈsevrəl",
+          "us": "ˈsevrəl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "key",
+          "uk": "kiː",
+          "us": "kiː"
+        },
+        {
+          "word": "speakers",
+          "uk": "ˈspiːkəz",
+          "us": "ˈspiːkərz"
+        },
+        {
+          "word": "came",
+          "uk": "keɪm",
+          "us": "keɪm"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "flu",
+          "uk": "fluː",
+          "us": "fluː"
+        }
+      ]
+    },
+    {
+      "speaker": "Lauren",
+      "voice": "female",
+      "english": "They rescheduled the event to the same time next month.",
+      "vietnamese": "Họ đã dời sự kiện sang cùng thời điểm tháng sau.",
+      "audio": "dictation/toeic/practice-19-conversation-6/06.mp3",
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "rescheduled",
+          "uk": "ˌriːˈʃedjuːld",
+          "us": "ˌriːˈskedʒuːld"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "event",
+          "uk": "ɪˈvent",
+          "us": "ɪˈvent"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "How annoying to have to rearrange your appointments.",
+      "vietnamese": "Phải sắp xếp lại lịch hẹn thì phiền thật.",
+      "audio": "dictation/toeic/practice-19-conversation-6/07.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "annoying",
+          "uk": "əˈnɔɪɪŋ",
+          "us": "əˈnɔɪɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "rearrange",
+          "uk": "ˌriːəˈreɪndʒ",
+          "us": "ˌriːəˈreɪndʒ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "appointments",
+          "uk": "əˈpɔɪntmənts",
+          "us": "əˈpɔɪntmənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "I know it already took a lot of planning for you to be able to take off this week.",
+      "vietnamese": "Tôi biết chị đã lên kế hoạch rất nhiều mới nghỉ được tuần này.",
+      "audio": "dictation/toeic/practice-19-conversation-6/08.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "took",
+          "uk": "tʊk",
+          "us": "tʊk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "planning",
+          "uk": "ˈplænɪŋ",
+          "us": "ˈplænɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Lauren",
+      "voice": "female",
+      "english": "Yeah, I was very disappointed when I found out.",
+      "vietnamese": "Đúng vậy, khi biết tin tôi rất thất vọng.",
+      "audio": "dictation/toeic/practice-19-conversation-6/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "disappointed",
+          "uk": "ˌdɪsəˈpɔɪntɪd",
+          "us": "ˌdɪsəˈpɔɪntɪd"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Lauren",
+      "voice": "female",
+      "english": "I'm not going to be able to go next month,",
+      "vietnamese": "Tháng sau tôi sẽ không đi được,",
+      "audio": "dictation/toeic/practice-19-conversation-6/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Lauren",
+      "voice": "female",
+      "english": "it is just too close to the holidays, which is the busiest time of year for accounting.",
+      "vietnamese": "vì quá sát kỳ nghỉ lễ, thời điểm bận nhất năm của phòng kế toán.",
+      "audio": "dictation/toeic/practice-19-conversation-6/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it is",
+          "spelling": "it's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "close",
+          "uk": "kləʊz",
+          "us": "kloʊz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "holidays",
+          "uk": "ˈhɒlədeɪz",
+          "us": "ˈhɑːlədeɪz"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "busiest",
+          "uk": "ˈbɪziɪst",
+          "us": "ˈbɪziɪst"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "accounting",
+          "uk": "əˈkaʊntɪŋ",
+          "us": "əˈkaʊntɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "I understand.",
+      "vietnamese": "Tôi hiểu.",
+      "audio": "dictation/toeic/practice-19-conversation-6/12.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "understand",
+          "uk": "ˌʌndəˈstænd",
+          "us": "ˌʌndərˈstænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Đồng nghiệp",
+      "voice": "male",
+      "english": "Hopefully, a similar show will be on in the new year!",
+      "vietnamese": "Hy vọng năm mới sẽ có một hội chợ tương tự!",
+      "audio": "dictation/toeic/practice-19-conversation-6/13.mp3",
+      "pronunciations": [
+        {
+          "word": "Hopefully",
+          "uk": "ˈhəʊpfəli",
+          "us": "ˈhoʊpfəli"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "similar",
+          "uk": "ˈsɪmələ",
+          "us": "ˈsɪmələr"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        }
+      ]
+    }
+  ]
+}
