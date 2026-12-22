@@ -1,0 +1,3787 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 15 - Đề 2 - Phần 2",
+  "description": "Một diễn giả kể về lịch sử của một công viên thành phố và những thay đổi sau đợt cải tạo gần đây.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "I'm very pleased to welcome this evening's guest speaker, Mark Logan,",
+      "vietnamese": "Tôi rất vui được chào đón diễn giả khách mời tối nay, Mark Logan,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "pleased",
+          "uk": "pliːzd",
+          "us": "pliːzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "evening's",
+          "uk": "ˈiːvnɪŋz",
+          "us": "ˈiːvnɪŋz"
+        },
+        {
+          "word": "guest",
+          "uk": "ɡest",
+          "us": "ɡest"
+        },
+        {
+          "word": "speaker",
+          "uk": "ˈspiːkə",
+          "us": "ˈspiːkər"
+        },
+        {
+          "word": "Mark",
+          "uk": "mɑːk",
+          "us": "mɑːrk"
+        },
+        {
+          "word": "Logan",
+          "uk": "ˈləʊɡən",
+          "us": "ˈloʊɡən"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "who's going to tell us about the recent transformation of Minster Park.",
+      "vietnamese": "người sẽ kể cho chúng ta nghe về đợt cải tạo gần đây của Công viên Minster.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "who's",
+          "uk": "huːz",
+          "us": "huːz"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "recent",
+          "uk": "ˈriːsnt",
+          "us": "ˈriːsnt"
+        },
+        {
+          "word": "transformation",
+          "uk": "ˌtrænsfəˈmeɪʃn",
+          "us": "ˌtrænsfərˈmeɪʃn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Minster",
+          "uk": "ˈmɪnstə",
+          "us": "ˈmɪnstər"
+        },
+        {
+          "word": "Park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người dẫn chương trình",
+      "voice": "female",
+      "english": "Over to you, Mark.",
+      "vietnamese": "Xin mời anh, Mark.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "Mark",
+          "uk": "mɑːk",
+          "us": "mɑːrk"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "Thank you.",
+      "vietnamese": "Cảm ơn.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "I'm sure you're all familiar with Minster Park.",
+      "vietnamese": "Tôi chắc rằng tất cả các bạn đều quen thuộc với Công viên Minster.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "familiar",
+          "uk": "fəˈmɪliə",
+          "us": "fəˈmɪliər"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "Minster",
+          "uk": "ˈmɪnstə",
+          "us": "ˈmɪnstər"
+        },
+        {
+          "word": "Park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "It's been a feature of the city for well over a century,",
+      "vietnamese": "Nó đã là một nét đặc trưng của thành phố suốt hơn một thế kỷ,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "feature",
+          "uk": "ˈfiːtʃə",
+          "us": "ˈfiːtʃər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "century",
+          "uk": "ˈsentʃəri",
+          "us": "ˈsentʃəri"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "and has been the responsibility of the city council for most of that time.",
+      "vietnamese": "và do hội đồng thành phố quản lý trong phần lớn thời gian đó.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/07.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "responsibility",
+          "uk": "rɪˌspɒnsəˈbɪləti",
+          "us": "rɪˌspɑːnsəˈbɪləti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "council",
+          "uk": "ˈkaʊnsl",
+          "us": "ˈkaʊnsl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "What perhaps isn't so well known is the origin of the park:",
+      "vietnamese": "Điều có lẽ không nhiều người biết là nguồn gốc của công viên:",
+      "audio": "dictation/ielts/cam15-test-2-part-2/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "isn't",
+          "spelling": "is not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "perhaps",
+          "uk": "pəˈhæps",
+          "us": "pərˈhæps"
+        },
+        {
+          "word": "isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "known",
+          "uk": "nəʊn",
+          "us": "noʊn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "origin",
+          "uk": "ˈɒrɪdʒɪn",
+          "us": "ˈɔːrɪdʒɪn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "unlike many public parks that started in private ownership,",
+      "vietnamese": "không giống nhiều công viên công cộng vốn khởi đầu là đất tư nhân,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "unlike",
+          "uk": "ˌʌnˈlaɪk",
+          "us": "ˌʌnˈlaɪk"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "public",
+          "uk": "ˈpʌblɪk",
+          "us": "ˈpʌblɪk"
+        },
+        {
+          "word": "parks",
+          "uk": "pɑːks",
+          "us": "pɑːrks"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "started",
+          "uk": "ˈstɑːtɪd",
+          "us": "ˈstɑːrtɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "private",
+          "uk": "ˈpraɪvət",
+          "us": "ˈpraɪvət"
+        },
+        {
+          "word": "ownership",
+          "uk": "ˈəʊnəʃɪp",
+          "us": "ˈoʊnərʃɪp"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "as the garden of a large house, for instance,",
+      "vietnamese": "chẳng hạn như khu vườn của một ngôi nhà lớn,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/10.mp3",
+      "pronunciations": [
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "garden",
+          "uk": "ˈɡɑːdn",
+          "us": "ˈɡɑːrdn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "large",
+          "uk": "lɑːdʒ",
+          "us": "lɑːrdʒ"
+        },
+        {
+          "word": "house",
+          "uk": "haʊs",
+          "us": "haʊs"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "instance",
+          "uk": "ˈɪnstəns",
+          "us": "ˈɪnstəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "Minster was some waste land,",
+      "vietnamese": "Minster từng là một bãi đất hoang,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Minster",
+          "uk": "ˈmɪnstə",
+          "us": "ˈmɪnstər"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "waste",
+          "uk": "weɪst",
+          "us": "weɪst"
+        },
+        {
+          "word": "land",
+          "uk": "lænd",
+          "us": "lænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "which people living nearby started planting with flowers in 1892.",
+      "vietnamese": "nơi người dân sống gần đó bắt đầu trồng hoa vào năm 1892.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/12.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "living",
+          "uk": "ˈlɪvɪŋ",
+          "us": "ˈlɪvɪŋ"
+        },
+        {
+          "word": "nearby",
+          "uk": "ˌnɪəˈbaɪ",
+          "us": "ˌnɪrˈbaɪ"
+        },
+        {
+          "word": "started",
+          "uk": "ˈstɑːtɪd",
+          "us": "ˈstɑːrtɪd"
+        },
+        {
+          "word": "planting",
+          "uk": "ˈplɑːntɪŋ",
+          "us": "ˈplæntɪŋ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "flowers",
+          "uk": "ˈflaʊəz",
+          "us": "ˈflaʊɚz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "It was unclear who actually owned the land,",
+      "vietnamese": "Không rõ ai thực sự sở hữu mảnh đất,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/13.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "unclear",
+          "uk": "ˌʌnˈklɪə",
+          "us": "ˌʌnˈklɪr"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "owned",
+          "uk": "əʊnd",
+          "us": "oʊnd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "land",
+          "uk": "lænd",
+          "us": "lænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "and this wasn't settled until 20 years later,",
+      "vietnamese": "và chuyện này mãi đến 20 năm sau mới được giải quyết,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wasn't",
+          "spelling": "was not"
+        },
+        {
+          "phrase": "20",
+          "spelling": "twenty"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "wasn't",
+          "uk": "ˈwɒznt",
+          "us": "ˈwʌznt"
+        },
+        {
+          "word": "settled",
+          "uk": "ˈsetld",
+          "us": "ˈsetld"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "when the council took possession of it.",
+      "vietnamese": "khi hội đồng thành phố tiếp quản nó.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/15.mp3",
+      "pronunciations": [
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "council",
+          "uk": "ˈkaʊnsl",
+          "us": "ˈkaʊnsl"
+        },
+        {
+          "word": "took",
+          "uk": "tʊk",
+          "us": "tʊk"
+        },
+        {
+          "word": "possession",
+          "uk": "pəˈzeʃn",
+          "us": "pəˈzeʃn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "You may have noticed the statue near one of the entrances.",
+      "vietnamese": "Có thể các bạn đã để ý bức tượng gần một trong các lối vào.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/16.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "noticed",
+          "uk": "ˈnəʊtɪst",
+          "us": "ˈnoʊtɪst"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "statue",
+          "uk": "ˈstætʃuː",
+          "us": "ˈstætʃuː"
+        },
+        {
+          "word": "near",
+          "uk": "nɪə",
+          "us": "nɪr"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "entrances",
+          "uk": "ˈentrənsɪz",
+          "us": "ˈentrənsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "It's of Diane Gosforth,",
+      "vietnamese": "Đó là tượng bà Diane Gosforth,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/17.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Diane",
+          "uk": "daɪˈæn",
+          "us": "daɪˈæn"
+        },
+        {
+          "word": "Gosforth",
+          "uk": "ˈɡɒzfəθ",
+          "us": "ˈɡɑːzfərθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "who played a key role in the history of the park.",
+      "vietnamese": "người đóng vai trò then chốt trong lịch sử của công viên.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/18.mp3",
+      "pronunciations": [
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "played",
+          "uk": "pleɪd",
+          "us": "pleɪd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "key",
+          "uk": "kiː",
+          "us": "kiː"
+        },
+        {
+          "word": "role",
+          "uk": "rəʊl",
+          "us": "roʊl"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "history",
+          "uk": "ˈhɪstri",
+          "us": "ˈhɪstri"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "Once the council had become the legal owner,",
+      "vietnamese": "Khi hội đồng đã trở thành chủ sở hữu hợp pháp,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/19.mp3",
+      "pronunciations": [
+        {
+          "word": "Once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "council",
+          "uk": "ˈkaʊnsl",
+          "us": "ˈkaʊnsl"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "become",
+          "uk": "bɪˈkʌm",
+          "us": "bɪˈkʌm"
+        },
+        {
+          "word": "legal",
+          "uk": "ˈliːɡl",
+          "us": "ˈliːɡl"
+        },
+        {
+          "word": "owner",
+          "uk": "ˈəʊnə",
+          "us": "ˈoʊnər"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "it planned to sell the land for housing.",
+      "vietnamese": "họ định bán mảnh đất để xây nhà ở.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/20.mp3",
+      "pronunciations": [
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "planned",
+          "uk": "plænd",
+          "us": "plænd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "sell",
+          "uk": "sel",
+          "us": "sel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "land",
+          "uk": "lænd",
+          "us": "lænd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "housing",
+          "uk": "ˈhaʊzɪŋ",
+          "us": "ˈhaʊzɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "Many local people wanted it to remain a place that everyone could go to,",
+      "vietnamese": "Nhiều người dân địa phương muốn nơi đây vẫn là chốn mà ai cũng có thể đến,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/21.mp3",
+      "pronunciations": [
+        {
+          "word": "Many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "local",
+          "uk": "ˈləʊkl",
+          "us": "ˈloʊkl"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "wanted",
+          "uk": "ˈwɒntɪd",
+          "us": "ˈwɑːntɪd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "remain",
+          "uk": "rɪˈmeɪn",
+          "us": "rɪˈmeɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "to enjoy the fresh air and natural environment -",
+      "vietnamese": "để tận hưởng không khí trong lành và môi trường tự nhiên -",
+      "audio": "dictation/ielts/cam15-test-2-part-2/22.mp3",
+      "pronunciations": [
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "enjoy",
+          "uk": "ɪnˈdʒɔɪ",
+          "us": "ɪnˈdʒɔɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fresh",
+          "uk": "freʃ",
+          "us": "freʃ"
+        },
+        {
+          "word": "air",
+          "uk": "eə",
+          "us": "er"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "natural",
+          "uk": "ˈnætʃrəl",
+          "us": "ˈnætʃrəl"
+        },
+        {
+          "word": "environment",
+          "uk": "ɪnˈvaɪrənmənt",
+          "us": "ɪnˈvaɪrənmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "remember, the park is in a densely populated residential area.",
+      "vietnamese": "các bạn nhớ cho, công viên nằm trong một khu dân cư đông đúc.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/23.mp3",
+      "pronunciations": [
+        {
+          "word": "remember",
+          "uk": "rɪˈmembə",
+          "us": "rɪˈmembɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "densely",
+          "uk": "ˈdensli",
+          "us": "ˈdensli"
+        },
+        {
+          "word": "populated",
+          "uk": "ˈpɒpjuleɪtɪd",
+          "us": "ˈpɑːpjuleɪtɪd"
+        },
+        {
+          "word": "residential",
+          "uk": "ˌrezɪˈdenʃl",
+          "us": "ˌrezɪˈdenʃl"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "Diane Gosforth was one of those people,",
+      "vietnamese": "Diane Gosforth là một trong những người đó,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/24.mp3",
+      "pronunciations": [
+        {
+          "word": "Diane",
+          "uk": "daɪˈæn",
+          "us": "daɪˈæn"
+        },
+        {
+          "word": "Gosforth",
+          "uk": "ˈɡɒzfəθ",
+          "us": "ˈɡɑːzfərθ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "and she organised petitions and demonstrations,",
+      "vietnamese": "và bà đã tổ chức các cuộc thỉnh nguyện và biểu tình,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/25.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "organised",
+          "spelling": "organized"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "organised",
+          "uk": "ˈɔːɡənaɪzd",
+          "us": "ˈɔːrɡənaɪzd"
+        },
+        {
+          "word": "petitions",
+          "uk": "pəˈtɪʃnz",
+          "us": "pəˈtɪʃnz"
+        },
+        {
+          "word": "demonstrations",
+          "uk": "ˌdemənˈstreɪʃnz",
+          "us": "ˌdemənˈstreɪʃnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "which eventually made the council change its mind about the future of the land.",
+      "vietnamese": "điều cuối cùng đã khiến hội đồng thay đổi ý định về tương lai của mảnh đất.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/26.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "eventually",
+          "uk": "ɪˈventʃuəli",
+          "us": "ɪˈventʃuəli"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "council",
+          "uk": "ˈkaʊnsl",
+          "us": "ˈkaʊnsl"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        },
+        {
+          "word": "its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "mind",
+          "uk": "maɪnd",
+          "us": "maɪnd"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "future",
+          "uk": "ˈfjuːtʃə",
+          "us": "ˈfjuːtʃər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "land",
+          "uk": "lænd",
+          "us": "lænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "Soon after this the First World War broke out, in 1914,",
+      "vietnamese": "Không lâu sau đó, Chiến tranh thế giới thứ nhất nổ ra vào năm 1914,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/27.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "First",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Soon",
+          "uk": "suːn",
+          "us": "suːn"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "First",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "World",
+          "uk": "wɜːld",
+          "us": "wɝːld"
+        },
+        {
+          "word": "War",
+          "uk": "wɔː",
+          "us": "wɔːr"
+        },
+        {
+          "word": "broke",
+          "uk": "brəʊk",
+          "us": "broʊk"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "and most of the park was dug up and planted with vegetables,",
+      "vietnamese": "và phần lớn công viên bị đào lên để trồng rau,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/28.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "dug",
+          "uk": "dʌɡ",
+          "us": "dʌɡ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "planted",
+          "uk": "ˈplɑːntɪd",
+          "us": "ˈplæntɪd"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "vegetables",
+          "uk": "ˈvedʒtəblz",
+          "us": "ˈvedʒtəblz"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "which were sold locally.",
+      "vietnamese": "số rau này được bán tại địa phương.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/29.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "sold",
+          "uk": "səʊld",
+          "us": "soʊld"
+        },
+        {
+          "word": "locally",
+          "uk": "ˈləʊkəli",
+          "us": "ˈloʊkəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "At one stage, the army considered taking it over for troop exercises",
+      "vietnamese": "Có lúc quân đội đã tính đến việc tiếp quản nơi này để làm chỗ tập luyện cho binh lính",
+      "audio": "dictation/ielts/cam15-test-2-part-2/30.mp3",
+      "pronunciations": [
+        {
+          "word": "At",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "stage",
+          "uk": "steɪdʒ",
+          "us": "steɪdʒ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "army",
+          "uk": "ˈɑːmi",
+          "us": "ˈɑːrmi"
+        },
+        {
+          "word": "considered",
+          "uk": "kənˈsɪdəd",
+          "us": "kənˈsɪdərd"
+        },
+        {
+          "word": "taking",
+          "uk": "ˈteɪkɪŋ",
+          "us": "ˈteɪkɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "troop",
+          "uk": "truːp",
+          "us": "truːp"
+        },
+        {
+          "word": "exercises",
+          "uk": "ˈeksəsaɪzɪz",
+          "us": "ˈeksɚsaɪzɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "and got as far as contacting the city council,",
+      "vietnamese": "và thậm chí đã liên hệ với hội đồng thành phố,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/31.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "far",
+          "uk": "fɑː",
+          "us": "fɑːr"
+        },
+        {
+          "word": "contacting",
+          "uk": "ˈkɒntæktɪŋ",
+          "us": "ˈkɑːntæktɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "council",
+          "uk": "ˈkaʊnsl",
+          "us": "ˈkaʊnsl"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "then decided the park was too small to be of use.",
+      "vietnamese": "rồi sau đó quyết định công viên quá nhỏ để dùng được.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/32.mp3",
+      "pronunciations": [
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "decided",
+          "uk": "dɪˈsaɪdɪd",
+          "us": "dɪˈsaɪdɪd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "small",
+          "uk": "smɔːl",
+          "us": "smɑːl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "There were occasional public meetings during the war,",
+      "vietnamese": "Thỉnh thoảng có những cuộc họp công khai trong thời chiến,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/33.mp3",
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "occasional",
+          "uk": "əˈkeɪʒənl",
+          "us": "əˈkeɪʒənl"
+        },
+        {
+          "word": "public",
+          "uk": "ˈpʌblɪk",
+          "us": "ˈpʌblɪk"
+        },
+        {
+          "word": "meetings",
+          "uk": "ˈmiːtɪŋz",
+          "us": "ˈmiːtɪŋz"
+        },
+        {
+          "word": "during",
+          "uk": "ˈdjʊərɪŋ",
+          "us": "ˈdʊrɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "war",
+          "uk": "wɔː",
+          "us": "wɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "in an area that had been retained as grass.",
+      "vietnamese": "tại một khu vực vẫn được giữ lại là bãi cỏ.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/34.mp3",
+      "pronunciations": [
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "retained",
+          "uk": "rɪˈteɪnd",
+          "us": "rɪˈteɪnd"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "grass",
+          "uk": "ɡrɑːs",
+          "us": "ɡræs"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "After the war, the park was turned back more or less to how it had been before 1914,",
+      "vietnamese": "Sau chiến tranh, công viên được trả lại gần như nguyên trạng như trước năm 1914,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/35.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "it had",
+          "spelling": "It'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "After",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "war",
+          "uk": "wɔː",
+          "us": "wɔːr"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "turned",
+          "uk": "tɜːnd",
+          "us": "tɝːnd"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "less",
+          "uk": "les",
+          "us": "les"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "and continued almost unchanged until recently.",
+      "vietnamese": "và gần như không thay đổi cho đến gần đây.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/36.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "continued",
+          "uk": "kənˈtɪnjuːd",
+          "us": "kənˈtɪnjuːd"
+        },
+        {
+          "word": "almost",
+          "uk": "ˈɔːlməʊst",
+          "us": "ˈɔːlmoʊst"
+        },
+        {
+          "word": "unchanged",
+          "uk": "ʌnˈtʃeɪndʒd",
+          "us": "ʌnˈtʃeɪndʒd"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "recently",
+          "uk": "ˈriːsntli",
+          "us": "ˈriːsntli"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "Plans for transforming it were drawn up at various times,",
+      "vietnamese": "Các kế hoạch cải tạo đã được soạn ra vào nhiều thời điểm khác nhau,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/37.mp3",
+      "pronunciations": [
+        {
+          "word": "Plans",
+          "uk": "plænz",
+          "us": "plænz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "transforming",
+          "uk": "trænsˈfɔːmɪŋ",
+          "us": "trænsˈfɔːrmɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "drawn",
+          "uk": "drɔːn",
+          "us": "drɔːn"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "various",
+          "uk": "ˈveəriəs",
+          "us": "ˈveriəs"
+        },
+        {
+          "word": "times",
+          "uk": "taɪmz",
+          "us": "taɪmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "most recently in 2013,",
+      "vietnamese": "gần đây nhất là vào năm 2013,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/38.mp3",
+      "pronunciations": [
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "recently",
+          "uk": "ˈriːsntli",
+          "us": "ˈriːsntli"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "though they were revised in 2015,",
+      "vietnamese": "dù chúng đã được sửa đổi vào năm 2015,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/39.mp3",
+      "pronunciations": [
+        {
+          "word": "though",
+          "uk": "ðəʊ",
+          "us": "ðoʊ"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "revised",
+          "uk": "rɪˈvaɪzd",
+          "us": "rɪˈvaɪzd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "before any work had started.",
+      "vietnamese": "trước khi bắt đầu thi công.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/40.mp3",
+      "pronunciations": [
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "started",
+          "uk": "ˈstɑːtɪd",
+          "us": "ˈstɑːrtɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "The changes finally got going in 2016,",
+      "vietnamese": "Những thay đổi cuối cùng cũng được tiến hành vào năm 2016,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/41.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "changes",
+          "uk": "ˈtʃeɪndʒɪz",
+          "us": "ˈtʃeɪndʒɪz"
+        },
+        {
+          "word": "finally",
+          "uk": "ˈfaɪnəli",
+          "us": "ˈfaɪnəli"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "and were finished on schedule last year.",
+      "vietnamese": "và hoàn thành đúng tiến độ vào năm ngoái.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/42.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "finished",
+          "uk": "ˈfɪnɪʃt",
+          "us": "ˈfɪnɪʃt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "OK, let me tell you about some of the changes that have been made",
+      "vietnamese": "Được rồi, để tôi kể cho các bạn nghe về một số thay đổi đã được thực hiện",
+      "audio": "dictation/ielts/cam15-test-2-part-2/43.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "changes",
+          "uk": "ˈtʃeɪndʒɪz",
+          "us": "ˈtʃeɪndʒɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "and some things that have been retained.",
+      "vietnamese": "và một số thứ vẫn được giữ lại.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/44.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "retained",
+          "uk": "rɪˈteɪnd",
+          "us": "rɪˈteɪnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "If you look at this map,",
+      "vietnamese": "Nếu các bạn nhìn vào tấm bản đồ này,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/45.mp3",
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "map",
+          "uk": "mæp",
+          "us": "mæp"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "you'll see the familiar outline of the park,",
+      "vietnamese": "các bạn sẽ thấy đường viền quen thuộc của công viên,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/46.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "familiar",
+          "uk": "fəˈmɪliə",
+          "us": "fəˈmɪliər"
+        },
+        {
+          "word": "outline",
+          "uk": "ˈaʊtlaɪn",
+          "us": "ˈaʊtlaɪn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "with the river forming the northern boundary,",
+      "vietnamese": "với con sông tạo thành ranh giới phía bắc,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/47.mp3",
+      "pronunciations": [
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "river",
+          "uk": "ˈrɪvə",
+          "us": "ˈrɪvər"
+        },
+        {
+          "word": "forming",
+          "uk": "ˈfɔːmɪŋ",
+          "us": "ˈfɔːrmɪŋ"
+        },
+        {
+          "word": "northern",
+          "uk": "ˈnɔːðən",
+          "us": "ˈnɔːrðərn"
+        },
+        {
+          "word": "boundary",
+          "uk": "ˈbaʊndri",
+          "us": "ˈbaʊndri"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "and a gate in each of the other three walls.",
+      "vietnamese": "và một cổng ở mỗi bức tường trong ba bức tường còn lại.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/48.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "three",
+          "spelling": "3"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "gate",
+          "uk": "ɡeɪt",
+          "us": "ɡeɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "walls",
+          "uk": "wɔːlz",
+          "us": "wɔːlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "The statue of Diane Gosforth has been moved:",
+      "vietnamese": "Tượng Diane Gosforth đã được di chuyển:",
+      "audio": "dictation/ielts/cam15-test-2-part-2/49.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "statue",
+          "uk": "ˈstætʃuː",
+          "us": "ˈstætʃuː"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Diane",
+          "uk": "daɪˈæn",
+          "us": "daɪˈæn"
+        },
+        {
+          "word": "Gosforth",
+          "uk": "ˈɡɒzfəθ",
+          "us": "ˈɡɑːzfərθ"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "moved",
+          "uk": "muːvd",
+          "us": "muːvd"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "it used to be close to the south gate,",
+      "vietnamese": "trước đây nó ở gần cổng phía nam,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/50.mp3",
+      "pronunciations": [
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "used",
+          "uk": "juːzd",
+          "us": "juːzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "close",
+          "uk": "kləʊz",
+          "us": "kloʊz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "south",
+          "uk": "saʊθ",
+          "us": "saʊθ"
+        },
+        {
+          "word": "gate",
+          "uk": "ɡeɪt",
+          "us": "ɡeɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "but it's now immediately to the north of the lily pond,",
+      "vietnamese": "nhưng giờ nó nằm ngay phía bắc hồ hoa súng,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/51.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "immediately",
+          "uk": "ɪˈmiːdiətli",
+          "us": "ɪˈmiːdiətli"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "north",
+          "uk": "nɔːθ",
+          "us": "nɔːrθ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "lily",
+          "uk": "ˈlɪli",
+          "us": "ˈlɪli"
+        },
+        {
+          "word": "pond",
+          "uk": "pɒnd",
+          "us": "pɑːnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "almost in the centre of the park, which makes it much more visible.",
+      "vietnamese": "gần như ở giữa công viên, giúp nó dễ thấy hơn nhiều.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/52.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "almost",
+          "uk": "ˈɔːlməʊst",
+          "us": "ˈɔːlmoʊst"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "makes",
+          "uk": "meɪks",
+          "us": "meɪks"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "visible",
+          "uk": "ˈvɪzəbl",
+          "us": "ˈvɪzəbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "There's a new area of wooden sculptures, which are on the river bank,",
+      "vietnamese": "Có một khu tượng gỗ mới, nằm trên bờ sông,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/53.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "wooden",
+          "uk": "ˈwʊdn",
+          "us": "ˈwʊdn"
+        },
+        {
+          "word": "sculptures",
+          "uk": "ˈskʌlptʃəz",
+          "us": "ˈskʌlptʃərz"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "river",
+          "uk": "ˈrɪvə",
+          "us": "ˈrɪvər"
+        },
+        {
+          "word": "bank",
+          "uk": "bæŋk",
+          "us": "bæŋk"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "where the path from the east gate makes a sharp bend.",
+      "vietnamese": "tại chỗ con đường từ cổng phía đông rẽ ngoặt.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/54.mp3",
+      "pronunciations": [
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "path",
+          "uk": "pɑːθ",
+          "us": "pæθ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "east",
+          "uk": "iːst",
+          "us": "iːst"
+        },
+        {
+          "word": "gate",
+          "uk": "ɡeɪt",
+          "us": "ɡeɪt"
+        },
+        {
+          "word": "makes",
+          "uk": "meɪks",
+          "us": "meɪks"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "sharp",
+          "uk": "ʃɑːp",
+          "us": "ʃɑːrp"
+        },
+        {
+          "word": "bend",
+          "uk": "bend",
+          "us": "bend"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "There are two areas that are particularly intended for children.",
+      "vietnamese": "Có hai khu vực đặc biệt dành cho trẻ em.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/55.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "areas",
+          "uk": "ˈeəriəz",
+          "us": "ˈeriəz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "particularly",
+          "uk": "pəˈtɪkjələli",
+          "us": "pərˈtɪkjələrli"
+        },
+        {
+          "word": "intended",
+          "uk": "ɪnˈtendɪd",
+          "us": "ɪnˈtendɪd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "children",
+          "uk": "ˈtʃɪldrən",
+          "us": "ˈtʃɪldrən"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "The playground has been enlarged and improved,",
+      "vietnamese": "Sân chơi đã được mở rộng và cải thiện,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/56.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "playground",
+          "uk": "ˈpleɪɡraʊnd",
+          "us": "ˈpleɪɡraʊnd"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "enlarged",
+          "uk": "ɪnˈlɑːdʒd",
+          "us": "ɪnˈlɑːrdʒd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "improved",
+          "uk": "ɪmˈpruːvd",
+          "us": "ɪmˈpruːvd"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "and that's between the river and the path that leads from the pond to the river.",
+      "vietnamese": "và nó nằm giữa con sông và con đường dẫn từ hồ ra sông.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/57.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "between",
+          "uk": "bɪˈtwiːn",
+          "us": "bɪˈtwiːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "river",
+          "uk": "ˈrɪvə",
+          "us": "ˈrɪvər"
+        },
+        {
+          "word": "path",
+          "uk": "pɑːθ",
+          "us": "pæθ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "leads",
+          "uk": "liːdz",
+          "us": "liːdz"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "pond",
+          "uk": "pɒnd",
+          "us": "pɑːnd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "Then there's a new maze, a circular series of paths, separated by low hedges.",
+      "vietnamese": "Rồi có một mê cung mới, gồm một loạt lối đi hình tròn được ngăn cách bởi những hàng rào cây thấp.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/58.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "maze",
+          "uk": "meɪz",
+          "us": "meɪz"
+        },
+        {
+          "word": "circular",
+          "uk": "ˈsɜːkjələ",
+          "us": "ˈsɝːkjələr"
+        },
+        {
+          "word": "series",
+          "uk": "ˈsɪəriːz",
+          "us": "ˈsɪriːz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "paths",
+          "uk": "pɑːðz",
+          "us": "pæðz"
+        },
+        {
+          "word": "separated",
+          "uk": "ˈsepəreɪtɪd",
+          "us": "ˈsepəreɪtɪd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "low",
+          "uk": "ləʊ",
+          "us": "loʊ"
+        },
+        {
+          "word": "hedges",
+          "uk": "ˈhedʒɪz",
+          "us": "ˈhedʒɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "That's near the west gate -",
+      "vietnamese": "Nó ở gần cổng phía tây -",
+      "audio": "dictation/ielts/cam15-test-2-part-2/59.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "near",
+          "uk": "nɪə",
+          "us": "nɪr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "west",
+          "uk": "west",
+          "us": "west"
+        },
+        {
+          "word": "gate",
+          "uk": "ɡeɪt",
+          "us": "ɡeɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "you go north from there towards the river and then turn left to reach it.",
+      "vietnamese": "từ đó các bạn đi về phía bắc hướng ra sông rồi rẽ trái là tới.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/60.mp3",
+      "pronunciations": [
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "north",
+          "uk": "nɔːθ",
+          "us": "nɔːrθ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "towards",
+          "uk": "təˈwɔːdz",
+          "us": "tɔːrdz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "river",
+          "uk": "ˈrɪvə",
+          "us": "ˈrɪvər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "turn",
+          "uk": "tɜːn",
+          "us": "tɝːn"
+        },
+        {
+          "word": "left",
+          "uk": "left",
+          "us": "left"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "reach",
+          "uk": "riːtʃ",
+          "us": "riːtʃ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "There have been tennis courts in the park for many years,",
+      "vietnamese": "Công viên đã có sân quần vợt từ nhiều năm nay,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/61.mp3",
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "tennis",
+          "uk": "ˈtenɪs",
+          "us": "ˈtenɪs"
+        },
+        {
+          "word": "courts",
+          "uk": "kɔːts",
+          "us": "kɔːrts"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "and they've been doubled, from four to eight.",
+      "vietnamese": "và số sân đã tăng gấp đôi, từ bốn lên tám.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/62.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they've",
+          "spelling": "they have"
+        },
+        {
+          "phrase": "four",
+          "spelling": "4"
+        },
+        {
+          "phrase": "eight",
+          "spelling": "8"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they've",
+          "uk": "ðeɪv",
+          "us": "ðeɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "doubled",
+          "uk": "ˈdʌbld",
+          "us": "ˈdʌbld"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "four",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "eight",
+          "uk": "eɪt",
+          "us": "eɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "They're still in the south-west corner of the park,",
+      "vietnamese": "Chúng vẫn nằm ở góc tây nam của công viên,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/63.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "They're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "south",
+          "uk": "saʊθ",
+          "us": "saʊθ"
+        },
+        {
+          "word": "west",
+          "uk": "west",
+          "us": "west"
+        },
+        {
+          "word": "corner",
+          "uk": "ˈkɔːnə",
+          "us": "ˈkɔːrnər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "where there's a right-angle bend in the path.",
+      "vietnamese": "nơi con đường có một khúc rẽ vuông góc.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/64.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "angle",
+          "uk": "ˈæŋɡl",
+          "us": "ˈæŋɡl"
+        },
+        {
+          "word": "bend",
+          "uk": "bend",
+          "us": "bend"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "path",
+          "uk": "pɑːθ",
+          "us": "pæθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "Something else I'd like to mention is the new fitness area.",
+      "vietnamese": "Một điều nữa tôi muốn nhắc đến là khu tập thể dục mới.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/65.mp3",
+      "pronunciations": [
+        {
+          "word": "Something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "else",
+          "uk": "els",
+          "us": "els"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "mention",
+          "uk": "ˈmenʃn",
+          "us": "ˈmenʃn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "fitness",
+          "uk": "ˈfɪtnəs",
+          "us": "ˈfɪtnəs"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "This is right next to the lily pond on the same side as the west gate.",
+      "vietnamese": "Khu này nằm ngay cạnh hồ hoa súng, cùng phía với cổng phía tây.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/66.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "lily",
+          "uk": "ˈlɪli",
+          "us": "ˈlɪli"
+        },
+        {
+          "word": "pond",
+          "uk": "pɒnd",
+          "us": "pɑːnd"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "side",
+          "uk": "saɪd",
+          "us": "saɪd"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "west",
+          "uk": "west",
+          "us": "west"
+        },
+        {
+          "word": "gate",
+          "uk": "ɡeɪt",
+          "us": "ɡeɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "Now, as you're all gardeners,",
+      "vietnamese": "Giờ thì, vì tất cả các bạn đều là người làm vườn,",
+      "audio": "dictation/ielts/cam15-test-2-part-2/67.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "gardeners",
+          "uk": "ˈɡɑːdnəz",
+          "us": "ˈɡɑːrdnərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Mark Logan",
+      "voice": "male",
+      "english": "I'm sure you'll like to hear about the plants that have been chosen for the park.",
+      "vietnamese": "tôi chắc các bạn sẽ muốn nghe về những loại cây đã được chọn trồng trong công viên.",
+      "audio": "dictation/ielts/cam15-test-2-part-2/68.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hear",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "plants",
+          "uk": "plɑːnts",
+          "us": "plænts"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "chosen",
+          "uk": "ˈtʃəʊzn",
+          "us": "ˈtʃoʊzn"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        }
+      ]
+    }
+  ]
+}
