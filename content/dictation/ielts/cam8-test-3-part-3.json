@@ -1,0 +1,4448 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 8 - Đề 3 - Phần 3",
+  "description": "Một sinh viên trao đổi với giảng viên về chuyến làm tình nguyện ở Nam Mỹ và chọn các học phần sắp tới.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "I've been reading your personal statement, Paul.",
+      "vietnamese": "Cô đã đọc bản tự giới thiệu của em rồi, Paul.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "reading",
+          "uk": "ˈriːdɪŋ",
+          "us": "ˈriːdɪŋ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "personal",
+          "uk": "ˈpɜːsənl",
+          "us": "ˈpɝːsənl"
+        },
+        {
+          "word": "statement",
+          "uk": "ˈsteɪtmənt",
+          "us": "ˈsteɪtmənt"
+        },
+        {
+          "word": "Paul",
+          "uk": "pɔːl",
+          "us": "pɔːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "First, let's talk about your work experience in South America.",
+      "vietnamese": "Trước hết, ta nói về kinh nghiệm làm việc của em ở Nam Mỹ nhé.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "First",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "First",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "South",
+          "uk": "saʊθ",
+          "us": "saʊθ"
+        },
+        {
+          "word": "America",
+          "uk": "əˈmerɪkə",
+          "us": "əˈmerɪkə"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "What took you there?",
+      "vietnamese": "Điều gì đã đưa em đến đó?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/03.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "took",
+          "uk": "tʊk",
+          "us": "tʊk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Was it to gain more fluency in Spanish?",
+      "vietnamese": "Có phải để nói tiếng Tây Ban Nha trôi chảy hơn không?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "gain",
+          "uk": "ɡeɪn",
+          "us": "ɡeɪn"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "fluency",
+          "uk": "ˈfluːənsi",
+          "us": "ˈfluːənsi"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Spanish",
+          "uk": "ˈspænɪʃ",
+          "us": "ˈspænɪʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "Well, as I'm combining Spanish with Latin American studies,",
+      "vietnamese": "Dạ, vì em học kết hợp tiếng Tây Ban Nha với ngành nghiên cứu Mỹ Latinh,",
+      "audio": "dictation/ielts/cam8-test-3-part-3/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "combining",
+          "uk": "kəmˈbaɪnɪŋ",
+          "us": "kəmˈbaɪnɪŋ"
+        },
+        {
+          "word": "Spanish",
+          "uk": "ˈspænɪʃ",
+          "us": "ˈspænɪʃ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "Latin",
+          "uk": "ˈlætɪn",
+          "us": "ˈlætn"
+        },
+        {
+          "word": "American",
+          "uk": "əˈmerɪkən",
+          "us": "əˈmerɪkən"
+        },
+        {
+          "word": "studies",
+          "uk": "ˈstʌdiz",
+          "us": "ˈstʌdiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "my main idea was to find out more about the way people lived there.",
+      "vietnamese": "nên ý định chính của em là tìm hiểu thêm về cách người dân ở đó sinh sống.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/06.mp3",
+      "pronunciations": [
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "main",
+          "uk": "meɪn",
+          "us": "meɪn"
+        },
+        {
+          "word": "idea",
+          "uk": "aɪˈdɪə",
+          "us": "aɪˈdiːə"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "lived",
+          "uk": "lɪvd",
+          "us": "lɪvd"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "My spoken Spanish was already pretty good in fact.",
+      "vietnamese": "Thật ra khả năng nói tiếng Tây Ban Nha của em đã khá tốt rồi.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/07.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "spoken",
+          "uk": "ˈspəʊkən",
+          "us": "ˈspoʊkən"
+        },
+        {
+          "word": "Spanish",
+          "uk": "ˈspænɪʃ",
+          "us": "ˈspænɪʃ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "pretty",
+          "uk": "ˈprɪti",
+          "us": "ˈprɪti"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "fact",
+          "uk": "fækt",
+          "us": "fækt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "So you weren't too worried about language barriers?",
+      "vietnamese": "Vậy là em không quá lo về rào cản ngôn ngữ?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "weren't",
+          "spelling": "were not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "weren't",
+          "uk": "wɜːnt",
+          "us": "wɝːnt"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "worried",
+          "uk": "ˈwʌrid",
+          "us": "ˈwɝːid"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "language",
+          "uk": "ˈlæŋɡwɪdʒ",
+          "us": "ˈlæŋɡwɪdʒ"
+        },
+        {
+          "word": "barriers",
+          "uk": "ˈbæriəz",
+          "us": "ˈbæriərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "No.",
+      "vietnamese": "Không ạ.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/09.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "In fact, I ended up teaching English there,",
+      "vietnamese": "Thật ra cuối cùng em lại đi dạy tiếng Anh ở đó,",
+      "audio": "dictation/ielts/cam8-test-3-part-3/10.mp3",
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "fact",
+          "uk": "fækt",
+          "us": "fækt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "ended",
+          "uk": "ˈendɪd",
+          "us": "ˈendɪd"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "teaching",
+          "uk": "ˈtiːtʃɪŋ",
+          "us": "ˈtiːtʃɪŋ"
+        },
+        {
+          "word": "English",
+          "uk": "ˈɪŋɡlɪʃ",
+          "us": "ˈɪŋɡlɪʃ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "although that wasn't my original choice of work.",
+      "vietnamese": "dù đó không phải công việc em chọn ban đầu.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wasn't",
+          "spelling": "was not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "although",
+          "uk": "ɔːlˈðəʊ",
+          "us": "ɔːlˈðoʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "wasn't",
+          "uk": "ˈwɒznt",
+          "us": "ˈwʌznt"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "original",
+          "uk": "əˈrɪdʒənl",
+          "us": "əˈrɪdʒənl"
+        },
+        {
+          "word": "choice",
+          "uk": "tʃɔɪs",
+          "us": "tʃɔɪs"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "I see.",
+      "vietnamese": "Cô hiểu rồi.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/12.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "How did you find out about all this?",
+      "vietnamese": "Làm sao em biết đến tất cả những việc này?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/13.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "I found an agency that runs all kinds of voluntary projects in South America.",
+      "vietnamese": "Em tìm được một tổ chức điều hành đủ loại dự án tình nguyện ở Nam Mỹ.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/14.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "agency",
+          "uk": "ˈeɪdʒənsi",
+          "us": "ˈeɪdʒənsi"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "runs",
+          "uk": "rʌnz",
+          "us": "rʌnz"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "kinds",
+          "uk": "kaɪndz",
+          "us": "kaɪndz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "voluntary",
+          "uk": "ˈvɒləntri",
+          "us": "ˈvɑːlənteri"
+        },
+        {
+          "word": "projects",
+          "uk": "ˈprɒdʒekts",
+          "us": "ˈprɑːdʒekts"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "South",
+          "uk": "saʊθ",
+          "us": "saʊθ"
+        },
+        {
+          "word": "America",
+          "uk": "əˈmerɪkə",
+          "us": "əˈmerɪkə"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "What kind of work?",
+      "vietnamese": "Công việc kiểu gì?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/15.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "kind",
+          "uk": "kaɪnd",
+          "us": "kaɪnd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "Well, there were several possibilities.",
+      "vietnamese": "Dạ, có vài lựa chọn.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/16.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "several",
+          "uk": "ˈsevrəl",
+          "us": "ˈsevrəl"
+        },
+        {
+          "word": "possibilities",
+          "uk": "ˌpɒsəˈbɪlətiz",
+          "us": "ˌpɑːsəˈbɪlətiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "You mean construction? Engineering work?",
+      "vietnamese": "Ý em là xây dựng? Công việc kỹ thuật?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/17.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "mean",
+          "uk": "miːn",
+          "us": "miːn"
+        },
+        {
+          "word": "construction",
+          "uk": "kənˈstrʌkʃn",
+          "us": "kənˈstrʌkʃn"
+        },
+        {
+          "word": "Engineering",
+          "uk": "ˌendʒɪˈnɪərɪŋ",
+          "us": "ˌendʒɪˈnɪrɪŋ"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "Yes, getting involved in building projects was an option.",
+      "vietnamese": "Vâng, tham gia các dự án xây dựng là một lựa chọn.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/18.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "involved",
+          "uk": "ɪnˈvɒlvd",
+          "us": "ɪnˈvɑːlvd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        },
+        {
+          "word": "projects",
+          "uk": "ˈprɒdʒekts",
+          "us": "ˈprɑːdʒekts"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "option",
+          "uk": "ˈɒpʃn",
+          "us": "ˈɑːpʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "Then there was tourism - taking tourists for walks around the volcanoes -",
+      "vietnamese": "Rồi còn có du lịch - dẫn khách đi bộ quanh các ngọn núi lửa -",
+      "audio": "dictation/ielts/cam8-test-3-part-3/19.mp3",
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "tourism",
+          "uk": "ˈtʊərɪzəm",
+          "us": "ˈtʊrɪzəm"
+        },
+        {
+          "word": "taking",
+          "uk": "ˈteɪkɪŋ",
+          "us": "ˈteɪkɪŋ"
+        },
+        {
+          "word": "tourists",
+          "uk": "ˈtʊərɪsts",
+          "us": "ˈtʊrɪsts"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "walks",
+          "uk": "wɔːks",
+          "us": "wɑːks"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "volcanoes",
+          "uk": "vɒlˈkeɪnəʊz",
+          "us": "vɑːlˈkeɪnoʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "which I actually chose to do,",
+      "vietnamese": "đó thật ra là việc em đã chọn,",
+      "audio": "dictation/ielts/cam8-test-3-part-3/20.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "chose",
+          "uk": "tʃəʊz",
+          "us": "tʃoʊz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "and then there was work with local farmers.",
+      "vietnamese": "và còn có công việc với nông dân địa phương.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/21.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "local",
+          "uk": "ˈləʊkl",
+          "us": "ˈloʊkl"
+        },
+        {
+          "word": "farmers",
+          "uk": "ˈfɑːməz",
+          "us": "ˈfɑːrmərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "But you didn't continue with that project. Why not?",
+      "vietnamese": "Nhưng em không tiếp tục với dự án đó. Sao vậy?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/22.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "didn't",
+          "spelling": "did not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "didn't",
+          "uk": "ˈdɪdnt",
+          "us": "ˈdɪdnt"
+        },
+        {
+          "word": "continue",
+          "uk": "kənˈtɪnjuː",
+          "us": "kənˈtɪnjuː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "Why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "Because I never really knew whether I'd be needed or not.",
+      "vietnamese": "Vì em chẳng bao giờ thật sự biết mình có được cần đến hay không.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/23.mp3",
+      "pronunciations": [
+        {
+          "word": "Because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "knew",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "whether",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "needed",
+          "uk": "ˈniːdɪd",
+          "us": "ˈniːdɪd"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "I'd thought it might be difficult physically, but I was certainly fit enough...",
+      "vietnamese": "Em đã nghĩ nó có thể vất vả về thể chất, nhưng chắc chắn em đủ khỏe...",
+      "audio": "dictation/ielts/cam8-test-3-part-3/24.mp3",
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "thought",
+          "uk": "θɔːt",
+          "us": "θɔːt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "difficult",
+          "uk": "ˈdɪfɪkəlt",
+          "us": "ˈdɪfɪkəlt"
+        },
+        {
+          "word": "physically",
+          "uk": "ˈfɪzɪkli",
+          "us": "ˈfɪzɪkli"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "certainly",
+          "uk": "ˈsɜːtnli",
+          "us": "ˈsɝːtnli"
+        },
+        {
+          "word": "fit",
+          "uk": "fɪt",
+          "us": "fɪt"
+        },
+        {
+          "word": "enough",
+          "uk": "ɪˈnʌf",
+          "us": "ɪˈnʌf"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "now, I wanted to do something that had more of a proper structure to it, I suppose,",
+      "vietnamese": "giờ thì em muốn làm việc gì đó có cấu trúc rõ ràng hơn, em nghĩ vậy,",
+      "audio": "dictation/ielts/cam8-test-3-part-3/25.mp3",
+      "pronunciations": [
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "wanted",
+          "uk": "ˈwɒntɪd",
+          "us": "ˈwɑːntɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "proper",
+          "uk": "ˈprɒpə",
+          "us": "ˈprɑːpər"
+        },
+        {
+          "word": "structure",
+          "uk": "ˈstrʌktʃə",
+          "us": "ˈstrʌktʃər"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "suppose",
+          "uk": "səˈpəʊz",
+          "us": "səˈpoʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "I get demotivated otherwise.",
+      "vietnamese": "không thì em sẽ mất động lực.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/26.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "demotivated",
+          "uk": "ˌdiːˈməʊtɪveɪtɪd",
+          "us": "ˌdiːˈmoʊtɪveɪtɪd"
+        },
+        {
+          "word": "otherwise",
+          "uk": "ˈʌðəwaɪz",
+          "us": "ˈʌðərwaɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "What do you think you learned from your experience?",
+      "vietnamese": "Em nghĩ mình đã học được gì từ trải nghiệm đó?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/27.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "learned",
+          "spelling": "learnt"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "learned",
+          "uk": "lɜːnd",
+          "us": "lɝːnd"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "It must have been a great opportunity to examine community life.",
+      "vietnamese": "Hẳn đó là một cơ hội tuyệt vời để tìm hiểu đời sống cộng đồng.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/28.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "must have",
+          "spelling": "must've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "must",
+          "uk": "mʌst",
+          "us": "mʌst"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "opportunity",
+          "uk": "ˌɒpəˈtjuːnəti",
+          "us": "ˌɑːpərˈtuːnəti"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "examine",
+          "uk": "ɪɡˈzæmɪn",
+          "us": "ɪɡˈzæmɪn"
+        },
+        {
+          "word": "community",
+          "uk": "kəˈmjuːnəti",
+          "us": "kəˈmjuːnəti"
+        },
+        {
+          "word": "life",
+          "uk": "laɪf",
+          "us": "laɪf"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "Yes, but it was difficult at first to be accepted by the locals.",
+      "vietnamese": "Vâng, nhưng lúc đầu rất khó để được người dân địa phương chấp nhận.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "difficult",
+          "uk": "ˈdɪfɪkəlt",
+          "us": "ˈdɪfɪkəlt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "accepted",
+          "uk": "əkˈseptɪd",
+          "us": "əkˈseptɪd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "locals",
+          "uk": "ˈləʊkəlz",
+          "us": "ˈloʊkəlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "It was a very remote village",
+      "vietnamese": "Đó là một ngôi làng rất hẻo lánh",
+      "audio": "dictation/ielts/cam8-test-3-part-3/30.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "remote",
+          "uk": "rɪˈməʊt",
+          "us": "rɪˈmoʊt"
+        },
+        {
+          "word": "village",
+          "uk": "ˈvɪlɪdʒ",
+          "us": "ˈvɪlɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "and some of them were reluctant to speak to me -",
+      "vietnamese": "và một số người ngần ngại nói chuyện với em -",
+      "audio": "dictation/ielts/cam8-test-3-part-3/31.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "reluctant",
+          "uk": "rɪˈlʌktənt",
+          "us": "rɪˈlʌktənt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "speak",
+          "uk": "spiːk",
+          "us": "spiːk"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "although they were always interested in my clothes and how much I'd had to pay for them.",
+      "vietnamese": "dù họ lúc nào cũng tò mò về quần áo của em và em đã phải trả bao nhiêu tiền cho chúng.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/32.mp3",
+      "pronunciations": [
+        {
+          "word": "although",
+          "uk": "ɔːlˈðəʊ",
+          "us": "ɔːlˈðoʊ"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "clothes",
+          "uk": "kləʊðz",
+          "us": "kloʊðz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "pay",
+          "uk": "peɪ",
+          "us": "peɪ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Well, that's understandable.",
+      "vietnamese": "Ừ, điều đó cũng dễ hiểu.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/33.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "understandable",
+          "uk": "ˌʌndəˈstændəbl",
+          "us": "ˌʌndərˈstændəbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "Yes, but things soon improved.",
+      "vietnamese": "Vâng, nhưng mọi chuyện nhanh chóng tốt lên.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/34.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "soon",
+          "uk": "suːn",
+          "us": "suːn"
+        },
+        {
+          "word": "improved",
+          "uk": "ɪmˈpruːvd",
+          "us": "ɪmˈpruːvd"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "What struck me was that when people became more comfortable with me and less suspicious,",
+      "vietnamese": "Điều làm em ấn tượng là khi mọi người thoải mái hơn với em và bớt nghi ngại,",
+      "audio": "dictation/ielts/cam8-test-3-part-3/35.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "struck",
+          "uk": "strʌk",
+          "us": "strʌk"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "became",
+          "uk": "bɪˈkeɪm",
+          "us": "bɪˈkeɪm"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "comfortable",
+          "uk": "ˈkʌmftəbl",
+          "us": "ˈkʌmftərbl"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "less",
+          "uk": "les",
+          "us": "les"
+        },
+        {
+          "word": "suspicious",
+          "uk": "səˈspɪʃəs",
+          "us": "səˈspɪʃəs"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "we really connected with each other in a meaningful way.",
+      "vietnamese": "chúng em thật sự gắn kết với nhau một cách ý nghĩa.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/36.mp3",
+      "pronunciations": [
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "connected",
+          "uk": "kəˈnektɪd",
+          "us": "kəˈnektɪd"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "meaningful",
+          "uk": "ˈmiːnɪŋfl",
+          "us": "ˈmiːnɪŋfl"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "You made good friends?",
+      "vietnamese": "Em đã kết được những người bạn tốt à?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/37.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "friends",
+          "uk": "frendz",
+          "us": "frendz"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "Yes, with two of the families in particular.",
+      "vietnamese": "Vâng, đặc biệt là với hai gia đình.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/38.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "families",
+          "uk": "ˈfæməliz",
+          "us": "ˈfæməliz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "particular",
+          "uk": "pəˈtɪkjələ",
+          "us": "pərˈtɪkjələr"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Good.",
+      "vietnamese": "Tốt.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/39.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "What about management?",
+      "vietnamese": "Còn việc quản lý thì sao?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/40.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "management",
+          "uk": "ˈmænɪdʒmənt",
+          "us": "ˈmænɪdʒmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Did you have a project manager?",
+      "vietnamese": "Em có quản lý dự án không?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/41.mp3",
+      "pronunciations": [
+        {
+          "word": "Did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "project",
+          "uk": "ˈprɒdʒekt",
+          "us": "ˈprɑːdʒekt"
+        },
+        {
+          "word": "manager",
+          "uk": "ˈmænɪdʒə",
+          "us": "ˈmænɪdʒər"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "Yes, and he gave me lots of advice and guidance.",
+      "vietnamese": "Có ạ, và anh ấy cho em rất nhiều lời khuyên và chỉ dẫn.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/42.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "gave",
+          "uk": "ɡeɪv",
+          "us": "ɡeɪv"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "lots",
+          "uk": "lɒts",
+          "us": "lɑːts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "advice",
+          "uk": "ədˈvaɪs",
+          "us": "ədˈvaɪs"
+        },
+        {
+          "word": "guidance",
+          "uk": "ˈɡaɪdns",
+          "us": "ˈɡaɪdns"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "And was he good at managing too?",
+      "vietnamese": "Thế anh ấy có giỏi quản lý không?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/43.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "managing",
+          "uk": "ˈmænɪdʒɪŋ",
+          "us": "ˈmænɪdʒɪŋ"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "That wasn't his strong point!",
+      "vietnamese": "Đó không phải điểm mạnh của anh ấy!",
+      "audio": "dictation/ielts/cam8-test-3-part-3/44.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wasn't",
+          "spelling": "was not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "wasn't",
+          "uk": "ˈwɒznt",
+          "us": "ˈwʌznt"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "strong",
+          "uk": "strɒŋ",
+          "us": "strɑːŋ"
+        },
+        {
+          "word": "point",
+          "uk": "pɔɪnt",
+          "us": "pɔɪnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "I think he was often more interested in the academic side of things than filling reports.",
+      "vietnamese": "Em nghĩ anh ấy thường quan tâm đến mặt học thuật hơn là điền báo cáo.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/45.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "academic",
+          "uk": "ˌækəˈdemɪk",
+          "us": "ˌækəˈdemɪk"
+        },
+        {
+          "word": "side",
+          "uk": "saɪd",
+          "us": "saɪd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "filling",
+          "uk": "ˈfɪlɪŋ",
+          "us": "ˈfɪlɪŋ"
+        },
+        {
+          "word": "reports",
+          "uk": "rɪˈpɔːts",
+          "us": "rɪˈpɔːrts"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "He was a bit of a dreamer.",
+      "vietnamese": "Anh ấy hơi mơ mộng một chút.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/46.mp3",
+      "pronunciations": [
+        {
+          "word": "He",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "dreamer",
+          "uk": "ˈdriːmə",
+          "us": "ˈdriːmər"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "And did you have a contract?",
+      "vietnamese": "Thế em có hợp đồng không?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/47.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "contract",
+          "uk": "ˈkɒntrækt",
+          "us": "ˈkɑːntrækt"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "I had to stay for a minimum of three months.",
+      "vietnamese": "Em phải ở lại tối thiểu ba tháng.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/48.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "three",
+          "spelling": "3"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "stay",
+          "uk": "steɪ",
+          "us": "steɪ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "minimum",
+          "uk": "ˈmɪnɪməm",
+          "us": "ˈmɪnɪməm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "months",
+          "uk": "mʌnθs",
+          "us": "mʌnθs"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "My parents were surprised when I asked to stay longer - six months in the end.",
+      "vietnamese": "Bố mẹ em đã ngạc nhiên khi em xin ở lại lâu hơn - cuối cùng là sáu tháng.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/49.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "six",
+          "spelling": "6"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "parents",
+          "uk": "ˈpeərənts",
+          "us": "ˈperənts"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "surprised",
+          "uk": "səˈpraɪzd",
+          "us": "sərˈpraɪzd"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "asked",
+          "uk": "ɑːskt",
+          "us": "æskt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "stay",
+          "uk": "steɪ",
+          "us": "steɪ"
+        },
+        {
+          "word": "longer",
+          "uk": "ˈlɒŋɡə",
+          "us": "ˈlɔːŋɡər"
+        },
+        {
+          "word": "six",
+          "uk": "sɪks",
+          "us": "sɪks"
+        },
+        {
+          "word": "months",
+          "uk": "mʌnθs",
+          "us": "mʌnθs"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "I was so happy there.",
+      "vietnamese": "Em đã rất hạnh phúc ở đó.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/50.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "happy",
+          "uk": "ˈhæpi",
+          "us": "ˈhæpi"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "And did anything on the administration side of things surprise you?",
+      "vietnamese": "Thế có điều gì về mặt hành chính làm em ngạc nhiên không?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/51.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "administration",
+          "uk": "ədˌmɪnɪˈstreɪʃn",
+          "us": "ədˌmɪnɪˈstreɪʃn"
+        },
+        {
+          "word": "side",
+          "uk": "saɪd",
+          "us": "saɪd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "surprise",
+          "uk": "səˈpraɪz",
+          "us": "sərˈpraɪz"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "What was the food and lodging like?",
+      "vietnamese": "Chuyện ăn ở thế nào?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/52.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "lodging",
+          "uk": "ˈlɒdʒɪŋ",
+          "us": "ˈlɑːdʒɪŋ"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "Simple... but there was plenty to eat and I only paid $7 a day for that, which was amazing really.",
+      "vietnamese": "Đơn giản thôi... nhưng có nhiều đồ ăn và em chỉ trả 7 đô la một ngày cho khoản đó, thật sự là tuyệt vời.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/53.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$7",
+          "spelling": "7 dollars"
+        },
+        {
+          "phrase": "$7",
+          "spelling": "seven dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Simple",
+          "uk": "ˈsɪmpl",
+          "us": "ˈsɪmpl"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "plenty",
+          "uk": "ˈplenti",
+          "us": "ˈplenti"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "eat",
+          "uk": "iːt",
+          "us": "iːt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "paid",
+          "uk": "peɪd",
+          "us": "peɪd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "amazing",
+          "uk": "əˈmeɪzɪŋ",
+          "us": "əˈmeɪzɪŋ"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "And they gave me all the equipment I needed... even a laptop.",
+      "vietnamese": "Và họ cấp cho em mọi thiết bị em cần... thậm chí cả một chiếc máy tính xách tay.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/54.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "gave",
+          "uk": "ɡeɪv",
+          "us": "ɡeɪv"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "equipment",
+          "uk": "ɪˈkwɪpmənt",
+          "us": "ɪˈkwɪpmənt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "needed",
+          "uk": "ˈniːdɪd",
+          "us": "ˈniːdɪd"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "laptop",
+          "uk": "ˈlæptɒp",
+          "us": "ˈlæptɑːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "You didn't expect that then?",
+      "vietnamese": "Vậy là em không ngờ đến điều đó?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/55.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "didn't",
+          "spelling": "did not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "didn't",
+          "uk": "ˈdɪdnt",
+          "us": "ˈdɪdnt"
+        },
+        {
+          "word": "expect",
+          "uk": "ɪkˈspekt",
+          "us": "ɪkˈspekt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "No.",
+      "vietnamese": "Không ạ.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/56.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Well, I'll look forward to hearing more.",
+      "vietnamese": "Ừ, cô mong được nghe thêm.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/57.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "forward",
+          "uk": "ˈfɔːwəd",
+          "us": "ˈfɔːrwərd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hearing",
+          "uk": "ˈhɪərɪŋ",
+          "us": "ˈhɪrɪŋ"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "But now let's look at these modules.",
+      "vietnamese": "Nhưng giờ ta xem qua các học phần này nhé.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/58.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "let's",
+          "uk": "lets",
+          "us": "lets"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "modules",
+          "uk": "ˈmɒdjuːlz",
+          "us": "ˈmɑːdʒuːlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "You'll need to start thinking about which ones you'll definitely want to study.",
+      "vietnamese": "Em sẽ cần bắt đầu nghĩ xem chắc chắn mình muốn học những học phần nào.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/59.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You'll",
+          "spelling": "you will"
+        },
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        },
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "thinking",
+          "uk": "ˈθɪŋkɪŋ",
+          "us": "ˈθɪŋkɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "ones",
+          "uk": "wʌnz",
+          "us": "wʌnz"
+        },
+        {
+          "word": "definitely",
+          "uk": "ˈdefɪnətli",
+          "us": "ˈdefɪnətli"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "study",
+          "uk": "ˈstʌdi",
+          "us": "ˈstʌdi"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "The first one here is Gender Studies in Latin America.",
+      "vietnamese": "Học phần đầu tiên ở đây là Nghiên cứu Giới ở Mỹ Latinh.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/60.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Gender",
+          "uk": "ˈdʒendə",
+          "us": "ˈdʒendər"
+        },
+        {
+          "word": "Studies",
+          "uk": "ˈstʌdiz",
+          "us": "ˈstʌdiz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Latin",
+          "uk": "ˈlætɪn",
+          "us": "ˈlætn"
+        },
+        {
+          "word": "America",
+          "uk": "əˈmerɪkə",
+          "us": "əˈmerɪkə"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "It looks at how gender analysis is reconfiguring civil society in Latin America.",
+      "vietnamese": "Nó xem xét cách phân tích giới đang định hình lại xã hội dân sự ở Mỹ Latinh.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/61.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "looks",
+          "uk": "lʊks",
+          "us": "lʊks"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "gender",
+          "uk": "ˈdʒendə",
+          "us": "ˈdʒendər"
+        },
+        {
+          "word": "analysis",
+          "uk": "əˈnæləsɪs",
+          "us": "əˈnæləsɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "reconfiguring",
+          "uk": "ˌriːkənˈfɪɡərɪŋ",
+          "us": "ˌriːkənˈfɪɡjərɪŋ"
+        },
+        {
+          "word": "civil",
+          "uk": "ˈsɪvl",
+          "us": "ˈsɪvl"
+        },
+        {
+          "word": "society",
+          "uk": "səˈsaɪəti",
+          "us": "səˈsaɪəti"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Latin",
+          "uk": "ˈlætɪn",
+          "us": "ˈlætn"
+        },
+        {
+          "word": "America",
+          "uk": "əˈmerɪkə",
+          "us": "əˈmerɪkə"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Women are increasingly occupying positions in government",
+      "vietnamese": "Phụ nữ ngày càng nắm giữ nhiều vị trí trong chính phủ",
+      "audio": "dictation/ielts/cam8-test-3-part-3/62.mp3",
+      "pronunciations": [
+        {
+          "word": "Women",
+          "uk": "ˈwɪmɪn",
+          "us": "ˈwɪmɪn"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "increasingly",
+          "uk": "ɪnˈkriːsɪŋli",
+          "us": "ɪnˈkriːsɪŋli"
+        },
+        {
+          "word": "occupying",
+          "uk": "ˈɒkjupaɪɪŋ",
+          "us": "ˈɑːkjupaɪɪŋ"
+        },
+        {
+          "word": "positions",
+          "uk": "pəˈzɪʃnz",
+          "us": "pəˈzɪʃnz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "government",
+          "uk": "ˈɡʌvənmənt",
+          "us": "ˈɡʌvərnmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "and in other elected leadership positions in Latin America.",
+      "vietnamese": "và các vị trí lãnh đạo dân cử khác ở Mỹ Latinh.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/63.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "elected",
+          "uk": "ɪˈlektɪd",
+          "us": "ɪˈlektɪd"
+        },
+        {
+          "word": "leadership",
+          "uk": "ˈliːdəʃɪp",
+          "us": "ˈliːdɚʃɪp"
+        },
+        {
+          "word": "positions",
+          "uk": "pəˈzɪʃnz",
+          "us": "pəˈzɪʃnz"
+        },
+        {
+          "word": "Latin",
+          "uk": "ˈlætɪn",
+          "us": "ˈlætn"
+        },
+        {
+          "word": "America",
+          "uk": "əˈmerɪkə",
+          "us": "əˈmerɪkə"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "I think you'd find it interesting.",
+      "vietnamese": "Cô nghĩ em sẽ thấy nó thú vị.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/64.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "you'd",
+          "uk": "juːd",
+          "us": "juːd"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "interesting",
+          "uk": "ˈɪntrəstɪŋ",
+          "us": "ˈɪntrəstɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "If it was to do with people in the villages rather than those in the public sphere, I would.",
+      "vietnamese": "Nếu nó liên quan đến người dân ở các ngôi làng thay vì những người trong lĩnh vực công thì em sẽ thấy thú vị.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/65.mp3",
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "villages",
+          "uk": "ˈvɪlɪdʒɪz",
+          "us": "ˈvɪlɪdʒɪz"
+        },
+        {
+          "word": "rather",
+          "uk": "ˈrɑːðə",
+          "us": "ˈræðər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "public",
+          "uk": "ˈpʌblɪk",
+          "us": "ˈpʌblɪk"
+        },
+        {
+          "word": "sphere",
+          "uk": "sfɪə",
+          "us": "sfɪr"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Okay.",
+      "vietnamese": "Được rồi.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/66.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "What about Second Language Acquisition?",
+      "vietnamese": "Còn môn Thụ đắc Ngôn ngữ thứ hai thì sao?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/67.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "Second",
+          "uk": "ˈsekənd",
+          "us": "ˈsekənd"
+        },
+        {
+          "word": "Language",
+          "uk": "ˈlæŋɡwɪdʒ",
+          "us": "ˈlæŋɡwɪdʒ"
+        },
+        {
+          "word": "Acquisition",
+          "uk": "ˌækwɪˈzɪʃn",
+          "us": "ˌækwɪˈzɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "Do you think I'd find that useful?",
+      "vietnamese": "Cô có nghĩ em sẽ thấy môn đó hữu ích không?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/68.mp3",
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "useful",
+          "uk": "ˈjuːsfl",
+          "us": "ˈjuːsfl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Well, you've had some practical experience in the field, I think it would be.",
+      "vietnamese": "À, em đã có chút kinh nghiệm thực tế trong lĩnh vực này, cô nghĩ là có.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/69.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you've",
+          "spelling": "You have"
+        },
+        {
+          "phrase": "it would",
+          "spelling": "It'd"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "practical",
+          "uk": "ˈpræktɪkl",
+          "us": "ˈpræktɪkl"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "field",
+          "uk": "fiːld",
+          "us": "fiːld"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "I hadn't thought about that.",
+      "vietnamese": "Em chưa nghĩ đến điều đó.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/70.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "hadn't",
+          "spelling": "had not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "hadn't",
+          "uk": "ˈhædnt",
+          "us": "ˈhædnt"
+        },
+        {
+          "word": "thought",
+          "uk": "θɔːt",
+          "us": "θɔːt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "I'll put that down as a definite, then.",
+      "vietnamese": "Vậy em sẽ ghi môn đó là chắc chắn học.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/71.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "definite",
+          "uk": "ˈdefɪnət",
+          "us": "ˈdefɪnət"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Okay.",
+      "vietnamese": "Được rồi.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/72.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "What about Indigenous Women's Lives?",
+      "vietnamese": "Còn môn Cuộc sống của Phụ nữ Bản địa thì sao?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/73.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "Indigenous",
+          "uk": "ɪnˈdɪdʒənəs",
+          "us": "ɪnˈdɪdʒənəs"
+        },
+        {
+          "word": "Women's",
+          "uk": "ˈwɪmɪnz",
+          "us": "ˈwɪmɪnz"
+        },
+        {
+          "word": "Lives",
+          "uk": "laɪvz",
+          "us": "laɪvz"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "That sounds appropriate.",
+      "vietnamese": "Nghe có vẻ phù hợp.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/74.mp3",
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "appropriate",
+          "uk": "əˈprəʊpriət",
+          "us": "əˈproʊpriət"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "I thought so too, but I looked at last year's exam questions and that changed my mind.",
+      "vietnamese": "Em cũng nghĩ vậy, nhưng em xem đề thi năm ngoái và đổi ý.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/75.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "thought",
+          "uk": "θɔːt",
+          "us": "θɔːt"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "looked",
+          "uk": "lʊkt",
+          "us": "lʊkt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "year's",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "exam",
+          "uk": "ɪɡˈzæm",
+          "us": "ɪɡˈzæm"
+        },
+        {
+          "word": "questions",
+          "uk": "ˈkwestʃənz",
+          "us": "ˈkwestʃənz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "changed",
+          "uk": "tʃeɪndʒd",
+          "us": "tʃeɪndʒd"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "mind",
+          "uk": "maɪnd",
+          "us": "maɪnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Don't judge the value of the course on that.",
+      "vietnamese": "Đừng đánh giá giá trị của môn học dựa vào đó.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/76.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Don't",
+          "spelling": "Do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "judge",
+          "uk": "dʒʌdʒ",
+          "us": "dʒʌdʒ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "value",
+          "uk": "ˈvæljuː",
+          "us": "ˈvæljuː"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Maybe talk to some other students first and we can talk about it again later.",
+      "vietnamese": "Có lẽ em nên nói chuyện với vài sinh viên khác trước rồi mình bàn lại sau.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/77.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Maybe",
+          "uk": "ˈmeɪbi",
+          "us": "ˈmeɪbi"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "students",
+          "uk": "ˈstjuːdnts",
+          "us": "ˈstuːdnts"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "again",
+          "uk": "əˈɡen",
+          "us": "əˈɡen"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "Okay.",
+      "vietnamese": "Vâng ạ.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/78.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Yes, and lastly, will you sign up for Portuguese lessons?",
+      "vietnamese": "Ừ, và cuối cùng, em có đăng ký học tiếng Bồ Đào Nha không?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/79.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "lastly",
+          "uk": "ˈlɑːstli",
+          "us": "ˈlæstli"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "sign",
+          "uk": "saɪn",
+          "us": "saɪn"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "Portuguese",
+          "uk": "ˌpɔːtʃuˈɡiːz",
+          "us": "ˌpɔːrtʃuˈɡiːz"
+        },
+        {
+          "word": "lessons",
+          "uk": "ˈlesnz",
+          "us": "ˈlesnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "My Spanish is good, so would I find that module easy?",
+      "vietnamese": "Tiếng Tây Ban Nha của em tốt, vậy em có thấy học phần đó dễ không ạ?",
+      "audio": "dictation/ielts/cam8-test-3-part-3/80.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "Spanish",
+          "uk": "ˈspænɪʃ",
+          "us": "ˈspænɪʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "module",
+          "uk": "ˈmɒdjuːl",
+          "us": "ˈmɑːdʒuːl"
+        },
+        {
+          "word": "easy",
+          "uk": "ˈiːzi",
+          "us": "ˈiːzi"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Not necessarily.",
+      "vietnamese": "Không hẳn.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/81.mp3",
+      "pronunciations": [
+        {
+          "word": "Not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "necessarily",
+          "uk": "ˌnesəˈserəli",
+          "us": "ˌnesəˈserəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Some people find that Spanish interferes with learning Portuguese...",
+      "vietnamese": "Một số người thấy tiếng Tây Ban Nha gây cản trở việc học tiếng Bồ Đào Nha...",
+      "audio": "dictation/ielts/cam8-test-3-part-3/82.mp3",
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "Spanish",
+          "uk": "ˈspænɪʃ",
+          "us": "ˈspænɪʃ"
+        },
+        {
+          "word": "interferes",
+          "uk": "ˌɪntəˈfɪəz",
+          "us": "ˌɪntərˈfɪrz"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "learning",
+          "uk": "ˈlɜːnɪŋ",
+          "us": "ˈlɝːnɪŋ"
+        },
+        {
+          "word": "Portuguese",
+          "uk": "ˌpɔːtʃuˈɡiːz",
+          "us": "ˌpɔːrtʃuˈɡiːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "getting the accent right too.",
+      "vietnamese": "cả việc nói đúng giọng nữa.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/83.mp3",
+      "pronunciations": [
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "accent",
+          "uk": "ˈæksənt",
+          "us": "ˈæksent"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "It's quite different in a lot of ways.",
+      "vietnamese": "Nó khác khá nhiều về nhiều mặt.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/84.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "ways",
+          "uk": "weɪz",
+          "us": "weɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Paul",
+      "voice": "male",
+      "english": "Well, I'd much sooner do something else, then.",
+      "vietnamese": "Vậy thì em thà học môn khác còn hơn.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/85.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "sooner",
+          "uk": "ˈsuːnə",
+          "us": "ˈsuːnɚ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "else",
+          "uk": "els",
+          "us": "els"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Alright.",
+      "vietnamese": "Được rồi.",
+      "audio": "dictation/ielts/cam8-test-3-part-3/86.mp3",
+      "pronunciations": [
+        {
+          "word": "Alright",
+          "uk": "ɔːlˈraɪt",
+          "us": "ɔːlˈraɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "female",
+      "english": "Now, what we need to do...",
+      "vietnamese": "Giờ, việc chúng ta cần làm là...",
+      "audio": "dictation/ielts/cam8-test-3-part-3/87.mp3",
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        }
+      ]
+    }
+  ]
+}

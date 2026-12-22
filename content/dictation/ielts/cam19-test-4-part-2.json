@@ -1,0 +1,4156 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 19 - Đề 4 - Phần 2",
+  "description": "Một huấn luyện viên chạy bộ chia sẻ trên podcast lời khuyên cho người mới và chuyện của các thành viên câu lạc bộ.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "My name's Liz Fuller and I'm a running coach with Compton Park Runners Club.",
+      "vietnamese": "Tôi là Liz Fuller, huấn luyện viên chạy bộ của Câu lạc bộ Chạy bộ Compton Park.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "name's",
+          "uk": "neɪmz",
+          "us": "neɪmz"
+        },
+        {
+          "word": "Liz",
+          "uk": "lɪz",
+          "us": "lɪz"
+        },
+        {
+          "word": "Fuller",
+          "uk": "ˈfʊlə",
+          "us": "ˈfʊlər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "coach",
+          "uk": "kəʊtʃ",
+          "us": "koʊtʃ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "Compton",
+          "uk": "ˈkɒmptən",
+          "us": "ˈkɑːmptən"
+        },
+        {
+          "word": "Park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        },
+        {
+          "word": "Runners",
+          "uk": "ˈrʌnəz",
+          "us": "ˈrʌnərz"
+        },
+        {
+          "word": "Club",
+          "uk": "klʌb",
+          "us": "klʌb"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Welcome to my podcast.",
+      "vietnamese": "Chào mừng các bạn đến với podcast của tôi.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "podcast",
+          "uk": "ˈpɒdkɑːst",
+          "us": "ˈpɑːdkæst"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "If you're thinking about taking up running - I'm here to help.",
+      "vietnamese": "Nếu bạn đang nghĩ đến việc bắt đầu chạy bộ - tôi ở đây để giúp bạn.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        },
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "thinking",
+          "uk": "ˈθɪŋkɪŋ",
+          "us": "ˈθɪŋkɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "taking",
+          "uk": "ˈteɪkɪŋ",
+          "us": "ˈteɪkɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "There are many training programmes available online which aim to help people build up to running 5 kilometres.",
+      "vietnamese": "Có rất nhiều chương trình tập luyện trên mạng nhằm giúp mọi người tập dần đến mức chạy được 5 ki-lô-mét.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "programmes",
+          "spelling": "programs"
+        },
+        {
+          "phrase": "5",
+          "spelling": "five"
+        },
+        {
+          "phrase": "kilometres",
+          "spelling": "kilometers"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "many",
+          "uk": "ˈmeni",
+          "us": "ˈmeni"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "programmes",
+          "uk": "ˈprəʊɡræmz",
+          "us": "ˈproʊɡræmz"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        },
+        {
+          "word": "online",
+          "uk": "ˌɒnˈlaɪn",
+          "us": "ˌɑːnˈlaɪn"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "aim",
+          "uk": "eɪm",
+          "us": "eɪm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "build",
+          "uk": "bɪld",
+          "us": "bɪld"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "kilometres",
+          "uk": "kɪˈlɒmɪtəz",
+          "us": "kɪˈlɑːmɪtərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Some of them are great",
+      "vietnamese": "Một số chương trình rất tuyệt",
+      "audio": "dictation/ielts/cam19-test-4-part-2/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "and thousands of people of all ages are taking part in 5-kilometre races across the country as a result.",
+      "vietnamese": "và nhờ đó hàng nghìn người ở mọi lứa tuổi đang tham gia các cuộc đua 5 ki-lô-mét trên khắp cả nước.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "5-kilometre",
+          "spelling": "5 kilometer"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "thousands",
+          "uk": "ˈθaʊzndz",
+          "us": "ˈθaʊzndz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "ages",
+          "uk": "ˈeɪdʒɪz",
+          "us": "ˈeɪdʒɪz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "taking",
+          "uk": "ˈteɪkɪŋ",
+          "us": "ˈteɪkɪŋ"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "kilometre",
+          "uk": "kɪˈlɒmɪtə",
+          "us": "kɪˈlɑːmɪtər"
+        },
+        {
+          "word": "races",
+          "uk": "ˈreɪsɪz",
+          "us": "ˈreɪsɪz"
+        },
+        {
+          "word": "across",
+          "uk": "əˈkrɒs",
+          "us": "əˈkrɔːs"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "country",
+          "uk": "ˈkʌntri",
+          "us": "ˈkʌntri"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "result",
+          "uk": "rɪˈzʌlt",
+          "us": "rɪˈzʌlt"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "People like them because they're easy to follow and don't push them too hard.",
+      "vietnamese": "Mọi người thích chúng vì chúng dễ làm theo và không ép người tập quá sức.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        },
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "People",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "easy",
+          "uk": "ˈiːzi",
+          "us": "ˈiːzi"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "follow",
+          "uk": "ˈfɒləʊ",
+          "us": "ˈfɑːloʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "push",
+          "uk": "pʊʃ",
+          "us": "pʊʃ"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hard",
+          "uk": "hɑːd",
+          "us": "hɑːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "However, they don't work for everyone,",
+      "vietnamese": "Tuy nhiên, chúng không hiệu quả với tất cả mọi người,",
+      "audio": "dictation/ielts/cam19-test-4-part-2/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "However",
+          "uk": "haʊˈevə",
+          "us": "haʊˈevər"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "especially if you suffer from something like a heart condition or asthma,",
+      "vietnamese": "nhất là nếu bạn mắc bệnh như bệnh tim hay hen suyễn,",
+      "audio": "dictation/ielts/cam19-test-4-part-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "especially",
+          "uk": "ɪˈspeʃəli",
+          "us": "ɪˈspeʃəli"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "suffer",
+          "uk": "ˈsʌfə",
+          "us": "ˈsʌfər"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "heart",
+          "uk": "hɑːt",
+          "us": "hɑːrt"
+        },
+        {
+          "word": "condition",
+          "uk": "kənˈdɪʃn",
+          "us": "kənˈdɪʃn"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "asthma",
+          "uk": "ˈæsmə",
+          "us": "ˈæzmə"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "because they're aimed at people with average fitness and running ability.",
+      "vietnamese": "vì chúng nhắm đến những người có thể lực và khả năng chạy ở mức trung bình.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "aimed",
+          "uk": "eɪmd",
+          "us": "eɪmd"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "average",
+          "uk": "ˈævərɪdʒ",
+          "us": "ˈævərɪdʒ"
+        },
+        {
+          "word": "fitness",
+          "uk": "ˈfɪtnəs",
+          "us": "ˈfɪtnəs"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "ability",
+          "uk": "əˈbɪləti",
+          "us": "əˈbɪləti"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Another thing is that everyone is different",
+      "vietnamese": "Một điều nữa là mỗi người mỗi khác",
+      "audio": "dictation/ielts/cam19-test-4-part-2/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "and if you have any specific questions related to your needs,",
+      "vietnamese": "và nếu bạn có câu hỏi cụ thể nào liên quan đến nhu cầu của mình,",
+      "audio": "dictation/ielts/cam19-test-4-part-2/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you have",
+          "spelling": "you've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "specific",
+          "uk": "spəˈsɪfɪk",
+          "us": "spəˈsɪfɪk"
+        },
+        {
+          "word": "questions",
+          "uk": "ˈkwestʃənz",
+          "us": "ˈkwestʃənz"
+        },
+        {
+          "word": "related",
+          "uk": "rɪˈleɪtɪd",
+          "us": "rɪˈleɪtɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "needs",
+          "uk": "niːdz",
+          "us": "niːdz"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "there's no one to provide any answers.",
+      "vietnamese": "thì chẳng có ai để trả lời cả.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "provide",
+          "uk": "prəˈvaɪd",
+          "us": "prəˈvaɪd"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "answers",
+          "uk": "ˈɑːnsəz",
+          "us": "ˈænsərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "I have a couple of simple tips I always give to new runners.",
+      "vietnamese": "Tôi có vài mẹo đơn giản mà tôi luôn dành cho người mới chạy.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I have",
+          "spelling": "I've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "couple",
+          "uk": "ˈkʌpl",
+          "us": "ˈkʌpl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "simple",
+          "uk": "ˈsɪmpl",
+          "us": "ˈsɪmpl"
+        },
+        {
+          "word": "tips",
+          "uk": "tɪps",
+          "us": "tɪps"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "runners",
+          "uk": "ˈrʌnəz",
+          "us": "ˈrʌnərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "I expect you've been told to run very slowly until your fitness increases.",
+      "vietnamese": "Chắc hẳn bạn đã được dặn là hãy chạy thật chậm cho đến khi thể lực tăng lên.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you've",
+          "spelling": "you have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "expect",
+          "uk": "ɪkˈspekt",
+          "us": "ɪkˈspekt"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "told",
+          "uk": "təʊld",
+          "us": "toʊld"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "run",
+          "uk": "rʌn",
+          "us": "rʌn"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "slowly",
+          "uk": "ˈsləʊli",
+          "us": "ˈsloʊli"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "fitness",
+          "uk": "ˈfɪtnəs",
+          "us": "ˈfɪtnəs"
+        },
+        {
+          "word": "increases",
+          "uk": "ɪnˈkriːsɪz",
+          "us": "ɪnˈkriːsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Well, I find that can prevent progress.",
+      "vietnamese": "À, tôi thấy điều đó có thể cản trở sự tiến bộ.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/16.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "prevent",
+          "uk": "prɪˈvent",
+          "us": "prɪˈvent"
+        },
+        {
+          "word": "progress",
+          "uk": "prəˈɡres",
+          "us": "prəˈɡres"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "You should run at a speed that feels comfortable,",
+      "vietnamese": "Bạn nên chạy ở tốc độ cảm thấy thoải mái,",
+      "audio": "dictation/ielts/cam19-test-4-part-2/17.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "run",
+          "uk": "rʌn",
+          "us": "rʌn"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "speed",
+          "uk": "spiːd",
+          "us": "spiːd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "feels",
+          "uk": "fiːlz",
+          "us": "fiːlz"
+        },
+        {
+          "word": "comfortable",
+          "uk": "ˈkʌmftəbl",
+          "us": "ˈkʌmftərbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "but time yourself and try to run a bit faster each time.",
+      "vietnamese": "nhưng hãy bấm giờ cho mình và cố chạy nhanh hơn một chút mỗi lần.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/18.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "yourself",
+          "uk": "jɔːˈself",
+          "us": "jʊrˈself"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "run",
+          "uk": "rʌn",
+          "us": "rʌn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "faster",
+          "uk": "ˈfɑːstə",
+          "us": "ˈfæstər"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Listening to music can be very helpful.",
+      "vietnamese": "Nghe nhạc có thể rất có ích.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/19.mp3",
+      "pronunciations": [
+        {
+          "word": "Listening",
+          "uk": "ˈlɪsənɪŋ",
+          "us": "ˈlɪsənɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "music",
+          "uk": "ˈmjuːzɪk",
+          "us": "ˈmjuːzɪk"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "helpful",
+          "uk": "ˈhelpfl",
+          "us": "ˈhelpfl"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "It takes your mind off things and helps your body get into a rhythm.",
+      "vietnamese": "Nó giúp bạn quên đi mọi chuyện và giúp cơ thể vào nhịp.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/20.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "takes",
+          "uk": "teɪks",
+          "us": "teɪks"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "mind",
+          "uk": "maɪnd",
+          "us": "maɪnd"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "helps",
+          "uk": "helps",
+          "us": "helps"
+        },
+        {
+          "word": "body",
+          "uk": "ˈbɒdi",
+          "us": "ˈbɑːdi"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "rhythm",
+          "uk": "ˈrɪðəm",
+          "us": "ˈrɪðəm"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "I'd say that is better than running with a friend,",
+      "vietnamese": "Tôi cho rằng như thế tốt hơn chạy cùng bạn bè,",
+      "audio": "dictation/ielts/cam19-test-4-part-2/21.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that is",
+          "spelling": "that's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "better",
+          "uk": "ˈbetə",
+          "us": "ˈbetər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "friend",
+          "uk": "frend",
+          "us": "frend"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "especially as most people are competitive",
+      "vietnamese": "nhất là vì hầu hết mọi người đều thích ganh đua",
+      "audio": "dictation/ielts/cam19-test-4-part-2/22.mp3",
+      "pronunciations": [
+        {
+          "word": "especially",
+          "uk": "ɪˈspeʃəli",
+          "us": "ɪˈspeʃəli"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "competitive",
+          "uk": "kəmˈpetətɪv",
+          "us": "kəmˈpetətɪv"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "and that's not what you want when you're just starting.",
+      "vietnamese": "và đó không phải là điều bạn muốn khi mới bắt đầu.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/23.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "starting",
+          "uk": "ˈstɑːtɪŋ",
+          "us": "ˈstɑːrtɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "I don't think the time of day is especially important.",
+      "vietnamese": "Tôi không nghĩ thời điểm trong ngày đặc biệt quan trọng.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/24.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "especially",
+          "uk": "ɪˈspeʃəli",
+          "us": "ɪˈspeʃəli"
+        },
+        {
+          "word": "important",
+          "uk": "ɪmˈpɔːtnt",
+          "us": "ɪmˈpɔːrtnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Some people are better in the evening, while others are morning people",
+      "vietnamese": "Có người chạy tốt hơn vào buổi tối, trong khi người khác lại hợp với buổi sáng",
+      "audio": "dictation/ielts/cam19-test-4-part-2/25.mp3",
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "better",
+          "uk": "ˈbetə",
+          "us": "ˈbetər"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "evening",
+          "uk": "ˈiːvnɪŋ",
+          "us": "ˈiːvnɪŋ"
+        },
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        },
+        {
+          "word": "others",
+          "uk": "ˈʌðəz",
+          "us": "ˈʌðərz"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "but you need to be consistent, so aim to train regularly.",
+      "vietnamese": "nhưng bạn cần kiên trì, nên hãy cố tập đều đặn.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/26.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "consistent",
+          "uk": "kənˈsɪstənt",
+          "us": "kənˈsɪstənt"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "aim",
+          "uk": "eɪm",
+          "us": "eɪm"
+        },
+        {
+          "word": "train",
+          "uk": "treɪn",
+          "us": "treɪn"
+        },
+        {
+          "word": "regularly",
+          "uk": "ˈreɡjələli",
+          "us": "ˈreɡjəlɚli"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Twice a week is enough to begin with.",
+      "vietnamese": "Mỗi tuần hai lần là đủ để bắt đầu.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/27.mp3",
+      "pronunciations": [
+        {
+          "word": "Twice",
+          "uk": "twaɪs",
+          "us": "twaɪs"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "enough",
+          "uk": "ɪˈnʌf",
+          "us": "ɪˈnʌf"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "begin",
+          "uk": "bɪˈɡɪn",
+          "us": "bɪˈɡɪn"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "New members often say to me that they've been put off running either because they lack confidence,",
+      "vietnamese": "Các thành viên mới thường nói với tôi rằng họ từng nản chạy bộ hoặc vì thiếu tự tin,",
+      "audio": "dictation/ielts/cam19-test-4-part-2/28.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they've",
+          "spelling": "they have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "New",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "members",
+          "uk": "ˈmembəz",
+          "us": "ˈmembərz"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "say",
+          "uk": "seɪ",
+          "us": "seɪ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "they've",
+          "uk": "ðeɪv",
+          "us": "ðeɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "either",
+          "uk": "ˈaɪðə",
+          "us": "ˈiːðər"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "lack",
+          "uk": "læk",
+          "us": "læk"
+        },
+        {
+          "word": "confidence",
+          "uk": "ˈkɒnfɪdəns",
+          "us": "ˈkɑːnfɪdəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "or they don't have time,",
+      "vietnamese": "hoặc vì không có thời gian,",
+      "audio": "dictation/ielts/cam19-test-4-part-2/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "or they think they dislike running.",
+      "vietnamese": "hoặc vì nghĩ mình không thích chạy.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/30.mp3",
+      "pronunciations": [
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "dislike",
+          "uk": "dɪsˈlaɪk",
+          "us": "dɪsˈlaɪk"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Ceri, for example, joined the club two years ago at the age of 40.",
+      "vietnamese": "Ví dụ như Ceri, chị tham gia câu lạc bộ hai năm trước, lúc 40 tuổi.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/31.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        },
+        {
+          "phrase": "40",
+          "spelling": "forty"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Ceri",
+          "uk": "ˈkeri",
+          "us": "ˈkeri"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "example",
+          "uk": "ɪɡˈzɑːmpl",
+          "us": "ɪɡˈzæmpl"
+        },
+        {
+          "word": "joined",
+          "uk": "dʒɔɪnd",
+          "us": "dʒɔɪnd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "club",
+          "uk": "klʌb",
+          "us": "klʌb"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "ago",
+          "uk": "əˈɡəʊ",
+          "us": "əˈɡoʊ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "age",
+          "uk": "eɪdʒ",
+          "us": "eɪdʒ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "She'd always enjoyed running at school but wasn't sure if she'd be able to do it.",
+      "vietnamese": "Chị luôn thích chạy hồi đi học nhưng không chắc mình có làm được không.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/32.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wasn't",
+          "spelling": "was not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "She'd",
+          "uk": "ʃed",
+          "us": "ʃed"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "enjoyed",
+          "uk": "ɪnˈdʒɔɪd",
+          "us": "ɪnˈdʒɔɪd"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "school",
+          "uk": "skuːl",
+          "us": "skuːl"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "wasn't",
+          "uk": "ˈwɒznt",
+          "us": "ˈwʌznt"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "She was worried about being left behind and being the slowest runner.",
+      "vietnamese": "Chị lo bị bỏ lại phía sau và là người chạy chậm nhất.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/33.mp3",
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "worried",
+          "uk": "ˈwʌrid",
+          "us": "ˈwɝːid"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "left",
+          "uk": "left",
+          "us": "left"
+        },
+        {
+          "word": "behind",
+          "uk": "bɪˈhaɪnd",
+          "us": "bɪˈhaɪnd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "slowest",
+          "uk": "ˈsləʊɪst",
+          "us": "ˈsloʊɪst"
+        },
+        {
+          "word": "runner",
+          "uk": "ˈrʌnə",
+          "us": "ˈrʌnər"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "But she says she was made to feel so welcome she soon forgot all about that.",
+      "vietnamese": "Nhưng chị kể rằng chị được chào đón nồng nhiệt đến mức chẳng mấy chốc đã quên hết nỗi lo đó.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/34.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "says",
+          "uk": "sez",
+          "us": "sez"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "feel",
+          "uk": "fiːl",
+          "us": "fiːl"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "soon",
+          "uk": "suːn",
+          "us": "suːn"
+        },
+        {
+          "word": "forgot",
+          "uk": "fəˈɡɒt",
+          "us": "fɚˈɡɑːt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "James had always hated the idea of running",
+      "vietnamese": "James thì xưa nay luôn ghét ý tưởng chạy bộ",
+      "audio": "dictation/ielts/cam19-test-4-part-2/35.mp3",
+      "pronunciations": [
+        {
+          "word": "James",
+          "uk": "dʒeɪmz",
+          "us": "dʒeɪmz"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "hated",
+          "uk": "ˈheɪtɪd",
+          "us": "ˈheɪtɪd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "idea",
+          "uk": "aɪˈdɪə",
+          "us": "aɪˈdiːə"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "but a friend encouraged him to come along for a taster session",
+      "vietnamese": "nhưng một người bạn đã khuyến khích anh đến một buổi tập thử",
+      "audio": "dictation/ielts/cam19-test-4-part-2/36.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "friend",
+          "uk": "frend",
+          "us": "frend"
+        },
+        {
+          "word": "encouraged",
+          "uk": "ɪnˈkʌrɪdʒd",
+          "us": "ɪnˈkɝːɪdʒd"
+        },
+        {
+          "word": "him",
+          "uk": "hɪm",
+          "us": "hɪm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "along",
+          "uk": "əˈlɒŋ",
+          "us": "əˈlɔːŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "taster",
+          "uk": "ˈteɪstə",
+          "us": "ˈteɪstər"
+        },
+        {
+          "word": "session",
+          "uk": "ˈseʃn",
+          "us": "ˈseʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "and he hasn't looked back.",
+      "vietnamese": "và từ đó anh chưa bao giờ hối tiếc.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/37.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "hasn't",
+          "spelling": "has not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "hasn't",
+          "uk": "ˈhæznt",
+          "us": "ˈhæznt"
+        },
+        {
+          "word": "looked",
+          "uk": "lʊkt",
+          "us": "lʊkt"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "He never misses a training session despite having a really demanding job.",
+      "vietnamese": "Anh không bao giờ bỏ buổi tập nào dù có công việc rất áp lực.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/38.mp3",
+      "pronunciations": [
+        {
+          "word": "He",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "misses",
+          "uk": "ˈmɪsɪz",
+          "us": "ˈmɪsɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "session",
+          "uk": "ˈseʃn",
+          "us": "ˈseʃn"
+        },
+        {
+          "word": "despite",
+          "uk": "dɪˈspaɪt",
+          "us": "dɪˈspaɪt"
+        },
+        {
+          "word": "having",
+          "uk": "ˈhævɪŋ",
+          "us": "ˈhævɪŋ"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "demanding",
+          "uk": "dɪˈmɑːndɪŋ",
+          "us": "dɪˈmændɪŋ"
+        },
+        {
+          "word": "job",
+          "uk": "dʒɒb",
+          "us": "dʒɑːb"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Leo was worried about having to commit himself to training sessions every week",
+      "vietnamese": "Leo thì lo phải cam kết tập luyện mỗi tuần",
+      "audio": "dictation/ielts/cam19-test-4-part-2/39.mp3",
+      "pronunciations": [
+        {
+          "word": "Leo",
+          "uk": "ˈliːəʊ",
+          "us": "ˈliːoʊ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "worried",
+          "uk": "ˈwʌrid",
+          "us": "ˈwɝːid"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "having",
+          "uk": "ˈhævɪŋ",
+          "us": "ˈhævɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "commit",
+          "uk": "kəˈmɪt",
+          "us": "kəˈmɪt"
+        },
+        {
+          "word": "himself",
+          "uk": "hɪmˈself",
+          "us": "hɪmˈself"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "sessions",
+          "uk": "ˈseʃnz",
+          "us": "ˈseʃnz"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "and wasn't sure he'd be able to fit training into his busy schedule.",
+      "vietnamese": "và không chắc mình có thể sắp xếp việc tập vào lịch trình bận rộn không.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/40.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "wasn't",
+          "spelling": "was not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "wasn't",
+          "uk": "ˈwɒznt",
+          "us": "ˈwʌznt"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "he'd",
+          "uk": "hiːd",
+          "us": "hiːd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "fit",
+          "uk": "fɪt",
+          "us": "fɪt"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "busy",
+          "uk": "ˈbɪzi",
+          "us": "ˈbɪzi"
+        },
+        {
+          "word": "schedule",
+          "uk": "ˈʃedjuːl",
+          "us": "ˈskedʒuːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "But after experiencing a lot of stress at work",
+      "vietnamese": "Nhưng sau một thời gian rất căng thẳng ở chỗ làm",
+      "audio": "dictation/ielts/cam19-test-4-part-2/41.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "experiencing",
+          "uk": "ɪkˈspɪəriənsɪŋ",
+          "us": "ɪkˈspɪriənsɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "stress",
+          "uk": "stres",
+          "us": "stres"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "he came along to us and gave it a go.",
+      "vietnamese": "anh đã đến với chúng tôi và thử một lần.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/42.mp3",
+      "pronunciations": [
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "came",
+          "uk": "keɪm",
+          "us": "keɪm"
+        },
+        {
+          "word": "along",
+          "uk": "əˈlɒŋ",
+          "us": "əˈlɔːŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "gave",
+          "uk": "ɡeɪv",
+          "us": "ɡeɪv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Now he says he feels much more relaxed and he looks forward to his weekly run.",
+      "vietnamese": "Giờ anh nói anh thấy thư thái hơn nhiều và mong chờ buổi chạy hằng tuần.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/43.mp3",
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "says",
+          "uk": "sez",
+          "us": "sez"
+        },
+        {
+          "word": "feels",
+          "uk": "fiːlz",
+          "us": "fiːlz"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "relaxed",
+          "uk": "rɪˈlækst",
+          "us": "rɪˈlækst"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "looks",
+          "uk": "lʊks",
+          "us": "lʊks"
+        },
+        {
+          "word": "forward",
+          "uk": "ˈfɔːwəd",
+          "us": "ˈfɔːrwərd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "weekly",
+          "uk": "ˈwiːkli",
+          "us": "ˈwiːkli"
+        },
+        {
+          "word": "run",
+          "uk": "rʌn",
+          "us": "rʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Mark is quite typical of our new members.",
+      "vietnamese": "Mark là trường hợp khá điển hình trong số các thành viên mới của chúng tôi.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/44.mp3",
+      "pronunciations": [
+        {
+          "word": "Mark",
+          "uk": "mɑːk",
+          "us": "mɑːrk"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "typical",
+          "uk": "ˈtɪpɪkl",
+          "us": "ˈtɪpɪkl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "members",
+          "uk": "ˈmembəz",
+          "us": "ˈmembərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "He's never considered himself to be a sporty person",
+      "vietnamese": "Anh chưa bao giờ coi mình là người thích thể thao",
+      "audio": "dictation/ielts/cam19-test-4-part-2/45.mp3",
+      "pronunciations": [
+        {
+          "word": "He's",
+          "uk": "hiːz",
+          "us": "hiːz"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "considered",
+          "uk": "kənˈsɪdəd",
+          "us": "kənˈsɪdərd"
+        },
+        {
+          "word": "himself",
+          "uk": "hɪmˈself",
+          "us": "hɪmˈself"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "sporty",
+          "uk": "ˈspɔːti",
+          "us": "ˈspɔːrti"
+        },
+        {
+          "word": "person",
+          "uk": "ˈpɜːsn",
+          "us": "ˈpɝːsn"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "and it was only when he retired that he decided to take up the challenge of trying to run 5 kilometres.",
+      "vietnamese": "và chỉ đến khi nghỉ hưu anh mới quyết định nhận thử thách chạy 5 ki-lô-mét.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/46.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "5",
+          "spelling": "five"
+        },
+        {
+          "phrase": "kilometres",
+          "spelling": "kilometers"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "retired",
+          "uk": "rɪˈtaɪəd",
+          "us": "rɪˈtaɪərd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "decided",
+          "uk": "dɪˈsaɪdɪd",
+          "us": "dɪˈsaɪdɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "challenge",
+          "uk": "ˈtʃælɪndʒ",
+          "us": "ˈtʃælɪndʒ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "trying",
+          "uk": "ˈtraɪɪŋ",
+          "us": "ˈtraɪɪŋ"
+        },
+        {
+          "word": "run",
+          "uk": "rʌn",
+          "us": "rʌn"
+        },
+        {
+          "word": "kilometres",
+          "uk": "kɪˈlɒmɪtəz",
+          "us": "kɪˈlɑːmɪtərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "It took him months to find the courage to contact us but felt reassured immediately",
+      "vietnamese": "Anh mất hàng tháng mới đủ can đảm liên lạc với chúng tôi nhưng thấy yên tâm ngay lập tức",
+      "audio": "dictation/ielts/cam19-test-4-part-2/47.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "took",
+          "uk": "tʊk",
+          "us": "tʊk"
+        },
+        {
+          "word": "him",
+          "uk": "hɪm",
+          "us": "hɪm"
+        },
+        {
+          "word": "months",
+          "uk": "mʌnθs",
+          "us": "mʌnθs"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "courage",
+          "uk": "ˈkʌrɪdʒ",
+          "us": "ˈkɜːrɪdʒ"
+        },
+        {
+          "word": "contact",
+          "uk": "ˈkɒntækt",
+          "us": "ˈkɑːntækt"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "felt",
+          "uk": "felt",
+          "us": "felt"
+        },
+        {
+          "word": "reassured",
+          "uk": "ˌriːəˈʃʊəd",
+          "us": "ˌriːəˈʃʊrd"
+        },
+        {
+          "word": "immediately",
+          "uk": "ɪˈmiːdiətli",
+          "us": "ɪˈmiːdiətli"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "as there were other people his age who were only just taking up running for the first time.",
+      "vietnamese": "vì có những người cùng tuổi anh cũng chỉ vừa bắt đầu chạy lần đầu tiên.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/48.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "age",
+          "uk": "eɪdʒ",
+          "us": "eɪdʒ"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "taking",
+          "uk": "ˈteɪkɪŋ",
+          "us": "ˈteɪkɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "My own journey hasn't been easy.",
+      "vietnamese": "Hành trình của chính tôi cũng không dễ dàng.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/49.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "hasn't",
+          "spelling": "has not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "own",
+          "uk": "əʊn",
+          "us": "oʊn"
+        },
+        {
+          "word": "journey",
+          "uk": "ˈdʒɜːni",
+          "us": "ˈdʒɜːrni"
+        },
+        {
+          "word": "hasn't",
+          "uk": "ˈhæznt",
+          "us": "ˈhæznt"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "easy",
+          "uk": "ˈiːzi",
+          "us": "ˈiːzi"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "I did my first marathon when I was 37, after having had two kids.",
+      "vietnamese": "Tôi chạy cuộc marathon đầu tiên năm 37 tuổi, sau khi đã sinh hai con.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/50.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "marathon",
+          "uk": "ˈmærəθən",
+          "us": "ˈmærəθɑːn"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "having",
+          "uk": "ˈhævɪŋ",
+          "us": "ˈhævɪŋ"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "kids",
+          "uk": "kɪdz",
+          "us": "kɪdz"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "My husband had been running marathons for years,",
+      "vietnamese": "Chồng tôi đã chạy marathon nhiều năm,",
+      "audio": "dictation/ielts/cam19-test-4-part-2/51.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "husband",
+          "uk": "ˈhʌzbənd",
+          "us": "ˈhʌzbənd"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "marathons",
+          "uk": "ˈmærəθənz",
+          "us": "ˈmerəθɑːnz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "but I never dreamed I'd be doing one with him.",
+      "vietnamese": "nhưng tôi chưa bao giờ mơ mình sẽ chạy cùng anh ấy.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/52.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "dreamed",
+          "spelling": "dreamt"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "dreamed",
+          "uk": "driːmd",
+          "us": "driːmd"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "doing",
+          "uk": "ˈduːɪŋ",
+          "us": "ˈduːɪŋ"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "him",
+          "uk": "hɪm",
+          "us": "hɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "I managed to complete it in four hours,",
+      "vietnamese": "Tôi đã hoàn thành trong bốn tiếng,",
+      "audio": "dictation/ielts/cam19-test-4-part-2/53.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "four",
+          "spelling": "4"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "managed",
+          "uk": "ˈmænɪdʒd",
+          "us": "ˈmænɪdʒd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "complete",
+          "uk": "kəmˈpliːt",
+          "us": "kəmˈpliːt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "four",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "hours",
+          "uk": "ˈaʊəz",
+          "us": "ˈaʊɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "but I felt like giving up halfway through.",
+      "vietnamese": "nhưng giữa chừng tôi đã muốn bỏ cuộc.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/54.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "felt",
+          "uk": "felt",
+          "us": "felt"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "giving",
+          "uk": "ˈɡɪvɪŋ",
+          "us": "ˈɡɪvɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "halfway",
+          "uk": "ˌhɑːfˈweɪ",
+          "us": "ˌhæfˈweɪ"
+        },
+        {
+          "word": "through",
+          "uk": "θruː",
+          "us": "θruː"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "It was only the support of the spectators that kept me going.",
+      "vietnamese": "Chính nhờ sự cổ vũ của khán giả mà tôi mới tiếp tục được.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/55.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "support",
+          "uk": "səˈpɔːt",
+          "us": "səˈpɔːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "spectators",
+          "uk": "spekˈteɪtəz",
+          "us": "ˈspekteɪtərz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "kept",
+          "uk": "kept",
+          "us": "kept"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "I do think signing up for a race of whatever length is motivating",
+      "vietnamese": "Tôi thực sự nghĩ rằng đăng ký một cuộc đua dù dài bao nhiêu cũng tạo động lực",
+      "audio": "dictation/ielts/cam19-test-4-part-2/56.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "signing",
+          "uk": "ˈsaɪnɪŋ",
+          "us": "ˈsaɪnɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "race",
+          "uk": "reɪs",
+          "us": "reɪs"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "whatever",
+          "uk": "wɒtˈevə",
+          "us": "wʌtˈevər"
+        },
+        {
+          "word": "length",
+          "uk": "leŋθ",
+          "us": "leŋθ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "motivating",
+          "uk": "ˈməʊtɪveɪtɪŋ",
+          "us": "ˈmoʊtɪveɪtɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "whether it's 5K or 25K",
+      "vietnamese": "dù là 5 ki-lô-mét hay 25 ki-lô-mét",
+      "audio": "dictation/ielts/cam19-test-4-part-2/57.mp3",
+      "pronunciations": [
+        {
+          "word": "whether",
+          "uk": "ˈweðə",
+          "us": "ˈweðər"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "5K",
+          "uk": "ˌfaɪv ˈkeɪ",
+          "us": "ˌfaɪv ˈkeɪ"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "25K",
+          "uk": "ˌtwenti faɪv ˈkeɪ",
+          "us": "ˌtwenti faɪv ˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "because it's good to have something to work towards",
+      "vietnamese": "vì có một mục tiêu để hướng tới là điều tốt",
+      "audio": "dictation/ielts/cam19-test-4-part-2/58.mp3",
+      "pronunciations": [
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "towards",
+          "uk": "təˈwɔːdz",
+          "us": "tɔːrdz"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "and it gives you a sense of achievement.",
+      "vietnamese": "và nó mang lại cho bạn cảm giác thành tựu.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/59.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "gives",
+          "uk": "ɡɪvz",
+          "us": "ɡɪvz"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "sense",
+          "uk": "sens",
+          "us": "sens"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "achievement",
+          "uk": "əˈtʃiːvmənt",
+          "us": "əˈtʃiːvmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "I did my first 10K after only six months,",
+      "vietnamese": "Tôi chạy cuộc 10 ki-lô-mét đầu tiên chỉ sau sáu tháng,",
+      "audio": "dictation/ielts/cam19-test-4-part-2/60.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        },
+        {
+          "phrase": "six",
+          "spelling": "6"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "did",
+          "uk": "dɪd",
+          "us": "dɪd"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "10K",
+          "uk": "ˌten ˈkeɪ",
+          "us": "ˌten ˈkeɪ"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "six",
+          "uk": "sɪks",
+          "us": "sɪks"
+        },
+        {
+          "word": "months",
+          "uk": "mʌnθs",
+          "us": "mʌnθs"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "which was certainly very challenging and not something I'd necessarily recommend.",
+      "vietnamese": "điều đó chắc chắn rất vất vả và không hẳn là điều tôi khuyên mọi người làm.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/61.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "certainly",
+          "uk": "ˈsɜːtnli",
+          "us": "ˈsɝːtnli"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "challenging",
+          "uk": "ˈtʃælɪndʒɪŋ",
+          "us": "ˈtʃælɪndʒɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "necessarily",
+          "uk": "ˌnesəˈserəli",
+          "us": "ˌnesəˈserəli"
+        },
+        {
+          "word": "recommend",
+          "uk": "ˌrekəˈmend",
+          "us": "ˌrekəˈmend"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "But after you've been training for a few weeks, it's worth putting your name down for a 5K.",
+      "vietnamese": "Nhưng sau khi tập được vài tuần, bạn nên đăng ký một cuộc đua 5 ki-lô-mét.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/62.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you've",
+          "spelling": "you have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "weeks",
+          "uk": "wiːks",
+          "us": "wiːks"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "worth",
+          "uk": "wɜːθ",
+          "us": "wɝːθ"
+        },
+        {
+          "word": "putting",
+          "uk": "ˈpʊtɪŋ",
+          "us": "ˈpʊtɪŋ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "5K",
+          "uk": "ˌfaɪv ˈkeɪ",
+          "us": "ˌfaɪv ˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Some people find they only need a few practice runs before taking part in a race,",
+      "vietnamese": "Một số người thấy họ chỉ cần vài lần chạy thử trước khi tham gia cuộc đua,",
+      "audio": "dictation/ielts/cam19-test-4-part-2/63.mp3",
+      "pronunciations": [
+        {
+          "word": "Some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "practice",
+          "uk": "ˈpræktɪs",
+          "us": "ˈpræktɪs"
+        },
+        {
+          "word": "runs",
+          "uk": "rʌnz",
+          "us": "rʌnz"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "taking",
+          "uk": "ˈteɪkɪŋ",
+          "us": "ˈteɪkɪŋ"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "race",
+          "uk": "reɪs",
+          "us": "reɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "but I'd give yourself a couple of months at least.",
+      "vietnamese": "nhưng tôi khuyên bạn hãy cho mình ít nhất vài tháng.",
+      "audio": "dictation/ielts/cam19-test-4-part-2/64.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "yourself",
+          "uk": "jɔːˈself",
+          "us": "jʊrˈself"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "couple",
+          "uk": "ˈkʌpl",
+          "us": "ˈkʌpl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "months",
+          "uk": "mʌnθs",
+          "us": "mʌnθs"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "least",
+          "uk": "liːst",
+          "us": "liːst"
+        }
+      ]
+    },
+    {
+      "speaker": "Liz",
+      "voice": "female",
+      "english": "Well, I hope that's given...",
+      "vietnamese": "Vâng, tôi hy vọng điều đó đã mang lại...",
+      "audio": "dictation/ielts/cam19-test-4-part-2/65.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "hope",
+          "uk": "həʊp",
+          "us": "hoʊp"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "given",
+          "uk": "ˈɡɪvn",
+          "us": "ˈɡɪvn"
+        }
+      ]
+    }
+  ]
+}

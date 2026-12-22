@@ -1,0 +1,4111 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 11 - Đề 2 - Phần 2",
+  "description": "Một nhân viên nhà hát giới thiệu với hai nhân viên mới về nhà hát, các hoạt động và cách bố trí tòa nhà.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "Hi. Great to see you!",
+      "vietnamese": "Chào hai bạn. Rất vui được gặp các bạn!",
+      "audio": "dictation/ielts/cam11-test-2-part-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "I'm Jody, and I'll be looking after both of you for the first month you're working here at the Amersham Theatre.",
+      "vietnamese": "Tôi là Jody, và tôi sẽ hướng dẫn cả hai bạn trong tháng đầu tiên làm việc ở Nhà hát Amersham.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        },
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        },
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        },
+        {
+          "phrase": "Theatre",
+          "spelling": "theater"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "Jody",
+          "uk": "ˈdʒəʊdi",
+          "us": "ˈdʒoʊdi"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "both",
+          "uk": "bəʊθ",
+          "us": "boʊθ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "Amersham",
+          "uk": "ˈæməʃəm",
+          "us": "ˈæmərʃəm"
+        },
+        {
+          "word": "Theatre",
+          "uk": "ˈθɪətə",
+          "us": "ˈθiːətər"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "I'll tell you something about the theatre now, then take you to meet two of the other staff.",
+      "vietnamese": "Bây giờ tôi sẽ kể cho các bạn đôi điều về nhà hát, rồi đưa các bạn đi gặp hai nhân viên khác.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        },
+        {
+          "phrase": "theatre",
+          "spelling": "theater"
+        },
+        {
+          "phrase": "two",
+          "spelling": "2"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "theatre",
+          "uk": "ˈθɪətə",
+          "us": "ˈθiːətər"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "meet",
+          "uk": "miːt",
+          "us": "miːt"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "It's an old building, and it's been modernised several times.",
+      "vietnamese": "Đây là một tòa nhà cũ và đã được hiện đại hóa nhiều lần.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "modernised",
+          "spelling": "modernized"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "old",
+          "uk": "əʊld",
+          "us": "oʊld"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "modernised",
+          "uk": "ˈmɒdənaɪzd",
+          "us": "ˈmɑːdərnaɪzd"
+        },
+        {
+          "word": "several",
+          "uk": "ˈsevrəl",
+          "us": "ˈsevrəl"
+        },
+        {
+          "word": "times",
+          "uk": "taɪmz",
+          "us": "taɪmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "In fact, as you can see, we're carrying out a major refurbishment at the moment.",
+      "vietnamese": "Thật ra, như các bạn thấy, hiện chúng tôi đang tiến hành một đợt cải tạo lớn.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "fact",
+          "uk": "fækt",
+          "us": "fækt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "carrying",
+          "uk": "ˈkæriɪŋ",
+          "us": "ˈkæriɪŋ"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "major",
+          "uk": "ˈmeɪdʒə",
+          "us": "ˈmeɪdʒər"
+        },
+        {
+          "word": "refurbishment",
+          "uk": "ˌriːˈfɜːbɪʃmənt",
+          "us": "ˌriːˈfɝːbɪʃmənt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "moment",
+          "uk": "ˈməʊmənt",
+          "us": "ˈmoʊmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "The interior has just been repainted,",
+      "vietnamese": "Phần nội thất vừa được sơn lại,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/06.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "interior",
+          "uk": "ɪnˈtɪəriə",
+          "us": "ɪnˈtɪriər"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "repainted",
+          "uk": "ˌriːˈpeɪntɪd",
+          "us": "ˌriːˈpeɪntɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "and we're about to start on the exterior of the building -",
+      "vietnamese": "và chúng tôi sắp bắt đầu làm phần bên ngoài tòa nhà -",
+      "audio": "dictation/ielts/cam11-test-2-part-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "exterior",
+          "uk": "ɪkˈstɪəriə",
+          "us": "ɪkˈstɪriər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "that'll be a big job.",
+      "vietnamese": "đó sẽ là một công việc lớn.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that'll",
+          "spelling": "that will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "that'll",
+          "uk": "ˈðætl",
+          "us": "ˈðætl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "big",
+          "uk": "bɪɡ",
+          "us": "bɪɡ"
+        },
+        {
+          "word": "job",
+          "uk": "dʒɒb",
+          "us": "dʒɑːb"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "The work's running over budget,",
+      "vietnamese": "Công trình đang vượt ngân sách,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "work's",
+          "uk": "wɜːks",
+          "us": "wɝːks"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "budget",
+          "uk": "ˈbʌdʒɪt",
+          "us": "ˈbʌdʒɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "so we've had to postpone installing an elevator.",
+      "vietnamese": "nên chúng tôi đã phải hoãn việc lắp thang máy.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "postpone",
+          "uk": "pəˈspəʊn",
+          "us": "poʊstˈpoʊn"
+        },
+        {
+          "word": "installing",
+          "uk": "ɪnˈstɔːlɪŋ",
+          "us": "ɪnˈstɔːlɪŋ"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "elevator",
+          "uk": "ˈelɪveɪtə",
+          "us": "ˈelɪveɪtər"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "I hope you're happy running up and down stairs!",
+      "vietnamese": "Hy vọng các bạn không ngại chạy lên chạy xuống cầu thang!",
+      "audio": "dictation/ielts/cam11-test-2-part-2/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "hope",
+          "uk": "həʊp",
+          "us": "hoʊp"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "happy",
+          "uk": "ˈhæpi",
+          "us": "ˈhæpi"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "stairs",
+          "uk": "steəz",
+          "us": "sterz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "When the theatre was built,",
+      "vietnamese": "Khi nhà hát được xây,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "theatre",
+          "spelling": "theater"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "theatre",
+          "uk": "ˈθɪətə",
+          "us": "ˈθiːətər"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "built",
+          "uk": "bɪlt",
+          "us": "bɪlt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "people were generally slimmer and shorter than now,",
+      "vietnamese": "người ta nhìn chung mảnh khảnh và thấp hơn bây giờ,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/13.mp3",
+      "pronunciations": [
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "generally",
+          "uk": "ˈdʒenrəli",
+          "us": "ˈdʒenrəli"
+        },
+        {
+          "word": "slimmer",
+          "uk": "ˈslɪmə",
+          "us": "ˈslɪmər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "shorter",
+          "uk": "ˈʃɔːtə",
+          "us": "ˈʃɔːrtər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "and the seats were very close together.",
+      "vietnamese": "và các ghế được đặt rất sát nhau.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/14.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "seats",
+          "uk": "siːts",
+          "us": "siːts"
+        },
+        {
+          "word": "were",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "close",
+          "uk": "kləʊz",
+          "us": "kloʊz"
+        },
+        {
+          "word": "together",
+          "uk": "təˈɡeðə",
+          "us": "təˈɡeðər"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "We've replaced them with larger seats, with more legroom.",
+      "vietnamese": "Chúng tôi đã thay bằng những chiếc ghế rộng hơn, có nhiều chỗ để chân hơn.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "replaced",
+          "uk": "rɪˈpleɪst",
+          "us": "rɪˈpleɪst"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "larger",
+          "uk": "ˈlɑːdʒə",
+          "us": "ˈlɑːrdʒər"
+        },
+        {
+          "word": "seats",
+          "uk": "siːts",
+          "us": "siːts"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "legroom",
+          "uk": "ˈleɡruːm",
+          "us": "ˈleɡruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "This means fewer seats in total,",
+      "vietnamese": "Điều này có nghĩa là tổng số ghế ít đi,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/16.mp3",
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "means",
+          "uk": "miːnz",
+          "us": "miːnz"
+        },
+        {
+          "word": "fewer",
+          "uk": "ˈfjuːə",
+          "us": "ˈfjuːər"
+        },
+        {
+          "word": "seats",
+          "uk": "siːts",
+          "us": "siːts"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "total",
+          "uk": "ˈtəʊtl",
+          "us": "ˈtoʊtl"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "but we've taken the opportunity to install seats that can easily be moved, to create different acting spaces.",
+      "vietnamese": "nhưng chúng tôi đã nhân dịp này lắp những chiếc ghế có thể dễ dàng di chuyển, để tạo ra các không gian diễn khác nhau.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "taken",
+          "uk": "ˈteɪkən",
+          "us": "ˈteɪkən"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "opportunity",
+          "uk": "ˌɒpəˈtjuːnəti",
+          "us": "ˌɑːpərˈtuːnəti"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "install",
+          "uk": "ɪnˈstɔːl",
+          "us": "ɪnˈstɔːl"
+        },
+        {
+          "word": "seats",
+          "uk": "siːts",
+          "us": "siːts"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "easily",
+          "uk": "ˈiːzəli",
+          "us": "ˈiːzəli"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "moved",
+          "uk": "muːvd",
+          "us": "muːvd"
+        },
+        {
+          "word": "create",
+          "uk": "kriˈeɪt",
+          "us": "kriˈeɪt"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "acting",
+          "uk": "ˈæktɪŋ",
+          "us": "ˈæktɪŋ"
+        },
+        {
+          "word": "spaces",
+          "uk": "ˈspeɪsɪz",
+          "us": "ˈspeɪsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "We've also turned a few storerooms over to other purposes like using them for meetings.",
+      "vietnamese": "Chúng tôi cũng đã chuyển một vài phòng kho sang mục đích khác, như dùng để họp.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "turned",
+          "uk": "tɜːnd",
+          "us": "tɝːnd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "storerooms",
+          "uk": "ˈstɔːruːmz",
+          "us": "ˈstɔːrruːmz"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "purposes",
+          "uk": "ˈpɜːpəsɪz",
+          "us": "ˈpɝːpəsɪz"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "meetings",
+          "uk": "ˈmiːtɪŋz",
+          "us": "ˈmiːtɪŋz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "We try hard to involve members of the public in the theatre.",
+      "vietnamese": "Chúng tôi rất cố gắng thu hút công chúng tham gia vào nhà hát.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/19.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "theatre",
+          "spelling": "theater"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "hard",
+          "uk": "hɑːd",
+          "us": "hɑːrd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "involve",
+          "uk": "ɪnˈvɒlv",
+          "us": "ɪnˈvɑːlv"
+        },
+        {
+          "word": "members",
+          "uk": "ˈmembəz",
+          "us": "ˈmembərz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "public",
+          "uk": "ˈpʌblɪk",
+          "us": "ˈpʌblɪk"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "theatre",
+          "uk": "ˈθɪətə",
+          "us": "ˈθiːətər"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "One way is by organising backstage tours",
+      "vietnamese": "Một cách là tổ chức các chuyến tham quan hậu trường",
+      "audio": "dictation/ielts/cam11-test-2-part-2/20.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        },
+        {
+          "phrase": "organising",
+          "spelling": "organizing"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "organising",
+          "uk": "ˈɔːɡənaɪzɪŋ",
+          "us": "ˈɔːrɡənaɪzɪŋ"
+        },
+        {
+          "word": "backstage",
+          "uk": "ˌbækˈsteɪdʒ",
+          "us": "ˌbækˈsteɪdʒ"
+        },
+        {
+          "word": "tours",
+          "uk": "tʊəz",
+          "us": "tʊrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "so people can be shown round the building and learn how a theatre operates.",
+      "vietnamese": "để mọi người được dẫn đi xem tòa nhà và tìm hiểu cách một nhà hát vận hành.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/21.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "theatre",
+          "spelling": "theater"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "shown",
+          "uk": "ʃəʊn",
+          "us": "ʃoʊn"
+        },
+        {
+          "word": "round",
+          "uk": "raʊnd",
+          "us": "raʊnd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "learn",
+          "uk": "lɜːn",
+          "us": "lɝːn"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "theatre",
+          "uk": "ˈθɪətə",
+          "us": "ˈθiːətər"
+        },
+        {
+          "word": "operates",
+          "uk": "ˈɒpəreɪts",
+          "us": "ˈɑːpəreɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "These are proving very popular.",
+      "vietnamese": "Các chuyến này hóa ra rất được ưa chuộng.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/22.mp3",
+      "pronunciations": [
+        {
+          "word": "These",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "proving",
+          "uk": "ˈpruːvɪŋ",
+          "us": "ˈpruːvɪŋ"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "popular",
+          "uk": "ˈpɒpjələ",
+          "us": "ˈpɑːpjəlɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "What we're finding is that people want to have lunch or a cup of coffee while they're here,",
+      "vietnamese": "Chúng tôi nhận thấy mọi người muốn ăn trưa hoặc uống một tách cà phê khi ở đây,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/23.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        },
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        },
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "finding",
+          "uk": "ˈfaɪndɪŋ",
+          "us": "ˈfaɪndɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "lunch",
+          "uk": "lʌntʃ",
+          "us": "lʌntʃ"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "cup",
+          "uk": "kʌp",
+          "us": "kʌp"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "coffee",
+          "uk": "ˈkɒfi",
+          "us": "ˈkɔːfi"
+        },
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "so we're looking into the possibility of opening a café in due course.",
+      "vietnamese": "nên chúng tôi đang tính đến khả năng mở một quán cà phê trong thời gian tới.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/24.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        },
+        {
+          "phrase": "café",
+          "spelling": "cafe"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "possibility",
+          "uk": "ˌpɒsəˈbɪləti",
+          "us": "ˌpɑːsəˈbɪləti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "opening",
+          "uk": "ˈəʊpnɪŋ",
+          "us": "ˈoʊpnɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "café",
+          "uk": "ˈkæfeɪ",
+          "us": "kæˈfeɪ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "due",
+          "uk": "djuː",
+          "us": "duː"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "We have a bookshop, which specialises in books about drama",
+      "vietnamese": "Chúng tôi có một hiệu sách chuyên về sách kịch nghệ",
+      "audio": "dictation/ielts/cam11-test-2-part-2/25.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We have",
+          "spelling": "we've"
+        },
+        {
+          "phrase": "specialises",
+          "spelling": "specializes"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bookshop",
+          "uk": "ˈbʊkʃɒp",
+          "us": "ˈbʊkʃɑːp"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "specialises",
+          "uk": "ˈspeʃəlaɪzɪz",
+          "us": "ˈspeʃəlaɪzɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "books",
+          "uk": "bʊks",
+          "us": "bʊks"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "drama",
+          "uk": "ˈdrɑːmə",
+          "us": "ˈdrɑːmə"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "and that attracts plenty of customers.",
+      "vietnamese": "và nó thu hút rất nhiều khách.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/26.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "attracts",
+          "uk": "əˈtrækts",
+          "us": "əˈtrækts"
+        },
+        {
+          "word": "plenty",
+          "uk": "ˈplenti",
+          "us": "ˈplenti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "Then there are two large rooms that will be decorated next month,",
+      "vietnamese": "Ngoài ra còn có hai phòng lớn sẽ được trang trí vào tháng tới,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/27.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "two",
+          "spelling": "2"
+        },
+        {
+          "phrase": "that will",
+          "spelling": "that'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "two",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "large",
+          "uk": "lɑːdʒ",
+          "us": "lɑːrdʒ"
+        },
+        {
+          "word": "rooms",
+          "uk": "ruːmz",
+          "us": "ruːmz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "decorated",
+          "uk": "ˈdekəreɪtɪd",
+          "us": "ˈdekəreɪtɪd"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "and they'll be available for hire,",
+      "vietnamese": "và chúng sẽ được cho thuê,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/28.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they'll",
+          "spelling": "they will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they'll",
+          "uk": "ðeɪl",
+          "us": "ðeɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "hire",
+          "uk": "ˈhaɪə",
+          "us": "ˈhaɪər"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "for conferences and private functions, such as parties.",
+      "vietnamese": "để tổ chức hội nghị và các sự kiện riêng, chẳng hạn như tiệc.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/29.mp3",
+      "pronunciations": [
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "conferences",
+          "uk": "ˈkɒnfərənsɪz",
+          "us": "ˈkɑːnfərənsɪz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "private",
+          "uk": "ˈpraɪvət",
+          "us": "ˈpraɪvət"
+        },
+        {
+          "word": "functions",
+          "uk": "ˈfʌŋkʃnz",
+          "us": "ˈfʌŋkʃnz"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "parties",
+          "uk": "ˈpɑːtiz",
+          "us": "ˈpɑːrtiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "We're also considering hiring out costumes to amateur drama clubs.",
+      "vietnamese": "Chúng tôi cũng đang cân nhắc cho các câu lạc bộ kịch nghiệp dư thuê trang phục.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/30.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "considering",
+          "uk": "kənˈsɪdərɪŋ",
+          "us": "kənˈsɪdərɪŋ"
+        },
+        {
+          "word": "hiring",
+          "uk": "ˈhaɪərɪŋ",
+          "us": "ˈhaɪrɪŋ"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "costumes",
+          "uk": "ˈkɒstjuːmz",
+          "us": "ˈkɑːstuːmz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "amateur",
+          "uk": "ˈæmətə",
+          "us": "ˈæmətʃʊr"
+        },
+        {
+          "word": "drama",
+          "uk": "ˈdrɑːmə",
+          "us": "ˈdrɑːmə"
+        },
+        {
+          "word": "clubs",
+          "uk": "klʌbz",
+          "us": "klʌbz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "Now I want to tell you about our workshops.",
+      "vietnamese": "Giờ tôi muốn nói với các bạn về các buổi hội thảo thực hành của chúng tôi.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/31.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "workshops",
+          "uk": "ˈwɜːkʃɒps",
+          "us": "ˈwɝːkʃɑːps"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "We recently started a programme of workshops that anyone can join.",
+      "vietnamese": "Gần đây chúng tôi đã bắt đầu một chương trình hội thảo mà ai cũng có thể tham gia.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/32.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "programme",
+          "spelling": "program"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "recently",
+          "uk": "ˈriːsntli",
+          "us": "ˈriːsntli"
+        },
+        {
+          "word": "started",
+          "uk": "ˈstɑːtɪd",
+          "us": "ˈstɑːrtɪd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "programme",
+          "uk": "ˈprəʊɡræm",
+          "us": "ˈproʊɡræm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "workshops",
+          "uk": "ˈwɜːkʃɒps",
+          "us": "ˈwɝːkʃɑːps"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "anyone",
+          "uk": "ˈeniwʌn",
+          "us": "ˈeniwʌn"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "join",
+          "uk": "dʒɔɪn",
+          "us": "dʒɔɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "Eventually we intend to run courses in acting,",
+      "vietnamese": "Về lâu dài, chúng tôi định mở các khóa học diễn xuất,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/33.mp3",
+      "pronunciations": [
+        {
+          "word": "Eventually",
+          "uk": "ɪˈventʃuəli",
+          "us": "ɪˈventʃuəli"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "intend",
+          "uk": "ɪnˈtend",
+          "us": "ɪnˈtend"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "run",
+          "uk": "rʌn",
+          "us": "rʌn"
+        },
+        {
+          "word": "courses",
+          "uk": "ˈkɔːsɪz",
+          "us": "ˈkɔːrsɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "acting",
+          "uk": "ˈæktɪŋ",
+          "us": "ˈæktɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "but we're waiting until we've got the right people in place as trainers.",
+      "vietnamese": "nhưng chúng tôi đang đợi đến khi có đúng người làm giảng viên.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/34.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        },
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "waiting",
+          "uk": "ˈweɪtɪŋ",
+          "us": "ˈweɪtɪŋ"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "trainers",
+          "uk": "ˈtreɪnəz",
+          "us": "ˈtreɪnərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "That's proving more difficult than we'd expected!",
+      "vietnamese": "Việc đó hóa ra khó hơn chúng tôi tưởng!",
+      "audio": "dictation/ielts/cam11-test-2-part-2/35.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "proving",
+          "uk": "ˈpruːvɪŋ",
+          "us": "ˈpruːvɪŋ"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "difficult",
+          "uk": "ˈdɪfɪkəlt",
+          "us": "ˈdɪfɪkəlt"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "we'd",
+          "uk": "wiːd",
+          "us": "wiːd"
+        },
+        {
+          "word": "expected",
+          "uk": "ɪkˈspektɪd",
+          "us": "ɪkˈspektɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "There's a big demand to learn about the technical side of putting on a production,",
+      "vietnamese": "Nhu cầu tìm hiểu về mặt kỹ thuật của việc dàn dựng một vở diễn rất lớn,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/36.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "big",
+          "uk": "bɪɡ",
+          "us": "bɪɡ"
+        },
+        {
+          "word": "demand",
+          "uk": "dɪˈmɑːnd",
+          "us": "dɪˈmænd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "learn",
+          "uk": "lɜːn",
+          "us": "lɝːn"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "technical",
+          "uk": "ˈteknɪkl",
+          "us": "ˈteknɪkl"
+        },
+        {
+          "word": "side",
+          "uk": "saɪd",
+          "us": "saɪd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "putting",
+          "uk": "ˈpʊtɪŋ",
+          "us": "ˈpʊtɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "production",
+          "uk": "prəˈdʌkʃn",
+          "us": "prəˈdʌkʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "and our lighting workshop has already started with great success.",
+      "vietnamese": "và buổi hội thảo về ánh sáng của chúng tôi đã bắt đầu và rất thành công.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/37.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "lighting",
+          "uk": "ˈlaɪtɪŋ",
+          "us": "ˈlaɪtɪŋ"
+        },
+        {
+          "word": "workshop",
+          "uk": "ˈwɜːkʃɒp",
+          "us": "ˈwɝːkʃɑːp"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "started",
+          "uk": "ˈstɑːtɪd",
+          "us": "ˈstɑːrtɪd"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "success",
+          "uk": "səkˈses",
+          "us": "səkˈses"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "We're going to start one on sound next month.",
+      "vietnamese": "Tháng tới chúng tôi sẽ bắt đầu một buổi về âm thanh.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/38.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We're",
+          "spelling": "we are"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "sound",
+          "uk": "saʊnd",
+          "us": "saʊnd"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "A number of people have enquired about workshops on make-up,",
+      "vietnamese": "Một số người đã hỏi về các buổi hội thảo trang điểm,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/39.mp3",
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "enquired",
+          "uk": "ɪnˈkwaɪəd",
+          "us": "ɪnˈkwaɪərd"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "workshops",
+          "uk": "ˈwɜːkʃɒps",
+          "us": "ˈwɝːkʃɑːps"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "and that's something we're considering for the future.",
+      "vietnamese": "và đó là điều chúng tôi đang cân nhắc cho tương lai.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/40.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        },
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "considering",
+          "uk": "kənˈsɪdərɪŋ",
+          "us": "kənˈsɪdərɪŋ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "future",
+          "uk": "ˈfjuːtʃə",
+          "us": "ˈfjuːtʃər"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "A surprise success is the workshop on making puppets -",
+      "vietnamese": "Một thành công bất ngờ là buổi hội thảo làm con rối -",
+      "audio": "dictation/ielts/cam11-test-2-part-2/41.mp3",
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "surprise",
+          "uk": "səˈpraɪz",
+          "us": "sərˈpraɪz"
+        },
+        {
+          "word": "success",
+          "uk": "səkˈses",
+          "us": "səkˈses"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "workshop",
+          "uk": "ˈwɜːkʃɒp",
+          "us": "ˈwɝːkʃɑːp"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "making",
+          "uk": "ˈmeɪkɪŋ",
+          "us": "ˈmeɪkɪŋ"
+        },
+        {
+          "word": "puppets",
+          "uk": "ˈpʌpɪts",
+          "us": "ˈpʌpɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "we happen to have someone working here who does it as a hobby,",
+      "vietnamese": "tình cờ chúng tôi có một người làm việc ở đây có sở thích làm rối,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/42.mp3",
+      "pronunciations": [
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "happen",
+          "uk": "ˈhæpən",
+          "us": "ˈhæpən"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "someone",
+          "uk": "ˈsʌmwʌn",
+          "us": "ˈsʌmwʌn"
+        },
+        {
+          "word": "working",
+          "uk": "ˈwɜːkɪŋ",
+          "us": "ˈwɝːkɪŋ"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "hobby",
+          "uk": "ˈhɒbi",
+          "us": "ˈhɑːbi"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "and she offered to run a workshop.",
+      "vietnamese": "và cô ấy đã đề nghị đứng ra tổ chức một buổi.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/43.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "offered",
+          "uk": "ˈɒfəd",
+          "us": "ˈɔːfərd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "run",
+          "uk": "rʌn",
+          "us": "rʌn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "workshop",
+          "uk": "ˈwɜːkʃɒp",
+          "us": "ˈwɝːkʃɑːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "It was so popular we're now running them every month!",
+      "vietnamese": "Nó được ưa chuộng đến mức giờ chúng tôi tổ chức hằng tháng!",
+      "audio": "dictation/ielts/cam11-test-2-part-2/44.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "popular",
+          "uk": "ˈpɒpjələ",
+          "us": "ˈpɑːpjəlɚ"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "running",
+          "uk": "ˈrʌnɪŋ",
+          "us": "ˈrʌnɪŋ"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "Now, a word about the layout of the building.",
+      "vietnamese": "Bây giờ, đôi lời về cách bố trí của tòa nhà.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/45.mp3",
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "word",
+          "uk": "wɜːd",
+          "us": "wɝːd"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "layout",
+          "uk": "ˈleɪaʊt",
+          "us": "ˈleɪaʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "The auditorium, stage and dressing rooms for the actors are all below ground level.",
+      "vietnamese": "Khán phòng, sân khấu và các phòng thay đồ của diễn viên đều nằm dưới mặt đất.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/46.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "auditorium",
+          "uk": "ˌɔːdɪˈtɔːriəm",
+          "us": "ˌɑːdɪˈtɔːriəm"
+        },
+        {
+          "word": "stage",
+          "uk": "steɪdʒ",
+          "us": "steɪdʒ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "dressing",
+          "uk": "ˈdresɪŋ",
+          "us": "ˈdresɪŋ"
+        },
+        {
+          "word": "rooms",
+          "uk": "ruːmz",
+          "us": "ruːmz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "actors",
+          "uk": "ˈæktəz",
+          "us": "ˈæktərz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "below",
+          "uk": "bɪˈləʊ",
+          "us": "bɪˈloʊ"
+        },
+        {
+          "word": "ground",
+          "uk": "ɡraʊnd",
+          "us": "ɡraʊnd"
+        },
+        {
+          "word": "level",
+          "uk": "ˈlevl",
+          "us": "ˈlevl"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "Here on the ground floor we have most of the rooms that the public doesn't see.",
+      "vietnamese": "Ở tầng trệt này là phần lớn các phòng mà công chúng không nhìn thấy.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/47.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we have",
+          "spelling": "we've"
+        },
+        {
+          "phrase": "doesn't",
+          "spelling": "does not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "ground",
+          "uk": "ɡraʊnd",
+          "us": "ɡraʊnd"
+        },
+        {
+          "word": "floor",
+          "uk": "flɔː",
+          "us": "flɔːr"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "rooms",
+          "uk": "ruːmz",
+          "us": "ruːmz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "public",
+          "uk": "ˈpʌblɪk",
+          "us": "ˈpʌblɪk"
+        },
+        {
+          "word": "doesn't",
+          "uk": "ˈdʌznt",
+          "us": "ˈdʌzənt"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "The majority are internal, so they have windows in the roof to light them.",
+      "vietnamese": "Hầu hết là phòng bên trong, nên có cửa sổ trên mái để lấy ánh sáng.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/48.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they have",
+          "spelling": "they've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "majority",
+          "uk": "məˈdʒɒrəti",
+          "us": "məˈdʒɔːrəti"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "internal",
+          "uk": "ɪnˈtɜːnl",
+          "us": "ɪnˈtɝːnl"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "windows",
+          "uk": "ˈwɪndəʊz",
+          "us": "ˈwɪndoʊz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "roof",
+          "uk": "ruːf",
+          "us": "ruːf"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "light",
+          "uk": "laɪt",
+          "us": "laɪt"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "Standing here in the foyer, you're probably wondering why the box office isn't here,",
+      "vietnamese": "Đứng ở sảnh này, chắc các bạn đang thắc mắc tại sao phòng bán vé lại không ở đây,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/49.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        },
+        {
+          "phrase": "isn't",
+          "spelling": "is not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Standing",
+          "uk": "ˈstændɪŋ",
+          "us": "ˈstændɪŋ"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "foyer",
+          "uk": "ˈfɔɪeɪ",
+          "us": "ˈfɔɪər"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "probably",
+          "uk": "ˈprɒbəbli",
+          "us": "ˈprɑːbəbli"
+        },
+        {
+          "word": "wondering",
+          "uk": "ˈwʌndərɪŋ",
+          "us": "ˈwʌndərɪŋ"
+        },
+        {
+          "word": "why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "box",
+          "uk": "bɒks",
+          "us": "bɑːks"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "where the public would expect to find it.",
+      "vietnamese": "nơi mà công chúng sẽ nghĩ là tìm thấy nó.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/50.mp3",
+      "pronunciations": [
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "public",
+          "uk": "ˈpʌblɪk",
+          "us": "ˈpʌblɪk"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "expect",
+          "uk": "ɪkˈspekt",
+          "us": "ɪkˈspekt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "Well, you might have noticed it on your way in -",
+      "vietnamese": "Có lẽ các bạn đã để ý thấy nó trên đường vào -",
+      "audio": "dictation/ielts/cam11-test-2-part-2/51.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "noticed",
+          "uk": "ˈnəʊtɪst",
+          "us": "ˈnoʊtɪst"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "although it's part of this building, it's next door with a separate entrance from the road.",
+      "vietnamese": "dù là một phần của tòa nhà này, nó nằm ngay bên cạnh, có lối vào riêng từ phía đường.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/52.mp3",
+      "pronunciations": [
+        {
+          "word": "although",
+          "uk": "ɔːlˈðəʊ",
+          "us": "ɔːlˈðoʊ"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "door",
+          "uk": "dɔː",
+          "us": "dɔːr"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "separate",
+          "uk": "ˈseprət",
+          "us": "ˈseprət"
+        },
+        {
+          "word": "entrance",
+          "uk": "ˈentrəns",
+          "us": "ˈentrəns"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "road",
+          "uk": "rəʊd",
+          "us": "roʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "For the theatre manager's office, you go across the foyer and through the double doors,",
+      "vietnamese": "Để đến văn phòng giám đốc nhà hát, các bạn đi qua sảnh và qua cánh cửa đôi,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/53.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "theatre",
+          "spelling": "theater"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "theatre",
+          "uk": "ˈθɪətə",
+          "us": "ˈθiːətər"
+        },
+        {
+          "word": "manager's",
+          "uk": "ˈmænɪdʒəz",
+          "us": "ˈmænɪdʒərz"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "across",
+          "uk": "əˈkrɒs",
+          "us": "əˈkrɔːs"
+        },
+        {
+          "word": "foyer",
+          "uk": "ˈfɔɪeɪ",
+          "us": "ˈfɔɪər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "through",
+          "uk": "θruː",
+          "us": "θruː"
+        },
+        {
+          "word": "double",
+          "uk": "ˈdʌbl",
+          "us": "ˈdʌbl"
+        },
+        {
+          "word": "doors",
+          "uk": "dɔːz",
+          "us": "dɔːrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "turn right, and it's the room at the end of the corridor, with the door on the left.",
+      "vietnamese": "rẽ phải, và đó là căn phòng ở cuối hành lang, cửa ở bên trái.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/54.mp3",
+      "pronunciations": [
+        {
+          "word": "turn",
+          "uk": "tɜːn",
+          "us": "tɝːn"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "corridor",
+          "uk": "ˈkɒrɪdɔː",
+          "us": "ˈkɔːrɪdɔːr"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "door",
+          "uk": "dɔː",
+          "us": "dɔːr"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "left",
+          "uk": "left",
+          "us": "left"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "The lighting box is where the computerised stage lighting is operated",
+      "vietnamese": "Phòng điều khiển ánh sáng là nơi vận hành hệ thống đèn sân khấu bằng máy tính",
+      "audio": "dictation/ielts/cam11-test-2-part-2/55.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "computerised",
+          "spelling": "computerized"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "lighting",
+          "uk": "ˈlaɪtɪŋ",
+          "us": "ˈlaɪtɪŋ"
+        },
+        {
+          "word": "box",
+          "uk": "bɒks",
+          "us": "bɑːks"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "computerised",
+          "uk": "kəmˈpjuːtəraɪzd",
+          "us": "kəmˈpjuːtəraɪzd"
+        },
+        {
+          "word": "stage",
+          "uk": "steɪdʒ",
+          "us": "steɪdʒ"
+        },
+        {
+          "word": "operated",
+          "uk": "ˈɒpəreɪtɪd",
+          "us": "ˈɑːpəreɪtɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "and it's at the back of the building.",
+      "vietnamese": "và nó nằm ở phía sau tòa nhà.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/56.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "building",
+          "uk": "ˈbɪldɪŋ",
+          "us": "ˈbɪldɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "When you're through the double doors",
+      "vietnamese": "Khi đã qua cánh cửa đôi",
+      "audio": "dictation/ielts/cam11-test-2-part-2/57.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "through",
+          "uk": "θruː",
+          "us": "θruː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "double",
+          "uk": "ˈdʌbl",
+          "us": "ˈdʌbl"
+        },
+        {
+          "word": "doors",
+          "uk": "dɔːz",
+          "us": "dɔːrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "turn left, turn right at the water cooler, and right again at the end.",
+      "vietnamese": "thì rẽ trái, rẽ phải ở chỗ máy nước uống, rồi lại rẽ phải ở cuối đường.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/58.mp3",
+      "pronunciations": [
+        {
+          "word": "turn",
+          "uk": "tɜːn",
+          "us": "tɝːn"
+        },
+        {
+          "word": "left",
+          "uk": "left",
+          "us": "left"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "water",
+          "uk": "ˈwɔːtə",
+          "us": "ˈwɑːt̬ɚ"
+        },
+        {
+          "word": "cooler",
+          "uk": "ˈkuːlə",
+          "us": "ˈkuːlər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "again",
+          "uk": "əˈɡen",
+          "us": "əˈɡen"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "It's the second room along that corridor.",
+      "vietnamese": "Đó là căn phòng thứ hai dọc hành lang đó.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/59.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "second",
+          "uk": "ˈsekənd",
+          "us": "ˈsekənd"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        },
+        {
+          "word": "along",
+          "uk": "əˈlɒŋ",
+          "us": "əˈlɔːŋ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "corridor",
+          "uk": "ˈkɒrɪdɔː",
+          "us": "ˈkɔːrɪdɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "The lighting box has a window into the auditorium,",
+      "vietnamese": "Phòng điều khiển ánh sáng có một cửa sổ nhìn vào khán phòng,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/60.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "lighting",
+          "uk": "ˈlaɪtɪŋ",
+          "us": "ˈlaɪtɪŋ"
+        },
+        {
+          "word": "box",
+          "uk": "bɒks",
+          "us": "bɑːks"
+        },
+        {
+          "word": "has",
+          "uk": "hæz",
+          "us": "hæz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "window",
+          "uk": "ˈwɪndəʊ",
+          "us": "ˈwɪndoʊ"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "auditorium",
+          "uk": "ˌɔːdɪˈtɔːriəm",
+          "us": "ˌɑːdɪˈtɔːriəm"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "which of course is below us.",
+      "vietnamese": "mà tất nhiên là nằm bên dưới chúng ta.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/61.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "below",
+          "uk": "bɪˈləʊ",
+          "us": "bɪˈloʊ"
+        },
+        {
+          "word": "us",
+          "uk": "ʌs",
+          "us": "ʌs"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "The artistic director's office is through the double doors,",
+      "vietnamese": "Văn phòng giám đốc nghệ thuật thì đi qua cánh cửa đôi,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/62.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "artistic",
+          "uk": "ɑːˈtɪstɪk",
+          "us": "ɑːrˈtɪstɪk"
+        },
+        {
+          "word": "director's",
+          "uk": "daɪˈrektəz",
+          "us": "dəˈrektərz"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "through",
+          "uk": "θruː",
+          "us": "θruː"
+        },
+        {
+          "word": "double",
+          "uk": "ˈdʌbl",
+          "us": "ˈdʌbl"
+        },
+        {
+          "word": "doors",
+          "uk": "dɔːz",
+          "us": "dɔːrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "turn right and it's the first room you come to on the right-hand side.",
+      "vietnamese": "rẽ phải và đó là căn phòng đầu tiên bên tay phải.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/63.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "turn",
+          "uk": "tɜːn",
+          "us": "tɝːn"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "hand",
+          "uk": "hænd",
+          "us": "hænd"
+        },
+        {
+          "word": "side",
+          "uk": "saɪd",
+          "us": "saɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "And finally, for the moment,",
+      "vietnamese": "Và cuối cùng, tạm thời là vậy,",
+      "audio": "dictation/ielts/cam11-test-2-part-2/64.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "finally",
+          "uk": "ˈfaɪnəli",
+          "us": "ˈfaɪnəli"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "moment",
+          "uk": "ˈməʊmənt",
+          "us": "ˈmoʊmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "the room where I'll take you next - the relaxation room.",
+      "vietnamese": "căn phòng mà tôi sẽ đưa các bạn đến tiếp theo - phòng thư giãn.",
+      "audio": "dictation/ielts/cam11-test-2-part-2/65.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "relaxation",
+          "uk": "ˌriːlækˈseɪʃn",
+          "us": "ˌriːlækˈseɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Jody",
+      "voice": "female",
+      "english": "So if you'd like...",
+      "vietnamese": "Vậy nếu các bạn muốn...",
+      "audio": "dictation/ielts/cam11-test-2-part-2/66.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you'd",
+          "uk": "juːd",
+          "us": "juːd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        }
+      ]
+    }
+  ]
+}

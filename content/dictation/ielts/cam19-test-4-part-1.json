@@ -1,0 +1,4445 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 19 - Đề 4 - Phần 1",
+  "description": "Một người giám sát hướng dẫn nhân viên mới những việc cần làm trong ngày đầu tiên ở siêu thị.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Hello Charlotte.",
+      "vietnamese": "Chào Charlotte.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "Charlotte",
+          "uk": "ˈʃɑːlət",
+          "us": "ˈʃɑːrlət"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "I'm Kaeden, one of the supervisors.",
+      "vietnamese": "Tôi là Kaeden, một trong những người giám sát.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "Kaeden",
+          "uk": "ˈkeɪdən",
+          "us": "ˈkeɪdən"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "supervisors",
+          "uk": "ˈsuːpəvaɪzəz",
+          "us": "ˈsuːpərvaɪzərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Welcome to the team.",
+      "vietnamese": "Chào mừng em đến với đội.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/03.mp3",
+      "pronunciations": [
+        {
+          "word": "Welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Hi Aiden.",
+      "vietnamese": "Chào anh Aiden.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "Aiden",
+          "uk": "ˈeɪdən",
+          "us": "ˈeɪdən"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "It's Kaeden.",
+      "vietnamese": "Là Kaeden.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/05.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "Kaeden",
+          "uk": "ˈkeɪdən",
+          "us": "ˈkeɪdən"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "I'm so sorry.",
+      "vietnamese": "Em xin lỗi ạ.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Don't worry.",
+      "vietnamese": "Đừng lo.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Don't",
+          "spelling": "Do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "worry",
+          "uk": "ˈwʌri",
+          "us": "ˈwɝːi"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "People often get my name wrong;",
+      "vietnamese": "Mọi người hay gọi sai tên tôi;",
+      "audio": "dictation/ielts/cam19-test-4-part-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "People",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "often",
+          "uk": "ˈɒfn",
+          "us": "ˈɔːfn"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "wrong",
+          "uk": "rɒŋ",
+          "us": "rɔːŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "they never know how to spell it.",
+      "vietnamese": "họ chẳng bao giờ biết đánh vần nó thế nào.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/09.mp3",
+      "pronunciations": [
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "spell",
+          "uk": "spel",
+          "us": "spel"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "It's KAEDEN, in case you ever need to write it.",
+      "vietnamese": "Là K-A-E-D-E-N, phòng khi em cần viết ra.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "KAEDEN",
+          "uk": "ˈkeɪdən",
+          "us": "ˈkeɪdən"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "case",
+          "uk": "keɪs",
+          "us": "keɪs"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "ever",
+          "uk": "ˈevə",
+          "us": "ˈevər"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "write",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "I'll try and remember.",
+      "vietnamese": "Em sẽ cố nhớ.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "remember",
+          "uk": "rɪˈmembə",
+          "us": "rɪˈmembɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "So, there are a few practical things you need to sort out this morning.",
+      "vietnamese": "Vậy, sáng nay em cần giải quyết vài việc thực tế.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/12.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "practical",
+          "uk": "ˈpræktɪkl",
+          "us": "ˈpræktɪkl"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "sort",
+          "uk": "sɔːt",
+          "us": "sɔːrt"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Then I'll show you what you're going to do today.",
+      "vietnamese": "Sau đó tôi sẽ chỉ cho em hôm nay em sẽ làm gì.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        },
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Ah... the email I received said to go to the front desk, to show my letter of appointment and pick up my badge.",
+      "vietnamese": "À... email em nhận được bảo em đến quầy lễ tân, trình thư bổ nhiệm và nhận thẻ nhân viên.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/14.mp3",
+      "pronunciations": [
+        {
+          "word": "Ah",
+          "uk": "ɑː",
+          "us": "ɑː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "email",
+          "uk": "ˈiːmeɪl",
+          "us": "ˈiːmeɪl"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "received",
+          "uk": "rɪˈsiːvd",
+          "us": "rɪˈsiːvd"
+        },
+        {
+          "word": "said",
+          "uk": "sed",
+          "us": "sed"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "front",
+          "uk": "frʌnt",
+          "us": "frʌnt"
+        },
+        {
+          "word": "desk",
+          "uk": "desk",
+          "us": "desk"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "letter",
+          "uk": "ˈletə",
+          "us": "ˈletər"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "appointment",
+          "uk": "əˈpɔɪntmənt",
+          "us": "əˈpɔɪntmənt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "pick",
+          "uk": "pɪk",
+          "us": "pɪk"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "badge",
+          "uk": "bædʒ",
+          "us": "bædʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "You'll need that for the staffroom and other areas of the supermarket where shoppers aren't allowed.",
+      "vietnamese": "Em sẽ cần thẻ đó để vào phòng nhân viên và những khu vực khác của siêu thị mà khách mua hàng không được vào.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You'll",
+          "spelling": "You will"
+        },
+        {
+          "phrase": "aren't",
+          "spelling": "are not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "staffroom",
+          "uk": "ˈstɑːfruːm",
+          "us": "ˈstæfruːm"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "areas",
+          "uk": "ˈeəriəz",
+          "us": "ˈeriəz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "supermarket",
+          "uk": "ˈsuːpəmɑːkɪt",
+          "us": "ˈsuːpərmɑːrkɪt"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "shoppers",
+          "uk": "ˈʃɒpəz",
+          "us": "ˈʃɑːpɚz"
+        },
+        {
+          "word": "aren't",
+          "uk": "ɑːnt",
+          "us": "ɑːrnt"
+        },
+        {
+          "word": "allowed",
+          "uk": "əˈlaʊd",
+          "us": "əˈlaʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "So, after you've finished at the front desk, I'll take you to the staffroom.",
+      "vietnamese": "Vậy, sau khi em xong việc ở quầy lễ tân, tôi sẽ đưa em đến phòng nhân viên.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you've",
+          "spelling": "you have"
+        },
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "finished",
+          "uk": "ˈfɪnɪʃt",
+          "us": "ˈfɪnɪʃt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "front",
+          "uk": "frʌnt",
+          "us": "frʌnt"
+        },
+        {
+          "word": "desk",
+          "uk": "desk",
+          "us": "desk"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "staffroom",
+          "uk": "ˈstɑːfruːm",
+          "us": "ˈstæfruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Put your coat and rucksack in one of the lockers there.",
+      "vietnamese": "Hãy để áo khoác và ba lô vào một trong những tủ khóa ở đó.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "coat",
+          "uk": "kəʊt",
+          "us": "koʊt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "rucksack",
+          "uk": "ˈrʌksæk",
+          "us": "ˈrʌksæk"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "lockers",
+          "uk": "ˈlɒkəz",
+          "us": "ˈlɑːkərz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Take whichever one is free.",
+      "vietnamese": "Lấy cái nào còn trống cũng được.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "whichever",
+          "uk": "wɪtʃˈevə",
+          "us": "wɪtʃˈevər"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Will I have a key?",
+      "vietnamese": "Em có chìa khóa không ạ?",
+      "audio": "dictation/ielts/cam19-test-4-part-1/19.mp3",
+      "pronunciations": [
+        {
+          "word": "Will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "key",
+          "uk": "kiː",
+          "us": "kiː"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Yes. Try not to lose it.",
+      "vietnamese": "Có. Cố đừng làm mất nhé.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/20.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "Try",
+          "uk": "traɪ",
+          "us": "traɪ"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "lose",
+          "uk": "luːz",
+          "us": "luːz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "At the end of the day, leave it in the door for the next person to use.",
+      "vietnamese": "Cuối ngày, để nó lại trên cửa tủ cho người sau dùng.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/21.mp3",
+      "pronunciations": [
+        {
+          "word": "At",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "leave",
+          "uk": "liːv",
+          "us": "liːv"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "door",
+          "uk": "dɔː",
+          "us": "dɔːr"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "person",
+          "uk": "ˈpɜːsn",
+          "us": "ˈpɝːsn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Will do.",
+      "vietnamese": "Vâng ạ.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/22.mp3",
+      "pronunciations": [
+        {
+          "word": "Will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "You also need to go to the HR department to see Tiffany.",
+      "vietnamese": "Em cũng cần đến phòng nhân sự để gặp Tiffany.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/23.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "HR",
+          "uk": "ˌeɪtʃˈɑː",
+          "us": "ˌeɪtʃˈɑːr"
+        },
+        {
+          "word": "department",
+          "uk": "dɪˈpɑːtmənt",
+          "us": "dɪˈpɑːrtmənt"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "Tiffany",
+          "uk": "ˈtɪfəni",
+          "us": "ˈtɪfəni"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "She's really helpful.",
+      "vietnamese": "Cô ấy rất nhiệt tình.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/24.mp3",
+      "pronunciations": [
+        {
+          "word": "She's",
+          "uk": "ʃiːz",
+          "us": "ʃiːz"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "helpful",
+          "uk": "ˈhelpfl",
+          "us": "ˈhelpfl"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "I was told to bring my passport with me.",
+      "vietnamese": "Em được dặn mang theo hộ chiếu.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/25.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "told",
+          "uk": "təʊld",
+          "us": "toʊld"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "bring",
+          "uk": "brɪŋ",
+          "us": "brɪŋ"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "passport",
+          "uk": "ˈpɑːspɔːt",
+          "us": "ˈpæspɔːrt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "HR need to take a note of the number in it.",
+      "vietnamese": "Phòng nhân sự cần ghi lại số hộ chiếu.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/26.mp3",
+      "pronunciations": [
+        {
+          "word": "HR",
+          "uk": "ˌeɪtʃˈɑː",
+          "us": "ˌeɪtʃˈɑːr"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "note",
+          "uk": "nəʊt",
+          "us": "noʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "That's right.",
+      "vietnamese": "Đúng vậy.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/27.mp3",
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Or you can show your ID card.",
+      "vietnamese": "Hoặc em có thể trình thẻ căn cước.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/28.mp3",
+      "pronunciations": [
+        {
+          "word": "Or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "ID",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "card",
+          "uk": "kɑːd",
+          "us": "kɑːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "I don't have one of those.",
+      "vietnamese": "Em không có cái đó ạ.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Okay. Tiffany will give you a uniform.",
+      "vietnamese": "Được rồi. Tiffany sẽ đưa em đồng phục.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/30.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "Tiffany",
+          "uk": "ˈtɪfəni",
+          "us": "ˈtɪfəni"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "uniform",
+          "uk": "ˈjuːnɪfɔːm",
+          "us": "ˈjuːnɪfɔːrm"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Ah... They have lots in different sizes, so you just tell her what you need.",
+      "vietnamese": "À... Họ có nhiều cỡ khác nhau, nên em cứ nói với cô ấy em cần cỡ nào.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/31.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "They have",
+          "spelling": "They've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Ah",
+          "uk": "ɑː",
+          "us": "ɑː"
+        },
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "lots",
+          "uk": "lɒts",
+          "us": "lɑːts"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "sizes",
+          "uk": "ˈsaɪzɪz",
+          "us": "ˈsaɪzɪz"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "I won't come with you to HR. I've got to go and sort something else out.",
+      "vietnamese": "Tôi sẽ không đi cùng em đến phòng nhân sự. Tôi phải đi giải quyết việc khác.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/32.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "HR",
+          "uk": "ˌeɪtʃˈɑː",
+          "us": "ˌeɪtʃˈɑːr"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "sort",
+          "uk": "sɔːt",
+          "us": "sɔːrt"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "else",
+          "uk": "els",
+          "us": "els"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Uhm... problem with a bread slicer.",
+      "vietnamese": "Ừm... có trục trặc với máy cắt bánh mì.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/33.mp3",
+      "pronunciations": [
+        {
+          "word": "Uhm",
+          "uk": "əm",
+          "us": "əm"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bread",
+          "uk": "bred",
+          "us": "bred"
+        },
+        {
+          "word": "slicer",
+          "uk": "ˈslaɪsə",
+          "us": "ˈslaɪsər"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Is the HR office near the staffroom?",
+      "vietnamese": "Phòng nhân sự có gần phòng nhân viên không ạ?",
+      "audio": "dictation/ielts/cam19-test-4-part-1/34.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "HR",
+          "uk": "ˌeɪtʃˈɑː",
+          "us": "ˌeɪtʃˈɑːr"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "near",
+          "uk": "nɪə",
+          "us": "nɪr"
+        },
+        {
+          "word": "staffroom",
+          "uk": "ˈstɑːfruːm",
+          "us": "ˈstæfruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "The staffroom's on the first floor, and HR are a couple of floors above that, on the third floor.",
+      "vietnamese": "Phòng nhân viên ở tầng một, còn phòng nhân sự cao hơn hai tầng, ở tầng ba.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/35.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "staffroom's",
+          "uk": "ˈstɑːfruːmz",
+          "us": "ˈstæfruːmz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "floor",
+          "uk": "flɔː",
+          "us": "flɔːr"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "HR",
+          "uk": "ˌeɪtʃˈɑː",
+          "us": "ˌeɪtʃˈɑːr"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "couple",
+          "uk": "ˈkʌpl",
+          "us": "ˈkʌpl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "floors",
+          "uk": "flɔːz",
+          "us": "flɔːrz"
+        },
+        {
+          "word": "above",
+          "uk": "əˈbʌv",
+          "us": "əˈbʌv"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "third",
+          "uk": "θɜːd",
+          "us": "θɝːd"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "There's a staircase outside the staffroom.",
+      "vietnamese": "Có một cầu thang ngay bên ngoài phòng nhân viên.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/36.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There's",
+          "spelling": "There is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "staircase",
+          "uk": "ˈsteəkeɪs",
+          "us": "ˈsterkeɪs"
+        },
+        {
+          "word": "outside",
+          "uk": "ˌaʊtˈsaɪd",
+          "us": "ˌaʊtˈsaɪd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "staffroom",
+          "uk": "ˈstɑːfruːm",
+          "us": "ˈstæfruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Okay.",
+      "vietnamese": "Vâng ạ.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/37.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "When you've finished with HR, come and find me in the bakery section of the shop.",
+      "vietnamese": "Khi xong việc ở phòng nhân sự, hãy đến tìm tôi ở khu bánh mì của cửa hàng.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/38.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you've",
+          "spelling": "you have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "finished",
+          "uk": "ˈfɪnɪʃt",
+          "us": "ˈfɪnɪʃt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "HR",
+          "uk": "ˌeɪtʃˈɑː",
+          "us": "ˌeɪtʃˈɑːr"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bakery",
+          "uk": "ˈbeɪkəri",
+          "us": "ˈbeɪkəri"
+        },
+        {
+          "word": "section",
+          "uk": "ˈsekʃn",
+          "us": "ˈsekʃn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "shop",
+          "uk": "ʃɒp",
+          "us": "ʃɑːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "I'm looking forward to getting started.",
+      "vietnamese": "Em rất mong được bắt đầu.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/39.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "forward",
+          "uk": "ˈfɔːwəd",
+          "us": "ˈfɔːrwərd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "started",
+          "uk": "ˈstɑːtɪd",
+          "us": "ˈstɑːrtɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "I'll just give you my phone number, in case you can't find me.",
+      "vietnamese": "Tôi sẽ cho em số điện thoại của tôi, phòng khi em không tìm thấy tôi.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/40.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "phone",
+          "uk": "fəʊn",
+          "us": "foʊn"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "case",
+          "uk": "keɪs",
+          "us": "keɪs"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Ah... have you got your phone there?",
+      "vietnamese": "À... em có mang điện thoại theo không?",
+      "audio": "dictation/ielts/cam19-test-4-part-1/41.mp3",
+      "pronunciations": [
+        {
+          "word": "Ah",
+          "uk": "ɑː",
+          "us": "ɑː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "phone",
+          "uk": "fəʊn",
+          "us": "foʊn"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Yes... Okay, ready.",
+      "vietnamese": "Có ạ... Được rồi, em sẵn sàng.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/42.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "ready",
+          "uk": "ˈredi",
+          "us": "ˈredi"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "It's 0412665903.",
+      "vietnamese": "Số là 0412665903.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/43.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Okay, done.",
+      "vietnamese": "Vâng, xong rồi ạ.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/44.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "done",
+          "uk": "dʌn",
+          "us": "dʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "So, Charlotte, your tasks today are in the bakery section,",
+      "vietnamese": "Vậy Charlotte, nhiệm vụ hôm nay của em là ở khu bánh mì,",
+      "audio": "dictation/ielts/cam19-test-4-part-1/45.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "Charlotte",
+          "uk": "ˈʃɑːlət",
+          "us": "ˈʃɑːrlət"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "tasks",
+          "uk": "tɑːsks",
+          "us": "tæsks"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "bakery",
+          "uk": "ˈbeɪkəri",
+          "us": "ˈbeɪkəri"
+        },
+        {
+          "word": "section",
+          "uk": "ˈsekʃn",
+          "us": "ˈsekʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "on the sushi counter, and on the meat and fish counters.",
+      "vietnamese": "ở quầy sushi, và ở quầy thịt và quầy cá.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/46.mp3",
+      "pronunciations": [
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sushi",
+          "uk": "ˈsuːʃi",
+          "us": "ˈsuːʃi"
+        },
+        {
+          "word": "counter",
+          "uk": "ˈkaʊntə",
+          "us": "ˈkaʊntər"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "meat",
+          "uk": "miːt",
+          "us": "miːt"
+        },
+        {
+          "word": "fish",
+          "uk": "fɪʃ",
+          "us": "fɪʃ"
+        },
+        {
+          "word": "counters",
+          "uk": "ˈkaʊntəz",
+          "us": "ˈkaʊntɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "The first job is to check sell-by dates on the bread and cakes.",
+      "vietnamese": "Việc đầu tiên là kiểm tra hạn bán trên bánh mì và bánh ngọt.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/47.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "job",
+          "uk": "dʒɒb",
+          "us": "dʒɑːb"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "sell",
+          "uk": "sel",
+          "us": "sel"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "dates",
+          "uk": "deɪts",
+          "us": "deɪts"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "bread",
+          "uk": "bred",
+          "us": "bred"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "cakes",
+          "uk": "keɪks",
+          "us": "keɪks"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "If any of the dates are today's, put a new price label on the packaging.",
+      "vietnamese": "Nếu có hạn nào là hôm nay, hãy dán nhãn giá mới lên bao bì.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/48.mp3",
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "dates",
+          "uk": "deɪts",
+          "us": "deɪts"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "today's",
+          "uk": "təˈdeɪz",
+          "us": "təˈdeɪz"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "price",
+          "uk": "praɪs",
+          "us": "praɪs"
+        },
+        {
+          "word": "label",
+          "uk": "ˈleɪbl",
+          "us": "ˈleɪbl"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "packaging",
+          "uk": "ˈpækɪdʒɪŋ",
+          "us": "ˈpækɪdʒɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "What if any of the labels are yesterday's dates, or older?",
+      "vietnamese": "Nếu có nhãn ghi hạn hôm qua, hoặc cũ hơn thì sao ạ?",
+      "audio": "dictation/ielts/cam19-test-4-part-1/49.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "labels",
+          "uk": "ˈleɪblz",
+          "us": "ˈleɪblz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "yesterday's",
+          "uk": "ˈjestədeɪz",
+          "us": "ˈjestərdeɪz"
+        },
+        {
+          "word": "dates",
+          "uk": "deɪts",
+          "us": "deɪts"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "older",
+          "uk": "ˈəʊldə",
+          "us": "ˈoʊldər"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Do I throw those items away?",
+      "vietnamese": "Em có vứt những món đó đi không?",
+      "audio": "dictation/ielts/cam19-test-4-part-1/50.mp3",
+      "pronunciations": [
+        {
+          "word": "Do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "throw",
+          "uk": "θrəʊ",
+          "us": "θroʊ"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "items",
+          "uk": "ˈaɪtəmz",
+          "us": "ˈaɪtəmz"
+        },
+        {
+          "word": "away",
+          "uk": "əˈweɪ",
+          "us": "əˈweɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Yes, but that shouldn't happen, we check the stock every day.",
+      "vietnamese": "Có, nhưng chuyện đó không nên xảy ra, vì chúng tôi kiểm tra hàng mỗi ngày.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/51.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "shouldn't",
+          "spelling": "should not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "shouldn't",
+          "uk": "ˈʃʊdnt",
+          "us": "ˈʃʊdnt"
+        },
+        {
+          "word": "happen",
+          "uk": "ˈhæpən",
+          "us": "ˈhæpən"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "check",
+          "uk": "tʃek",
+          "us": "tʃek"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "stock",
+          "uk": "stɒk",
+          "us": "stɑːk"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "When something needs a new price label,",
+      "vietnamese": "Khi món nào cần nhãn giá mới,",
+      "audio": "dictation/ielts/cam19-test-4-part-1/52.mp3",
+      "pronunciations": [
+        {
+          "word": "When",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "needs",
+          "uk": "niːdz",
+          "us": "niːdz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "price",
+          "uk": "praɪs",
+          "us": "praɪs"
+        },
+        {
+          "word": "label",
+          "uk": "ˈleɪbl",
+          "us": "ˈleɪbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "put a yellow one on the package, next to the original price.",
+      "vietnamese": "hãy dán một nhãn màu vàng lên gói hàng, cạnh giá gốc.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/53.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "yellow",
+          "uk": "ˈjeləʊ",
+          "us": "ˈjeloʊ"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "package",
+          "uk": "ˈpækɪdʒ",
+          "us": "ˈpækɪdʒ"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "original",
+          "uk": "əˈrɪdʒənl",
+          "us": "əˈrɪdʒənl"
+        },
+        {
+          "word": "price",
+          "uk": "praɪs",
+          "us": "praɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Okay.",
+      "vietnamese": "Vâng ạ.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/54.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "After that, you'll go to the sushi takeaway counter.",
+      "vietnamese": "Sau đó, em sẽ đến quầy sushi mang đi.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/55.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "After",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sushi",
+          "uk": "ˈsuːʃi",
+          "us": "ˈsuːʃi"
+        },
+        {
+          "word": "takeaway",
+          "uk": "ˈteɪkəweɪ",
+          "us": "ˈteɪkəweɪ"
+        },
+        {
+          "word": "counter",
+          "uk": "ˈkaʊntə",
+          "us": "ˈkaʊntər"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Will I be preparing boxes of food?",
+      "vietnamese": "Em có phải chuẩn bị các hộp đồ ăn không ạ?",
+      "audio": "dictation/ielts/cam19-test-4-part-1/56.mp3",
+      "pronunciations": [
+        {
+          "word": "Will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "preparing",
+          "uk": "prɪˈpeərɪŋ",
+          "us": "prɪˈperɪŋ"
+        },
+        {
+          "word": "boxes",
+          "uk": "ˈbɒksɪz",
+          "us": "ˈbɑːksɪz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Ah... for today, you'll just be helping the staff.",
+      "vietnamese": "À... hôm nay em chỉ cần giúp nhân viên thôi.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/57.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Ah",
+          "uk": "ɑː",
+          "us": "ɑː"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "helping",
+          "uk": "ˈhelpɪŋ",
+          "us": "ˈhelpɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Yes, of course.",
+      "vietnamese": "Vâng, tất nhiên rồi ạ.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/58.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "You'll see lots of flat cardboard boxes at one end of the counter.",
+      "vietnamese": "Em sẽ thấy nhiều hộp các-tông gấp phẳng ở một đầu quầy.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/59.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You'll",
+          "spelling": "You will"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "lots",
+          "uk": "lɒts",
+          "us": "lɑːts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "flat",
+          "uk": "flæt",
+          "us": "flæt"
+        },
+        {
+          "word": "cardboard",
+          "uk": "ˈkɑːdbɔːd",
+          "us": "ˈkɑːrdbɔːrd"
+        },
+        {
+          "word": "boxes",
+          "uk": "ˈbɒksɪz",
+          "us": "ˈbɑːksɪz"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "counter",
+          "uk": "ˈkaʊntə",
+          "us": "ˈkaʊntər"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Beneath those is where we keep the plastic boxes,",
+      "vietnamese": "Bên dưới chúng là chỗ chúng tôi để hộp nhựa,",
+      "audio": "dictation/ielts/cam19-test-4-part-1/60.mp3",
+      "pronunciations": [
+        {
+          "word": "Beneath",
+          "uk": "bɪˈniːθ",
+          "us": "bɪˈniːθ"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "plastic",
+          "uk": "ˈplæstɪk",
+          "us": "ˈplæstɪk"
+        },
+        {
+          "word": "boxes",
+          "uk": "ˈbɒksɪz",
+          "us": "ˈbɑːksɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "we run out of those really quickly, so you should bring more from the storeroom.",
+      "vietnamese": "hộp nhựa hết rất nhanh, nên em nên mang thêm từ kho lên.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/61.mp3",
+      "pronunciations": [
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "run",
+          "uk": "rʌn",
+          "us": "rʌn"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "quickly",
+          "uk": "ˈkwɪkli",
+          "us": "ˈkwɪkli"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "bring",
+          "uk": "brɪŋ",
+          "us": "brɪŋ"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "storeroom",
+          "uk": "ˈstɔːruːm",
+          "us": "ˈstɔːrruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Is that my only task on the sushi counter?",
+      "vietnamese": "Đó có phải là nhiệm vụ duy nhất của em ở quầy sushi không ạ?",
+      "audio": "dictation/ielts/cam19-test-4-part-1/62.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "task",
+          "uk": "tɑːsk",
+          "us": "tæsk"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sushi",
+          "uk": "ˈsuːʃi",
+          "us": "ˈsuːʃi"
+        },
+        {
+          "word": "counter",
+          "uk": "ˈkaʊntə",
+          "us": "ˈkaʊntər"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "No. You also need to clean the area where they prepare the dishes.",
+      "vietnamese": "Không. Em còn cần lau dọn khu vực họ chế biến món ăn.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/63.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "clean",
+          "uk": "kliːn",
+          "us": "kliːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "prepare",
+          "uk": "prɪˈpeə",
+          "us": "prɪˈper"
+        },
+        {
+          "word": "dishes",
+          "uk": "ˈdɪʃɪz",
+          "us": "ˈdɪʃɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "There are cloths and bottles of spray by the sink.",
+      "vietnamese": "Có khăn lau và các chai xịt cạnh bồn rửa.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/64.mp3",
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "cloths",
+          "uk": "klɒθs",
+          "us": "klɔːθs"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "bottles",
+          "uk": "ˈbɒtlz",
+          "us": "ˈbɑːtlz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "spray",
+          "uk": "spreɪ",
+          "us": "spreɪ"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sink",
+          "uk": "sɪŋk",
+          "us": "sɪŋk"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Oh, and please make sure you clean that too.",
+      "vietnamese": "À, và nhớ lau cả bồn rửa nữa nhé.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/65.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "clean",
+          "uk": "kliːn",
+          "us": "kliːn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "too",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Sure. That's important, isn't it?",
+      "vietnamese": "Chắc chắn rồi ạ. Việc đó quan trọng, phải không ạ?",
+      "audio": "dictation/ielts/cam19-test-4-part-1/66.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "isn't",
+          "spelling": "is not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "important",
+          "uk": "ɪmˈpɔːtnt",
+          "us": "ɪmˈpɔːrtnt"
+        },
+        {
+          "word": "isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Absolutely. But you mustn't wash up knives.",
+      "vietnamese": "Đúng thế. Nhưng em không được rửa dao.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/67.mp3",
+      "pronunciations": [
+        {
+          "word": "Absolutely",
+          "uk": "ˈæbsəluːtli",
+          "us": "ˈæbsəluːtli"
+        },
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "mustn't",
+          "uk": "ˈmʌsnt",
+          "us": "ˈmʌsnt"
+        },
+        {
+          "word": "wash",
+          "uk": "wɒʃ",
+          "us": "wɑːʃ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "knives",
+          "uk": "naɪvz",
+          "us": "naɪvz"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "You have to do some training before you're allowed to touch sharp objects.",
+      "vietnamese": "Em phải qua một khóa đào tạo trước khi được phép chạm vào đồ sắc nhọn.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/68.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "training",
+          "uk": "ˈtreɪnɪŋ",
+          "us": "ˈtreɪnɪŋ"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "allowed",
+          "uk": "əˈlaʊd",
+          "us": "əˈlaʊd"
+        },
+        {
+          "word": "touch",
+          "uk": "tʌtʃ",
+          "us": "tʌtʃ"
+        },
+        {
+          "word": "sharp",
+          "uk": "ʃɑːp",
+          "us": "ʃɑːrp"
+        },
+        {
+          "word": "objects",
+          "uk": "ˈɒbdʒɪkts",
+          "us": "ˈɑːbdʒekts"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "What should I do if there are any?",
+      "vietnamese": "Nếu có dao thì em nên làm gì ạ?",
+      "audio": "dictation/ielts/cam19-test-4-part-1/69.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Ask someone to put them in the dishwasher.",
+      "vietnamese": "Nhờ ai đó cho chúng vào máy rửa bát.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/70.mp3",
+      "pronunciations": [
+        {
+          "word": "Ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "someone",
+          "uk": "ˈsʌmwʌn",
+          "us": "ˈsʌmwʌn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "dishwasher",
+          "uk": "ˈdɪʃwɒʃə",
+          "us": "ˈdɪʃwɑːʃər"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Okay, thanks.",
+      "vietnamese": "Vâng, cảm ơn anh.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/71.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "I don't want to get anything wrong.",
+      "vietnamese": "Em không muốn làm sai việc gì cả.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/72.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "wrong",
+          "uk": "rɒŋ",
+          "us": "rɔːŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Don't worry. You'll be fine.",
+      "vietnamese": "Đừng lo. Em sẽ ổn thôi.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/73.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Don't",
+          "spelling": "Do not"
+        },
+        {
+          "phrase": "You'll",
+          "spelling": "You will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "worry",
+          "uk": "ˈwʌri",
+          "us": "ˈwɝːi"
+        },
+        {
+          "word": "You'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "And I'll be around to help.",
+      "vietnamese": "Và tôi sẽ ở quanh đây để giúp.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/74.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Right.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/75.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "Finally, the meat and fish counters.",
+      "vietnamese": "Cuối cùng là quầy thịt và quầy cá.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/76.mp3",
+      "pronunciations": [
+        {
+          "word": "Finally",
+          "uk": "ˈfaɪnəli",
+          "us": "ˈfaɪnəli"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "meat",
+          "uk": "miːt",
+          "us": "miːt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "fish",
+          "uk": "fɪʃ",
+          "us": "fɪʃ"
+        },
+        {
+          "word": "counters",
+          "uk": "ˈkaʊntəz",
+          "us": "ˈkaʊntɚz"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "You need to clean the area where staff serve customers,",
+      "vietnamese": "Em cần lau dọn khu vực nhân viên phục vụ khách,",
+      "audio": "dictation/ielts/cam19-test-4-part-1/77.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "clean",
+          "uk": "kliːn",
+          "us": "kliːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        },
+        {
+          "word": "serve",
+          "uk": "sɜːv",
+          "us": "sɝːv"
+        },
+        {
+          "word": "customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "including wiping the weighing scales.",
+      "vietnamese": "kể cả lau cân.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/78.mp3",
+      "pronunciations": [
+        {
+          "word": "including",
+          "uk": "ɪnˈkluːdɪŋ",
+          "us": "ɪnˈkluːdɪŋ"
+        },
+        {
+          "word": "wiping",
+          "uk": "ˈwaɪpɪŋ",
+          "us": "ˈwaɪpɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "weighing",
+          "uk": "ˈweɪɪŋ",
+          "us": "ˈweɪɪŋ"
+        },
+        {
+          "word": "scales",
+          "uk": "skeɪlz",
+          "us": "skeɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Okay.",
+      "vietnamese": "Vâng ạ.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/79.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Anything else?",
+      "vietnamese": "Còn gì nữa không ạ?",
+      "audio": "dictation/ielts/cam19-test-4-part-1/80.mp3",
+      "pronunciations": [
+        {
+          "word": "Anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "else",
+          "uk": "els",
+          "us": "els"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "The fish is laid on ice, but when that starts to melt, you'll need to get more from the cold-room.",
+      "vietnamese": "Cá được đặt trên đá, nhưng khi đá bắt đầu tan, em sẽ cần lấy thêm từ phòng lạnh.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/81.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fish",
+          "uk": "fɪʃ",
+          "us": "fɪʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "laid",
+          "uk": "leɪd",
+          "us": "leɪd"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "ice",
+          "uk": "aɪs",
+          "us": "aɪs"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "starts",
+          "uk": "stɑːts",
+          "us": "stɑːrts"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "melt",
+          "uk": "melt",
+          "us": "melt"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "cold",
+          "uk": "kəʊld",
+          "us": "koʊld"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "I know the staff on the food counters wear a hat.",
+      "vietnamese": "Em biết nhân viên ở các quầy thực phẩm đội mũ.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/82.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "staff",
+          "uk": "stɑːf",
+          "us": "stæf"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        },
+        {
+          "word": "counters",
+          "uk": "ˈkaʊntəz",
+          "us": "ˈkaʊntɚz"
+        },
+        {
+          "word": "wear",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "hat",
+          "uk": "hæt",
+          "us": "hæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Will that be the same for me?",
+      "vietnamese": "Em cũng phải thế chứ ạ?",
+      "audio": "dictation/ielts/cam19-test-4-part-1/83.mp3",
+      "pronunciations": [
+        {
+          "word": "Will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "same",
+          "uk": "seɪm",
+          "us": "seɪm"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "You won't be serving customers directly, so no.",
+      "vietnamese": "Em sẽ không trực tiếp phục vụ khách, nên không cần.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/84.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "serving",
+          "uk": "ˈsɜːvɪŋ",
+          "us": "ˈsɜːrvɪŋ"
+        },
+        {
+          "word": "customers",
+          "uk": "ˈkʌstəməz",
+          "us": "ˈkʌstəmərz"
+        },
+        {
+          "word": "directly",
+          "uk": "dəˈrektli",
+          "us": "dəˈrektli"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "But make sure you put on thermal gloves when you take anything out of the cold-room.",
+      "vietnamese": "Nhưng nhớ đeo găng tay giữ nhiệt khi lấy bất cứ thứ gì ra khỏi phòng lạnh.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/85.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "put",
+          "uk": "pʊt",
+          "us": "pʊt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "thermal",
+          "uk": "ˈθɜːml",
+          "us": "ˈθɜːrml"
+        },
+        {
+          "word": "gloves",
+          "uk": "ɡlʌvz",
+          "us": "ɡlʌvz"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "cold",
+          "uk": "kəʊld",
+          "us": "koʊld"
+        },
+        {
+          "word": "room",
+          "uk": "ruːm",
+          "us": "ruːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Kaeden",
+      "voice": "male",
+      "english": "The temperature's low enough in there to get frostbite from touching things.",
+      "vietnamese": "Nhiệt độ trong đó đủ thấp để bị bỏng lạnh khi chạm vào đồ vật.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/86.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "temperature's",
+          "spelling": "temperature is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "temperature's",
+          "uk": "ˈtemprətʃəz",
+          "us": "ˈtemprətʃərz"
+        },
+        {
+          "word": "low",
+          "uk": "ləʊ",
+          "us": "loʊ"
+        },
+        {
+          "word": "enough",
+          "uk": "ɪˈnʌf",
+          "us": "ɪˈnʌf"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "frostbite",
+          "uk": "ˈfrɒstbaɪt",
+          "us": "ˈfrɔːstbaɪt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "touching",
+          "uk": "ˈtʌtʃɪŋ",
+          "us": "ˈtʌtʃɪŋ"
+        },
+        {
+          "word": "things",
+          "uk": "θɪŋz",
+          "us": "θɪŋz"
+        }
+      ]
+    },
+    {
+      "speaker": "Charlotte",
+      "voice": "female",
+      "english": "Understood.",
+      "vietnamese": "Em hiểu rồi ạ.",
+      "audio": "dictation/ielts/cam19-test-4-part-1/87.mp3",
+      "pronunciations": [
+        {
+          "word": "Understood",
+          "uk": "ˌʌndəˈstʊd",
+          "us": "ˌʌndərˈstʊd"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3733 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 16 - Đề 2 - Phần 1",
+  "description": "Một người gọi điện hỏi dịch vụ chuyển ảnh gia đình cũ sang định dạng kỹ thuật số: kích thước, giá và thời gian.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Hello, Picturerep. Can I help you?",
+      "vietnamese": "Xin chào, Picturerep xin nghe. Tôi có thể giúp gì cho chị?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "Picturerep",
+          "uk": "ˈpɪktʃərep",
+          "us": "ˈpɪktʃərep"
+        },
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Oh, hi.",
+      "vietnamese": "Ồ, chào anh.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I saw your advertisement about copying pictures to disk",
+      "vietnamese": "Tôi thấy quảng cáo của bên anh về việc sao chép ảnh vào đĩa",
+      "audio": "dictation/ielts/cam16-test-2-part-1/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "disk",
+          "spelling": "disc"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "saw",
+          "uk": "sɔː",
+          "us": "sɑː"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "advertisement",
+          "uk": "ədˈvɜːtɪsmənt",
+          "us": "ˌædvərˈtaɪzmənt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "copying",
+          "uk": "ˈkɒpiɪŋ",
+          "us": "ˈkɑːpiɪŋ"
+        },
+        {
+          "word": "pictures",
+          "uk": "ˈpɪktʃəz",
+          "us": "ˈpɪktʃərz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "disk",
+          "uk": "dɪsk",
+          "us": "dɪsk"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "and I'd like a bit more information about what you do.",
+      "vietnamese": "và tôi muốn biết thêm một chút về những gì bên anh làm.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/04.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Sure. What would you like to know?",
+      "vietnamese": "Vâng. Chị muốn biết điều gì ạ?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/05.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Well, I've got a box full of old family photos that's been up in the attic for years,",
+      "vietnamese": "À, tôi có một hộp đầy ảnh gia đình cũ để trên gác mái nhiều năm rồi,",
+      "audio": "dictation/ielts/cam16-test-2-part-1/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        },
+        {
+          "phrase": "that's",
+          "spelling": "that has"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "box",
+          "uk": "bɒks",
+          "us": "bɑːks"
+        },
+        {
+          "word": "full",
+          "uk": "fʊl",
+          "us": "fʊl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "old",
+          "uk": "əʊld",
+          "us": "oʊld"
+        },
+        {
+          "word": "family",
+          "uk": "ˈfæməli",
+          "us": "ˈfæməli"
+        },
+        {
+          "word": "photos",
+          "uk": "ˈfəʊtəʊz",
+          "us": "ˈfoʊtoʊz"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "attic",
+          "uk": "ˈætɪk",
+          "us": "ˈætɪk"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "some of them must be 50 or 60 years old,",
+      "vietnamese": "chắc có những tấm đã 50 hay 60 năm tuổi,",
+      "audio": "dictation/ielts/cam16-test-2-part-1/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "50",
+          "spelling": "fifty"
+        },
+        {
+          "phrase": "60",
+          "spelling": "sixty"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "must",
+          "uk": "mʌst",
+          "us": "mʌst"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "old",
+          "uk": "əʊld",
+          "us": "oʊld"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "and I'd like to get them converted to digital format.",
+      "vietnamese": "và tôi muốn chuyển chúng sang định dạng kỹ thuật số.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "converted",
+          "uk": "kənˈvɜːtɪd",
+          "us": "kənˈvɝːtɪd"
+        },
+        {
+          "word": "digital",
+          "uk": "ˈdɪdʒɪtl",
+          "us": "ˈdɪdʒɪtl"
+        },
+        {
+          "word": "format",
+          "uk": "ˈfɔːmæt",
+          "us": "ˈfɔːrmæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Sure, we can do that for you.",
+      "vietnamese": "Vâng, chúng tôi có thể làm việc đó cho chị.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Right.",
+      "vietnamese": "Được.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "And what about size?",
+      "vietnamese": "Còn kích thước thì sao?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/11.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "size",
+          "uk": "saɪz",
+          "us": "saɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "The photos are all sorts of sizes - are there any restrictions?",
+      "vietnamese": "Ảnh thì đủ loại kích cỡ - có giới hạn nào không?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/12.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "photos",
+          "uk": "ˈfəʊtəʊz",
+          "us": "ˈfoʊtoʊz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "sorts",
+          "uk": "sɔːts",
+          "us": "sɔːrts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "sizes",
+          "uk": "ˈsaɪzɪz",
+          "us": "ˈsaɪzɪz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "restrictions",
+          "uk": "rɪˈstrɪkʃnz",
+          "us": "rɪˈstrɪkʃnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Well the maximum size of photo we can do with our normal service is 30 centimetres.",
+      "vietnamese": "À, với dịch vụ thông thường, kích thước ảnh tối đa chúng tôi làm được là 30 xen-ti-mét.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "30",
+          "spelling": "thirty"
+        },
+        {
+          "phrase": "centimetres",
+          "spelling": "centimeters"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "maximum",
+          "uk": "ˈmæksɪməm",
+          "us": "ˈmæksɪməm"
+        },
+        {
+          "word": "size",
+          "uk": "saɪz",
+          "us": "saɪz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "photo",
+          "uk": "ˈfəʊtəʊ",
+          "us": "ˈfoʊtoʊ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "normal",
+          "uk": "ˈnɔːml",
+          "us": "ˈnɔːrml"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "centimetres",
+          "uk": "ˈsentɪmiːtəz",
+          "us": "ˈsentɪmiːtərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "And each picture must be at least 4 centimetres,",
+      "vietnamese": "Và mỗi tấm ảnh phải ít nhất 4 xen-ti-mét,",
+      "audio": "dictation/ielts/cam16-test-2-part-1/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "4",
+          "spelling": "four"
+        },
+        {
+          "phrase": "centimetres",
+          "spelling": "centimeters"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "picture",
+          "uk": "ˈpɪktʃə",
+          "us": "ˈpɪktʃər"
+        },
+        {
+          "word": "must",
+          "uk": "mʌst",
+          "us": "mʌst"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "least",
+          "uk": "liːst",
+          "us": "liːst"
+        },
+        {
+          "word": "centimetres",
+          "uk": "ˈsentɪmiːtəz",
+          "us": "ˈsentɪmiːtərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "that's the minimum we can cope with.",
+      "vietnamese": "đó là mức nhỏ nhất chúng tôi xử lý được.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "minimum",
+          "uk": "ˈmɪnɪməm",
+          "us": "ˈmɪnɪməm"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "cope",
+          "uk": "kəʊp",
+          "us": "koʊp"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "That should be fine.",
+      "vietnamese": "Vậy thì ổn.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/16.mp3",
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "And some of them are in a frame,",
+      "vietnamese": "Có vài tấm đang lồng trong khung,",
+      "audio": "dictation/ielts/cam16-test-2-part-1/17.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "frame",
+          "uk": "freɪm",
+          "us": "freɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "should I take them out before I send them?",
+      "vietnamese": "tôi có nên tháo chúng ra trước khi gửi không?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/18.mp3",
+      "pronunciations": [
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Yes please, we can't copy them otherwise.",
+      "vietnamese": "Vâng, chị tháo giúp, nếu không thì chúng tôi không sao chép được.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/19.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "copy",
+          "uk": "ˈkɒpi",
+          "us": "ˈkɑːpi"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "otherwise",
+          "uk": "ˈʌðəwaɪz",
+          "us": "ˈʌðərwaɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "And also the photos must all be separate,",
+      "vietnamese": "Và các tấm ảnh cũng phải để rời từng tấm,",
+      "audio": "dictation/ielts/cam16-test-2-part-1/20.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "photos",
+          "uk": "ˈfəʊtəʊz",
+          "us": "ˈfoʊtoʊz"
+        },
+        {
+          "word": "must",
+          "uk": "mʌst",
+          "us": "mʌst"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "separate",
+          "uk": "ˈseprət",
+          "us": "ˈseprət"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "they mustn't be stuck into an album.",
+      "vietnamese": "không được dán vào album.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/21.mp3",
+      "pronunciations": [
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "mustn't",
+          "uk": "ˈmʌsnt",
+          "us": "ˈmʌsnt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "stuck",
+          "uk": "stʌk",
+          "us": "stʌk"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "album",
+          "uk": "ˈælbəm",
+          "us": "ˈælbəm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "OK, that's not a problem.",
+      "vietnamese": "Được, chuyện đó không thành vấn đề.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/22.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        },
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "So can you give me an idea of how much this will cost?",
+      "vietnamese": "Vậy anh có thể cho tôi biết sơ qua chuyện này sẽ tốn bao nhiêu không?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/23.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "idea",
+          "uk": "aɪˈdɪə",
+          "us": "aɪˈdiːə"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I've got about 360 photos I think.",
+      "vietnamese": "Tôi nghĩ tôi có khoảng 360 tấm ảnh.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/24.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "photos",
+          "uk": "ˈfəʊtəʊz",
+          "us": "ˈfoʊtoʊz"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "We charge £195 for 300 to 400 photos for the basic service.",
+      "vietnamese": "Với dịch vụ cơ bản, chúng tôi tính 195 bảng cho 300 đến 400 tấm ảnh.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/25.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "£195",
+          "spelling": "195 pounds"
+        },
+        {
+          "phrase": "300",
+          "spelling": "three hundred"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "charge",
+          "uk": "tʃɑːdʒ",
+          "us": "tʃɑːrdʒ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "photos",
+          "uk": "ˈfəʊtəʊz",
+          "us": "ˈfoʊtoʊz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "basic",
+          "uk": "ˈbeɪsɪk",
+          "us": "ˈbeɪsɪk"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "OK. And does that include the disk?",
+      "vietnamese": "Được. Giá đó đã gồm cả đĩa chưa?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/26.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        },
+        {
+          "phrase": "disk",
+          "spelling": "disc"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "include",
+          "uk": "ɪnˈkluːd",
+          "us": "ɪnˈkluːd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "disk",
+          "uk": "dɪsk",
+          "us": "dɪsk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Yes, one disk.",
+      "vietnamese": "Có, một đĩa.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/27.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        },
+        {
+          "phrase": "disk",
+          "spelling": "disc"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "disk",
+          "uk": "dɪsk",
+          "us": "dɪsk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "But you can get extra ones for £5 each.",
+      "vietnamese": "Nhưng chị có thể lấy thêm đĩa, mỗi đĩa 5 bảng.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/28.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "£5",
+          "spelling": "5 pounds"
+        },
+        {
+          "phrase": "£5",
+          "spelling": "five pounds"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "extra",
+          "uk": "ˈekstrə",
+          "us": "ˈekstrə"
+        },
+        {
+          "word": "ones",
+          "uk": "wʌnz",
+          "us": "wʌnz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "That's good.",
+      "vietnamese": "Tốt quá.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "So do I need to pay when I send you the photos?",
+      "vietnamese": "Vậy tôi có cần trả tiền khi gửi ảnh cho anh không?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/30.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "pay",
+          "uk": "peɪ",
+          "us": "peɪ"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "photos",
+          "uk": "ˈfəʊtəʊz",
+          "us": "ˈfoʊtoʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "No, we won't need anything until we've actually copied the pictures.",
+      "vietnamese": "Không, chúng tôi chưa cần gì cho đến khi thực sự sao chép xong ảnh.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/31.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "copied",
+          "uk": "ˈkɒpid",
+          "us": "ˈkɑːpid"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "pictures",
+          "uk": "ˈpɪktʃəz",
+          "us": "ˈpɪktʃərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Then we'll let you know how much it is,",
+      "vietnamese": "Sau đó chúng tôi sẽ báo chị số tiền là bao nhiêu,",
+      "audio": "dictation/ielts/cam16-test-2-part-1/32.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        },
+        {
+          "phrase": "it is",
+          "spelling": "it's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "and once we've received the payments, we'll send the parcel off to you.",
+      "vietnamese": "và khi đã nhận được tiền thanh toán, chúng tôi sẽ gửi bưu kiện lại cho chị.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/33.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        },
+        {
+          "phrase": "payments",
+          "spelling": "payment"
+        },
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "received",
+          "uk": "rɪˈsiːvd",
+          "us": "rɪˈsiːvd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "payments",
+          "uk": "ˈpeɪmənts",
+          "us": "ˈpeɪmənts"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "send",
+          "uk": "send",
+          "us": "send"
+        },
+        {
+          "word": "parcel",
+          "uk": "ˈpɑːsl",
+          "us": "ˈpɑːrsl"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Right.",
+      "vietnamese": "Được.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/34.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Is there anything else you'd like to ask about our services?",
+      "vietnamese": "Chị còn muốn hỏi gì thêm về dịch vụ của chúng tôi không?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/35.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "else",
+          "uk": "els",
+          "us": "els"
+        },
+        {
+          "word": "you'd",
+          "uk": "juːd",
+          "us": "juːd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "services",
+          "uk": "ˈsɜːvɪsɪz",
+          "us": "ˈsɝːvɪsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Yes.",
+      "vietnamese": "Có.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/36.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I've roughly sorted out the photos into groups, according to what they're about.",
+      "vietnamese": "Tôi đã tạm chia ảnh thành từng nhóm, theo nội dung của chúng.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/37.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        },
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "roughly",
+          "uk": "ˈrʌfli",
+          "us": "ˈrʌfli"
+        },
+        {
+          "word": "sorted",
+          "uk": "ˈsɔːtɪd",
+          "us": "ˈsɔːrtɪd"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "photos",
+          "uk": "ˈfəʊtəʊz",
+          "us": "ˈfoʊtoʊz"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "groups",
+          "uk": "ɡruːps",
+          "us": "ɡruːps"
+        },
+        {
+          "word": "according",
+          "uk": "əˈkɔːdɪŋ",
+          "us": "əˈkɔːrdɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "So can you keep them in those groups when you copy them?",
+      "vietnamese": "Vậy khi sao chép anh có thể giữ nguyên các nhóm đó không?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/38.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "groups",
+          "uk": "ɡruːps",
+          "us": "ɡruːps"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "copy",
+          "uk": "ˈkɒpi",
+          "us": "ˈkɑːpi"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Sure.",
+      "vietnamese": "Tất nhiên.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/39.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "We'll save each group in a different folder on the disk and if you like, you can suggest a name for each folder.",
+      "vietnamese": "Chúng tôi sẽ lưu mỗi nhóm vào một thư mục riêng trên đĩa, và nếu muốn, chị có thể gợi ý tên cho từng thư mục.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/40.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We'll",
+          "spelling": "we will"
+        },
+        {
+          "phrase": "disk",
+          "spelling": "disc"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "save",
+          "uk": "seɪv",
+          "us": "seɪv"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "group",
+          "uk": "ɡruːp",
+          "us": "ɡruːp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "folder",
+          "uk": "ˈfəʊldə",
+          "us": "ˈfoʊldɚ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "disk",
+          "uk": "dɪsk",
+          "us": "dɪsk"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "suggest",
+          "uk": "səˈdʒest",
+          "us": "səɡˈdʒest"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "So I could have one called 'Grandparents' for instance?",
+      "vietnamese": "Vậy tôi có thể có một thư mục tên là 'Ông bà' chẳng hạn?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/41.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "could have",
+          "spelling": "could've"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "'Grandparents'",
+          "uk": "ˈɡrænpeərənts",
+          "us": "ˈɡrænperənts"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "instance",
+          "uk": "ˈɪnstəns",
+          "us": "ˈɪnstəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Exactly.",
+      "vietnamese": "Chính xác.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/42.mp3",
+      "pronunciations": [
+        {
+          "word": "Exactly",
+          "uk": "ɪɡˈzæktli",
+          "us": "ɪɡˈzæktli"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "And do you do anything besides scan the photos?",
+      "vietnamese": "Ngoài quét ảnh ra bên anh có làm gì khác không?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/43.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "besides",
+          "uk": "bɪˈsaɪdz",
+          "us": "bɪˈsaɪdz"
+        },
+        {
+          "word": "scan",
+          "uk": "skæn",
+          "us": "skæn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "photos",
+          "uk": "ˈfəʊtəʊz",
+          "us": "ˈfoʊtoʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Like, can you make any improvements?",
+      "vietnamese": "Kiểu như, anh có thể chỉnh sửa cho ảnh đẹp hơn không?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/44.mp3",
+      "pronunciations": [
+        {
+          "word": "Like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "improvements",
+          "uk": "ɪmˈpruːvmənts",
+          "us": "ɪmˈpruːvmənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Yes, in the standard service each photo is checked,",
+      "vietnamese": "Có, trong dịch vụ tiêu chuẩn mỗi tấm ảnh đều được kiểm tra,",
+      "audio": "dictation/ielts/cam16-test-2-part-1/45.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "standard",
+          "uk": "ˈstændəd",
+          "us": "ˈstændɚd"
+        },
+        {
+          "word": "service",
+          "uk": "ˈsɜːvɪs",
+          "us": "ˈsɝːvɪs"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "photo",
+          "uk": "ˈfəʊtəʊ",
+          "us": "ˈfoʊtoʊ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "checked",
+          "uk": "tʃekt",
+          "us": "tʃekt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "and we can sometimes touch up the colour a bit, or improve the contrast -",
+      "vietnamese": "và đôi khi chúng tôi có thể chỉnh lại màu một chút, hoặc tăng độ tương phản -",
+      "audio": "dictation/ielts/cam16-test-2-part-1/46.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "colour",
+          "spelling": "color"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "sometimes",
+          "uk": "ˈsʌmtaɪmz",
+          "us": "ˈsʌmtaɪmz"
+        },
+        {
+          "word": "touch",
+          "uk": "tʌtʃ",
+          "us": "tʌtʃ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "colour",
+          "uk": "ˈkʌlə",
+          "us": "ˈkʌlər"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "improve",
+          "uk": "ɪmˈpruːv",
+          "us": "ɪmˈpruːv"
+        },
+        {
+          "word": "contrast",
+          "uk": "ˈkɒntrɑːst",
+          "us": "ˈkɑːntræst"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "that can make a big difference.",
+      "vietnamese": "việc đó có thể tạo ra khác biệt lớn.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/47.mp3",
+      "pronunciations": [
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "big",
+          "uk": "bɪɡ",
+          "us": "bɪɡ"
+        },
+        {
+          "word": "difference",
+          "uk": "ˈdɪfrəns",
+          "us": "ˈdɪfrəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "OK.",
+      "vietnamese": "Được.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/48.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "And some of the photos are actually quite fragile -",
+      "vietnamese": "Mà có vài tấm ảnh thật ra khá dễ hỏng -",
+      "audio": "dictation/ielts/cam16-test-2-part-1/49.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "photos",
+          "uk": "ˈfəʊtəʊz",
+          "us": "ˈfoʊtoʊz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "actually",
+          "uk": "ˈæktʃuəli",
+          "us": "ˈæktʃuəli"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "fragile",
+          "uk": "ˈfrædʒaɪl",
+          "us": "ˈfrædʒl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "they won't get damaged in the process, will they?",
+      "vietnamese": "chúng sẽ không bị hư trong quá trình làm đâu, phải không?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/50.mp3",
+      "pronunciations": [
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "damaged",
+          "uk": "ˈdæmɪdʒd",
+          "us": "ˈdæmɪdʒd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "process",
+          "uk": "ˈprəʊses",
+          "us": "ˈprɑːses"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "No, if any look particularly fragile, we'd do them by hand.",
+      "vietnamese": "Không đâu, nếu tấm nào trông đặc biệt dễ hỏng, chúng tôi sẽ làm bằng tay.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/51.mp3",
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "particularly",
+          "uk": "pəˈtɪkjələli",
+          "us": "pərˈtɪkjələrli"
+        },
+        {
+          "word": "fragile",
+          "uk": "ˈfrædʒaɪl",
+          "us": "ˈfrædʒl"
+        },
+        {
+          "word": "we'd",
+          "uk": "wiːd",
+          "us": "wiːd"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "hand",
+          "uk": "hænd",
+          "us": "hænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "We do realise how precious these old photos can be.",
+      "vietnamese": "Chúng tôi hiểu những tấm ảnh cũ này quý giá thế nào.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/52.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "realise",
+          "spelling": "realize"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "realise",
+          "uk": "ˈriːəlaɪz",
+          "us": "ˈriːəlaɪz"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "precious",
+          "uk": "ˈpreʃəs",
+          "us": "ˈpreʃəs"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "old",
+          "uk": "əʊld",
+          "us": "oʊld"
+        },
+        {
+          "word": "photos",
+          "uk": "ˈfəʊtəʊz",
+          "us": "ˈfoʊtoʊz"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Sure.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/53.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "And another thing is we can make changes to a photo if you want -",
+      "vietnamese": "Và một điều nữa là chúng tôi có thể chỉnh sửa ảnh nếu chị muốn -",
+      "audio": "dictation/ielts/cam16-test-2-part-1/54.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "changes",
+          "uk": "ˈtʃeɪndʒɪz",
+          "us": "ˈtʃeɪndʒɪz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "photo",
+          "uk": "ˈfəʊtəʊ",
+          "us": "ˈfoʊtoʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "so if you want to remove an object from a photo,",
+      "vietnamese": "chẳng hạn nếu chị muốn xóa một vật khỏi ảnh,",
+      "audio": "dictation/ielts/cam16-test-2-part-1/55.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "want to",
+          "spelling": "wanna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "remove",
+          "uk": "rɪˈmuːv",
+          "us": "rɪˈmuːv"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "object",
+          "uk": "ˈɒbdʒɪkt",
+          "us": "ˈɑːbdʒekt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "photo",
+          "uk": "ˈfəʊtəʊ",
+          "us": "ˈfoʊtoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "or maybe alter the background, we can do that.",
+      "vietnamese": "hoặc có thể thay đổi phông nền, chúng tôi đều làm được.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/56.mp3",
+      "pronunciations": [
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "maybe",
+          "uk": "ˈmeɪbi",
+          "us": "ˈmeɪbi"
+        },
+        {
+          "word": "alter",
+          "uk": "ˈɔːltə",
+          "us": "ˈɔːltər"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "background",
+          "uk": "ˈbækɡraʊnd",
+          "us": "ˈbækɡraʊnd"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Really?",
+      "vietnamese": "Thật sao?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/57.mp3",
+      "pronunciations": [
+        {
+          "word": "Really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I might be interested in that.",
+      "vietnamese": "Có lẽ tôi sẽ quan tâm đến việc đó.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/58.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I'll have a look through the photos and see.",
+      "vietnamese": "Tôi sẽ xem lại các tấm ảnh rồi tính.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/59.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "through",
+          "uk": "θruː",
+          "us": "θruː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "photos",
+          "uk": "ˈfəʊtəʊz",
+          "us": "ˈfoʊtoʊz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Oh, and talking of fixing photos -",
+      "vietnamese": "À, nhân nói chuyện sửa ảnh -",
+      "audio": "dictation/ielts/cam16-test-2-part-1/60.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "talking",
+          "uk": "ˈtɔːkɪŋ",
+          "us": "ˈtɔːkɪŋ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "fixing",
+          "uk": "ˈfɪksɪŋ",
+          "us": "ˈfɪksɪŋ"
+        },
+        {
+          "word": "photos",
+          "uk": "ˈfəʊtəʊz",
+          "us": "ˈfoʊtoʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I've got a few that aren't properly in focus.",
+      "vietnamese": "tôi có vài tấm bị mờ, không rõ nét.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/61.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        },
+        {
+          "phrase": "aren't",
+          "spelling": "are not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "aren't",
+          "uk": "ɑːnt",
+          "us": "ɑːrnt"
+        },
+        {
+          "word": "properly",
+          "uk": "ˈprɒpəli",
+          "us": "ˈprɑːpərli"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "focus",
+          "uk": "ˈfəʊkəs",
+          "us": "ˈfoʊkəs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Can you do anything to make that better?",
+      "vietnamese": "Anh có làm gì để chúng đẹp hơn được không?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/62.mp3",
+      "pronunciations": [
+        {
+          "word": "Can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "better",
+          "uk": "ˈbetə",
+          "us": "ˈbetər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "No, I'm afraid that's one thing we can't do.",
+      "vietnamese": "Không, tôi e đó là việc duy nhất chúng tôi không làm được.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/63.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "afraid",
+          "uk": "əˈfreɪd",
+          "us": "əˈfreɪd"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "OK.",
+      "vietnamese": "Được.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/64.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Any other information I can give you?",
+      "vietnamese": "Tôi có thể cung cấp thêm thông tin gì cho chị nữa không?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/65.mp3",
+      "pronunciations": [
+        {
+          "word": "Any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "information",
+          "uk": "ˌɪnfəˈmeɪʃn",
+          "us": "ˌɪnfərˈmeɪʃn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "...oh, how long will it all take?",
+      "vietnamese": "...à, toàn bộ việc này mất bao lâu?",
+      "audio": "dictation/ielts/cam16-test-2-part-1/66.mp3",
+      "pronunciations": [
+        {
+          "word": "oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "We aim to get the copying done in ten days.",
+      "vietnamese": "Chúng tôi cố gắng sao chép xong trong mười ngày.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/67.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "ten",
+          "spelling": "10"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "aim",
+          "uk": "eɪm",
+          "us": "eɪm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "copying",
+          "uk": "ˈkɒpiɪŋ",
+          "us": "ˈkɑːpiɪŋ"
+        },
+        {
+          "word": "done",
+          "uk": "dʌn",
+          "us": "dʌn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "ten",
+          "uk": "ten",
+          "us": "ten"
+        },
+        {
+          "word": "days",
+          "uk": "deɪz",
+          "us": "deɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Fine.",
+      "vietnamese": "Được.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/68.mp3",
+      "pronunciations": [
+        {
+          "word": "Fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Right, well I'll get the photos packed up in a box and post them off to you.",
+      "vietnamese": "Vậy tôi sẽ đóng ảnh vào hộp rồi gửi bưu điện cho anh.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/69.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "photos",
+          "uk": "ˈfəʊtəʊz",
+          "us": "ˈfoʊtoʊz"
+        },
+        {
+          "word": "packed",
+          "uk": "pækt",
+          "us": "pækt"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "box",
+          "uk": "bɒks",
+          "us": "bɑːks"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "post",
+          "uk": "pəʊst",
+          "us": "poʊst"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Right. If you've got a strong cardboard box, that's best.",
+      "vietnamese": "Vâng. Nếu chị có hộp các-tông chắc chắn thì tốt nhất.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/70.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you've",
+          "spelling": "You have"
+        },
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "strong",
+          "uk": "strɒŋ",
+          "us": "strɑːŋ"
+        },
+        {
+          "word": "cardboard",
+          "uk": "ˈkɑːdbɔːd",
+          "us": "ˈkɑːrdbɔːrd"
+        },
+        {
+          "word": "box",
+          "uk": "bɒks",
+          "us": "bɑːks"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "We've found that plastic ones sometimes break in the post.",
+      "vietnamese": "Chúng tôi thấy hộp nhựa đôi khi bị vỡ khi gửi bưu điện.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/71.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "plastic",
+          "uk": "ˈplæstɪk",
+          "us": "ˈplæstɪk"
+        },
+        {
+          "word": "ones",
+          "uk": "wʌnz",
+          "us": "wʌnz"
+        },
+        {
+          "word": "sometimes",
+          "uk": "ˈsʌmtaɪmz",
+          "us": "ˈsʌmtaɪmz"
+        },
+        {
+          "word": "break",
+          "uk": "breɪk",
+          "us": "breɪk"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "post",
+          "uk": "pəʊst",
+          "us": "poʊst"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "OK.",
+      "vietnamese": "Được.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/72.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Right, thanks for your help. Bye.",
+      "vietnamese": "Vâng, cảm ơn anh đã giúp. Tạm biệt.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/73.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "Bye",
+          "uk": "baɪ",
+          "us": "baɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Bye.",
+      "vietnamese": "Tạm biệt.",
+      "audio": "dictation/ielts/cam16-test-2-part-1/74.mp3",
+      "pronunciations": [
+        {
+          "word": "Bye",
+          "uk": "baɪ",
+          "us": "baɪ"
+        }
+      ]
+    }
+  ]
+}

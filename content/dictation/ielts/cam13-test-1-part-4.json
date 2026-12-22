@@ -1,0 +1,3887 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 13 - Đề 1 - Phần 4",
+  "description": "Bài giảng về cách các loài động vật thích nghi với môi trường đô thị qua một số nghiên cứu gần đây.",
+  "level": "C1",
+  "lines": [
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "Hi.",
+      "vietnamese": "Chào các bạn.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "Today we're going to be looking at animals in urban environments",
+      "vietnamese": "Hôm nay chúng ta sẽ tìm hiểu về động vật trong môi trường đô thị",
+      "audio": "dictation/ielts/cam13-test-1-part-4/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "animals",
+          "uk": "ˈænɪməlz",
+          "us": "ˈænɪməlz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "urban",
+          "uk": "ˈɜːbən",
+          "us": "ˈɝːbən"
+        },
+        {
+          "word": "environments",
+          "uk": "ɪnˈvaɪrənmənts",
+          "us": "ɪnˈvaɪrənmənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "and I'm going to be telling you about some research on how they're affected by these environments.",
+      "vietnamese": "và tôi sẽ kể cho các bạn về một số nghiên cứu về cách chúng chịu ảnh hưởng của những môi trường này.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "going to",
+          "spelling": "gonna"
+        },
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "telling",
+          "uk": "ˈtelɪŋ",
+          "us": "ˈtelɪŋ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "research",
+          "uk": "rɪˈsɜːtʃ",
+          "us": "ˈriːsɝːtʃ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "affected",
+          "uk": "əˈfektɪd",
+          "us": "əˈfektɪd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "environments",
+          "uk": "ɪnˈvaɪrənmənts",
+          "us": "ɪnˈvaɪrənmənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "Now, in evolutionary terms,",
+      "vietnamese": "Xét về mặt tiến hóa,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "evolutionary",
+          "uk": "ˌiːvəˈluːʃənri",
+          "us": "ˌevəˈluːʃəneri"
+        },
+        {
+          "word": "terms",
+          "uk": "tɜːmz",
+          "us": "tɝːmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "urban environments represent huge upheavals,",
+      "vietnamese": "môi trường đô thị là những biến động cực lớn,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/05.mp3",
+      "pronunciations": [
+        {
+          "word": "urban",
+          "uk": "ˈɜːbən",
+          "us": "ˈɝːbən"
+        },
+        {
+          "word": "environments",
+          "uk": "ɪnˈvaɪrənmənts",
+          "us": "ɪnˈvaɪrənmənts"
+        },
+        {
+          "word": "represent",
+          "uk": "ˌreprɪˈzent",
+          "us": "ˌreprɪˈzent"
+        },
+        {
+          "word": "huge",
+          "uk": "hjuːdʒ",
+          "us": "hjuːdʒ"
+        },
+        {
+          "word": "upheavals",
+          "uk": "ʌpˈhiːvlz",
+          "us": "ʌpˈhiːvlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "the sorts of massive changes that usually happen over millions of years.",
+      "vietnamese": "kiểu những thay đổi to lớn thường diễn ra qua hàng triệu năm.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/06.mp3",
+      "pronunciations": [
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sorts",
+          "uk": "sɔːts",
+          "us": "sɔːrts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "massive",
+          "uk": "ˈmæsɪv",
+          "us": "ˈmæsɪv"
+        },
+        {
+          "word": "changes",
+          "uk": "ˈtʃeɪndʒɪz",
+          "us": "ˈtʃeɪndʒɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "usually",
+          "uk": "ˈjuːʒuəli",
+          "us": "ˈjuːʒuəli"
+        },
+        {
+          "word": "happen",
+          "uk": "ˈhæpən",
+          "us": "ˈhæpən"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "millions",
+          "uk": "ˈmɪljənz",
+          "us": "ˈmɪljənz"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "And we used to think that only a few species could adapt to this new environment.",
+      "vietnamese": "Và chúng ta từng nghĩ rằng chỉ có vài loài có thể thích nghi với môi trường mới này.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/07.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "used",
+          "uk": "juːzd",
+          "us": "juːzd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "species",
+          "uk": "ˈspiːʃiːz",
+          "us": "ˈspiːʃiːz"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "adapt",
+          "uk": "əˈdæpt",
+          "us": "əˈdæpt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "environment",
+          "uk": "ɪnˈvaɪrənmənt",
+          "us": "ɪnˈvaɪrənmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "One species which is well known as being highly adaptable is the crow,",
+      "vietnamese": "Một loài nổi tiếng là có khả năng thích nghi cao là quạ,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "species",
+          "uk": "ˈspiːʃiːz",
+          "us": "ˈspiːʃiːz"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "known",
+          "uk": "nəʊn",
+          "us": "noʊn"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "highly",
+          "uk": "ˈhaɪli",
+          "us": "ˈhaɪli"
+        },
+        {
+          "word": "adaptable",
+          "uk": "əˈdæptəbl",
+          "us": "əˈdæptəbl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "crow",
+          "uk": "krəʊ",
+          "us": "kroʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "and there've been various studies about how they manage to learn new skills.",
+      "vietnamese": "và đã có nhiều nghiên cứu về cách chúng học được những kỹ năng mới.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/09.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "there've",
+          "uk": "ðeəv",
+          "us": "ðerəv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "various",
+          "uk": "ˈveəriəs",
+          "us": "ˈveriəs"
+        },
+        {
+          "word": "studies",
+          "uk": "ˈstʌdiz",
+          "us": "ˈstʌdiz"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "manage",
+          "uk": "ˈmænɪdʒ",
+          "us": "ˈmænɪdʒ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "learn",
+          "uk": "lɜːn",
+          "us": "lɝːn"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "skills",
+          "uk": "skɪlz",
+          "us": "skɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "Another successful species is the pigeon,",
+      "vietnamese": "Một loài thành công khác là bồ câu,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/10.mp3",
+      "pronunciations": [
+        {
+          "word": "Another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "successful",
+          "uk": "səkˈsesfl",
+          "us": "səkˈsesfl"
+        },
+        {
+          "word": "species",
+          "uk": "ˈspiːʃiːz",
+          "us": "ˈspiːʃiːz"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "pigeon",
+          "uk": "ˈpɪdʒɪn",
+          "us": "ˈpɪdʒɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "because they're able to perch on ledges on the walls of city buildings,",
+      "vietnamese": "vì chúng có thể đậu trên các gờ tường của các tòa nhà trong thành phố,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "able",
+          "uk": "ˈeɪbl",
+          "us": "ˈeɪbl"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "perch",
+          "uk": "pɜːtʃ",
+          "us": "pɜːrtʃ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "ledges",
+          "uk": "ˈledʒɪz",
+          "us": "ˈledʒɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "walls",
+          "uk": "wɔːlz",
+          "us": "wɔːlz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "buildings",
+          "uk": "ˈbɪldɪŋz",
+          "us": "ˈbɪldɪŋz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "just like they once perched on cliffs by the sea.",
+      "vietnamese": "giống như ngày xưa chúng từng đậu trên các vách đá ven biển.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/12.mp3",
+      "pronunciations": [
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "perched",
+          "uk": "pɜːtʃt",
+          "us": "pɜːrtʃt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "cliffs",
+          "uk": "klɪfs",
+          "us": "klɪfs"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sea",
+          "uk": "siː",
+          "us": "siː"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "But in fact,",
+      "vietnamese": "Nhưng thực ra,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/13.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "fact",
+          "uk": "fækt",
+          "us": "fækt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "we're now finding that these early immigrants were just the start of a more general movement of animals into cities,",
+      "vietnamese": "giờ đây chúng ta nhận thấy những kẻ nhập cư đầu tiên này chỉ là khởi đầu của một cuộc di chuyển rộng hơn của động vật vào thành phố,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "finding",
+          "uk": "ˈfaɪndɪŋ",
+          "us": "ˈfaɪndɪŋ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "early",
+          "uk": "ˈɜːli",
+          "us": "ˈɝːli"
+        },
+        {
+          "word": "immigrants",
+          "uk": "ˈɪmɪɡrənts",
+          "us": "ˈɪmɪɡrənts"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "general",
+          "uk": "ˈdʒenrəl",
+          "us": "ˈdʒenrəl"
+        },
+        {
+          "word": "movement",
+          "uk": "ˈmuːvmənt",
+          "us": "ˈmuːvmənt"
+        },
+        {
+          "word": "animals",
+          "uk": "ˈænɪməlz",
+          "us": "ˈænɪməlz"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "cities",
+          "uk": "ˈsɪtiz",
+          "us": "ˈsɪtiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "and of adaptation by these animals to city life.",
+      "vietnamese": "và của sự thích nghi của những loài này với cuộc sống đô thị.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/15.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "adaptation",
+          "uk": "ˌædæpˈteɪʃn",
+          "us": "ˌædæpˈteɪʃn"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "animals",
+          "uk": "ˈænɪməlz",
+          "us": "ˈænɪməlz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "life",
+          "uk": "laɪf",
+          "us": "laɪf"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "And one thing that researchers are finding especially interesting",
+      "vietnamese": "Và một điều mà các nhà nghiên cứu thấy đặc biệt thú vị",
+      "audio": "dictation/ielts/cam13-test-1-part-4/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "researchers",
+          "uk": "rɪˈsɜːtʃəz",
+          "us": "ˈriːsɝːtʃərz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "finding",
+          "uk": "ˈfaɪndɪŋ",
+          "us": "ˈfaɪndɪŋ"
+        },
+        {
+          "word": "especially",
+          "uk": "ɪˈspeʃəli",
+          "us": "ɪˈspeʃəli"
+        },
+        {
+          "word": "interesting",
+          "uk": "ˈɪntrəstɪŋ",
+          "us": "ˈɪntrəstɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "is the speed with which they're doing this -",
+      "vietnamese": "là tốc độ chúng đang làm điều này -",
+      "audio": "dictation/ielts/cam13-test-1-part-4/17.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "speed",
+          "uk": "spiːd",
+          "us": "spiːd"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "doing",
+          "uk": "ˈduːɪŋ",
+          "us": "ˈduːɪŋ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "we're not talking about gradual evolution here -",
+      "vietnamese": "chúng ta không nói đến sự tiến hóa từ từ ở đây -",
+      "audio": "dictation/ielts/cam13-test-1-part-4/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "talking",
+          "uk": "ˈtɔːkɪŋ",
+          "us": "ˈtɔːkɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "gradual",
+          "uk": "ˈɡrædʒuəl",
+          "us": "ˈɡrædʒuəl"
+        },
+        {
+          "word": "evolution",
+          "uk": "ˌiːvəˈluːʃn",
+          "us": "ˌevəˈluːʃn"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "these animals are changing fast.",
+      "vietnamese": "những loài động vật này đang thay đổi rất nhanh.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/19.mp3",
+      "pronunciations": [
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "animals",
+          "uk": "ˈænɪməlz",
+          "us": "ˈænɪməlz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "changing",
+          "uk": "ˈtʃeɪndʒɪŋ",
+          "us": "ˈtʃeɪndʒɪŋ"
+        },
+        {
+          "word": "fast",
+          "uk": "fɑːst",
+          "us": "fæst"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "Let me tell you about some of the studies that have been carried out in this area.",
+      "vietnamese": "Để tôi kể cho các bạn về một số nghiên cứu đã được thực hiện trong lĩnh vực này.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/20.mp3",
+      "pronunciations": [
+        {
+          "word": "Let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "studies",
+          "uk": "ˈstʌdiz",
+          "us": "ˈstʌdiz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "carried",
+          "uk": "ˈkærid",
+          "us": "ˈkærid"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "So, in the University of Minnesota,",
+      "vietnamese": "Ở Đại học Minnesota,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/21.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "University",
+          "uk": "ˌjuːnɪˈvɜːsəti",
+          "us": "ˌjuːnɪˈvɝːsəti"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Minnesota",
+          "uk": "ˌmɪnɪˈsəʊtə",
+          "us": "ˌmɪnɪˈsoʊtə"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "a biologist called Emilie Snell-Rood and her colleagues",
+      "vietnamese": "một nhà sinh vật học tên là Emilie Snell-Rood và các đồng nghiệp",
+      "audio": "dictation/ielts/cam13-test-1-part-4/22.mp3",
+      "pronunciations": [
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "biologist",
+          "uk": "baɪˈɒlədʒɪst",
+          "us": "baɪˈɑːlədʒɪst"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "Emilie",
+          "uk": "ˈeməli",
+          "us": "ˈeməli"
+        },
+        {
+          "word": "Snell",
+          "uk": "snel",
+          "us": "snel"
+        },
+        {
+          "word": "Rood",
+          "uk": "ruːd",
+          "us": "ruːd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "colleagues",
+          "uk": "ˈkɒliːɡz",
+          "us": "ˈkɑːliːɡz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "looked at specimens of urbanised small mammals such as mice and gophers",
+      "vietnamese": "đã nghiên cứu các mẫu vật của những loài thú nhỏ sống ở đô thị như chuột và chuột túi má",
+      "audio": "dictation/ielts/cam13-test-1-part-4/23.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "urbanised",
+          "spelling": "urbanized"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "looked",
+          "uk": "lʊkt",
+          "us": "lʊkt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "specimens",
+          "uk": "ˈspesɪmənz",
+          "us": "ˈspesəmənz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "urbanised",
+          "uk": "ˈɜːbənaɪzd",
+          "us": "ˈɜːrbənaɪzd"
+        },
+        {
+          "word": "small",
+          "uk": "smɔːl",
+          "us": "smɑːl"
+        },
+        {
+          "word": "mammals",
+          "uk": "ˈmæmlz",
+          "us": "ˈmæmlz"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "mice",
+          "uk": "maɪs",
+          "us": "maɪs"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "gophers",
+          "uk": "ˈɡəʊfəz",
+          "us": "ˈɡoʊfərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "that had been collected in Minnesota, and that are now kept in museums there.",
+      "vietnamese": "được thu thập ở Minnesota, và hiện được lưu giữ trong các bảo tàng ở đó.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/24.mp3",
+      "pronunciations": [
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "collected",
+          "uk": "kəˈlektɪd",
+          "us": "kəˈlektɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Minnesota",
+          "uk": "ˌmɪnɪˈsəʊtə",
+          "us": "ˌmɪnɪˈsoʊtə"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "kept",
+          "uk": "kept",
+          "us": "kept"
+        },
+        {
+          "word": "museums",
+          "uk": "mjuˈziːəmz",
+          "us": "mjuˈziːəmz"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "And she looked at specimens that had been collected over the last hundred years,",
+      "vietnamese": "Và bà đã xem xét các mẫu vật được thu thập trong một trăm năm qua,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/25.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "looked",
+          "uk": "lʊkt",
+          "us": "lʊkt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "specimens",
+          "uk": "ˈspesɪmənz",
+          "us": "ˈspesəmənz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "collected",
+          "uk": "kəˈlektɪd",
+          "us": "kəˈlektɪd"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "hundred",
+          "uk": "ˈhʌndrəd",
+          "us": "ˈhʌndrəd"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "which is a very short time in evolutionary terms.",
+      "vietnamese": "là khoảng thời gian rất ngắn xét về mặt tiến hóa.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/26.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "short",
+          "uk": "ʃɔːt",
+          "us": "ʃɔːrt"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "evolutionary",
+          "uk": "ˌiːvəˈluːʃənri",
+          "us": "ˌevəˈluːʃəneri"
+        },
+        {
+          "word": "terms",
+          "uk": "tɜːmz",
+          "us": "tɝːmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "And she found that during that time,",
+      "vietnamese": "Và bà phát hiện ra rằng trong khoảng thời gian đó,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/27.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "during",
+          "uk": "ˈdjʊərɪŋ",
+          "us": "ˈdʊrɪŋ"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "these small mammals had experienced a jump in brain size when compared to rural mammals.",
+      "vietnamese": "những loài thú nhỏ này đã có sự tăng vọt về kích thước não so với thú ở nông thôn.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/28.mp3",
+      "pronunciations": [
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "small",
+          "uk": "smɔːl",
+          "us": "smɑːl"
+        },
+        {
+          "word": "mammals",
+          "uk": "ˈmæmlz",
+          "us": "ˈmæmlz"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "experienced",
+          "uk": "ɪkˈspɪəriənst",
+          "us": "ɪkˈspɪriənst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "jump",
+          "uk": "dʒʌmp",
+          "us": "dʒʌmp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "brain",
+          "uk": "breɪn",
+          "us": "breɪn"
+        },
+        {
+          "word": "size",
+          "uk": "saɪz",
+          "us": "saɪz"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "compared",
+          "uk": "kəmˈpeəd",
+          "us": "kəmˈperd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "rural",
+          "uk": "ˈrʊərəl",
+          "us": "ˈrʊrəl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "Now, we can't be sure this means they're more intelligent,",
+      "vietnamese": "Chúng ta không thể chắc điều này có nghĩa là chúng thông minh hơn,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can't",
+          "uk": "kɑːnt",
+          "us": "kænt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "means",
+          "uk": "miːnz",
+          "us": "miːnz"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "intelligent",
+          "uk": "ɪnˈtelɪdʒənt",
+          "us": "ɪnˈtelɪdʒənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "but since the sizes of other parts of the body didn't change,",
+      "vietnamese": "nhưng vì kích thước các bộ phận khác trên cơ thể không thay đổi,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/30.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "didn't",
+          "spelling": "did not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sizes",
+          "uk": "ˈsaɪzɪz",
+          "us": "ˈsaɪzɪz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "parts",
+          "uk": "pɑːts",
+          "us": "pɑːrts"
+        },
+        {
+          "word": "body",
+          "uk": "ˈbɒdi",
+          "us": "ˈbɑːdi"
+        },
+        {
+          "word": "didn't",
+          "uk": "ˈdɪdnt",
+          "us": "ˈdɪdnt"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "it does suggest that something cognitive was going on.",
+      "vietnamese": "nên điều đó cho thấy đã có điều gì đó liên quan đến nhận thức diễn ra.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/31.mp3",
+      "pronunciations": [
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "suggest",
+          "uk": "səˈdʒest",
+          "us": "səɡˈdʒest"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "something",
+          "uk": "ˈsʌmθɪŋ",
+          "us": "ˈsʌmθɪŋ"
+        },
+        {
+          "word": "cognitive",
+          "uk": "ˈkɒɡnətɪv",
+          "us": "ˈkɑːɡnətɪv"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "And Snell-Rood thinks that this change might reflect the cognitive demands of adjusting to city life -",
+      "vietnamese": "Và Snell-Rood cho rằng sự thay đổi này có thể phản ánh những đòi hỏi về nhận thức khi thích nghi với cuộc sống thành phố -",
+      "audio": "dictation/ielts/cam13-test-1-part-4/32.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "Snell",
+          "uk": "snel",
+          "us": "snel"
+        },
+        {
+          "word": "Rood",
+          "uk": "ruːd",
+          "us": "ruːd"
+        },
+        {
+          "word": "thinks",
+          "uk": "θɪŋks",
+          "us": "θɪŋks"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "reflect",
+          "uk": "rɪˈflekt",
+          "us": "rɪˈflekt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "cognitive",
+          "uk": "ˈkɒɡnətɪv",
+          "us": "ˈkɑːɡnətɪv"
+        },
+        {
+          "word": "demands",
+          "uk": "dɪˈmɑːndz",
+          "us": "dɪˈmændz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "adjusting",
+          "uk": "əˈdʒʌstɪŋ",
+          "us": "əˈdʒʌstɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        },
+        {
+          "word": "life",
+          "uk": "laɪf",
+          "us": "laɪf"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "having to look in different places to find food, for example,",
+      "vietnamese": "chẳng hạn như phải tìm thức ăn ở những nơi khác nhau,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/33.mp3",
+      "pronunciations": [
+        {
+          "word": "having",
+          "uk": "ˈhævɪŋ",
+          "us": "ˈhævɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "places",
+          "uk": "ˈpleɪsɪz",
+          "us": "ˈpleɪsɪz"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "example",
+          "uk": "ɪɡˈzɑːmpl",
+          "us": "ɪɡˈzæmpl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "and coping with a whole new set of dangers.",
+      "vietnamese": "và đối phó với cả một loạt mối nguy hiểm mới.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/34.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "coping",
+          "uk": "ˈkəʊpɪŋ",
+          "us": "ˈkoʊpɪŋ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "whole",
+          "uk": "həʊl",
+          "us": "hoʊl"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "dangers",
+          "uk": "ˈdeɪndʒəz",
+          "us": "ˈdeɪndʒərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "Then over in Germany at the Max Planck Institute,",
+      "vietnamese": "Rồi ở Đức, tại Viện Max Planck,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/35.mp3",
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Germany",
+          "uk": "ˈdʒɜːməni",
+          "us": "ˈdʒɝːməni"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Max",
+          "uk": "mæks",
+          "us": "mæks"
+        },
+        {
+          "word": "Planck",
+          "uk": "plæŋk",
+          "us": "plɑːŋk"
+        },
+        {
+          "word": "Institute",
+          "uk": "ˈɪnstɪtjuːt",
+          "us": "ˈɪnstɪtuːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "there's another biologist called Catarina Miranda",
+      "vietnamese": "có một nhà sinh vật học khác tên là Catarina Miranda",
+      "audio": "dictation/ielts/cam13-test-1-part-4/36.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "biologist",
+          "uk": "baɪˈɒlədʒɪst",
+          "us": "baɪˈɑːlədʒɪst"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "Catarina",
+          "uk": "ˌkætəˈriːnə",
+          "us": "ˌkætəˈriːnə"
+        },
+        {
+          "word": "Miranda",
+          "uk": "mɪˈrændə",
+          "us": "məˈrændə"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "who's done some experiments with blackbirds living in urban and rural areas.",
+      "vietnamese": "người đã làm một số thí nghiệm với chim két đen sống ở thành thị và nông thôn.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/37.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "who's",
+          "spelling": "who is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "who's",
+          "uk": "huːz",
+          "us": "huːz"
+        },
+        {
+          "word": "done",
+          "uk": "dʌn",
+          "us": "dʌn"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "experiments",
+          "uk": "ɪkˈsperɪmənts",
+          "us": "ɪkˈsperɪmənts"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "blackbirds",
+          "uk": "ˈblækbɜːdz",
+          "us": "ˈblækbɜːrdz"
+        },
+        {
+          "word": "living",
+          "uk": "ˈlɪvɪŋ",
+          "us": "ˈlɪvɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "urban",
+          "uk": "ˈɜːbən",
+          "us": "ˈɝːbən"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "rural",
+          "uk": "ˈrʊərəl",
+          "us": "ˈrʊrəl"
+        },
+        {
+          "word": "areas",
+          "uk": "ˈeəriəz",
+          "us": "ˈeriəz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "And she's been looking not at their anatomy but at their behaviour.",
+      "vietnamese": "Và bà không nghiên cứu cấu tạo cơ thể mà nghiên cứu hành vi của chúng.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/38.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "behaviour",
+          "spelling": "behavior"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "she's",
+          "uk": "ʃiːz",
+          "us": "ʃiːz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "anatomy",
+          "uk": "əˈnætəmi",
+          "us": "əˈnætəmi"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "behaviour",
+          "uk": "bɪˈheɪvjə",
+          "us": "bɪˈheɪvjər"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "So as you might expect, she's found that the urban blackbirds tend to be quite bold -",
+      "vietnamese": "Đúng như các bạn có thể đoán, bà phát hiện ra chim két đen thành thị có xu hướng khá bạo dạn -",
+      "audio": "dictation/ielts/cam13-test-1-part-4/39.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "expect",
+          "uk": "ɪkˈspekt",
+          "us": "ɪkˈspekt"
+        },
+        {
+          "word": "she's",
+          "uk": "ʃiːz",
+          "us": "ʃiːz"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "urban",
+          "uk": "ˈɜːbən",
+          "us": "ˈɝːbən"
+        },
+        {
+          "word": "blackbirds",
+          "uk": "ˈblækbɜːdz",
+          "us": "ˈblækbɜːrdz"
+        },
+        {
+          "word": "tend",
+          "uk": "tend",
+          "us": "tend"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "bold",
+          "uk": "bəʊld",
+          "us": "boʊld"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "they're prepared to face up to a lot of threats that would frighten away their country counterparts.",
+      "vietnamese": "chúng sẵn sàng đối mặt với nhiều mối đe dọa vốn sẽ khiến đồng loại ở nông thôn sợ hãi bỏ chạy.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/40.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "prepared",
+          "uk": "prɪˈpeəd",
+          "us": "prɪˈperd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "face",
+          "uk": "feɪs",
+          "us": "feɪs"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "lot",
+          "uk": "lɒt",
+          "us": "lɑːt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "threats",
+          "uk": "θrets",
+          "us": "θrets"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "frighten",
+          "uk": "ˈfraɪtn",
+          "us": "ˈfraɪtn"
+        },
+        {
+          "word": "away",
+          "uk": "əˈweɪ",
+          "us": "əˈweɪ"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "country",
+          "uk": "ˈkʌntri",
+          "us": "ˈkʌntri"
+        },
+        {
+          "word": "counterparts",
+          "uk": "ˈkaʊntəpɑːts",
+          "us": "ˈkaʊntərpɑːrts"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "But there's one type of situation that does seem to frighten the urban blackbirds,",
+      "vietnamese": "Nhưng có một loại tình huống dường như khiến chim két đen thành thị sợ hãi,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/41.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "type",
+          "uk": "taɪp",
+          "us": "taɪp"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "situation",
+          "uk": "ˌsɪtʃuˈeɪʃn",
+          "us": "ˌsɪtʃuˈeɪʃn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "does",
+          "uk": "dʌz",
+          "us": "dʌz"
+        },
+        {
+          "word": "seem",
+          "uk": "siːm",
+          "us": "siːm"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "frighten",
+          "uk": "ˈfraɪtn",
+          "us": "ˈfraɪtn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "urban",
+          "uk": "ˈɜːbən",
+          "us": "ˈɝːbən"
+        },
+        {
+          "word": "blackbirds",
+          "uk": "ˈblækbɜːdz",
+          "us": "ˈblækbɜːrdz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "and that's anything new - anything they haven't experienced before.",
+      "vietnamese": "đó là bất cứ thứ gì mới - bất cứ thứ gì chúng chưa từng trải qua.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/42.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        },
+        {
+          "phrase": "haven't",
+          "spelling": "have not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "haven't",
+          "uk": "ˈhævnt",
+          "us": "ˈhævnt"
+        },
+        {
+          "word": "experienced",
+          "uk": "ɪkˈspɪəriənst",
+          "us": "ɪkˈspɪriənst"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "And if you think about it, that's quite sensible for a bird living in the city.",
+      "vietnamese": "Và nếu nghĩ kỹ thì, đó là điều khá hợp lý với một con chim sống ở thành phố.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/43.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "sensible",
+          "uk": "ˈsensəbl",
+          "us": "ˈsensəbl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bird",
+          "uk": "bɜːd",
+          "us": "bɝːd"
+        },
+        {
+          "word": "living",
+          "uk": "ˈlɪvɪŋ",
+          "us": "ˈlɪvɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "city",
+          "uk": "ˈsɪti",
+          "us": "ˈsɪti"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "Jonathan Atwell, in Indiana University,",
+      "vietnamese": "Jonathan Atwell, ở Đại học Indiana,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/44.mp3",
+      "pronunciations": [
+        {
+          "word": "Jonathan",
+          "uk": "ˈdʒɒnəθən",
+          "us": "ˈdʒɑːnəθən"
+        },
+        {
+          "word": "Atwell",
+          "uk": "ˈætwel",
+          "us": "ˈætwel"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Indiana",
+          "uk": "ˌɪndiˈænə",
+          "us": "ˌɪndiˈænə"
+        },
+        {
+          "word": "University",
+          "uk": "ˌjuːnɪˈvɜːsəti",
+          "us": "ˌjuːnɪˈvɝːsəti"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "is looking at how a range of animals respond to urban environments.",
+      "vietnamese": "đang nghiên cứu cách nhiều loài động vật phản ứng với môi trường đô thị.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/45.mp3",
+      "pronunciations": [
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "range",
+          "uk": "reɪndʒ",
+          "us": "reɪndʒ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "animals",
+          "uk": "ˈænɪməlz",
+          "us": "ˈænɪməlz"
+        },
+        {
+          "word": "respond",
+          "uk": "rɪˈspɒnd",
+          "us": "rɪˈspɑːnd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "urban",
+          "uk": "ˈɜːbən",
+          "us": "ˈɝːbən"
+        },
+        {
+          "word": "environments",
+          "uk": "ɪnˈvaɪrənmənts",
+          "us": "ɪnˈvaɪrənmənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "He's found that when they're under stress,",
+      "vietnamese": "Ông phát hiện ra rằng khi bị căng thẳng,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/46.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "He's",
+          "uk": "hiːz",
+          "us": "hiːz"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "under",
+          "uk": "ˈʌndə",
+          "us": "ˈʌndɚ"
+        },
+        {
+          "word": "stress",
+          "uk": "stres",
+          "us": "stres"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "their endocrine systems react by reducing the amount of hormones such as corticosterone into their blood.",
+      "vietnamese": "hệ nội tiết của chúng phản ứng bằng cách giảm lượng hormone như corticosterone tiết vào máu.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/47.mp3",
+      "pronunciations": [
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "endocrine",
+          "uk": "ˈendəʊkrɪn",
+          "us": "ˈendəkrɪn"
+        },
+        {
+          "word": "systems",
+          "uk": "ˈsɪstəmz",
+          "us": "ˈsɪstəmz"
+        },
+        {
+          "word": "react",
+          "uk": "riˈækt",
+          "us": "riˈækt"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "reducing",
+          "uk": "rɪˈdjuːsɪŋ",
+          "us": "rɪˈduːsɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "amount",
+          "uk": "əˈmaʊnt",
+          "us": "əˈmaʊnt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "hormones",
+          "uk": "ˈhɔːməʊnz",
+          "us": "ˈhɔːrmoʊnz"
+        },
+        {
+          "word": "such",
+          "uk": "sʌtʃ",
+          "us": "sʌtʃ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "corticosterone",
+          "uk": "ˌkɔːtɪˈkɒstərəʊn",
+          "us": "ˌkɔːrtɪˈkɑːstəroʊn"
+        },
+        {
+          "word": "into",
+          "uk": "ˈɪntuː",
+          "us": "ˈɪntuː"
+        },
+        {
+          "word": "blood",
+          "uk": "blʌd",
+          "us": "blʌd"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "It's a sensible-seeming adaptation.",
+      "vietnamese": "Đó là một sự thích nghi có vẻ hợp lý.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/48.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "sensible",
+          "uk": "ˈsensəbl",
+          "us": "ˈsensəbl"
+        },
+        {
+          "word": "seeming",
+          "uk": "ˈsiːmɪŋ",
+          "us": "ˈsiːmɪŋ"
+        },
+        {
+          "word": "adaptation",
+          "uk": "ˌædæpˈteɪʃn",
+          "us": "ˌædæpˈteɪʃn"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "A rat that gets scared every time a subway train rolls past won't be very successful.",
+      "vietnamese": "Một con chuột cứ hoảng sợ mỗi khi tàu điện ngầm chạy qua thì sẽ không sống tốt được.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/49.mp3",
+      "pronunciations": [
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "rat",
+          "uk": "ræt",
+          "us": "ræt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "gets",
+          "uk": "ɡets",
+          "us": "ɡets"
+        },
+        {
+          "word": "scared",
+          "uk": "skeəd",
+          "us": "skerd"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "subway",
+          "uk": "ˈsʌbweɪ",
+          "us": "ˈsʌbweɪ"
+        },
+        {
+          "word": "train",
+          "uk": "treɪn",
+          "us": "treɪn"
+        },
+        {
+          "word": "rolls",
+          "uk": "rəʊlz",
+          "us": "roʊlz"
+        },
+        {
+          "word": "past",
+          "uk": "pɑːst",
+          "us": "pæst"
+        },
+        {
+          "word": "won't",
+          "uk": "wəʊnt",
+          "us": "woʊnt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "successful",
+          "uk": "səkˈsesfl",
+          "us": "səkˈsesfl"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "There's just one more study I'd like to mention which is by Sarah Partan and her team,",
+      "vietnamese": "Còn một nghiên cứu nữa tôi muốn nhắc đến, của Sarah Partan và nhóm của bà,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/50.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There's",
+          "spelling": "there is"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "study",
+          "uk": "ˈstʌdi",
+          "us": "ˈstʌdi"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "mention",
+          "uk": "ˈmenʃn",
+          "us": "ˈmenʃn"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "Sarah",
+          "uk": "ˈseərə",
+          "us": "ˈserə"
+        },
+        {
+          "word": "Partan",
+          "uk": "ˈpɑːtn",
+          "us": "ˈpɑːrtn"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "team",
+          "uk": "tiːm",
+          "us": "tiːm"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "and they've been looking at how squirrels communicate in an urban environment,",
+      "vietnamese": "và họ đã nghiên cứu cách loài sóc giao tiếp trong môi trường đô thị,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/51.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they've",
+          "spelling": "they have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they've",
+          "uk": "ðeɪv",
+          "us": "ðeɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "looking",
+          "uk": "ˈlʊkɪŋ",
+          "us": "ˈlʊkɪŋ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "squirrels",
+          "uk": "ˈskwɪrəlz",
+          "us": "ˈskwɝːəlz"
+        },
+        {
+          "word": "communicate",
+          "uk": "kəˈmjuːnɪkeɪt",
+          "us": "kəˈmjuːnɪkeɪt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "urban",
+          "uk": "ˈɜːbən",
+          "us": "ˈɝːbən"
+        },
+        {
+          "word": "environment",
+          "uk": "ɪnˈvaɪrənmənt",
+          "us": "ɪnˈvaɪrənmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "and they've found that a routine part of their communication is carried out by waving their tails.",
+      "vietnamese": "và họ phát hiện ra rằng một phần thường xuyên trong giao tiếp của chúng được thực hiện bằng cách vẫy đuôi.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/52.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they've",
+          "spelling": "they have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they've",
+          "uk": "ðeɪv",
+          "us": "ðeɪv"
+        },
+        {
+          "word": "found",
+          "uk": "faʊnd",
+          "us": "faʊnd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "routine",
+          "uk": "ruːˈtiːn",
+          "us": "ruːˈtiːn"
+        },
+        {
+          "word": "part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "communication",
+          "uk": "kəˌmjuːnɪˈkeɪʃn",
+          "us": "kəˌmjuːnɪˈkeɪʃn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "carried",
+          "uk": "ˈkærid",
+          "us": "ˈkærid"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "waving",
+          "uk": "ˈweɪvɪŋ",
+          "us": "ˈweɪvɪŋ"
+        },
+        {
+          "word": "tails",
+          "uk": "teɪlz",
+          "us": "teɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "You do also see this in the country, but it's much more prevalent in cities,",
+      "vietnamese": "Ở nông thôn các bạn cũng thấy điều này, nhưng nó phổ biến hơn nhiều ở thành phố,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/53.mp3",
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "country",
+          "uk": "ˈkʌntri",
+          "us": "ˈkʌntri"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "more",
+          "uk": "mɔː",
+          "us": "mɔːr"
+        },
+        {
+          "word": "prevalent",
+          "uk": "ˈprevələnt",
+          "us": "ˈprevələnt"
+        },
+        {
+          "word": "cities",
+          "uk": "ˈsɪtiz",
+          "us": "ˈsɪtiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "possibly because it's effective in a noisy environment.",
+      "vietnamese": "có thể vì nó hiệu quả trong môi trường ồn ào.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/54.mp3",
+      "pronunciations": [
+        {
+          "word": "possibly",
+          "uk": "ˈpɒsəbli",
+          "us": "ˈpɑːsəbli"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "effective",
+          "uk": "ɪˈfektɪv",
+          "us": "ɪˈfektɪv"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "noisy",
+          "uk": "ˈnɔɪzi",
+          "us": "ˈnɔɪzi"
+        },
+        {
+          "word": "environment",
+          "uk": "ɪnˈvaɪrənmənt",
+          "us": "ɪnˈvaɪrənmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "So what are the long-term implications of this?",
+      "vietnamese": "Vậy những hệ quả lâu dài của điều này là gì?",
+      "audio": "dictation/ielts/cam13-test-1-part-4/55.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "term",
+          "uk": "tɜːm",
+          "us": "tɝːm"
+        },
+        {
+          "word": "implications",
+          "uk": "ˌɪmplɪˈkeɪʃnz",
+          "us": "ˌɪmplɪˈkeɪʃnz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "One possibility is that we may see completely new species developing in cities.",
+      "vietnamese": "Một khả năng là chúng ta có thể thấy những loài hoàn toàn mới phát triển trong thành phố.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/56.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "possibility",
+          "uk": "ˌpɒsəˈbɪləti",
+          "us": "ˌpɑːsəˈbɪləti"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "completely",
+          "uk": "kəmˈpliːtli",
+          "us": "kəmˈpliːtli"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "species",
+          "uk": "ˈspiːʃiːz",
+          "us": "ˈspiːʃiːz"
+        },
+        {
+          "word": "developing",
+          "uk": "dɪˈveləpɪŋ",
+          "us": "dɪˈveləpɪŋ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "cities",
+          "uk": "ˈsɪtiz",
+          "us": "ˈsɪtiz"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "But on the other hand, it's possible that not all of these adaptations will be permanent.",
+      "vietnamese": "Nhưng mặt khác, có thể không phải tất cả những sự thích nghi này đều là vĩnh viễn.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/57.mp3",
+      "pronunciations": [
+        {
+          "word": "But",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "hand",
+          "uk": "hænd",
+          "us": "hænd"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "possible",
+          "uk": "ˈpɒsəbl",
+          "us": "ˈpɑːsəbl"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "these",
+          "uk": "ðiːz",
+          "us": "ðiːz"
+        },
+        {
+          "word": "adaptations",
+          "uk": "ˌædæpˈteɪʃnz",
+          "us": "ˌædæpˈteɪʃnz"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "permanent",
+          "uk": "ˈpɜːmənənt",
+          "us": "ˈpɝːmənənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "Once the animal's got accustomed to its new environment,",
+      "vietnamese": "Một khi con vật đã quen với môi trường mới,",
+      "audio": "dictation/ielts/cam13-test-1-part-4/58.mp3",
+      "pronunciations": [
+        {
+          "word": "Once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "animal's",
+          "uk": "ˈænɪməlz",
+          "us": "ˈænɪməlz"
+        },
+        {
+          "word": "got",
+          "uk": "ɡɒt",
+          "us": "ɡɑːt"
+        },
+        {
+          "word": "accustomed",
+          "uk": "əˈkʌstəmd",
+          "us": "əˈkʌstəmd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "its",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "new",
+          "uk": "njuː",
+          "us": "nuː"
+        },
+        {
+          "word": "environment",
+          "uk": "ɪnˈvaɪrənmənt",
+          "us": "ɪnˈvaɪrənmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "it may no longer need the features it's developed.",
+      "vietnamese": "nó có thể không còn cần đến những đặc điểm mà nó đã phát triển nữa.",
+      "audio": "dictation/ielts/cam13-test-1-part-4/59.mp3",
+      "pronunciations": [
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "longer",
+          "uk": "ˈlɒŋɡə",
+          "us": "ˈlɔːŋɡər"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "features",
+          "uk": "ˈfiːtʃəz",
+          "us": "ˈfiːtʃərz"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "developed",
+          "uk": "dɪˈveləpt",
+          "us": "dɪˈveləpt"
+        }
+      ]
+    },
+    {
+      "speaker": "Giảng viên",
+      "voice": "male",
+      "english": "So, now we've had a look...",
+      "vietnamese": "Vậy, giờ chúng ta đã xem qua...",
+      "audio": "dictation/ielts/cam13-test-1-part-4/60.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we've",
+          "spelling": "we have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "we've",
+          "uk": "wiːv",
+          "us": "wiːv"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "look",
+          "uk": "lʊk",
+          "us": "lʊk"
+        }
+      ]
+    }
+  ]
+}

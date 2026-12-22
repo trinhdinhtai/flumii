@@ -1,0 +1,2362 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 7 - Đề 2 - Phần 1",
+  "description": "Một người đàn ông gọi đến phòng bảo hiểm xe hơi để hỏi và đăng ký bảo hiểm cho chiếc xe của mình.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Hello... Motor Insurance Department...",
+      "vietnamese": "Xin chào... Phòng Bảo hiểm Xe cơ giới xin nghe...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "Motor",
+          "uk": "ˈməʊtə",
+          "us": "ˈmoʊtər"
+        },
+        {
+          "word": "Insurance",
+          "uk": "ɪnˈʃʊərəns",
+          "us": "ɪnˈʃʊrəns"
+        },
+        {
+          "word": "Department",
+          "uk": "dɪˈpɑːtmənt",
+          "us": "dɪˈpɑːrtmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Oh hello...",
+      "vietnamese": "À xin chào...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "I'd like to ask about insurance for my car.",
+      "vietnamese": "Tôi muốn hỏi về bảo hiểm cho xe của tôi.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/03.mp3",
+      "pronunciations": [
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "insurance",
+          "uk": "ɪnˈʃʊərəns",
+          "us": "ɪnˈʃʊrəns"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "car",
+          "uk": "kɑː",
+          "us": "kɑːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Yes, of course.",
+      "vietnamese": "Vâng, tất nhiên rồi.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/04.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I'll just take a few details.",
+      "vietnamese": "Tôi sẽ ghi lại vài thông tin.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "details",
+          "uk": "ˈdiːteɪlz",
+          "us": "dɪˈteɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "What's your name?",
+      "vietnamese": "Anh tên là gì ạ?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "What's",
+          "spelling": "what is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "What's",
+          "uk": "wɒts",
+          "us": "wʌts"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Patrick Jones.",
+      "vietnamese": "Patrick Jones.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Patrick",
+          "uk": "ˈpætrɪk",
+          "us": "ˈpætrɪk"
+        },
+        {
+          "word": "Jones",
+          "uk": "dʒəʊnz",
+          "us": "dʒoʊnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "And your address?",
+      "vietnamese": "Còn địa chỉ của anh?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/08.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "address",
+          "uk": "əˈdres",
+          "us": "əˈdres"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "It's 27 Bank Road.",
+      "vietnamese": "Số 27 đường Bank.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "27",
+          "spelling": "twenty-seven"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "Bank",
+          "uk": "bæŋk",
+          "us": "bæŋk"
+        },
+        {
+          "word": "Road",
+          "uk": "rəʊd",
+          "us": "roʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "27 Bank Road.",
+      "vietnamese": "Số 27 đường Bank.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "27",
+          "spelling": "twenty-seven"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Bank",
+          "uk": "bæŋk",
+          "us": "bæŋk"
+        },
+        {
+          "word": "Road",
+          "uk": "rəʊd",
+          "us": "roʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Is that in Greendale?",
+      "vietnamese": "Có phải ở Greendale không ạ?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/11.mp3",
+      "pronunciations": [
+        {
+          "word": "Is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Greendale",
+          "uk": "ˈɡriːndeɪl",
+          "us": "ˈɡriːndeɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Yes.",
+      "vietnamese": "Đúng vậy.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/12.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "And what's your daytime phone number?",
+      "vietnamese": "Còn số điện thoại ban ngày của anh là gì?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "what's",
+          "spelling": "what is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "what's",
+          "uk": "wɒts",
+          "us": "wʌts"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "daytime",
+          "uk": "ˈdeɪtaɪm",
+          "us": "ˈdeɪtaɪm"
+        },
+        {
+          "word": "phone",
+          "uk": "fəʊn",
+          "us": "foʊn"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "My work number is 730453.",
+      "vietnamese": "Số điện thoại chỗ làm của tôi là 730453.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/14.mp3",
+      "pronunciations": [
+        {
+          "word": "My",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "And could I ask what your occupation is?",
+      "vietnamese": "Và cho tôi hỏi anh làm nghề gì?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/15.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "ask",
+          "uk": "ɑːsk",
+          "us": "æsk"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "occupation",
+          "uk": "ˌɒkjuˈpeɪʃn",
+          "us": "ˌɑːkjuˈpeɪʃn"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Dentist.",
+      "vietnamese": "Nha sĩ.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/16.mp3",
+      "pronunciations": [
+        {
+          "word": "Dentist",
+          "uk": "ˈdentɪst",
+          "us": "ˈdentɪst"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Okay...",
+      "vietnamese": "Được rồi...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/17.mp3",
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Now, a few details about your car...",
+      "vietnamese": "Giờ là vài thông tin về xe của anh...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/18.mp3",
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "details",
+          "uk": "ˈdiːteɪlz",
+          "us": "dɪˈteɪlz"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "car",
+          "uk": "kɑː",
+          "us": "kɑːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "What size is the engine?",
+      "vietnamese": "Động cơ xe dung tích bao nhiêu?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/19.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "size",
+          "uk": "saɪz",
+          "us": "saɪz"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "engine",
+          "uk": "ˈendʒɪn",
+          "us": "ˈendʒɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "It's 1200 ccs.",
+      "vietnamese": "1200 phân khối.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/20.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "ccs",
+          "uk": "ˌsiːˈsiːz",
+          "us": "ˌsiːˈsiːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Thank you...",
+      "vietnamese": "Cảm ơn anh...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/21.mp3",
+      "pronunciations": [
+        {
+          "word": "Thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "and the make and model?",
+      "vietnamese": "còn hãng xe và mẫu xe?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/22.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "model",
+          "uk": "ˈmɒdl",
+          "us": "ˈmɑːdl"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "It's a Hewton Sable.",
+      "vietnamese": "Xe Hewton Sable.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/23.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "Hewton",
+          "uk": "ˈhjuːtən",
+          "us": "ˈhjuːtən"
+        },
+        {
+          "word": "Sable",
+          "uk": "ˈseɪbl",
+          "us": "ˈseɪbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Could you spell the model name please?",
+      "vietnamese": "Anh đánh vần tên mẫu xe giúp tôi được không?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/24.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "spell",
+          "uk": "spel",
+          "us": "spel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "model",
+          "uk": "ˈmɒdl",
+          "us": "ˈmɑːdl"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Yes... SABLE.",
+      "vietnamese": "Vâng... S-A-B-L-E.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/25.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "SABLE",
+          "uk": "ˈseɪbl",
+          "us": "ˈseɪbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Ah yes... thanks.",
+      "vietnamese": "À vâng... cảm ơn anh.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/26.mp3",
+      "pronunciations": [
+        {
+          "word": "Ah",
+          "uk": "ɑː",
+          "us": "ɑː"
+        },
+        {
+          "word": "yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "And when was it made?",
+      "vietnamese": "Và xe được sản xuất năm nào?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/27.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "1997.",
+      "vietnamese": "1997.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/28.mp3",
+      "pronunciations": []
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Lovely...",
+      "vietnamese": "Tốt quá...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/29.mp3",
+      "pronunciations": [
+        {
+          "word": "Lovely",
+          "uk": "ˈlʌvli",
+          "us": "ˈlʌvli"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "right...",
+      "vietnamese": "được rồi...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/30.mp3",
+      "pronunciations": [
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I presume you've had a previous insurer?",
+      "vietnamese": "Tôi đoán là trước đây anh đã có một công ty bảo hiểm?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/31.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you've",
+          "spelling": "You have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "presume",
+          "uk": "prɪˈzjuːm",
+          "us": "prɪˈzuːm"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "previous",
+          "uk": "ˈpriːviəs",
+          "us": "ˈpriːviəs"
+        },
+        {
+          "word": "insurer",
+          "uk": "ɪnˈʃʊərə",
+          "us": "ɪnˈʃʊrər"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Yes.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/32.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Right...",
+      "vietnamese": "Được rồi...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/33.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "we need to know the name of the company.",
+      "vietnamese": "chúng tôi cần biết tên của công ty đó.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/34.mp3",
+      "pronunciations": [
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Yes... it was Northern Star.",
+      "vietnamese": "Vâng... đó là Northern Star.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/35.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "Northern",
+          "uk": "ˈnɔːðən",
+          "us": "ˈnɔːrðərn"
+        },
+        {
+          "word": "Star",
+          "uk": "stɑː",
+          "us": "stɑːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Thank you,",
+      "vietnamese": "Cảm ơn anh,",
+      "audio": "dictation/ielts/cam7-test-2-part-1/36.mp3",
+      "pronunciations": [
+        {
+          "word": "Thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "and have you made any insurance claims in the last five years?",
+      "vietnamese": "và trong năm năm qua anh có yêu cầu bồi thường bảo hiểm lần nào không?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/37.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "five",
+          "spelling": "5"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "insurance",
+          "uk": "ɪnˈʃʊərəns",
+          "us": "ɪnˈʃʊrəns"
+        },
+        {
+          "word": "claims",
+          "uk": "kleɪmz",
+          "us": "kleɪmz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "five",
+          "uk": "faɪv",
+          "us": "faɪv"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Yes...",
+      "vietnamese": "Có...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/38.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "one in 1999.",
+      "vietnamese": "một lần vào năm 1999.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/39.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "And what was the problem?",
+      "vietnamese": "Và khi đó có chuyện gì vậy?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/40.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "problem",
+          "uk": "ˈprɒbləm",
+          "us": "ˈprɑːbləm"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "It was stolen... but...",
+      "vietnamese": "Xe bị trộm... nhưng...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/41.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "stolen",
+          "uk": "ˈstəʊlən",
+          "us": "ˈstoʊlən"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "That's fine, Mr Jones... that's all we need to know at the moment...",
+      "vietnamese": "Không sao đâu, anh Jones... hiện tại chúng tôi chỉ cần biết vậy thôi...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/42.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        },
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "fine",
+          "uk": "faɪn",
+          "us": "faɪn"
+        },
+        {
+          "word": "Mr",
+          "uk": "ˈmɪstə",
+          "us": "ˈmɪstɚ"
+        },
+        {
+          "word": "Jones",
+          "uk": "dʒəʊnz",
+          "us": "dʒoʊnz"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "moment",
+          "uk": "ˈməʊmənt",
+          "us": "ˈmoʊmənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "And will there be any other named drivers?",
+      "vietnamese": "Và có người lái nào khác được đứng tên không?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/43.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "named",
+          "uk": "neɪmd",
+          "us": "neɪmd"
+        },
+        {
+          "word": "drivers",
+          "uk": "ˈdraɪvəz",
+          "us": "ˈdraɪvərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Just the one...",
+      "vietnamese": "Chỉ một người thôi...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/44.mp3",
+      "pronunciations": [
+        {
+          "word": "Just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "And his name?",
+      "vietnamese": "Tên anh ấy là gì?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/45.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "his",
+          "uk": "hɪz",
+          "us": "hɪz"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Simon Paynter.",
+      "vietnamese": "Simon Paynter.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/46.mp3",
+      "pronunciations": [
+        {
+          "word": "Simon",
+          "uk": "ˈsaɪmən",
+          "us": "ˈsaɪmən"
+        },
+        {
+          "word": "Paynter",
+          "uk": "ˈpeɪntə",
+          "us": "ˈpeɪntər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Could you spell the surname please?",
+      "vietnamese": "Anh đánh vần họ giúp tôi được không?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/47.mp3",
+      "pronunciations": [
+        {
+          "word": "Could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "spell",
+          "uk": "spel",
+          "us": "spel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "surname",
+          "uk": "ˈsɜːneɪm",
+          "us": "ˈsɜːrneɪm"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "PAYNTER.",
+      "vietnamese": "P-A-Y-N-T-E-R.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/48.mp3",
+      "pronunciations": [
+        {
+          "word": "PAYNTER",
+          "uk": "ˈpeɪntə",
+          "us": "ˈpeɪntər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Okay, thank you...",
+      "vietnamese": "Được rồi, cảm ơn anh...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/49.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        },
+        {
+          "word": "thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "And what relationship is he to you?",
+      "vietnamese": "Và anh ấy có quan hệ gì với anh?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/50.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "relationship",
+          "uk": "rɪˈleɪʃnʃɪp",
+          "us": "rɪˈleɪʃnʃɪp"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "he",
+          "uk": "hiː",
+          "us": "hiː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "He's my brother-in-law.",
+      "vietnamese": "Anh ấy là anh rể của tôi.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/51.mp3",
+      "pronunciations": [
+        {
+          "word": "He's",
+          "uk": "hiːz",
+          "us": "hiːz"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "brother",
+          "uk": "ˈbrʌðə",
+          "us": "ˈbrʌðɚ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "law",
+          "uk": "lɔː",
+          "us": "lɔː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "And what will you or Mr Paynter be using the car for?",
+      "vietnamese": "Và anh hoặc anh Paynter sẽ dùng xe vào việc gì?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/52.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "Mr",
+          "uk": "ˈmɪstə",
+          "us": "ˈmɪstɚ"
+        },
+        {
+          "word": "Paynter",
+          "uk": "ˈpeɪntə",
+          "us": "ˈpeɪntər"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "car",
+          "uk": "kɑː",
+          "us": "kɑːr"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Well... uh... mainly for social use...",
+      "vietnamese": "À... ừm... chủ yếu để đi lại cá nhân...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/53.mp3",
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "uh",
+          "uk": "ʌ",
+          "us": "ʌ"
+        },
+        {
+          "word": "mainly",
+          "uk": "ˈmeɪnli",
+          "us": "ˈmeɪnli"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "social",
+          "uk": "ˈsəʊʃl",
+          "us": "ˈsoʊʃl"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Will you be using it to travel to work?",
+      "vietnamese": "Anh có dùng xe để đi làm không?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/54.mp3",
+      "pronunciations": [
+        {
+          "word": "Will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "travel",
+          "uk": "ˈtrævl",
+          "us": "ˈtrævl"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Yes... sometimes.",
+      "vietnamese": "Có... thỉnh thoảng.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/55.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "sometimes",
+          "uk": "ˈsʌmtaɪmz",
+          "us": "ˈsʌmtaɪmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Anything else?",
+      "vietnamese": "Còn gì khác không?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/56.mp3",
+      "pronunciations": [
+        {
+          "word": "Anything",
+          "uk": "ˈeniθɪŋ",
+          "us": "ˈeniθɪŋ"
+        },
+        {
+          "word": "else",
+          "uk": "els",
+          "us": "els"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "No. That's it.",
+      "vietnamese": "Không. Vậy thôi.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/57.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "No",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "And finally, when would you like to start the insurance?",
+      "vietnamese": "Và cuối cùng, anh muốn bảo hiểm bắt đầu khi nào?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/58.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "finally",
+          "uk": "ˈfaɪnəli",
+          "us": "ˈfaɪnəli"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "insurance",
+          "uk": "ɪnˈʃʊərəns",
+          "us": "ɪnˈʃʊrəns"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "I'll need it from the 31st of January.",
+      "vietnamese": "Tôi sẽ cần nó từ ngày 31 tháng Một.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/59.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "31st",
+          "uk": "ˌθɜːtiˈfɜːst",
+          "us": "ˌθɝːtiˈfɝːst"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "January",
+          "uk": "ˈdʒænjuəri",
+          "us": "ˈdʒænjueri"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Right...",
+      "vietnamese": "Được rồi...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/60.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Mr Jones... I'm getting a couple of quotes coming up on the computer now...",
+      "vietnamese": "Anh Jones... máy tính đang hiện ra vài mức báo giá đây...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/61.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Mr",
+          "uk": "ˈmɪstə",
+          "us": "ˈmɪstɚ"
+        },
+        {
+          "word": "Jones",
+          "uk": "dʒəʊnz",
+          "us": "dʒoʊnz"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "getting",
+          "uk": "ˈɡetɪŋ",
+          "us": "ˈɡetɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "couple",
+          "uk": "ˈkʌpl",
+          "us": "ˈkʌpl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "quotes",
+          "uk": "kwəʊts",
+          "us": "kwoʊts"
+        },
+        {
+          "word": "coming",
+          "uk": "ˈkʌmɪŋ",
+          "us": "ˈkʌmɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "computer",
+          "uk": "kəmˈpjuːtə",
+          "us": "kəmˈpjuːtər"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "and the best bet looks like being with a company called Red Flag.",
+      "vietnamese": "và lựa chọn tốt nhất có vẻ là với một công ty tên là Red Flag.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/62.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "bet",
+          "uk": "bet",
+          "us": "bet"
+        },
+        {
+          "word": "looks",
+          "uk": "lʊks",
+          "us": "lʊks"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "company",
+          "uk": "ˈkʌmpəni",
+          "us": "ˈkʌmpəni"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "Red",
+          "uk": "red",
+          "us": "red"
+        },
+        {
+          "word": "Flag",
+          "uk": "flæɡ",
+          "us": "flæɡ"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Yeah.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/63.mp3",
+      "pronunciations": [
+        {
+          "word": "Yeah",
+          "uk": "jeə",
+          "us": "jeə"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "And that comes out at $450 per year...",
+      "vietnamese": "Và mức phí đó là 450 đô la mỗi năm...",
+      "audio": "dictation/ielts/cam7-test-2-part-1/64.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "$450",
+          "spelling": "450 dollars"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "comes",
+          "uk": "kʌmz",
+          "us": "kʌmz"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "per",
+          "uk": "pɜː",
+          "us": "pɜːr"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "That seems okay.",
+      "vietnamese": "Nghe có vẻ ổn.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/65.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "okay",
+          "spelling": "ok"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "seems",
+          "uk": "siːmz",
+          "us": "siːmz"
+        },
+        {
+          "word": "okay",
+          "uk": "əʊˈkeɪ",
+          "us": "oʊˈkeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "It's quite a bit lower than I've been paying up to now.",
+      "vietnamese": "Thấp hơn khá nhiều so với số tiền tôi đang trả từ trước đến giờ.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/66.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "quite",
+          "uk": "kwaɪt",
+          "us": "kwaɪt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "lower",
+          "uk": "ˈləʊə",
+          "us": "ˈloʊər"
+        },
+        {
+          "word": "than",
+          "uk": "ðæn",
+          "us": "ðæn"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "paying",
+          "uk": "ˈpeɪɪŋ",
+          "us": "ˈpeɪɪŋ"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Great.",
+      "vietnamese": "Tuyệt.",
+      "audio": "dictation/ielts/cam7-test-2-part-1/67.mp3",
+      "pronunciations": [
+        {
+          "word": "Great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "So, would you like me to go ahead with that?",
+      "vietnamese": "Vậy anh có muốn tôi tiến hành theo gói đó không?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/68.mp3",
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "ahead",
+          "uk": "əˈhed",
+          "us": "əˈhed"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Patrick Jones",
+      "voice": "male",
+      "english": "Sure... why not?",
+      "vietnamese": "Được chứ... sao lại không?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/69.mp3",
+      "pronunciations": [
+        {
+          "word": "Sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "why",
+          "uk": "waɪ",
+          "us": "waɪ"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "How would you like to pay?",
+      "vietnamese": "Anh muốn thanh toán bằng cách nào?",
+      "audio": "dictation/ielts/cam7-test-2-part-1/70.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "pay",
+          "uk": "peɪ",
+          "us": "peɪ"
+        }
+      ]
+    }
+  ]
+}

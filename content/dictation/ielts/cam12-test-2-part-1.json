@@ -1,0 +1,4067 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 12 - Đề 2 - Phần 1",
+  "description": "Một người gọi đến phòng vé của lễ hội thị trấn để hỏi về chương trình và các sự kiện.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Good morning, Kenton Festival box office. How can I help you?",
+      "vietnamese": "Chào buổi sáng, phòng vé Lễ hội Kenton xin nghe. Tôi có thể giúp gì cho chị?",
+      "audio": "dictation/ielts/cam12-test-2-part-1/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        },
+        {
+          "word": "Kenton",
+          "uk": "ˈkentən",
+          "us": "ˈkentən"
+        },
+        {
+          "word": "Festival",
+          "uk": "ˈfestɪvl",
+          "us": "ˈfestɪvl"
+        },
+        {
+          "word": "box",
+          "uk": "bɒks",
+          "us": "bɑːks"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Oh, good morning.",
+      "vietnamese": "À, chào buổi sáng.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/02.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "morning",
+          "uk": "ˈmɔːnɪŋ",
+          "us": "ˈmɔːrnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I'm coming to Kenton for a few days' holiday next month,",
+      "vietnamese": "Tháng sau tôi sẽ đến Kenton nghỉ vài ngày,",
+      "audio": "dictation/ielts/cam12-test-2-part-1/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "coming",
+          "uk": "ˈkʌmɪŋ",
+          "us": "ˈkʌmɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Kenton",
+          "uk": "ˈkentən",
+          "us": "ˈkentən"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "days'",
+          "uk": "deɪz",
+          "us": "deɪz"
+        },
+        {
+          "word": "holiday",
+          "uk": "ˈhɒlədeɪ",
+          "us": "ˈhɑːlədeɪ"
+        },
+        {
+          "word": "next",
+          "uk": "nekst",
+          "us": "nekst"
+        },
+        {
+          "word": "month",
+          "uk": "mʌnθ",
+          "us": "mʌnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "and a friend told me there's a festival.",
+      "vietnamese": "và một người bạn bảo tôi là ở đó có lễ hội.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "friend",
+          "uk": "frend",
+          "us": "frend"
+        },
+        {
+          "word": "told",
+          "uk": "təʊld",
+          "us": "toʊld"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "festival",
+          "uk": "ˈfestɪvl",
+          "us": "ˈfestɪvl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "She gave me this number to find out about it.",
+      "vietnamese": "Cô ấy đưa tôi số này để hỏi thông tin.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/05.mp3",
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "gave",
+          "uk": "ɡeɪv",
+          "us": "ɡeɪv"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "That's right, the festival begins on the 16th of May and goes on till the 19th.",
+      "vietnamese": "Đúng vậy, lễ hội bắt đầu từ ngày 16 tháng Năm và kéo dài đến ngày 19.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        },
+        {
+          "phrase": "16th",
+          "spelling": "sixteenth"
+        },
+        {
+          "phrase": "19th",
+          "spelling": "nineteenth"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "festival",
+          "uk": "ˈfestɪvl",
+          "us": "ˈfestɪvl"
+        },
+        {
+          "word": "begins",
+          "uk": "bɪˈɡɪnz",
+          "us": "bɪˈɡɪnz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "16th",
+          "uk": "ˌsɪksˈtiːnθ",
+          "us": "ˌsɪksˈtiːnθ"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "May",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "goes",
+          "uk": "ɡəʊz",
+          "us": "ɡoʊz"
+        },
+        {
+          "word": "till",
+          "uk": "tɪl",
+          "us": "tɪl"
+        },
+        {
+          "word": "19th",
+          "uk": "ˌnaɪnˈtiːnθ",
+          "us": "ˌnaɪnˈtiːnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Oh, that's great.",
+      "vietnamese": "Ồ, tuyệt quá.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I'll be there from the 15th till the 19th.",
+      "vietnamese": "Tôi sẽ ở đó từ ngày 15 đến ngày 19.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        },
+        {
+          "phrase": "15th",
+          "spelling": "fifteenth"
+        },
+        {
+          "phrase": "19th",
+          "spelling": "nineteenth"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "15th",
+          "uk": "ˌfɪfˈtiːnθ",
+          "us": "ˌfɪfˈtiːnθ"
+        },
+        {
+          "word": "till",
+          "uk": "tɪl",
+          "us": "tɪl"
+        },
+        {
+          "word": "19th",
+          "uk": "ˌnaɪnˈtiːnθ",
+          "us": "ˌnaɪnˈtiːnθ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "So could you tell me the programme, please?",
+      "vietnamese": "Vậy anh có thể cho tôi biết chương trình được không?",
+      "audio": "dictation/ielts/cam12-test-2-part-1/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "programme",
+          "spelling": "program"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "programme",
+          "uk": "ˈprəʊɡræm",
+          "us": "ˈproʊɡræm"
+        },
+        {
+          "word": "please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Well, on the first day, there's the opening ceremony, in the town centre.",
+      "vietnamese": "Vâng, vào ngày đầu tiên có lễ khai mạc ở trung tâm thị trấn.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        },
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        },
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "opening",
+          "uk": "ˈəʊpnɪŋ",
+          "us": "ˈoʊpnɪŋ"
+        },
+        {
+          "word": "ceremony",
+          "uk": "ˈserəməni",
+          "us": "ˈserəmoʊni"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "People start gathering around 2 o'clock, to get a good place to see from,",
+      "vietnamese": "Mọi người bắt đầu tụ tập từ khoảng 2 giờ để có chỗ xem tốt,",
+      "audio": "dictation/ielts/cam12-test-2-part-1/11.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "2",
+          "spelling": "two"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "People",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "gathering",
+          "uk": "ˈɡæðərɪŋ",
+          "us": "ˈɡæðərɪŋ"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        },
+        {
+          "word": "o'clock",
+          "uk": "əˈklɒk",
+          "us": "əˈklɑːk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "and the events will start at 2.45, and finish about 5.30.",
+      "vietnamese": "và các sự kiện sẽ bắt đầu lúc 2 giờ 45 và kết thúc khoảng 5 giờ 30.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/12.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "events",
+          "uk": "ɪˈvents",
+          "us": "ɪˈvents"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "finish",
+          "uk": "ˈfɪnɪʃ",
+          "us": "ˈfɪnɪʃ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "OK, thanks. I'll make sure I get there early to get a good spot.",
+      "vietnamese": "Được, cảm ơn anh. Tôi sẽ cố đến sớm để có chỗ đẹp.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        },
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "thanks",
+          "uk": "θæŋks",
+          "us": "θæŋks"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "make",
+          "uk": "meɪk",
+          "us": "meɪk"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "early",
+          "uk": "ˈɜːli",
+          "us": "ˈɝːli"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "spot",
+          "uk": "spɒt",
+          "us": "spɑːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "The festival will be officially opened by the mayor.",
+      "vietnamese": "Lễ hội sẽ được ngài thị trưởng chính thức khai mạc.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/14.mp3",
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "festival",
+          "uk": "ˈfestɪvl",
+          "us": "ˈfestɪvl"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "officially",
+          "uk": "əˈfɪʃəli",
+          "us": "əˈfɪʃəli"
+        },
+        {
+          "word": "opened",
+          "uk": "ˈəʊpənd",
+          "us": "ˈoʊpənd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "mayor",
+          "uk": "meə",
+          "us": "ˈmeɪɚ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "He'll just speak for a few minutes, welcoming everyone to the festival.",
+      "vietnamese": "Ông ấy sẽ chỉ phát biểu vài phút, chào mừng mọi người đến với lễ hội.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "He'll",
+          "spelling": "he will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "He'll",
+          "uk": "hiːl",
+          "us": "hiːl"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "speak",
+          "uk": "spiːk",
+          "us": "spiːk"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "few",
+          "uk": "fjuː",
+          "us": "fjuː"
+        },
+        {
+          "word": "minutes",
+          "uk": "ˈmɪnɪts",
+          "us": "ˈmɪnɪts"
+        },
+        {
+          "word": "welcoming",
+          "uk": "ˈwelkəmɪŋ",
+          "us": "ˈwelkəmɪŋ"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "festival",
+          "uk": "ˈfestɪvl",
+          "us": "ˈfestɪvl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "All the town councillors will be there, and of course lots of other people.",
+      "vietnamese": "Tất cả các ủy viên hội đồng thị trấn sẽ có mặt, và dĩ nhiên còn rất nhiều người khác nữa.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "councillors",
+          "spelling": "councilors"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "All",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        },
+        {
+          "word": "councillors",
+          "uk": "ˈkaʊnsələz",
+          "us": "ˈkaʊnsələrz"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "lots",
+          "uk": "lɒts",
+          "us": "lɑːts"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Right.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/17.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Then there'll be a performance by a band.",
+      "vietnamese": "Sau đó sẽ có một màn trình diễn của một ban nhạc.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there'll",
+          "spelling": "there will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "there'll",
+          "uk": "ðeəl",
+          "us": "ðerl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "performance",
+          "uk": "pəˈfɔːməns",
+          "us": "pərˈfɔːrməns"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "band",
+          "uk": "bænd",
+          "us": "bænd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Most years we have a children's choir,",
+      "vietnamese": "Hầu hết các năm chúng tôi có một dàn hợp xướng thiếu nhi,",
+      "audio": "dictation/ielts/cam12-test-2-part-1/19.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we have",
+          "spelling": "we've"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "children's",
+          "uk": "ˈtʃɪldrənz",
+          "us": "ˈtʃɪldrənz"
+        },
+        {
+          "word": "choir",
+          "uk": "ˈkwaɪə",
+          "us": "ˈkwaɪər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "but this year the local army cadets offered to perform,",
+      "vietnamese": "nhưng năm nay đội thiếu sinh quân địa phương đã xung phong biểu diễn,",
+      "audio": "dictation/ielts/cam12-test-2-part-1/20.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "year",
+          "uk": "jɪə",
+          "us": "jɪr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "local",
+          "uk": "ˈləʊkl",
+          "us": "ˈloʊkl"
+        },
+        {
+          "word": "army",
+          "uk": "ˈɑːmi",
+          "us": "ˈɑːrmi"
+        },
+        {
+          "word": "cadets",
+          "uk": "kəˈdets",
+          "us": "kəˈdets"
+        },
+        {
+          "word": "offered",
+          "uk": "ˈɒfəd",
+          "us": "ˈɔːfərd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "perform",
+          "uk": "pəˈfɔːm",
+          "us": "pərˈfɔːrm"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "and they're very good.",
+      "vietnamese": "và họ chơi rất hay.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/21.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they're",
+          "spelling": "they are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "they're",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "very",
+          "uk": "ˈveri",
+          "us": "ˈveri"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "After that, a community group from the town will perform a play they've written themselves, just a short one.",
+      "vietnamese": "Sau đó, một nhóm cộng đồng trong thị trấn sẽ diễn một vở kịch do chính họ viết, chỉ là một vở ngắn thôi.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/22.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "they've",
+          "spelling": "they have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "After",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "community",
+          "uk": "kəˈmjuːnəti",
+          "us": "kəˈmjuːnəti"
+        },
+        {
+          "word": "group",
+          "uk": "ɡruːp",
+          "us": "ɡruːp"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "perform",
+          "uk": "pəˈfɔːm",
+          "us": "pərˈfɔːrm"
+        },
+        {
+          "word": "play",
+          "uk": "pleɪ",
+          "us": "pleɪ"
+        },
+        {
+          "word": "they've",
+          "uk": "ðeɪv",
+          "us": "ðeɪv"
+        },
+        {
+          "word": "written",
+          "uk": "ˈrɪtn",
+          "us": "ˈrɪtn"
+        },
+        {
+          "word": "themselves",
+          "uk": "ðəmˈselvz",
+          "us": "ðəmˈselvz"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "short",
+          "uk": "ʃɔːt",
+          "us": "ʃɔːrt"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "It's about Helen Tungate.",
+      "vietnamese": "Vở kịch kể về Helen Tungate.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/23.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "Helen",
+          "uk": "ˈhelən",
+          "us": "ˈhelən"
+        },
+        {
+          "word": "Tungate",
+          "uk": "ˈtʌŋɡeɪt",
+          "us": "ˈtʌŋɡeɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I don't know if you've heard of her?",
+      "vietnamese": "Không biết chị đã từng nghe về bà ấy chưa?",
+      "audio": "dictation/ielts/cam12-test-2-part-1/24.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        },
+        {
+          "phrase": "you've",
+          "spelling": "You have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "heard",
+          "uk": "hɜːd",
+          "us": "hɝːd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I certainly have.",
+      "vietnamese": "Tất nhiên là có rồi.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/25.mp3",
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "certainly",
+          "uk": "ˈsɜːtnli",
+          "us": "ˈsɝːtnli"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "She was a scientist years ago.",
+      "vietnamese": "Bà ấy là một nhà khoa học nhiều năm trước.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/26.mp3",
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "scientist",
+          "uk": "ˈsaɪəntɪst",
+          "us": "ˈsaɪəntɪst"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "ago",
+          "uk": "əˈɡəʊ",
+          "us": "əˈɡoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "That's right.",
+      "vietnamese": "Đúng vậy.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/27.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "That's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "That's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "She was born in Kenton exactly 100 years ago,",
+      "vietnamese": "Bà sinh ra ở Kenton đúng 100 năm trước,",
+      "audio": "dictation/ielts/cam12-test-2-part-1/28.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "100",
+          "spelling": "one hundred"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "born",
+          "uk": "bɔːn",
+          "us": "bɔːrn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Kenton",
+          "uk": "ˈkentən",
+          "us": "ˈkentən"
+        },
+        {
+          "word": "exactly",
+          "uk": "ɪɡˈzæktli",
+          "us": "ɪɡˈzæktli"
+        },
+        {
+          "word": "years",
+          "uk": "jɪəz",
+          "us": "jɪrz"
+        },
+        {
+          "word": "ago",
+          "uk": "əˈɡəʊ",
+          "us": "əˈɡoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "so we're celebrating her centenary.",
+      "vietnamese": "nên chúng tôi đang kỷ niệm 100 năm ngày sinh của bà.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we're",
+          "spelling": "we are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "we're",
+          "uk": "wɜː",
+          "us": "wɝː"
+        },
+        {
+          "word": "celebrating",
+          "uk": "ˈselɪbreɪtɪŋ",
+          "us": "ˈselɪbreɪtɪŋ"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "centenary",
+          "uk": "senˈtiːnəri",
+          "us": "senˈtenəri"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I'm a biologist, so I've always been interested in her,",
+      "vietnamese": "Tôi là nhà sinh vật học nên tôi luôn quan tâm đến bà ấy,",
+      "audio": "dictation/ielts/cam12-test-2-part-1/30.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "biologist",
+          "uk": "baɪˈɒlədʒɪst",
+          "us": "baɪˈɑːlədʒɪst"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I didn't realise she came from Kenton.",
+      "vietnamese": "nhưng tôi không biết là bà ấy đến từ Kenton.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/31.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "realise",
+          "spelling": "realize"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "didn't",
+          "uk": "ˈdɪdnt",
+          "us": "ˈdɪdnt"
+        },
+        {
+          "word": "realise",
+          "uk": "ˈriːəlaɪz",
+          "us": "ˈriːəlaɪz"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "came",
+          "uk": "keɪm",
+          "us": "keɪm"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "Kenton",
+          "uk": "ˈkentən",
+          "us": "ˈkentən"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Yes.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/32.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Well, all that will take place in the afternoon,",
+      "vietnamese": "Tất cả những sự kiện đó sẽ diễn ra vào buổi chiều,",
+      "audio": "dictation/ielts/cam12-test-2-part-1/33.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that will",
+          "spelling": "that'll"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "and later, as the sun sets, there'll be a firework display.",
+      "vietnamese": "và sau đó, lúc mặt trời lặn, sẽ có màn bắn pháo hoa.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/34.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there'll",
+          "spelling": "there will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sun",
+          "uk": "sʌn",
+          "us": "sʌn"
+        },
+        {
+          "word": "sets",
+          "uk": "sets",
+          "us": "sets"
+        },
+        {
+          "word": "there'll",
+          "uk": "ðeəl",
+          "us": "ðerl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "firework",
+          "uk": "ˈfaɪəwɜːk",
+          "us": "ˈfaɪərwɜːrk"
+        },
+        {
+          "word": "display",
+          "uk": "dɪˈspleɪ",
+          "us": "dɪˈspleɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "You should go to the park to watch, as you'll get the best view from there,",
+      "vietnamese": "Chị nên ra công viên để xem, vì từ đó chị sẽ có góc nhìn đẹp nhất,",
+      "audio": "dictation/ielts/cam12-test-2-part-1/35.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "should",
+          "uk": "ʃʊd",
+          "us": "ʃʊd"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "park",
+          "uk": "pɑːk",
+          "us": "pɑːrk"
+        },
+        {
+          "word": "watch",
+          "uk": "wɒtʃ",
+          "us": "wɑːtʃ"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "get",
+          "uk": "ɡet",
+          "us": "ɡet"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "view",
+          "uk": "vjuː",
+          "us": "vjuː"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "and the display takes place on the opposite side of the river.",
+      "vietnamese": "và màn pháo hoa diễn ra ở phía bên kia sông.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/36.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "display",
+          "uk": "dɪˈspleɪ",
+          "us": "dɪˈspleɪ"
+        },
+        {
+          "word": "takes",
+          "uk": "teɪks",
+          "us": "teɪks"
+        },
+        {
+          "word": "place",
+          "uk": "pleɪs",
+          "us": "pleɪs"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "opposite",
+          "uk": "ˈɒpəzɪt",
+          "us": "ˈɑːpəzɪt"
+        },
+        {
+          "word": "side",
+          "uk": "saɪd",
+          "us": "saɪd"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "river",
+          "uk": "ˈrɪvə",
+          "us": "ˈrɪvər"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "It's always one of the most popular events in the festival.",
+      "vietnamese": "Đó luôn là một trong những sự kiện được yêu thích nhất của lễ hội.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/37.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "always",
+          "uk": "ˈɔːlweɪz",
+          "us": "ˈɑːlweɪz"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "most",
+          "uk": "məʊst",
+          "us": "moʊst"
+        },
+        {
+          "word": "popular",
+          "uk": "ˈpɒpjələ",
+          "us": "ˈpɑːpjəlɚ"
+        },
+        {
+          "word": "events",
+          "uk": "ɪˈvents",
+          "us": "ɪˈvents"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "festival",
+          "uk": "ˈfestɪvl",
+          "us": "ˈfestɪvl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Sounds great.",
+      "vietnamese": "Nghe hay quá.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/38.mp3",
+      "pronunciations": [
+        {
+          "word": "Sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "And what's happening on the other days?",
+      "vietnamese": "Còn những ngày khác thì có gì?",
+      "audio": "dictation/ielts/cam12-test-2-part-1/39.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "what's",
+          "spelling": "what is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "what's",
+          "uk": "wɒts",
+          "us": "wʌts"
+        },
+        {
+          "word": "happening",
+          "uk": "ˈhæpənɪŋ",
+          "us": "ˈhæpənɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "other",
+          "uk": "ˈʌðə",
+          "us": "ˈʌðɚ"
+        },
+        {
+          "word": "days",
+          "uk": "deɪz",
+          "us": "deɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "There are several events that go on the whole time.",
+      "vietnamese": "Có vài sự kiện diễn ra suốt cả lễ hội.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/40.mp3",
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "several",
+          "uk": "ˈsevrəl",
+          "us": "ˈsevrəl"
+        },
+        {
+          "word": "events",
+          "uk": "ɪˈvents",
+          "us": "ɪˈvents"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "whole",
+          "uk": "həʊl",
+          "us": "hoʊl"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "For example, the students of the art college have produced a number of videos,",
+      "vietnamese": "Ví dụ, sinh viên trường cao đẳng nghệ thuật đã làm một số video,",
+      "audio": "dictation/ielts/cam12-test-2-part-1/41.mp3",
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "example",
+          "uk": "ɪɡˈzɑːmpl",
+          "us": "ɪɡˈzæmpl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "students",
+          "uk": "ˈstjuːdnts",
+          "us": "ˈstuːdnts"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "art",
+          "uk": "ɑːt",
+          "us": "ɑːrt"
+        },
+        {
+          "word": "college",
+          "uk": "ˈkɒlɪdʒ",
+          "us": "ˈkɑːlɪdʒ"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "produced",
+          "uk": "prəˈdjuːst",
+          "us": "prəˈduːst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "videos",
+          "uk": "ˈvɪdiəʊz",
+          "us": "ˈvɪdioʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "all connected with relationships between children and their grandparents.",
+      "vietnamese": "tất cả đều về mối quan hệ giữa trẻ em và ông bà của chúng.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/42.mp3",
+      "pronunciations": [
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "connected",
+          "uk": "kəˈnektɪd",
+          "us": "kəˈnektɪd"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "relationships",
+          "uk": "rɪˈleɪʃnʃɪps",
+          "us": "rɪˈleɪʃnʃɪps"
+        },
+        {
+          "word": "between",
+          "uk": "bɪˈtwiːn",
+          "us": "bɪˈtwiːn"
+        },
+        {
+          "word": "children",
+          "uk": "ˈtʃɪldrən",
+          "us": "ˈtʃɪldrən"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "grandparents",
+          "uk": "ˈɡrænpeərənts",
+          "us": "ˈɡrænperənts"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "That sounds interesting.",
+      "vietnamese": "Nghe thú vị đấy.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/43.mp3",
+      "pronunciations": [
+        {
+          "word": "That",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "sounds",
+          "uk": "saʊndz",
+          "us": "saʊndz"
+        },
+        {
+          "word": "interesting",
+          "uk": "ˈɪntrəstɪŋ",
+          "us": "ˈɪntrəstɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "It makes a change from children and parents, doesn't it!",
+      "vietnamese": "Khác với chuyện con cái và cha mẹ nhỉ!",
+      "audio": "dictation/ielts/cam12-test-2-part-1/44.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "doesn't",
+          "spelling": "does not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "makes",
+          "uk": "meɪks",
+          "us": "meɪks"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "change",
+          "uk": "tʃeɪndʒ",
+          "us": "tʃeɪndʒ"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "children",
+          "uk": "ˈtʃɪldrən",
+          "us": "ˈtʃɪldrən"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "parents",
+          "uk": "ˈpeərənts",
+          "us": "ˈperənts"
+        },
+        {
+          "word": "doesn't",
+          "uk": "ˈdʌznt",
+          "us": "ˈdʌzənt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Exactly.",
+      "vietnamese": "Chính xác.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/45.mp3",
+      "pronunciations": [
+        {
+          "word": "Exactly",
+          "uk": "ɪɡˈzæktli",
+          "us": "ɪɡˈzæktli"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Because the art college is in use for classes, throughout the festival,",
+      "vietnamese": "Vì trường cao đẳng nghệ thuật vẫn dùng để học trong suốt lễ hội,",
+      "audio": "dictation/ielts/cam12-test-2-part-1/46.mp3",
+      "pronunciations": [
+        {
+          "word": "Because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "art",
+          "uk": "ɑːt",
+          "us": "ɑːrt"
+        },
+        {
+          "word": "college",
+          "uk": "ˈkɒlɪdʒ",
+          "us": "ˈkɑːlɪdʒ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "use",
+          "uk": "juːz",
+          "us": "juːz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "classes",
+          "uk": "ˈklɑːsɪz",
+          "us": "ˈklæsɪz"
+        },
+        {
+          "word": "throughout",
+          "uk": "θruːˈaʊt",
+          "us": "θruːˈaʊt"
+        },
+        {
+          "word": "festival",
+          "uk": "ˈfestɪvl",
+          "us": "ˈfestɪvl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "the videos are being shown in Handsworth House.",
+      "vietnamese": "nên các video được chiếu ở Handsworth House.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/47.mp3",
+      "pronunciations": [
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "videos",
+          "uk": "ˈvɪdiəʊz",
+          "us": "ˈvɪdioʊz"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "shown",
+          "uk": "ʃəʊn",
+          "us": "ʃoʊn"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Handsworth",
+          "uk": "ˈhændzwəθ",
+          "us": "ˈhændzwərθ"
+        },
+        {
+          "word": "House",
+          "uk": "haʊs",
+          "us": "haʊs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "How do you spell the name?",
+      "vietnamese": "Tên đó đánh vần thế nào ạ?",
+      "audio": "dictation/ielts/cam12-test-2-part-1/48.mp3",
+      "pronunciations": [
+        {
+          "word": "How",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "spell",
+          "uk": "spel",
+          "us": "spel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "name",
+          "uk": "neɪm",
+          "us": "neɪm"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "H-A-N-D-S-W-O-R-T-H.",
+      "vietnamese": "H-A-N-D-S-W-O-R-T-H.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/49.mp3",
+      "pronunciations": [
+        {
+          "word": "H",
+          "uk": "eɪtʃ",
+          "us": "eɪtʃ"
+        },
+        {
+          "word": "A",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "N",
+          "uk": "en",
+          "us": "en"
+        },
+        {
+          "word": "D",
+          "uk": "diː",
+          "us": "diː"
+        },
+        {
+          "word": "S",
+          "uk": "es",
+          "us": "es"
+        },
+        {
+          "word": "W",
+          "uk": "ˈdʌbljuː",
+          "us": "ˈdʌbljuː"
+        },
+        {
+          "word": "O",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "R",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "T",
+          "uk": "tiː",
+          "us": "tiː"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Handsworth House.",
+      "vietnamese": "Handsworth House.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/50.mp3",
+      "pronunciations": [
+        {
+          "word": "Handsworth",
+          "uk": "ˈhændzwəθ",
+          "us": "ˈhændzwərθ"
+        },
+        {
+          "word": "House",
+          "uk": "haʊs",
+          "us": "haʊs"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "It's close to the Town Hall.",
+      "vietnamese": "Nó ở gần Tòa thị chính.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/51.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "close",
+          "uk": "kləʊz",
+          "us": "kloʊz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        },
+        {
+          "word": "Hall",
+          "uk": "hɔːl",
+          "us": "hɔːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Right.",
+      "vietnamese": "Vâng.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/52.mp3",
+      "pronunciations": [
+        {
+          "word": "Right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Now let me see, what else can I tell you about?",
+      "vietnamese": "Để tôi xem nào, tôi còn có thể kể cho chị về gì nữa nhỉ?",
+      "audio": "dictation/ielts/cam12-test-2-part-1/53.mp3",
+      "pronunciations": [
+        {
+          "word": "Now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "else",
+          "uk": "els",
+          "us": "els"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Are there any displays of ballet dancing?",
+      "vietnamese": "Có buổi biểu diễn múa ba lê nào không?",
+      "audio": "dictation/ielts/cam12-test-2-part-1/54.mp3",
+      "pronunciations": [
+        {
+          "word": "Are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "displays",
+          "uk": "dɪˈspleɪz",
+          "us": "dɪˈspleɪz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "ballet",
+          "uk": "ˈbæleɪ",
+          "us": "bæˈleɪ"
+        },
+        {
+          "word": "dancing",
+          "uk": "ˈdɑːnsɪŋ",
+          "us": "ˈdænsɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I'm particularly interested in that as I do it as a hobby.",
+      "vietnamese": "Tôi đặc biệt quan tâm vì tôi tập múa như một sở thích.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/55.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "particularly",
+          "uk": "pəˈtɪkjələli",
+          "us": "pərˈtɪkjələrli"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "hobby",
+          "uk": "ˈhɒbi",
+          "us": "ˈhɑːbi"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "There isn't any ballet, I'm afraid,",
+      "vietnamese": "Rất tiếc là không có ba lê,",
+      "audio": "dictation/ielts/cam12-test-2-part-1/56.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "isn't",
+          "spelling": "is not"
+        },
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "ballet",
+          "uk": "ˈbæleɪ",
+          "us": "bæˈleɪ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "afraid",
+          "uk": "əˈfreɪd",
+          "us": "əˈfreɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "but there'll be a demonstration of traditional dances from all round the country.",
+      "vietnamese": "nhưng sẽ có một buổi trình diễn các điệu múa truyền thống từ khắp cả nước.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/57.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there'll",
+          "spelling": "there will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "there'll",
+          "uk": "ðeəl",
+          "us": "ðerl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "demonstration",
+          "uk": "ˌdemənˈstreɪʃn",
+          "us": "ˌdemənˈstreɪʃn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "traditional",
+          "uk": "trəˈdɪʃənl",
+          "us": "trəˈdɪʃənl"
+        },
+        {
+          "word": "dances",
+          "uk": "ˈdɑːnsɪz",
+          "us": "ˈdænsɪz"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "round",
+          "uk": "raʊnd",
+          "us": "raʊnd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "country",
+          "uk": "ˈkʌntri",
+          "us": "ˈkʌntri"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Oh, that'd be nice.",
+      "vietnamese": "Ồ, thế thì hay quá.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/58.mp3",
+      "pronunciations": [
+        {
+          "word": "Oh",
+          "uk": "əʊ",
+          "us": "oʊ"
+        },
+        {
+          "word": "that'd",
+          "uk": "ˈðætəd",
+          "us": "ˈðætəd"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "nice",
+          "uk": "naɪs",
+          "us": "naɪs"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Where's that being held?",
+      "vietnamese": "Buổi đó tổ chức ở đâu vậy?",
+      "audio": "dictation/ielts/cam12-test-2-part-1/59.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Where's",
+          "spelling": "where is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Where's",
+          "uk": "weəz",
+          "us": "werz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "held",
+          "uk": "held",
+          "us": "held"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "It's in the market in the town centre - the outdoor one, not the covered market.",
+      "vietnamese": "Ở khu chợ trong trung tâm thị trấn - chợ ngoài trời, không phải chợ có mái che.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/60.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "market",
+          "uk": "ˈmɑːkɪt",
+          "us": "ˈmɑːrkɪt"
+        },
+        {
+          "word": "town",
+          "uk": "taʊn",
+          "us": "taʊn"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "outdoor",
+          "uk": "ˈaʊtdɔː",
+          "us": "ˈaʊtdɔːr"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "covered",
+          "uk": "ˈkʌvəd",
+          "us": "ˈkʌvərd"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "And it's on at 2 and 5 every afternoon of the festival, apart from the first day.",
+      "vietnamese": "Và nó diễn ra lúc 2 giờ và 5 giờ mỗi buổi chiều trong lễ hội, trừ ngày đầu tiên.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/61.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "2",
+          "spelling": "two"
+        },
+        {
+          "phrase": "5",
+          "spelling": "five"
+        },
+        {
+          "phrase": "first",
+          "spelling": "1st"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "afternoon",
+          "uk": "ˌɑːftəˈnuːn",
+          "us": "ˌæftərˈnuːn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "festival",
+          "uk": "ˈfestɪvl",
+          "us": "ˈfestɪvl"
+        },
+        {
+          "word": "apart",
+          "uk": "əˈpɑːt",
+          "us": "əˈpɑːrt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "first",
+          "uk": "fɜːst",
+          "us": "fɝːst"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Lovely.",
+      "vietnamese": "Tuyệt quá.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/62.mp3",
+      "pronunciations": [
+        {
+          "word": "Lovely",
+          "uk": "ˈlʌvli",
+          "us": "ˈlʌvli"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I'm interested in all kinds of dancing, so I'm sure I'll enjoy that!",
+      "vietnamese": "Tôi thích mọi loại hình múa, nên chắc chắn tôi sẽ thích buổi đó!",
+      "audio": "dictation/ielts/cam12-test-2-part-1/63.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "kinds",
+          "uk": "kaɪndz",
+          "us": "kaɪndz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "dancing",
+          "uk": "ˈdɑːnsɪŋ",
+          "us": "ˈdænsɪŋ"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "enjoy",
+          "uk": "ɪnˈdʒɔɪ",
+          "us": "ɪnˈdʒɔɪ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "I'm sure you will.",
+      "vietnamese": "Tôi chắc là chị sẽ thích.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/64.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "And I'd really like to go to some concerts, if there are any.",
+      "vietnamese": "Và tôi rất muốn đi xem vài buổi hòa nhạc, nếu có.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/65.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "concerts",
+          "uk": "ˈkɒnsəts",
+          "us": "ˈkɑːnsərts"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Yes, there are several.",
+      "vietnamese": "Vâng, có vài buổi.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/66.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "several",
+          "uk": "ˈsevrəl",
+          "us": "ˈsevrəl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Three performed by professionals, and one by local children.",
+      "vietnamese": "Ba buổi do các nghệ sĩ chuyên nghiệp biểu diễn, và một buổi do trẻ em địa phương biểu diễn.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/67.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "Three",
+          "spelling": "3"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "performed",
+          "uk": "pəˈfɔːmd",
+          "us": "pərˈfɔːrmd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "professionals",
+          "uk": "prəˈfeʃənlz",
+          "us": "prəˈfeʃənlz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "local",
+          "uk": "ˈləʊkl",
+          "us": "ˈloʊkl"
+        },
+        {
+          "word": "children",
+          "uk": "ˈtʃɪldrən",
+          "us": "ˈtʃɪldrən"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "And where is it being held?",
+      "vietnamese": "Thế buổi đó tổ chức ở đâu?",
+      "audio": "dictation/ielts/cam12-test-2-part-1/68.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "where is",
+          "spelling": "where's"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "being",
+          "uk": "ˈbiːɪŋ",
+          "us": "ˈbiːɪŋ"
+        },
+        {
+          "word": "held",
+          "uk": "held",
+          "us": "held"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "It's in the library, which is in Part Street.",
+      "vietnamese": "Ở thư viện, nằm trên phố Part.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/69.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "library",
+          "uk": "ˈlaɪbrəri",
+          "us": "ˈlaɪbreri"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "Part",
+          "uk": "pɑːt",
+          "us": "pɑːrt"
+        },
+        {
+          "word": "Street",
+          "uk": "striːt",
+          "us": "striːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "On the 18th, at 6.30 in the evening.",
+      "vietnamese": "Vào ngày 18, lúc 6 giờ 30 tối.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/70.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "18th",
+          "spelling": "eighteenth"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "On",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "18th",
+          "uk": "ˌeɪˈtiːnθ",
+          "us": "ˌeɪˈtiːnθ"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "evening",
+          "uk": "ˈiːvnɪŋ",
+          "us": "ˈiːvnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "I presume I'll need tickets for that.",
+      "vietnamese": "Tôi đoán là tôi sẽ cần vé cho buổi đó.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/71.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "presume",
+          "uk": "prɪˈzjuːm",
+          "us": "prɪˈzuːm"
+        },
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "tickets",
+          "uk": "ˈtɪkɪts",
+          "us": "ˈtɪkɪts"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "Yes, you can book online,",
+      "vietnamese": "Vâng, chị có thể đặt vé trực tuyến,",
+      "audio": "dictation/ielts/cam12-test-2-part-1/72.mp3",
+      "pronunciations": [
+        {
+          "word": "Yes",
+          "uk": "jes",
+          "us": "jes"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "book",
+          "uk": "bʊk",
+          "us": "bʊk"
+        },
+        {
+          "word": "online",
+          "uk": "ˌɒnˈlaɪn",
+          "us": "ˌɑːnˈlaɪn"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "or you can buy them when you arrive in Kenton,",
+      "vietnamese": "hoặc chị có thể mua khi đến Kenton,",
+      "audio": "dictation/ielts/cam12-test-2-part-1/73.mp3",
+      "pronunciations": [
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "buy",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        },
+        {
+          "word": "when",
+          "uk": "wen",
+          "us": "wen"
+        },
+        {
+          "word": "arrive",
+          "uk": "əˈraɪv",
+          "us": "əˈraɪv"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Kenton",
+          "uk": "ˈkentən",
+          "us": "ˈkentən"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "either at the festival box office, or from any shops displaying our logo in the windows.",
+      "vietnamese": "tại phòng vé của lễ hội hoặc ở bất kỳ cửa hàng nào có dán biểu tượng của chúng tôi trên cửa sổ.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/74.mp3",
+      "pronunciations": [
+        {
+          "word": "either",
+          "uk": "ˈaɪðə",
+          "us": "ˈiːðər"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "festival",
+          "uk": "ˈfestɪvl",
+          "us": "ˈfestɪvl"
+        },
+        {
+          "word": "box",
+          "uk": "bɒks",
+          "us": "bɑːks"
+        },
+        {
+          "word": "office",
+          "uk": "ˈɒfɪs",
+          "us": "ˈɔːfɪs"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "shops",
+          "uk": "ʃɒps",
+          "us": "ʃɑːps"
+        },
+        {
+          "word": "displaying",
+          "uk": "dɪˈspleɪɪŋ",
+          "us": "dɪˈspleɪɪŋ"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "logo",
+          "uk": "ˈləʊɡəʊ",
+          "us": "ˈloʊɡoʊ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "windows",
+          "uk": "ˈwɪndəʊz",
+          "us": "ˈwɪndoʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Well, I think that'll keep me busy for the whole of my stay in Kenton.",
+      "vietnamese": "Chà, tôi nghĩ thế là đủ cho tôi bận rộn suốt thời gian ở Kenton rồi.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/75.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that'll",
+          "spelling": "that will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "think",
+          "uk": "θɪŋk",
+          "us": "θɪŋk"
+        },
+        {
+          "word": "that'll",
+          "uk": "ˈðætl",
+          "us": "ˈðætl"
+        },
+        {
+          "word": "keep",
+          "uk": "kiːp",
+          "us": "kiːp"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "busy",
+          "uk": "ˈbɪzi",
+          "us": "ˈbɪzi"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "whole",
+          "uk": "həʊl",
+          "us": "hoʊl"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "my",
+          "uk": "maɪ",
+          "us": "maɪ"
+        },
+        {
+          "word": "stay",
+          "uk": "steɪ",
+          "us": "steɪ"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Kenton",
+          "uk": "ˈkentən",
+          "us": "ˈkentən"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Thank you so much for all your help.",
+      "vietnamese": "Cảm ơn anh rất nhiều vì đã giúp đỡ.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/76.mp3",
+      "pronunciations": [
+        {
+          "word": "Thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "much",
+          "uk": "mʌtʃ",
+          "us": "mʌtʃ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "male",
+      "english": "You're welcome. I hope you enjoy your stay.",
+      "vietnamese": "Không có gì. Chúc chị có kỳ nghỉ vui vẻ.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/77.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "welcome",
+          "uk": "ˈwelkəm",
+          "us": "ˈwelkəm"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "hope",
+          "uk": "həʊp",
+          "us": "hoʊp"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "enjoy",
+          "uk": "ɪnˈdʒɔɪ",
+          "us": "ɪnˈdʒɔɪ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "stay",
+          "uk": "steɪ",
+          "us": "steɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người gọi",
+      "voice": "female",
+      "english": "Thank you. Goodbye.",
+      "vietnamese": "Cảm ơn anh. Tạm biệt.",
+      "audio": "dictation/ielts/cam12-test-2-part-1/78.mp3",
+      "pronunciations": [
+        {
+          "word": "Thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "Goodbye",
+          "uk": "ˌɡʊdˈbaɪ",
+          "us": "ˌɡʊdˈbaɪ"
+        }
+      ]
+    }
+  ]
+}
