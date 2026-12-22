@@ -1,0 +1,4178 @@
+{
+  "collection": "ielts",
+  "title": "Cambridge 14 - Đề 4 - Phần 2",
+  "description": "Người đại diện khách sạn giới thiệu với du khách các chuyến tham quan và hoạt động giải trí buổi tối.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "Hello everyone.",
+      "vietnamese": "Xin chào mọi người.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/01.mp3",
+      "pronunciations": [
+        {
+          "word": "Hello",
+          "uk": "həˈləʊ",
+          "us": "həˈloʊ"
+        },
+        {
+          "word": "everyone",
+          "uk": "ˈevriwʌn",
+          "us": "ˈevriwʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "I'm Jake Stevens and I'm your rep here at the hotel.",
+      "vietnamese": "Tôi là Jake Stevens và tôi là người đại diện của công ty du lịch tại khách sạn này.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "Jake",
+          "uk": "dʒeɪk",
+          "us": "dʒeɪk"
+        },
+        {
+          "word": "Stevens",
+          "uk": "ˈstiːvənz",
+          "us": "ˈstiːvənz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "rep",
+          "uk": "rep",
+          "us": "rep"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "hotel",
+          "uk": "həʊˈtel",
+          "us": "hoʊˈtel"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "I'm sure you'll all have a great time here.",
+      "vietnamese": "Tôi chắc chắn mọi người sẽ có khoảng thời gian tuyệt vời ở đây.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/03.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "sure",
+          "uk": "ʃɔː",
+          "us": "ʃʊr"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "So let me tell you a bit about what's on offer.",
+      "vietnamese": "Vậy hãy để tôi kể một chút về những gì có sẵn cho các bạn.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/04.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "what's",
+          "spelling": "what is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "tell",
+          "uk": "tel",
+          "us": "tel"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "bit",
+          "uk": "bɪt",
+          "us": "bɪt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "what's",
+          "uk": "wɒts",
+          "us": "wʌts"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "offer",
+          "uk": "ˈɒfə",
+          "us": "ˈɔːfər"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "I'll start by telling you about some of the excursions that are available for guests.",
+      "vietnamese": "Tôi sẽ bắt đầu bằng việc giới thiệu một số chuyến tham quan dành cho khách.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'll",
+          "spelling": "I will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'll",
+          "uk": "aɪl",
+          "us": "aɪl"
+        },
+        {
+          "word": "start",
+          "uk": "stɑːt",
+          "us": "stɑːrt"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "telling",
+          "uk": "ˈtelɪŋ",
+          "us": "ˈtelɪŋ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "excursions",
+          "uk": "ɪkˈskɜːʃənz",
+          "us": "ɪkˈskɜːrʒənz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "guests",
+          "uk": "ɡests",
+          "us": "ɡests"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "One thing you have to do while you're here is go dolphin watching.",
+      "vietnamese": "Một việc nhất định phải làm khi ở đây là đi ngắm cá heo.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "One",
+          "spelling": "1"
+        },
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "One",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "while",
+          "uk": "waɪl",
+          "us": "waɪl"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "here",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "dolphin",
+          "uk": "ˈdɒlfɪn",
+          "us": "ˈdɑːlfɪn"
+        },
+        {
+          "word": "watching",
+          "uk": "ˈwɒtʃɪŋ",
+          "us": "ˈwɑːtʃɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "On our boat trips, we pretty well guarantee you'll see dolphins -",
+      "vietnamese": "Trên các chuyến đi thuyền của chúng tôi, chúng tôi gần như đảm bảo bạn sẽ thấy cá heo -",
+      "audio": "dictation/ielts/cam14-test-4-part-2/07.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "On",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "boat",
+          "uk": "bəʊt",
+          "us": "boʊt"
+        },
+        {
+          "word": "trips",
+          "uk": "trɪps",
+          "us": "trɪps"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "pretty",
+          "uk": "ˈprɪti",
+          "us": "ˈprɪti"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "guarantee",
+          "uk": "ˌɡærənˈtiː",
+          "us": "ˌɡærənˈtiː"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "dolphins",
+          "uk": "ˈdɒlfɪnz",
+          "us": "ˈdɑːlfɪnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "if you don't you can repeat the trip free of charge.",
+      "vietnamese": "nếu không thấy, bạn có thể đi lại chuyến đó miễn phí.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "don't",
+          "spelling": "do not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "don't",
+          "uk": "dəʊnt",
+          "us": "doʊnt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "repeat",
+          "uk": "rɪˈpiːt",
+          "us": "rɪˈpiːt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "trip",
+          "uk": "trɪp",
+          "us": "trɪp"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "charge",
+          "uk": "tʃɑːdʒ",
+          "us": "tʃɑːrdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "We organise daily trips for just 35 euros.",
+      "vietnamese": "Chúng tôi tổ chức các chuyến đi hằng ngày với giá chỉ 35 euro.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/09.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "organise",
+          "spelling": "organize"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "organise",
+          "uk": "ˈɔːɡənaɪz",
+          "us": "ˈɔːrɡənaɪz"
+        },
+        {
+          "word": "daily",
+          "uk": "ˈdeɪli",
+          "us": "ˈdeɪli"
+        },
+        {
+          "word": "trips",
+          "uk": "trɪps",
+          "us": "trɪps"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "euros",
+          "uk": "ˈjʊərəʊz",
+          "us": "ˈjʊroʊz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "Unfortunately there aren't any places left for this afternoon's trip,",
+      "vietnamese": "Tiếc là chuyến chiều nay đã hết chỗ,",
+      "audio": "dictation/ielts/cam14-test-4-part-2/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "aren't",
+          "spelling": "are not"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Unfortunately",
+          "uk": "ʌnˈfɔːtʃənətli",
+          "us": "ʌnˈfɔːrtʃənətli"
+        },
+        {
+          "word": "there",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "aren't",
+          "uk": "ɑːnt",
+          "us": "ɑːrnt"
+        },
+        {
+          "word": "any",
+          "uk": "ˈeni",
+          "us": "ˈeni"
+        },
+        {
+          "word": "places",
+          "uk": "ˈpleɪsɪz",
+          "us": "ˈpleɪsɪz"
+        },
+        {
+          "word": "left",
+          "uk": "left",
+          "us": "left"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "afternoon's",
+          "uk": "ˌɑːftəˈnuːnz",
+          "us": "ˌæftərˈnuːnz"
+        },
+        {
+          "word": "trip",
+          "uk": "trɪp",
+          "us": "trɪp"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "but come and see me to book for later in the week.",
+      "vietnamese": "nhưng hãy đến gặp tôi để đặt chỗ cho những ngày sau trong tuần.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/11.mp3",
+      "pronunciations": [
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "see",
+          "uk": "siː",
+          "us": "siː"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "book",
+          "uk": "bʊk",
+          "us": "bʊk"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "week",
+          "uk": "wiːk",
+          "us": "wiːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "If you're energetic, I'd recommend our forest walk.",
+      "vietnamese": "Nếu bạn là người năng động, tôi khuyên bạn nên đi bộ trong rừng.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/12.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "energetic",
+          "uk": "ˌenəˈdʒetɪk",
+          "us": "ˌenərˈdʒetɪk"
+        },
+        {
+          "word": "I'd",
+          "uk": "aɪd",
+          "us": "aɪd"
+        },
+        {
+          "word": "recommend",
+          "uk": "ˌrekəˈmend",
+          "us": "ˌrekəˈmend"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "forest",
+          "uk": "ˈfɒrɪst",
+          "us": "ˈfɔːrɪst"
+        },
+        {
+          "word": "walk",
+          "uk": "wɔːk",
+          "us": "wɑːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "It's a guided walk of about seven kilometres.",
+      "vietnamese": "Đó là một chuyến đi bộ có hướng dẫn dài khoảng bảy cây số.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/13.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "seven",
+          "spelling": "7"
+        },
+        {
+          "phrase": "kilometres",
+          "spelling": "kilometers"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "guided",
+          "uk": "ˈɡaɪdɪd",
+          "us": "ˈɡaɪdɪd"
+        },
+        {
+          "word": "walk",
+          "uk": "wɔːk",
+          "us": "wɑːk"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "seven",
+          "uk": "ˈsevn",
+          "us": "ˈsevn"
+        },
+        {
+          "word": "kilometres",
+          "uk": "kɪˈlɒmɪtəz",
+          "us": "kɪˈlɑːmɪtərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "There'll be a stop half way, and you'll be provided with a drink and sandwiches.",
+      "vietnamese": "Giữa chừng sẽ có một điểm dừng, và bạn sẽ được phát đồ uống và bánh mì kẹp.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/14.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There'll",
+          "spelling": "There will"
+        },
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There'll",
+          "uk": "ðeəl",
+          "us": "ðerəl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "stop",
+          "uk": "stɒp",
+          "us": "stɑːp"
+        },
+        {
+          "word": "half",
+          "uk": "hɑːf",
+          "us": "hæf"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "provided",
+          "uk": "prəˈvaɪdɪd",
+          "us": "prəˈvaɪdɪd"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "drink",
+          "uk": "drɪŋk",
+          "us": "drɪŋk"
+        },
+        {
+          "word": "sandwiches",
+          "uk": "ˈsænwɪdʒɪz",
+          "us": "ˈsænwɪtʃɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "There's some fairly steep climbs up the hills,",
+      "vietnamese": "Có một số đoạn leo đồi khá dốc,",
+      "audio": "dictation/ielts/cam14-test-4-part-2/15.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "There's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "There's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "fairly",
+          "uk": "ˈfeəli",
+          "us": "ˈferli"
+        },
+        {
+          "word": "steep",
+          "uk": "stiːp",
+          "us": "stiːp"
+        },
+        {
+          "word": "climbs",
+          "uk": "klaɪmz",
+          "us": "klaɪmz"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "hills",
+          "uk": "hɪlz",
+          "us": "hɪlz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "so you need to be reasonably fit for this one,",
+      "vietnamese": "nên bạn cần có thể lực tương đối tốt cho chuyến này,",
+      "audio": "dictation/ielts/cam14-test-4-part-2/16.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "need",
+          "uk": "niːd",
+          "us": "niːd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "reasonably",
+          "uk": "ˈriːznəbli",
+          "us": "ˈriːznəbli"
+        },
+        {
+          "word": "fit",
+          "uk": "fɪt",
+          "us": "fɪt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "with good shoes, and bring a waterproof in case it rains.",
+      "vietnamese": "mang giày tốt và mang theo áo mưa phòng khi trời mưa.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/17.mp3",
+      "pronunciations": [
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "shoes",
+          "uk": "ʃuːz",
+          "us": "ʃuːz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "bring",
+          "uk": "brɪŋ",
+          "us": "brɪŋ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "waterproof",
+          "uk": "ˈwɔːtəpruːf",
+          "us": "ˈwɔːtərpruːf"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "case",
+          "uk": "keɪs",
+          "us": "keɪs"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "rains",
+          "uk": "reɪnz",
+          "us": "reɪnz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "It's just 25 euros all inclusive, and it's every Wednesday.",
+      "vietnamese": "Giá chỉ 25 euro trọn gói, và chuyến đi diễn ra vào thứ Tư hằng tuần.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/18.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "25",
+          "spelling": "twenty-five"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "euros",
+          "uk": "ˈjʊərəʊz",
+          "us": "ˈjʊroʊz"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "inclusive",
+          "uk": "ɪnˈkluːsɪv",
+          "us": "ɪnˈkluːsɪv"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "Wednesday",
+          "uk": "ˈwenzdeɪ",
+          "us": "ˈwenzdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "Then on Thursdays we organise a cycle trip,",
+      "vietnamese": "Rồi vào các ngày thứ Năm, chúng tôi tổ chức một chuyến đạp xe,",
+      "audio": "dictation/ielts/cam14-test-4-part-2/19.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "organise",
+          "spelling": "organize"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Thursdays",
+          "uk": "ˈθɜːzdeɪz",
+          "us": "ˈθɝːzdeɪz"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "organise",
+          "uk": "ˈɔːɡənaɪz",
+          "us": "ˈɔːrɡənaɪz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "cycle",
+          "uk": "ˈsaɪkl",
+          "us": "ˈsaɪkl"
+        },
+        {
+          "word": "trip",
+          "uk": "trɪp",
+          "us": "trɪp"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "which will give you all the fun of biking without the effort.",
+      "vietnamese": "chuyến này sẽ mang lại cho bạn toàn bộ niềm vui của việc đạp xe mà không tốn sức.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/20.mp3",
+      "pronunciations": [
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "will",
+          "uk": "wɪl",
+          "us": "wɪl"
+        },
+        {
+          "word": "give",
+          "uk": "ɡɪv",
+          "us": "ɡɪv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fun",
+          "uk": "fʌn",
+          "us": "fʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "biking",
+          "uk": "ˈbaɪkɪŋ",
+          "us": "ˈbaɪkɪŋ"
+        },
+        {
+          "word": "without",
+          "uk": "wɪˈðaʊt",
+          "us": "wɪˈðaʊt"
+        },
+        {
+          "word": "effort",
+          "uk": "ˈefət",
+          "us": "ˈefərt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "We'll take you and your bike up to the top of Mount Larna,",
+      "vietnamese": "Chúng tôi sẽ đưa bạn và xe đạp lên đỉnh núi Larna,",
+      "audio": "dictation/ielts/cam14-test-4-part-2/21.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "We'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "We'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "bike",
+          "uk": "baɪk",
+          "us": "baɪk"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "top",
+          "uk": "tɒp",
+          "us": "tɑːp"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "Mount",
+          "uk": "maʊnt",
+          "us": "maʊnt"
+        },
+        {
+          "word": "Larna",
+          "uk": "ˈlɑːnə",
+          "us": "ˈlɑːrnə"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "and leave you to bike back -",
+      "vietnamese": "rồi để bạn tự đạp xe về -",
+      "audio": "dictation/ielts/cam14-test-4-part-2/22.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "leave",
+          "uk": "liːv",
+          "us": "liːv"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "bike",
+          "uk": "baɪk",
+          "us": "baɪk"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "it's a 700-metre drop in just 20 kilometres",
+      "vietnamese": "đó là một đoạn đổ dốc 700 mét chỉ trong 20 cây số",
+      "audio": "dictation/ielts/cam14-test-4-part-2/23.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "700-metre",
+          "spelling": "700 meter"
+        },
+        {
+          "phrase": "20",
+          "spelling": "twenty"
+        },
+        {
+          "phrase": "kilometres",
+          "spelling": "kilometers"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "metre",
+          "uk": "ˈmiːtə",
+          "us": "ˈmiːtər"
+        },
+        {
+          "word": "drop",
+          "uk": "drɒp",
+          "us": "drɑːp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "kilometres",
+          "uk": "kɪˈlɒmɪtəz",
+          "us": "kɪˈlɑːmɪtərz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "so this isn't really for inexperienced cyclists as you'll be going pretty fast.",
+      "vietnamese": "nên chuyến này thực sự không dành cho người chưa có kinh nghiệm đạp xe vì bạn sẽ đi khá nhanh.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/24.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "isn't",
+          "spelling": "is not"
+        },
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "isn't",
+          "uk": "ˈɪznt",
+          "us": "ˈɪznt"
+        },
+        {
+          "word": "really",
+          "uk": "ˈrɪəli",
+          "us": "ˈriːəli"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "inexperienced",
+          "uk": "ˌɪnɪkˈspɪəriənst",
+          "us": "ˌɪnɪkˈspɪriənst"
+        },
+        {
+          "word": "cyclists",
+          "uk": "ˈsaɪklɪsts",
+          "us": "ˈsaɪklɪsts"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "going",
+          "uk": "ˈɡəʊɪŋ",
+          "us": "ˈɡoʊɪŋ"
+        },
+        {
+          "word": "pretty",
+          "uk": "ˈprɪti",
+          "us": "ˈprɪti"
+        },
+        {
+          "word": "fast",
+          "uk": "fɑːst",
+          "us": "fæst"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "And if it's a clear day, you'll have fantastic views.",
+      "vietnamese": "Và nếu trời quang, bạn sẽ được ngắm cảnh tuyệt đẹp.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/25.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "clear",
+          "uk": "klɪə",
+          "us": "klɪr"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "fantastic",
+          "uk": "fænˈtæstɪk",
+          "us": "fænˈtæstɪk"
+        },
+        {
+          "word": "views",
+          "uk": "vjuːz",
+          "us": "vjuːz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "On our local craft tour you can find out about the traditional activities in the island.",
+      "vietnamese": "Trong chuyến tham quan làng nghề địa phương, bạn có thể tìm hiểu về các hoạt động truyền thống trên đảo.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/26.mp3",
+      "pronunciations": [
+        {
+          "word": "On",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "local",
+          "uk": "ˈləʊkl",
+          "us": "ˈloʊkl"
+        },
+        {
+          "word": "craft",
+          "uk": "krɑːft",
+          "us": "kræft"
+        },
+        {
+          "word": "tour",
+          "uk": "tʊə",
+          "us": "tʊr"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "find",
+          "uk": "faɪnd",
+          "us": "faɪnd"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "traditional",
+          "uk": "trəˈdɪʃənl",
+          "us": "trəˈdɪʃənl"
+        },
+        {
+          "word": "activities",
+          "uk": "ækˈtɪvətiz",
+          "us": "ækˈtɪvətiz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "island",
+          "uk": "ˈaɪlənd",
+          "us": "ˈaɪlənd"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "And the best thing about this trip is that it's completely free.",
+      "vietnamese": "Và điều tuyệt nhất của chuyến đi này là nó hoàn toàn miễn phí.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/27.mp3",
+      "pronunciations": [
+        {
+          "word": "And",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "thing",
+          "uk": "θɪŋ",
+          "us": "θɪŋ"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "this",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "trip",
+          "uk": "trɪp",
+          "us": "trɪp"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "completely",
+          "uk": "kəmˈpliːtli",
+          "us": "kəmˈpliːtli"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "You'll be taken to a factory where jewellery is made, and also a ceramics centre.",
+      "vietnamese": "Bạn sẽ được đưa đến một xưởng làm đồ trang sức, và cả một trung tâm gốm sứ.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/28.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You'll",
+          "spelling": "you will"
+        },
+        {
+          "phrase": "jewellery",
+          "spelling": "jewelry"
+        },
+        {
+          "phrase": "centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "taken",
+          "uk": "ˈteɪkən",
+          "us": "ˈteɪkən"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "factory",
+          "uk": "ˈfæktəri",
+          "us": "ˈfæktəri"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "jewellery",
+          "uk": "ˈdʒuːəlri",
+          "us": "ˈdʒuːəlri"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "made",
+          "uk": "meɪd",
+          "us": "meɪd"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "also",
+          "uk": "ˈɔːlsəʊ",
+          "us": "ˈɑːlsoʊ"
+        },
+        {
+          "word": "ceramics",
+          "uk": "səˈræmɪks",
+          "us": "səˈræmɪks"
+        },
+        {
+          "word": "centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "If you want, you can buy some of the products but that's entirely up to you.",
+      "vietnamese": "Nếu muốn, bạn có thể mua một số sản phẩm nhưng việc đó hoàn toàn tùy bạn.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/29.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "that's",
+          "spelling": "that is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "buy",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "some",
+          "uk": "sʌm",
+          "us": "sʌm"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "products",
+          "uk": "ˈprɒdʌkts",
+          "us": "ˈprɑːdʌkts"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "that's",
+          "uk": "ðæts",
+          "us": "ðæts"
+        },
+        {
+          "word": "entirely",
+          "uk": "ɪnˈtaɪəli",
+          "us": "ɪnˈtaɪərli"
+        },
+        {
+          "word": "up",
+          "uk": "ʌp",
+          "us": "ʌp"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "The trip starts after lunch on Thursday, and you'll return by 6 pm.",
+      "vietnamese": "Chuyến đi bắt đầu sau bữa trưa ngày thứ Năm, và bạn sẽ trở về trước 6 giờ chiều.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/30.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        },
+        {
+          "phrase": "6",
+          "spelling": "six"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "The",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "trip",
+          "uk": "trɪp",
+          "us": "trɪp"
+        },
+        {
+          "word": "starts",
+          "uk": "stɑːts",
+          "us": "stɑːrts"
+        },
+        {
+          "word": "after",
+          "uk": "ˈɑːftə",
+          "us": "ˈæftɚ"
+        },
+        {
+          "word": "lunch",
+          "uk": "lʌntʃ",
+          "us": "lʌntʃ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Thursday",
+          "uk": "ˈθɜːzdeɪ",
+          "us": "ˈθɝːzdeɪ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "return",
+          "uk": "rɪˈtɜːn",
+          "us": "rɪˈtɝːn"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "pm",
+          "uk": "ˌpiːˈem",
+          "us": "ˌpiːˈem"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "If you're interested in astronomy you may already know that the island's one of the best places in the world to observe the night sky.",
+      "vietnamese": "Nếu bạn quan tâm đến thiên văn học, có thể bạn đã biết hòn đảo này là một trong những nơi tốt nhất thế giới để quan sát bầu trời đêm.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/31.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        },
+        {
+          "phrase": "island's",
+          "spelling": "island is"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "astronomy",
+          "uk": "əˈstrɒnəmi",
+          "us": "əˈstrɑːnəmi"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "may",
+          "uk": "meɪ",
+          "us": "meɪ"
+        },
+        {
+          "word": "already",
+          "uk": "ɔːlˈredi",
+          "us": "ɔːlˈredi"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "island's",
+          "uk": "ˈaɪləndz",
+          "us": "ˈaɪləndz"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "best",
+          "uk": "best",
+          "us": "best"
+        },
+        {
+          "word": "places",
+          "uk": "ˈpleɪsɪz",
+          "us": "ˈpleɪsɪz"
+        },
+        {
+          "word": "world",
+          "uk": "wɜːld",
+          "us": "wɝːld"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "observe",
+          "uk": "əbˈzɜːv",
+          "us": "əbˈzɝːv"
+        },
+        {
+          "word": "night",
+          "uk": "naɪt",
+          "us": "naɪt"
+        },
+        {
+          "word": "sky",
+          "uk": "skaɪ",
+          "us": "skaɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "We can offer trips to the observatory on Friday for those who are interested.",
+      "vietnamese": "Chúng tôi có các chuyến đi đến đài thiên văn vào thứ Sáu cho những ai quan tâm.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/32.mp3",
+      "pronunciations": [
+        {
+          "word": "We",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "offer",
+          "uk": "ˈɒfə",
+          "us": "ˈɔːfər"
+        },
+        {
+          "word": "trips",
+          "uk": "trɪps",
+          "us": "trɪps"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "observatory",
+          "uk": "əbˈzɜːvətri",
+          "us": "əbˈzɝːvətɔːri"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Friday",
+          "uk": "ˈfraɪdeɪ",
+          "us": "ˈfraɪdeɪ"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "those",
+          "uk": "ðəʊz",
+          "us": "ðoʊz"
+        },
+        {
+          "word": "who",
+          "uk": "huː",
+          "us": "huː"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "They cost 90 euros per person",
+      "vietnamese": "Giá 90 euro mỗi người",
+      "audio": "dictation/ielts/cam14-test-4-part-2/33.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "90",
+          "spelling": "ninety"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "cost",
+          "uk": "kɒst",
+          "us": "kɔːst"
+        },
+        {
+          "word": "euros",
+          "uk": "ˈjʊərəʊz",
+          "us": "ˈjʊroʊz"
+        },
+        {
+          "word": "per",
+          "uk": "pɜː",
+          "us": "pɜːr"
+        },
+        {
+          "word": "person",
+          "uk": "ˈpɜːsn",
+          "us": "ˈpɝːsn"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "and you'll be shown the huge telescopes and have a talk from an expert,",
+      "vietnamese": "và bạn sẽ được xem những chiếc kính thiên văn khổng lồ và nghe một chuyên gia nói chuyện,",
+      "audio": "dictation/ielts/cam14-test-4-part-2/34.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "shown",
+          "uk": "ʃəʊn",
+          "us": "ʃoʊn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "huge",
+          "uk": "hjuːdʒ",
+          "us": "hjuːdʒ"
+        },
+        {
+          "word": "telescopes",
+          "uk": "ˈtelɪskəʊps",
+          "us": "ˈtelɪskoʊps"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "talk",
+          "uk": "tɔːk",
+          "us": "tɑːk"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "expert",
+          "uk": "ˈekspɜːt",
+          "us": "ˈekspɝːt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "who'll explain all about how they work.",
+      "vietnamese": "người sẽ giải thích mọi điều về cách chúng hoạt động.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/35.mp3",
+      "pronunciations": [
+        {
+          "word": "who'll",
+          "uk": "huːl",
+          "us": "huːl"
+        },
+        {
+          "word": "explain",
+          "uk": "ɪkˈspleɪn",
+          "us": "ɪkˈspleɪn"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "how",
+          "uk": "haʊ",
+          "us": "haʊ"
+        },
+        {
+          "word": "they",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "Afterwards we'll head down to Sunset Beach,",
+      "vietnamese": "Sau đó chúng ta sẽ xuống bãi biển Sunset,",
+      "audio": "dictation/ielts/cam14-test-4-part-2/36.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Afterwards",
+          "uk": "ˈɑːftəwədz",
+          "us": "ˈæftərwərdz"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "head",
+          "uk": "hed",
+          "us": "hed"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Sunset",
+          "uk": "ˈsʌnset",
+          "us": "ˈsʌnset"
+        },
+        {
+          "word": "Beach",
+          "uk": "biːtʃ",
+          "us": "biːtʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "where you can have a dip in the ocean if you want before we head off back to the hotel.",
+      "vietnamese": "nơi bạn có thể ngâm mình dưới biển nếu muốn trước khi chúng ta trở về khách sạn.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/37.mp3",
+      "pronunciations": [
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "dip",
+          "uk": "dɪp",
+          "us": "dɪp"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "ocean",
+          "uk": "ˈəʊʃn",
+          "us": "ˈoʊʃn"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        },
+        {
+          "word": "we",
+          "uk": "wiː",
+          "us": "wiː"
+        },
+        {
+          "word": "head",
+          "uk": "hed",
+          "us": "hed"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hotel",
+          "uk": "həʊˈtel",
+          "us": "hoʊˈtel"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "Finally, there's horse riding.",
+      "vietnamese": "Cuối cùng là cưỡi ngựa.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/38.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Finally",
+          "uk": "ˈfaɪnəli",
+          "us": "ˈfaɪnəli"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "horse",
+          "uk": "hɔːs",
+          "us": "hɔːrs"
+        },
+        {
+          "word": "riding",
+          "uk": "ˈraɪdɪŋ",
+          "us": "ˈraɪdɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "This is organised by the Equestrian Centre over near Playa Cortino",
+      "vietnamese": "Hoạt động này do Trung tâm Cưỡi ngựa gần Playa Cortino tổ chức",
+      "audio": "dictation/ielts/cam14-test-4-part-2/39.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "organised",
+          "spelling": "organized"
+        },
+        {
+          "phrase": "Centre",
+          "spelling": "center"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "is",
+          "uk": "ɪz",
+          "us": "ɪz"
+        },
+        {
+          "word": "organised",
+          "uk": "ˈɔːɡənaɪzd",
+          "us": "ˈɔːrɡənaɪzd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Equestrian",
+          "uk": "ɪˈkwestriən",
+          "us": "ɪˈkwestriən"
+        },
+        {
+          "word": "Centre",
+          "uk": "ˈsentə",
+          "us": "ˈsentər"
+        },
+        {
+          "word": "over",
+          "uk": "ˈəʊvə",
+          "us": "ˈoʊvɚ"
+        },
+        {
+          "word": "near",
+          "uk": "nɪə",
+          "us": "nɪr"
+        },
+        {
+          "word": "Playa",
+          "uk": "ˈplaɪə",
+          "us": "ˈplaɪə"
+        },
+        {
+          "word": "Cortino",
+          "uk": "kɔːˈtiːnəʊ",
+          "us": "kɔːrˈtiːnoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "and it's a great experience if you're a keen horseback rider,",
+      "vietnamese": "và đó là một trải nghiệm tuyệt vời nếu bạn là người mê cưỡi ngựa,",
+      "audio": "dictation/ielts/cam14-test-4-part-2/40.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "experience",
+          "uk": "ɪkˈspɪəriəns",
+          "us": "ɪkˈspɪriəns"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "keen",
+          "uk": "kiːn",
+          "us": "kiːn"
+        },
+        {
+          "word": "horseback",
+          "uk": "ˈhɔːsbæk",
+          "us": "ˈhɔːrsbæk"
+        },
+        {
+          "word": "rider",
+          "uk": "ˈraɪdə",
+          "us": "ˈraɪdər"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "or even if you've never been on a horse before.",
+      "vietnamese": "hoặc thậm chí nếu bạn chưa bao giờ ngồi trên lưng ngựa.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/41.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you've",
+          "spelling": "You have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you've",
+          "uk": "juːv",
+          "us": "juːv"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "been",
+          "uk": "biːn",
+          "us": "bɪn"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "horse",
+          "uk": "hɔːs",
+          "us": "hɔːrs"
+        },
+        {
+          "word": "before",
+          "uk": "bɪˈfɔː",
+          "us": "bɪˈfɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "They take you down to the beach,",
+      "vietnamese": "Họ đưa bạn xuống bãi biển,",
+      "audio": "dictation/ielts/cam14-test-4-part-2/42.mp3",
+      "pronunciations": [
+        {
+          "word": "They",
+          "uk": "ðeɪ",
+          "us": "ðeɪ"
+        },
+        {
+          "word": "take",
+          "uk": "teɪk",
+          "us": "teɪk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "beach",
+          "uk": "biːtʃ",
+          "us": "biːtʃ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "and you can canter along the sand and through the waves.",
+      "vietnamese": "và bạn có thể cho ngựa chạy nước kiệu trên cát và băng qua những con sóng.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/43.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "canter",
+          "uk": "ˈkæntə",
+          "us": "ˈkæntər"
+        },
+        {
+          "word": "along",
+          "uk": "əˈlɒŋ",
+          "us": "əˈlɔːŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "sand",
+          "uk": "sænd",
+          "us": "sænd"
+        },
+        {
+          "word": "through",
+          "uk": "θruː",
+          "us": "θruː"
+        },
+        {
+          "word": "waves",
+          "uk": "weɪvz",
+          "us": "weɪvz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "It costs 35 euros and it's available every day.",
+      "vietnamese": "Giá 35 euro và có vào tất cả các ngày.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/44.mp3",
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "costs",
+          "uk": "kɒsts",
+          "us": "kɔːsts"
+        },
+        {
+          "word": "euros",
+          "uk": "ˈjʊərəʊz",
+          "us": "ˈjʊroʊz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "it's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "available",
+          "uk": "əˈveɪləbl",
+          "us": "əˈveɪləbl"
+        },
+        {
+          "word": "every",
+          "uk": "ˈevri",
+          "us": "ˈevri"
+        },
+        {
+          "word": "day",
+          "uk": "deɪ",
+          "us": "deɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "So there's plenty to do in the daytime, but what about night life?",
+      "vietnamese": "Vậy là có rất nhiều việc để làm vào ban ngày, nhưng còn cuộc sống về đêm thì sao?",
+      "audio": "dictation/ielts/cam14-test-4-part-2/45.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "So",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "plenty",
+          "uk": "ˈplenti",
+          "us": "ˈplenti"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "do",
+          "uk": "duː",
+          "us": "duː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "daytime",
+          "uk": "ˈdeɪtaɪm",
+          "us": "ˈdeɪtaɪm"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "what",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "about",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "night",
+          "uk": "naɪt",
+          "us": "naɪt"
+        },
+        {
+          "word": "life",
+          "uk": "laɪf",
+          "us": "laɪf"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "Well, the number one attraction's called 'Musical Favourites'.",
+      "vietnamese": "À, điểm thu hút số một có tên là 'Musical Favourites'.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/46.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "one",
+          "spelling": "1"
+        },
+        {
+          "phrase": "Favourites'",
+          "spelling": "Favorites"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "number",
+          "uk": "ˈnʌmbə",
+          "us": "ˈnʌmbər"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "attraction's",
+          "uk": "əˈtrækʃnz",
+          "us": "əˈtrækʃnz"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "'Musical",
+          "uk": "ˈmjuːzɪkl",
+          "us": "ˈmjuːzɪkl"
+        },
+        {
+          "word": "Favourites'",
+          "uk": "ˈfeɪvərɪts",
+          "us": "ˈfeɪvərɪts"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "Guests enjoy a three-course meal and unlimited free drinks, and watch a fantastic show,",
+      "vietnamese": "Khách được thưởng thức bữa ăn ba món và đồ uống miễn phí không giới hạn, và xem một chương trình biểu diễn tuyệt vời,",
+      "audio": "dictation/ielts/cam14-test-4-part-2/47.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "three-course",
+          "spelling": "3 course"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Guests",
+          "uk": "ɡests",
+          "us": "ɡests"
+        },
+        {
+          "word": "enjoy",
+          "uk": "ɪnˈdʒɔɪ",
+          "us": "ɪnˈdʒɔɪ"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "three",
+          "uk": "θriː",
+          "us": "θriː"
+        },
+        {
+          "word": "course",
+          "uk": "kɔːs",
+          "us": "kɔːrs"
+        },
+        {
+          "word": "meal",
+          "uk": "miːl",
+          "us": "miːl"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "unlimited",
+          "uk": "ʌnˈlɪmɪtɪd",
+          "us": "ʌnˈlɪmɪtɪd"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        },
+        {
+          "word": "drinks",
+          "uk": "drɪŋks",
+          "us": "drɪŋks"
+        },
+        {
+          "word": "watch",
+          "uk": "wɒtʃ",
+          "us": "wɑːtʃ"
+        },
+        {
+          "word": "fantastic",
+          "uk": "fænˈtæstɪk",
+          "us": "fænˈtæstɪk"
+        },
+        {
+          "word": "show",
+          "uk": "ʃəʊ",
+          "us": "ʃoʊ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "starting with musicals set in Paris and then crossing the Atlantic to Las Vegas",
+      "vietnamese": "bắt đầu với các vở nhạc kịch lấy bối cảnh Paris, rồi băng qua Đại Tây Dương đến Las Vegas",
+      "audio": "dictation/ielts/cam14-test-4-part-2/48.mp3",
+      "pronunciations": [
+        {
+          "word": "starting",
+          "uk": "ˈstɑːtɪŋ",
+          "us": "ˈstɑːrtɪŋ"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "musicals",
+          "uk": "ˈmjuːzɪklz",
+          "us": "ˈmjuːzɪklz"
+        },
+        {
+          "word": "set",
+          "uk": "set",
+          "us": "set"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Paris",
+          "uk": "ˈpærɪs",
+          "us": "ˈpærɪs"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "crossing",
+          "uk": "ˈkrɒsɪŋ",
+          "us": "ˈkrɔːsɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Atlantic",
+          "uk": "ətˈlæntɪk",
+          "us": "ətˈlæntɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "Las",
+          "uk": "læs",
+          "us": "lɑːs"
+        },
+        {
+          "word": "Vegas",
+          "uk": "ˈveɪɡəs",
+          "us": "ˈveɪɡəs"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "and finally Copacabana.",
+      "vietnamese": "và cuối cùng là Copacabana.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/49.mp3",
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "finally",
+          "uk": "ˈfaɪnəli",
+          "us": "ˈfaɪnəli"
+        },
+        {
+          "word": "Copacabana",
+          "uk": "ˌkəʊpəkəˈbænə",
+          "us": "ˌkoʊpəkəˈbænə"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "At the end the cast members come down from the stage, still in their stunning costumes,",
+      "vietnamese": "Cuối chương trình, các diễn viên bước xuống từ sân khấu, vẫn trong những bộ trang phục lộng lẫy,",
+      "audio": "dictation/ielts/cam14-test-4-part-2/50.mp3",
+      "pronunciations": [
+        {
+          "word": "At",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "end",
+          "uk": "end",
+          "us": "end"
+        },
+        {
+          "word": "cast",
+          "uk": "kɑːst",
+          "us": "kæst"
+        },
+        {
+          "word": "members",
+          "uk": "ˈmembəz",
+          "us": "ˈmembərz"
+        },
+        {
+          "word": "come",
+          "uk": "kʌm",
+          "us": "kʌm"
+        },
+        {
+          "word": "down",
+          "uk": "daʊn",
+          "us": "daʊn"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "stage",
+          "uk": "steɪdʒ",
+          "us": "steɪdʒ"
+        },
+        {
+          "word": "still",
+          "uk": "stɪl",
+          "us": "stɪl"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "stunning",
+          "uk": "ˈstʌnɪŋ",
+          "us": "ˈstʌnɪŋ"
+        },
+        {
+          "word": "costumes",
+          "uk": "ˈkɒstjuːmz",
+          "us": "ˈkɑːstuːmz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "and you'll have a chance to chat with them.",
+      "vietnamese": "và bạn sẽ có dịp trò chuyện với họ.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/51.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you'll",
+          "spelling": "you will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "you'll",
+          "uk": "juːl",
+          "us": "juːl"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "chance",
+          "uk": "tʃɑːns",
+          "us": "tʃæns"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "chat",
+          "uk": "tʃæt",
+          "us": "tʃæt"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "them",
+          "uk": "ðem",
+          "us": "ðem"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "It's hugely popular, so let me know now if you're interested because it's no good leaving it until the last minute.",
+      "vietnamese": "Chương trình cực kỳ được ưa chuộng, nên hãy báo tôi ngay nếu bạn quan tâm vì để đến phút chót thì không được đâu.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/52.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "hugely",
+          "uk": "ˈhjuːdʒli",
+          "us": "ˈhjuːdʒli"
+        },
+        {
+          "word": "popular",
+          "uk": "ˈpɒpjələ",
+          "us": "ˈpɑːpjəlɚ"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "let",
+          "uk": "let",
+          "us": "let"
+        },
+        {
+          "word": "me",
+          "uk": "miː",
+          "us": "miː"
+        },
+        {
+          "word": "know",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "interested",
+          "uk": "ˈɪntrəstɪd",
+          "us": "ˈɪntrəstɪd"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "good",
+          "uk": "ɡʊd",
+          "us": "ɡʊd"
+        },
+        {
+          "word": "leaving",
+          "uk": "ˈliːvɪŋ",
+          "us": "ˈliːvɪŋ"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "until",
+          "uk": "ənˈtɪl",
+          "us": "ənˈtɪl"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "minute",
+          "uk": "ˈmɪnɪt",
+          "us": "ˈmɪnɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "It's on Friday night.",
+      "vietnamese": "Chương trình diễn ra vào tối thứ Sáu.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/53.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Friday",
+          "uk": "ˈfraɪdeɪ",
+          "us": "ˈfraɪdeɪ"
+        },
+        {
+          "word": "night",
+          "uk": "naɪt",
+          "us": "naɪt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "Tickets are just 50 euros each, but for an extra 10 euros you can have a table right by the stage.",
+      "vietnamese": "Vé chỉ 50 euro mỗi người, nhưng thêm 10 euro bạn sẽ có bàn ngay cạnh sân khấu.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/54.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "50",
+          "spelling": "fifty"
+        },
+        {
+          "phrase": "10",
+          "spelling": "ten"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Tickets",
+          "uk": "ˈtɪkɪts",
+          "us": "ˈtɪkɪts"
+        },
+        {
+          "word": "are",
+          "uk": "ɑː",
+          "us": "ɑːr"
+        },
+        {
+          "word": "just",
+          "uk": "dʒʌst",
+          "us": "dʒʌst"
+        },
+        {
+          "word": "euros",
+          "uk": "ˈjʊərəʊz",
+          "us": "ˈjʊroʊz"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "extra",
+          "uk": "ˈekstrə",
+          "us": "ˈekstrə"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "have",
+          "uk": "hæv",
+          "us": "hæv"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "table",
+          "uk": "ˈteɪbl",
+          "us": "ˈteɪbl"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "stage",
+          "uk": "steɪdʒ",
+          "us": "steɪdʒ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "If you'd like to go back in time, there's the Castle Feast on Saturday evening.",
+      "vietnamese": "Nếu bạn muốn quay ngược thời gian, có Bữa tiệc Lâu đài vào tối thứ Bảy.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/55.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "If",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "you'd",
+          "uk": "juːd",
+          "us": "juːd"
+        },
+        {
+          "word": "like",
+          "uk": "laɪk",
+          "us": "laɪk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "go",
+          "uk": "ɡəʊ",
+          "us": "ɡoʊ"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "time",
+          "uk": "taɪm",
+          "us": "taɪm"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Castle",
+          "uk": "ˈkɑːsl",
+          "us": "ˈkæsl"
+        },
+        {
+          "word": "Feast",
+          "uk": "fiːst",
+          "us": "fiːst"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "Saturday",
+          "uk": "ˈsætədeɪ",
+          "us": "ˈsætɚdeɪ"
+        },
+        {
+          "word": "evening",
+          "uk": "ˈiːvnɪŋ",
+          "us": "ˈiːvnɪŋ"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "It's held in a twelfth-century castle, and you eat in the great courtyard,",
+      "vietnamese": "Bữa tiệc được tổ chức trong một lâu đài thế kỷ mười hai, và bạn sẽ ăn ở khoảng sân lớn,",
+      "audio": "dictation/ielts/cam14-test-4-part-2/56.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "twelfth-century",
+          "spelling": "12th century"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "held",
+          "uk": "held",
+          "us": "held"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "twelfth",
+          "uk": "twelfθ",
+          "us": "twelfθ"
+        },
+        {
+          "word": "century",
+          "uk": "ˈsentʃəri",
+          "us": "ˈsentʃəri"
+        },
+        {
+          "word": "castle",
+          "uk": "ˈkɑːsl",
+          "us": "ˈkæsl"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "eat",
+          "uk": "iːt",
+          "us": "iːt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "great",
+          "uk": "ɡreɪt",
+          "us": "ɡreɪt"
+        },
+        {
+          "word": "courtyard",
+          "uk": "ˈkɔːtjɑːd",
+          "us": "ˈkɔːrtjɑːrd"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "with ladies in long gowns serving your food.",
+      "vietnamese": "với các quý cô mặc váy dài phục vụ đồ ăn.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/57.mp3",
+      "pronunciations": [
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "ladies",
+          "uk": "ˈleɪdiz",
+          "us": "ˈleɪdiz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "long",
+          "uk": "lɒŋ",
+          "us": "lɑːŋ"
+        },
+        {
+          "word": "gowns",
+          "uk": "ɡaʊnz",
+          "us": "ɡaʊnz"
+        },
+        {
+          "word": "serving",
+          "uk": "ˈsɜːvɪŋ",
+          "us": "ˈsɜːrvɪŋ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "food",
+          "uk": "fuːd",
+          "us": "fuːd"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "You're given a whole chicken each, which you eat in the medieval way, using your hands instead of cutlery,",
+      "vietnamese": "Mỗi người được một con gà nguyên con, và bạn ăn theo kiểu thời trung cổ, dùng tay thay vì dao nĩa,",
+      "audio": "dictation/ielts/cam14-test-4-part-2/58.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "You're",
+          "spelling": "you are"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "You're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "given",
+          "uk": "ˈɡɪvn",
+          "us": "ˈɡɪvn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "whole",
+          "uk": "həʊl",
+          "us": "hoʊl"
+        },
+        {
+          "word": "chicken",
+          "uk": "ˈtʃɪkɪn",
+          "us": "ˈtʃɪkɪn"
+        },
+        {
+          "word": "each",
+          "uk": "iːtʃ",
+          "us": "iːtʃ"
+        },
+        {
+          "word": "which",
+          "uk": "wɪtʃ",
+          "us": "wɪtʃ"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "eat",
+          "uk": "iːt",
+          "us": "iːt"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "medieval",
+          "uk": "ˌmediˈiːvl",
+          "us": "ˌmiːdiˈiːvl"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        },
+        {
+          "word": "using",
+          "uk": "ˈjuːzɪŋ",
+          "us": "ˈjuːzɪŋ"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "hands",
+          "uk": "hændz",
+          "us": "hændz"
+        },
+        {
+          "word": "instead",
+          "uk": "ɪnˈsted",
+          "us": "ɪnˈsted"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "cutlery",
+          "uk": "ˈkʌtləri",
+          "us": "ˈkʌtləri"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "and you're entertained by competitions where the horseback riders attempt to knock one another off their horses.",
+      "vietnamese": "và bạn được giải trí bằng các cuộc thi trong đó các kỵ sĩ cố hất ngã nhau khỏi lưng ngựa.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/59.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "you're",
+          "spelling": "you are"
+        },
+        {
+          "phrase": "one",
+          "spelling": "1"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "you're",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "entertained",
+          "uk": "ˌentəˈteɪnd",
+          "us": "ˌentərˈteɪnd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "competitions",
+          "uk": "ˌkɒmpəˈtɪʃnz",
+          "us": "ˌkɑːmpəˈtɪʃnz"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "horseback",
+          "uk": "ˈhɔːsbæk",
+          "us": "ˈhɔːrsbæk"
+        },
+        {
+          "word": "riders",
+          "uk": "ˈraɪdəz",
+          "us": "ˈraɪdərz"
+        },
+        {
+          "word": "attempt",
+          "uk": "əˈtempt",
+          "us": "əˈtempt"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "knock",
+          "uk": "nɒk",
+          "us": "nɑːk"
+        },
+        {
+          "word": "one",
+          "uk": "wʌn",
+          "us": "wʌn"
+        },
+        {
+          "word": "another",
+          "uk": "əˈnʌðə",
+          "us": "əˈnʌðər"
+        },
+        {
+          "word": "off",
+          "uk": "ɒf",
+          "us": "ɔːf"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "horses",
+          "uk": "ˈhɔːsɪz",
+          "us": "ˈhɔːrsɪz"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "Then you can watch the dancers in the ballroom and join in as well if you want.",
+      "vietnamese": "Sau đó bạn có thể xem các vũ công trong phòng khiêu vũ và cùng nhảy nếu muốn.",
+      "audio": "dictation/ielts/cam14-test-4-part-2/60.mp3",
+      "pronunciations": [
+        {
+          "word": "Then",
+          "uk": "ðen",
+          "us": "ðen"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "watch",
+          "uk": "wɒtʃ",
+          "us": "wɑːtʃ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "dancers",
+          "uk": "ˈdɑːnsəz",
+          "us": "ˈdænsərz"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "ballroom",
+          "uk": "ˈbɔːlruːm",
+          "us": "ˈbɔːlruːm"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "join",
+          "uk": "dʒɔɪn",
+          "us": "dʒɔɪn"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "well",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "want",
+          "uk": "wɒnt",
+          "us": "wɑːnt"
+        }
+      ]
+    },
+    {
+      "speaker": "Jake",
+      "voice": "male",
+      "english": "OK, so now if anyone...",
+      "vietnamese": "Được rồi, vậy bây giờ nếu ai...",
+      "audio": "dictation/ielts/cam14-test-4-part-2/61.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "OK",
+          "spelling": "okay"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "OK",
+          "uk": "ˌəʊˈkeɪ",
+          "us": "ˌoʊˈkeɪ"
+        },
+        {
+          "word": "so",
+          "uk": "səʊ",
+          "us": "soʊ"
+        },
+        {
+          "word": "now",
+          "uk": "naʊ",
+          "us": "naʊ"
+        },
+        {
+          "word": "if",
+          "uk": "ɪf",
+          "us": "ɪf"
+        },
+        {
+          "word": "anyone",
+          "uk": "ˈeniwʌn",
+          "us": "ˈeniwʌn"
+        }
+      ]
+    }
+  ]
+}
