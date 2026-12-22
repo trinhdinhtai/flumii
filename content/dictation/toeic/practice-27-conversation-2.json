@@ -1,0 +1,588 @@
+{
+  "collection": "toeic",
+  "title": "Đề luyện 27 - Hội thoại 2",
+  "description": "Một khách hàng gọi đến cửa hàng điện máy vì chiếc máy pha cà phê mới mua không hoạt động.",
+  "level": "B1",
+  "lines": [
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Hi, I'm calling because there's an issue with the coffee maker I bought from your electronics store yesterday.",
+      "vietnamese": "Chào chị, tôi gọi vì chiếc máy pha cà phê tôi mua ở cửa hàng điện máy của chị hôm qua có vấn đề.",
+      "audio": "dictation/toeic/practice-27-conversation-2/01.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        },
+        {
+          "phrase": "there's",
+          "spelling": "there is"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Hi",
+          "uk": "haɪ",
+          "us": "haɪ"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "calling",
+          "uk": "ˈkɔːlɪŋ",
+          "us": "ˈkɔːlɪŋ"
+        },
+        {
+          "word": "because",
+          "uk": "bɪˈkɒz",
+          "us": "bɪˈkɔːz"
+        },
+        {
+          "word": "there's",
+          "uk": "ðeəz",
+          "us": "ðerz"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "issue",
+          "uk": "ˈɪʃuː",
+          "us": "ˈɪʃuː"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "coffee",
+          "uk": "ˈkɒfi",
+          "us": "ˈkɔːfi"
+        },
+        {
+          "word": "maker",
+          "uk": "ˈmeɪkə",
+          "us": "ˈmeɪkɚ"
+        },
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "bought",
+          "uk": "bɔːt",
+          "us": "bɑːt"
+        },
+        {
+          "word": "from",
+          "uk": "frɒm",
+          "us": "frʌm"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "electronics",
+          "uk": "ɪˌlekˈtrɒnɪks",
+          "us": "ɪˌlekˈtrɑːnɪks"
+        },
+        {
+          "word": "store",
+          "uk": "stɔː",
+          "us": "stɔːr"
+        },
+        {
+          "word": "yesterday",
+          "uk": "ˈjestədeɪ",
+          "us": "ˈjestərdeɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I'm sorry to hear that.",
+      "vietnamese": "Tôi rất tiếc khi nghe điều đó.",
+      "audio": "dictation/toeic/practice-27-conversation-2/02.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "sorry",
+          "uk": "ˈsɒri",
+          "us": "ˈsɑːri"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "hear",
+          "uk": "hɪə",
+          "us": "hɪr"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "What seems to be the issue?",
+      "vietnamese": "Máy bị làm sao vậy anh?",
+      "audio": "dictation/toeic/practice-27-conversation-2/03.mp3",
+      "pronunciations": [
+        {
+          "word": "What",
+          "uk": "wɒt",
+          "us": "wʌt"
+        },
+        {
+          "word": "seems",
+          "uk": "siːmz",
+          "us": "siːmz"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "issue",
+          "uk": "ˈɪʃuː",
+          "us": "ˈɪʃuː"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "It's not turning on at all.",
+      "vietnamese": "Nó hoàn toàn không bật lên được.",
+      "audio": "dictation/toeic/practice-27-conversation-2/04.mp3",
+      "pronunciations": [
+        {
+          "word": "It's",
+          "uk": "ɪts",
+          "us": "ɪts"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "turning",
+          "uk": "ˈtɜːnɪŋ",
+          "us": "ˈtɝːnɪŋ"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "all",
+          "uk": "ɔːl",
+          "us": "ɑːl"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I've tried different outlets and even checked the manual, but no luck.",
+      "vietnamese": "Tôi đã thử cắm ở nhiều ổ điện khác nhau, thậm chí xem cả sách hướng dẫn, nhưng vẫn không được.",
+      "audio": "dictation/toeic/practice-27-conversation-2/05.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I've",
+          "spelling": "I have"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I've",
+          "uk": "aɪv",
+          "us": "aɪv"
+        },
+        {
+          "word": "tried",
+          "uk": "traɪd",
+          "us": "traɪd"
+        },
+        {
+          "word": "different",
+          "uk": "ˈdɪfrənt",
+          "us": "ˈdɪfrənt"
+        },
+        {
+          "word": "outlets",
+          "uk": "ˈaʊtlets",
+          "us": "ˈaʊtlets"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "checked",
+          "uk": "tʃekt",
+          "us": "tʃekt"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "manual",
+          "uk": "ˈmænjuəl",
+          "us": "ˈmænjuəl"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "luck",
+          "uk": "lʌk",
+          "us": "lʌk"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "I apologize for the trouble.",
+      "vietnamese": "Tôi xin lỗi vì sự phiền toái này.",
+      "audio": "dictation/toeic/practice-27-conversation-2/06.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "apologize",
+          "spelling": "apologise"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "apologize",
+          "uk": "əˈpɒlədʒaɪz",
+          "us": "əˈpɑːlədʒaɪz"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "trouble",
+          "uk": "ˈtrʌbl",
+          "us": "ˈtrʌbl"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "Please bring the coffee maker and your receipt back to our store,",
+      "vietnamese": "Anh vui lòng mang máy pha cà phê và hóa đơn đến lại cửa hàng,",
+      "audio": "dictation/toeic/practice-27-conversation-2/07.mp3",
+      "pronunciations": [
+        {
+          "word": "Please",
+          "uk": "pliːz",
+          "us": "pliːz"
+        },
+        {
+          "word": "bring",
+          "uk": "brɪŋ",
+          "us": "brɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "coffee",
+          "uk": "ˈkɒfi",
+          "us": "ˈkɔːfi"
+        },
+        {
+          "word": "maker",
+          "uk": "ˈmeɪkə",
+          "us": "ˈmeɪkɚ"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "your",
+          "uk": "jɔː",
+          "us": "jʊr"
+        },
+        {
+          "word": "receipt",
+          "uk": "rɪˈsiːt",
+          "us": "rɪˈsiːt"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "our",
+          "uk": "aʊə",
+          "us": "aʊr"
+        },
+        {
+          "word": "store",
+          "uk": "stɔː",
+          "us": "stɔːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Nhân viên",
+      "voice": "female",
+      "english": "and we'll either replace it or offer a refund.",
+      "vietnamese": "và chúng tôi sẽ đổi máy mới hoặc hoàn tiền cho anh.",
+      "audio": "dictation/toeic/practice-27-conversation-2/08.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "we'll",
+          "spelling": "we will"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "we'll",
+          "uk": "wel",
+          "us": "wel"
+        },
+        {
+          "word": "either",
+          "uk": "ˈaɪðə",
+          "us": "ˈiːðər"
+        },
+        {
+          "word": "replace",
+          "uk": "rɪˈpleɪs",
+          "us": "rɪˈpleɪs"
+        },
+        {
+          "word": "it",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "or",
+          "uk": "ɔː",
+          "us": "ɔːr"
+        },
+        {
+          "word": "offer",
+          "uk": "ˈɒfə",
+          "us": "ˈɔːfər"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "refund",
+          "uk": "ˈriːfʌnd",
+          "us": "ˈriːfʌnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "Thank you!",
+      "vietnamese": "Cảm ơn chị!",
+      "audio": "dictation/toeic/practice-27-conversation-2/09.mp3",
+      "pronunciations": [
+        {
+          "word": "Thank",
+          "uk": "θæŋk",
+          "us": "θæŋk"
+        },
+        {
+          "word": "you",
+          "uk": "juː",
+          "us": "juː"
+        }
+      ]
+    },
+    {
+      "speaker": "Khách hàng",
+      "voice": "male",
+      "english": "I can stop by later today since I'm planning to be in that area anyway.",
+      "vietnamese": "Chiều nay tôi có thể ghé qua vì đằng nào tôi cũng định đến khu đó.",
+      "audio": "dictation/toeic/practice-27-conversation-2/10.mp3",
+      "acceptedSpellings": [
+        {
+          "phrase": "I'm",
+          "spelling": "I am"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "I",
+          "uk": "aɪ",
+          "us": "aɪ"
+        },
+        {
+          "word": "can",
+          "uk": "kæn",
+          "us": "kæn"
+        },
+        {
+          "word": "stop",
+          "uk": "stɒp",
+          "us": "stɑːp"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "later",
+          "uk": "ˈleɪtə",
+          "us": "ˈleɪtər"
+        },
+        {
+          "word": "today",
+          "uk": "təˈdeɪ",
+          "us": "təˈdeɪ"
+        },
+        {
+          "word": "since",
+          "uk": "sɪns",
+          "us": "sɪns"
+        },
+        {
+          "word": "I'm",
+          "uk": "aɪm",
+          "us": "aɪm"
+        },
+        {
+          "word": "planning",
+          "uk": "ˈplænɪŋ",
+          "us": "ˈplænɪŋ"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "area",
+          "uk": "ˈeəriə",
+          "us": "ˈeriə"
+        },
+        {
+          "word": "anyway",
+          "uk": "ˈeniweɪ",
+          "us": "ˈeniweɪ"
+        }
+      ]
+    }
+  ]
+}
