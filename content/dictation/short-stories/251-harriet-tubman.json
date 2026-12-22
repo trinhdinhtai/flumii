@@ -1,0 +1,1163 @@
+{
+  "collection": "truyen-ngan",
+  "title": "Harriet Tubman",
+  "description": "Người phụ nữ trốn khỏi cảnh nô lệ rồi quay lại cứu người khác.",
+  "level": "B2",
+  "lines": [
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Harriet Tubman was born a slave in Maryland around 1822.",
+      "vietnamese": "Harriet Tubman sinh ra là nô lệ ở Maryland vào khoảng năm 1822.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-01.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-01.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "1822",
+          "spelling": "eighteen twenty-two"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "Harriet",
+          "uk": "ˈhæriət",
+          "us": "ˈheriət"
+        },
+        {
+          "word": "Tubman",
+          "uk": "ˈtʌbmən",
+          "us": "ˈtʌbmən"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "born",
+          "uk": "bɔːn",
+          "us": "bɔːrn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "slave",
+          "uk": "sleɪv",
+          "us": "sleɪv"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "Maryland",
+          "uk": "ˈmeərɪlənd",
+          "us": "ˈmerələnd"
+        },
+        {
+          "word": "around",
+          "uk": "əˈraʊnd",
+          "us": "əˈraʊnd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "As a child she was beaten and forced to work in the fields.",
+      "vietnamese": "Từ nhỏ bà đã bị đánh đập và buộc phải làm việc ngoài đồng.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-02.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-02.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "As",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "child",
+          "uk": "tʃaɪld",
+          "us": "tʃaɪld"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "beaten",
+          "uk": "ˈbiːtn",
+          "us": "ˈbiːtn"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "forced",
+          "uk": "fɔːst",
+          "us": "fɔːrst"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "work",
+          "uk": "wɜːk",
+          "us": "wɝːk"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "fields",
+          "uk": "fiːldz",
+          "us": "fiːldz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Once, an angry man threw a heavy weight that hit her on the head.",
+      "vietnamese": "Một lần, một người đàn ông nổi giận ném quả cân nặng trúng đầu bà.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-03.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-03.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Once",
+          "uk": "wʌns",
+          "us": "wʌns"
+        },
+        {
+          "word": "an",
+          "uk": "æn",
+          "us": "æn"
+        },
+        {
+          "word": "angry",
+          "uk": "ˈæŋɡri",
+          "us": "ˈæŋɡri"
+        },
+        {
+          "word": "man",
+          "uk": "mæn",
+          "us": "mæn"
+        },
+        {
+          "word": "threw",
+          "uk": "θruː",
+          "us": "θruː"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "heavy",
+          "uk": "ˈhevi",
+          "us": "ˈhevi"
+        },
+        {
+          "word": "weight",
+          "uk": "weɪt",
+          "us": "weɪt"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "hit",
+          "uk": "hɪt",
+          "us": "hɪt"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "head",
+          "uk": "hed",
+          "us": "hed"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "For the rest of her life, she would suddenly fall asleep.",
+      "vietnamese": "Suốt phần đời còn lại, bà thường đột nhiên ngủ thiếp đi.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-04.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-04.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "For",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "rest",
+          "uk": "rest",
+          "us": "rest"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "life",
+          "uk": "laɪf",
+          "us": "laɪf"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "would",
+          "uk": "wʊd",
+          "us": "wʊd"
+        },
+        {
+          "word": "suddenly",
+          "uk": "ˈsʌdənli",
+          "us": "ˈsʌdənli"
+        },
+        {
+          "word": "fall",
+          "uk": "fɔːl",
+          "us": "fɑːl"
+        },
+        {
+          "word": "asleep",
+          "uk": "əˈsliːp",
+          "us": "əˈsliːp"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "In 1849, she heard that she might be sold.",
+      "vietnamese": "Năm 1849, bà nghe tin mình có thể bị bán.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-05.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-05.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "1849",
+          "spelling": "eighteen forty-nine"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "heard",
+          "uk": "hɜːd",
+          "us": "hɝːd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "might",
+          "uk": "maɪt",
+          "us": "maɪt"
+        },
+        {
+          "word": "be",
+          "uk": "biː",
+          "us": "biː"
+        },
+        {
+          "word": "sold",
+          "uk": "səʊld",
+          "us": "soʊld"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "She decided to escape to the North, where slavery was against the law.",
+      "vietnamese": "Bà quyết định trốn lên miền Bắc, nơi chế độ nô lệ là trái luật.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-06.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-06.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "decided",
+          "uk": "dɪˈsaɪdɪd",
+          "us": "dɪˈsaɪdɪd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "escape",
+          "uk": "ɪˈskeɪp",
+          "us": "ɪˈskeɪp"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "North",
+          "uk": "nɔːθ",
+          "us": "nɔːrθ"
+        },
+        {
+          "word": "where",
+          "uk": "weə",
+          "us": "wer"
+        },
+        {
+          "word": "slavery",
+          "uk": "ˈsleɪvəri",
+          "us": "ˈsleɪvəri"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "against",
+          "uk": "əˈɡenst",
+          "us": "əˈɡenst"
+        },
+        {
+          "word": "law",
+          "uk": "lɔː",
+          "us": "lɔː"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "She walked at night and followed the North Star.",
+      "vietnamese": "Bà đi bộ ban đêm và lần theo sao Bắc Cực.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-07.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-07.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "walked",
+          "uk": "wɔːkt",
+          "us": "wɔːkt"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "night",
+          "uk": "naɪt",
+          "us": "naɪt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "followed",
+          "uk": "ˈfɒləʊd",
+          "us": "ˈfɑːloʊd"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "North",
+          "uk": "nɔːθ",
+          "us": "nɔːrθ"
+        },
+        {
+          "word": "Star",
+          "uk": "stɑː",
+          "us": "stɑːr"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Kind people hid her in their homes along the way.",
+      "vietnamese": "Những người tốt bụng giấu bà trong nhà họ dọc đường đi.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-08.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-08.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Kind",
+          "uk": "kaɪnd",
+          "us": "kaɪnd"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "hid",
+          "uk": "hɪd",
+          "us": "hɪd"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "their",
+          "uk": "ðeə",
+          "us": "ðer"
+        },
+        {
+          "word": "homes",
+          "uk": "həʊmz",
+          "us": "hoʊmz"
+        },
+        {
+          "word": "along",
+          "uk": "əˈlɒŋ",
+          "us": "əˈlɔːŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "way",
+          "uk": "weɪ",
+          "us": "weɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "This secret network was called the Underground Railroad.",
+      "vietnamese": "Mạng lưới bí mật này được gọi là Đường sắt Ngầm.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-09.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-09.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "This",
+          "uk": "ðɪs",
+          "us": "ðɪs"
+        },
+        {
+          "word": "secret",
+          "uk": "ˈsiːkrət",
+          "us": "ˈsiːkrət"
+        },
+        {
+          "word": "network",
+          "uk": "ˈnetwɜːk",
+          "us": "ˈnetwɝːk"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "called",
+          "uk": "kɔːld",
+          "us": "kɔːld"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Underground",
+          "uk": "ˌʌndəˈɡraʊnd",
+          "us": "ˌʌndərˈɡraʊnd"
+        },
+        {
+          "word": "Railroad",
+          "uk": "ˈreɪlrəʊd",
+          "us": "ˈreɪlroʊd"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "It had no trains, only safe houses and brave guides.",
+      "vietnamese": "Nó không có tàu hỏa, chỉ có những ngôi nhà an toàn và người dẫn đường dũng cảm.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-10.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-10.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "It",
+          "uk": "ɪt",
+          "us": "ɪt"
+        },
+        {
+          "word": "had",
+          "uk": "hæd",
+          "us": "hæd"
+        },
+        {
+          "word": "no",
+          "uk": "nəʊ",
+          "us": "noʊ"
+        },
+        {
+          "word": "trains",
+          "uk": "treɪnz",
+          "us": "treɪnz"
+        },
+        {
+          "word": "only",
+          "uk": "ˈəʊnli",
+          "us": "ˈoʊnli"
+        },
+        {
+          "word": "safe",
+          "uk": "seɪf",
+          "us": "seɪf"
+        },
+        {
+          "word": "houses",
+          "uk": "ˈhaʊzɪz",
+          "us": "ˈhaʊzɪz"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "brave",
+          "uk": "breɪv",
+          "us": "breɪv"
+        },
+        {
+          "word": "guides",
+          "uk": "ɡaɪdz",
+          "us": "ɡaɪdz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "Harriet was free at last, but she could not forget her family.",
+      "vietnamese": "Cuối cùng Harriet đã tự do, nhưng bà không thể quên gia đình mình.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-11.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-11.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "Harriet",
+          "uk": "ˈhæriət",
+          "us": "ˈheriət"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "free",
+          "uk": "friː",
+          "us": "friː"
+        },
+        {
+          "word": "at",
+          "uk": "æt",
+          "us": "æt"
+        },
+        {
+          "word": "last",
+          "uk": "lɑːst",
+          "us": "læst"
+        },
+        {
+          "word": "but",
+          "uk": "bʌt",
+          "us": "bʌt"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "could",
+          "uk": "kʊd",
+          "us": "kʊd"
+        },
+        {
+          "word": "not",
+          "uk": "nɒt",
+          "us": "nɑːt"
+        },
+        {
+          "word": "forget",
+          "uk": "fəˈɡet",
+          "us": "fərˈɡet"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "family",
+          "uk": "ˈfæməli",
+          "us": "ˈfæməli"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "She went back again and again to lead others out.",
+      "vietnamese": "Bà quay lại hết lần này đến lần khác để dẫn người khác ra đi.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-12.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-12.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "went",
+          "uk": "went",
+          "us": "went"
+        },
+        {
+          "word": "back",
+          "uk": "bæk",
+          "us": "bæk"
+        },
+        {
+          "word": "again",
+          "uk": "əˈɡen",
+          "us": "əˈɡen"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "lead",
+          "uk": "liːd",
+          "us": "liːd"
+        },
+        {
+          "word": "others",
+          "uk": "ˈʌðəz",
+          "us": "ˈʌðərz"
+        },
+        {
+          "word": "out",
+          "uk": "aʊt",
+          "us": "aʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "About seventy people reached freedom with her help.",
+      "vietnamese": "Khoảng bảy mươi người đã đến được với tự do nhờ bà giúp.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-13.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-13.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "seventy",
+          "spelling": "70"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "About",
+          "uk": "əˈbaʊt",
+          "us": "əˈbaʊt"
+        },
+        {
+          "word": "seventy",
+          "uk": "ˈsevnti",
+          "us": "ˈsevnti"
+        },
+        {
+          "word": "people",
+          "uk": "ˈpiːpl",
+          "us": "ˈpiːpl"
+        },
+        {
+          "word": "reached",
+          "uk": "riːtʃt",
+          "us": "riːtʃt"
+        },
+        {
+          "word": "freedom",
+          "uk": "ˈfriːdəm",
+          "us": "ˈfriːdəm"
+        },
+        {
+          "word": "with",
+          "uk": "wɪð",
+          "us": "wɪð"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "help",
+          "uk": "help",
+          "us": "help"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "She was proud that she never lost a passenger.",
+      "vietnamese": "Bà tự hào vì chưa từng để mất một hành khách nào.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-14.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-14.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "was",
+          "uk": "wɒz",
+          "us": "wɑːz"
+        },
+        {
+          "word": "proud",
+          "uk": "praʊd",
+          "us": "praʊd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "never",
+          "uk": "ˈnevə",
+          "us": "ˈnevər"
+        },
+        {
+          "word": "lost",
+          "uk": "lɒst",
+          "us": "lɔːst"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "passenger",
+          "uk": "ˈpæsɪndʒə",
+          "us": "ˈpæsɪndʒər"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "During the Civil War, she worked as a nurse, a scout and a spy.",
+      "vietnamese": "Trong Nội chiến, bà làm y tá, trinh sát và điệp viên.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-15.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-15.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "During",
+          "uk": "ˈdjʊərɪŋ",
+          "us": "ˈdʊrɪŋ"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "Civil",
+          "uk": "ˈsɪvl",
+          "us": "ˈsɪvl"
+        },
+        {
+          "word": "War",
+          "uk": "wɔː",
+          "us": "wɔːr"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "worked",
+          "uk": "wɜːkt",
+          "us": "wɝːkt"
+        },
+        {
+          "word": "as",
+          "uk": "æz",
+          "us": "æz"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "nurse",
+          "uk": "nɜːs",
+          "us": "nɝːs"
+        },
+        {
+          "word": "scout",
+          "uk": "skaʊt",
+          "us": "skaʊt"
+        },
+        {
+          "word": "and",
+          "uk": "ænd",
+          "us": "ænd"
+        },
+        {
+          "word": "spy",
+          "uk": "spaɪ",
+          "us": "spaɪ"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "She even guided soldiers on a raid that freed hundreds of slaves.",
+      "vietnamese": "Bà thậm chí dẫn đường cho binh lính trong một cuộc đột kích giải phóng hàng trăm nô lệ.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-16.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-16.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "even",
+          "uk": "ˈiːvn",
+          "us": "ˈiːvn"
+        },
+        {
+          "word": "guided",
+          "uk": "ˈɡaɪdɪd",
+          "us": "ˈɡaɪdɪd"
+        },
+        {
+          "word": "soldiers",
+          "uk": "ˈsəʊldʒəz",
+          "us": "ˈsoʊldʒɚz"
+        },
+        {
+          "word": "on",
+          "uk": "ɒn",
+          "us": "ɑːn"
+        },
+        {
+          "word": "a",
+          "uk": "ə",
+          "us": "ə"
+        },
+        {
+          "word": "raid",
+          "uk": "reɪd",
+          "us": "reɪd"
+        },
+        {
+          "word": "that",
+          "uk": "ðæt",
+          "us": "ðæt"
+        },
+        {
+          "word": "freed",
+          "uk": "friːd",
+          "us": "friːd"
+        },
+        {
+          "word": "hundreds",
+          "uk": "ˈhʌndrədz",
+          "us": "ˈhʌndrədz"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "slaves",
+          "uk": "sleɪvz",
+          "us": "sleɪvz"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "In her old age, she fought for the right of women to vote.",
+      "vietnamese": "Khi về già, bà đấu tranh cho quyền bầu cử của phụ nữ.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-17.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-17.mp3"
+      },
+      "pronunciations": [
+        {
+          "word": "In",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "old",
+          "uk": "əʊld",
+          "us": "oʊld"
+        },
+        {
+          "word": "age",
+          "uk": "eɪdʒ",
+          "us": "eɪdʒ"
+        },
+        {
+          "word": "she",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "fought",
+          "uk": "fɔːt",
+          "us": "fɑːt"
+        },
+        {
+          "word": "for",
+          "uk": "fɔː",
+          "us": "fɔːr"
+        },
+        {
+          "word": "the",
+          "uk": "ðə",
+          "us": "ðə"
+        },
+        {
+          "word": "right",
+          "uk": "raɪt",
+          "us": "raɪt"
+        },
+        {
+          "word": "of",
+          "uk": "əv",
+          "us": "əv"
+        },
+        {
+          "word": "women",
+          "uk": "ˈwɪmɪn",
+          "us": "ˈwɪmɪn"
+        },
+        {
+          "word": "to",
+          "uk": "tuː",
+          "us": "tuː"
+        },
+        {
+          "word": "vote",
+          "uk": "vəʊt",
+          "us": "voʊt"
+        }
+      ]
+    },
+    {
+      "speaker": "Người kể",
+      "voice": "female",
+      "english": "She died in 1913, surrounded by her friends.",
+      "vietnamese": "Bà mất năm 1913, có bạn bè ở bên.",
+      "audio": {
+        "uk": "dictation/short-stories/251-harriet-tubman/uk-18.mp3",
+        "us": "dictation/short-stories/251-harriet-tubman/us-18.mp3"
+      },
+      "acceptedSpellings": [
+        {
+          "phrase": "1913",
+          "spelling": "nineteen thirteen"
+        }
+      ],
+      "pronunciations": [
+        {
+          "word": "She",
+          "uk": "ʃiː",
+          "us": "ʃiː"
+        },
+        {
+          "word": "died",
+          "uk": "daɪd",
+          "us": "daɪd"
+        },
+        {
+          "word": "in",
+          "uk": "ɪn",
+          "us": "ɪn"
+        },
+        {
+          "word": "surrounded",
+          "uk": "səˈraʊndɪd",
+          "us": "səˈraʊndɪd"
+        },
+        {
+          "word": "by",
+          "uk": "baɪ",
+          "us": "baɪ"
+        },
+        {
+          "word": "her",
+          "uk": "hɜː",
+          "us": "hɝː"
+        },
+        {
+          "word": "friends",
+          "uk": "frendz",
+          "us": "frendz"
+        }
+      ]
+    }
+  ]
+}
