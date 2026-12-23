@@ -414,3 +414,57 @@ describe("A pressed word that is a form of another", () => {
     expect(await found("went")).toEqual([]);
   });
 });
+
+describe("A pressed word made of several", () => {
+  it("splits a contraction, and leaves 's and 'd out as they mean too much", async () => {
+    const { pressedEach } = await setup(["do", "not", "will", "can", "i", "let", "us", "could", "have", "it", "people"]);
+
+    const wanted = {
+      "don't": ["do", "not"],
+      "won’t": ["will", "not"],
+      "can't": ["can", "not"],
+      "I'll": ["i", "will"],
+      "Let's": ["let", "us"],
+      "couldn't've": ["could", "not", "have"],
+      "it's": ["it"],
+      "people's": ["people"],
+      "I'd": ["i"],
+    };
+
+    expect(await pressedEach(Object.keys(wanted))).toEqual(
+      Object.fromEntries(Object.entries(wanted).map(([word, texts]) => [word, texts.map((text) => ({ text, words: [`${text} (n)`] }))])),
+    );
+  });
+
+  it("finds each part by its Base Form too, and keeps a part the library does not have", async () => {
+    const { pressed } = await setup([wordInput("be", { partOfSpeech: "v" })]);
+
+    expect(await pressed("I'm")).toEqual([
+      { text: "i", words: [] },
+      { text: "am", words: ["be (v)"] },
+    ]);
+  });
+
+  it("puts a contraction that is itself a Word before its parts", async () => {
+    const { core, learner, saved, pressed } = await setup(["do", "not"]);
+    await core.addPersonalWord(learner.id, saved, { term: "don’t", partOfSpeech: "v", meaning: "đừng" });
+
+    expect((await pressed("Don't")).map((part) => part.text)).toEqual(["don't", "do", "not"]);
+  });
+
+  it("looks up a word with a hyphen whole, and in parts only when there is no such Word", async () => {
+    const { pressed } = await setup(["well-known", "well", "known", "speaker", "covid"]);
+
+    expect(await pressed("well-known")).toEqual([{ text: "well-known", words: ["well-known (n)"] }]);
+    expect(await pressed("well-speakers")).toEqual([
+      { text: "well", words: ["well (n)"] },
+      { text: "speakers", words: ["speaker (n)"] },
+    ]);
+    const { pressed: pressedWithParts } = await setup(["well", "known"]);
+    expect(await pressedWithParts("well-known")).toEqual([
+      { text: "well", words: ["well (n)"] },
+      { text: "known", words: ["known (n)"] },
+    ]);
+    expect(await pressed("Covid-19")).toEqual([{ text: "covid", words: ["covid (n)"] }]);
+  });
+});

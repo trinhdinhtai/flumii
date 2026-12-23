@@ -1,5 +1,7 @@
 /**
- * The Base Forms (GLOSSARY.md) a word met in a line of English may have. These are guesses by spelling: only the Dictionary
+ * What a word met in a line of English is looked up as in the Dictionary:
+ * the words a contraction or a hyphen joins, and the Base Forms each may
+ * have (GLOSSARY.md). These are guesses by spelling: only the Dictionary
  * tells which are words. Every text here is as pressedText gives it.
  */
 
@@ -286,4 +288,31 @@ export function baseForms(text: string): BaseForm[] {
 /** Whether `text` may only be a form that compares: "singer" is no form of sing. */
 export function endsLikeComparison(text: string): boolean {
   return /(er|est)$/.test(text);
+}
+
+/** What n't is written after, when it is not the word itself. */
+const BEFORE_NOT: Record<string, string> = { ai: "be", ca: "can", sha: "shall", wo: "will" };
+
+/** What an ending with an apostrophe stands for; 's and 'd stand for too many words to tell. */
+const ENDINGS: Record<string, string[]> = {
+  m: ["am"],
+  re: ["are"],
+  ve: ["have"],
+  ll: ["will"],
+  s: [],
+  d: [],
+};
+
+/** The words `text` is short for: "do" and "not" for "don't", "it" for "it's"; itself when for none. */
+export function uncontracted(text: string): string[] {
+  if (text === "let's") return ["let", "us"];
+  const not = /^(.+)n't$/.exec(text);
+  if (not) return [BEFORE_NOT[not[1]] ?? not[1], "not"];
+  const short = /^(.+)'(m|re|ve|ll|s|d)$/.exec(text);
+  return short ? [...uncontracted(short[1]), ...ENDINGS[short[2]]] : [text];
+}
+
+/** The words that hyphens or dashes join in `text`; just itself when none do. */
+export function hyphenated(text: string): string[] {
+  return text.split(/[-‐‑–—]+/u);
 }
