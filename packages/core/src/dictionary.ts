@@ -3,6 +3,7 @@ import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
 import { tidyLine } from "./content-text";
 import { cefrLevel, type CefrLevel } from "./course";
+import { APOSTROPHES } from "./dictation-text";
 import { knowsWord } from "./known-word";
 import { libraryWordFields, visibleTo } from "./library-word";
 import { wordLists, type WordListWord } from "./word-list";
@@ -38,10 +39,39 @@ export type LookUp = {
   guessed: boolean;
 };
 
+/** What the Dictionary has for one part of a word pressed in a line. */
+export type PressedWordPart = {
+  /** The part as it is looked up. */
+  text: string;
+  /** The Words that are it, one for each part of speech; none when the Learner sees no such Word. */
+  words: DictionaryWord[];
+};
+
 /** `text` as the Dictionary looks it up: in lower case, without extra spaces. */
 export function soughtTerm(text: string): string {
   // Postgres takes no NUL in a text, and an address may hold one.
   return tidyLine(text.replaceAll("\0", " ")).toLowerCase();
+}
+
+/** What stands around a word without being of it, as in “snow,”. */
+const AROUND = /^[^\p{L}\p{N}]+|[^\p{L}\p{N}\p{M}]+$/gu;
+
+/** `word` of a line as written there, without what stands around it: "p.m" for "p.m.,". */
+export function bareWord(word: string): string {
+  return word.replace(AROUND, "");
+}
+
+/**
+ * `word` as it is looked up when pressed in a line: without what stands
+ * around it, every apostrophe alike. Blank when there is nothing to look up,
+ * as for a number in digits.
+ */
+export function pressedText(word: string): string {
+  const text = soughtTerm(bareWord(word.normalize("NFC"))).replace(
+    new RegExp(`[${APOSTROPHES}]`, "gu"),
+    "'",
+  );
+  return /^\p{N}/u.test(text) ? "" : text;
 }
 
 /** The letters of `text` in order, the same for texts that only swap theirs. */
@@ -170,6 +200,21 @@ export function dictionaries(deps: CoreDeps) {
         MAX_GUESSES,
       );
       return { ...near, guessed: near.words.length > 0 };
+    },
+
+    /**
+     * Looks up `word`, pressed in a line of English, among the same Words as
+     * lookUpWords: only those whose term is exactly it, whatever its case,
+     * its apostrophes and the punctuation around it. Gives one part for each
+     * word it is made of; none for a blank or a number in digits, as "26th".
+     */
+    async lookUpPressedWord(learnerId: string, word: string): Promise<PressedWordPart[]> {
+      const text = pressedText(word);
+      if (!text) return [];
+      // The full stop of "Mr." is lost from a pressed word with the line's own.
+      const written = sql`rtrim(translate(${term}, ${APOSTROPHES}::text, ${"'".repeat(APOSTROPHES.length)}::text), '.')`;
+      const { words } = await find(learnerId, sql`${written} = ${text}`, term, LOOK_UP_PAGE);
+      return [{ text, words }];
     },
   };
 }

@@ -275,8 +275,8 @@ export {
   WordExistsError,
 } from "./personal-word";
 export type { PersonalWordInput } from "./personal-word";
-export { LOOK_UP_PAGE, soughtTerm } from "./dictionary";
-export type { DictionaryWord, LookUp } from "./dictionary";
+export { bareWord, LOOK_UP_PAGE, pressedText, soughtTerm } from "./dictionary";
+export type { DictionaryWord, LookUp, PressedWordPart } from "./dictionary";
 export {
   askedAbout,
   checkDefinitionAnswers,

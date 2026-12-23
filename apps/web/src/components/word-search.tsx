@@ -13,7 +13,6 @@ import { MAX_DRAFTED_TERM_LENGTH, type DictionaryWord } from "@flumii/core";
 import { ACCENTS } from "@/app/ipa";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { FadeScrollArea, viewportOf } from "@/components/fade-scroll-area";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
   Command,
@@ -26,6 +25,7 @@ import {
 import { matchAt, useLookUp } from "@/components/use-look-up";
 import { playAudio } from "@/components/word-audio-button";
 import { WordExample } from "@/components/word-example";
+import { WordTags } from "@/components/word-tags";
 import { cn } from "@/lib/utils";
 
 type WordAction = (
@@ -157,13 +157,6 @@ export function WordSearch({
 }
 
 /**
- * What a card says of its Word beside the term: a filled, square tag, apart
- * from the outlined pills to press. Its fill shows on a chosen card too.
- */
-const TAG =
-  "h-4.5 rounded-[5px] bg-foreground/10 px-1.5 text-[0.6875rem] leading-none font-medium text-foreground/80";
-
-/**
  * For the buttons on a card: the keys pressed in them, and in the menu and
  * dialogs they open, are not the list's. Escape still closes the dialog.
  */
@@ -208,22 +201,7 @@ const WordCard = memo(function WordCard({
             <span className="text-xs text-muted-foreground">
               {partOfSpeechLabel(word.partOfSpeech)}
             </span>
-            {word.level && (
-              <Badge variant="secondary" className={TAG}>
-                <span className="sr-only">Trình độ </span>
-                {word.level}
-              </Badge>
-            )}
-            {word.learned && (
-              <Badge variant="secondary" className={TAG}>
-                Đã học
-              </Badge>
-            )}
-            {word.personal && (
-              <Badge variant="secondary" className={TAG}>
-                Từ tự thêm
-              </Badge>
-            )}
+            <WordTags word={word} />
           </span>
           {/* Beside the term where there is room, else on a line of its own. */}
           <span

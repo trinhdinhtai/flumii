@@ -1,5 +1,5 @@
 /** Marks that stand for an apostrophe, and so do not count. */
-const APOSTROPHES = "'’‘`ʼ´′";
+export const APOSTROPHES = "'’‘`ʼ´′";
 const APOSTROPHE = new RegExp(`[${APOSTROPHES}]`, "gu");
 /** A run of letters and digits, with the apostrophes and accents within it. */
 const TOKEN = new RegExp(`[\\p{L}\\p{N}\\p{M}${APOSTROPHES}]+`, "gu");
