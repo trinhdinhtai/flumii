@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { RotateCcw } from "lucide-react";
-import { bareWord, type PressedWordPart } from "@flumii/core";
+import { bareWord, plainApostrophes, type PressedWord, type PressedWordPart } from "@flumii/core";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { WordTags } from "@/components/word-tags";
 import { Button } from "@/components/ui/button";
@@ -23,6 +23,61 @@ async function ask(word: string, signal: AbortSignal): Promise<Answer> {
     // Offline, or closed meanwhile, which the caller knows.
   }
   return "failed";
+}
+
+/** `text`, a part of `word` as it is looked up, as the line writes it: "Tom" for the "tom" of "Tom's". */
+function asWritten(word: string, text: string): string {
+  const bare = bareWord(word).normalize("NFC");
+  const from = plainApostrophes(bare.toLowerCase()).indexOf(text);
+  return from < 0 ? text : bare.slice(from, from + text.length);
+}
+
+/** One Word found, after a line on its Base Form when `form` is a form of it. */
+function Meaning({ found, form }: { found: PressedWord; form: string | null }) {
+  return (
+    <div className="flex flex-col gap-0.5">
+      {form && (
+        <p className="text-sm text-muted-foreground">
+          <span lang="en">{form}</span> là một dạng của{" "}
+          <span lang="en" className="font-semibold text-foreground">
+            {found.term}
+          </span>
+        </p>
+      )}
+      <p className="flex flex-wrap items-center gap-2">
+        <span className="text-xs text-muted-foreground">{partOfSpeechLabel(found.partOfSpeech)}</span>
+        <WordTags word={found} />
+      </p>
+      <p className="text-base text-pretty">{found.meaning}</p>
+    </div>
+  );
+}
+
+/** What the Dictionary has for one part of `word`, under that part when it is not all of it. */
+function Part({ word, part }: { word: string; part: PressedWordPart }) {
+  const written = asWritten(word, part.text);
+  return (
+    <div className="flex flex-col gap-3">
+      {written !== bareWord(word) && (
+        <p lang="en" className="text-base font-semibold">
+          {written}
+        </p>
+      )}
+      {part.words.map((found, i) => (
+        <Meaning
+          key={found.id}
+          found={found}
+          // Said once for each Base Form, whatever its parts of speech.
+          form={found.viaBaseForm && found.term !== part.words[i - 1]?.term ? written : null}
+        />
+      ))}
+      {part.words.length === 0 && (
+        <p className="text-sm text-muted-foreground">
+          Thư viện chưa có từ “<span lang="en">{written}</span>”.
+        </p>
+      )}
+    </div>
+  );
 }
 
 /** What `word`, pressed in a line, means: looked up in the Dictionary each time this shows. */
@@ -70,23 +125,7 @@ export function WordMeanings({ word }: { word: string }) {
           </Button>
         </div>
       ) : (
-        answer.map((part) =>
-          part.words.length > 0 ? (
-            part.words.map((found) => (
-              <div key={found.id} className="flex flex-col gap-0.5">
-                <p className="flex flex-wrap items-center gap-2">
-                  <span className="text-xs text-muted-foreground">{partOfSpeechLabel(found.partOfSpeech)}</span>
-                  <WordTags word={found} />
-                </p>
-                <p className="text-base text-pretty">{found.meaning}</p>
-              </div>
-            ))
-          ) : (
-            <p key={part.text} className="text-sm text-muted-foreground">
-              Thư viện chưa có từ “<span lang="en">{answer.length === 1 ? bareWord(word) : part.text}</span>”.
-            </p>
-          ),
-        )
+        answer.map((part) => <Part key={part.text} word={word} part={part} />)
       )}
     </div>
   );
