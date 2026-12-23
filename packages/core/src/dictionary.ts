@@ -1,9 +1,10 @@
 import { and, asc, eq, inArray, sql, type SQL } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
+import { baseForms, endsLikeComparison, hyphenated, uncontracted } from "./base-form";
 import { tidyLine } from "./content-text";
 import { cefrLevel, type CefrLevel } from "./course";
-import { APOSTROPHES } from "./dictation-text";
+import { APOSTROPHES, plainApostrophes } from "./dictation-text";
 import { knowsWord } from "./known-word";
 import { libraryWordFields, visibleTo } from "./library-word";
 import { wordLists, type WordListWord } from "./word-list";
@@ -39,12 +40,18 @@ export type LookUp = {
   guessed: boolean;
 };
 
+/** A Word found for a word pressed in a line. */
+export type PressedWord = DictionaryWord & {
+  /** Whether the part it is found for is only a form of it, as "went" is of go. */
+  viaBaseForm: boolean;
+};
+
 /** What the Dictionary has for one part of a word pressed in a line. */
 export type PressedWordPart = {
   /** The part as it is looked up. */
   text: string;
-  /** The Words that are it, one for each part of speech; none when the Learner sees no such Word. */
-  words: DictionaryWord[];
+  /** The Words that are exactly it, then those of its Base Forms; none when the Learner sees no such Word. */
+  words: PressedWord[];
 };
 
 /** `text` as the Dictionary looks it up: in lower case, without extra spaces. */
@@ -67,11 +74,14 @@ export function bareWord(word: string): string {
  * as for a number in digits.
  */
 export function pressedText(word: string): string {
-  const text = soughtTerm(bareWord(word.normalize("NFC"))).replace(
-    new RegExp(`[${APOSTROPHES}]`, "gu"),
-    "'",
-  );
+  const text = plainApostrophes(soughtTerm(bareWord(word.normalize("NFC"))));
   return /^\p{N}/u.test(text) ? "" : text;
+}
+
+/** The words that hyphens join in `text`, each looked up by itself; none when it has no hyphen. */
+function hyphenatedParts(text: string): string[] {
+  const joined = hyphenated(text);
+  return joined.length > 1 ? joined.map(pressedText).filter(Boolean).flatMap(uncontracted) : [];
 }
 
 /** The letters of `text` in order, the same for texts that only swap theirs. */
@@ -205,16 +215,49 @@ export function dictionaries(deps: CoreDeps) {
     /**
      * Looks up `word`, pressed in a line of English, among the same Words as
      * lookUpWords: only those whose term is exactly it, whatever its case,
-     * its apostrophes and the punctuation around it. Gives one part for each
-     * word it is made of; none for a blank or a number in digits, as "26th".
+     * its apostrophes and the punctuation around it, or a Base Form of it.
+     * Gives one part for each word it is short for, as "do" and "not" for
+     * "don't", and for each that a hyphen joins when it is no Word whole;
+     * exactly it first even then; none for a blank or a number in digits, as "26th".
      */
     async lookUpPressedWord(learnerId: string, word: string): Promise<PressedWordPart[]> {
       const text = pressedText(word);
       if (!text) return [];
+      const parts = uncontracted(text);
+      const texts = [text, ...parts.flatMap((part) => [part, ...hyphenatedParts(part)])];
+      const terms = [...new Set(texts.flatMap((each) => [each, ...baseForms(each).map((base) => base.term)]))];
+
       // The full stop of "Mr." is lost from a pressed word with the line's own.
       const written = sql`rtrim(translate(${term}, ${APOSTROPHES}::text, ${"'".repeat(APOSTROPHES.length)}::text), '.')`;
-      const { words } = await find(learnerId, sql`${written} = ${text}`, term, LOOK_UP_PAGE);
-      return [{ text, words }];
+      const { words } = await find(learnerId, inArray(written, terms), term, LOOK_UP_PAGE * terms.length);
+      const byTerm = Map.groupBy(words, (found) => plainApostrophes(found.term.toLowerCase()).replace(/\.+$/, ""));
+
+      function look(part: string): PressedWordPart {
+        const exact = byTerm.get(part) ?? [];
+        const bases = baseForms(part).flatMap(({ term: base, partsOfSpeech }) =>
+          (byTerm.get(base) ?? []).map((found) => ({ found, fits: partsOfSpeech.includes(found.partOfSpeech) })),
+        );
+        const fitting = bases.filter((base) => base.fits);
+        // "planned" is of the verb plan; the noun still helps when the library has only that.
+        const shown = exact.length + fitting.length > 0 || endsLikeComparison(part) ? fitting : bases;
+        return {
+          text: part,
+          words: [
+            ...exact.map((found) => ({ ...found, viaBaseForm: false })),
+            ...shown.map(({ found }) => ({ ...found, viaBaseForm: true })),
+          ],
+        };
+      }
+
+      const found = parts.flatMap((part) => {
+        const whole = look(part);
+        const joined = hyphenatedParts(part);
+        return whole.words.length > 0 || joined.length === 0 ? [whole] : joined.map(look);
+      });
+      // A Learner may have added the contraction itself.
+      if (byTerm.has(text)) found.unshift(look(text));
+      // Each part once, as in "bye-bye".
+      return [...new Map(found.map((part) => [part.text, part])).values()];
     },
   };
 }
