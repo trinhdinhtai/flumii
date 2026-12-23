@@ -1,6 +1,12 @@
 /** Marks that stand for an apostrophe, and so do not count. */
 export const APOSTROPHES = "'’‘`ʼ´′";
 const APOSTROPHE = new RegExp(`[${APOSTROPHES}]`, "gu");
+
+/** `text` with every apostrophe written alike. */
+export function plainApostrophes(text: string): string {
+  return text.replace(APOSTROPHE, "'");
+}
+
 /** A run of letters and digits, with the apostrophes and accents within it. */
 const TOKEN = new RegExp(`[\\p{L}\\p{N}\\p{M}${APOSTROPHES}]+`, "gu");
 

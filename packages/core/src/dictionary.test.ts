@@ -27,7 +27,14 @@ async function setup(words: (string | ReturnType<typeof wordInput>)[]) {
     }));
   }
 
-  return { ...test, learner, saved: saved.id, found, pressed };
+  /** What a press on each of `words` gives, by word. */
+  async function pressedEach(words: string[]) {
+    const got: Record<string, Awaited<ReturnType<typeof pressed>>> = {};
+    for (const word of words) got[word] = await pressed(word);
+    return got;
+  }
+
+  return { ...test, learner, saved: saved.id, found, pressed, pressedEach };
 }
 
 describe("Dictionary", () => {
@@ -295,5 +302,115 @@ describe("A word pressed in a line", () => {
     await core.finishLesson(learner.id, [{ wordId: memo.id, missed: false }]);
 
     expect(await press()).toMatchObject([{ learned: true }]);
+  });
+});
+
+describe("A pressed word that is a form of another", () => {
+  const verb = (term: string) => wordInput(term, { partOfSpeech: "v" });
+  const adjective = (term: string) => wordInput(term, { partOfSpeech: "adj" });
+
+  it("finds the word a regular form is of", async () => {
+    const { pressedEach } = await setup([
+      ...["want", "study", "watch", "stop", "agree", "make", "lie", "panic"].map(verb),
+      ...["large", "big", "busy"].map(adjective),
+      ...["book", "movie", "businessman"],
+      wordInput("few", { partOfSpeech: "det" }),
+      wordInput("near", { partOfSpeech: "prep" }),
+    ]);
+
+    const wanted = {
+      wants: "want (v)",
+      studies: "study (v)",
+      watches: "watch (v)",
+      stopped: "stop (v)",
+      studied: "study (v)",
+      agreed: "agree (v)",
+      making: "make (v)",
+      lying: "lie (v)",
+      largest: "large (adj)",
+      bigger: "big (adj)",
+      busier: "busy (adj)",
+      books: "book (n)",
+      movies: "movie (n)",
+      businessmen: "businessman (n)",
+      panicked: "panic (v)",
+      fewer: "few (det)",
+      nearest: "near (prep)",
+    };
+
+    expect(await pressedEach(Object.keys(wanted))).toEqual(
+      Object.fromEntries(Object.entries(wanted).map(([word, base]) => [word, [{ text: word, words: [base] }]])),
+    );
+  });
+
+  it("finds every word an irregular form is of", async () => {
+    const { pressedEach } = await setup([
+      ...["go", "be", "do", "have", "leave"].map(verb),
+      ...["child", "leaf", "base", "basis"],
+      adjective("good"),
+      wordInput("well", { partOfSpeech: "adv" }),
+    ]);
+
+    const wanted = {
+      went: ["go (v)"],
+      children: ["child (n)"],
+      was: ["be (v)"],
+      did: ["do (v)"],
+      has: ["have (v)"],
+      better: ["good (adj)", "well (adv)"],
+      leaves: ["leaf (n)", "leave (v)"],
+      bases: ["base (n)", "basis (n)"],
+    };
+
+    expect(await pressedEach(Object.keys(wanted))).toEqual(
+      Object.fromEntries(Object.entries(wanted).map(([word, bases]) => [word, [{ text: word, words: bases }]])),
+    );
+  });
+
+  it("puts the Word that is exactly it first, and says which are found by their Base Form", async () => {
+    const { core, learner } = await setup([verb("leave"), adjective("left")]);
+
+    const [part] = await core.lookUpPressedWord(learner.id, "Left");
+
+    expect(part.words).toMatchObject([
+      { term: "left", viaBaseForm: false },
+      { term: "leave", viaBaseForm: true },
+    ]);
+  });
+
+  it("gives a Base Form only as the part of speech it is a form of, or as any when there is nothing else", async () => {
+    const { pressed } = await setup(["leave", verb("leave"), "evening", adjective("even"), "plan"]);
+
+    expect(await pressed("left")).toEqual([{ text: "left", words: ["leave (v)"] }]);
+    expect(await pressed("evening")).toEqual([{ text: "evening", words: ["evening (n)"] }]);
+    expect(await pressed("planned")).toEqual([{ text: "planned", words: ["plan (n)"] }]);
+  });
+
+  it("takes no word that only ends like a form for one", async () => {
+    const { pressed } = await setup([
+      ...["see", "bed", "tap"].map(verb),
+      ...["own", "the", "off"].map(adjective),
+      ...["seed", "sing"],
+    ]);
+
+    expect(await pressed("seed")).toEqual([{ text: "seed", words: ["seed (n)"] }]);
+    for (const word of ["owner", "thing", "offer", "taped", "singer"]) {
+      expect(await pressed(word)).toEqual([{ text: word, words: [] }]);
+    }
+  });
+
+  it("finds the Learner's own Personal Word by its Base Form, and never another Learner's", async () => {
+    const { core, learner, saved, signUp, pressed } = await setup(["board"]);
+    const other = await core.ensureLearner(await signUp("minh@example.com"));
+    await core.addPersonalWord(learner.id, saved, { term: "onboard", partOfSpeech: "v", meaning: "hội nhập" });
+
+    expect(await pressed("onboarded")).toEqual([{ text: "onboarded", words: ["onboard (v)"] }]);
+    expect(await pressed("onboarded", other.id)).toEqual([{ text: "onboarded", words: [] }]);
+  });
+
+  it("leaves the Dictionary's own look-up as it is", async () => {
+    const { found } = await setup([verb("go")]);
+
+    expect(await found("went")).toEqual([]);
   });
 });
