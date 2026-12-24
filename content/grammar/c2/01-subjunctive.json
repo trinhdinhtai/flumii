@@ -27,5 +27,121 @@
       "english": "If I **were** you, I would accept the offer.",
       "vietnamese": "Nếu tôi là bạn, tôi sẽ nhận lời đề nghị đó."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "The doctor recommended that she ___ more water.",
+      "options": [
+        "drink",
+        "drinks",
+        "drinking",
+        "to drink"
+      ],
+      "answer": 0,
+      "explanation": "Sau recommend that dùng động từ nguyên dạng, không thêm -s."
+    },
+    {
+      "kind": "gap",
+      "prompt": "It is essential that everyone ___ on time. (be)",
+      "answers": [
+        "be",
+        "should be"
+      ],
+      "explanation": "Sau it is essential that, to be giữ nguyên be cho mọi chủ ngữ."
+    },
+    {
+      "kind": "choice",
+      "prompt": "The residents demanded that the factory ___.",
+      "options": [
+        "be closed",
+        "is closed",
+        "be close",
+        "to be closed"
+      ],
+      "answer": 0,
+      "explanation": "Bị động của giả định cách là be + quá khứ phân từ."
+    },
+    {
+      "kind": "gap",
+      "prompt": "She insisted that he ___ alone. (not, go)",
+      "answers": [
+        "not go",
+        "should not go",
+        "shouldn't go"
+      ],
+      "explanation": "Phủ định của giả định cách là not + động từ nguyên dạng, không dùng doesn't."
+    },
+    {
+      "kind": "choice",
+      "prompt": "My teacher suggested ___ for the scholarship.",
+      "options": [
+        "that I apply",
+        "me to apply",
+        "to me apply",
+        "that I applying"
+      ],
+      "answer": 0,
+      "explanation": "Suggest không đi với tân ngữ + to V. Dùng suggest that + chủ ngữ + động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "We request that all phones ___ off during the exam. (turn, bị động)",
+      "answers": [
+        "be turned",
+        "should be turned"
+      ],
+      "explanation": "Request that + chủ ngữ + be + quá khứ phân từ."
+    },
+    {
+      "kind": "choice",
+      "prompt": "It is vital that she ___ the truth.",
+      "options": [
+        "know",
+        "knows",
+        "knowing",
+        "to know"
+      ],
+      "answer": 0,
+      "explanation": "Sau it is vital that dùng động từ nguyên dạng, kể cả với she."
+    },
+    {
+      "kind": "gap",
+      "prompt": "I propose that the team ___ a new leader. (choose)",
+      "answers": [
+        "choose",
+        "should choose"
+      ],
+      "explanation": "Propose that đi với động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "prompt": "Người quản lý đề nghị anh ấy xin lỗi.",
+      "orders": [
+        [
+          "the manager",
+          "requested",
+          "that",
+          "he",
+          "apologise"
+        ]
+      ],
+      "explanation": "Request that + chủ ngữ + động từ nguyên dạng, không thêm -s."
+    },
+    {
+      "kind": "order",
+      "prompt": "Quy định yêu cầu mỗi du khách mang theo hộ chiếu.",
+      "orders": [
+        [
+          "the rules",
+          "require",
+          "that",
+          "every visitor",
+          "carry",
+          "a passport"
+        ]
+      ],
+      "explanation": "Require that đi với động từ nguyên dạng carry, dù every visitor là số ít."
+    }
   ]
 }

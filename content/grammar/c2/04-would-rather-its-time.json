@@ -27,5 +27,117 @@
       "english": "I'd rather you **hadn't told** her the truth.",
       "vietnamese": "Tôi ước gì bạn đã không nói sự thật với cô ấy."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "I'd rather you ___ anyone about this.",
+      "options": [
+        "didn't tell",
+        "don't tell",
+        "won't tell",
+        "to not tell"
+      ],
+      "answer": 0,
+      "explanation": "Would rather + người khác + quá khứ đơn, dù nói về hiện tại hay tương lai."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I'd rather ___ than take the bus.",
+      "options": [
+        "walk",
+        "to walk",
+        "walking",
+        "walked"
+      ],
+      "answer": 0,
+      "explanation": "Cùng chủ ngữ thì would rather đi thẳng với động từ nguyên dạng, không có to."
+    },
+    {
+      "kind": "gap",
+      "prompt": "It's very late. It's high time we ___ home. (go)",
+      "answers": [
+        "went"
+      ],
+      "explanation": "Sau it's high time + chủ ngữ dùng quá khứ đơn."
+    },
+    {
+      "kind": "gap",
+      "prompt": "He isn't rich, but he spends money as if he ___ a millionaire. (be)",
+      "answers": [
+        "were",
+        "was"
+      ],
+      "explanation": "As if + quá khứ đơn khi điều đó không đúng sự thật."
+    },
+    {
+      "kind": "choice",
+      "prompt": "It's six o'clock. It's time ___ dinner.",
+      "options": [
+        "to cook",
+        "cook",
+        "we cook",
+        "cooking"
+      ],
+      "answer": 0,
+      "explanation": "It's time + to V, hoặc it's time + chủ ngữ + quá khứ đơn."
+    },
+    {
+      "kind": "gap",
+      "prompt": "I'd rather you ___ him my secret yesterday. (not, tell)",
+      "answers": [
+        "hadn't told",
+        "had not told"
+      ],
+      "explanation": "Nói về việc đã qua thì lùi thêm một thì, sang quá khứ hoàn thành."
+    },
+    {
+      "kind": "choice",
+      "prompt": "He's thirty. It's about time he ___ a job.",
+      "options": [
+        "found",
+        "finds",
+        "find",
+        "to find"
+      ],
+      "answer": 0,
+      "explanation": "Sau it's about time + chủ ngữ dùng quá khứ đơn."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Would you rather ___ at home tonight? (stay)",
+      "answers": [
+        "stay"
+      ],
+      "explanation": "Cùng chủ ngữ thì sau would rather là động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "prompt": "Tôi muốn ở nhà hơn là ra ngoài.",
+      "orders": [
+        [
+          "I'd rather",
+          "stay",
+          "at home",
+          "than",
+          "go out"
+        ]
+      ],
+      "explanation": "Would rather + động từ + than + động từ, cả hai ở nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "prompt": "Đáng lẽ chúng ta phải đưa ra quyết định rồi.",
+      "orders": [
+        [
+          "it's",
+          "high time",
+          "we",
+          "made",
+          "a decision"
+        ]
+      ],
+      "explanation": "It's high time + chủ ngữ + quá khứ đơn."
+    }
   ]
 }

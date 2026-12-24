@@ -27,5 +27,122 @@
       "english": "What **would** you **have done if** you **had lost** your passport?",
       "vietnamese": "Bạn sẽ làm gì nếu hồi đó bị mất hộ chiếu?"
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "If I ___ about the party, I would have come.",
+      "options": [
+        "had known",
+        "would have known",
+        "have known",
+        "would know"
+      ],
+      "answer": 0,
+      "explanation": "Mệnh đề if của loại 3 dùng quá khứ hoàn thành, không dùng would."
+    },
+    {
+      "kind": "choice",
+      "prompt": "If you had asked me yesterday, I ___ you.",
+      "options": [
+        "would have helped",
+        "would help",
+        "will have helped",
+        "had helped"
+      ],
+      "answer": 0,
+      "explanation": "Kết quả trong quá khứ dùng would have + quá khứ phân từ."
+    },
+    {
+      "kind": "gap",
+      "prompt": "If we had left earlier, we ___ the flight. (catch, would)",
+      "answers": [
+        "would have caught",
+        "would've caught"
+      ],
+      "explanation": "Kết quả đã không xảy ra trong quá khứ: would have + quá khứ phân từ caught."
+    },
+    {
+      "kind": "gap",
+      "prompt": "If she had ___ to the meeting, we would have met her. (come)",
+      "answers": [
+        "come"
+      ],
+      "explanation": "Sau had là quá khứ phân từ. Dạng này của come vẫn là come."
+    },
+    {
+      "kind": "choice",
+      "prompt": "We ___ the match if our best player hadn't been ill.",
+      "options": [
+        "could have won",
+        "could win",
+        "could have win",
+        "can have won"
+      ],
+      "answer": 0,
+      "explanation": "Khả năng trong quá khứ dùng could have + quá khứ phân từ."
+    },
+    {
+      "kind": "gap",
+      "prompt": "If he ___ so fast, he wouldn't have had an accident. (not, drive)",
+      "answers": [
+        "hadn't driven",
+        "had not driven"
+      ],
+      "explanation": "Việc đã xảy ra trong quá khứ nên mệnh đề if dùng hadn't + quá khứ phân từ."
+    },
+    {
+      "kind": "gap",
+      "prompt": "What would you have ___ if you had lost all your money? (do)",
+      "answers": [
+        "done"
+      ],
+      "explanation": "Sau would have là quá khứ phân từ done."
+    },
+    {
+      "kind": "choice",
+      "prompt": "If they had bought that house, they ___ near us now.",
+      "options": [
+        "would live",
+        "would have lived",
+        "will live",
+        "had lived"
+      ],
+      "answer": 0,
+      "explanation": "Now cho biết kết quả ở hiện tại nên dùng would + động từ nguyên dạng. Đây là câu điều kiện hỗn hợp."
+    },
+    {
+      "kind": "order",
+      "prompt": "Nếu tôi đặt báo thức thì tôi đã không dậy muộn.",
+      "orders": [
+        [
+          "if I",
+          "had set",
+          "an alarm,",
+          "I",
+          "wouldn't have",
+          "got up",
+          "late"
+        ]
+      ],
+      "explanation": "Mệnh đề if dùng had + V3, mệnh đề kết quả dùng wouldn't have + V3."
+    },
+    {
+      "kind": "order",
+      "prompt": "Bạn đã làm gì nếu bị lỡ chuyến tàu?",
+      "orders": [
+        [
+          "what",
+          "would",
+          "you",
+          "have done",
+          "if you",
+          "had missed",
+          "the train"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đảo would lên trước you, mệnh đề if giữ trật tự thường."
+    }
   ]
 }

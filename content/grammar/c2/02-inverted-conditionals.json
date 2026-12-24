@@ -27,5 +27,116 @@
       "english": "**Should the problem persist**, contact our support team.",
       "vietnamese": "Nếu sự cố vẫn tiếp diễn, hãy liên hệ đội hỗ trợ của chúng tôi."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "___ you need any help, please call this number.",
+      "options": [
+        "Should",
+        "Would",
+        "Had",
+        "Were"
+      ],
+      "answer": 0,
+      "explanation": "Đảo ngữ loại 1 đưa should lên đầu, sau chủ ngữ là động từ nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "prompt": "___ we known the truth, we would have acted differently.",
+      "options": [
+        "Had",
+        "Have",
+        "If",
+        "Were"
+      ],
+      "answer": 0,
+      "explanation": "Đảo ngữ loại 3: had + chủ ngữ + quá khứ phân từ, và bỏ if."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ I in charge, I would change this rule. (be)",
+      "answers": [
+        "Were"
+      ],
+      "explanation": "Đảo ngữ loại 2 luôn dùng were, kể cả với I."
+    },
+    {
+      "kind": "choice",
+      "prompt": "___ your support, we would never have finished.",
+      "options": [
+        "Had it not been for",
+        "Hadn't it been for",
+        "If had it not been for",
+        "Had not it been for"
+      ],
+      "answer": 0,
+      "explanation": "Đảo ngữ không viết tắt, và not đứng sau chủ ngữ it."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Should the machine ___ working, press the red button. (stop)",
+      "answers": [
+        "stop"
+      ],
+      "explanation": "Sau should + chủ ngữ là động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Were the bank ___ your request, what would you do? (refuse)",
+      "answers": [
+        "to refuse"
+      ],
+      "explanation": "Đảo ngữ loại 2 với động từ thường: were + chủ ngữ + to + động từ."
+    },
+    {
+      "kind": "choice",
+      "prompt": "___ she to win the election, many things would change.",
+      "options": [
+        "Were",
+        "Was",
+        "Should",
+        "Would"
+      ],
+      "answer": 0,
+      "explanation": "Were + chủ ngữ + to + động từ. Should thì không có to theo sau chủ ngữ."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Had they ___ earlier, they would have seen the show. (arrive)",
+      "answers": [
+        "arrived"
+      ],
+      "explanation": "Đảo ngữ loại 3: sau had + chủ ngữ là quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "prompt": "Nếu tôi trẻ hơn, tôi sẽ đi du lịch nhiều hơn. (không dùng if)",
+      "orders": [
+        [
+          "were",
+          "I",
+          "younger,",
+          "I would",
+          "travel",
+          "more"
+        ]
+      ],
+      "explanation": "Bỏ if và đưa were lên trước chủ ngữ."
+    },
+    {
+      "kind": "order",
+      "prompt": "Nếu có thắc mắc gì, xin hãy viết thư cho chúng tôi. (không dùng if)",
+      "orders": [
+        [
+          "should",
+          "you",
+          "have",
+          "any questions,",
+          "please write to us"
+        ]
+      ],
+      "explanation": "Should + chủ ngữ + động từ nguyên dạng, thường gặp trong thư công việc."
+    }
   ]
 }
