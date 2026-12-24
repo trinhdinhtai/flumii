@@ -8,7 +8,7 @@ import { Label } from "@/components/ui/label";
 import { createGrammarLessonAction } from "./actions";
 import { GrammarLevelField } from "./grammar-level-field";
 
-/** Starts a draft Grammar Lesson from a grammar point and a level. */
+/** Starts a draft Grammar Lesson from a title and a level. */
 export function CreateGrammarLessonForm() {
   const [state, formAction, pending] = useActionState(createGrammarLessonAction, { error: null });
 
@@ -17,7 +17,7 @@ export function CreateGrammarLessonForm() {
       <h2 className="text-lg font-semibold tracking-tight">Soạn bài mới</h2>
       <div className="grid gap-4 sm:grid-cols-[1fr_10rem]">
         <div className="flex flex-col gap-2">
-          <Label htmlFor="new-grammar-title">Điểm ngữ pháp</Label>
+          <Label htmlFor="new-grammar-title">Tên bài</Label>
           <Input
             id="new-grammar-title"
             name="title"

@@ -22,7 +22,7 @@ export default function GrammarLessonsPage() {
       <section className="flex flex-col gap-2">
         <h1 className="text-2xl font-semibold tracking-tight">Ngữ pháp</h1>
         <p className="text-muted-foreground">
-          Mỗi bài dạy một điểm ngữ pháp ở một trình độ. Người học thấy các bài đã đăng theo thứ tự dưới đây;
+          Mỗi bài dạy một hoặc vài điểm ngữ pháp gần nhau ở một trình độ. Người học thấy các bài đã đăng theo thứ tự dưới đây;
           bài mới đứng cuối trình độ của nó và bắt đầu là bản nháp. Dùng mũi tên để đổi thứ tự trong một trình độ.
         </p>
       </section>
