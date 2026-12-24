@@ -31,5 +31,118 @@
       "english": "My brother, **who** lives in Da Nang, is visiting us.",
       "vietnamese": "Anh trai tôi, người đang sống ở Đà Nẵng, sắp về thăm chúng tôi."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "The man ___ repaired our car is my uncle.",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "answer": 0,
+      "explanation": "The man là người và làm chủ ngữ của mệnh đề nên dùng who."
+    },
+    {
+      "kind": "gap",
+      "prompt": "The keys ___ are on the table are mine. (who, which)",
+      "answers": [
+        "which"
+      ],
+      "explanation": "The keys là đồ vật nên dùng which."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I have a friend ___ mother is a singer.",
+      "options": [
+        "whose",
+        "who",
+        "who her",
+        "which"
+      ],
+      "answer": 0,
+      "explanation": "Mẹ của người bạn là quan hệ sở hữu nên dùng whose, ngay sau là danh từ."
+    },
+    {
+      "kind": "choice",
+      "prompt": "This is the book that I ___ yesterday.",
+      "options": [
+        "bought",
+        "bought it",
+        "it bought",
+        "was bought"
+      ],
+      "answer": 0,
+      "explanation": "That đã thay cho the book nên không lặp lại it."
+    },
+    {
+      "kind": "gap",
+      "prompt": "That is the café ___ we first met. (đại từ quan hệ chỉ nơi chốn)",
+      "answers": [
+        "where"
+      ],
+      "explanation": "Sau chỗ trống là mệnh đề đủ chủ ngữ và động từ, nói về nơi chốn, nên dùng where."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Hue, ___ is famous for its food, is in central Vietnam.",
+      "options": [
+        "which",
+        "that",
+        "who",
+        "where"
+      ],
+      "answer": 0,
+      "explanation": "Mệnh đề giữa hai dấu phẩy không dùng that. Hue làm chủ ngữ của is nên dùng which."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Mr Nam, ___ is 70 years old, swims every day. (who, that)",
+      "answers": [
+        "who"
+      ],
+      "explanation": "Mệnh đề giữa hai dấu phẩy không dùng that. Mr Nam là người nên dùng who."
+    },
+    {
+      "kind": "gap",
+      "prompt": "The students ___ names are on this list can go in. (đại từ quan hệ chỉ sở hữu)",
+      "answers": [
+        "whose"
+      ],
+      "explanation": "Tên của các học sinh là sở hữu nên dùng whose."
+    },
+    {
+      "kind": "order",
+      "prompt": "Bộ phim mà tôi xem tối qua rất hay.",
+      "orders": [
+        [
+          "the film",
+          "that",
+          "I",
+          "watched",
+          "last night",
+          "was",
+          "great"
+        ]
+      ],
+      "explanation": "Mệnh đề quan hệ đứng ngay sau the film, rồi mới tới động từ chính was."
+    },
+    {
+      "kind": "order",
+      "prompt": "Đây là ngôi nhà nơi tôi sinh ra.",
+      "orders": [
+        [
+          "this",
+          "is",
+          "the house",
+          "where",
+          "I",
+          "was born"
+        ]
+      ],
+      "explanation": "Where đứng sau the house, theo sau là chủ ngữ và động từ."
+    }
   ]
 }

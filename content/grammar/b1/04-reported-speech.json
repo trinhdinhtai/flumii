@@ -31,5 +31,119 @@
       "english": "He **said** he **was meeting** a client **the next day**.",
       "vietnamese": "Anh ấy nói hôm sau anh ấy sẽ gặp một khách hàng."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "Mai ___ me that she had a new job.",
+      "options": [
+        "told",
+        "said",
+        "talked",
+        "spoke"
+      ],
+      "answer": 0,
+      "explanation": "Có người nghe đứng ngay sau thì dùng told. Said phải đi với to me."
+    },
+    {
+      "kind": "gap",
+      "prompt": "\"I am tired.\" → Yesterday Lan said that she ___ tired. (be)",
+      "answers": [
+        "was"
+      ],
+      "explanation": "Hiện tại đơn lùi về quá khứ đơn: am thành was."
+    },
+    {
+      "kind": "choice",
+      "prompt": "\"Where do you work?\" → He asked me where ___.",
+      "options": [
+        "I worked",
+        "did I work",
+        "do I work",
+        "worked I"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi gián tiếp giữ trật tự câu kể, không dùng do hay did."
+    },
+    {
+      "kind": "gap",
+      "prompt": "\"I will help you.\" → Last week he said that he ___ help me. (will)",
+      "answers": [
+        "would"
+      ],
+      "explanation": "Will lùi thành would."
+    },
+    {
+      "kind": "choice",
+      "prompt": "\"I can't come today.\" → Nam said that he ___ that day.",
+      "options": [
+        "couldn't come",
+        "can't came",
+        "couldn't came",
+        "didn't can come"
+      ],
+      "answer": 0,
+      "explanation": "Can't lùi thành couldn't, sau đó động từ vẫn ở nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "\"Do you like tea?\" → She asked me ___ I liked tea.",
+      "answers": [
+        "if",
+        "whether"
+      ],
+      "explanation": "Câu hỏi có–không chuyển sang gián tiếp thì dùng if hoặc whether."
+    },
+    {
+      "kind": "choice",
+      "prompt": "\"Don't be late.\" → The teacher told us ___ late.",
+      "options": [
+        "not to be",
+        "don't be",
+        "to don't be",
+        "not be"
+      ],
+      "answer": 0,
+      "explanation": "Mệnh lệnh phủ định dùng not to + động từ."
+    },
+    {
+      "kind": "gap",
+      "prompt": "\"I'll call you tomorrow.\" → He said he would call me the ___ day.",
+      "answers": [
+        "next",
+        "following"
+      ],
+      "explanation": "Tomorrow trong câu gián tiếp đổi thành the next day."
+    },
+    {
+      "kind": "order",
+      "prompt": "Cô ấy bảo tôi đợi ở đó.",
+      "orders": [
+        [
+          "she",
+          "told",
+          "me",
+          "to wait",
+          "there"
+        ]
+      ],
+      "explanation": "Mệnh lệnh gián tiếp: told + người nghe + to + động từ."
+    },
+    {
+      "kind": "order",
+      "prompt": "Họ hỏi tôi có cần giúp không.",
+      "orders": [
+        [
+          "they",
+          "asked",
+          "me",
+          "if",
+          "I",
+          "needed",
+          "help"
+        ]
+      ],
+      "explanation": "Sau if là trật tự câu kể: chủ ngữ rồi tới động từ."
+    }
   ]
 }
