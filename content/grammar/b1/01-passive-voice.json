@@ -31,5 +31,116 @@
       "english": "**Was** the meeting **cancelled**?",
       "vietnamese": "Cuộc họp có bị huỷ không?"
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "This house ___ in 1990.",
+      "options": [
+        "was built",
+        "built",
+        "was build",
+        "is built"
+      ],
+      "answer": 0,
+      "explanation": "Ngôi nhà được xây trong quá khứ nên dùng was + quá khứ phân từ."
+    },
+    {
+      "kind": "choice",
+      "prompt": "A lot of coffee ___ in this shop every day.",
+      "options": [
+        "is sold",
+        "is sell",
+        "sold",
+        "are sold"
+      ],
+      "answer": 0,
+      "explanation": "Thói quen hằng ngày dùng is + quá khứ phân từ. Coffee không đếm được nên đi với is."
+    },
+    {
+      "kind": "gap",
+      "prompt": "My bike ___ last night. (steal)",
+      "answers": [
+        "was stolen"
+      ],
+      "explanation": "Last night là quá khứ nên be chia thành was. Quá khứ phân từ của steal là stolen."
+    },
+    {
+      "kind": "choice",
+      "prompt": "These photos were taken ___ my brother.",
+      "options": [
+        "by",
+        "from",
+        "with",
+        "of"
+      ],
+      "answer": 0,
+      "explanation": "Trong câu bị động, người làm đứng sau by."
+    },
+    {
+      "kind": "gap",
+      "prompt": "These rooms ___ every day. (clean)",
+      "answers": [
+        "are cleaned"
+      ],
+      "explanation": "Rooms là số nhiều và việc lặp lại hằng ngày nên dùng are + quá khứ phân từ."
+    },
+    {
+      "kind": "choice",
+      "prompt": "A strange thing ___ yesterday.",
+      "options": [
+        "happened",
+        "was happened",
+        "is happened",
+        "was happen"
+      ],
+      "answer": 0,
+      "explanation": "Happen không có tân ngữ nên không có dạng bị động."
+    },
+    {
+      "kind": "gap",
+      "prompt": "The results will ___ next Monday. (announce)",
+      "answers": [
+        "be announced"
+      ],
+      "explanation": "Sau will, be giữ nguyên dạng, rồi tới quá khứ phân từ."
+    },
+    {
+      "kind": "gap",
+      "prompt": "There are no tickets left. They have all ___. (sell)",
+      "answers": [
+        "been sold"
+      ],
+      "explanation": "Hiện tại hoàn thành bị động là have + been + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "prompt": "Bức tranh này do một cậu bé mười tuổi vẽ.",
+      "orders": [
+        [
+          "this picture",
+          "was",
+          "painted",
+          "by",
+          "a ten-year-old boy"
+        ]
+      ],
+      "explanation": "Vật chịu tác động làm chủ ngữ, người làm đứng sau by."
+    },
+    {
+      "kind": "order",
+      "prompt": "Cửa sổ đã được sửa chưa?",
+      "orders": [
+        [
+          "has",
+          "the window",
+          "been",
+          "repaired",
+          "yet"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đưa trợ động từ đầu tiên là has lên trước chủ ngữ."
+    }
   ]
 }

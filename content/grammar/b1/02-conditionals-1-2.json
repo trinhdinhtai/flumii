@@ -31,5 +31,119 @@
       "english": "**If** she **lived** closer, we **could meet** more often.",
       "vietnamese": "Nếu cô ấy sống gần hơn thì chúng tôi có thể gặp nhau thường xuyên hơn."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "If it ___ tomorrow, we'll stay at home.",
+      "options": [
+        "rains",
+        "will rain",
+        "would rain",
+        "rained"
+      ],
+      "answer": 0,
+      "explanation": "Loại 1: mệnh đề if dùng hiện tại đơn dù nói về tương lai."
+    },
+    {
+      "kind": "gap",
+      "prompt": "If I ___ more money, I would buy that house. (have)",
+      "answers": [
+        "had"
+      ],
+      "explanation": "Điều không có thật ở hiện tại nên mệnh đề if dùng quá khứ đơn."
+    },
+    {
+      "kind": "choice",
+      "prompt": "If I ___ you, I would talk to her.",
+      "options": [
+        "were",
+        "am",
+        "be",
+        "will be"
+      ],
+      "answer": 0,
+      "explanation": "Lời khuyên nếu tôi là bạn là điều không có thật nên dùng were."
+    },
+    {
+      "kind": "choice",
+      "prompt": "If she had a car, she ___ to work.",
+      "options": [
+        "would drive",
+        "will drive",
+        "drives",
+        "would drives"
+      ],
+      "answer": 0,
+      "explanation": "Loại 2: mệnh đề kết quả dùng would + động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "If you don't hurry, you ___ the train. (miss, will)",
+      "answers": [
+        "will miss"
+      ],
+      "explanation": "Loại 1: mệnh đề kết quả dùng will + động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "We'll cancel the picnic if the weather ___ bad. (be)",
+      "answers": [
+        "is"
+      ],
+      "explanation": "Mệnh đề if của loại 1 dùng hiện tại đơn, kể cả khi đứng sau."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I ___ that phone if it were cheaper.",
+      "options": [
+        "would buy",
+        "will buy",
+        "buy",
+        "would bought"
+      ],
+      "answer": 0,
+      "explanation": "If it were cheaper là loại 2 nên kết quả dùng would."
+    },
+    {
+      "kind": "gap",
+      "prompt": "What ___ you do if you lost your job? (will, would)",
+      "answers": [
+        "would"
+      ],
+      "explanation": "Mệnh đề if dùng quá khứ đơn lost nên đây là loại 2, dùng would."
+    },
+    {
+      "kind": "order",
+      "prompt": "Nếu bạn đi ngay bây giờ, bạn sẽ bắt kịp xe buýt.",
+      "orders": [
+        [
+          "if",
+          "you",
+          "leave now,",
+          "you'll",
+          "catch",
+          "the bus"
+        ]
+      ],
+      "explanation": "Mệnh đề if đứng trước thì có dấu phẩy, rồi mới tới mệnh đề kết quả."
+    },
+    {
+      "kind": "order",
+      "prompt": "Bạn sẽ làm gì nếu có nhiều thời gian hơn?",
+      "orders": [
+        [
+          "what",
+          "would",
+          "you",
+          "do",
+          "if you",
+          "had",
+          "more time"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Loại 2: would ở mệnh đề kết quả, quá khứ đơn had ở mệnh đề if."
+    }
   ]
 }

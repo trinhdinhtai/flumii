@@ -31,5 +31,115 @@
       "english": "I'm looking forward **to seeing** you.",
       "vietnamese": "Tôi rất mong được gặp bạn."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "I enjoy ___ to music.",
+      "options": [
+        "listening",
+        "to listen",
+        "listen",
+        "to listening"
+      ],
+      "answer": 0,
+      "explanation": "Enjoy đi với V-ing."
+    },
+    {
+      "kind": "choice",
+      "prompt": "She decided ___ a new job.",
+      "options": [
+        "to find",
+        "finding",
+        "find",
+        "to finding"
+      ],
+      "answer": 0,
+      "explanation": "Decide đi với to V."
+    },
+    {
+      "kind": "gap",
+      "prompt": "My sister is good at ___. (cook)",
+      "answers": [
+        "cooking"
+      ],
+      "explanation": "Sau giới từ at luôn dùng V-ing."
+    },
+    {
+      "kind": "gap",
+      "prompt": "We hope ___ you again soon. (see)",
+      "answers": [
+        "to see"
+      ],
+      "explanation": "Hope đi với to V."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I'm looking forward to ___ your family.",
+      "options": [
+        "meeting",
+        "meet",
+        "met",
+        "be meet"
+      ],
+      "answer": 0,
+      "explanation": "To trong look forward to là giới từ nên sau nó là V-ing."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Have you finished ___ your report? (write)",
+      "answers": [
+        "writing"
+      ],
+      "explanation": "Finish đi với V-ing."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Please remember ___ the lights when you leave.",
+      "options": [
+        "to turn off",
+        "turning off",
+        "turn off",
+        "to turning off"
+      ],
+      "answer": 0,
+      "explanation": "Nhớ phải làm một việc thì dùng remember to do. Remember doing là nhớ đã làm."
+    },
+    {
+      "kind": "gap",
+      "prompt": "My father stopped ___ ten years ago. He is much healthier now. (smoke)",
+      "answers": [
+        "smoking"
+      ],
+      "explanation": "Stop doing là ngừng làm việc đó. Stop to do là dừng lại để làm việc khác."
+    },
+    {
+      "kind": "order",
+      "prompt": "Cô ấy từ chối giúp chúng tôi.",
+      "orders": [
+        [
+          "she",
+          "refused",
+          "to help",
+          "us"
+        ]
+      ],
+      "explanation": "Refuse đi với to V."
+    },
+    {
+      "kind": "order",
+      "prompt": "Bạn mở cửa sổ giúp tôi được không?",
+      "orders": [
+        [
+          "would",
+          "you",
+          "mind",
+          "opening",
+          "the window"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Mind đi với V-ing. Would you mind…? là cách nhờ lịch sự."
+    }
   ]
 }

@@ -31,5 +31,115 @@
       "english": "You'll soon **get used to living** in a big city.",
       "vietnamese": "Bạn sẽ sớm quen với việc sống ở thành phố lớn."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "I ___ in Hue, but now I live in Hanoi.",
+      "options": [
+        "used to live",
+        "use to live",
+        "used to living",
+        "am used to live"
+      ],
+      "answer": 0,
+      "explanation": "Trạng thái cũ nay không còn dùng used to + động từ nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Did your father ___ a motorbike?",
+      "options": [
+        "use to ride",
+        "used to ride",
+        "use to riding",
+        "used ride"
+      ],
+      "answer": 0,
+      "explanation": "Sau did thì bỏ -d: use to."
+    },
+    {
+      "kind": "gap",
+      "prompt": "There used to ___ a park here. (be)",
+      "answers": [
+        "be"
+      ],
+      "explanation": "Sau used to là động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "She didn't ___ to like fish, but now she loves it. (use)",
+      "answers": [
+        "use"
+      ],
+      "explanation": "Sau didn't thì viết use, không có -d."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I'm a nurse, so I'm used to ___ at night.",
+      "options": [
+        "working",
+        "work",
+        "worked",
+        "works"
+      ],
+      "answer": 0,
+      "explanation": "Be used to nghĩa là đã quen với, và đi với V-ing."
+    },
+    {
+      "kind": "gap",
+      "prompt": "The city is noisy, but you'll soon get used to ___ here. (live)",
+      "answers": [
+        "living"
+      ],
+      "explanation": "Get used to nghĩa là dần quen với, và đi với V-ing."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Now I ___ to the gym every morning.",
+      "options": [
+        "go",
+        "used to go",
+        "use to go",
+        "am used to go"
+      ],
+      "answer": 0,
+      "explanation": "Used to chỉ nói về quá khứ. Thói quen hiện tại dùng hiện tại đơn."
+    },
+    {
+      "kind": "gap",
+      "prompt": "My grandfather ___ smoke, but he stopped years ago. (used to, is used to)",
+      "answers": [
+        "used to"
+      ],
+      "explanation": "Thói quen cũ nay đã bỏ dùng used to + động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "prompt": "Anh ấy từng rất nhút nhát.",
+      "orders": [
+        [
+          "he",
+          "used to",
+          "be",
+          "very shy"
+        ]
+      ],
+      "explanation": "Trạng thái cũ: used to + be."
+    },
+    {
+      "kind": "order",
+      "prompt": "Ngày trước bạn có chơi cờ vua không?",
+      "orders": [
+        [
+          "did",
+          "you",
+          "use to",
+          "play",
+          "chess"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đưa did lên đầu, và use to không có -d."
+    }
   ]
 }
