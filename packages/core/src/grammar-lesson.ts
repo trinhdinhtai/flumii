@@ -4,6 +4,7 @@ import * as schema from "@flumii/db/schema";
 import type { Accent, CoreDeps, Db, WordAudio } from ".";
 import { freeSlug, tidyLine, tidyTitle } from "./content-text";
 import { TtsNotConfiguredError } from "./dictation-line-audio";
+import { GrammarPointError, isGrammarPointKey, type GrammarPointKey } from "./grammar-point";
 import {
   cancelsGrammarRuns,
   exampleParts,
@@ -83,6 +84,8 @@ export type GrammarExercise = { position: number } & (
 /** Everything an Operator writes for a Grammar Lesson, saved in one go. */
 export type GrammarLessonInput = GrammarLessonDetails & {
   explanation: string;
+  /** The Grammar Points it teaches; none when left out. */
+  points?: readonly GrammarPointKey[];
   examples: readonly GrammarExampleInput[];
   /** Its Grammar Exercises in order; none when left out. */
   exercises?: readonly GrammarExerciseInput[];
@@ -111,6 +114,7 @@ export type GrammarLesson = {
   level: GrammarLevel;
   state: GrammarLessonState;
   explanation: string;
+  points: GrammarPointKey[];
   examples: GrammarExample[];
   exercises: GrammarExercise[];
 };
@@ -260,8 +264,9 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
      * lesson at its end. A new title or level gives a draft a new slug; a
      * published or hidden lesson keeps its slug, so its page stays where
      * Learners found it. Throws GrammarExampleError when an example's `**`
-     * marks are not paired, and GrammarExerciseError when an exercise is
-     * not made as its kind needs.
+     * marks are not paired, GrammarExerciseError when an exercise is not
+     * made as its kind needs, and GrammarPointError when the catalogue
+     * does not have one of its Grammar Points.
      *
      * A published or hidden lesson stays fit to publish: an example with
      * new words gets its audio in both accents first, saved with them, or
@@ -274,6 +279,7 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
      */
     async saveGrammarLesson(id: string, input: GrammarLessonInput): Promise<void> {
       const details = checkDetails(input);
+      const points = checkPoints(input.points ?? []);
       const examples = checkExamples(input.examples);
       const exercises = checkExercises(input.exercises ?? []);
       // Made before the transaction: TTS is too slow to hold the lesson locked.
@@ -294,6 +300,7 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
             ...details,
             slug,
             explanation: tidyExplanation(input.explanation),
+            points,
             ...(moved && { position: await endOfLevel(tx, details.level) }),
           })
           .where(eq(schema.grammarLesson.id, id));
@@ -507,11 +514,13 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
           level: schema.grammarLesson.level,
           state: schema.grammarLesson.state,
           explanation: schema.grammarLesson.explanation,
+          points: schema.grammarLesson.points,
         })
         .from(schema.grammarLesson)
         .where(eq(schema.grammarLesson.id, id));
       if (!row) return null;
-      return { ...row, examples: await readExamples(db, id), exercises: await readExercises(db, id) };
+      // A point since taken out of the catalogue is left out, so the lesson can still be saved.
+      return { ...row, points: row.points.filter(isGrammarPointKey), examples: await readExamples(db, id), exercises: await readExercises(db, id) };
     },
   };
 }
@@ -625,6 +634,13 @@ function checkExercises(exercises: readonly GrammarExerciseInput[]): GrammarExer
 function checkDetails(input: GrammarLessonDetails): GrammarLessonDetails {
   if (!GRAMMAR_LEVELS.includes(input.level)) throw new Error(`No grammar level "${input.level}"`);
   return { title: tidyTitle(input.title), level: input.level };
+}
+
+/** `points`, each once. Throws GrammarPointError listing those the catalogue does not have. */
+export function checkPoints(points: readonly GrammarPointKey[]): GrammarPointKey[] {
+  const unknown = points.filter((key) => !isGrammarPointKey(key));
+  if (unknown.length > 0) throw new GrammarPointError(unknown);
+  return [...new Set(points)];
 }
 
 /** `examples` tidied. Throws GrammarExampleError listing those whose marks are not paired. */

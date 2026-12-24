@@ -842,9 +842,9 @@ export const dictationLineNote = pgTable(
 );
 
 /**
- * A Grammar Lesson: one English grammar point at one CEFR level, with an
- * explanation in Vietnamese and Grammar Examples (ADR 0013). Lessons of a
- * level follow `position`, the order an Operator sets. Learners only ever
+ * A Grammar Lesson: one Grammar Point, or a few close ones, at one CEFR
+ * level, with an explanation in Vietnamese and Grammar Examples (ADR 0013,
+ * ADR 0016). Lessons of a level follow `position`, the order an Operator sets. Learners only ever
  * see published ones; the slug names the page of one.
  */
 export const grammarLesson = pgTable(
@@ -852,13 +852,15 @@ export const grammarLesson = pgTable(
   {
     id: uuid("id").primaryKey().defaultRandom(),
     slug: text("slug").notNull().unique(),
-    /** The grammar point, such as "Câu bị động cơ bản". */
+    /** What an Operator names it, such as "Câu bị động cơ bản". */
     title: text("title").notNull(),
     level: text("level", { enum: ["A1", "A2", "B1", "B2", "C1", "C2"] }).notNull(),
     position: integer("position").notNull(),
     state: text("state", { enum: ["draft", "published", "hidden"] }).notNull(),
     source: text("source", { enum: ["ai", "operator"] }).notNull(),
     explanation: text("explanation").notNull(),
+    /** The keys of the Grammar Points it teaches, from the fixed list in packages/core/src/grammar-point.ts. */
+    points: jsonb("points").$type<string[]>().notNull().default([]),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
     publishedAt: timestamp("published_at", { withTimezone: true }),
   },
