@@ -27,5 +27,119 @@
       "english": "She **might have missed** the train.",
       "vietnamese": "Có lẽ cô ấy đã lỡ chuyến tàu."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "She has worked all day. She ___ be tired.",
+      "options": [
+        "must",
+        "can't",
+        "mustn't",
+        "must to"
+      ],
+      "answer": 0,
+      "explanation": "Có căn cứ rõ nên gần như chắc chắn đúng: dùng must."
+    },
+    {
+      "kind": "choice",
+      "prompt": "He has just had a big lunch. He ___ be hungry.",
+      "options": [
+        "can't",
+        "mustn't",
+        "must",
+        "can't to"
+      ],
+      "answer": 0,
+      "explanation": "Gần như chắc chắn sai thì dùng can't. Mustn't nghĩa là cấm."
+    },
+    {
+      "kind": "gap",
+      "prompt": "The ground is wet. It must ___ last night. (rain)",
+      "answers": [
+        "have rained",
+        "have been raining"
+      ],
+      "explanation": "Suy đoán về quá khứ dùng must have + quá khứ phân từ."
+    },
+    {
+      "kind": "choice",
+      "prompt": "The house is dark. They might ___ to bed already.",
+      "options": [
+        "have gone",
+        "have went",
+        "had gone",
+        "gone"
+      ],
+      "answer": 0,
+      "explanation": "Sau might have là quá khứ phân từ: gone, không phải went."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Listen to that music! The neighbours must ___ a party. (have, việc đang diễn ra)",
+      "answers": [
+        "be having"
+      ],
+      "explanation": "Suy đoán việc đang diễn ra dùng must be + động từ-ing."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I'm not sure where Nam is. He ___ at work.",
+      "options": [
+        "might be",
+        "can be",
+        "must be",
+        "might to be"
+      ],
+      "answer": 0,
+      "explanation": "Đoán một khả năng, không chắc chắn, thì dùng might. Can không dùng để đoán một trường hợp cụ thể."
+    },
+    {
+      "kind": "gap",
+      "prompt": "I can't find my phone. I must ___ it on the bus. (leave)",
+      "answers": [
+        "have left"
+      ],
+      "explanation": "Suy đoán về việc đã qua dùng must have + quá khứ phân từ left."
+    },
+    {
+      "kind": "gap",
+      "prompt": "That man looks like Tom, but it ___ be him. Tom is in Japan now. (gần như chắc chắn sai)",
+      "answers": [
+        "can't",
+        "cannot",
+        "couldn't",
+        "could not"
+      ],
+      "explanation": "Gần như chắc chắn sai thì dùng can't hoặc couldn't."
+    },
+    {
+      "kind": "order",
+      "prompt": "Chắc hẳn cô ấy đã quên cuộc hẹn.",
+      "orders": [
+        [
+          "she",
+          "must",
+          "have",
+          "forgotten",
+          "the appointment"
+        ]
+      ],
+      "explanation": "Chắc hẳn đã là must have + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "prompt": "Không thể nào họ đã đọc hết cuốn sách.",
+      "orders": [
+        [
+          "they",
+          "can't",
+          "have",
+          "read",
+          "the whole book"
+        ]
+      ],
+      "explanation": "Không thể nào đã là can't have + quá khứ phân từ."
+    }
   ]
 }

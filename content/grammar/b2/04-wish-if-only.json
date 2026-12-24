@@ -27,5 +27,116 @@
       "english": "He **wishes** he **were** a bit taller.",
       "vietnamese": "Anh ấy ước mình cao hơn một chút."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "I walk to work every day. I wish I ___ a motorbike.",
+      "options": [
+        "had",
+        "have",
+        "will have",
+        "am having"
+      ],
+      "answer": 0,
+      "explanation": "Ước về hiện tại thì lùi về quá khứ đơn."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I wish I ___ so much money yesterday.",
+      "options": [
+        "hadn't spent",
+        "didn't spend",
+        "haven't spent",
+        "wouldn't spend"
+      ],
+      "answer": 0,
+      "explanation": "Tiếc về quá khứ thì dùng quá khứ hoàn thành."
+    },
+    {
+      "kind": "gap",
+      "prompt": "She wishes she ___ play the guitar. (can)",
+      "answers": [
+        "could"
+      ],
+      "explanation": "Ước có khả năng làm gì thì dùng wish + could."
+    },
+    {
+      "kind": "gap",
+      "prompt": "He wishes he ___ rich and famous. (be)",
+      "answers": [
+        "were",
+        "was"
+      ],
+      "explanation": "Ước về hiện tại lùi về quá khứ đơn. Were là cách trang trọng cho mọi chủ ngữ."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I ___ you will enjoy the trip.",
+      "options": [
+        "hope",
+        "wish",
+        "am wishing",
+        "would wish"
+      ],
+      "answer": 0,
+      "explanation": "Mong điều có thể xảy ra thì dùng hope, không dùng wish."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I wish you ___ so loudly. I can't hear the film.",
+      "options": [
+        "wouldn't talk",
+        "won't talk",
+        "don't talk",
+        "not talk"
+      ],
+      "answer": 0,
+      "explanation": "Phàn nàn, muốn người khác thay đổi thì dùng wish + would."
+    },
+    {
+      "kind": "gap",
+      "prompt": "I want to call her now. If only I ___ her number! (know)",
+      "answers": [
+        "knew"
+      ],
+      "explanation": "If only về hiện tại dùng quá khứ đơn."
+    },
+    {
+      "kind": "gap",
+      "prompt": "I failed the test last week. I wish I ___ harder. (study)",
+      "answers": [
+        "had studied"
+      ],
+      "explanation": "Tiếc về việc đã qua thì dùng had + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "prompt": "Cô ấy ước mình sống gần biển.",
+      "orders": [
+        [
+          "she wishes",
+          "she",
+          "lived",
+          "near the sea"
+        ]
+      ],
+      "explanation": "Ước về hiện tại nên động từ lùi về quá khứ đơn lived."
+    },
+    {
+      "kind": "order",
+      "prompt": "Giá mà tôi đã nghe lời mẹ!",
+      "orders": [
+        [
+          "if only",
+          "I",
+          "had",
+          "listened to",
+          "my mother"
+        ]
+      ],
+      "end": "!",
+      "explanation": "Tiếc về quá khứ: if only + quá khứ hoàn thành."
+    }
   ]
 }

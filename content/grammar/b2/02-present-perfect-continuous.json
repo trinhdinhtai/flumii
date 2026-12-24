@@ -27,5 +27,124 @@
       "english": "They **haven't been sleeping** well lately.",
       "vietnamese": "Dạo này họ ngủ không ngon."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "I ___ here for two hours, and the bus still hasn't come.",
+      "options": [
+        "have been waiting",
+        "am waiting",
+        "wait",
+        "have been wait"
+      ],
+      "answer": 0,
+      "explanation": "Việc kéo dài tới nay, có for, dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I ___ Mai since we were children.",
+      "options": [
+        "have known",
+        "have been knowing",
+        "am knowing",
+        "know"
+      ],
+      "answer": 0,
+      "explanation": "Know chỉ trạng thái nên dùng hiện tại hoàn thành, không dùng tiếp diễn."
+    },
+    {
+      "kind": "gap",
+      "prompt": "How long have you ___ Japanese? (learn, dạng tiếp diễn)",
+      "answers": [
+        "been learning"
+      ],
+      "explanation": "Nhấn mạnh quá trình bao lâu: have + been + động từ-ing."
+    },
+    {
+      "kind": "gap",
+      "prompt": "She ___ well lately. (not, sleep, dạng tiếp diễn)",
+      "answers": [
+        "hasn't been sleeping",
+        "has not been sleeping"
+      ],
+      "explanation": "Phủ định thêm not sau has: hasn't been + động từ-ing."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I ___ twelve emails so far today.",
+      "options": [
+        "have written",
+        "have been writing",
+        "am writing",
+        "have been written"
+      ],
+      "answer": 0,
+      "explanation": "Nói số lượng đã xong thì dùng hiện tại hoàn thành."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Your hands are dirty. ___ in the garden?",
+      "options": [
+        "Have you been working",
+        "Do you work",
+        "Have you been worked",
+        "Are you been working"
+      ],
+      "answer": 0,
+      "explanation": "Dấu hiệu nhìn thấy bây giờ là do một việc vừa kéo dài: have you been + động từ-ing."
+    },
+    {
+      "kind": "gap",
+      "prompt": "My brother ___ in that bank since May. (work, dạng tiếp diễn)",
+      "answers": [
+        "has been working"
+      ],
+      "explanation": "Since May cho biết việc kéo dài tới nay. My brother đi với has."
+    },
+    {
+      "kind": "gap",
+      "prompt": "The streets are wet. It ___ all morning. (rain, dạng tiếp diễn)",
+      "answers": [
+        "has been raining"
+      ],
+      "explanation": "It đi với has, rồi been + động từ-ing."
+    },
+    {
+      "kind": "order",
+      "prompt": "Cô ấy đã dạy ở đây được mười năm.",
+      "orders": [
+        [
+          "she",
+          "has",
+          "been",
+          "teaching here",
+          "for ten years"
+        ],
+        [
+          "for ten years",
+          "she",
+          "has",
+          "been",
+          "teaching here"
+        ]
+      ],
+      "explanation": "Has + been + động từ-ing, rồi for + khoảng thời gian."
+    },
+    {
+      "kind": "order",
+      "prompt": "Bạn đợi bao lâu rồi?",
+      "orders": [
+        [
+          "how long",
+          "have",
+          "you",
+          "been",
+          "waiting"
+        ]
+      ],
+      "end": "?",
+      "explanation": "How long đứng đầu, have đảo lên trước you."
+    }
   ]
 }
