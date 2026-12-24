@@ -117,6 +117,52 @@ describe("Editing a published Dictation Lesson", () => {
     ]);
   });
 
+  it("drops only the Grammar Highlights whose phrases are no longer in the line's new English", async () => {
+    const { core, operator, learnerId } = await withPublished();
+    await core.importDictationLessons(
+      [
+        {
+          source: "a.json",
+          content: {
+            collection: "truyen-ngan",
+            title: "Loài mới",
+            level: "B1",
+            lines: [
+              {
+                speaker: "Người kể",
+                voice: "female",
+                english: "So far they have been found here.",
+                vietnamese: "Đến nay chúng được tìm thấy ở đây.",
+                audio: "a.mp3",
+                grammarHighlights: [
+                  { point: "passive-voice", phrases: ["been found"], explanation: "Chúng được tìm thấy." },
+                  { point: "present-perfect", phrases: ["So far", "have"], explanation: "Tính đến nay." },
+                ],
+              },
+            ],
+          },
+        },
+      ],
+      "https://audio.example.com",
+    );
+    const stories = (await operator.getDictationCollection("truyen-ngan"))!;
+    const [{ id }] = await operator.listDictationLessons(stories.id);
+    const grammar = async () =>
+      (await core.openDictationLesson(learnerId, id))!.lines[0].grammar.map(({ name }) => name);
+
+    // A new translation alone keeps both.
+    await operator.editDictationLine(id, 0, line({ english: "So far they have been found here." }));
+    expect(await grammar()).toHaveLength(2);
+
+    await operator.editDictationLine(id, 0, line({ english: "So far, we have seen them here." }));
+    const kept = ["Thì hiện tại hoàn thành"];
+    expect(await grammar()).toEqual(kept);
+
+    // Dropped for good, not only out of sight.
+    await operator.editDictationLine(id, 0, line({ english: "So far they have been found here." }));
+    expect(await grammar()).toEqual(kept);
+  });
+
   it("refuses adding, removing and moving lines, published or hidden, but still lets a hidden lesson's line be fixed", async () => {
     const { operator, id } = await withPublished([line({ english: "One." }), line({ english: "Two." })]);
 

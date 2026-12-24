@@ -4,6 +4,7 @@ import type { CoreDeps, Db } from ".";
 import { tidyLine, tidyTitle } from "./content-text";
 import { DictationLineAudioError, speakDictationLine, TtsNotConfiguredError } from "./dictation-line-audio";
 import { dictationWords, findPhrase } from "./dictation-text";
+import { highlightsStillIn } from "./grammar-highlight";
 import { LEVELS, type Level } from "./passage";
 import { SONG_COLLECTION_SLUG, SongCollectionError } from "./song-lesson";
 import { songStartProblems } from "./song-timing";
@@ -300,7 +301,8 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
      * drops its audio. In a published or hidden Lesson the line is changed
      * in place and must keep its speaker, English and translation; new
      * English or voice gets new audio first, and a DictationLineAudioError
-     * leaves the line as it was.
+     * leaves the line as it was. Grammar Highlights whose phrases are no
+     * longer in its English are deleted; the others stay.
      */
     async editDictationLine(lessonId: string, position: number, input: DictationLineInput): Promise<void> {
       const line = checkLine(input);
@@ -315,7 +317,11 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
         // Audio says the English in the voice: change either and it is wrong.
         const heard = old.english === line.english && old.voice === line.voice;
         const changed = { ...old, ...line, ...(heard ? {} : { audioUk: null, audioUs: null }) };
-        lines[position] = { ...changed, pronunciations: wordsOf(changed.english, changed.pronunciations) };
+        lines[position] = {
+          ...changed,
+          pronunciations: wordsOf(changed.english, changed.pronunciations),
+          grammarHighlights: highlightsStillIn(changed.english, old.grammarHighlights),
+        };
       });
     },
 
@@ -624,6 +630,7 @@ async function savePublishedLine(
       vietnamese,
       acceptedSpellings,
       pronunciations: wordsOf(english, line.pronunciations ?? old.pronunciations),
+      grammarHighlights: highlightsStillIn(english, old.grammarHighlights),
       ...audio,
     })
     .where(
