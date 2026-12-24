@@ -158,7 +158,10 @@ function ExerciseView({
           {KIND_NOTES[exercise.kind] && ` · ${KIND_NOTES[exercise.kind]}`}
         </p>
         <h1 id="de-bai" className="text-2xl font-semibold tracking-tight text-pretty">
-          {exercise.kind === "gap" ? <GapPrompt exercise={exercise} /> : exercise.prompt}
+          <Prompt
+            text={exercise.prompt}
+            filled={exercise.kind === "gap" && exercise.answered ? shownAnswer(exercise.answered) : null}
+          />
         </h1>
       </div>
 
@@ -257,18 +260,19 @@ function ChoiceOptions({
   );
 }
 
-/** The prompt of a gap exercise, its gap left open, then filled once answered: with what was typed when right, else the answer. */
-function GapPrompt({ exercise }: { exercise: GapExercise }) {
-  const parts = gapParts(exercise.prompt);
-  if (!parts) return exercise.prompt;
-  const { answered } = exercise;
+/**
+ * A prompt, its gap a plain line of one length, so it does not hint at how
+ * many letters go in it; a gap exercise's is `filled` once answered, with
+ * what was typed when right, else the answer.
+ */
+function Prompt({ text, filled }: { text: string; filled: string | null }) {
+  const parts = gapParts(text);
+  if (!parts) return text;
   return (
     <>
       {parts.before}
-      {answered ? (
-        <span className="rounded-md bg-emerald-500/15 px-1.5 text-emerald-700 dark:text-emerald-400">
-          {shownAnswer(answered)}
-        </span>
+      {filled !== null ? (
+        <span className="rounded-md bg-emerald-500/15 px-1.5 text-emerald-700 dark:text-emerald-400">{filled}</span>
       ) : (
         <>
           <span aria-hidden className="inline-block w-20 border-b-2 border-foreground/40 align-baseline">
