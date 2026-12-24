@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useEffectEvent, useRef, useState } from "react";
+import { useCallback, useEffect, useEffectEvent, useRef, useState } from "react";
 import { Play, Square, TriangleAlert } from "lucide-react";
 import { Alert, AlertAction, AlertDescription } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
@@ -8,9 +8,10 @@ import { Label } from "@/components/ui/label";
 import { Separator } from "@/components/ui/separator";
 import { Switch } from "@/components/ui/switch";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import type { DictationLineToStudy } from "@flumii/core";
+import type { Accent, DictationLineToStudy } from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { setDictationSetting, useDictationSetting } from "./dictation-settings";
+import { SaidLine } from "./said-line";
 import type { LineSound, SongClip } from "./song-clip";
 
 /** The line being played, and whether the ones after it follow. */
@@ -19,7 +20,8 @@ type Playing = { index: number; through: boolean };
 /**
  * Every line of a Dictation Lesson, to hear one by one or one after another.
  * A line not finished shows only its number and speaker, so listening here
- * gives no answer away; a finished one shows its words and translation.
+ * gives no answer away; a finished one shows its words, each to press as in
+ * Từng câu, and its translation.
  * A song is heard from `song`'s video: Nghe cả bài plays the video on from
  * the first line, marking the line being sung.
  */
@@ -27,22 +29,30 @@ export function WholeLesson({
   lines,
   finished,
   song,
+  accent,
 }: {
   lines: DictationLineToStudy[];
   /** The lines that show in full. */
   finished: ReadonlySet<number>;
   song: SongClip | null;
+  /** The accent the Learner chose. */
+  accent: Accent;
 }) {
   const [playing, setPlaying] = useState<Playing | null>(null);
   /** The line whose audio would not load, to try again as it was played. */
   const [failed, setFailed] = useState<Playing | null>(null);
   /** Whether the browser would not play a song until the Learner touches its video. */
   const [blocked, setBlocked] = useState(false);
+  /** How many words show what there is on them: two for a moment, going from one to another. */
+  const [lookUps, setLookUps] = useState(0);
+  const onLookUp = useCallback((shows: boolean) => setLookUps((count) => count + (shows ? 1 : -1)), []);
   const repeat = useDictationSetting("repeat-lesson");
   const follow = useDictationSetting("follow-line");
   // One player for every line: a phone lets it go on to the next once a tap has played it.
   const player = useRef<HTMLAudioElement>(null);
   const items = useRef<(HTMLLIElement | null)[]>([]);
+  /** The line last brought into sight, which the Learner may have scrolled away from since. */
+  const scrolledTo = useRef<number | null>(null);
 
   function play(next: Playing) {
     const sound: LineSound | null = song ?? player.current;
@@ -118,13 +128,20 @@ export function WholeLesson({
     return () => listeners.forEach(([event, listener]) => sound.removeEventListener(event, listener));
   }, [song]);
 
-  // The line being played, kept in sight.
+  // The line being played, kept in sight; but a word being looked up stays
+  // where it is, and a line gone on to meanwhile is caught up with after.
   const index = playing?.index;
+  const lookingUp = lookUps > 0;
   useEffect(() => {
-    if (index === undefined || !follow) return;
+    if (index === undefined || !follow) {
+      scrolledTo.current = null;
+      return;
+    }
+    if (lookingUp || scrolledTo.current === index) return;
+    scrolledTo.current = index;
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     items.current[index]?.scrollIntoView({ block: "nearest", behavior: still ? "auto" : "smooth" });
-  }, [index, follow]);
+  }, [index, follow, lookingUp]);
 
   // Back on Từng câu, or out of the lesson, nothing goes on playing here.
   useEffect(() => {
@@ -208,7 +225,7 @@ export function WholeLesson({
                 <TooltipContent>{current ? "Dừng" : "Nghe câu này"}</TooltipContent>
               </Tooltip>
               <div className="flex min-w-0 flex-1 flex-col gap-0.5 pt-0.5">
-                <p className="flex h-5 items-center gap-2 text-sm text-muted-foreground">
+                <div className="flex h-5 items-center gap-2 text-sm text-muted-foreground">
                   <span className="tabular-nums">Câu {i + 1}</span>
                   {/* A line of a song has no speaker. */}
                   {line.speaker && (
@@ -220,12 +237,17 @@ export function WholeLesson({
                       </span>
                     </>
                   )}
-                </p>
+                </div>
                 {shown ? (
                   <>
-                    <p lang="en" className="text-base font-medium text-pretty">
-                      {line.english}
-                    </p>
+                    <SaidLine
+                      english={line.english}
+                      pronunciations={line.pronunciations}
+                      accent={accent}
+                      oneAccent={song !== null}
+                      size="text"
+                      onLookUp={onLookUp}
+                    />
                     <p className="text-sm text-muted-foreground text-pretty">{line.vietnamese}</p>
                   </>
                 ) : (

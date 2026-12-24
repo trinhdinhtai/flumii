@@ -1,6 +1,6 @@
 "use client";
 
-import type { ReactNode, RefObject } from "react";
+import { Fragment, memo, useEffect, useRef, type ReactNode, type RefObject } from "react";
 import { Volume2 } from "lucide-react";
 import { ACCENTS } from "@/app/ipa";
 import { playAudio } from "@/components/word-audio-button";
@@ -21,76 +21,114 @@ import { cn } from "@/lib/utils";
 import { keepFocus } from "./keep-focus";
 import { WordMeanings } from "./word-meanings";
 
+/** How a line and its words are set: `large` on its own, as in Từng câu, or `text` among others, as in Cả bài. */
+const SIZES = {
+  large: {
+    line: "flex max-w-2xl flex-wrap justify-center gap-x-0.5 gap-y-2",
+    word: "px-1.5 text-2xl font-semibold tracking-tight sm:text-3xl",
+    pressed: "decoration-2 underline-offset-6",
+  },
+  text: {
+    line: "text-base font-medium text-pretty",
+    word: "",
+    // A little larger to press than it looks, without moving the text.
+    pressed: "-m-0.5 p-0.5 underline-offset-4",
+  },
+};
+
 /**
- * The line as written, large. Its words are underlined with dots: pressing
+ * The line as written, set in `size`. Its words are underlined with dots: pressing
  * one says it in `accent` and opens how it is said in both accents, in IPA,
  * each to hear, and what it means. A number in digits is only said, and one
  * without a pronunciation cannot be pressed. Read out, it is the line alone,
  * then a button for each word.
+ *
+ * Kept as it is while its props are: a lesson has hundreds of words, too many
+ * to render again each time Cả bài goes on to another line.
  */
-export function SaidLine({
+export const SaidLine = memo(function SaidLine({
   english,
   pronunciations,
   accent,
   oneAccent,
+  size,
   answer,
+  onLookUp,
 }: {
   english: string;
   pronunciations: DictationLineToStudy["pronunciations"];
   accent: Accent;
   /** Whether only `accent` shows, unnamed: a song is sung in one, not read out in either (ADR 0009). */
   oneAccent: boolean;
-  /** Where focus goes back to, so Enter still goes on to the next line. */
-  answer: RefObject<HTMLTextAreaElement | null>;
+  size: keyof typeof SIZES;
+  /** Where focus goes back to, so Enter still goes on to the next line; the word pressed when left out. */
+  answer?: RefObject<HTMLTextAreaElement | null>;
+  /** Called as what there is on a word shows, and again once it is gone. Never a new function, or the line renders again. */
+  onLookUp?: (shows: boolean) => void;
 }) {
-  const text = "text-2xl font-semibold tracking-tight sm:text-3xl";
-  // A word keeps the punctuation beside it, as "snow." does.
+  const styles = SIZES[size];
+  // A word keeps the punctuation beside it, as "snow." does. The space after
+  // each is where a line set as text wraps; the large one does without.
   const words = english.split(/\s+/).filter(Boolean);
   return (
-    <p lang="en" className="flex max-w-2xl flex-wrap justify-center gap-x-0.5 gap-y-2">
+    <p lang="en" className={styles.line}>
       <span className="sr-only">{english}</span>
       {words.map((word, i) => {
         const parts = dictationWords(word).flatMap((part) => pronunciations[part] ?? []);
         const hasMeaning = pressedText(word) !== "";
         if (parts.length === 0 && !hasMeaning) {
           return (
-            <span key={i} aria-hidden className={cn(text, "px-1.5")}>
-              {word}
-            </span>
+            <Fragment key={i}>
+              <span aria-hidden className={styles.word}>
+                {word}
+              </span>{" "}
+            </Fragment>
           );
         }
         // A word written as two, as "well-known", has no one file to play.
         const audio = (shown: Accent) => (parts.length === 1 ? parts[0][shown].audio : null);
         const bare = bareWord(word);
         return (
-          <PressedWord
-            key={i}
-            bare={bare}
-            label={`${hasMeaning ? "Tra" : "Cách đọc"} từ ${bare}`}
-            className={cn(
-              text,
-              "cursor-pointer rounded-md px-1.5 underline decoration-muted-foreground/60 decoration-dotted decoration-2 underline-offset-6 transition-colors hover:bg-muted hover:text-primary focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none data-popup-open:bg-muted data-popup-open:text-primary",
-            )}
-            onPress={() => {
-              const url = audio(accent);
-              if (url) playAudio(url);
-            }}
-            answer={answer}
-            about={
-              <>
-                {parts.length > 0 && (
-                  <Pronunciations bare={bare} parts={parts} audio={audio} accent={accent} oneAccent={oneAccent} />
-                )}
-                {hasMeaning && <WordMeanings word={word} />}
-              </>
-            }
-          >
-            {word}
-          </PressedWord>
+          <Fragment key={i}>
+            <PressedWord
+              bare={bare}
+              label={`${hasMeaning ? "Tra" : "Cách đọc"} từ ${bare}`}
+              className={cn(
+                styles.word,
+                styles.pressed,
+                "cursor-pointer rounded-md underline decoration-muted-foreground/60 decoration-dotted transition-colors hover:bg-muted hover:text-primary focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none data-popup-open:bg-muted data-popup-open:text-primary",
+              )}
+              onPress={() => {
+                const url = audio(accent);
+                if (url) playAudio(url);
+              }}
+              answer={answer}
+              about={
+                <>
+                  {onLookUp && <WhileShown onChange={onLookUp} />}
+                  {parts.length > 0 && (
+                    <Pronunciations bare={bare} parts={parts} audio={audio} accent={accent} oneAccent={oneAccent} />
+                  )}
+                  {hasMeaning && <WordMeanings word={word} />}
+                </>
+              }
+            >
+              {word}
+            </PressedWord>{" "}
+          </Fragment>
         );
       })}
     </p>
   );
+});
+
+/** Tells `onChange` as it shows and as it goes, however that comes about. */
+function WhileShown({ onChange }: { onChange: (shows: boolean) => void }) {
+  useEffect(() => {
+    onChange(true);
+    return () => onChange(false);
+  }, [onChange]);
+  return null;
 }
 
 /** How a word is said, in IPA and to hear: in `accent` first, then the other unless `oneAccent`. */
@@ -164,13 +202,15 @@ function PressedWord({
   label: string;
   className: string;
   onPress: () => void;
-  /** Where focus goes back to. */
-  answer: RefObject<HTMLTextAreaElement | null>;
+  /** Where focus goes back to; this word when left out. */
+  answer?: RefObject<HTMLTextAreaElement | null>;
   about: ReactNode;
   children: string;
 }) {
   const touch = useTouchLayout();
+  const pressed = useRef<HTMLButtonElement>(null);
   const trigger = {
+    ref: pressed,
     "aria-label": label,
     className,
     onMouseDown: keepFocus,
@@ -181,7 +221,7 @@ function PressedWord({
     return (
       <Drawer showSwipeHandle>
         <DrawerTrigger {...trigger}>{children}</DrawerTrigger>
-        <DrawerContent finalFocus={answer}>
+        <DrawerContent finalFocus={answer ?? pressed}>
           <DrawerHeader>
             <DrawerTitle lang="en" className="text-xl font-semibold">
               {bare}
@@ -198,7 +238,7 @@ function PressedWord({
   return (
     <Popover>
       <PopoverTrigger {...trigger}>{children}</PopoverTrigger>
-      <PopoverContent initialFocus={false} finalFocus={answer} className="gap-2 p-3">
+      <PopoverContent initialFocus={false} finalFocus={answer ?? pressed} className="gap-2 p-3">
         <PopoverTitle className="text-base font-semibold" lang="en">
           {bare}
         </PopoverTitle>

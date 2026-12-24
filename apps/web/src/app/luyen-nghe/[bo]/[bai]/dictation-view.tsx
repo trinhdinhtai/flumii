@@ -348,7 +348,7 @@ export function DictationView({
         </TabsList>
 
         <TabsContent value="ca-bai" className="text-base">
-          <WholeLesson lines={lines} finished={done} song={song} />
+          <WholeLesson lines={lines} finished={done} song={song} accent={lesson.accent} />
         </TabsContent>
 
         <TabsContent value="tung-cau" className="flex flex-col gap-4 text-base">
@@ -502,6 +502,7 @@ export function DictationView({
                         pronunciations={line.pronunciations}
                         accent={lesson.accent}
                         oneAccent={song !== null}
+                        size="large"
                         answer={input}
                       />
                       <p className="text-lg text-muted-foreground text-balance">{line.vietnamese}</p>
