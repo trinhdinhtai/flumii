@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { newWordTerm } from ".";
 import { courseFile, createTestCore, deckFile as deck, wordInput } from "./testing";
 
 const now = new Date("2026-12-16T01:00:00Z");
@@ -466,5 +467,40 @@ describe("A pressed word made of several", () => {
       { text: "known", words: ["known (n)"] },
     ]);
     expect(await pressed("Covid-19")).toEqual([{ text: "covid", words: ["covid (n)"] }]);
+  });
+});
+
+describe("The term a pressed word is added as", () => {
+  /** The term for `part`, else the whole, of the `at`-th word of `line`. */
+  const termOf = (line: string, at: number, part?: string) =>
+    newWordTerm(line.split(" "), at, part ?? line.split(" ")[at].toLowerCase().replace(/[^\p{L}'-]/gu, ""));
+
+  it("is in lower case when only the start of a sentence gives it a capital", () => {
+    expect(termOf("Snow fell all night.", 0)).toBe("snow");
+    expect(termOf("It fell. Snow is cold.", 2)).toBe("snow");
+    expect(termOf("“Really? Snow?”", 0)).toBe("really");
+    expect(termOf("“Really? Snow?”", 1)).toBe("snow");
+    expect(termOf('She said, "Snow is cold."', 2)).toBe("snow");
+    expect(termOf("- Snow is cold.", 1)).toBe("snow");
+    expect(termOf("So was I. It's great value.", 3, "it")).toBe("it");
+    expect(termOf("Come at 5 p.m. The door is open.", 4)).toBe("the");
+  });
+
+  it("keeps a capital the word has anywhere", () => {
+    expect(termOf("We met Tom on Monday.", 2)).toBe("Tom");
+    expect(termOf("We met Tom on Monday.", 4)).toBe("Monday");
+    expect(termOf("Ask Dr. Smith.", 2)).toBe("Smith");
+    expect(termOf("Ask J. Smith.", 2)).toBe("Smith");
+    expect(termOf("NASA sent it.", 0)).toBe("NASA");
+    expect(termOf("I know.", 0)).toBe("I");
+    expect(termOf("A dog barked.", 0)).toBe("a");
+  });
+
+  it("is the part pressed, without what stands around it", () => {
+    expect(termOf("We saw Tom's, too.", 2, "tom")).toBe("Tom");
+    expect(termOf("I'll go.", 0, "i")).toBe("I");
+    expect(termOf("I'll go.", 0, "will")).toBe("will");
+    expect(termOf("Anglo-American trade grew.", 0, "american")).toBe("American");
+    expect(termOf("Come at six o’clock.", 3, "o'clock")).toBe("o'clock");
   });
 });

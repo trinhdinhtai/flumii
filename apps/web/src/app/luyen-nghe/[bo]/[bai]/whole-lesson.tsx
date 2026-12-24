@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useEffectEvent, useRef, useState } from "react";
 import { Play, Square, TriangleAlert } from "lucide-react";
+import { useNewWord } from "@/app/new-word-context";
 import { Alert, AlertAction, AlertDescription } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
@@ -46,6 +47,7 @@ export function WholeLesson({
   /** How many words show what there is on them: two for a moment, going from one to another. */
   const [lookUps, setLookUps] = useState(0);
   const onLookUp = useCallback((shows: boolean) => setLookUps((count) => count + (shows ? 1 : -1)), []);
+  const { addingWord } = useNewWord();
   const repeat = useDictationSetting("repeat-lesson");
   const follow = useDictationSetting("follow-line");
   // One player for every line: a phone lets it go on to the next once a tap has played it.
@@ -128,10 +130,10 @@ export function WholeLesson({
     return () => listeners.forEach(([event, listener]) => sound.removeEventListener(event, listener));
   }, [song]);
 
-  // The line being played, kept in sight; but a word being looked up stays
-  // where it is, and a line gone on to meanwhile is caught up with after.
+  // The line being played, kept in sight; but a word being looked up or added
+  // stays where it is, and a line gone on to meanwhile is caught up with after.
   const index = playing?.index;
-  const lookingUp = lookUps > 0;
+  const lookingUp = lookUps > 0 || addingWord;
   useEffect(() => {
     if (index === undefined || !follow) {
       scrolledTo.current = null;
@@ -242,6 +244,7 @@ export function WholeLesson({
                   <>
                     <SaidLine
                       english={line.english}
+                      vietnamese={line.vietnamese}
                       pronunciations={line.pronunciations}
                       accent={accent}
                       oneAccent={song !== null}

@@ -52,7 +52,8 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
-import { useDictionary } from "@/app/dictionary-context";
+import { useOpenDictionary } from "@/app/dictionary-context";
+import { useNewWord, type NewWord } from "@/app/new-word-context";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import {
   DEFINITION_MAX_LENGTH,
@@ -96,9 +97,8 @@ const FIELDS = [
   "definitionTranslation",
 ] as const satisfies (keyof PersonalWordInput)[];
 
-/** What stands in the form's fields now. */
-function fieldsOf(form: HTMLFormElement) {
-  const data = new FormData(form);
+/** What the form's fields hold in `data`. */
+function fieldsOf(data: FormData) {
   return Object.fromEntries(
     FIELDS.map((name) => [name, String(data.get(name) ?? "")]),
   ) as Required<PersonalWordInput>;
@@ -114,6 +114,9 @@ const AS_TYPED = {
   autoComplete: "off",
   spellCheck: false,
 } as const;
+
+/** Said when a save got no answer, as offline: left to throw, it would take the page down, and what is written with it. */
+const NOT_SAVED = "Chưa lưu được từ. Hãy kiểm tra kết nối mạng rồi thử lại.";
 
 type WordAction = (
   previous: PersonalWordFormState,
@@ -138,7 +141,8 @@ export function AddWordButtons(
 ) {
   const { listId, lists, primary = false } = props;
   const [open, setOpen] = useState(false);
-  const { openDictionary, canDraftWords } = useDictionary();
+  const openDictionary = useOpenDictionary();
+  const { canDraftWords } = useNewWord();
   const buttons = (
     <>
       <Button variant={primary ? "default" : "outline"} size="lg" onClick={openDictionary}>
@@ -182,22 +186,20 @@ export function AddWordButtons(
 }
 
 /**
- * The form to write a Personal Word `term` into a list the Learner picks
- * from `lists`, "Đã lưu" first: opened from the Dictionary. With `draft`,
- * AI drafts the term as it opens.
+ * The form to write the Personal Word `word` into a list the Learner picks
+ * from `lists`, "Đã lưu" first: opened from the Dictionary, or from a word
+ * pressed in a Dictation Line. With `word.draft`, AI drafts it as it opens.
  */
 export function NewWordDialog({
   open,
   onOpenChange,
-  term,
-  draft,
+  word: { draft, returnTo, ...initial },
   lists,
   canDraft,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
-  term: string;
-  draft: boolean;
+  word: NewWord;
   lists: WordListSummary[] | null;
   canDraft: boolean;
 }) {
@@ -214,7 +216,8 @@ export function NewWordDialog({
         addPersonalWordAction(String(formData.get("listId")), previous, formData)
       }
       lists={lists ?? undefined}
-      initialTerm={term}
+      initial={initial}
+      finalFocus={returnTo}
       canDraft={canDraft}
       draftOnOpen={draft && canDraft}
     />
@@ -230,12 +233,15 @@ function PersonalWordDialog({
   open,
   onOpenChange,
   loading,
+  finalFocus,
   ...form
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   /** Shown in place of the form while what it needs is on its way. */
   loading?: string;
+  /** Where focus goes as it closes; what had it before when left out. */
+  finalFocus?: React.RefObject<HTMLElement | null>;
 } & Omit<React.ComponentProps<typeof PersonalWordForm>, "onWritten" | "onDone">) {
   const [written, setWritten] = useState(false);
   const [asking, setAsking] = useState(false);
@@ -257,7 +263,7 @@ function PersonalWordDialog({
         setTimeout(() => setAsking(true));
       }}
     >
-      <ResponsiveDialogContent className="sm:max-w-lg">
+      <ResponsiveDialogContent finalFocus={finalFocus} className="sm:max-w-lg">
         {/* Mounted only while open, so each opening starts afresh. */}
         {loading ? (
           <ResponsiveDialogHeader>
@@ -469,7 +475,7 @@ function PersonalWordForm({
   action,
   saveExistingTo,
   lists,
-  initialTerm,
+  initial,
   canDraft = false,
   draftOnOpen = false,
   onWritten,
@@ -483,7 +489,8 @@ function PersonalWordForm({
   saveExistingTo?: string;
   /** The lists to pick from, sent as `listId`; "Đã lưu" is picked first. */
   lists?: WordListSummary[];
-  initialTerm?: string;
+  /** What to start a new Word with. */
+  initial?: Pick<PersonalWordInput, "term" | "example" | "exampleTranslation">;
   canDraft?: boolean;
   draftOnOpen?: boolean;
   /** Something was typed, picked or drafted. */
@@ -499,7 +506,9 @@ function PersonalWordForm({
   const [outdated, setOutdated] = useState(false);
   const [state, formAction, pending] = useActionState(
     async (previous: PersonalWordFormState, formData: FormData) => {
-      const next = await action(previous, formData);
+      const next = await action(previous, formData).catch(
+        (): PersonalWordFormState => ({ error: NOT_SAVED, values: fieldsOf(formData) }),
+      );
       if (!next.error) onDone();
       else setFilled(null);
       setOutdated(false);
@@ -541,7 +550,7 @@ function PersonalWordForm({
    */
   function takeDrafts(drafts: WordDraft[]) {
     if (!form.current) return;
-    const now = fieldsOf(form.current);
+    const now = fieldsOf(new FormData(form.current));
     const draft = drafts.find((d) => d.partOfSpeech === now.partOfSpeech) ?? drafts[0];
     const term = draft.term.toLowerCase();
     if (draftedTerm.current !== null && draftedTerm.current !== term) typed.current.clear();
@@ -553,13 +562,15 @@ function PersonalWordForm({
         next[name] = now[name];
       }
     }
+    // The example the Learner wrote keeps its own translation: the draft's is of another sentence.
+    if (typed.current.has("example") && now.example) next.exampleTranslation = now.exampleTranslation;
     setPicked(draft.partOfSpeech);
     fill(next);
   }
 
   /** Changes to another draft; coming back finds this one as it was left. */
   function pickDraft(draft: WordDraft) {
-    if (form.current && picked) changed.current.set(picked, fieldsOf(form.current));
+    if (form.current && picked) changed.current.set(picked, fieldsOf(new FormData(form.current)));
     setPicked(draft.partOfSpeech);
     fill(changed.current.get(draft.partOfSpeech) ?? draft);
   }
@@ -569,7 +580,7 @@ function PersonalWordForm({
   const saveTo = lists ? listId : saveExistingTo;
   // React empties the form after each send; an error shows what was sent again.
   const values: PersonalWordInput | undefined =
-    filled ?? state.values ?? word ?? (initialTerm ? { term: initialTerm, partOfSpeech: "", meaning: "" } : undefined);
+    filled ?? state.values ?? word ?? (initial && { partOfSpeech: "", meaning: "", ...initial });
 
   const errorOf = (name: RequiredField) => (missing.includes(name) ? REQUIRED[name] : undefined);
 
@@ -593,7 +604,7 @@ function PersonalWordForm({
 
   function saveExisting(wordId: string, listId: string) {
     startSaving(async () => {
-      const result = await setWordSavedAction(wordId, listId, true);
+      const result = await setWordSavedAction(wordId, listId, true).catch(() => ({ error: NOT_SAVED }));
       setSaveError(result.error);
       if (!result.error) onDone();
     });
@@ -866,7 +877,7 @@ function useWordDrafter(
         if (live && left !== null) setRemaining((known) => known ?? left);
       })
       .catch(() => {});
-    // The Learner asked for it in the Dictionary, which opened this form.
+    // The Learner asked for it where they opened this form.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     if (draftOnOpen) draft();
     return () => {
