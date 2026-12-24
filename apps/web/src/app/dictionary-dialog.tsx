@@ -2,7 +2,7 @@
 
 import { use, useCallback, useEffect, useState, type ReactNode } from "react";
 import { Search } from "lucide-react";
-import type { DictionaryWord, WordListSummary } from "@flumii/core";
+import type { DictionaryWord } from "@flumii/core";
 import { Button } from "@/components/ui/button";
 import { CommandDialog } from "@/components/ui/command";
 import {
@@ -18,7 +18,8 @@ import { WordSearch } from "@/components/word-search";
 import { useTouchLayout } from "@/hooks/use-touch-layout";
 import { DictionaryContext, useOpenDictionary } from "@/app/dictionary-context";
 import { NewWordDialog } from "@/app/tu-vung/personal-word-controls";
-import { SaveWordMenu } from "@/app/tu-vung/word-list-controls";
+import { SaveFoundWord } from "@/app/save-found-word";
+import { useWordLists } from "@/app/use-word-lists";
 
 /**
  * The Dictionary (Từ điển), over whatever page the Learner is on: opened by
@@ -157,19 +158,7 @@ function Dictionary({ listClassName }: { listClassName?: string }) {
 
   const saveMenu = useCallback(
     (word: DictionaryWord, update: (word: DictionaryWord) => void) =>
-      lists && (
-        <SaveWordMenu
-          word={word}
-          lists={lists}
-          holding={word.listIds}
-          onSaved={(listId, into) => {
-            const others = word.listIds.filter((id) => id !== listId);
-            update({ ...word, listIds: into ? [...others, listId] : others });
-            // A list made just now has to be fetched for its name.
-            if (!lists.some((list) => list.id === listId)) void reload();
-          }}
-        />
-      ),
+      lists && <SaveFoundWord word={word} lists={lists} reload={reload} update={update} />,
     [lists, reload],
   );
 
@@ -186,19 +175,4 @@ function Dictionary({ listClassName }: { listClassName?: string }) {
 /** What the provider around offers. */
 function useDictionaryActions() {
   return use(DictionaryContext);
-}
-
-/** The Learner's Word Lists, null until they are here. */
-function useWordLists() {
-  const [lists, setLists] = useState<WordListSummary[] | null>(null);
-  const reload = useCallback(async () => {
-    const response = await fetch("/api/tu-dien/so-tay").catch(() => null);
-    if (response?.ok) setLists(await response.json());
-  }, []);
-  useEffect(() => {
-    // Set only once the answer is here, not in the effect itself.
-    // eslint-disable-next-line react-hooks/set-state-in-effect
-    void reload();
-  }, [reload]);
-  return { lists, reload };
 }
