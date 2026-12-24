@@ -1,7 +1,8 @@
 /**
  * Imports every Grammar Lesson file in content/grammar/, at any depth and
- * in the order of their paths, into DATABASE_URL. Only creates lessons
- * their level does not have yet: see importGrammarLessons in
+ * in the order of their paths, into DATABASE_URL. Creates the lessons
+ * their level does not have yet, and gives those it has their Grammar
+ * Points when they have none: see importGrammarLessons in
  * packages/core/src/grammar-import.ts. With GOOGLE_TTS_API_KEY and R2 set, it makes
  * each new lesson's audio and publishes it; without them the lessons stay
  * drafts. Run again to finish any left as drafts.
@@ -13,9 +14,13 @@
  *   {
  *     "title": "Động từ to be",
  *     "level": "A1",
+ *     "points": ["to-be"],
  *     "explanation": "Động từ **to be** có ba dạng ở hiện tại…\n\nĐoạn sau…",
  *     "examples": [{ "english": "I **am** a student.", "vietnamese": "Tôi là học sinh." }]
  *   }
+ *
+ * `points` are the keys of the Grammar Points it teaches, one or more from
+ * packages/core/src/grammar-point.ts.
  */
 import "dotenv/config";
 import { readdir, readFile } from "node:fs/promises";
@@ -57,9 +62,9 @@ async function main() {
   const client = postgres(process.env.DATABASE_URL, { max: 1 });
   try {
     const core = createCore({ db: drizzle({ client, schema }), clock: { now: () => new Date() }, wordAudio });
-    const { created, published, unpublished } = await core.importGrammarLessons(files);
+    const { created, published, givenPoints, unpublished } = await core.importGrammarLessons(files);
     console.log(
-      `Read ${files.length} Grammar Lesson file(s): ${created.length} created, ${published.length} published, ${unpublished.length} still drafts`,
+      `Read ${files.length} Grammar Lesson file(s): ${created.length} created, ${published.length} published, ${givenPoints.length} given Grammar Points, ${unpublished.length} still drafts`,
     );
     for (const { lesson, reasons } of unpublished) {
       console.warn(`  ${lesson}: ${reasons.map((r) => JSON.stringify(r)).join(", ")}`);

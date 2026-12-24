@@ -14,6 +14,12 @@
 
 Thứ tự là Định nghĩa, Cấu trúc, Cách dùng, Lỗi hay gặp. Bài nào cần thêm một phần riêng thì đặt nó trước Lỗi hay gặp.
 
+## Điểm ngữ pháp bài dạy
+
+Mỗi bài ghi các Grammar Point nó dạy, một hoặc vài điểm gần nhau. Trong trình soạn là ô "Bài này dạy điểm nào"; trong file là `points`, ví dụ `"points": ["first-conditional", "second-conditional"]`. Mã lấy từ danh mục ở `packages/core/src/grammar-point.ts`; script từ chối file không có điểm nào hoặc có mã ngoài danh mục.
+
+Chỉ ghi điểm mà bài có giải thích cách dùng, không ghi điểm chỉ xuất hiện trong câu ví dụ. Bài đã có trong database chỉ nhận `points` từ file khi chưa có điểm nào; sau đó Operator sửa trong ứng dụng.
+
 ## Cú pháp trong phần giải thích
 
 | Viết | Hiện thành |

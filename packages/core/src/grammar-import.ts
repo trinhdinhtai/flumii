@@ -1,8 +1,16 @@
+import { and, eq, sql } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
 import { tidyTitle } from "./content-text";
 import type { ContentFile } from "./curated-deck-file";
-import { GRAMMAR_LEVELS, grammarLessonEditing, type GrammarLevel, type GrammarPublishBlocker } from "./grammar-lesson";
+import {
+  checkPoints,
+  GRAMMAR_LEVELS,
+  grammarLessonEditing,
+  type GrammarLevel,
+  type GrammarPublishBlocker,
+} from "./grammar-lesson";
+import { isGrammarPointKey, type GrammarPointKey } from "./grammar-point";
 import { exampleParts } from "./grammar-text";
 
 /** Thrown, with nothing imported, when any Grammar Lesson file is wrong. */
@@ -19,6 +27,8 @@ export type GrammarImportSummary = {
   created: string[];
   /** Lessons it published, new or left as drafts by an earlier run. */
   published: string[];
+  /** Lessons already there that had no Grammar Point, and were given those of their file. */
+  givenPoints: string[];
   /** Lessons that stay drafts, with why: most often audio that could not be made. */
   unpublished: { lesson: string; reasons: GrammarPublishBlocker[] }[];
 };
@@ -26,6 +36,7 @@ export type GrammarImportSummary = {
 type LessonFile = {
   title: string;
   level: GrammarLevel;
+  points: GrammarPointKey[];
   explanation: string;
   examples: { english: string; vietnamese: string }[];
 };
@@ -48,10 +59,18 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
       problem("", "must be an object");
       continue;
     }
-    const { title, level, explanation, examples } = content;
+    const { title, level, points, explanation, examples } = content;
     const before = problems.length;
     if (!isText(title)) problem("title", "must not be blank");
     if (!GRAMMAR_LEVELS.includes(level as GrammarLevel)) problem("level", `must be one of ${GRAMMAR_LEVELS.join(", ")}`);
+    if (!Array.isArray(points) || points.length === 0) {
+      problem("points", "must be a list of at least one Grammar Point");
+    } else {
+      points.forEach((key, i) => {
+        if (isGrammarPointKey(key)) return;
+        problem(`points[${i}]`, `no Grammar Point ${JSON.stringify(key)} in packages/core/src/grammar-point.ts`);
+      });
+    }
     if (!isText(explanation)) problem("explanation", "must not be blank");
     if (!Array.isArray(examples) || examples.length === 0) {
       problem("examples", "must be a list of at least one example");
@@ -85,7 +104,8 @@ export function grammarImport(deps: CoreDeps) {
      * of the same title yet, at the end of its level in the order of
      * `files`. Then makes the audio of every one still a draft and
      * publishes it, so a run left short of audio is finished by running
-     * again. Lessons already published or hidden are left as they are.
+     * again. A lesson already there, in any state, is given the Grammar
+     * Points of its file when it has none, and is otherwise left as it is.
      * Throws GrammarImportValidationError, with nothing imported, when any
      * file is wrong.
      */
@@ -95,7 +115,7 @@ export function grammarImport(deps: CoreDeps) {
       if (problems.length > 0) throw new GrammarImportValidationError(problems);
 
       const editing = grammarLessonEditing(deps);
-      const summary: GrammarImportSummary = { created: [], published: [], unpublished: [] };
+      const summary: GrammarImportSummary = { created: [], published: [], givenPoints: [], unpublished: [] };
       // Lowercased here, not by the database: under its "C" collation lower()
       // leaves "Đ" as it is.
       const existing = new Map(
@@ -120,6 +140,13 @@ export function grammarImport(deps: CoreDeps) {
           await editing.saveGrammarLesson(id, lesson);
           summary.created.push(name);
           found = { id, title, level: lesson.level, state: "draft" };
+        } else {
+          const given = await db
+            .update(schema.grammarLesson)
+            .set({ points: checkPoints(lesson.points) })
+            .where(and(eq(schema.grammarLesson.id, found.id), eq(schema.grammarLesson.points, sql`'[]'::jsonb`)))
+            .returning({ id: schema.grammarLesson.id });
+          if (given.length > 0) summary.givenPoints.push(name);
         }
         if (found.state !== "draft") continue;
         if (deps.wordAudio) await editing.generateGrammarAudio(found.id);
