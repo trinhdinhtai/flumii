@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, use, useState, type ComponentProps, type ReactNode, type RefObject } from "react";
+import { createContext, use, useState, type ComponentProps, type ReactNode } from "react";
 import {
   AlertDialog,
   AlertDialogCancel,
@@ -91,18 +91,15 @@ export function ResponsiveDialogTrigger(
  */
 export function ResponsiveDialogContent({
   className,
-  finalFocus,
   children,
 }: {
   className?: string;
-  /** Where focus goes as it closes; to what opened it when left out. */
-  finalFocus?: RefObject<HTMLElement | null>;
   children: ReactNode;
 }) {
   const kind = use(KindContext);
   if (kind === "drawer") {
     return (
-      <DrawerContent finalFocus={finalFocus}>
+      <DrawerContent>
         {/* Does not scroll itself: a ResponsiveDialogBody does, between the header and footer. */}
         <div className="mx-auto flex min-h-0 w-full max-w-lg flex-1 flex-col gap-4 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
           {children}
@@ -110,16 +107,10 @@ export function ResponsiveDialogContent({
       </DrawerContent>
     );
   }
-  if (kind === "alert") {
-    return (
-      <AlertDialogContent className={className} finalFocus={finalFocus}>
-        {children}
-      </AlertDialogContent>
-    );
-  }
+  if (kind === "alert") return <AlertDialogContent className={className}>{children}</AlertDialogContent>;
   return (
     // Never taller than the screen: a ResponsiveDialogBody scrolls instead.
-    <DialogContent finalFocus={finalFocus} className={cn("flex max-h-[calc(100dvh-2rem)] flex-col", className)}>
+    <DialogContent className={cn("flex max-h-[calc(100dvh-2rem)] flex-col", className)}>
       {children}
     </DialogContent>
   );
