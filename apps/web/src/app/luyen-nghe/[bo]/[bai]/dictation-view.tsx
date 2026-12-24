@@ -502,6 +502,7 @@ export function DictationView({
                         pronunciations={line.pronunciations}
                         accent={lesson.accent}
                         oneAccent={song !== null}
+                        size="large"
                         answer={input}
                       />
                       <p className="text-lg text-muted-foreground text-balance">{line.vietnamese}</p>
