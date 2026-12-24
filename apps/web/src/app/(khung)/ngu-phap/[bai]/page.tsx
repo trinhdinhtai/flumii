@@ -14,7 +14,7 @@ import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { LEVEL_NAMES } from "../labels";
 import { ExampleList } from "./example-list";
-import { ExplanationBlocks } from "./explanation-blocks";
+import { ExplanationBlocks, ExplanationGroups } from "./explanation-blocks";
 import { LessonContents } from "./lesson-contents";
 import { LessonStep } from "./lesson-step";
 
@@ -93,7 +93,7 @@ async function Lesson({ params }: { params: Props["params"] }) {
         <div className="flex flex-col">
           {steps.map((step, i) => (
             <LessonStep key={i} id={stepId(i)} number={i + 1} title={step.heading!}>
-              <ExplanationBlocks blocks={step.blocks} />
+              <ExplanationGroups blocks={step.blocks} />
             </LessonStep>
           ))}
           <ExampleList

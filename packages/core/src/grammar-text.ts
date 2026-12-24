@@ -36,7 +36,8 @@ export function lessonFormula(explanation: string): ExamplePart[] | null {
 /**
  * A piece of an explanation: a paragraph; a list, from lines starting
  * "- "; a list whose every item reads "left → right", as a table of
- * pairs ("I → **am**"); a formula, a sentence pattern, from lines starting "> ";
+ * pairs ("I → **am**"); a formula, sentence patterns or model sentences,
+ * from lines starting "> ", where "before → after" is a sentence rewritten;
  * or mistakes, from lines starting "✗ ", each a wrong sentence and, after
  * " → ", the right one ("✗ She very tall. → She **is** very tall."). A
  * mistake with no arrow has only its wrong sentence. Plain lines right
@@ -46,7 +47,7 @@ export type ExplanationBlock =
   | { kind: "paragraph"; parts: ExamplePart[] }
   | { kind: "list"; items: ExamplePart[][] }
   | { kind: "pairs"; rows: { left: ExamplePart[]; right: ExamplePart[] }[] }
-  | { kind: "formula"; parts: ExamplePart[] }
+  | { kind: "formula"; rows: { from: ExamplePart[] | null; to: ExamplePart[] }[] }
   | { kind: "mistakes"; rows: { wrong: ExamplePart[]; right: ExamplePart[] | null; why: ExamplePart[] | null }[] };
 
 type RunKind = "paragraph" | "list" | "formula" | "mistakes";
@@ -114,12 +115,45 @@ function toBlock(kind: RunKind, lines: string[], notes: string[][]): Explanation
       }),
     };
   }
-  if (kind !== "list") return { kind, parts: boldRuns(lines.join("\n")) };
+  if (kind === "formula") {
+    return {
+      kind,
+      rows: lines.map((line) => {
+        const pair = PAIR.exec(line);
+        return pair ? { from: boldRuns(pair[1]), to: boldRuns(pair[2]) } : { from: null, to: boldRuns(line) };
+      }),
+    };
+  }
+  if (kind === "paragraph") return { kind, parts: boldRuns(lines.join("\n")) };
   const pairs = lines.map((line) => PAIR.exec(line));
   if (lines.length > 1 && pairs.every(Boolean)) {
     return { kind: "pairs", rows: pairs.map((pair) => ({ left: boldRuns(pair![1]), right: boldRuns(pair![2]) })) };
   }
   return { kind: "list", items: lines.map(boldRuns) };
+}
+
+/** Blocks of a step that belong together, under a label such as "Phủ định", or none before the first label. */
+export type ExplanationGroup = { label: string | null; blocks: ExplanationBlock[] };
+
+/**
+ * The blocks of a step, grouped at each paragraph that opens with a bold
+ * label ending in a colon ("**Phủ định:** thêm not."). The label leaves the
+ * paragraph, which then opens with a capital, or goes when nothing else is in it.
+ */
+export function explanationGroups(blocks: ExplanationBlock[]): ExplanationGroup[] {
+  const groups: ExplanationGroup[] = [{ label: null, blocks: [] }];
+  for (const block of blocks) {
+    const first = block.kind === "paragraph" ? block.parts[0] : undefined;
+    if (block.kind !== "paragraph" || !first?.bold || !/\S:$/.test(first.text)) {
+      groups.at(-1)!.blocks.push(block);
+      continue;
+    }
+    const [, next, ...rest] = block.parts;
+    const parts = next ? [{ ...next, text: next.text.trimStart() }, ...rest].filter((part) => part.text !== "") : [];
+    if (parts.length > 0) parts[0] = { ...parts[0], text: parts[0].text[0].toLocaleUpperCase("vi") + parts[0].text.slice(1) };
+    groups.push({ label: first.text.slice(0, -1), blocks: parts.length > 0 ? [{ kind: "paragraph", parts }] : [] });
+  }
+  return groups.filter((group) => group.label !== null || group.blocks.length > 0);
 }
 
 /** `english` as it is said: without its `**` marks. */

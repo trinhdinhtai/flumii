@@ -1,13 +1,33 @@
-import { ArrowRight, CheckIcon, XIcon } from "lucide-react";
+import { ArrowRight, CheckIcon, CornerDownRight, XIcon } from "lucide-react";
 import { BoldText } from "@/components/bold-text";
-import type { ExplanationBlock } from "@flumii/core/grammar-text";
+import { explanationGroups, type ExplanationBlock } from "@flumii/core/grammar-text";
 import { cn } from "@/lib/utils";
+
+/**
+ * A step's blocks in groups, each under its label as a small heading
+ * ("Phủ định"). What belongs to a label sits closer to it than to the
+ * next one, so the forms of a sentence can be told apart at a glance.
+ */
+export function ExplanationGroups({ blocks }: { blocks: ExplanationBlock[] }) {
+  return (
+    <div className="flex flex-col gap-9">
+      {explanationGroups(blocks).map((group, i) => (
+        <div key={i} className={cn("flex flex-col", group.label === null ? "gap-5" : "gap-3")}>
+          {group.label !== null && <h3 className="text-base leading-7 font-semibold text-balance">{group.label}</h3>}
+          <ExplanationBlocks blocks={group.blocks} />
+        </div>
+      ))}
+    </div>
+  );
+}
 
 /**
  * The blocks of one step of a Grammar Lesson's explanation, as a Learner
  * reads them. `flat` sets them inside a card, as the Định nghĩa: tables and
  * patterns lose their own box, since a card in a card is one too many,
- * and paragraphs read a size up. A mistake shows struck through beside
+ * and paragraphs read a size up. There a formula is the lesson's pattern;
+ * in a step it is model sentences, a rewritten one under the sentence it
+ * comes from. A mistake shows struck through beside
  * a cross, its correction under it beside a tick.
  */
 export function ExplanationBlocks({ blocks, flat = false }: { blocks: ExplanationBlock[]; flat?: boolean }) {
@@ -72,10 +92,29 @@ export function ExplanationBlocks({ blocks, flat = false }: { blocks: Explanatio
             key={i}
             className={cn("flex flex-col gap-2", !flat && "rounded-xl bg-card px-5 py-4 ring-1 ring-foreground/10 md:px-6")}
           >
-            <figcaption className="text-xs font-medium text-muted-foreground">{flat ? "Cấu trúc" : "Mẫu câu"}</figcaption>
-            <p lang="en" className="text-lg leading-9 tracking-tight whitespace-pre-line md:text-xl">
-              <BoldText parts={block.parts} marked />
-            </p>
+            <figcaption className="text-xs font-medium text-muted-foreground">{flat ? "Công thức" : "Ví dụ"}</figcaption>
+            <div className="flex flex-col gap-1">
+              {block.rows.map((row, j) => (
+                <div key={j} className="flex flex-col">
+                  {row.from && (
+                    <p lang="en" className="text-base leading-7 text-pretty text-muted-foreground">
+                      <BoldText parts={row.from} />
+                    </p>
+                  )}
+                  <div className="flex items-start gap-2.5">
+                    {row.from && (
+                      <>
+                        <CornerDownRight aria-hidden className="mt-2.5 size-4 shrink-0 text-muted-foreground/70" />
+                        <span className="sr-only">Thành: </span>
+                      </>
+                    )}
+                    <p lang="en" className="min-w-0 text-lg leading-9 tracking-tight text-pretty md:text-xl">
+                      <BoldText parts={row.to} marked />
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
           </figure>
         );
       case "mistakes":
