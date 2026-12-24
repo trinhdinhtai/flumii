@@ -8,6 +8,7 @@ import {
   GrammarExampleError,
   GrammarExerciseError,
   GrammarLessonIncompleteError,
+  GrammarPointError,
   TtsNotConfiguredError,
   type GrammarLessonInput,
 } from "@flumii/core";
@@ -57,6 +58,9 @@ export async function saveGrammarLessonAction(id: string, input: GrammarLessonIn
       return {
         error: `Câu ví dụ ${which} có dấu ** chưa đóng. Mỗi phần tô đậm cần ** ở cả đầu và cuối, ví dụ: She **is reading** a book.`,
       };
+    }
+    if (error instanceof GrammarPointError) {
+      return { error: "Có điểm ngữ pháp không còn trong danh mục. Hãy tải lại trang rồi chọn lại." };
     }
     if (error instanceof GrammarExerciseError) {
       return { error: error.problems.map(grammarExerciseProblemMessage).join(" ") };

@@ -15,11 +15,18 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { cancelsGrammarRuns, type GrammarExample, type GrammarLesson, type GrammarLevel } from "@flumii/core";
+import {
+  cancelsGrammarRuns,
+  type GrammarExample,
+  type GrammarLesson,
+  type GrammarLevel,
+  type GrammarPointKey,
+} from "@flumii/core";
 import { IconButton } from "../../luyen-nghe/icon-button";
 import { LineAudio } from "../../luyen-nghe/[bo]/[bai]/lesson-publishing";
 import { saveGrammarLessonAction, type SaveState } from "../actions";
 import { GrammarLevelField } from "../grammar-level-field";
+import { GrammarPointsField } from "../grammar-points-field";
 import { BoldPreview } from "./bold-preview";
 import { ExerciseEditor, exerciseInput, exerciseRow, type ExerciseRow } from "./exercise-editor";
 
@@ -31,7 +38,7 @@ let nextKey = 0;
 
 /**
  * Everything of a Grammar Lesson, saved with one button: its title,
- * level, explanation, examples and exercises. An example's audio
+ * level, Grammar Points, explanation, examples and exercises. An example's audio
  * shows until its words change; saving a draft then drops it, while saving
  * a lesson Learners can see makes it anew. Before a save that would cancel
  * the Learners' Grammar Runs under way, the Operator is asked to confirm.
@@ -39,6 +46,7 @@ let nextKey = 0;
 export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
   const [title, setTitle] = useState(lesson.title);
   const [level, setLevel] = useState<GrammarLevel>(lesson.level);
+  const [points, setPoints] = useState<GrammarPointKey[]>(lesson.points);
   const [explanation, setExplanation] = useState(lesson.explanation);
   const [rows, setRows] = useState<Row[]>(() => lesson.examples.map((e) => ({ ...e, key: nextKey++ })));
   const [exercises, setExercises] = useState<ExerciseRow[]>(() => lesson.exercises.map(exerciseRow));
@@ -57,6 +65,7 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
     if (!dirty) {
       setTitle(lesson.title);
       setLevel(lesson.level);
+      setPoints(lesson.points);
       setExplanation(lesson.explanation);
       setRows(lesson.examples.map((e) => ({ ...e, key: nextKey++ })));
       setExercises(lesson.exercises.map(exerciseRow));
@@ -84,6 +93,7 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
   const lessonInput = () => ({
     title,
     level,
+    points,
     explanation,
     examples: rows.map(({ english, vietnamese }) => ({ english, vietnamese })),
     exercises: exercises.map(exerciseInput),
@@ -132,6 +142,16 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
           }}
         />
       </div>
+
+      <GrammarPointsField
+        id="grammar-points"
+        value={points}
+        disabled={pending}
+        onChange={(next) => {
+          setPoints(next);
+          change();
+        }}
+      />
 
       <div className="flex flex-col gap-2">
         <Label htmlFor="grammar-explanation">Giải thích</Label>
