@@ -30,8 +30,8 @@ type Row = Pick<GrammarExample, "english" | "vietnamese"> &
 let nextKey = 0;
 
 /**
- * Everything of a Grammar Lesson, saved with one button: its grammar
- * point, level, explanation, examples and exercises. An example's audio
+ * Everything of a Grammar Lesson, saved with one button: its title,
+ * level, explanation, examples and exercises. An example's audio
  * shows until its words change; saving a draft then drops it, while saving
  * a lesson Learners can see makes it anew. Before a save that would cancel
  * the Learners' Grammar Runs under way, the Operator is asked to confirm.
@@ -109,7 +109,7 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
     >
       <div className="grid gap-4 sm:grid-cols-[1fr_10rem]">
         <div className="flex flex-col gap-2">
-          <Label htmlFor="grammar-title">Điểm ngữ pháp</Label>
+          <Label htmlFor="grammar-title">Tên bài</Label>
           <Input
             id="grammar-title"
             required
