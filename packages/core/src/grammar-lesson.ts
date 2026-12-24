@@ -564,7 +564,7 @@ function publishBlockers(
  * `exercises` tidied. Blank text is kept, as it only stops publishing.
  * Throws GrammarExerciseError listing every exercise not made as its kind needs.
  */
-function checkExercises(exercises: readonly GrammarExerciseInput[]): GrammarExerciseDraft[] {
+export function checkExercises(exercises: readonly GrammarExerciseInput[]): GrammarExerciseDraft[] {
   const problems: { position: number; problem: GrammarExerciseProblem }[] = [];
   const tidied = exercises.map((exercise, position): GrammarExerciseDraft => {
     if (exercise.kind === "gap") {

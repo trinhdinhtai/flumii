@@ -23,6 +23,12 @@ function lessonFile(overrides: Record<string, unknown> = {}, source = "content/g
   };
 }
 
+const EXERCISES = [
+  { kind: "choice", prompt: "She ___ happy.", options: ["is", "are", "am", "be"], answer: 0, explanation: "She đi với is." },
+  { kind: "gap", prompt: "They ___ here. (not)", answers: ["aren't", "are not"], explanation: "They đi với are." },
+  { kind: "order", prompt: "Bạn có mệt không?", orders: [["are", "you", "tired"]], end: "?", explanation: "Đảo are lên đầu." },
+];
+
 async function setUp({ fail }: { fail?: (text: string) => boolean } = {}) {
   const audio = createFakeWordAudio({ fail });
   const test = await createTestCore({ now, wordAudio: audio.wordAudio });
@@ -43,6 +49,7 @@ describe("Grammar Lesson import", () => {
     expect(summary).toEqual({
       created: ["A1/Động từ to be", "A1/Mạo từ a, an"],
       updated: [],
+      exercisesAdded: [],
       published: ["A1/Động từ to be", "A1/Mạo từ a, an"],
       unpublished: [],
     });
@@ -85,9 +92,60 @@ describe("Grammar Lesson import", () => {
     ];
     const summary = await core.importGrammarLessons(files, { update: true });
 
-    expect(summary).toEqual({ created: [], updated: ["A1/Động từ to be"], published: [], unpublished: [] });
+    expect(summary).toEqual({ created: [], updated: ["A1/Động từ to be"], exercisesAdded: [], published: [], unpublished: [] });
     expect(await core.grammarLesson("dong-tu-to-be-a1")).toEqual({ ...before, explanation: "Mới." });
     expect((await core.importGrammarLessons(files, { update: true })).updated).toEqual([]);
+  });
+
+  it("creates lessons with the exercises of their files", async () => {
+    const { core, learnerId } = await setUp();
+
+    await core.importGrammarLessons([lessonFile({ exercises: EXERCISES })]);
+
+    const run = (await core.startGrammarRun(learnerId, "dong-tu-to-be-a1"))!;
+    expect(run.exercises.map(({ kind, prompt }) => [kind, prompt])).toEqual([
+      ["choice", "She ___ happy."],
+      ["gap", "They ___ here. (not)"],
+      ["order", "Bạn có mệt không?"],
+    ]);
+    expect(run.exercises[2]).toMatchObject({ end: "?" });
+    expect([...(run.exercises[2] as { pieces: string[] }).pieces].sort()).toEqual(["are", "tired", "you"]);
+  });
+
+  it("gives a published lesson its first exercises when told to update, and never replaces them", async () => {
+    const { core, learnerId } = await setUp();
+    await core.importGrammarLessons([lessonFile()]);
+    const before = (await core.grammarLesson("dong-tu-to-be-a1"))!;
+    expect((await core.importGrammarLessons([lessonFile({ exercises: EXERCISES })])).exercisesAdded).toEqual([]);
+
+    const summary = await core.importGrammarLessons([lessonFile({ exercises: EXERCISES })], { update: true });
+
+    expect(summary).toMatchObject({ updated: [], exercisesAdded: ["A1/Động từ to be"] });
+    expect(await core.grammarLesson("dong-tu-to-be-a1")).toEqual({ ...before, exerciseCount: 3 });
+    const run = await core.startGrammarRun(learnerId, "dong-tu-to-be-a1");
+    const again = await core.importGrammarLessons([lessonFile({ exercises: EXERCISES.slice(1) })], { update: true });
+    expect(again.exercisesAdded).toEqual([]);
+    expect(await core.startGrammarRun(learnerId, "dong-tu-to-be-a1")).toEqual(run);
+  });
+
+  it("lists what is wrong with exercises, and imports nothing", async () => {
+    const { core, operator } = await setUp();
+    const [choice, gap, order] = EXERCISES;
+
+    const error = await core
+      .importGrammarLessons([
+        lessonFile({ exercises: [{ ...choice, options: ["is", "are"] }, { ...gap, prompt: "No gap." }, order] }, "one.json"),
+        lessonFile({ level: "A2", exercises: [{ ...choice, explanation: "" }, { kind: "match", prompt: "a", explanation: "b" }] }, "two.json"),
+      ])
+      .catch((e: unknown) => e);
+
+    expect((error as GrammarImportValidationError).problems).toEqual([
+      "one.json: exercises[0]: option-count",
+      "one.json: exercises[1]: gap-count",
+      "two.json: exercises[0].explanation: must not be blank",
+      "two.json: exercises[1].kind: must be one of choice, gap, order",
+    ]);
+    expect(await operator.listGrammarLessons()).toEqual([]);
   });
 
   it("keeps a lesson a draft when its audio cannot be made, and finishes it on the next run", async () => {
@@ -106,7 +164,7 @@ describe("Grammar Lesson import", () => {
 
     broken = false;
     const second = await core.importGrammarLessons([lessonFile()]);
-    expect(second).toEqual({ created: [], updated: [], published: ["A1/Động từ to be"], unpublished: [] });
+    expect(second).toEqual({ created: [], updated: [], exercisesAdded: [], published: ["A1/Động từ to be"], unpublished: [] });
   });
 
   it("imports nothing when any file is wrong, listing every problem", async () => {
