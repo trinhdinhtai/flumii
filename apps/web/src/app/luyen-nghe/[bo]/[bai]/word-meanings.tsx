@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
-import { RotateCcw } from "lucide-react";
-import { bareWord, plainApostrophes, type PressedWord, type PressedWordPart } from "@flumii/core";
+import { createContext, use, useEffect, useState, type ReactNode, type RefObject } from "react";
+import { PenLine, RotateCcw, Sparkles } from "lucide-react";
+import { bareWord, newWordTerm, writtenPart, type PressedWord, type PressedWordPart } from "@flumii/core";
+import { useNewWord } from "@/app/new-word-context";
 import { SaveFoundWord } from "@/app/save-found-word";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { useWordLists } from "@/app/use-word-lists";
@@ -10,6 +11,14 @@ import { WordTags } from "@/components/word-tags";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { keepFocus } from "./keep-focus";
+
+/** What the pressed word around offers what it shows. */
+export const PressedWordContext = createContext<{
+  /** Closes what it shows for a form that takes its place, and the focus. */
+  leave: () => void;
+  /** Where focus goes once that form closes. */
+  returnTo?: RefObject<HTMLElement | null>;
+}>({ leave: () => {} });
 
 /** How long a look-up takes before a screen reader is told of it. */
 const SLOW_MS = 300;
@@ -25,13 +34,6 @@ async function ask(word: string, signal: AbortSignal): Promise<Answer> {
     // Offline, or closed meanwhile, which the caller knows.
   }
   return "failed";
-}
-
-/** `text`, a part of `word` as it is looked up, as the line writes it: "Tom" for the "tom" of "Tom's". */
-function asWritten(word: string, text: string): string {
-  const bare = bareWord(word).normalize("NFC");
-  const from = plainApostrophes(bare.toLowerCase()).indexOf(text);
-  return from < 0 ? text : bare.slice(from, from + text.length);
 }
 
 /** One Word found, after a line on its Base Form when `form` is a form of it, with the button to `save` it. */
@@ -60,18 +62,46 @@ function Meaning({ found, form, save }: { found: PressedWord; form: string | nul
   );
 }
 
-/** What the Dictionary has for one part of `word`, under that part when it is not all of it. */
+/**
+ * The ways to add `written`, which the library does not have: drafted by AI
+ * where that is set up, or written by hand.
+ */
+function AddPartOffer({ written, onAdd }: { written: string; onAdd: (draft: boolean) => void }) {
+  const { canDraftWords } = useNewWord();
+  const look = { size: "lg", className: "w-full pointer-coarse:h-11", onMouseDown: keepFocus } as const;
+  return (
+    <div role="group" aria-label={`Thêm từ ${written}`} className="flex flex-col gap-2">
+      {canDraftWords && (
+        <Button {...look} onClick={() => onAdd(true)}>
+          <Sparkles data-icon="inline-start" aria-hidden />
+          Soạn bằng AI
+        </Button>
+      )}
+      <Button {...look} variant="outline" onClick={() => onAdd(false)}>
+        <PenLine data-icon="inline-start" aria-hidden />
+        Tự viết từ này
+      </Button>
+    </div>
+  );
+}
+
+/**
+ * What the Dictionary has for one part of `word`, under that part when it is
+ * not all of it, or the ways to add a Word for it when it has none.
+ */
 function Part({
   word,
   part,
   save,
+  onAdd,
 }: {
   word: string;
   part: PressedWordPart;
   /** The button to save a Word found. */
   save: (found: PressedWord) => ReactNode;
+  onAdd: (draft: boolean) => void;
 }) {
-  const written = asWritten(word, part.text);
+  const written = writtenPart(word, part.text);
   return (
     <div className="flex flex-col gap-3">
       {written !== bareWord(word) && (
@@ -89,16 +119,38 @@ function Part({
         />
       ))}
       {part.words.length === 0 && (
-        <p className="text-sm text-muted-foreground">
-          Thư viện chưa có từ “<span lang="en">{written}</span>”.
-        </p>
+        <>
+          <p className="text-sm text-muted-foreground">
+            Thư viện chưa có từ “<span lang="en">{written}</span>”.
+          </p>
+          <AddPartOffer written={written} onAdd={onAdd} />
+        </>
       )}
     </div>
   );
 }
 
-/** What `word`, pressed in a line, means: looked up in the Dictionary each time this shows, each Word with a button to save it. */
-export function WordMeanings({ word }: { word: string }) {
+/**
+ * What the `at`-th of the `words` of a line, pressed there, means: looked up
+ * in the Dictionary each time this shows, each Word with a button to save it.
+ * What the library does not have can be added in a form that takes the place
+ * of this: written by hand, it starts with the line as its `example`; drafted
+ * by AI, it gets one of its own.
+ */
+export function WordMeanings({
+  words,
+  at,
+  example,
+  exampleTranslation,
+}: {
+  words: string[];
+  at: number;
+  example: string;
+  exampleTranslation: string;
+}) {
+  const word = words[at];
+  const { addWord } = useNewWord();
+  const { leave, returnTo } = use(PressedWordContext);
   const [answer, setAnswer] = useState<Answer | null>(null);
   const { lists, reload } = useWordLists();
   /** Whether the look-up is worth telling of: said later than this shows, or a screen reader would miss it. */
@@ -164,6 +216,12 @@ export function WordMeanings({ word }: { word: string }) {
             save={(found) =>
               lists && <SaveFoundWord word={found} lists={lists} reload={reload} update={update} />
             }
+            onAdd={(draft) => {
+              // One layer at a time.
+              leave();
+              const term = newWordTerm(words, at, part.text);
+              addWord({ term, draft, returnTo, ...(!draft && { example, exampleTranslation }) });
+            }}
           />
         ))
       )}
