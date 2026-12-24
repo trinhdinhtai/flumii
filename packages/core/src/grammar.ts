@@ -1,6 +1,6 @@
-import { and, asc, count, eq } from "drizzle-orm";
+import { and, arrayOverlaps, asc, count, eq } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
-import type { CoreDeps } from ".";
+import type { CoreDeps, Db } from ".";
 import type { GrammarLevel } from "./grammar-lesson";
 import { readGrammarStandings, type GrammarStanding } from "./grammar-run";
 import { boldRuns, lessonFormula, lessonSummary, type ExamplePart } from "./grammar-text";
@@ -38,6 +38,38 @@ export type GrammarLessonToStudy = {
 };
 
 const published = eq(schema.grammarLesson.state, "published");
+
+/**
+ * The slug of the published Grammar Lesson to learn each of `points` from,
+ * for a Dictation Lesson at `level`: the highest that is not above it, or the lowest
+ * when every one is. Of two at one level, the first in the Operator's
+ * order. A Grammar Point that no published lesson teaches is not in it.
+ */
+export async function readLessonsTeaching(
+  db: Db,
+  points: string[],
+  level: GrammarLevel,
+): Promise<Map<string, string>> {
+  const teaching = new Map<string, string>();
+  if (points.length === 0) return teaching;
+  const lessons = await db
+    .select({
+      slug: schema.grammarLesson.slug,
+      level: schema.grammarLesson.level,
+      points: schema.grammarLesson.points,
+    })
+    .from(schema.grammarLesson)
+    .where(and(published, arrayOverlaps(schema.grammarLesson.points, points)))
+    .orderBy(asc(schema.grammarLesson.level), asc(schema.grammarLesson.position));
+  for (const point of points) {
+    const own = lessons.filter((lesson) => lesson.points.includes(point));
+    // Levels sort as their names do, "A1" to "C2".
+    const bestLevel = own.findLast((lesson) => lesson.level <= level)?.level ?? own.at(0)?.level;
+    const best = own.find((lesson) => lesson.level === bestLevel);
+    if (best) teaching.set(point, best.slug);
+  }
+  return teaching;
+}
 
 /** Grammar for Learners: only published Grammar Lessons. */
 export function grammar({ db }: Pick<CoreDeps, "db">) {

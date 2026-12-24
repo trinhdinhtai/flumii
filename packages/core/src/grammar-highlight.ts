@@ -16,6 +16,8 @@ export type GrammarHighlightToStudy = {
   name: string;
   phrases: string[];
   explanation: string;
+  /** The slug of the published Grammar Lesson to learn its Grammar Point from; null when there is none. */
+  lessonSlug: string | null;
 };
 
 /** The most Grammar Highlights a Dictation Line has. */
@@ -43,12 +45,15 @@ export function highlightsStillIn(english: string, highlights: GrammarHighlight[
   return highlights.filter(({ phrases }) => missingPhrases(english, phrases).length === 0);
 }
 
-/** `highlights` of a line for a Learner to read. */
-export function highlightsToStudy(highlights: GrammarHighlight[]): GrammarHighlightToStudy[] {
+/** `highlights` of a line for a Learner to read, with the slug of the Grammar Lesson for each Grammar Point. */
+export function highlightsToStudy(
+  highlights: GrammarHighlight[],
+  lessonSlugs: Map<string, string>,
+): GrammarHighlightToStudy[] {
   return highlights.flatMap(({ point, phrases, explanation }) => {
     const name = grammarPointName(point);
     // Checked when it was saved; one the catalogue has lost since is not worth losing the lesson for.
-    return name === null ? [] : [{ name, phrases, explanation }];
+    return name === null ? [] : [{ name, phrases, explanation, lessonSlug: lessonSlugs.get(point) ?? null }];
   });
 }
 
