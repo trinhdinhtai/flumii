@@ -208,7 +208,7 @@ export function WholeLesson({
                 <TooltipContent>{current ? "Dừng" : "Nghe câu này"}</TooltipContent>
               </Tooltip>
               <div className="flex min-w-0 flex-1 flex-col gap-0.5 pt-0.5">
-                <p className="flex h-5 items-center gap-2 text-sm text-muted-foreground">
+                <div className="flex h-5 items-center gap-2 text-sm text-muted-foreground">
                   <span className="tabular-nums">Câu {i + 1}</span>
                   {/* A line of a song has no speaker. */}
                   {line.speaker && (
@@ -220,7 +220,7 @@ export function WholeLesson({
                       </span>
                     </>
                   )}
-                </p>
+                </div>
                 {shown ? (
                   <>
                     <p lang="en" className="text-base font-medium text-pretty">
