@@ -290,7 +290,7 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
       const line = checkLine(input);
       if (await isSongLesson(db, lessonId)) throw new SongCollectionError();
       await changeDraftLines(db, lessonId, (lines) => {
-        lines.push({ ...line, pronunciations: line.pronunciations ?? [], audioUk: null, audioUs: null, startMs: null });
+        lines.push({ ...line, pronunciations: line.pronunciations ?? [], grammarHighlights: [], audioUk: null, audioUs: null, startMs: null });
       });
     },
 

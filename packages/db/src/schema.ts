@@ -724,6 +724,13 @@ export type WordPronunciationRow = {
 };
 
 /**
+ * A Grammar Highlight of a Dictation Line (ADR 0016): the code of its
+ * Grammar Point, the phrases of the line that use it, in order, and why the
+ * line does, in Vietnamese.
+ */
+export type GrammarHighlightRow = { point: string; phrases: string[]; explanation: string };
+
+/**
  * A Dictation Line: one line of a Dictation Lesson, said by `speaker` in a
  * male or female voice, with audio in a British and an American accent
  * (ADR 0008). A line of a Song Lesson is a line of lyrics: it has no
@@ -749,6 +756,11 @@ export const dictationLine = pgTable(
     /** How each word of `english` is said, in order; empty when not known. */
     pronunciations: jsonb("pronunciations")
       .$type<WordPronunciationRow[]>()
+      .notNull()
+      .default([]),
+    /** Never any on a line of a Song Lesson. */
+    grammarHighlights: jsonb("grammar_highlights")
+      .$type<GrammarHighlightRow[]>()
       .notNull()
       .default([]),
     /** The line said in a British accent in its voice; null until made. */
