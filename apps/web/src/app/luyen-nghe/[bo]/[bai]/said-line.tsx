@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useRef, type ReactNode, type RefObject } from "react";
+import { Fragment, memo, useRef, type ReactNode, type RefObject } from "react";
 import { Volume2 } from "lucide-react";
 import { ACCENTS } from "@/app/ipa";
 import { playAudio } from "@/components/word-audio-button";
@@ -42,8 +42,11 @@ const SIZES = {
  * each to hear, and what it means. A number in digits is only said, and one
  * without a pronunciation cannot be pressed. Read out, it is the line alone,
  * then a button for each word.
+ *
+ * Kept as it is while its props are: a lesson has hundreds of words, too many
+ * to render again each time Cả bài goes on to another line.
  */
-export function SaidLine({
+export const SaidLine = memo(function SaidLine({
   english,
   pronunciations,
   accent,
@@ -113,7 +116,7 @@ export function SaidLine({
       })}
     </p>
   );
-}
+});
 
 /** How a word is said, in IPA and to hear: in `accent` first, then the other unless `oneAccent`. */
 function Pronunciations({

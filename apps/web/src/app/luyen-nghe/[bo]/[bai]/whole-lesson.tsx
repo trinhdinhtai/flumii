@@ -8,9 +8,10 @@ import { Label } from "@/components/ui/label";
 import { Separator } from "@/components/ui/separator";
 import { Switch } from "@/components/ui/switch";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import type { DictationLineToStudy } from "@flumii/core";
+import type { Accent, DictationLineToStudy } from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { setDictationSetting, useDictationSetting } from "./dictation-settings";
+import { SaidLine } from "./said-line";
 import type { LineSound, SongClip } from "./song-clip";
 
 /** The line being played, and whether the ones after it follow. */
@@ -19,7 +20,8 @@ type Playing = { index: number; through: boolean };
 /**
  * Every line of a Dictation Lesson, to hear one by one or one after another.
  * A line not finished shows only its number and speaker, so listening here
- * gives no answer away; a finished one shows its words and translation.
+ * gives no answer away; a finished one shows its words, each to press as in
+ * Từng câu, and its translation.
  * A song is heard from `song`'s video: Nghe cả bài plays the video on from
  * the first line, marking the line being sung.
  */
@@ -27,11 +29,14 @@ export function WholeLesson({
   lines,
   finished,
   song,
+  accent,
 }: {
   lines: DictationLineToStudy[];
   /** The lines that show in full. */
   finished: ReadonlySet<number>;
   song: SongClip | null;
+  /** The accent the Learner chose. */
+  accent: Accent;
 }) {
   const [playing, setPlaying] = useState<Playing | null>(null);
   /** The line whose audio would not load, to try again as it was played. */
@@ -223,9 +228,13 @@ export function WholeLesson({
                 </div>
                 {shown ? (
                   <>
-                    <p lang="en" className="text-base font-medium text-pretty">
-                      {line.english}
-                    </p>
+                    <SaidLine
+                      english={line.english}
+                      pronunciations={line.pronunciations}
+                      accent={accent}
+                      oneAccent={song !== null}
+                      size="text"
+                    />
                     <p className="text-sm text-muted-foreground text-pretty">{line.vietnamese}</p>
                   </>
                 ) : (
