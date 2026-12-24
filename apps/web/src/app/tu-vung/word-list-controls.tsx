@@ -54,6 +54,9 @@ import {
   type WordListFormState,
 } from "./word-list-actions";
 
+/** Said when an action got no answer, as offline: left to throw, it would take the page down. */
+const NO_ANSWER = { error: "Chưa lưu được. Hãy kiểm tra kết nối mạng rồi thử lại." };
+
 type NameAction = (
   previous: SaveToNewListState,
   formData: FormData,
@@ -118,7 +121,7 @@ function NameForm({
 }) {
   const [state, formAction, pending] = useActionState(
     async (previous: SaveToNewListState, formData: FormData) => {
-      const next = await action(previous, formData);
+      const next: SaveToNewListState = await action(previous, formData).catch(() => NO_ANSWER);
       if (!next.error) onDone(next);
       return next;
     },
@@ -416,7 +419,7 @@ export function SaveWordMenu({
   function toggle(listId: string, checked: boolean) {
     startTransition(async () => {
       setOptimistic({ listId, saved: checked });
-      const result = await setWordSavedAction(word.id, listId, checked);
+      const result = await setWordSavedAction(word.id, listId, checked).catch(() => NO_ANSWER);
       setNotice(result.error);
       if (!result.error) onSaved?.(listId, checked);
     });
