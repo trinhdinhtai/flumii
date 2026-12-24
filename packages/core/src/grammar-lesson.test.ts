@@ -67,6 +67,20 @@ describe("Writing a Grammar Lesson", () => {
     });
   });
 
+  it("saves the Grammar Points a draft teaches, only those of the catalogue", async () => {
+    const { operator, id } = await withDraft();
+    const points = async () => (await operator.getGrammarLesson(id))!.points;
+    expect(await points()).toEqual([]);
+
+    await operator.saveGrammarLesson(id, { ...blank, points: ["first-conditional", "second-conditional"] });
+    expect(await points()).toEqual(["first-conditional", "second-conditional"]);
+
+    await expect(operator.saveGrammarLesson(id, { ...blank, points: ["conditional"] })).rejects.toThrow(
+      'No Grammar Point "conditional"',
+    );
+    expect(await points()).toEqual(["first-conditional", "second-conditional"]);
+  });
+
   it("moves a draft whose level changes to the end of its new level", async () => {
     const { operator, id } = await withDraft({ title: "Bài 1", level: "A1" });
     await operator.createGrammarLesson({ title: "Bài 2", level: "A2" });

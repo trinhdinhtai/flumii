@@ -16,6 +16,7 @@ import {
   tidyExplanation,
   usesEveryPiece,
 } from "./grammar-text";
+import { grammarPointName } from "./grammar-point";
 import { ACCENTS } from "./word-audio";
 
 /** The CEFR levels a Grammar Lesson may be at, easiest first. */
@@ -83,6 +84,8 @@ export type GrammarExercise = { position: number } & (
 /** Everything an Operator writes for a Grammar Lesson, saved in one go. */
 export type GrammarLessonInput = GrammarLessonDetails & {
   explanation: string;
+  /** The codes of the Grammar Points it teaches; none when left out. */
+  points?: readonly string[];
   examples: readonly GrammarExampleInput[];
   /** Its Grammar Exercises in order; none when left out. */
   exercises?: readonly GrammarExerciseInput[];
@@ -111,6 +114,8 @@ export type GrammarLesson = {
   level: GrammarLevel;
   state: GrammarLessonState;
   explanation: string;
+  /** The codes of the Grammar Points it teaches. */
+  points: string[];
   examples: GrammarExample[];
   exercises: GrammarExercise[];
 };
@@ -274,6 +279,7 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
      */
     async saveGrammarLesson(id: string, input: GrammarLessonInput): Promise<void> {
       const details = checkDetails(input);
+      const points = checkPoints(input.points ?? []);
       const examples = checkExamples(input.examples);
       const exercises = checkExercises(input.exercises ?? []);
       // Made before the transaction: TTS is too slow to hold the lesson locked.
@@ -294,6 +300,7 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
             ...details,
             slug,
             explanation: tidyExplanation(input.explanation),
+            points,
             ...(moved && { position: await endOfLevel(tx, details.level) }),
           })
           .where(eq(schema.grammarLesson.id, id));
@@ -507,6 +514,7 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
           level: schema.grammarLesson.level,
           state: schema.grammarLesson.state,
           explanation: schema.grammarLesson.explanation,
+          points: schema.grammarLesson.points,
         })
         .from(schema.grammarLesson)
         .where(eq(schema.grammarLesson.id, id));
@@ -625,6 +633,13 @@ export function checkExercises(exercises: readonly GrammarExerciseInput[]): Gram
 function checkDetails(input: GrammarLessonDetails): GrammarLessonDetails {
   if (!GRAMMAR_LEVELS.includes(input.level)) throw new Error(`No grammar level "${input.level}"`);
   return { title: tidyTitle(input.title), level: input.level };
+}
+
+/** `points`, each once. Throws when one is not in the catalogue. */
+export function checkPoints(points: readonly string[]): string[] {
+  const unknown = points.find((point) => grammarPointName(point) === null);
+  if (unknown !== undefined) throw new Error(`No Grammar Point "${unknown}"`);
+  return [...new Set(points)];
 }
 
 /** `examples` tidied. Throws GrammarExampleError listing those whose marks are not paired. */
