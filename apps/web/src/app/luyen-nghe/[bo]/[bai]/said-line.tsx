@@ -39,9 +39,9 @@ const SIZES = {
 /**
  * The line as written, set in `size`. Its words are underlined with dots: pressing
  * one says it in `accent` and opens how it is said in both accents, in IPA,
- * each to hear, and what it means. A number in digits is only said, and one
- * without a pronunciation cannot be pressed. Read out, it is the line alone,
- * then a button for each word.
+ * each to hear, and what it means, to save to a Word List. A number in digits
+ * is only said, and one without a pronunciation cannot be pressed. Read out,
+ * it is the line alone, then a button for each word.
  *
  * Kept as it is while its props are: a lesson has hundreds of words, too many
  * to render again each time Cả bài goes on to another line.

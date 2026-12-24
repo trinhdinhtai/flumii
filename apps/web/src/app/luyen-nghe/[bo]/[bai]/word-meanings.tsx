@@ -1,9 +1,11 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { RotateCcw } from "lucide-react";
 import { bareWord, plainApostrophes, type PressedWord, type PressedWordPart } from "@flumii/core";
+import { SaveFoundWord } from "@/app/save-found-word";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
+import { useWordLists } from "@/app/use-word-lists";
 import { WordTags } from "@/components/word-tags";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -32,8 +34,8 @@ function asWritten(word: string, text: string): string {
   return from < 0 ? text : bare.slice(from, from + text.length);
 }
 
-/** One Word found, after a line on its Base Form when `form` is a form of it. */
-function Meaning({ found, form }: { found: PressedWord; form: string | null }) {
+/** One Word found, after a line on its Base Form when `form` is a form of it, with the button to `save` it. */
+function Meaning({ found, form, save }: { found: PressedWord; form: string | null; save: ReactNode }) {
   return (
     <div className="flex flex-col gap-0.5">
       {form && (
@@ -44,17 +46,31 @@ function Meaning({ found, form }: { found: PressedWord; form: string | null }) {
           </span>
         </p>
       )}
-      <p className="flex flex-wrap items-center gap-2">
-        <span className="text-xs text-muted-foreground">{partOfSpeechLabel(found.partOfSpeech)}</span>
-        <WordTags word={found} />
-      </p>
-      <p className="text-base text-pretty">{found.meaning}</p>
+      <div className="flex items-start gap-2">
+        <div className="flex min-w-0 flex-1 flex-col gap-0.5">
+          <p className="flex flex-wrap items-center gap-2">
+            <span className="text-xs text-muted-foreground">{partOfSpeechLabel(found.partOfSpeech)}</span>
+            <WordTags word={found} />
+          </p>
+          <p className="text-base text-pretty">{found.meaning}</p>
+        </div>
+        {save}
+      </div>
     </div>
   );
 }
 
 /** What the Dictionary has for one part of `word`, under that part when it is not all of it. */
-function Part({ word, part }: { word: string; part: PressedWordPart }) {
+function Part({
+  word,
+  part,
+  save,
+}: {
+  word: string;
+  part: PressedWordPart;
+  /** The button to save a Word found. */
+  save: (found: PressedWord) => ReactNode;
+}) {
   const written = asWritten(word, part.text);
   return (
     <div className="flex flex-col gap-3">
@@ -69,6 +85,7 @@ function Part({ word, part }: { word: string; part: PressedWordPart }) {
           found={found}
           // Said once for each Base Form, whatever its parts of speech.
           form={found.viaBaseForm && found.term !== part.words[i - 1]?.term ? written : null}
+          save={save(found)}
         />
       ))}
       {part.words.length === 0 && (
@@ -80,9 +97,10 @@ function Part({ word, part }: { word: string; part: PressedWordPart }) {
   );
 }
 
-/** What `word`, pressed in a line, means: looked up in the Dictionary each time this shows. */
+/** What `word`, pressed in a line, means: looked up in the Dictionary each time this shows, each Word with a button to save it. */
 export function WordMeanings({ word }: { word: string }) {
   const [answer, setAnswer] = useState<Answer | null>(null);
+  const { lists, reload } = useWordLists();
   /** Whether the look-up is worth telling of: said later than this shows, or a screen reader would miss it. */
   const [slow, setSlow] = useState(false);
   /** Bumped to ask again. */
@@ -104,6 +122,19 @@ export function WordMeanings({ word }: { word: string }) {
     setAnswer(null);
     setSlow(false);
     setTries(tries + 1);
+    if (!lists) void reload();
+  }
+
+  /** Marks a Word as in the lists it is in now, in each part it was found for. */
+  function update(changed: PressedWord) {
+    setAnswer((now) => {
+      if (now === null || now === "failed") return now;
+      const { id, listIds } = changed;
+      return now.map((part) => ({
+        ...part,
+        words: part.words.map((found) => (found.id === id ? { ...found, listIds } : found)),
+      }));
+    });
   }
 
   return (
@@ -125,7 +156,16 @@ export function WordMeanings({ word }: { word: string }) {
           </Button>
         </div>
       ) : (
-        answer.map((part) => <Part key={part.text} word={word} part={part} />)
+        answer.map((part) => (
+          <Part
+            key={part.text}
+            word={word}
+            part={part}
+            save={(found) =>
+              lists && <SaveFoundWord word={found} lists={lists} reload={reload} update={update} />
+            }
+          />
+        ))
       )}
     </div>
   );
