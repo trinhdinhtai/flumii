@@ -1,9 +1,10 @@
+import { eq } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
 import { tidyTitle } from "./content-text";
 import type { ContentFile } from "./curated-deck-file";
 import { GRAMMAR_LEVELS, grammarLessonEditing, type GrammarLevel, type GrammarPublishBlocker } from "./grammar-lesson";
-import { exampleParts } from "./grammar-text";
+import { exampleParts, tidyExplanation } from "./grammar-text";
 
 /** Thrown, with nothing imported, when any Grammar Lesson file is wrong. */
 export class GrammarImportValidationError extends Error {
@@ -17,6 +18,8 @@ export class GrammarImportValidationError extends Error {
 export type GrammarImportSummary = {
   /** Lessons it created. */
   created: string[];
+  /** Lessons it already had whose explanation it replaced. */
+  updated: string[];
   /** Lessons it published, new or left as drafts by an earlier run. */
   published: string[];
   /** Lessons that stay drafts, with why: most often audio that could not be made. */
@@ -85,17 +88,23 @@ export function grammarImport(deps: CoreDeps) {
      * of the same title yet, at the end of its level in the order of
      * `files`. Then makes the audio of every one still a draft and
      * publishes it, so a run left short of audio is finished by running
-     * again. Lessons already published or hidden are left as they are.
+     * again. Lessons already published or hidden are left as they are,
+     * unless `update` is set: then every lesson already there gets the
+     * explanation of its file, over any change an Operator made to it, and
+     * keeps all else, its examples and exercises included.
      * Throws GrammarImportValidationError, with nothing imported, when any
      * file is wrong.
      */
-    async importGrammarLessons(files: ContentFile[]): Promise<GrammarImportSummary> {
+    async importGrammarLessons(
+      files: ContentFile[],
+      { update = false }: { update?: boolean } = {},
+    ): Promise<GrammarImportSummary> {
       const problems: string[] = [];
       const lessons = parseLessonFiles(files, problems);
       if (problems.length > 0) throw new GrammarImportValidationError(problems);
 
       const editing = grammarLessonEditing(deps);
-      const summary: GrammarImportSummary = { created: [], published: [], unpublished: [] };
+      const summary: GrammarImportSummary = { created: [], updated: [], published: [], unpublished: [] };
       // Lowercased here, not by the database: under its "C" collation lower()
       // leaves "Đ" as it is.
       const existing = new Map(
@@ -106,6 +115,7 @@ export function grammarImport(deps: CoreDeps) {
               title: schema.grammarLesson.title,
               level: schema.grammarLesson.level,
               state: schema.grammarLesson.state,
+              explanation: schema.grammarLesson.explanation,
             })
             .from(schema.grammarLesson)
         ).map((row) => [`${row.level}\n${row.title.toLowerCase()}`, row]),
@@ -114,12 +124,17 @@ export function grammarImport(deps: CoreDeps) {
       for (const lesson of lessons) {
         const title = tidyTitle(lesson.title);
         const name = `${lesson.level}/${title}`;
+        const explanation = tidyExplanation(lesson.explanation);
         let found = existing.get(`${lesson.level}\n${title.toLowerCase()}`);
         if (!found) {
           const { id } = await editing.createGrammarLesson(lesson);
           await editing.saveGrammarLesson(id, lesson);
           summary.created.push(name);
-          found = { id, title, level: lesson.level, state: "draft" };
+          found = { id, title, level: lesson.level, state: "draft", explanation };
+        }
+        if (update && found.explanation !== explanation) {
+          await db.update(schema.grammarLesson).set({ explanation }).where(eq(schema.grammarLesson.id, found.id));
+          summary.updated.push(name);
         }
         if (found.state !== "draft") continue;
         if (deps.wordAudio) await editing.generateGrammarAudio(found.id);

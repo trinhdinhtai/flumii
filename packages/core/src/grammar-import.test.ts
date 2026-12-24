@@ -42,6 +42,7 @@ describe("Grammar Lesson import", () => {
 
     expect(summary).toEqual({
       created: ["A1/Động từ to be", "A1/Mạo từ a, an"],
+      updated: [],
       published: ["A1/Động từ to be", "A1/Mạo từ a, an"],
       unpublished: [],
     });
@@ -72,6 +73,23 @@ describe("Grammar Lesson import", () => {
     expect((await core.grammarLesson("dong-tu-to-be-a1"))!.explanation).not.toBe("Khác.");
   });
 
+  it("gives lessons already there the explanation of their files when told to update, and changes nothing else", async () => {
+    const { core } = await setUp();
+    const other = lessonFile({ title: "Mạo từ a, an" }, "content/grammar/a1/02-a-an.json");
+    await core.importGrammarLessons([lessonFile(), other]);
+    const before = (await core.grammarLesson("dong-tu-to-be-a1"))!;
+
+    const files = [
+      lessonFile({ explanation: "Mới.  ", examples: [{ english: "He **is** here.", vietnamese: "Anh ấy ở đây." }] }),
+      other,
+    ];
+    const summary = await core.importGrammarLessons(files, { update: true });
+
+    expect(summary).toEqual({ created: [], updated: ["A1/Động từ to be"], published: [], unpublished: [] });
+    expect(await core.grammarLesson("dong-tu-to-be-a1")).toEqual({ ...before, explanation: "Mới." });
+    expect((await core.importGrammarLessons(files, { update: true })).updated).toEqual([]);
+  });
+
   it("keeps a lesson a draft when its audio cannot be made, and finishes it on the next run", async () => {
     let broken = true;
     const { core, learnerId } = await setUp({ fail: (text) => broken && text === "She is happy." });
@@ -88,7 +106,7 @@ describe("Grammar Lesson import", () => {
 
     broken = false;
     const second = await core.importGrammarLessons([lessonFile()]);
-    expect(second).toEqual({ created: [], published: ["A1/Động từ to be"], unpublished: [] });
+    expect(second).toEqual({ created: [], updated: [], published: ["A1/Động từ to be"], unpublished: [] });
   });
 
   it("imports nothing when any file is wrong, listing every problem", async () => {

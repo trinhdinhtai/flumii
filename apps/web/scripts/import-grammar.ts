@@ -7,6 +7,9 @@
  * drafts. Run again to finish any left as drafts.
  *
  *   pnpm db:import-grammar
+ *   pnpm db:import-grammar --update   also replaces the explanation of lessons
+ *                                     already there with the one in their file,
+ *                                     over any change an Operator made to it
  *
  * A file, e.g. content/grammar/a1/01-to-be.json:
  *
@@ -46,6 +49,9 @@ async function readLessonFiles(problems: string[]): Promise<ContentFile[]> {
 }
 
 async function main() {
+  const args = process.argv.slice(2);
+  const unknown = args.filter((arg) => arg !== "--update");
+  if (unknown.length > 0) throw new Error(`Unknown option: ${unknown.join(" ")}`);
   if (!process.env.DATABASE_URL) throw new Error("DATABASE_URL is not set");
   const problems: string[] = [];
   const files = await readLessonFiles(problems);
@@ -57,10 +63,13 @@ async function main() {
   const client = postgres(process.env.DATABASE_URL, { max: 1 });
   try {
     const core = createCore({ db: drizzle({ client, schema }), clock: { now: () => new Date() }, wordAudio });
-    const { created, published, unpublished } = await core.importGrammarLessons(files);
+    const { created, updated, published, unpublished } = await core.importGrammarLessons(files, {
+      update: args.includes("--update"),
+    });
     console.log(
-      `Read ${files.length} Grammar Lesson file(s): ${created.length} created, ${published.length} published, ${unpublished.length} still drafts`,
+      `Read ${files.length} Grammar Lesson file(s): ${created.length} created, ${updated.length} updated, ${published.length} published, ${unpublished.length} still drafts`,
     );
+    for (const lesson of updated) console.log(`  updated ${lesson}`);
     for (const { lesson, reasons } of unpublished) {
       console.warn(`  ${lesson}: ${reasons.map((r) => JSON.stringify(r)).join(", ")}`);
     }
