@@ -1,10 +1,11 @@
-import { eq } from "drizzle-orm";
+import { and, eq, sql } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
 import { tidyTitle } from "./content-text";
 import type { ContentFile } from "./curated-deck-file";
 import {
   checkExercises,
+  checkPoints,
   GRAMMAR_LEVELS,
   GrammarExerciseError,
   grammarLessonEditing,
@@ -12,6 +13,7 @@ import {
   type GrammarLevel,
   type GrammarPublishBlocker,
 } from "./grammar-lesson";
+import { grammarPointName } from "./grammar-point";
 import { exampleParts, tidyExplanation } from "./grammar-text";
 
 /** Thrown, with nothing imported, when any Grammar Lesson file is wrong. */
@@ -30,6 +32,8 @@ export type GrammarImportSummary = {
   updated: string[];
   /** Lessons it already had, with no exercises until it added theirs. */
   exercisesAdded: string[];
+  /** Lessons it already had, teaching no Grammar Point until it added those of their files. */
+  pointsAdded: string[];
   /** Lessons it published, new or left as drafts by an earlier run. */
   published: string[];
   /** Lessons that stay drafts, with why: most often audio that could not be made. */
@@ -40,6 +44,7 @@ type LessonFile = {
   title: string;
   level: GrammarLevel;
   explanation: string;
+  points: string[];
   examples: { english: string; vietnamese: string }[];
   exercises: GrammarExerciseInput[];
 };
@@ -98,11 +103,18 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
       problem("", "must be an object");
       continue;
     }
-    const { title, level, explanation, examples, exercises = [] } = content;
+    const { title, level, explanation, points = [], examples, exercises = [] } = content;
     const before = problems.length;
     if (!isText(title)) problem("title", "must not be blank");
     if (!GRAMMAR_LEVELS.includes(level as GrammarLevel)) problem("level", `must be one of ${GRAMMAR_LEVELS.join(", ")}`);
     if (!isText(explanation)) problem("explanation", "must not be blank");
+    if (!isTextList(points)) {
+      problem("points", "must be a list of Grammar Point codes");
+    } else {
+      points.forEach((point, i) => {
+        if (grammarPointName(point) === null) problem(`points[${i}]`, `there is no Grammar Point "${point}"`);
+      });
+    }
     if (!Array.isArray(examples) || examples.length === 0) {
       problem("examples", "must be a list of at least one example");
     } else {
@@ -139,7 +151,7 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
       continue;
     }
     seen.set(key, source);
-    lessons.push({ ...(content as LessonFile), exercises: parsed });
+    lessons.push({ ...(content as LessonFile), points: points as string[], exercises: parsed });
   }
   return lessons;
 }
@@ -153,8 +165,10 @@ export function grammarImport(deps: CoreDeps) {
      * of the same title yet, at the end of its level in the order of
      * `files`. Then makes the audio of every one still a draft and
      * publishes it, so a run left short of audio is finished by running
-     * again. Lessons already published or hidden are left as they are,
-     * unless `update` is set: then every lesson already there gets the
+     * again. A lesson already there that teaches no Grammar Point gets those
+     * of its file, and one that has some keeps them. Lessons already
+     * published or hidden are otherwise left as they are, unless `update`
+     * is set: then every lesson already there gets the
      * explanation of its file, over any change an Operator made to it, and
      * keeps its examples. One with no exercises yet also gets those of its
      * file; one that has some keeps them, so no Grammar Run is cancelled.
@@ -170,7 +184,7 @@ export function grammarImport(deps: CoreDeps) {
       if (problems.length > 0) throw new GrammarImportValidationError(problems);
 
       const editing = grammarLessonEditing(deps);
-      const summary: GrammarImportSummary = { created: [], updated: [], exercisesAdded: [], published: [], unpublished: [] };
+      const summary: GrammarImportSummary = { created: [], updated: [], exercisesAdded: [], pointsAdded: [], published: [], unpublished: [] };
       // Lowercased here, not by the database: under its "C" collation lower()
       // leaves "Đ" as it is.
       const existing = new Map(
@@ -197,6 +211,14 @@ export function grammarImport(deps: CoreDeps) {
           await editing.saveGrammarLesson(id, lesson);
           summary.created.push(name);
           found = { id, title, level: lesson.level, state: "draft", explanation };
+        } else if (lesson.points.length > 0) {
+          // Only while it has none, checked as it is written, so points an Operator is saving are not lost.
+          const given = await db
+            .update(schema.grammarLesson)
+            .set({ points: checkPoints(lesson.points) })
+            .where(and(eq(schema.grammarLesson.id, found.id), sql`cardinality(${schema.grammarLesson.points}) = 0`))
+            .returning({ id: schema.grammarLesson.id });
+          if (given.length > 0) summary.pointsAdded.push(name);
         }
         if (update && found.explanation !== explanation) {
           await db.update(schema.grammarLesson).set({ explanation }).where(eq(schema.grammarLesson.id, found.id));
