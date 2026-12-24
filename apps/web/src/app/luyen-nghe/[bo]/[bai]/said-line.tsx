@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, memo, useRef, type ReactNode, type RefObject } from "react";
+import { Fragment, memo, useEffect, useRef, type ReactNode, type RefObject } from "react";
 import { Volume2 } from "lucide-react";
 import { ACCENTS } from "@/app/ipa";
 import { playAudio } from "@/components/word-audio-button";
@@ -53,6 +53,7 @@ export const SaidLine = memo(function SaidLine({
   oneAccent,
   size,
   answer,
+  onLookUp,
 }: {
   english: string;
   pronunciations: DictationLineToStudy["pronunciations"];
@@ -62,6 +63,8 @@ export const SaidLine = memo(function SaidLine({
   size: keyof typeof SIZES;
   /** Where focus goes back to, so Enter still goes on to the next line; the word pressed when left out. */
   answer?: RefObject<HTMLTextAreaElement | null>;
+  /** Called as what there is on a word shows, and again once it is gone. Never a new function, or the line renders again. */
+  onLookUp?: (shows: boolean) => void;
 }) {
   const styles = SIZES[size];
   // A word keeps the punctuation beside it, as "snow." does. The space after
@@ -102,6 +105,7 @@ export const SaidLine = memo(function SaidLine({
               answer={answer}
               about={
                 <>
+                  {onLookUp && <WhileShown onChange={onLookUp} />}
                   {parts.length > 0 && (
                     <Pronunciations bare={bare} parts={parts} audio={audio} accent={accent} oneAccent={oneAccent} />
                   )}
@@ -117,6 +121,15 @@ export const SaidLine = memo(function SaidLine({
     </p>
   );
 });
+
+/** Tells `onChange` as it shows and as it goes, however that comes about. */
+function WhileShown({ onChange }: { onChange: (shows: boolean) => void }) {
+  useEffect(() => {
+    onChange(true);
+    return () => onChange(false);
+  }, [onChange]);
+  return null;
+}
 
 /** How a word is said, in IPA and to hear: in `accent` first, then the other unless `oneAccent`. */
 function Pronunciations({

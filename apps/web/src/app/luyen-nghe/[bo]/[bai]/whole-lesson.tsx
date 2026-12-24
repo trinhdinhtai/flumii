@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useEffectEvent, useRef, useState } from "react";
+import { useCallback, useEffect, useEffectEvent, useRef, useState } from "react";
 import { Play, Square, TriangleAlert } from "lucide-react";
 import { Alert, AlertAction, AlertDescription } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
@@ -43,11 +43,16 @@ export function WholeLesson({
   const [failed, setFailed] = useState<Playing | null>(null);
   /** Whether the browser would not play a song until the Learner touches its video. */
   const [blocked, setBlocked] = useState(false);
+  /** How many words show what there is on them: two for a moment, going from one to another. */
+  const [lookUps, setLookUps] = useState(0);
+  const onLookUp = useCallback((shows: boolean) => setLookUps((count) => count + (shows ? 1 : -1)), []);
   const repeat = useDictationSetting("repeat-lesson");
   const follow = useDictationSetting("follow-line");
   // One player for every line: a phone lets it go on to the next once a tap has played it.
   const player = useRef<HTMLAudioElement>(null);
   const items = useRef<(HTMLLIElement | null)[]>([]);
+  /** The line last brought into sight, which the Learner may have scrolled away from since. */
+  const scrolledTo = useRef<number | null>(null);
 
   function play(next: Playing) {
     const sound: LineSound | null = song ?? player.current;
@@ -123,13 +128,20 @@ export function WholeLesson({
     return () => listeners.forEach(([event, listener]) => sound.removeEventListener(event, listener));
   }, [song]);
 
-  // The line being played, kept in sight.
+  // The line being played, kept in sight; but a word being looked up stays
+  // where it is, and a line gone on to meanwhile is caught up with after.
   const index = playing?.index;
+  const lookingUp = lookUps > 0;
   useEffect(() => {
-    if (index === undefined || !follow) return;
+    if (index === undefined || !follow) {
+      scrolledTo.current = null;
+      return;
+    }
+    if (lookingUp || scrolledTo.current === index) return;
+    scrolledTo.current = index;
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     items.current[index]?.scrollIntoView({ block: "nearest", behavior: still ? "auto" : "smooth" });
-  }, [index, follow]);
+  }, [index, follow, lookingUp]);
 
   // Back on Từng câu, or out of the lesson, nothing goes on playing here.
   useEffect(() => {
@@ -234,6 +246,7 @@ export function WholeLesson({
                       accent={accent}
                       oneAccent={song !== null}
                       size="text"
+                      onLookUp={onLookUp}
                     />
                     <p className="text-sm text-muted-foreground text-pretty">{line.vietnamese}</p>
                   </>
