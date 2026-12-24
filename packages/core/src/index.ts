@@ -235,7 +235,7 @@ export type {
 } from "./translation";
 export { cefrLevel, CourseHasDecksError, LEVEL_SCALES } from "./course";
 export type { CefrLevel, Course, CourseInput, LevelScale } from "./course";
-export { BlankTitleError } from "./content-text";
+export { BlankTitleError, slugify } from "./content-text";
 export { DeckTopicTakenError, LevelNotOnScaleError } from "./curated-deck";
 export { WordInDeckError } from "./deck-words";
 export {
@@ -334,6 +334,7 @@ export type {
   SongLineToHear,
   UnfinishedDictationLesson,
 } from "./dictation";
+export { GRAMMAR_POINTS, grammarPointName } from "./grammar-point";
 export type { GrammarHighlightToStudy } from "./grammar-highlight";
 export { DictationLineNotRightError } from "./dictation-run";
 export { LINE_NOTE_MAX_LENGTH, LineNoteTooLongError } from "./dictation-note";

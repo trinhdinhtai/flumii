@@ -1,7 +1,8 @@
 /**
  * Imports every Grammar Lesson file in content/grammar/, at any depth and
- * in the order of their paths, into DATABASE_URL. Only creates lessons
- * their level does not have yet: see importGrammarLessons in
+ * in the order of their paths, into DATABASE_URL. Creates the lessons
+ * their level does not have yet, and gives lessons already there the Grammar
+ * Points of their file when they teach none: see importGrammarLessons in
  * packages/core/src/grammar-import.ts. With GOOGLE_TTS_API_KEY and R2 set, it makes
  * each new lesson's audio and publishes it; without them the lessons stay
  * drafts. Run again to finish any left as drafts.
@@ -12,11 +13,12 @@
  *                                     over any change an Operator made to it,
  *                                     and adds the file's exercises to those with none
  *
- * A file, e.g. content/grammar/a1/01-to-be.json:
+ * `points` are codes of packages/core/src/grammar-point.ts. A file, e.g. content/grammar/a1/01-to-be.json:
  *
  *   {
  *     "title": "Động từ to be",
  *     "level": "A1",
+ *     "points": ["to-be"],
  *     "explanation": "Động từ **to be** có ba dạng ở hiện tại…\n\nĐoạn sau…",
  *     "examples": [{ "english": "I **am** a student.", "vietnamese": "Tôi là học sinh." }],
  *     "exercises": [
@@ -69,14 +71,15 @@ async function main() {
   const client = postgres(process.env.DATABASE_URL, { max: 1 });
   try {
     const core = createCore({ db: drizzle({ client, schema }), clock: { now: () => new Date() }, wordAudio });
-    const { created, updated, exercisesAdded, published, unpublished } = await core.importGrammarLessons(files, {
+    const { created, updated, exercisesAdded, pointsAdded, published, unpublished } = await core.importGrammarLessons(files, {
       update: args.includes("--update"),
     });
     console.log(
-      `Read ${files.length} Grammar Lesson file(s): ${created.length} created, ${updated.length} updated, ${exercisesAdded.length} given exercises, ${published.length} published, ${unpublished.length} still drafts`,
+      `Read ${files.length} Grammar Lesson file(s): ${created.length} created, ${updated.length} updated, ${exercisesAdded.length} given exercises, ${pointsAdded.length} given Grammar Points, ${published.length} published, ${unpublished.length} still drafts`,
     );
     for (const lesson of updated) console.log(`  updated ${lesson}`);
     for (const lesson of exercisesAdded) console.log(`  added exercises to ${lesson}`);
+    for (const lesson of pointsAdded) console.log(`  added Grammar Points to ${lesson}`);
     for (const { lesson, reasons } of unpublished) {
       console.warn(`  ${lesson}: ${reasons.map((r) => JSON.stringify(r)).join(", ")}`);
     }

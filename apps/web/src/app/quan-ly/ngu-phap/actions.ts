@@ -21,7 +21,7 @@ import {
 
 export type FormState = { error: string | null };
 
-const BLANK_TITLE = "Hãy nhập tên điểm ngữ pháp.";
+const BLANK_TITLE = "Hãy nhập tên bài.";
 const NO_LEVEL = "Hãy chọn trình độ của bài.";
 
 /** Starts a draft Grammar Lesson from the title and level a form gives, then opens it. */
