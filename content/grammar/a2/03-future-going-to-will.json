@@ -31,5 +31,123 @@
       "english": "Don't worry, **I'll help** you with the report.",
       "vietnamese": "Đừng lo, tôi sẽ giúp bạn làm báo cáo."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "Someone is at the door. ___ open it.",
+      "options": [
+        "I'll",
+        "I'm going to",
+        "I going to",
+        "I'll to"
+      ],
+      "answer": 0,
+      "explanation": "Quyết định ngay lúc nói thì dùng will."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Look at those black clouds! It ___.",
+      "options": [
+        "is going to rain",
+        "going to rain",
+        "is going rain",
+        "will to rain"
+      ],
+      "answer": 0,
+      "explanation": "Có dấu hiệu nhìn thấy thì dùng be going to, đủ cả is và to."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Lan ___ study in Japan next year. She has a ticket already. (be going to)",
+      "answers": [
+        "is going to"
+      ],
+      "explanation": "Đây là kế hoạch đã có. Lan là she nên dùng is going to."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I ___ you tonight.",
+      "options": [
+        "will call",
+        "will to call",
+        "am will call",
+        "will calling"
+      ],
+      "answer": 0,
+      "explanation": "Sau will là động từ nguyên dạng, không có to."
+    },
+    {
+      "kind": "gap",
+      "prompt": "I promise I ___ be late again. (will, phủ định)",
+      "answers": [
+        "won't",
+        "will not"
+      ],
+      "explanation": "Lời hứa dùng will. Phủ định là will not, viết tắt là won't."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ you going to buy a new phone? (be)",
+      "answers": [
+        "Are"
+      ],
+      "explanation": "Câu hỏi với be going to đưa am, is, are lên đầu. You đi với are."
+    },
+    {
+      "kind": "choice",
+      "prompt": "We ___ Hue next month. The hotel is booked.",
+      "options": [
+        "are going to visit",
+        "going to visit",
+        "are going visit",
+        "will going to visit"
+      ],
+      "answer": 0,
+      "explanation": "Kế hoạch đã có dùng be going to: are + going to + động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "I think our team ___ the match. (win, will)",
+      "answers": [
+        "will win"
+      ],
+      "explanation": "Dự đoán theo suy nghĩ, sau I think, thì dùng will + động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "prompt": "Ngày mai họ sẽ không đến.",
+      "orders": [
+        [
+          "they",
+          "won't",
+          "come",
+          "tomorrow"
+        ],
+        [
+          "tomorrow",
+          "they",
+          "won't",
+          "come"
+        ]
+      ],
+      "explanation": "Won't đứng trước động từ nguyên dạng come."
+    },
+    {
+      "kind": "order",
+      "prompt": "Tối nay bạn định làm gì?",
+      "orders": [
+        [
+          "what",
+          "are",
+          "you",
+          "going to",
+          "do",
+          "tonight"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Từ để hỏi đứng đầu, rồi are đảo lên trước you."
+    }
   ]
 }

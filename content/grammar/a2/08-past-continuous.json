@@ -27,5 +27,133 @@
       "english": "He **wasn't listening** to the teacher.",
       "vietnamese": "Cậu ấy không nghe cô giáo giảng."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "At nine o'clock last night, I ___ a book.",
+      "options": [
+        "was reading",
+        "were reading",
+        "am reading",
+        "reading"
+      ],
+      "answer": 0,
+      "explanation": "Việc đang diễn ra lúc một giờ trong quá khứ dùng was hoặc were + động từ-ing. I đi với was."
+    },
+    {
+      "kind": "choice",
+      "prompt": "They ___ football when it started to rain.",
+      "options": [
+        "were playing",
+        "was playing",
+        "are playing",
+        "playing"
+      ],
+      "answer": 0,
+      "explanation": "They đi với were. Đá bóng là việc dài đang diễn ra."
+    },
+    {
+      "kind": "gap",
+      "prompt": "She ___ dinner when I came home. (cook)",
+      "answers": [
+        "was cooking"
+      ],
+      "explanation": "Nấu ăn là việc đang làm dở khi tôi về nên dùng quá khứ tiếp diễn."
+    },
+    {
+      "kind": "gap",
+      "prompt": "We were having lunch when Nam ___. (arrive)",
+      "answers": [
+        "arrived"
+      ],
+      "explanation": "Việc ngắn xen vào dùng quá khứ đơn."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I ___ the answer yesterday.",
+      "options": [
+        "knew",
+        "was knowing",
+        "were knowing",
+        "was know"
+      ],
+      "answer": 0,
+      "explanation": "Know chỉ trạng thái nên không dùng thì tiếp diễn."
+    },
+    {
+      "kind": "gap",
+      "prompt": "What ___ you doing at ten last night? (be)",
+      "answers": [
+        "were"
+      ],
+      "explanation": "Hỏi về việc đang làm trong quá khứ. You đi với were."
+    },
+    {
+      "kind": "choice",
+      "prompt": "While I was studying, my brother ___.",
+      "options": [
+        "was sleeping",
+        "were sleeping",
+        "is sleeping",
+        "sleeping"
+      ],
+      "answer": 0,
+      "explanation": "Hai việc song song trong quá khứ đều dùng quá khứ tiếp diễn. My brother đi với was."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Nam didn't hear the question because he ___. (not, listen)",
+      "answers": [
+        "wasn't listening",
+        "was not listening"
+      ],
+      "explanation": "Phủ định thêm not sau was: wasn't listening."
+    },
+    {
+      "kind": "order",
+      "prompt": "Lúc chúng tôi rời đi thì trời đang mưa.",
+      "orders": [
+        [
+          "it",
+          "was",
+          "raining",
+          "when",
+          "we",
+          "left"
+        ],
+        [
+          "when",
+          "we",
+          "left",
+          "it",
+          "was",
+          "raining"
+        ]
+      ],
+      "explanation": "Mưa là việc dài nên dùng was raining. Rời đi là việc ngắn nên dùng left."
+    },
+    {
+      "kind": "order",
+      "prompt": "Lúc đó họ đang làm gì?",
+      "orders": [
+        [
+          "what",
+          "were",
+          "they",
+          "doing",
+          "at that time"
+        ],
+        [
+          "at that time",
+          "what",
+          "were",
+          "they",
+          "doing"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Từ để hỏi đứng trước, rồi were đảo lên trước they."
+    }
   ]
 }

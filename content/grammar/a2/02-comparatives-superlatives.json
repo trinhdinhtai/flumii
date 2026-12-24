@@ -31,5 +31,116 @@
       "english": "My new phone is **as fast as** yours.",
       "vietnamese": "Điện thoại mới của tôi nhanh ngang điện thoại của bạn."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "My house is ___ than yours.",
+      "options": [
+        "bigger",
+        "more big",
+        "biger",
+        "biggest"
+      ],
+      "answer": 0,
+      "explanation": "Big là tính từ ngắn nên thêm -er và gấp đôi g."
+    },
+    {
+      "kind": "choice",
+      "prompt": "She is taller ___ me.",
+      "options": [
+        "than",
+        "as",
+        "that",
+        "from"
+      ],
+      "answer": 0,
+      "explanation": "So sánh hơn luôn cần than."
+    },
+    {
+      "kind": "gap",
+      "prompt": "This restaurant is ___ than that one. (good)",
+      "answers": [
+        "better"
+      ],
+      "explanation": "Good có dạng so sánh hơn riêng là better."
+    },
+    {
+      "kind": "choice",
+      "prompt": "This is ___ bag in the shop.",
+      "options": [
+        "the most expensive",
+        "the more expensive",
+        "most expensive",
+        "the expensivest"
+      ],
+      "answer": 0,
+      "explanation": "So với cả cửa hàng thì dùng so sánh nhất. Expensive là tính từ dài nên dùng the most."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Yesterday was the ___ day of the year. (hot)",
+      "answers": [
+        "hottest"
+      ],
+      "explanation": "So sánh nhất của tính từ ngắn thêm -est, và hot gấp đôi t."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Your book is ___ than mine. (interesting)",
+      "answers": [
+        "more interesting"
+      ],
+      "explanation": "Interesting là tính từ dài nên dùng more, không thêm -er."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Nam is ___ player in our team.",
+      "options": [
+        "the best",
+        "the goodest",
+        "the most good",
+        "the better"
+      ],
+      "answer": 0,
+      "explanation": "So sánh nhất của good là the best."
+    },
+    {
+      "kind": "gap",
+      "prompt": "The traffic was bad yesterday, but today it is ___. (bad)",
+      "answers": [
+        "worse"
+      ],
+      "explanation": "Bad có dạng so sánh hơn riêng là worse."
+    },
+    {
+      "kind": "order",
+      "prompt": "Chị tôi cao bằng mẹ tôi.",
+      "orders": [
+        [
+          "my sister",
+          "is",
+          "as tall",
+          "as",
+          "my mother"
+        ]
+      ],
+      "explanation": "Nói ngang nhau thì dùng as + tính từ nguyên dạng + as."
+    },
+    {
+      "kind": "order",
+      "prompt": "Ô tô đắt hơn xe máy nhiều.",
+      "orders": [
+        [
+          "cars",
+          "are",
+          "much",
+          "more expensive",
+          "than",
+          "motorbikes"
+        ]
+      ],
+      "explanation": "Much đứng trước so sánh hơn để nói hơn nhiều."
+    }
   ]
 }
