@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState, type ReactNode } from "react";
+import { use, useCallback, useEffect, useState, type ReactNode } from "react";
 import { Search } from "lucide-react";
 import type { DictionaryWord } from "@flumii/core";
 import { Button } from "@/components/ui/button";
@@ -17,9 +17,8 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import { WordSearch } from "@/components/word-search";
 import { useTouchLayout } from "@/hooks/use-touch-layout";
 import { DictionaryContext, useOpenDictionary } from "@/app/dictionary-context";
-import { useNewWord } from "@/app/new-word-context";
-import { NewWordProvider } from "@/app/new-word-provider";
-import { SaveWordMenu } from "@/app/tu-vung/word-list-controls";
+import { NewWordDialog } from "@/app/tu-vung/personal-word-controls";
+import { SaveFoundWord } from "@/app/save-found-word";
 import { useWordLists } from "@/app/use-word-lists";
 
 /**
@@ -36,7 +35,16 @@ export function DictionaryProvider({
   canDraftWords: boolean;
 }) {
   const [open, setOpen] = useState(false);
+  const [newWord, setNewWord] = useState<{ term: string; draft: boolean; n: number } | null>(null);
+  const [newWordOpen, setNewWordOpen] = useState(false);
   const touch = useTouchLayout();
+
+  const addWord = useCallback((term: string, draft: boolean) => {
+    // One dialog at a time: the form takes the Dictionary's place.
+    setOpen(false);
+    setNewWord((last) => ({ term, draft, n: (last?.n ?? 0) + 1 }));
+    setNewWordOpen(true);
+  }, []);
 
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
@@ -51,8 +59,21 @@ export function DictionaryProvider({
   }, []);
 
   return (
-    <NewWordProvider canDraftWords={canDraftWords}>
-      <DictionaryContext value={{ openDictionary: () => setOpen(true) }}>{children}</DictionaryContext>
+    <DictionaryContext
+      value={{ openDictionary: () => setOpen(true), addWord, canDraftWords }}
+    >
+      {children}
+      {newWord && (
+        <NewWordForm
+          // A new form each time it is asked for.
+          key={newWord.n}
+          open={newWordOpen}
+          onOpenChange={setNewWordOpen}
+          term={newWord.term}
+          draft={newWord.draft}
+          canDraft={canDraftWords}
+        />
+      )}
       {touch ? (
         <Drawer open={open} onOpenChange={setOpen} showSwipeHandle>
           {/* Else iOS scrolls the page to show the box, and the box with it off the top. */}
@@ -63,7 +84,7 @@ export function DictionaryProvider({
               </DrawerHeader>
               {/* One height, so the box stays put; over a keyboard the list gives way. */}
               <div className="flex h-[78dvh] min-h-0 flex-col px-2">
-                <Dictionary onLeave={() => setOpen(false)} listClassName="max-h-none min-h-0 flex-1" />
+                <Dictionary listClassName="max-h-none min-h-0 flex-1" />
               </div>
             </DrawerContent>
           </DrawerVirtualKeyboardProvider>
@@ -76,11 +97,19 @@ export function DictionaryProvider({
           description="Gõ từ tiếng Anh để tìm kiếm và lưu vào sổ tay."
           className="top-[12vh] sm:max-w-2xl"
         >
-          <Dictionary onLeave={() => setOpen(false)} listClassName="max-h-[min(32rem,64vh)]" />
+          <Dictionary listClassName="max-h-[min(32rem,64vh)]" />
         </CommandDialog>
       )}
-    </NewWordProvider>
+    </DictionaryContext>
   );
+}
+
+/** NewWordDialog with the Learner's lists to save to. */
+function NewWordForm(
+  props: Omit<React.ComponentProps<typeof NewWordDialog>, "lists">,
+) {
+  const { lists } = useWordLists();
+  return <NewWordDialog {...props} lists={lists} />;
 }
 
 /** Opens the Dictionary: as a search box where the header has room, else as an icon. */
@@ -122,29 +151,14 @@ export function DictionaryButton({ compact = false }: { compact?: boolean }) {
   );
 }
 
-/**
- * The search, each Word it finds with a menu to save it to any Word List.
- * Calls `onLeave` as the form for a new Word takes its place.
- */
-function Dictionary({ onLeave, listClassName }: { onLeave: () => void; listClassName?: string }) {
+/** The search, each Word it finds with a menu to save it to any Word List. */
+function Dictionary({ listClassName }: { listClassName?: string }) {
   const { lists, reload } = useWordLists();
-  const { addWord, canDraftWords } = useNewWord();
+  const { addWord, canDraftWords } = useDictionaryActions();
 
   const saveMenu = useCallback(
     (word: DictionaryWord, update: (word: DictionaryWord) => void) =>
-      lists && (
-        <SaveWordMenu
-          word={word}
-          lists={lists}
-          holding={word.listIds}
-          onSaved={(listId, into) => {
-            const others = word.listIds.filter((id) => id !== listId);
-            update({ ...word, listIds: into ? [...others, listId] : others });
-            // A list made just now has to be fetched for its name.
-            if (!lists.some((list) => list.id === listId)) void reload();
-          }}
-        />
-      ),
+      lists && <SaveFoundWord word={word} lists={lists} reload={reload} update={update} />,
     [lists, reload],
   );
 
@@ -152,12 +166,13 @@ function Dictionary({ onLeave, listClassName }: { onLeave: () => void; listClass
     <WordSearch
       action={saveMenu}
       listClassName={listClassName}
-      onAddWord={(term, draft) => {
-        // One dialog at a time.
-        onLeave();
-        addWord({ term, draft });
-      }}
+      onAddWord={addWord}
       canDraft={canDraftWords}
     />
   );
+}
+
+/** What the provider around offers. */
+function useDictionaryActions() {
+  return use(DictionaryContext);
 }

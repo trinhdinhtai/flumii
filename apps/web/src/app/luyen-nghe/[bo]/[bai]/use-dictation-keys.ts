@@ -1,9 +1,10 @@
 import { useEffect, useEffectEvent } from "react";
 import { inside, isComposing } from "@/components/lesson";
 
-const DIALOG = "[role=dialog], [role=alertdialog]";
+/** What opens over the lesson and keeps its keys: a menu may stand outside the dialog it opened from. */
+const OVERLAY = "[role=dialog], [role=alertdialog], [role=menu]";
 /** What Enter already means something to, the box included. */
-const TAKES_ENTER = `${DIALOG}, a, button, input, textarea, [role=switch], [role=listbox]`;
+const TAKES_ENTER = `${OVERLAY}, a, button, input, textarea, [role=switch], [role=listbox]`;
 
 /**
  * Whether Ctrl is pressed with `bracket`: the key that writes it, or the one
@@ -57,7 +58,7 @@ export function useDictationKeys({
         enter();
         return;
       }
-      if (!onlyCtrl || isComposing(event) || inside(event, DIALOG)) return notAlone();
+      if (!onlyCtrl || isComposing(event) || inside(event, OVERLAY)) return notAlone();
       if (isCtrl) {
         // Held down, it repeats: whether it is alone was settled by the first.
         if (!event.repeat) ctrlAlone = true;

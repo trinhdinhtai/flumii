@@ -52,8 +52,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
-import { useOpenDictionary } from "@/app/dictionary-context";
-import { useNewWord, type NewWord } from "@/app/new-word-context";
+import { useDictionary } from "@/app/dictionary-context";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import {
   DEFINITION_MAX_LENGTH,
@@ -141,8 +140,7 @@ export function AddWordButtons(
 ) {
   const { listId, lists, primary = false } = props;
   const [open, setOpen] = useState(false);
-  const openDictionary = useOpenDictionary();
-  const { canDraftWords } = useNewWord();
+  const { openDictionary, canDraftWords } = useDictionary();
   const buttons = (
     <>
       <Button variant={primary ? "default" : "outline"} size="lg" onClick={openDictionary}>
@@ -186,20 +184,22 @@ export function AddWordButtons(
 }
 
 /**
- * The form to write the Personal Word `word` into a list the Learner picks
- * from `lists`, "Đã lưu" first: opened from the Dictionary, or from a word
- * pressed in a Dictation Line. With `word.draft`, AI drafts it as it opens.
+ * The form to write a Personal Word `term` into a list the Learner picks
+ * from `lists`, "Đã lưu" first: opened from the Dictionary. With `draft`,
+ * AI drafts the term as it opens.
  */
 export function NewWordDialog({
   open,
   onOpenChange,
-  word: { draft, returnTo, ...initial },
+  term,
+  draft,
   lists,
   canDraft,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
-  word: NewWord;
+  term: string;
+  draft: boolean;
   lists: WordListSummary[] | null;
   canDraft: boolean;
 }) {
@@ -216,8 +216,7 @@ export function NewWordDialog({
         addPersonalWordAction(String(formData.get("listId")), previous, formData)
       }
       lists={lists ?? undefined}
-      initial={initial}
-      finalFocus={returnTo}
+      initialTerm={term}
       canDraft={canDraft}
       draftOnOpen={draft && canDraft}
     />
@@ -233,15 +232,12 @@ function PersonalWordDialog({
   open,
   onOpenChange,
   loading,
-  finalFocus,
   ...form
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   /** Shown in place of the form while what it needs is on its way. */
   loading?: string;
-  /** Where focus goes as it closes; what had it before when left out. */
-  finalFocus?: React.RefObject<HTMLElement | null>;
 } & Omit<React.ComponentProps<typeof PersonalWordForm>, "onWritten" | "onDone">) {
   const [written, setWritten] = useState(false);
   const [asking, setAsking] = useState(false);
@@ -263,7 +259,7 @@ function PersonalWordDialog({
         setTimeout(() => setAsking(true));
       }}
     >
-      <ResponsiveDialogContent finalFocus={finalFocus} className="sm:max-w-lg">
+      <ResponsiveDialogContent className="sm:max-w-lg">
         {/* Mounted only while open, so each opening starts afresh. */}
         {loading ? (
           <ResponsiveDialogHeader>
@@ -475,7 +471,7 @@ function PersonalWordForm({
   action,
   saveExistingTo,
   lists,
-  initial,
+  initialTerm,
   canDraft = false,
   draftOnOpen = false,
   onWritten,
@@ -489,8 +485,7 @@ function PersonalWordForm({
   saveExistingTo?: string;
   /** The lists to pick from, sent as `listId`; "Đã lưu" is picked first. */
   lists?: WordListSummary[];
-  /** What to start a new Word with. */
-  initial?: Pick<PersonalWordInput, "term" | "example" | "exampleTranslation">;
+  initialTerm?: string;
   canDraft?: boolean;
   draftOnOpen?: boolean;
   /** Something was typed, picked or drafted. */
@@ -580,7 +575,7 @@ function PersonalWordForm({
   const saveTo = lists ? listId : saveExistingTo;
   // React empties the form after each send; an error shows what was sent again.
   const values: PersonalWordInput | undefined =
-    filled ?? state.values ?? word ?? (initial && { partOfSpeech: "", meaning: "", ...initial });
+    filled ?? state.values ?? word ?? (initialTerm ? { term: initialTerm, partOfSpeech: "", meaning: "" } : undefined);
 
   const errorOf = (name: RequiredField) => (missing.includes(name) ? REQUIRED[name] : undefined);
 
@@ -877,7 +872,7 @@ function useWordDrafter(
         if (live && left !== null) setRemaining((known) => known ?? left);
       })
       .catch(() => {});
-    // The Learner asked for it where they opened this form.
+    // The Learner asked for it in the Dictionary, which opened this form.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     if (draftOnOpen) draft();
     return () => {
