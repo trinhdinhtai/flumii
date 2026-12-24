@@ -27,5 +27,117 @@
       "english": "**What** he **did was** apologise to everyone.",
       "vietnamese": "Việc anh ấy làm là xin lỗi mọi người."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "It was Nam ___ broke the window.",
+      "options": [
+        "who",
+        "which",
+        "what",
+        "whom"
+      ],
+      "answer": 0,
+      "explanation": "Nhấn mạnh người làm chủ ngữ thì dùng who hoặc that."
+    },
+    {
+      "kind": "choice",
+      "prompt": "What this city needs ___ more trees.",
+      "options": [
+        "is",
+        "it is",
+        "that is",
+        "needs"
+      ],
+      "answer": 0,
+      "explanation": "Sau mệnh đề what là to be, không thêm it."
+    },
+    {
+      "kind": "gap",
+      "prompt": "It ___ until midnight that we got home. (be, phủ định)",
+      "answers": [
+        "wasn't",
+        "was not"
+      ],
+      "explanation": "Mãi đến … mới là It wasn't until … that."
+    },
+    {
+      "kind": "choice",
+      "prompt": "What he did was ___ the fire brigade.",
+      "options": [
+        "call",
+        "called",
+        "calling",
+        "calls"
+      ],
+      "answer": 0,
+      "explanation": "Sau What … did was, động từ ở nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ worries me most is the cost. (điều khiến tôi lo nhất)",
+      "answers": [
+        "What"
+      ],
+      "explanation": "What mở đầu mệnh đề, đưa điều muốn nhấn mạnh xuống cuối câu."
+    },
+    {
+      "kind": "gap",
+      "prompt": "It was in Hue ___ they first met. (that, which)",
+      "answers": [
+        "that"
+      ],
+      "explanation": "Nhấn mạnh nơi chốn trong it-cleft dùng that."
+    },
+    {
+      "kind": "choice",
+      "prompt": "No, it ___ Lan who called you, not Mai.",
+      "options": [
+        "was",
+        "were",
+        "did",
+        "has"
+      ],
+      "answer": 0,
+      "explanation": "It-cleft luôn mở đầu bằng it is hoặc it was."
+    },
+    {
+      "kind": "gap",
+      "prompt": "The ___ she left early was that she felt ill. (lý do)",
+      "answers": [
+        "reason"
+      ],
+      "explanation": "The reason … is/was that dùng để mở đầu lời giải thích."
+    },
+    {
+      "kind": "order",
+      "prompt": "Cái chúng ta cần là một kế hoạch tốt hơn. (bắt đầu bằng what)",
+      "orders": [
+        [
+          "what",
+          "we",
+          "need",
+          "is",
+          "a better plan"
+        ]
+      ],
+      "explanation": "What + mệnh đề + is + phần nhấn mạnh."
+    },
+    {
+      "kind": "order",
+      "prompt": "Chính thời tiết đã làm hỏng chuyến đi.",
+      "orders": [
+        [
+          "it",
+          "was",
+          "the weather",
+          "that",
+          "ruined",
+          "the trip"
+        ]
+      ],
+      "explanation": "It was + phần nhấn mạnh + that + phần còn lại."
+    }
   ]
 }

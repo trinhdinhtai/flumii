@@ -27,5 +27,116 @@
       "english": "The storm hit the coast, **leaving** thousands without power.",
       "vietnamese": "Cơn bão đổ bộ vào bờ biển khiến hàng nghìn người mất điện."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "___ hungry, she made herself a sandwich.",
+      "options": [
+        "Feeling",
+        "Felt",
+        "Feel",
+        "To feeling"
+      ],
+      "answer": 0,
+      "explanation": "Nghĩa chủ động, cùng lúc, nên dùng V-ing."
+    },
+    {
+      "kind": "choice",
+      "prompt": "___ in 1920, this hotel is the oldest in town.",
+      "options": [
+        "Built",
+        "Building",
+        "Having built",
+        "Build"
+      ],
+      "answer": 0,
+      "explanation": "Khách sạn được xây nên dùng quá khứ phân từ."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ what to do, he called his father. (not, know)",
+      "answers": [
+        "Not knowing"
+      ],
+      "explanation": "Phủ định của mệnh đề phân từ đặt not trước V-ing."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ finished his homework, Nam went out to play. (have)",
+      "answers": [
+        "Having"
+      ],
+      "explanation": "Việc xong trước, nghĩa chủ động, dùng having + quá khứ phân từ."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Walking down the street, ___.",
+      "options": [
+        "I saw an accident",
+        "the rain started",
+        "an accident happened",
+        "my phone rang"
+      ],
+      "answer": 0,
+      "explanation": "Hai mệnh đề phải cùng chủ ngữ. Người đi bộ là tôi nên mệnh đề chính bắt đầu bằng I."
+    },
+    {
+      "kind": "gap",
+      "prompt": "The woman ___ next to Lan is our new teacher. (sit)",
+      "answers": [
+        "sitting"
+      ],
+      "explanation": "Mệnh đề quan hệ rút gọn, nghĩa chủ động: who is sitting thành sitting."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ by a famous chef, the dinner was excellent. (cook)",
+      "answers": [
+        "Cooked"
+      ],
+      "explanation": "Bữa tối được nấu nên dùng quá khứ phân từ."
+    },
+    {
+      "kind": "choice",
+      "prompt": "The bridge collapsed, ___ the village cut off.",
+      "options": [
+        "leaving",
+        "left",
+        "leaves",
+        "to leaving"
+      ],
+      "answer": 0,
+      "explanation": "Kết quả của việc phía trước dùng V-ing sau dấu phẩy."
+    },
+    {
+      "kind": "order",
+      "prompt": "Không hiểu câu hỏi, anh ấy im lặng.",
+      "orders": [
+        [
+          "not",
+          "understanding",
+          "the question,",
+          "he",
+          "stayed silent"
+        ]
+      ],
+      "explanation": "Not đứng trước V-ing, và cả hai mệnh đề có cùng chủ ngữ he."
+    },
+    {
+      "kind": "order",
+      "prompt": "Ăn tối xong, chúng tôi đi dạo.",
+      "orders": [
+        [
+          "having",
+          "finished",
+          "dinner,",
+          "we",
+          "went",
+          "for a walk"
+        ]
+      ],
+      "explanation": "Việc ăn tối xong trước nên dùng having + quá khứ phân từ."
+    }
   ]
 }
