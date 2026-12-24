@@ -264,6 +264,12 @@ Nghĩa tra được là nghĩa của Word, không phải nghĩa riêng trong câ
 
 _Tránh_: Sentence (chỉ dùng cho Passage); Name Hint (gợi ý tên riêng, đã bỏ).
 
+## Grammar Highlight (Ngữ pháp trong câu)
+
+Một **Grammar Point** đáng học trong một **Dictation Line**: tên điểm ngữ pháp, phần chữ của câu dùng điểm đó, và một hai dòng tiếng Việt nói vì sao câu này dùng nó. Grammar Highlight dẫn tới **Grammar Lesson** đã đăng dạy điểm đó, nếu có: bài có trình độ cao nhất mà không vượt trình độ của Dictation Lesson, hoặc bài thấp nhất khi mọi bài đều cao hơn. Nó bổ sung cho Grammar Lesson chứ không thay, vì không dạy điểm ngữ pháp từ đầu. Mỗi câu có nhiều nhất hai Grammar Highlight, chọn theo trình độ của **Dictation Lesson**; câu không có gì đáng học thì không có cái nào. Trong một Dictation Lesson, mỗi Grammar Point được giải thích nhiều nhất hai lần. **Song Lesson** không có Grammar Highlight. Learner chỉ xem được khi câu đã xong (gõ đúng hoặc bỏ qua câu), để khỏi lộ đáp án.
+
+_Tránh_: Grammar Note (dễ lẫn với **Line Note**, là điều Learner tự ghi).
+
 ## Line Note (Ghi chú)
 
 Điều một **Learner** tự ghi lại cho mình về một **Dictation Line**, ví dụ từ hay nghe nhầm hay cách nối âm. Trên giao diện gọi là "ghi chú", nằm ngay dưới câu và chỉ hiện khi câu đã xong (gõ đúng hoặc bỏ qua câu), vì ghi chú thường có chữ của đáp án. Mỗi Learner có nhiều nhất một Line Note cho mỗi câu, dài tối đa 1000 ký tự, và chỉ mình họ thấy. Line Note gắn với câu chứ không gắn với **Dictation Run**: làm lại bài vẫn còn. Xoá hết chữ là xoá ghi chú.
@@ -276,11 +282,15 @@ Trên danh sách bài, "lượt nghe" của một Dictation Lesson là tổng s�
 
 _Tránh_: Luyện lại (tên của **Practice**).
 
+## Grammar Point (Điểm ngữ pháp)
+
+Một quy tắc tiếng Anh nhỏ, học riêng được, ví dụ câu bị động hay câu hỏi đuôi. Các Grammar Point nằm trong một danh mục chung, mỗi điểm có một tên duy nhất. Một Grammar Point có thể chưa có **Grammar Lesson** nào dạy, hoặc có nhiều bài ở các trình độ khác nhau.
+
 ## Grammar Lesson (Bài ngữ pháp)
 
-Một bài học về đúng một điểm ngữ pháp tiếng Anh ở một trình độ CEFR (A1, A2…), ví dụ "Câu bị động cơ bản" ở A2. Cùng một điểm ngữ pháp mà học ở nhiều trình độ thì là nhiều Grammar Lesson khác nhau. Mỗi bài gồm phần giải thích bằng tiếng Việt, các câu ví dụ có bản dịch và audio, rồi tới một chuỗi bài tập.
+Một bài học về một **Grammar Point**, hoặc vài Grammar Point gần nhau như câu điều kiện loại 1 và loại 2, ở một trình độ CEFR (A1, A2…), ví dụ "Câu bị động cơ bản" ở A2. Cùng một điểm ngữ pháp mà học ở nhiều trình độ thì là nhiều Grammar Lesson khác nhau. Mỗi bài gồm phần giải thích bằng tiếng Việt, các câu ví dụ có bản dịch và audio, rồi tới một chuỗi bài tập.
 
-Các Grammar Lesson được sắp thành một lộ trình chung, dùng cho mọi **Learner** và không chia theo **Course** hay kỳ thi. Trong mỗi trình độ, bài đi theo thứ tự **Operator** đặt, nhưng Learner mở được bài nào cũng được, không phải học bài trước. Operator tự đặt tên điểm ngữ pháp, soạn và đăng Grammar Lesson; bài chỉ đăng được khi mọi câu ví dụ có audio giọng Anh và giọng Mỹ. Grammar Lesson ở trạng thái nháp thì Learner không thấy; bài đã ẩn thì không còn hiện trong lộ trình, nhưng kết quả cũ của Learner vẫn giữ. Grammar Lesson không tạo **Card** (ADR 0013).
+Các Grammar Lesson được sắp thành một lộ trình chung, dùng cho mọi **Learner** và không chia theo **Course** hay kỳ thi. Trong mỗi trình độ, bài đi theo thứ tự **Operator** đặt, nhưng Learner mở được bài nào cũng được, không phải học bài trước. Operator tự đặt tên bài, chọn Grammar Point bài dạy, soạn và đăng Grammar Lesson; bài chỉ đăng được khi mọi câu ví dụ có audio giọng Anh và giọng Mỹ. Grammar Lesson ở trạng thái nháp thì Learner không thấy; bài đã ẩn thì không còn hiện trong lộ trình, nhưng kết quả cũ của Learner vẫn giữ. Grammar Lesson không tạo **Card** (ADR 0013).
 
 _Tránh_: gọi tắt là Lesson (dễ lẫn với bài trong **Learn Session** và **Dictation Lesson**).
 
