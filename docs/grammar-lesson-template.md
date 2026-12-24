@@ -6,9 +6,9 @@
 
 | Phần | Trả lời câu hỏi | Viết thế nào |
 | --- | --- | --- |
-| Định nghĩa | Đây là gì? | Đoạn mở đầu, không có tiêu đề `##`. Một hai câu định nghĩa và công thức chính (`> …`). Giữ ngắn: bảng chọn dạng để ở Cách dùng. App tự hiện phần này trong thẻ "Định nghĩa". |
-| `## Cấu trúc` | Viết câu thế nào? | Khẳng định, phủ định, câu hỏi, viết tắt. Mỗi dạng một nhãn đậm (`**Phủ định:**`) rồi các dòng `>`. Bỏ phần này với bài không đổi dạng câu, như mạo từ hay giới từ. |
-| `## Cách dùng` | Chọn dạng nào, khi nào dùng? | Bảng chọn dạng theo chủ ngữ hay theo trường hợp (`- I → **am**`), rồi mỗi tình huống một câu mẫu: `- nơi chốn → The keys **are** on the table.` |
+| Định nghĩa | Đây là gì? | Đoạn mở đầu, không có tiêu đề `##`. Một hai câu định nghĩa và công thức chính (`> …`). Giữ ngắn: bảng chọn dạng để ở Cấu trúc. App tự hiện phần này trong thẻ "Định nghĩa". |
+| `## Cấu trúc` | Viết và chia thế nào? | Bảng chọn dạng theo chủ ngữ (`- I → **am**`), cách thêm đuôi, rồi khẳng định, phủ định, câu hỏi, viết tắt. Bài không có đủ ba dạng câu thì chia theo mẫu câu, như *wish* về hiện tại và về quá khứ. Mỗi dạng một nhãn đậm (`**Phủ định:**`) rồi các dòng `>`. Bỏ phần này với bài chỉ chọn từ, như mạo từ hay giới từ. |
+| `## Cách dùng` | Khi nào dùng? | Mỗi tình huống một câu mẫu: `- nơi chốn → The keys **are** on the table.` Bài chỉ chọn từ thì bảng chọn từ ở đây. Không để cách chia động từ ở phần này. |
 | `## Lỗi hay gặp` | Người Việt hay sai ở đâu? | Mỗi lỗi một dòng `✗ câu sai → câu đúng`, dòng ngay dưới là lý do. Ưu tiên lỗi do dịch thẳng từ tiếng Việt. |
 | Câu ví dụ | Luyện đọc và nghe | Không viết trong phần giải thích: đây là danh sách `examples`, app tự đặt ở cuối bài. Khoảng 6–8 câu, phủ được các phần trên. |
 
@@ -23,7 +23,9 @@ Thứ tự là Định nghĩa, Cấu trúc, Cách dùng, Lỗi hay gặp. Bài n
 | `## Tiêu đề` | Một phần mới, có số thứ tự và có trong mục lục. |
 | `- mục` | Danh sách. |
 | `- trái → phải` ở mọi dòng (từ 2 dòng) | Bảng cặp. |
-| `> mẫu câu` | Khối mẫu câu. Trong thẻ Định nghĩa thì ghi là "Cấu trúc". |
+| `**Nhãn:**` ở đầu đoạn | Tiêu đề nhỏ của một nhóm. Mọi khối bên dưới, tới nhãn kế tiếp, thuộc nhóm đó. |
+| `> câu` | Khối "Ví dụ", mỗi dòng một câu. Trong thẻ Định nghĩa thì là khối "Công thức". |
+| `> câu gốc → câu mới` | Câu gốc ở trên, câu mới ở dòng dưới. |
 | `✗ câu sai → câu đúng` | Một lỗi hay gặp. Không có `→` thì chỉ hiện câu sai. |
 | Dòng thường viết liền ngay dưới `✗` | Lý do của lỗi đó. |
 
@@ -41,15 +43,15 @@ Xem `content/grammar/a1/01-verb-to-be.json`.
 > Chủ ngữ + **am/is/are** + phần bổ nghĩa
 
 ## Cấu trúc
-**Phủ định:** thêm **not** ngay sau to be.
-> I **am not** tired.
-
-## Cách dùng
-Chọn dạng của to be theo chủ ngữ:
+**Chọn am, is hay are:** nhìn chủ ngữ.
 - I → **am**
 - he, she, it và danh từ số ít → **is**
 - you, we, they và danh từ số nhiều → **are**
 
+**Phủ định:** thêm **not** ngay sau to be.
+> I **am not** tired.
+
+## Cách dùng
 - nơi chốn → The keys **are** on the table.
 - tuổi → I **am** twelve.
 
