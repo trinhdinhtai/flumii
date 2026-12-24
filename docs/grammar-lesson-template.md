@@ -20,7 +20,7 @@ Thứ tự là Định nghĩa, Cấu trúc, Cách dùng, Lỗi hay gặp. Bài n
 | --- | --- |
 | `**chữ**` | Chữ đậm. Trong câu tiếng Anh, phần đậm được tô nền. |
 | Một dòng trống | Sang đoạn mới. |
-| `## Tiêu đề` | Một phần mới, có số thứ tự và có trong mục lục. |
+| `## Tiêu đề` | Một phần mới, có trong mục lục. |
 | `- mục` | Danh sách. |
 | `- trái → phải` ở mọi dòng (từ 2 dòng) | Bảng cặp. |
 | `**Nhãn:**` ở đầu đoạn | Tiêu đề nhỏ của một nhóm. Mọi khối bên dưới, tới nhãn kế tiếp, thuộc nhóm đó. |

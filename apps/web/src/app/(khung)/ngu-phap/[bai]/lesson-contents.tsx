@@ -3,8 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 
-/** A part of the lesson; a step has its number, the Định nghĩa none. */
-export type ContentsItem = { id: string; title: string; number?: number };
+/** A part of the lesson. */
+export type ContentsItem = { id: string; title: string };
 
 /**
  * The parts of a Grammar Lesson, beside it on wide screens, with the part
@@ -43,19 +43,16 @@ export function LessonContents({ items }: { items: ContentsItem[] }) {
     <nav ref={navRef} aria-label="Trong bài này" className="flex flex-col gap-3">
       <p className="text-xs font-medium text-muted-foreground">Trong bài này</p>
       <ol className="flex flex-col border-l">
-        {items.map(({ id, title, number }) => (
+        {items.map(({ id, title }) => (
           <li key={id}>
             <a
               href={`#${id}`}
               aria-current={current === id ? "location" : undefined}
               className={cn(
-                "-ml-px flex gap-2.5 border-l py-1.5 pl-3 text-sm text-pretty text-muted-foreground outline-none transition-colors duration-200 ease-out hover:text-foreground focus-visible:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50",
+                "-ml-px block border-l py-1.5 pl-3 text-sm text-pretty text-muted-foreground outline-none transition-colors duration-200 ease-out hover:text-foreground focus-visible:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50",
                 current === id ? "border-primary font-medium text-foreground" : "border-transparent",
               )}
             >
-              <span aria-hidden className="w-3 shrink-0 tabular-nums">
-                {number}
-              </span>
               {title}
             </a>
           </li>

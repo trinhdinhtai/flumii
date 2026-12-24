@@ -4,7 +4,7 @@ import { explanationGroups, type ExplanationBlock } from "@flumii/core/grammar-t
 import { cn } from "@/lib/utils";
 
 /**
- * A step's blocks in groups, each under its label as a small heading
+ * A section's blocks in groups, each under its label as a small heading
  * ("Phủ định"). What belongs to a label sits closer to it than to the
  * next one, so the forms of a sentence can be told apart at a glance.
  */
@@ -22,11 +22,11 @@ export function ExplanationGroups({ blocks }: { blocks: ExplanationBlock[] }) {
 }
 
 /**
- * The blocks of one step of a Grammar Lesson's explanation, as a Learner
+ * The blocks of one section of a Grammar Lesson's explanation, as a Learner
  * reads them. `flat` sets them inside a card, as the Định nghĩa: tables and
  * patterns lose their own box, since a card in a card is one too many,
  * and paragraphs read a size up. There a formula is the lesson's pattern;
- * in a step it is model sentences, a rewritten one under the sentence it
+ * in a section it is model sentences, a rewritten one under the sentence it
  * comes from. A mistake shows struck through beside
  * a cross, its correction under it beside a tick.
  */
