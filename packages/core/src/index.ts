@@ -334,6 +334,7 @@ export type {
   SongLineToHear,
   UnfinishedDictationLesson,
 } from "./dictation";
+export type { GrammarHighlightToStudy } from "./grammar-highlight";
 export { DictationLineNotRightError } from "./dictation-run";
 export { LINE_NOTE_MAX_LENGTH, LineNoteTooLongError } from "./dictation-note";
 export type { DictationLineRef } from "./dictation-note";

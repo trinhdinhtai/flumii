@@ -57,14 +57,14 @@ export function repeatedLines(lines: string[]): boolean[] {
 
 /**
  * Where the words of `phrase` first stand together, in order, among the
- * words of `line`, as a word index; -1 when they do not, or `phrase` has
- * no words.
+ * words of `line` from the word `from` on, as a word index; -1 when they do
+ * not, or `phrase` has no words.
  */
-export function findPhrase(line: string, phrase: string): number {
+export function findPhrase(line: string, phrase: string, from = 0): number {
   const words = dictationWords(line);
   const wanted = dictationWords(phrase);
   if (wanted.length === 0) return -1;
-  for (let start = 0; start + wanted.length <= words.length; start++) {
+  for (let start = from; start + wanted.length <= words.length; start++) {
     if (startsWith(words, start, wanted)) return start;
   }
   return -1;

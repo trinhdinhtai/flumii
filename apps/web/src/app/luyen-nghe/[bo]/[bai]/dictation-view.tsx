@@ -46,6 +46,7 @@ import { NARRATOR } from "@flumii/core/dictation-writer";
 import { cn } from "@/lib/utils";
 import { MistakeFeedback, MistakeMark } from "./mistake-feedback";
 import { setDictationSetting, useDictationSetting } from "./dictation-settings";
+import { GrammarHighlights } from "./grammar-highlights";
 import { keepFocus } from "./keep-focus";
 import { LineNote } from "./line-note";
 import { ListeningSettings } from "./listening-settings";
@@ -530,6 +531,8 @@ export function DictationView({
                 />
               )}
 
+              {/* Only once the line is done: they have words of the answer. */}
+              {right && <GrammarHighlights key={`grammar-${line.position}`} grammar={line.grammar} />}
               {/* Only once the line is done: a note most often has words of the answer. */}
               {right && (
                 <LineNote

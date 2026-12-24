@@ -1,0 +1,1 @@
+ALTER TABLE "dictation_line" ADD COLUMN "grammar_highlights" jsonb DEFAULT '[]'::jsonb NOT NULL;
