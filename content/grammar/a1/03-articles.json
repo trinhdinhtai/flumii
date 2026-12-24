@@ -31,5 +31,127 @@
       "english": "He studies at **a** university in Hue.",
       "vietnamese": "Anh ấy học ở một trường đại học tại Huế."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "Chọn câu đúng để nói: Cô ấy là kỹ sư.",
+      "options": [
+        "She is an engineer.",
+        "She is a engineer.",
+        "She is engineer.",
+        "She an engineer."
+      ],
+      "answer": 0,
+      "explanation": "Trước nghề nghiệp cần a hoặc an. Engineer bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+      "kind": "gap",
+      "prompt": "I'd like ___ apple, please. (a, an)",
+      "answers": [
+        "an"
+      ],
+      "explanation": "Apple bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I have a cat and a dog. ___ cat is white.",
+      "options": [
+        "The",
+        "A",
+        "An",
+        "không cần từ nào"
+      ],
+      "answer": 0,
+      "explanation": "Con mèo đã được nhắc ở câu trước nên lần này dùng the."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ sun is very bright today. (a, an, the)",
+      "answers": [
+        "The"
+      ],
+      "explanation": "Chỉ có một mặt trời nên dùng the."
+    },
+    {
+      "kind": "choice",
+      "prompt": "We waited for ___ hour.",
+      "options": [
+        "an",
+        "a",
+        "some",
+        "không cần từ nào"
+      ],
+      "answer": 0,
+      "explanation": "H trong hour là âm câm, từ này bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+      "kind": "gap",
+      "prompt": "He studies at ___ university in Hue. (a, an)",
+      "answers": [
+        "a"
+      ],
+      "explanation": "University đọc bắt đầu bằng âm /j/, là phụ âm, nên dùng a."
+    },
+    {
+      "kind": "order",
+      "prompt": "Làm ơn đóng cửa lại.",
+      "orders": [
+        [
+          "please",
+          "close",
+          "the",
+          "door"
+        ],
+        [
+          "close",
+          "the",
+          "door",
+          "please"
+        ]
+      ],
+      "explanation": "Người nghe biết là cánh cửa nào nên dùng the door."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Chọn câu đúng để nói: Cuộc sống thật đẹp.",
+      "options": [
+        "Life is beautiful.",
+        "The life is beautiful.",
+        "A life is beautiful.",
+        "Lifes is beautiful."
+      ],
+      "answer": 0,
+      "explanation": "Nói chung về cuộc sống thì không dùng mạo từ."
+    },
+    {
+      "kind": "gap",
+      "prompt": "My father is ___ bus driver. (a, an)",
+      "answers": [
+        "a"
+      ],
+      "explanation": "Nói nghề nghiệp cần mạo từ. Bus bắt đầu bằng phụ âm nên dùng a."
+    },
+    {
+      "kind": "order",
+      "prompt": "Tôi có một con chó và một con mèo.",
+      "orders": [
+        [
+          "I",
+          "have",
+          "a dog",
+          "and",
+          "a cat"
+        ],
+        [
+          "I",
+          "have",
+          "a cat",
+          "and",
+          "a dog"
+        ]
+      ],
+      "explanation": "Nhắc tới lần đầu thì dùng a trước mỗi con vật."
+    }
   ]
 }

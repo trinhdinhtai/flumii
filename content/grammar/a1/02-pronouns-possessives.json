@@ -31,5 +31,122 @@
       "english": "**They** visit **their** grandparents every Sunday.",
       "vietnamese": "Chủ nhật nào họ cũng về thăm ông bà."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "___ are my friends.",
+      "options": [
+        "They",
+        "Their",
+        "Them",
+        "He"
+      ],
+      "answer": 0,
+      "explanation": "Làm chủ ngữ thì dùng they. Their phải có danh từ theo sau."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lan loves ___ mother. (mẹ của Lan)",
+      "options": [
+        "her",
+        "his",
+        "she",
+        "its"
+      ],
+      "answer": 0,
+      "explanation": "Tính từ sở hữu chọn theo người sở hữu. Lan là nữ nên dùng her."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ name is Minh. I'm from Hue.",
+      "answers": [
+        "My"
+      ],
+      "explanation": "Trước danh từ name cần tính từ sở hữu: my name."
+    },
+    {
+      "kind": "choice",
+      "prompt": "The cat is eating ___ food.",
+      "options": [
+        "its",
+        "it's",
+        "it",
+        "their"
+      ],
+      "answer": 0,
+      "explanation": "Của con mèo là its, không có dấu nháy. It's là it is."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Mr Ba is my teacher. ___ is very kind. (đại từ)",
+      "answers": [
+        "He"
+      ],
+      "explanation": "Mr Ba là một người đàn ông và đang làm chủ ngữ nên dùng he."
+    },
+    {
+      "kind": "gap",
+      "prompt": "We live in Da Nang. ___ house is near the beach. (của chúng tôi)",
+      "answers": [
+        "Our"
+      ],
+      "explanation": "We có tính từ sở hữu là our."
+    },
+    {
+      "kind": "order",
+      "prompt": "Đây có phải điện thoại của bạn không?",
+      "orders": [
+        [
+          "is",
+          "this",
+          "your",
+          "phone"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Your đứng ngay trước danh từ phone. Câu hỏi đưa is lên đầu."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Nam has a sister. ___ sister is a nurse.",
+      "options": [
+        "His",
+        "Her",
+        "He",
+        "She"
+      ],
+      "answer": 0,
+      "explanation": "Người có chị là Nam nên dùng his, dù sister là nữ."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Tom and Ann have a dog. ___ dog is very old. (của họ)",
+      "answers": [
+        "Their"
+      ],
+      "explanation": "Con chó là của hai người nên dùng their."
+    },
+    {
+      "kind": "order",
+      "prompt": "Họ thăm ông bà của họ vào mỗi Chủ nhật.",
+      "orders": [
+        [
+          "they",
+          "visit",
+          "their",
+          "grandparents",
+          "every Sunday"
+        ],
+        [
+          "every Sunday",
+          "they",
+          "visit",
+          "their",
+          "grandparents"
+        ]
+      ],
+      "explanation": "They làm chủ ngữ, their đứng trước danh từ grandparents."
+    }
   ]
 }
