@@ -428,6 +428,8 @@ export type {
   GrammarPublishResult,
   GrammarLevel,
 } from "./grammar-lesson";
+export { GRAMMAR_POINTS, GrammarPointError } from "./grammar-point";
+export type { GrammarPoint, GrammarPointKey } from "./grammar-point";
 export { GrammarImportValidationError } from "./grammar-import";
 export type { GrammarImportSummary } from "./grammar-import";
 export {
