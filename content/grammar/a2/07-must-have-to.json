@@ -31,5 +31,117 @@
       "english": "Students **must** be quiet in the library.",
       "vietnamese": "Học sinh phải giữ trật tự trong thư viện."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "She ___ go now.",
+      "options": [
+        "must",
+        "must to",
+        "musts",
+        "have to"
+      ],
+      "answer": 0,
+      "explanation": "Must giống nhau với mọi chủ ngữ và không có to theo sau. Nếu dùng have to thì phải là has to."
+    },
+    {
+      "kind": "choice",
+      "prompt": "The museum is free. You ___ pay.",
+      "options": [
+        "don't have to",
+        "mustn't",
+        "have to",
+        "don't must"
+      ],
+      "answer": 0,
+      "explanation": "Không cần làm thì dùng don't have to. Mustn't nghĩa là cấm."
+    },
+    {
+      "kind": "gap",
+      "prompt": "He ___ work late tonight. (have to)",
+      "answers": [
+        "has to"
+      ],
+      "explanation": "He đi với has to."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Yesterday I ___ stay at home with my sister.",
+      "options": [
+        "had to",
+        "musted",
+        "must",
+        "have to"
+      ],
+      "answer": 0,
+      "explanation": "Must không có dạng quá khứ. Việc bắt buộc trong quá khứ dùng had to."
+    },
+    {
+      "kind": "gap",
+      "prompt": "This is a hospital. You ___ smoke here. (must, phủ định)",
+      "answers": [
+        "mustn't",
+        "must not"
+      ],
+      "explanation": "Cấm làm thì dùng mustn't."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ your brother have to work on Sundays?",
+      "answers": [
+        "Does"
+      ],
+      "explanation": "Câu hỏi với have to dùng do, does. Your brother là he nên dùng does."
+    },
+    {
+      "kind": "choice",
+      "prompt": "The water is very deep. Children ___ swim here.",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "don't must",
+        "mustn't to"
+      ],
+      "answer": 0,
+      "explanation": "Nguy hiểm nên cấm: mustn't + động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "It's Sunday, so I ___ get up early. (have to, phủ định)",
+      "answers": [
+        "don't have to",
+        "do not have to"
+      ],
+      "explanation": "Không cần dậy sớm thì dùng don't have to."
+    },
+    {
+      "kind": "order",
+      "prompt": "Học sinh phải mặc đồng phục.",
+      "orders": [
+        [
+          "students",
+          "must",
+          "wear",
+          "a uniform"
+        ]
+      ],
+      "explanation": "Must đứng trước động từ nguyên dạng wear."
+    },
+    {
+      "kind": "order",
+      "prompt": "Chúng ta có phải đợi ở đây không?",
+      "orders": [
+        [
+          "do",
+          "we",
+          "have to",
+          "wait",
+          "here"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi với have to đưa do lên đầu."
+    }
   ]
 }

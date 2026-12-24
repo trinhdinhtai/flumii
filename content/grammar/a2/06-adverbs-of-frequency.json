@@ -31,5 +31,125 @@
       "english": "I have **never** seen snow.",
       "vietnamese": "Tôi chưa bao giờ nhìn thấy tuyết."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "I ___ to school by bus.",
+      "options": [
+        "always go",
+        "go always",
+        "am always go",
+        "always going"
+      ],
+      "answer": 0,
+      "explanation": "Trạng từ tần suất đứng trước động từ thường."
+    },
+    {
+      "kind": "choice",
+      "prompt": "She ___ late for work.",
+      "options": [
+        "is never",
+        "never",
+        "doesn't never",
+        "never be"
+      ],
+      "answer": 0,
+      "explanation": "Với to be, trạng từ đứng sau: is never."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ often do you play football?",
+      "answers": [
+        "How"
+      ],
+      "explanation": "Hỏi về tần suất thì dùng how often."
+    },
+    {
+      "kind": "choice",
+      "prompt": "My father ___ meat.",
+      "options": [
+        "never eats",
+        "doesn't never eat",
+        "eats never",
+        "never eat"
+      ],
+      "answer": 0,
+      "explanation": "Never đã mang nghĩa phủ định nên không thêm doesn't. My father là he nên động từ thêm -s."
+    },
+    {
+      "kind": "gap",
+      "prompt": "We ___ at home on Sundays. (always, be)",
+      "answers": [
+        "are always"
+      ],
+      "explanation": "Trạng từ tần suất đứng sau to be. We đi với are."
+    },
+    {
+      "kind": "gap",
+      "prompt": "I don't like coffee, so I ___ drink it. (tần suất 0%)",
+      "answers": [
+        "never"
+      ],
+      "explanation": "Không bao giờ là never."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Do you ___ at home?",
+      "options": [
+        "usually cook",
+        "cook usually",
+        "usually cooks",
+        "usually cooking"
+      ],
+      "answer": 0,
+      "explanation": "Trong câu hỏi, trạng từ đứng sau chủ ngữ và trước động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "She ___ TV in the evening. (often, watch)",
+      "answers": [
+        "often watches"
+      ],
+      "explanation": "Often đứng trước động từ. She đi với watches."
+    },
+    {
+      "kind": "order",
+      "prompt": "Thỉnh thoảng tôi đi bộ đến trường.",
+      "orders": [
+        [
+          "I",
+          "sometimes",
+          "walk",
+          "to school"
+        ],
+        [
+          "sometimes",
+          "I",
+          "walk",
+          "to school"
+        ],
+        [
+          "I",
+          "walk",
+          "to school",
+          "sometimes"
+        ]
+      ],
+      "explanation": "Sometimes thường đứng trước động từ, và cũng đứng được ở đầu câu."
+    },
+    {
+      "kind": "order",
+      "prompt": "Anh ấy luôn rất bận.",
+      "orders": [
+        [
+          "he",
+          "is",
+          "always",
+          "very busy"
+        ]
+      ],
+      "explanation": "Với to be, trạng từ đứng sau is."
+    }
   ]
 }

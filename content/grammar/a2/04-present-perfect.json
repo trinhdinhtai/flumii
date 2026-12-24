@@ -31,5 +31,117 @@
       "english": "They **haven't decided** yet.",
       "vietnamese": "Họ vẫn chưa quyết định."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "She ___ here since 2018.",
+      "options": [
+        "has worked",
+        "have worked",
+        "works",
+        "is working"
+      ],
+      "answer": 0,
+      "explanation": "Việc kéo dài từ 2018 tới nay dùng hiện tại hoàn thành. She đi với has."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I ___ him yesterday.",
+      "options": [
+        "saw",
+        "have seen",
+        "have saw",
+        "see"
+      ],
+      "answer": 0,
+      "explanation": "Yesterday là thời gian cụ thể đã qua nên dùng quá khứ đơn."
+    },
+    {
+      "kind": "gap",
+      "prompt": "He can't open the door. He has ___ his keys. (lose)",
+      "answers": [
+        "lost"
+      ],
+      "explanation": "Sau has là quá khứ phân từ. Dạng này của lose là lost."
+    },
+    {
+      "kind": "choice",
+      "prompt": "We have lived in this house ___ ten years.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "in"
+      ],
+      "answer": 0,
+      "explanation": "Ten years là một khoảng thời gian nên dùng for."
+    },
+    {
+      "kind": "gap",
+      "prompt": "I have known Mai ___ 2015. (for, since)",
+      "answers": [
+        "since"
+      ],
+      "explanation": "2015 là một mốc thời gian nên dùng since."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Have you ever ___ sushi?",
+      "options": [
+        "eaten",
+        "ate",
+        "eat",
+        "eating"
+      ],
+      "answer": 0,
+      "explanation": "Trong thì hiện tại hoàn thành, động từ chính ở dạng quá khứ phân từ: eaten."
+    },
+    {
+      "kind": "gap",
+      "prompt": "My parents ___ to Da Nang many times. (be)",
+      "answers": [
+        "have been"
+      ],
+      "explanation": "Trải nghiệm không nói rõ lúc nào dùng hiện tại hoàn thành. My parents đi với have."
+    },
+    {
+      "kind": "gap",
+      "prompt": "They ___ yet. We have to wait. (not, arrive)",
+      "answers": [
+        "haven't arrived",
+        "have not arrived"
+      ],
+      "explanation": "Yet cho biết việc chưa xảy ra tới lúc này: haven't + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "prompt": "Cô ấy vừa ăn trưa xong.",
+      "orders": [
+        [
+          "she",
+          "has",
+          "just",
+          "had",
+          "lunch"
+        ]
+      ],
+      "explanation": "Just đứng giữa has và quá khứ phân từ had."
+    },
+    {
+      "kind": "order",
+      "prompt": "Bạn đã làm xong bài tập về nhà chưa?",
+      "orders": [
+        [
+          "have",
+          "you",
+          "finished",
+          "your homework",
+          "yet"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đưa have lên đầu, yet đứng cuối câu."
+    }
   ]
 }

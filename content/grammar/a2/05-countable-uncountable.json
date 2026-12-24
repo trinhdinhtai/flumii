@@ -31,5 +31,117 @@
       "english": "Do you have **any** questions?",
       "vietnamese": "Bạn có câu hỏi nào không?"
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "How ___ milk do we need?",
+      "options": [
+        "much",
+        "many",
+        "any",
+        "lots"
+      ],
+      "answer": 0,
+      "explanation": "Milk không đếm được nên hỏi bằng how much."
+    },
+    {
+      "kind": "choice",
+      "prompt": "My teacher gave me some good ___.",
+      "options": [
+        "advice",
+        "advices",
+        "an advice",
+        "advicies"
+      ],
+      "answer": 0,
+      "explanation": "Advice không đếm được nên không thêm -s và không đi với an."
+    },
+    {
+      "kind": "gap",
+      "prompt": "How ___ eggs are there in the fridge? (much, many)",
+      "answers": [
+        "many"
+      ],
+      "explanation": "Eggs đếm được và ở số nhiều nên dùng many."
+    },
+    {
+      "kind": "gap",
+      "prompt": "We don't have ___ rice at home. (some, any)",
+      "answers": [
+        "any"
+      ],
+      "explanation": "Câu phủ định dùng any."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I need ___ information about the course.",
+      "options": [
+        "some",
+        "an",
+        "a",
+        "many"
+      ],
+      "answer": 0,
+      "explanation": "Information không đếm được nên không đi với a, an hay many."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Would you like ___ tea? (some, any)",
+      "answers": [
+        "some"
+      ],
+      "explanation": "Đây là lời mời nên dùng some, dù là câu hỏi."
+    },
+    {
+      "kind": "choice",
+      "prompt": "There are ___ people at the beach today.",
+      "options": [
+        "a lot of",
+        "much",
+        "a lot",
+        "a"
+      ],
+      "answer": 0,
+      "explanation": "People là số nhiều. A lot of cần đủ cả of trước danh từ."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Can I have a ___ of water, please? (một ly nước)",
+      "answers": [
+        "glass",
+        "cup"
+      ],
+      "explanation": "Water không đếm được nên cần từ chỉ đơn vị: a glass of water."
+    },
+    {
+      "kind": "order",
+      "prompt": "Tôi không có nhiều thời gian.",
+      "orders": [
+        [
+          "I",
+          "don't",
+          "have",
+          "much",
+          "time"
+        ]
+      ],
+      "explanation": "Time không đếm được nên dùng much."
+    },
+    {
+      "kind": "order",
+      "prompt": "Bạn cần bao nhiêu tiền?",
+      "orders": [
+        [
+          "how much",
+          "money",
+          "do",
+          "you",
+          "need"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Money không đếm được nên hỏi bằng how much, rồi tới trợ động từ do."
+    }
   ]
 }

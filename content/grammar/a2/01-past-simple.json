@@ -31,5 +31,115 @@
       "english": "The film **was** boring, so we **left** early.",
       "vietnamese": "Phim chán nên chúng tôi về sớm."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "Yesterday I ___ to the market.",
+      "options": [
+        "went",
+        "go",
+        "goed",
+        "was go"
+      ],
+      "answer": 0,
+      "explanation": "Việc đã xong hôm qua nên dùng quá khứ đơn. Go là động từ bất quy tắc: went."
+    },
+    {
+      "kind": "gap",
+      "prompt": "She ___ English last night. (study)",
+      "answers": [
+        "studied"
+      ],
+      "explanation": "Phụ âm + y thì đổi y thành -ied."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Nam ___ to my party last Saturday.",
+      "options": [
+        "didn't come",
+        "didn't came",
+        "doesn't came",
+        "wasn't come"
+      ],
+      "answer": 0,
+      "explanation": "Phủ định dùng didn't, sau đó động từ trở về nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "We ___ a new TV last month. (buy)",
+      "answers": [
+        "bought"
+      ],
+      "explanation": "Buy là động từ bất quy tắc, dạng quá khứ là bought."
+    },
+    {
+      "kind": "choice",
+      "prompt": "___ you see Nam yesterday?",
+      "options": [
+        "Did",
+        "Do",
+        "Were",
+        "Was"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi quá khứ với động từ thường dùng did ở đầu câu."
+    },
+    {
+      "kind": "gap",
+      "prompt": "The bus ___ in front of the school an hour ago. (stop)",
+      "answers": [
+        "stopped"
+      ],
+      "explanation": "Stop một âm tiết, tận cùng phụ âm + nguyên âm + phụ âm nên gấp đôi p rồi thêm -ed."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I didn't ___ breakfast this morning.",
+      "options": [
+        "eat",
+        "ate",
+        "eaten",
+        "eating"
+      ],
+      "answer": 0,
+      "explanation": "Sau didn't, động từ luôn ở nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Lan and Mai ___ at home last night. They were at the cinema. (be, phủ định)",
+      "answers": [
+        "weren't",
+        "were not"
+      ],
+      "explanation": "Hai người thì đi với were. Phủ định của to be thêm not, không dùng didn't."
+    },
+    {
+      "kind": "order",
+      "prompt": "Cô ấy đã về nhà sớm.",
+      "orders": [
+        [
+          "she",
+          "went",
+          "home",
+          "early"
+        ]
+      ],
+      "explanation": "Went là dạng quá khứ của go và đứng ngay sau chủ ngữ."
+    },
+    {
+      "kind": "order",
+      "prompt": "Bạn có thích bộ phim đó không? (đã xem xong)",
+      "orders": [
+        [
+          "did",
+          "you",
+          "like",
+          "that film"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Did đứng đầu câu hỏi, động từ like giữ nguyên dạng."
+    }
   ]
 }
