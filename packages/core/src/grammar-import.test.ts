@@ -249,8 +249,8 @@ describe("Grammar Lesson import", () => {
     expect(await operator.listGrammarLessons()).toEqual([]);
   });
 
-  it("publishes every lesson in content/grammar", async () => {
-    const { core } = await setUp();
+  it("publishes every lesson in content/grammar, each teaching a Grammar Point", async () => {
+    const { core, operator } = await setUp();
     const dir = path.join(import.meta.dirname, "../../../content", "grammar");
     const names = (await readdir(dir, { recursive: true })).filter((name) => name.endsWith(".json")).sort();
     const files = await Promise.all(
@@ -260,5 +260,9 @@ describe("Grammar Lesson import", () => {
     const summary = await core.importGrammarLessons(files);
     expect(summary.unpublished).toEqual([]);
     expect(summary.published).toHaveLength(files.length);
+    const lessons = await Promise.all(
+      (await operator.listGrammarLessons()).map(async ({ id }) => (await operator.getGrammarLesson(id))!),
+    );
+    expect(lessons.filter(({ points }) => points.length === 0).map(({ title }) => title)).toEqual([]);
   });
 });

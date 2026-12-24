@@ -1,6 +1,6 @@
 # Mẫu soạn bài ngữ pháp
 
-Đây là quy ước khi soạn một Grammar Lesson, trong trình soạn của Operator hay trong file `content/grammar/<level>/<nn>-<slug>.json` (import bằng `pnpm db:import-grammar`; thêm `--update` để thay phần giải thích của bài đã có bằng bản trong file, kể cả khi Operator đã sửa bài đó, và thêm bài tập cho bài chưa có câu nào). App không bắt buộc theo mẫu này: tiêu đề `##` vẫn viết tự do, và bài nào không cần một phần thì bỏ phần đó.
+Đây là quy ước khi soạn một Grammar Lesson, trong trình soạn của Operator hay trong file `content/grammar/<level>/<nn>-<slug>.json` (import bằng `pnpm db:import-grammar`; thêm `--update` để thay phần giải thích của bài đã có bằng bản trong file, kể cả khi Operator đã sửa bài đó, và thêm bài tập cho bài chưa có câu nào). Trong file, `points` ghi mã các điểm ngữ pháp bài dạy, lấy từ danh mục `packages/core/src/grammar-point.ts`; bài đã có mà chưa gắn điểm nào sẽ được gắn khi chạy lại script, không cần `--update`. App không bắt buộc theo mẫu này: tiêu đề `##` vẫn viết tự do, và bài nào không cần một phần thì bỏ phần đó.
 
 ## Sáu phần của một bài
 
