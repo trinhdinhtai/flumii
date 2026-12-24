@@ -1,5 +1,6 @@
-import { ChevronDown, Puzzle } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import Link from "next/link";
+import { ChevronDown, ExternalLink, Puzzle } from "lucide-react";
+import { Button, buttonVariants } from "@/components/ui/button";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 import type { GrammarHighlightToStudy } from "@flumii/core";
 import { keepFocus } from "./keep-focus";
@@ -16,15 +17,16 @@ function scrollIntoSight(opened: HTMLElement | null) {
 /**
  * The Grammar Highlights of a finished line, in one card with a row for
  * each: the name of its Grammar Point, which opens under it the words of the
- * line that use it and why. The line itself is not marked: grammar is an
- * extra beside the listening. Pressed, a row leaves the focus in the box, so
- * Enter still goes on.
+ * line that use it and why, with a link to the Grammar Lesson that teaches
+ * it, if any, in a new tab so the Learner keeps their place. The line itself
+ * is not marked: grammar is an extra beside the listening. Pressed, a row or
+ * a link leaves the focus in the box, so Enter still goes on.
  */
 export function GrammarHighlights({ grammar }: { grammar: GrammarHighlightToStudy[] }) {
   if (grammar.length === 0) return null;
   return (
     <div className="w-full max-w-md divide-y rounded-xl bg-card text-left ring-1 ring-foreground/10">
-      {grammar.map(({ name, phrases, explanation }, i) => (
+      {grammar.map(({ name, phrases, explanation, lessonSlug }, i) => (
         <Collapsible key={i}>
           <CollapsibleTrigger
             render={<Button variant="ghost" />}
@@ -52,6 +54,19 @@ export function GrammarHighlights({ grammar }: { grammar: GrammarHighlightToStud
                 </span>
               </p>
               <p className="leading-relaxed text-pretty">{explanation}</p>
+              {lessonSlug && (
+                <Link
+                  href={`/ngu-phap/${lessonSlug}`}
+                  target="_blank"
+                  // As tall as the row for a finger, its words in line with those above.
+                  className={buttonVariants({ variant: "link", className: "h-11 self-start px-0" })}
+                  onMouseDown={keepFocus}
+                >
+                  Học bài này
+                  <span className="sr-only">: {name}, mở ở tab mới</span>
+                  <ExternalLink aria-hidden />
+                </Link>
+              )}
             </div>
           </CollapsibleContent>
         </Collapsible>
