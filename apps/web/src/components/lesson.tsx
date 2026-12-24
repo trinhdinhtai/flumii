@@ -326,30 +326,53 @@ export function LessonProgress({ step, rounds }: { step: Step; rounds: readonly 
           })}
         </ol>
       )}
-      {/* A mark for each Word of the round, as Luyện nghe has for each line. */}
-      <div
-        role="progressbar"
-        aria-valuemin={0}
-        aria-valuemax={step.total}
-        aria-valuenow={step.done}
-        aria-label={`${ROUND_NAMES[step.round]}: ${step.done}/${step.total} từ`}
-        className="flex items-center gap-3"
-      >
-        <ol aria-hidden className="flex flex-1 gap-1">
-          {Array.from({ length: step.total }, (_, i) => (
-            <li
-              key={i}
-              className={cn(
-                "h-1.5 flex-1 rounded-full transition-colors duration-200",
-                i < step.done ? "bg-primary" : i === step.done ? "bg-foreground/40" : "bg-foreground/10",
-              )}
-            />
-          ))}
-        </ol>
-        <span aria-hidden className="text-base font-medium tabular-nums">
-          {step.done + 1} / {step.total}
-        </span>
-      </div>
+      <ProgressMarks
+        total={step.total}
+        done={step.done}
+        current={step.done}
+        label={`${ROUND_NAMES[step.round]}: ${step.done}/${step.total} từ`}
+      />
+    </div>
+  );
+}
+
+/** How far along a session is: a mark for each thing to do, as Luyện nghe has for each line, and the count. */
+export function ProgressMarks({
+  total,
+  done,
+  current,
+  label,
+}: {
+  total: number;
+  done: number;
+  /** Which one, from 0, the Learner is on; it may be done already. */
+  current: number;
+  /** What it says to screen readers. */
+  label: string;
+}) {
+  return (
+    <div
+      role="progressbar"
+      aria-valuemin={0}
+      aria-valuemax={total}
+      aria-valuenow={done}
+      aria-label={label}
+      className="flex items-center gap-3"
+    >
+      <ol aria-hidden className="flex flex-1 gap-1">
+        {Array.from({ length: total }, (_, i) => (
+          <li
+            key={i}
+            className={cn(
+              "h-1.5 flex-1 rounded-full transition-colors duration-200",
+              i < done ? "bg-primary" : i === current ? "bg-foreground/40" : "bg-foreground/10",
+            )}
+          />
+        ))}
+      </ol>
+      <span aria-hidden className="text-base font-medium tabular-nums">
+        {current + 1} / {total}
+      </span>
     </div>
   );
 }
