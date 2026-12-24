@@ -97,9 +97,8 @@ const FIELDS = [
   "definitionTranslation",
 ] as const satisfies (keyof PersonalWordInput)[];
 
-/** What stands in the form's fields now. */
-function fieldsOf(form: HTMLFormElement) {
-  const data = new FormData(form);
+/** What the form's fields hold in `data`. */
+function fieldsOf(data: FormData) {
   return Object.fromEntries(
     FIELDS.map((name) => [name, String(data.get(name) ?? "")]),
   ) as Required<PersonalWordInput>;
@@ -115,6 +114,9 @@ const AS_TYPED = {
   autoComplete: "off",
   spellCheck: false,
 } as const;
+
+/** Said when a save got no answer, as offline: left to throw, it would take the page down, and what is written with it. */
+const NOT_SAVED = "Chưa lưu được từ. Hãy kiểm tra kết nối mạng rồi thử lại.";
 
 type WordAction = (
   previous: PersonalWordFormState,
@@ -504,7 +506,9 @@ function PersonalWordForm({
   const [outdated, setOutdated] = useState(false);
   const [state, formAction, pending] = useActionState(
     async (previous: PersonalWordFormState, formData: FormData) => {
-      const next = await action(previous, formData);
+      const next = await action(previous, formData).catch(
+        (): PersonalWordFormState => ({ error: NOT_SAVED, values: fieldsOf(formData) }),
+      );
       if (!next.error) onDone();
       else setFilled(null);
       setOutdated(false);
@@ -546,7 +550,7 @@ function PersonalWordForm({
    */
   function takeDrafts(drafts: WordDraft[]) {
     if (!form.current) return;
-    const now = fieldsOf(form.current);
+    const now = fieldsOf(new FormData(form.current));
     const draft = drafts.find((d) => d.partOfSpeech === now.partOfSpeech) ?? drafts[0];
     const term = draft.term.toLowerCase();
     if (draftedTerm.current !== null && draftedTerm.current !== term) typed.current.clear();
@@ -564,7 +568,7 @@ function PersonalWordForm({
 
   /** Changes to another draft; coming back finds this one as it was left. */
   function pickDraft(draft: WordDraft) {
-    if (form.current && picked) changed.current.set(picked, fieldsOf(form.current));
+    if (form.current && picked) changed.current.set(picked, fieldsOf(new FormData(form.current)));
     setPicked(draft.partOfSpeech);
     fill(changed.current.get(draft.partOfSpeech) ?? draft);
   }
@@ -598,7 +602,7 @@ function PersonalWordForm({
 
   function saveExisting(wordId: string, listId: string) {
     startSaving(async () => {
-      const result = await setWordSavedAction(wordId, listId, true);
+      const result = await setWordSavedAction(wordId, listId, true).catch(() => ({ error: NOT_SAVED }));
       setSaveError(result.error);
       if (!result.error) onDone();
     });
