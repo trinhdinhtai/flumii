@@ -31,5 +31,126 @@
       "english": "How many students **are there** in your class?",
       "vietnamese": "Lớp bạn có bao nhiêu học sinh?"
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "Chọn câu đúng để nói: Có một con mèo dưới bàn.",
+      "options": [
+        "There is a cat under the table.",
+        "Have a cat under the table.",
+        "There are a cat under the table.",
+        "It has a cat under the table."
+      ],
+      "answer": 0,
+      "explanation": "Nói một thứ có mặt ở đâu đó thì dùng there is, không dùng have."
+    },
+    {
+      "kind": "choice",
+      "prompt": "There ___ many people in the park.",
+      "options": [
+        "are",
+        "is",
+        "have",
+        "has"
+      ],
+      "answer": 0,
+      "explanation": "People là số nhiều nên dùng there are."
+    },
+    {
+      "kind": "gap",
+      "prompt": "There ___ a park near my house. (be)",
+      "answers": [
+        "is"
+      ],
+      "explanation": "A park là số ít nên dùng there is."
+    },
+    {
+      "kind": "choice",
+      "prompt": "There ___ some milk in the fridge.",
+      "options": [
+        "is",
+        "are",
+        "have",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "Milk không đếm được nên đi với is."
+    },
+    {
+      "kind": "order",
+      "prompt": "Trong gia đình tôi có năm người.",
+      "orders": [
+        [
+          "there",
+          "are",
+          "five people",
+          "in my family"
+        ],
+        [
+          "in my family",
+          "there",
+          "are",
+          "five people"
+        ]
+      ],
+      "explanation": "Five people là số nhiều nên dùng there are."
+    },
+    {
+      "kind": "choice",
+      "prompt": "___ a bank near here? (Gần đây có ngân hàng không?)",
+      "options": [
+        "Is there",
+        "Are there",
+        "Is it",
+        "Does there"
+      ],
+      "answer": 0,
+      "explanation": "Hỏi có hay không thì đảo is lên trước there."
+    },
+    {
+      "kind": "gap",
+      "prompt": "There ___ any eggs. We need to buy some. (be, phủ định)",
+      "answers": [
+        "aren't",
+        "are not"
+      ],
+      "explanation": "Eggs là số nhiều nên phủ định là there aren't."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ there any students in the classroom now? (be)",
+      "answers": [
+        "Are"
+      ],
+      "explanation": "Students là số nhiều nên câu hỏi bắt đầu bằng are there."
+    },
+    {
+      "kind": "gap",
+      "prompt": "How many students ___ in your class? (there, be)",
+      "answers": [
+        "are there"
+      ],
+      "explanation": "Hỏi số lượng: how many + danh từ số nhiều + are there."
+    },
+    {
+      "kind": "order",
+      "prompt": "Trong bếp không có cái ghế nào.",
+      "orders": [
+        [
+          "there",
+          "aren't",
+          "any chairs",
+          "in the kitchen"
+        ],
+        [
+          "in the kitchen",
+          "there",
+          "aren't",
+          "any chairs"
+        ]
+      ],
+      "explanation": "Phủ định số nhiều dùng there aren't, rồi any và danh từ."
+    }
   ]
 }

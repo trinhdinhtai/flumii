@@ -35,5 +35,115 @@
       "english": "**Is** your phone in your bag?",
       "vietnamese": "Điện thoại của bạn có trong túi không?"
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "My parents ___ at home now.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "My parents là hai người nên đi với are."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Chọn câu đúng để nói: Nhà tôi ở gần trường.",
+      "options": [
+        "My house is near the school.",
+        "My house near the school.",
+        "My house are near the school.",
+        "My house be near the school."
+      ],
+      "answer": 0,
+      "explanation": "Nói vị trí vẫn cần to be. My house là một vật nên dùng is."
+    },
+    {
+      "kind": "gap",
+      "prompt": "I ___ twelve years old. (be)",
+      "answers": [
+        "am"
+      ],
+      "explanation": "Tiếng Anh nói tuổi bằng to be, không dùng have. I đi với am."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Chọn câu hỏi đúng.",
+      "options": [
+        "Are you ready?",
+        "Do you are ready?",
+        "Is you ready?",
+        "Do you ready?"
+      ],
+      "answer": 0,
+      "explanation": "To be tự đảo lên trước chủ ngữ để hỏi, không thêm do. You đi với are."
+    },
+    {
+      "kind": "gap",
+      "prompt": "The children ___ in the garden now. (be)",
+      "answers": [
+        "are"
+      ],
+      "explanation": "Children là số nhiều của child nên đi với are, dù không có đuôi -s."
+    },
+    {
+      "kind": "order",
+      "prompt": "Cô ấy rất vui.",
+      "orders": [
+        [
+          "she",
+          "is",
+          "very",
+          "happy"
+        ]
+      ],
+      "explanation": "Trước tính từ luôn cần to be: she is very happy."
+    },
+    {
+      "kind": "gap",
+      "prompt": "My brother ___ a teacher. He's a doctor. (be, phủ định)",
+      "answers": [
+        "isn't",
+        "is not"
+      ],
+      "explanation": "Phủ định thêm not ngay sau to be: is not, viết tắt là isn't."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lan is my friend. ___ from Hue.",
+      "options": [
+        "She's",
+        "She",
+        "She're",
+        "Her"
+      ],
+      "answer": 0,
+      "explanation": "She's là viết tắt của she is. Nói quê quán cần có to be."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ Tom and Ann from London? (be)",
+      "answers": [
+        "Are"
+      ],
+      "explanation": "Tom and Ann là hai người nên dùng are, và are đứng đầu câu hỏi."
+    },
+    {
+      "kind": "order",
+      "prompt": "Điện thoại của bạn có trong túi không?",
+      "orders": [
+        [
+          "is",
+          "your phone",
+          "in",
+          "your bag"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đưa is lên trước chủ ngữ your phone."
+    }
   ]
 }

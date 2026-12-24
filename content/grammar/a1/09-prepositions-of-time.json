@@ -31,5 +31,119 @@
       "english": "I'll call you **next** week.",
       "vietnamese": "Tuần sau tôi sẽ gọi cho bạn."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "The class starts ___ 8 o'clock.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "không cần từ nào"
+      ],
+      "answer": 0,
+      "explanation": "Trước giờ dùng at."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I was born ___ 1998.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "không cần từ nào"
+      ],
+      "answer": 0,
+      "explanation": "Trước năm dùng in."
+    },
+    {
+      "kind": "gap",
+      "prompt": "See you ___ Monday! (in, on, at)",
+      "answers": [
+        "on"
+      ],
+      "explanation": "Trước thứ trong tuần dùng on."
+    },
+    {
+      "kind": "gap",
+      "prompt": "I study ___ the evening. (in, on, at)",
+      "answers": [
+        "in"
+      ],
+      "explanation": "Buổi trong ngày dùng in: in the evening. Chỉ có at night là dùng at."
+    },
+    {
+      "kind": "choice",
+      "prompt": "We met ___ last Friday.",
+      "options": [
+        "không cần từ nào",
+        "on",
+        "in",
+        "at"
+      ],
+      "answer": 0,
+      "explanation": "Trước last, next, this, every không dùng giới từ."
+    },
+    {
+      "kind": "gap",
+      "prompt": "She goes to bed ___ midnight. (in, on, at)",
+      "answers": [
+        "at"
+      ],
+      "explanation": "Midnight là một thời điểm nên dùng at."
+    },
+    {
+      "kind": "order",
+      "prompt": "Sinh nhật tôi vào ngày 2 tháng 9.",
+      "orders": [
+        [
+          "my birthday",
+          "is",
+          "on",
+          "2 September"
+        ]
+      ],
+      "explanation": "Trước ngày cụ thể dùng on."
+    },
+    {
+      "kind": "choice",
+      "prompt": "The shop is closed ___ Sunday mornings.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "answer": 0,
+      "explanation": "Buổi của một ngày cụ thể thì dùng on, không dùng in."
+    },
+    {
+      "kind": "gap",
+      "prompt": "We often go swimming ___ summer. (in, on, at)",
+      "answers": [
+        "in"
+      ],
+      "explanation": "Trước mùa dùng in."
+    },
+    {
+      "kind": "order",
+      "prompt": "Tuần sau tôi sẽ gọi cho bạn.",
+      "orders": [
+        [
+          "I'll",
+          "call",
+          "you",
+          "next week"
+        ],
+        [
+          "next week",
+          "I'll",
+          "call",
+          "you"
+        ]
+      ],
+      "explanation": "Next week đứng một mình, không có giới từ phía trước."
+    }
   ]
 }

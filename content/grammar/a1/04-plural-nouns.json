@@ -31,5 +31,114 @@
       "english": "We need four **knives** for dinner.",
       "vietnamese": "Chúng ta cần bốn con dao cho bữa tối."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "I have two ___.",
+      "options": [
+        "brothers",
+        "brother",
+        "brotheres",
+        "brotheries"
+      ],
+      "answer": 0,
+      "explanation": "Sau số từ hai trở lên phải dùng số nhiều. Brother chỉ thêm -s."
+    },
+    {
+      "kind": "gap",
+      "prompt": "There are two ___ on the table. (box)",
+      "answers": [
+        "boxes"
+      ],
+      "explanation": "Từ tận cùng là x thì thêm -es."
+    },
+    {
+      "kind": "choice",
+      "prompt": "There are three ___ in the room.",
+      "options": [
+        "children",
+        "childs",
+        "childrens",
+        "child"
+      ],
+      "answer": 0,
+      "explanation": "Child có dạng số nhiều riêng là children, không thêm -s nữa."
+    },
+    {
+      "kind": "gap",
+      "prompt": "There are seven ___ in a week. (day)",
+      "answers": [
+        "days"
+      ],
+      "explanation": "Trước y là nguyên âm a nên chỉ thêm -s."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Chọn từ viết đúng ở số nhiều của city.",
+      "options": [
+        "cities",
+        "citys",
+        "cityes",
+        "citis"
+      ],
+      "answer": 0,
+      "explanation": "Phụ âm + y thì đổi y thành -ies."
+    },
+    {
+      "kind": "order",
+      "prompt": "Tôi có ba chiếc đồng hồ.",
+      "orders": [
+        [
+          "I",
+          "have",
+          "three",
+          "watches"
+        ]
+      ],
+      "explanation": "Số từ đứng trước danh từ. Watch tận cùng ch nên thêm -es."
+    },
+    {
+      "kind": "gap",
+      "prompt": "We need four ___ for dinner. (knife)",
+      "answers": [
+        "knives"
+      ],
+      "explanation": "Từ tận cùng fe thường đổi thành -ves."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Many ___ came to my party.",
+      "options": [
+        "people",
+        "peoples",
+        "person",
+        "a person"
+      ],
+      "answer": 0,
+      "explanation": "Many đi với số nhiều. People đã là số nhiều của person nên không thêm -s."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Brush your ___ twice a day. (tooth)",
+      "answers": [
+        "teeth"
+      ],
+      "explanation": "Tooth có dạng số nhiều riêng là teeth."
+    },
+    {
+      "kind": "order",
+      "prompt": "Những đứa trẻ này rất vui.",
+      "orders": [
+        [
+          "these",
+          "children",
+          "are",
+          "very",
+          "happy"
+        ]
+      ],
+      "explanation": "These đi với danh từ số nhiều children, và children đi với are."
+    }
   ]
 }

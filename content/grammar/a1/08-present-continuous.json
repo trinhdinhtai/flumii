@@ -31,5 +31,128 @@
       "english": "We **are meeting** our teacher tomorrow.",
       "vietnamese": "Ngày mai chúng tôi sẽ gặp cô giáo."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "Look! It ___.",
+      "options": [
+        "is raining",
+        "rains",
+        "raining",
+        "is rain"
+      ],
+      "answer": 0,
+      "explanation": "Việc đang xảy ra trước mắt thì dùng is + động từ-ing."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ the children sleeping now? (be)",
+      "answers": [
+        "Are"
+      ],
+      "explanation": "Children là số nhiều nên dùng are, và are đứng đầu câu hỏi."
+    },
+    {
+      "kind": "choice",
+      "prompt": "She ___ a letter now.",
+      "options": [
+        "is writing",
+        "is write",
+        "writing",
+        "is writeing"
+      ],
+      "answer": 0,
+      "explanation": "Cần đủ cả is và động từ-ing. Write bỏ e trước khi thêm -ing."
+    },
+    {
+      "kind": "gap",
+      "prompt": "He ___ in the park now. (run)",
+      "answers": [
+        "is running"
+      ],
+      "explanation": "Run gấp đôi n trước khi thêm -ing: is running."
+    },
+    {
+      "kind": "choice",
+      "prompt": "What ___ doing?",
+      "options": [
+        "are you",
+        "you are",
+        "do you",
+        "you"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi đảo are lên trước you."
+    },
+    {
+      "kind": "order",
+      "prompt": "Hôm nay cô ấy không làm việc.",
+      "orders": [
+        [
+          "she",
+          "isn't",
+          "working",
+          "today"
+        ],
+        [
+          "today",
+          "she",
+          "isn't",
+          "working"
+        ]
+      ],
+      "explanation": "Phủ định thêm not sau is: isn't working."
+    },
+    {
+      "kind": "gap",
+      "prompt": "They ___ TV now. (not, watch)",
+      "answers": [
+        "aren't watching",
+        "are not watching"
+      ],
+      "explanation": "Phủ định là are not + động từ-ing, viết tắt aren't."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I ___ the answer.",
+      "options": [
+        "know",
+        "am knowing",
+        "knowing",
+        "am know"
+      ],
+      "answer": 0,
+      "explanation": "Know chỉ trạng thái nên không dùng thì tiếp diễn."
+    },
+    {
+      "kind": "gap",
+      "prompt": "We ___ our teacher tomorrow. (meet, thì hiện tại tiếp diễn)",
+      "answers": [
+        "are meeting"
+      ],
+      "explanation": "Kế hoạch đã sắp xếp cũng dùng thì hiện tại tiếp diễn."
+    },
+    {
+      "kind": "order",
+      "prompt": "Tháng này anh trai tôi đang ở cùng chúng tôi.",
+      "orders": [
+        [
+          "my brother",
+          "is",
+          "staying",
+          "with us",
+          "this month"
+        ],
+        [
+          "this month",
+          "my brother",
+          "is",
+          "staying",
+          "with us"
+        ]
+      ],
+      "explanation": "Việc tạm thời trong giai đoạn này dùng is + staying."
+    }
   ]
 }

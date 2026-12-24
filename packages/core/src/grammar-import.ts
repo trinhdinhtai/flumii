@@ -1,9 +1,18 @@
+import { eq } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
 import { tidyTitle } from "./content-text";
 import type { ContentFile } from "./curated-deck-file";
-import { GRAMMAR_LEVELS, grammarLessonEditing, type GrammarLevel, type GrammarPublishBlocker } from "./grammar-lesson";
-import { exampleParts } from "./grammar-text";
+import {
+  checkExercises,
+  GRAMMAR_LEVELS,
+  GrammarExerciseError,
+  grammarLessonEditing,
+  type GrammarExerciseInput,
+  type GrammarLevel,
+  type GrammarPublishBlocker,
+} from "./grammar-lesson";
+import { exampleParts, tidyExplanation } from "./grammar-text";
 
 /** Thrown, with nothing imported, when any Grammar Lesson file is wrong. */
 export class GrammarImportValidationError extends Error {
@@ -17,6 +26,10 @@ export class GrammarImportValidationError extends Error {
 export type GrammarImportSummary = {
   /** Lessons it created. */
   created: string[];
+  /** Lessons it already had whose explanation it replaced. */
+  updated: string[];
+  /** Lessons it already had, with no exercises until it added theirs. */
+  exercisesAdded: string[];
   /** Lessons it published, new or left as drafts by an earlier run. */
   published: string[];
   /** Lessons that stay drafts, with why: most often audio that could not be made. */
@@ -28,6 +41,7 @@ type LessonFile = {
   level: GrammarLevel;
   explanation: string;
   examples: { english: string; vietnamese: string }[];
+  exercises: GrammarExerciseInput[];
 };
 
 function isObject(value: unknown): value is Record<string, unknown> {
@@ -36,6 +50,42 @@ function isObject(value: unknown): value is Record<string, unknown> {
 
 function isText(value: unknown): value is string {
   return typeof value === "string" && value.trim() !== "";
+}
+
+function isTextList(value: unknown): value is string[] {
+  return Array.isArray(value) && value.every(isText);
+}
+
+/**
+ * A Grammar Exercise as a file writes it, or null with what is wrong told
+ * to `problem`. A word order one gives only its right orders: its pieces
+ * are those of the first, and it ends in a full stop unless `end` says otherwise.
+ */
+function parseExercise(value: unknown, problem: (path: string, message: string) => void): GrammarExerciseInput | null {
+  if (!isObject(value)) {
+    problem("", "must be an object");
+    return null;
+  }
+  const { kind, prompt, explanation, options, answer, answers, orders, end = "." } = value;
+  if (!isText(prompt)) return problem(".prompt", "must not be blank"), null;
+  if (!isText(explanation)) return problem(".explanation", "must not be blank"), null;
+  switch (kind) {
+    case "choice":
+      if (!isTextList(options)) return problem(".options", "must be a list of texts"), null;
+      if (typeof answer !== "number") return problem(".answer", "must be the index of the right option"), null;
+      return { kind, prompt, explanation, options, answer };
+    case "gap":
+      if (!isTextList(answers)) return problem(".answers", "must be a list of texts"), null;
+      return { kind, prompt, explanation, answers };
+    case "order":
+      if (!Array.isArray(orders) || orders.length === 0 || !orders.every(isTextList)) {
+        return problem(".orders", "must be a list of at least one list of texts"), null;
+      }
+      if (typeof end !== "string") return problem(".end", "must be a text"), null;
+      return { kind, prompt, explanation, pieces: orders[0], orders, end };
+    default:
+      return problem(".kind", "must be one of choice, gap, order"), null;
+  }
 }
 
 /** Checks each Grammar Lesson file, adding what is wrong with it to `problems`. */
@@ -48,7 +98,7 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
       problem("", "must be an object");
       continue;
     }
-    const { title, level, explanation, examples } = content;
+    const { title, level, explanation, examples, exercises = [] } = content;
     const before = problems.length;
     if (!isText(title)) problem("title", "must not be blank");
     if (!GRAMMAR_LEVELS.includes(level as GrammarLevel)) problem("level", `must be one of ${GRAMMAR_LEVELS.join(", ")}`);
@@ -63,6 +113,24 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
         if (!isText(example.vietnamese)) problem(`examples[${i}].vietnamese`, "must not be blank");
       });
     }
+    const parsed: GrammarExerciseInput[] = [];
+    if (!Array.isArray(exercises)) {
+      problem("exercises", "must be a list");
+    } else {
+      exercises.forEach((value, i) => {
+        const exercise = parseExercise(value, (path, message) => problem(`exercises[${i}]${path}`, message));
+        if (exercise) parsed.push(exercise);
+      });
+      // Only when every one parsed, so that positions are those of the file.
+      if (parsed.length === exercises.length) {
+        try {
+          checkExercises(parsed);
+        } catch (error) {
+          if (!(error instanceof GrammarExerciseError)) throw error;
+          for (const { position, problem: wrong } of error.problems) problem(`exercises[${position}]`, wrong);
+        }
+      }
+    }
     if (problems.length > before) continue;
     const key = `${level}\n${tidyTitle(title as string).toLowerCase()}`;
     const other = seen.get(key);
@@ -71,7 +139,7 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
       continue;
     }
     seen.set(key, source);
-    lessons.push(content as LessonFile);
+    lessons.push({ ...(content as LessonFile), exercises: parsed });
   }
   return lessons;
 }
@@ -85,17 +153,24 @@ export function grammarImport(deps: CoreDeps) {
      * of the same title yet, at the end of its level in the order of
      * `files`. Then makes the audio of every one still a draft and
      * publishes it, so a run left short of audio is finished by running
-     * again. Lessons already published or hidden are left as they are.
+     * again. Lessons already published or hidden are left as they are,
+     * unless `update` is set: then every lesson already there gets the
+     * explanation of its file, over any change an Operator made to it, and
+     * keeps its examples. One with no exercises yet also gets those of its
+     * file; one that has some keeps them, so no Grammar Run is cancelled.
      * Throws GrammarImportValidationError, with nothing imported, when any
      * file is wrong.
      */
-    async importGrammarLessons(files: ContentFile[]): Promise<GrammarImportSummary> {
+    async importGrammarLessons(
+      files: ContentFile[],
+      { update = false }: { update?: boolean } = {},
+    ): Promise<GrammarImportSummary> {
       const problems: string[] = [];
       const lessons = parseLessonFiles(files, problems);
       if (problems.length > 0) throw new GrammarImportValidationError(problems);
 
       const editing = grammarLessonEditing(deps);
-      const summary: GrammarImportSummary = { created: [], published: [], unpublished: [] };
+      const summary: GrammarImportSummary = { created: [], updated: [], exercisesAdded: [], published: [], unpublished: [] };
       // Lowercased here, not by the database: under its "C" collation lower()
       // leaves "Đ" as it is.
       const existing = new Map(
@@ -106,6 +181,7 @@ export function grammarImport(deps: CoreDeps) {
               title: schema.grammarLesson.title,
               level: schema.grammarLesson.level,
               state: schema.grammarLesson.state,
+              explanation: schema.grammarLesson.explanation,
             })
             .from(schema.grammarLesson)
         ).map((row) => [`${row.level}\n${row.title.toLowerCase()}`, row]),
@@ -114,12 +190,24 @@ export function grammarImport(deps: CoreDeps) {
       for (const lesson of lessons) {
         const title = tidyTitle(lesson.title);
         const name = `${lesson.level}/${title}`;
+        const explanation = tidyExplanation(lesson.explanation);
         let found = existing.get(`${lesson.level}\n${title.toLowerCase()}`);
         if (!found) {
           const { id } = await editing.createGrammarLesson(lesson);
           await editing.saveGrammarLesson(id, lesson);
           summary.created.push(name);
-          found = { id, title, level: lesson.level, state: "draft" };
+          found = { id, title, level: lesson.level, state: "draft", explanation };
+        }
+        if (update && found.explanation !== explanation) {
+          await db.update(schema.grammarLesson).set({ explanation }).where(eq(schema.grammarLesson.id, found.id));
+          summary.updated.push(name);
+        }
+        if (update && lesson.exercises.length > 0) {
+          const saved = await editing.getGrammarLesson(found.id);
+          if (saved && saved.exercises.length === 0) {
+            await editing.saveGrammarLesson(found.id, { ...saved, exercises: lesson.exercises });
+            summary.exercisesAdded.push(name);
+          }
         }
         if (found.state !== "draft") continue;
         if (deps.wordAudio) await editing.generateGrammarAudio(found.id);

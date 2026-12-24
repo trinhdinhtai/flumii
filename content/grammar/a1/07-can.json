@@ -31,5 +31,118 @@
       "english": "**Could** you **say** that again, please?",
       "vietnamese": "Bạn nói lại được không?"
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "She ___ swim.",
+      "options": [
+        "can",
+        "cans",
+        "can to",
+        "is can"
+      ],
+      "answer": 0,
+      "explanation": "Can giống nhau với mọi chủ ngữ, không thêm -s."
+    },
+    {
+      "kind": "choice",
+      "prompt": "I can ___ English.",
+      "options": [
+        "speak",
+        "to speak",
+        "speaking",
+        "speaks"
+      ],
+      "answer": 0,
+      "explanation": "Sau can là động từ nguyên dạng, không có to."
+    },
+    {
+      "kind": "gap",
+      "prompt": "My brother can ___ the guitar. (play)",
+      "answers": [
+        "play"
+      ],
+      "explanation": "Động từ sau can giữ nguyên dạng, kể cả khi chủ ngữ là my brother."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Chọn câu hỏi đúng.",
+      "options": [
+        "Can you help me?",
+        "Do you can help me?",
+        "Can you to help me?",
+        "Can you helps me?"
+      ],
+      "answer": 0,
+      "explanation": "Can tự đứng lên đầu câu hỏi, không cần do. Động từ help giữ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "___ I use your pen? (can)",
+      "answers": [
+        "Can"
+      ],
+      "explanation": "Xin phép thì đưa can lên đầu câu: Can I…?"
+    },
+    {
+      "kind": "order",
+      "prompt": "Anh ấy có thể hát hay.",
+      "orders": [
+        [
+          "he",
+          "can",
+          "sing",
+          "well"
+        ]
+      ],
+      "explanation": "Can đứng trước động từ nguyên dạng sing."
+    },
+    {
+      "kind": "gap",
+      "prompt": "Look at the sign. You ___ park here. (can, phủ định)",
+      "answers": [
+        "can't",
+        "cannot",
+        "can not"
+      ],
+      "explanation": "Không được phép thì dùng can't, dạng đầy đủ là cannot."
+    },
+    {
+      "kind": "choice",
+      "prompt": "It's cold. ___ you close the window, please?",
+      "options": [
+        "Could",
+        "Do",
+        "Are",
+        "Is"
+      ],
+      "answer": 0,
+      "explanation": "Could you…? là cách nhờ vả lịch sự hơn can you…?"
+    },
+    {
+      "kind": "gap",
+      "prompt": "Can your sister drive? No, she ___. (can, phủ định)",
+      "answers": [
+        "can't",
+        "cannot",
+        "can not"
+      ],
+      "explanation": "Trả lời ngắn cho câu hỏi với can cũng dùng can hoặc can't."
+    },
+    {
+      "kind": "order",
+      "prompt": "Tôi có thể ngồi đây không?",
+      "orders": [
+        [
+          "can",
+          "I",
+          "sit",
+          "here"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đưa can lên trước chủ ngữ I."
+    }
   ]
 }

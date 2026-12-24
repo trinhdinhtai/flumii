@@ -31,5 +31,115 @@
       "english": "**Does** your sister **study** at night?",
       "vietnamese": "Chị bạn có học vào buổi tối không?"
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "My sister ___ in a bank.",
+      "options": [
+        "works",
+        "work",
+        "working",
+        "is work"
+      ],
+      "answer": 0,
+      "explanation": "My sister là she nên động từ thêm -s."
+    },
+    {
+      "kind": "gap",
+      "prompt": "My father ___ the news every evening. (watch)",
+      "answers": [
+        "watches"
+      ],
+      "explanation": "Động từ tận cùng ch đi với he thì thêm -es."
+    },
+    {
+      "kind": "choice",
+      "prompt": "___ she speak English?",
+      "options": [
+        "Does",
+        "Do",
+        "Is",
+        "Are"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi với she dùng does, động từ speak giữ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "She ___ English every night. (study)",
+      "answers": [
+        "studies"
+      ],
+      "explanation": "Phụ âm + y đi với she thì đổi y thành -ies."
+    },
+    {
+      "kind": "choice",
+      "prompt": "He ___ tea.",
+      "options": [
+        "doesn't like",
+        "doesn't likes",
+        "don't like",
+        "isn't like"
+      ],
+      "answer": 0,
+      "explanation": "Với he dùng doesn't. Đã có doesn't thì động từ trở về nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "prompt": "Bạn có uống cà phê không?",
+      "orders": [
+        [
+          "do",
+          "you",
+          "drink",
+          "coffee"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đưa do lên đầu, rồi tới chủ ngữ và động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "They ___ meat. (not, eat)",
+      "answers": [
+        "don't eat",
+        "do not eat"
+      ],
+      "explanation": "Với they dùng don't, rồi động từ nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Chọn câu đúng.",
+      "options": [
+        "I go to school every day.",
+        "I am go to school every day.",
+        "I goes to school every day.",
+        "I going to school every day."
+      ],
+      "answer": 0,
+      "explanation": "Câu đã có động từ go thì không thêm am. Với I, động từ giữ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "The train ___ at six every morning. (leave)",
+      "answers": [
+        "leaves"
+      ],
+      "explanation": "The train là it nên động từ thêm -s."
+    },
+    {
+      "kind": "order",
+      "prompt": "Cô ấy không sống ở đây.",
+      "orders": [
+        [
+          "she",
+          "doesn't",
+          "live",
+          "here"
+        ]
+      ],
+      "explanation": "Doesn't đứng trước động từ nguyên dạng live."
+    }
   ]
 }

@@ -4,10 +4,9 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, useTransition, type ReactNode } from "react";
 import { Check, PartyPopper, RotateCcw, X } from "lucide-react";
-import { Message, SessionHeader } from "@/components/lesson";
+import { Message, ProgressMarks, SessionHeader } from "@/components/lesson";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Progress } from "@/components/ui/progress";
 import { XpEarned } from "@/components/xp-earned";
 import {
   GAP_ANSWER_MAX,
@@ -33,7 +32,8 @@ type ChoiceExercise = Extract<GrammarExerciseToDo, { kind: "choice" }>;
 type GapExercise = Extract<GrammarExerciseToDo, { kind: "gap" }>;
 type OrderExercise = Extract<GrammarExerciseToDo, { kind: "order" }>;
 
-const KIND_NOTES: Partial<Record<GrammarExerciseToDo["kind"], string>> = {
+const KIND_NOTES: Record<GrammarExerciseToDo["kind"], string> = {
+  choice: "Trắc nghiệm",
   gap: "Điền vào chỗ trống",
   order: "Sắp xếp từ thành câu",
 };
@@ -99,13 +99,16 @@ export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: {
         deckName={lesson.title}
         modeName="Bài tập"
       >
-        <Progress value={((at + Number(!!exercise.answered)) / total) * 100} aria-label="Tiến độ bài tập" />
+        <ProgressMarks
+          total={total}
+          done={at + Number(!!exercise.answered)}
+          current={at}
+          label={`Bài tập: câu ${at + 1}/${total}`}
+        />
       </SessionHeader>
       <ExerciseView
         key={exercise.id}
         exercise={exercise}
-        number={at + 1}
-        total={total}
         pending={pending}
         error={error}
         last={at === total - 1}
@@ -127,8 +130,6 @@ function withAnswer(exercise: GrammarExerciseToDo, answered: GrammarAnswered): G
 /** One exercise: its prompt and how it is answered; once answered, how it went and why. Enter goes on. */
 function ExerciseView({
   exercise,
-  number,
-  total,
   pending,
   error,
   last,
@@ -136,8 +137,6 @@ function ExerciseView({
   onNext,
 }: {
   exercise: GrammarExerciseToDo;
-  number: number;
-  total: number;
   pending: boolean;
   error: string | null;
   last: boolean;
@@ -153,12 +152,12 @@ function ExerciseView({
   return (
     <section aria-labelledby="de-bai" className="flex flex-1 flex-col gap-6 pt-4">
       <div className="flex flex-col gap-3">
-        <p className="text-sm text-muted-foreground tabular-nums">
-          Câu {number}/{total}
-          {KIND_NOTES[exercise.kind] && ` · ${KIND_NOTES[exercise.kind]}`}
-        </p>
+        <p className="text-sm text-muted-foreground">{KIND_NOTES[exercise.kind]}</p>
         <h1 id="de-bai" className="text-2xl font-semibold tracking-tight text-pretty">
-          {exercise.kind === "gap" ? <GapPrompt exercise={exercise} /> : exercise.prompt}
+          <Prompt
+            text={exercise.prompt}
+            filled={exercise.kind === "gap" && exercise.answered ? shownAnswer(exercise.answered) : null}
+          />
         </h1>
       </div>
 
@@ -257,18 +256,19 @@ function ChoiceOptions({
   );
 }
 
-/** The prompt of a gap exercise, its gap left open, then filled once answered: with what was typed when right, else the answer. */
-function GapPrompt({ exercise }: { exercise: GapExercise }) {
-  const parts = gapParts(exercise.prompt);
-  if (!parts) return exercise.prompt;
-  const { answered } = exercise;
+/**
+ * A prompt, its gap a plain line of one length, so it does not hint at how
+ * many letters go in it; a gap exercise's is `filled` once answered, with
+ * what was typed when right, else the answer.
+ */
+function Prompt({ text, filled }: { text: string; filled: string | null }) {
+  const parts = gapParts(text);
+  if (!parts) return text;
   return (
     <>
       {parts.before}
-      {answered ? (
-        <span className="rounded-md bg-emerald-500/15 px-1.5 text-emerald-700 dark:text-emerald-400">
-          {shownAnswer(answered)}
-        </span>
+      {filled !== null ? (
+        <span className="rounded-md bg-emerald-500/15 px-1.5 text-emerald-700 dark:text-emerald-400">{filled}</span>
       ) : (
         <>
           <span aria-hidden className="inline-block w-20 border-b-2 border-foreground/40 align-baseline">

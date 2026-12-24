@@ -1,8 +1,8 @@
 # Mẫu soạn bài ngữ pháp
 
-Đây là quy ước khi soạn một Grammar Lesson, trong trình soạn của Operator hay trong file `content/grammar/<level>/<nn>-<slug>.json` (import bằng `pnpm db:import-grammar`). App không bắt buộc theo mẫu này: tiêu đề `##` vẫn viết tự do, và bài nào không cần một phần thì bỏ phần đó.
+Đây là quy ước khi soạn một Grammar Lesson, trong trình soạn của Operator hay trong file `content/grammar/<level>/<nn>-<slug>.json` (import bằng `pnpm db:import-grammar`; thêm `--update` để thay phần giải thích của bài đã có bằng bản trong file, kể cả khi Operator đã sửa bài đó, và thêm bài tập cho bài chưa có câu nào). App không bắt buộc theo mẫu này: tiêu đề `##` vẫn viết tự do, và bài nào không cần một phần thì bỏ phần đó.
 
-## Năm phần của một bài
+## Sáu phần của một bài
 
 | Phần | Trả lời câu hỏi | Viết thế nào |
 | --- | --- | --- |
@@ -11,6 +11,7 @@
 | `## Cách dùng` | Khi nào dùng? | Mỗi tình huống một câu mẫu: `- nơi chốn → The keys **are** on the table.` Bài chỉ chọn từ thì bảng chọn từ ở đây. Không để cách chia động từ ở phần này. |
 | `## Lỗi hay gặp` | Người Việt hay sai ở đâu? | Mỗi lỗi một dòng `✗ câu sai → câu đúng`, dòng ngay dưới là lý do. Ưu tiên lỗi do dịch thẳng từ tiếng Việt. |
 | Câu ví dụ | Luyện đọc và nghe | Không viết trong phần giải thích: đây là danh sách `examples`, app tự đặt ở cuối bài. Khoảng 6–8 câu, phủ được các phần trên. |
+| Bài tập | Tự kiểm tra | Cũng không viết trong phần giải thích: đây là danh sách `exercises`, app đặt sau câu ví dụ. Xem Bài tập bên dưới. |
 
 Thứ tự là Định nghĩa, Cấu trúc, Cách dùng, Lỗi hay gặp. Bài nào cần thêm một phần riêng thì đặt nó trước Lỗi hay gặp.
 
@@ -32,6 +33,16 @@ Thứ tự là Định nghĩa, Cấu trúc, Cách dùng, Lỗi hay gặp. Bài n
 Các dòng cùng loại đứng liền nhau gộp thành một khối. Dấu cách sau `##`, `-`, `>` và `✗` là bắt buộc.
 
 Với dạng viết tắt, tô cả cụm: viết `**I'm**`, `**It's**`, `**I'm not**`, không viết `I**'m**`. Nền tô bắt đầu từ chỗ mở `**`, nên nếu mở ngay trước dấu nháy thì nền che mất chữ đứng trước.
+
+## Bài tập
+
+Mỗi bài 10 câu, từ dễ tới khó: 4 trắc nghiệm, 4 điền vào chỗ trống, 2 sắp xếp. Chỉ hỏi điều bài đã dạy, và có câu cho từng lỗi hay gặp.
+
+- **Trắc nghiệm** (`choice`): bốn lựa chọn, `answer` là vị trí của lựa chọn đúng, tính từ 0. Lựa chọn sai lấy từ lỗi người Việt hay mắc. Chỉ một lựa chọn được đúng.
+- **Điền vào chỗ trống** (`gap`): đúng một chỗ `___`. Cho từ gốc trong ngoặc khi cần chia, như `(work)`. `answers` ghi mọi đáp án đúng, cả dạng viết tắt và dạng đầy đủ.
+- **Sắp xếp** (`order`): `prompt` là nghĩa tiếng Việt. `orders` ghi mọi thứ tự đúng; các mảnh viết thường, trừ I và tên riêng.
+
+`explanation` nói vì sao đáp án đúng, một hai câu tiếng Việt.
 
 ## Ví dụ
 
