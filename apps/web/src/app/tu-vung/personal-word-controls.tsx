@@ -562,6 +562,8 @@ function PersonalWordForm({
         next[name] = now[name];
       }
     }
+    // The example the Learner wrote keeps its own translation: the draft's is of another sentence.
+    if (typed.current.has("example") && now.example) next.exampleTranslation = now.exampleTranslation;
     setPicked(draft.partOfSpeech);
     fill(next);
   }
