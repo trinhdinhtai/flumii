@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
+import { NewWordProvider } from "@/app/new-word-provider";
 import { isUuid } from "@/app/quan-ly/bai-doc/labels";
 import { FreshOnVisit } from "@/components/fresh-on-visit";
 import { DictationSkeleton } from "@/components/loading";
@@ -37,7 +38,10 @@ async function Lesson({ params }: { params: Props["params"] }) {
   if (lesson.collection.slug !== bo) redirect(`/luyen-nghe/${lesson.collection.slug}/${lesson.id}`);
   return (
     <FreshOnVisit>
-      <DictationLessonView lesson={lesson} />
+      {/* Only the form for a new Word: the Dictionary's Ctrl K stays out, as Ctrl plays the line again. */}
+      <NewWordProvider canDraftWords={core.canDraftWords}>
+        <DictationLessonView lesson={lesson} />
+      </NewWordProvider>
     </FreshOnVisit>
   );
 }

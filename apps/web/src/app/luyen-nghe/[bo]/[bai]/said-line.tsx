@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, memo, useEffect, useRef, type ReactNode, type RefObject } from "react";
+import { Fragment, memo, useEffect, useRef, useState, type ReactNode, type RefObject } from "react";
 import { Volume2 } from "lucide-react";
 import { ACCENTS } from "@/app/ipa";
 import { playAudio } from "@/components/word-audio-button";
@@ -19,7 +19,7 @@ import { bareWord, pressedText, type Accent, type DictationLineToStudy } from "@
 import { dictationWords } from "@flumii/core/dictation-text";
 import { cn } from "@/lib/utils";
 import { keepFocus } from "./keep-focus";
-import { WordMeanings } from "./word-meanings";
+import { PressedWordContext, WordMeanings } from "./word-meanings";
 
 /** How a line and its words are set: `large` on its own, as in Từng câu, or `text` among others, as in Cả bài. */
 const SIZES = {
@@ -39,7 +39,7 @@ const SIZES = {
 /**
  * The line as written, set in `size`. Its words are underlined with dots: pressing
  * one says it in `accent` and opens how it is said in both accents, in IPA,
- * each to hear, and what it means. A number in digits is only said, and one
+ * each to hear, and what it means, with a way to add a Word for it. A number in digits is only said, and one
  * without a pronunciation cannot be pressed. Read out, it is the line alone,
  * then a button for each word.
  *
@@ -48,6 +48,7 @@ const SIZES = {
  */
 export const SaidLine = memo(function SaidLine({
   english,
+  vietnamese,
   pronunciations,
   accent,
   oneAccent,
@@ -56,6 +57,8 @@ export const SaidLine = memo(function SaidLine({
   onLookUp,
 }: {
   english: string;
+  /** Its translation, which goes with it as the example of a Word added. */
+  vietnamese: string;
   pronunciations: DictationLineToStudy["pronunciations"];
   accent: Accent;
   /** Whether only `accent` shows, unnamed: a song is sung in one, not read out in either (ADR 0009). */
@@ -109,7 +112,9 @@ export const SaidLine = memo(function SaidLine({
                   {parts.length > 0 && (
                     <Pronunciations bare={bare} parts={parts} audio={audio} accent={accent} oneAccent={oneAccent} />
                   )}
-                  {hasMeaning && <WordMeanings word={word} />}
+                  {hasMeaning && (
+                    <WordMeanings words={words} at={i} example={english} exampleTranslation={vietnamese} />
+                  )}
                 </>
               }
             >
@@ -209,6 +214,23 @@ function PressedWord({
 }) {
   const touch = useTouchLayout();
   const pressed = useRef<HTMLButtonElement>(null);
+  const [open, setOpen] = useState(false);
+  /** Whether this last closed for the form for a new Word. */
+  const leftForForm = useRef(false);
+  const returnTo = answer ?? pressed;
+  const root = {
+    open,
+    onOpenChange: (next: boolean) => {
+      leftForForm.current = false;
+      setOpen(next);
+    },
+  };
+  const finalFocus = () => (leftForForm.current ? false : returnTo.current);
+  function leave() {
+    leftForForm.current = true;
+    setOpen(false);
+  }
+  const shown = <PressedWordContext value={{ leave, returnTo }}>{about}</PressedWordContext>;
   const trigger = {
     ref: pressed,
     "aria-label": label,
@@ -219,16 +241,16 @@ function PressedWord({
 
   if (touch) {
     return (
-      <Drawer showSwipeHandle>
+      <Drawer {...root} showSwipeHandle>
         <DrawerTrigger {...trigger}>{children}</DrawerTrigger>
-        <DrawerContent finalFocus={answer ?? pressed}>
+        <DrawerContent finalFocus={finalFocus}>
           <DrawerHeader>
             <DrawerTitle lang="en" className="text-xl font-semibold">
               {bare}
             </DrawerTitle>
           </DrawerHeader>
           <div className="mx-auto flex w-full max-w-lg flex-col gap-3 overflow-y-auto p-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] text-base">
-            {about}
+            {shown}
           </div>
         </DrawerContent>
       </Drawer>
@@ -236,13 +258,13 @@ function PressedWord({
   }
 
   return (
-    <Popover>
+    <Popover {...root}>
       <PopoverTrigger {...trigger}>{children}</PopoverTrigger>
-      <PopoverContent initialFocus={false} finalFocus={answer ?? pressed} className="gap-2 p-3">
+      <PopoverContent initialFocus={false} finalFocus={finalFocus} className="gap-2 p-3">
         <PopoverTitle className="text-base font-semibold" lang="en">
           {bare}
         </PopoverTitle>
-        {about}
+        {shown}
       </PopoverContent>
     </Popover>
   );

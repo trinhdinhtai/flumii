@@ -499,6 +499,7 @@ export function DictationView({
                       <SaidLine
                         key={line.position}
                         english={line.english}
+                        vietnamese={line.vietnamese}
                         pronunciations={line.pronunciations}
                         accent={lesson.accent}
                         oneAccent={song !== null}
