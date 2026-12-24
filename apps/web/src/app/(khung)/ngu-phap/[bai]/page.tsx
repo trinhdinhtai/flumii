@@ -8,7 +8,7 @@ import { ScrollToTop } from "@/components/scroll-to-top";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
-import type { GrammarLessonInPath, GrammarPathLevel } from "@flumii/core";
+import type { GrammarLessonInPath, GrammarLevel, GrammarPathLevel } from "@flumii/core";
 import { explanationGroups, explanationSections, type ExplanationSection } from "@flumii/core/grammar-text";
 import { cn } from "@/lib/utils";
 import { core } from "@/server/core";
@@ -111,7 +111,7 @@ async function Lesson({ params }: { params: Props["params"] }) {
         </div>
 
         <div className="pt-4">
-          <LessonEnd place={place} />
+          <LessonEnd level={lesson.level} place={place} />
         </div>
       </article>
 
@@ -141,12 +141,12 @@ function splitIntro(all: ExplanationSection[]) {
   return { intro: [], sections: all };
 }
 
-type Sibling = { slug: string; title: string };
+type Sibling = Pick<GrammarLessonInPath, "slug" | "title"> & { level: GrammarLevel };
 type Place = ReturnType<typeof placeIn>;
 
 /** Where the lesson `slug` sits on the path: its number in its level, and the lessons either side of it. */
 function placeIn(path: GrammarPathLevel[], slug: string) {
-  const all = path.flatMap(({ lessons }) => lessons);
+  const all = path.flatMap(({ level, lessons }) => lessons.map((lesson) => ({ ...lesson, level })));
   const at = all.findIndex((lesson) => lesson.slug === slug);
   const level = path.find(({ lessons }) => lessons.some((lesson) => lesson.slug === slug));
   if (at === -1 || !level) return null;
@@ -178,7 +178,7 @@ function Exercises({
   return (
     <div className="flex flex-col gap-4 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 sm:flex-row sm:items-center sm:justify-between md:p-6">
       <div className="flex min-w-0 flex-col gap-1">
-        <p className="font-medium tabular-nums">{count} câu trắc nghiệm</p>
+        <p className="font-medium tabular-nums">{count} câu bài tập</p>
         <p className="text-sm text-muted-foreground text-pretty tabular-nums">
           {best
             ? `Điểm cao nhất của bạn: đúng ${best.right}/${best.total} câu.`
@@ -201,37 +201,48 @@ function Exercises({
   );
 }
 
-/** Where to go once the lesson is read: the next lesson is the one action, or the path when this is the last. */
-function LessonEnd({ place }: { place: Place }) {
+/**
+ * Where to go once the lesson is read: a card each for the lessons either
+ * side of it, alike but for the next one's yellow arrow, and that one first
+ * on phones; after the last lesson, the way back to the path.
+ */
+function LessonEnd({ level, place }: { level: GrammarLevel; place: Place }) {
   const next = place?.next;
   const previous = place?.previous;
   return (
-    <nav aria-label="Bài khác" className="flex flex-col gap-6 border-t pt-8">
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex min-w-0 flex-col gap-1">
-          <p className="text-sm text-muted-foreground">{next ? "Bài tiếp theo" : "Bạn đã tới bài cuối"}</p>
-          <p className="font-medium text-pretty">{next ? next.title : "Xem lại lộ trình để chọn bài muốn ôn."}</p>
-        </div>
-        <Link
-          href={next ? `/ngu-phap/${next.slug}` : "/ngu-phap"}
-          className={cn(buttonVariants({ size: "lg", variant: next ? "default" : "outline" }), "group h-11 shrink-0 px-5")}
+    <nav aria-label="Bài khác" className={cn("grid gap-3", previous && "sm:grid-cols-2")}>
+      <Link href={next ? `/ngu-phap/${next.slug}` : "/ngu-phap"} className={cn(END_CARD, "justify-between sm:order-last")}>
+        <span className="flex min-w-0 flex-col gap-1">
+          <span className="text-sm text-muted-foreground">
+            {next ? "Bài tiếp theo" : "Bạn đã tới bài cuối"}
+            {next && next.level !== level && ` · ${next.level} ${LEVEL_NAMES[next.level]}`}
+          </span>
+          <span className="leading-snug font-medium text-pretty">{next ? next.title : "Về lộ trình ngữ pháp"}</span>
+        </span>
+        <span
+          aria-hidden
+          className="flex size-10 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground transition-transform duration-200 ease-out group-hover:translate-x-0.5 motion-reduce:transition-none"
         >
-          {next ? "Học bài tiếp" : "Về lộ trình"}
-          <ArrowRight
-            aria-hidden
-            className="transition-transform duration-200 ease-out group-hover:translate-x-0.5 motion-reduce:transition-none"
-          />
-        </Link>
-      </div>
+          <ArrowRight className="size-5" />
+        </span>
+      </Link>
       {previous && (
-        <Link
-          href={`/ngu-phap/${previous.slug}`}
-          className="group -mx-2 flex items-center gap-2 self-start rounded-lg px-2 py-1 text-sm text-muted-foreground outline-none transition-colors duration-200 ease-out hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50"
-        >
-          <ArrowLeft aria-hidden className="size-4 transition-transform duration-200 ease-out group-hover:-translate-x-0.5" />
-          <span className="min-w-0 truncate">Bài trước: {previous.title}</span>
+        <Link href={`/ngu-phap/${previous.slug}`} className={END_CARD}>
+          <span
+            aria-hidden
+            className="flex size-10 shrink-0 items-center justify-center rounded-full bg-muted text-muted-foreground transition-transform duration-200 ease-out group-hover:-translate-x-0.5 motion-reduce:transition-none"
+          >
+            <ArrowLeft className="size-5" />
+          </span>
+          <span className="flex min-w-0 flex-col gap-1">
+            <span className="text-sm text-muted-foreground">Bài trước</span>
+            <span className="leading-snug font-medium text-pretty">{previous.title}</span>
+          </span>
         </Link>
       )}
     </nav>
   );
 }
+
+const END_CARD =
+  "group flex items-center gap-4 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 outline-none transition-shadow duration-200 ease-out hover:ring-foreground/25 focus-visible:ring-3 focus-visible:ring-ring/50";
