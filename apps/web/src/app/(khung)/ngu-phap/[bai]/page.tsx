@@ -116,7 +116,8 @@ async function Lesson({ params }: { params: Props["params"] }) {
       </article>
 
       <aside className="hidden lg:block">
-        <div className="sticky top-20">
+        {/* Sticks right where it starts, under the bar (61px) and the page's padding, so it does not move as the page scrolls. */}
+        <div className="sticky top-[calc(61px+--spacing(6))]">
           <LessonContents items={contents} />
         </div>
       </aside>
