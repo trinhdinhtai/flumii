@@ -27,5 +27,124 @@
       "english": "If you **hadn't stayed up** so late, you **wouldn't feel** so tired.",
       "vietnamese": "Nếu bạn không thức khuya như vậy, giờ bạn đã không thấy mệt đến thế."
     }
+  ],
+  "exercises": [
+    {
+      "kind": "choice",
+      "prompt": "If I had saved some money, I ___ a car now.",
+      "options": [
+        "would have",
+        "would have had",
+        "will have",
+        "had"
+      ],
+      "answer": 0,
+      "explanation": "Now cho biết kết quả ở hiện tại nên dùng would + động từ nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "prompt": "If he weren't so shy, he ___ to her at the party last night.",
+      "options": [
+        "would have talked",
+        "would talk",
+        "will have talked",
+        "had talked"
+      ],
+      "answer": 0,
+      "explanation": "Last night cho biết kết quả trong quá khứ nên dùng would have + quá khứ phân từ."
+    },
+    {
+      "kind": "gap",
+      "prompt": "If she hadn't missed her flight this morning, she ___ here now. (be)",
+      "answers": [
+        "would be"
+      ],
+      "explanation": "Điều kiện ở quá khứ, kết quả ở hiện tại: would + động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "prompt": "If we ___ that mistake last year, we would be rich today. (not, make)",
+      "answers": [
+        "hadn't made",
+        "had not made"
+      ],
+      "explanation": "Việc đã xảy ra năm ngoái nên mệnh đề if dùng quá khứ hoàn thành."
+    },
+    {
+      "kind": "choice",
+      "prompt": "If they had followed the doctor's advice, they ___ healthy today.",
+      "options": [
+        "would be",
+        "would have been",
+        "will be",
+        "had been"
+      ],
+      "answer": 0,
+      "explanation": "Today cho biết kết quả ở hiện tại nên dùng would be."
+    },
+    {
+      "kind": "gap",
+      "prompt": "I'm not good at maths. If I ___ good at it, I would have passed last week's test. (be)",
+      "answers": [
+        "were",
+        "was"
+      ],
+      "explanation": "Đây là sự thật lúc nào cũng đúng nên mệnh đề if dùng quá khứ đơn."
+    },
+    {
+      "kind": "choice",
+      "prompt": "If I ___ my wallet yesterday, I would have some money now.",
+      "options": [
+        "hadn't lost",
+        "didn't lose",
+        "haven't lost",
+        "wouldn't lose"
+      ],
+      "answer": 0,
+      "explanation": "Việc mất ví đã xảy ra hôm qua nên dùng quá khứ hoàn thành."
+    },
+    {
+      "kind": "gap",
+      "prompt": "He doesn't speak English. If he did, he ___ that job last year. (get, would)",
+      "answers": [
+        "would have got",
+        "would have gotten",
+        "would've got",
+        "would've gotten"
+      ],
+      "explanation": "Last year cho biết kết quả trong quá khứ nên dùng would have + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "prompt": "Nếu tối qua bạn đi ngủ sớm thì giờ bạn đã không mệt.",
+      "orders": [
+        [
+          "if",
+          "you had",
+          "gone to bed",
+          "early,",
+          "you wouldn't",
+          "be",
+          "tired now"
+        ]
+      ],
+      "explanation": "Điều kiện ở quá khứ dùng had + V3, kết quả bây giờ dùng wouldn't + nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "prompt": "Nếu tôi cao hơn thì năm ngoái tôi đã vào được đội bóng.",
+      "orders": [
+        [
+          "if",
+          "I",
+          "were",
+          "taller,",
+          "I would",
+          "have joined",
+          "the team last year"
+        ]
+      ],
+      "explanation": "Sự thật hiện tại dùng quá khứ đơn, chuyện đã qua dùng would have + V3."
+    }
   ]
 }
