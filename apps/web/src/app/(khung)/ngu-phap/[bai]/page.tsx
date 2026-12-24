@@ -4,18 +4,19 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { PageSkeleton } from "@/components/loading";
+import { ScrollToTop } from "@/components/scroll-to-top";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import type { GrammarLessonInPath, GrammarPathLevel } from "@flumii/core";
-import { explanationSections, type ExplanationSection } from "@flumii/core/grammar-text";
+import { explanationGroups, explanationSections, type ExplanationSection } from "@flumii/core/grammar-text";
 import { cn } from "@/lib/utils";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { LEVEL_NAMES } from "../labels";
 import { ExampleList } from "./example-list";
-import { ExplanationBlocks, ExplanationGroups } from "./explanation-blocks";
-import { LessonContents } from "./lesson-contents";
+import { ExplanationBlocks, ExplanationGroups, groupId } from "./explanation-blocks";
+import { LessonContents, type ContentsItem } from "./lesson-contents";
 import { LessonSection } from "./lesson-section";
 
 type Props = PageProps<"/ngu-phap/[bai]">;
@@ -46,9 +47,14 @@ async function Lesson({ params }: { params: Props["params"] }) {
   if (!lesson) notFound();
   const place = placeIn(path, bai);
   const { intro, sections } = splitIntro(explanationSections(lesson.explanation));
-  const contents = [
+  const contents: ContentsItem[] = [
     ...(intro.length > 0 ? [{ id: DEFINITION_ID, title: "Định nghĩa" }] : []),
-    ...sections.map((section, i) => ({ id: sectionId(i), title: section.heading! })),
+    ...sections.flatMap((section, i) => [
+      { id: sectionId(i), title: section.heading! },
+      ...explanationGroups(section.blocks).flatMap(({ label }, j) =>
+        label === null ? [] : [{ id: groupId(sectionId(i), j), title: label, nested: true }],
+      ),
+    ]),
     { id: EXAMPLES_ID, title: "Câu ví dụ" },
     ...(lesson.exerciseCount > 0 ? [{ id: EXERCISES_ID, title: "Bài tập" }] : []),
   ];
@@ -93,7 +99,7 @@ async function Lesson({ params }: { params: Props["params"] }) {
         <div className="flex flex-col gap-14 pt-2">
           {sections.map((section, i) => (
             <LessonSection key={i} id={sectionId(i)} title={section.heading!}>
-              <ExplanationGroups blocks={section.blocks} />
+              <ExplanationGroups id={sectionId(i)} blocks={section.blocks} />
             </LessonSection>
           ))}
           <ExampleList id={EXAMPLES_ID} examples={lesson.examples} accent={learner.accent} />
@@ -114,6 +120,7 @@ async function Lesson({ params }: { params: Props["params"] }) {
           <LessonContents items={contents} />
         </div>
       </aside>
+      <ScrollToTop />
     </div>
   );
 }

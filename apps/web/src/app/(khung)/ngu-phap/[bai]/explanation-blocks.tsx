@@ -6,19 +6,25 @@ import { cn } from "@/lib/utils";
 /**
  * A section's blocks in groups, each under its label as a small heading
  * ("Phủ định"). What belongs to a label sits closer to it than to the
- * next one, so the forms of a sentence can be told apart at a glance.
+ * next one, so the forms of a sentence can be told apart at a glance. The
+ * contents link to each label, by its groupId in the section `id`.
  */
-export function ExplanationGroups({ blocks }: { blocks: ExplanationBlock[] }) {
+export function ExplanationGroups({ id, blocks }: { id: string; blocks: ExplanationBlock[] }) {
   return (
     <div className="flex flex-col gap-9">
       {explanationGroups(blocks).map((group, i) => (
-        <div key={i} className={cn("flex flex-col", group.label === null ? "gap-5" : "gap-3")}>
+        <div key={i} id={groupId(id, i)} className={cn("flex scroll-mt-20 flex-col", group.label === null ? "gap-5" : "gap-3")}>
           {group.label !== null && <h3 className="text-base leading-7 font-semibold text-balance">{group.label}</h3>}
           <ExplanationBlocks blocks={group.blocks} />
         </div>
       ))}
     </div>
   );
+}
+
+/** The id of the group at `index` among a section's explanationGroups. */
+export function groupId(sectionId: string, index: number) {
+  return `${sectionId}-${index + 1}`;
 }
 
 /**
