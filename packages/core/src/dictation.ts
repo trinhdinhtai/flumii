@@ -5,6 +5,7 @@ import type { AcceptedSpelling } from "./dictation-lesson";
 import { readLessonLengths } from "./audio-length";
 import { readLineNotes } from "./dictation-note";
 import { foldName } from "./folded-name";
+import { highlightsToStudy, type GrammarHighlightToStudy } from "./grammar-highlight";
 import {
   readProgress,
   readRunCounts,
@@ -98,6 +99,8 @@ export type DictationLineToStudy = {
   audio: string | null;
   /** The part of the video a line of a Song Lesson is heard in; null for every other line. */
   clip: SongLineToHear | null;
+  /** Its Grammar Highlights, to show once the line is done; none for a line of a Song Lesson. */
+  grammar: GrammarHighlightToStudy[];
   /** The Learner's Line Note on it; empty when they have none. */
   note: string;
 };
@@ -275,6 +278,7 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
           vietnamese: schema.dictationLine.vietnamese,
           acceptedSpellings: schema.dictationLine.acceptedSpellings,
           pronunciations: schema.dictationLine.pronunciations,
+          grammarHighlights: schema.dictationLine.grammarHighlights,
           audio: accent === "uk" ? schema.dictationLine.audioUk : schema.dictationLine.audioUs,
           startMs: schema.dictationLine.startMs,
         })
@@ -284,7 +288,7 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
       const notes = await readLineNotes(db, learnerId, lines.map(({ id }) => id));
       return {
         ...opened,
-        lines: lines.map(({ id, startMs, ...line }, i) => {
+        lines: lines.map(({ id, startMs, grammarHighlights, ...line }, i) => {
           // Publishing requires it, and published lines do not change.
           if (!song && line.audio === null) throw new Error(`No ${accent} audio for line ${line.position} of "${lessonId}"`);
           if (song && startMs === null) throw new Error(`No start for line ${line.position} of "${lessonId}"`);
@@ -298,7 +302,14 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
             ]),
           );
           const clip = song && startMs !== null ? { startMs, endMs: lines.at(i + 1)?.startMs ?? null } : null;
-          return { ...line, pronunciations, audio: song ? null : line.audio, clip, note: notes.get(id) ?? "" };
+          return {
+            ...line,
+            pronunciations,
+            audio: song ? null : line.audio,
+            clip,
+            grammar: highlightsToStudy(grammarHighlights),
+            note: notes.get(id) ?? "",
+          };
         }),
         progress: await readProgress(db, learnerId, lessonId),
         nextLessonId: await nextLessonId(db, collectionId, lessonId),

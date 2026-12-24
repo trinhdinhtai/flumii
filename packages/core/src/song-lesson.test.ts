@@ -309,10 +309,10 @@ describe("Learning a Song Lesson", () => {
       song: { youtubeVideoId: "YQHsXMglC9A", artist: "Adele" },
       progress: { run: 1, completions: 0, outcomes: [null, null] },
     });
-    expect(lesson!.lines.map(({ english, vietnamese, audio, clip }) => ({ english, vietnamese, audio, clip }))).toEqual([
-      { english: "Hello", vietnamese: "Dòng 1", audio: null, clip: { startMs: 1500, endMs: 4200 } },
+    expect(lesson!.lines.map(({ english, vietnamese, audio, clip, grammar }) => ({ english, vietnamese, audio, clip, grammar }))).toEqual([
+      { english: "Hello", vietnamese: "Dòng 1", audio: null, clip: { startMs: 1500, endMs: 4200 }, grammar: [] },
       // The last line plays on to the end of the video.
-      { english: "It's me", vietnamese: "Dòng 2", audio: null, clip: { startMs: 4200, endMs: null } },
+      { english: "It's me", vietnamese: "Dòng 2", audio: null, clip: { startMs: 4200, endMs: null }, grammar: [] },
     ]);
   });
 

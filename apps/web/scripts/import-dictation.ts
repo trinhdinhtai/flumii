@@ -23,7 +23,10 @@
  *       "speaker": "Người kể", "voice": "female",
  *       "english": "Today is November 26th.", "vietnamese": "Hôm nay là ngày 26 tháng 11.",
  *       "audio": "dictation/short-stories/first-snowfall/01.mp3",   // or { "uk": key, "us": key }
- *       "acceptedSpellings": [{ "phrase": "26th", "spelling": "twenty-sixth" }]   // optional
+ *       "acceptedSpellings": [{ "phrase": "26th", "spelling": "twenty-sixth" }],   // optional
+ *       // Optional, at most 2 a line and each point twice a lesson: a code from
+ *       // packages/core/src/grammar-point.ts, whole words of the line in order, and why, in Vietnamese.
+ *       "grammarHighlights": [{ "point": "to-be", "phrases": ["is"], "explanation": "Chủ ngữ today là số ít nên dùng is." }]
  *     }]
  *   }
  */

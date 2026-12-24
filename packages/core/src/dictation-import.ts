@@ -13,6 +13,7 @@ import {
   type DictationVoice,
 } from "./dictation-lesson";
 import { dictationWords } from "./dictation-text";
+import { grammarHighlightCheck, type GrammarHighlight } from "./grammar-highlight";
 import { LEVELS, type Level } from "./passage";
 import { SONG_COLLECTION_SLUG } from "./song-lesson";
 
@@ -31,14 +32,14 @@ export class DictationImportValidationError extends Error {
  */
 export type DictationImportSummary = { created: number; described: number; skipped: string[] };
 
-/** A Dictation Lesson file, checked: its lines with the audio keys of both accents. */
+/** A Dictation Lesson file, checked: its lines with the audio keys of both accents and their Grammar Highlights. */
 type LessonFile = {
   source: string;
   collection: string;
   title: string;
   description: string | null;
   level: Level;
-  lines: (DictationLineInput & { audio: { uk: string; us: string } })[];
+  lines: (DictationLineInput & { audio: { uk: string; us: string }; grammarHighlights: GrammarHighlight[] })[];
 };
 
 function isObject(value: unknown): value is Record<string, unknown> {
@@ -90,10 +91,12 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
     }
 
     const checked: LessonFile["lines"] = [];
+    const grammar = grammarHighlightCheck(problem);
     lines.forEach((line: unknown, i) => {
       const at = `lines[${i}]`;
       if (!isObject(line)) return problem(at, "must be an object");
-      const { speaker, voice, english, vietnamese, audio, acceptedSpellings = [], pronunciations = [] } = line;
+      const { speaker, voice, english, vietnamese, audio, acceptedSpellings = [], pronunciations = [], grammarHighlights = [] } =
+        line;
       const lineBefore = problems.length;
       for (const [name, value] of Object.entries({ speaker, english, vietnamese })) {
         if (!isText(value)) problem(`${at}.${name}`, "must not be blank");
@@ -122,6 +125,7 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
           if (!key || more.length > 0 || !words.has(key)) problem(`${at}.pronunciations`, `"${word}" is not a word of the line`);
         }
       }
+      const highlights = isText(english) ? grammar.checkLine(`${at}.grammarHighlights`, english, grammarHighlights) : [];
       if (problems.length > lineBefore) return;
 
       try {
@@ -133,12 +137,13 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
           acceptedSpellings: acceptedSpellings as DictationLineInput["acceptedSpellings"],
           pronunciations: pronunciations as DictationLineInput["pronunciations"],
         });
-        checked.push({ ...input, audio: { uk: keys.uk as string, us: keys.us as string } });
+        checked.push({ ...input, audio: { uk: keys.uk as string, us: keys.us as string }, grammarHighlights: highlights });
       } catch (error) {
         if (!(error instanceof DictationLineError)) throw error;
         for (const p of error.problems) problem(at, describeLineProblem(p));
       }
     });
+    grammar.checkLesson("lines");
     if (problems.length > before) continue;
     lessons.push({
       source,

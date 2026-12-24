@@ -38,6 +38,18 @@ function lessonFile(overrides: Record<string, unknown> = {}, source = "content/d
   };
 }
 
+/** A line of a Dictation Lesson file saying `english`, with `grammarHighlights` when given. */
+function fileLine(english: string, grammarHighlights?: unknown) {
+  return {
+    speaker: "Người kể",
+    voice: "female",
+    english,
+    vietnamese: "Bản dịch.",
+    audio: "dictation/short-stories/line/01.mp3",
+    ...(grammarHighlights !== undefined && { grammarHighlights }),
+  };
+}
+
 async function setUp() {
   const test = await createTestCore({ now });
   const operator = await test.signInOperator();
@@ -203,6 +215,64 @@ describe("Dictation Lesson import", () => {
     expect(await problemsOf([file, blank])).toEqual([
       `${file.source}: lines[0].pronunciations: "rain" is not a word of the line`,
       "b.json: lines[1].pronunciations: must be a list of { word, uk, us }, none blank",
+    ]);
+  });
+
+  it("creates a lesson with its Grammar Highlights, which a Learner opens it with", async () => {
+    const { core, signUp, lessons } = await setUp();
+    const file = lessonFile({
+      lines: [
+        fileLine("If I had time, I would go.", [
+          { point: "second-conditional", phrases: ["if I had", "I would"], explanation: " Chuyện  không có thật. " },
+          { point: "past-simple", phrases: ["had"], explanation: "Had là quá khứ của have." },
+        ]),
+        fileLine("It is cold."),
+      ],
+    });
+
+    await core.importDictationLessons([file], AUDIO);
+
+    const learnerId = (await core.ensureLearner(await signUp("learner@example.com"))).id;
+    const [{ id }] = await lessons();
+    const opened = (await core.openDictationLesson(learnerId, id))!;
+    expect(opened.lines.map(({ grammar }) => grammar)).toEqual([
+      [
+        {
+          name: "Câu điều kiện loại 2",
+          phrases: ["if I had", "I would"],
+          explanation: "Chuyện không có thật.",
+        },
+        { name: "Thì quá khứ đơn", phrases: ["had"], explanation: "Had là quá khứ của have." },
+      ],
+      [],
+    ]);
+  });
+
+  it("imports nothing and lists every wrong Grammar Highlight", async () => {
+    const good = { point: "to-be", phrases: ["is"], explanation: "Vì chủ ngữ là it." };
+    const file = lessonFile({
+      lines: [
+        fileLine("The snow is cold.", [{ ...good, phrases: ["sno"] }, { ...good, phrases: ["cold", "is", "rain"] }]),
+        fileLine("It is cold.", [{ point: "du-bao", phrases: ["is"], explanation: " " }]),
+        fileLine("It is cold.", [{ ...good, phrases: [] }]),
+        fileLine("It is cold.", [good, { ...good, point: "articles" }, { ...good, point: "can" }]),
+        fileLine("It is cold.", "to-be"),
+        fileLine("It is cold.", [{ point: "to-be", phrases: ["is"] }, { ...good, point: "du-bao" }]),
+      ],
+    });
+
+    expect(await problemsOf([file])).toEqual([
+      `${file.source}: lines[0].grammarHighlights[0].phrases: "sno" is not whole words of the line, in order`,
+      `${file.source}: lines[0].grammarHighlights[1].phrases: "is" is not whole words of the line, in order`,
+      `${file.source}: lines[0].grammarHighlights[1].phrases: "rain" is not whole words of the line, in order`,
+      `${file.source}: lines[1].grammarHighlights[0].point: there is no Grammar Point "du-bao"`,
+      `${file.source}: lines[1].grammarHighlights[0].explanation: must not be blank`,
+      `${file.source}: lines[2].grammarHighlights[0].phrases: must be a list of at least one phrase of the line`,
+      `${file.source}: lines[3].grammarHighlights: a line has at most 2`,
+      `${file.source}: lines[4].grammarHighlights: must be a list of { point, phrases, explanation }`,
+      `${file.source}: lines[5].grammarHighlights[0]: must be { point, phrases, explanation }`,
+      `${file.source}: lines[5].grammarHighlights[1].point: there is no Grammar Point "du-bao"`,
+      `${file.source}: lines: the Grammar Point "to-be" is explained 4 times, at most 2 in a lesson`,
     ]);
   });
 

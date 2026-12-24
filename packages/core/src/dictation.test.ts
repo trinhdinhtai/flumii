@@ -280,6 +280,7 @@ describe("Opening a Dictation Lesson", () => {
           },
           audio: expect.any(String),
           clip: null,
+          grammar: [],
           note: "",
         },
         {
@@ -291,6 +292,7 @@ describe("Opening a Dictation Lesson", () => {
           pronunciations: {},
           audio: expect.any(String),
           clip: null,
+          grammar: [],
           note: "",
         },
       ],
