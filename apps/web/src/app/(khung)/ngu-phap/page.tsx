@@ -222,7 +222,7 @@ function LessonStop({ lesson, number, end }: { lesson: GrammarLessonInPath; numb
             <span
               id={`${lesson.slug}-cau-truc`}
               className="self-start rounded-lg bg-card px-2.5 py-1 text-sm leading-6 tracking-tight text-muted-foreground text-pretty ring-1 ring-foreground/10">
-              <span className="sr-only">Cấu trúc: </span>
+              <span className="sr-only">Công thức: </span>
               <BoldText parts={lesson.formula} marked />
             </span>
           )}

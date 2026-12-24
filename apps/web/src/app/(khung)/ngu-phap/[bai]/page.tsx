@@ -4,19 +4,20 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { PageSkeleton } from "@/components/loading";
+import { ScrollToTop } from "@/components/scroll-to-top";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import type { GrammarLessonInPath, GrammarPathLevel } from "@flumii/core";
-import { explanationSections, type ExplanationSection } from "@flumii/core/grammar-text";
+import { explanationGroups, explanationSections, type ExplanationSection } from "@flumii/core/grammar-text";
 import { cn } from "@/lib/utils";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { LEVEL_NAMES } from "../labels";
 import { ExampleList } from "./example-list";
-import { ExplanationBlocks } from "./explanation-blocks";
-import { LessonContents } from "./lesson-contents";
-import { LessonStep } from "./lesson-step";
+import { ExplanationBlocks, ExplanationGroups, groupId } from "./explanation-blocks";
+import { LessonContents, type ContentsItem } from "./lesson-contents";
+import { LessonSection } from "./lesson-section";
 
 type Props = PageProps<"/ngu-phap/[bai]">;
 
@@ -45,12 +46,17 @@ async function Lesson({ params }: { params: Props["params"] }) {
   const [lesson, path] = await Promise.all([core.grammarLesson(bai), core.grammarPath(learner.id)]);
   if (!lesson) notFound();
   const place = placeIn(path, bai);
-  const { intro, steps } = splitIntro(explanationSections(lesson.explanation));
-  const contents = [
+  const { intro, sections } = splitIntro(explanationSections(lesson.explanation));
+  const contents: ContentsItem[] = [
     ...(intro.length > 0 ? [{ id: DEFINITION_ID, title: "Định nghĩa" }] : []),
-    ...steps.map((step, i) => ({ id: stepId(i), title: step.heading!, number: i + 1 })),
-    { id: EXAMPLES_ID, title: "Câu ví dụ", number: steps.length + 1 },
-    ...(lesson.exerciseCount > 0 ? [{ id: EXERCISES_ID, title: "Bài tập", number: steps.length + 2 }] : []),
+    ...sections.flatMap((section, i) => [
+      { id: sectionId(i), title: section.heading! },
+      ...explanationGroups(section.blocks).flatMap(({ label }, j) =>
+        label === null ? [] : [{ id: groupId(sectionId(i), j), title: label, nested: true }],
+      ),
+    ]),
+    { id: EXAMPLES_ID, title: "Câu ví dụ" },
+    ...(lesson.exerciseCount > 0 ? [{ id: EXERCISES_ID, title: "Bài tập" }] : []),
   ];
 
   return (
@@ -90,23 +96,17 @@ async function Lesson({ params }: { params: Props["params"] }) {
           </section>
         )}
 
-        <div className="flex flex-col">
-          {steps.map((step, i) => (
-            <LessonStep key={i} id={stepId(i)} number={i + 1} title={step.heading!}>
-              <ExplanationBlocks blocks={step.blocks} />
-            </LessonStep>
+        <div className="flex flex-col gap-14 pt-2">
+          {sections.map((section, i) => (
+            <LessonSection key={i} id={sectionId(i)} title={section.heading!}>
+              <ExplanationGroups id={sectionId(i)} blocks={section.blocks} />
+            </LessonSection>
           ))}
-          <ExampleList
-            id={EXAMPLES_ID}
-            number={steps.length + 1}
-            examples={lesson.examples}
-            accent={learner.accent}
-            last={lesson.exerciseCount === 0}
-          />
+          <ExampleList id={EXAMPLES_ID} examples={lesson.examples} accent={learner.accent} />
           {lesson.exerciseCount > 0 && (
-            <LessonStep id={EXERCISES_ID} number={steps.length + 2} title="Bài tập" last>
+            <LessonSection id={EXERCISES_ID} title="Bài tập">
               <Exercises slug={lesson.slug} count={lesson.exerciseCount} standing={place?.lesson ?? null} />
-            </LessonStep>
+            </LessonSection>
           )}
         </div>
 
@@ -116,27 +116,29 @@ async function Lesson({ params }: { params: Props["params"] }) {
       </article>
 
       <aside className="hidden lg:block">
-        <div className="sticky top-20">
+        {/* Sticks right where it starts, under the bar (61px) and the page's padding, so it does not move as the page scrolls. */}
+        <div className="sticky top-[calc(61px+--spacing(6))]">
           <LessonContents items={contents} />
         </div>
       </aside>
+      <ScrollToTop />
     </div>
   );
 }
 
-function stepId(i: number) {
-  return `buoc-${i + 1}`;
+function sectionId(i: number) {
+  return `phan-${i + 1}`;
 }
 
 /**
  * What the explanation says before its first heading, read as the Định
- * nghĩa card under the header, and its steps, each numbered. With no heading at all, the
- * whole explanation is that opening and only the examples are a step.
+ * nghĩa card under the header, and the sections after it. With no heading at
+ * all, the whole explanation is that opening.
  */
-function splitIntro(sections: ExplanationSection[]) {
-  const [first, ...rest] = sections;
-  if (first?.heading === null) return { intro: first.blocks, steps: rest };
-  return { intro: [], steps: sections };
+function splitIntro(all: ExplanationSection[]) {
+  const [first, ...rest] = all;
+  if (first?.heading === null) return { intro: first.blocks, sections: rest };
+  return { intro: [], sections: all };
 }
 
 type Sibling = { slug: string; title: string };

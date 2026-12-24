@@ -7,37 +7,30 @@ import { Switch } from "@/components/ui/switch";
 import { WordAudioButton } from "@/components/word-audio-button";
 import type { Accent, GrammarExampleToStudy } from "@flumii/core";
 import { cn } from "@/lib/utils";
-import { LessonStep } from "./lesson-step";
+import { LessonSection } from "./lesson-section";
 
 /**
- * The examples of a Grammar Lesson, each with its audio: the last step
- * unless exercises follow.
+ * The examples of a Grammar Lesson, each with its audio.
  * Their meanings start blurred, so a Learner reads each sentence and
  * guesses first; a tap on one shows it, Hiện nghĩa shows every one.
  */
 export function ExampleList({
   id,
-  number,
   examples,
   accent,
-  last = true,
 }: {
   id: string;
-  number: number;
   examples: GrammarExampleToStudy[];
   accent: Accent;
-  last?: boolean;
 }) {
   const [showAll, setShowAll] = useState(false);
   const [shown, setShown] = useState<ReadonlySet<number>>(new Set());
   const switchId = useId();
 
   return (
-    <LessonStep
+    <LessonSection
       id={id}
-      number={number}
       title="Câu ví dụ"
-      last={last}
       side={
         <div className="flex items-center gap-2.5">
           <Switch id={switchId} checked={showAll} onCheckedChange={setShowAll} />
@@ -85,6 +78,6 @@ export function ExampleList({
           );
         })}
       </ol>
-    </LessonStep>
+    </LessonSection>
   );
 }

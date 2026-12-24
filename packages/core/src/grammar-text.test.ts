@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { explanationSections, lessonFormula, lessonSummary } from "./grammar-text";
+import { explanationGroups, explanationSections, lessonFormula, lessonSummary } from "./grammar-text";
 
 const plain = (text: string) => [{ text, bold: false }];
 
@@ -100,6 +100,57 @@ describe("A Grammar Lesson's explanation", () => {
       },
       { kind: "paragraph", parts: plain("A paragraph.") },
     ]);
+  });
+
+  it("reads a formula line with an arrow as a sentence and what it becomes", () => {
+    const [step] = explanationSections("> I am tired. → She said she **was** tired.\n> She **was** tired.");
+
+    expect(step.blocks).toEqual([
+      {
+        kind: "formula",
+        rows: [
+          {
+            from: plain("I am tired."),
+            to: [
+              { text: "She said she ", bold: false },
+              { text: "was", bold: true },
+              { text: " tired.", bold: false },
+            ],
+          },
+          {
+            from: null,
+            to: [
+              { text: "She ", bold: false },
+              { text: "was", bold: true },
+              { text: " tired.", bold: false },
+            ],
+          },
+        ],
+      },
+    ]);
+  });
+
+  it("groups a step's blocks under its bold labels, each out of its paragraph", () => {
+    const [step] = explanationSections(
+      "Mở đầu.\n\n**Khẳng định:**\n> I can.\n\n**Phủ định:** thêm **not**.\n> I cannot.\n\n**For** không phải nhãn: đúng vậy.",
+    );
+
+    const groups = explanationGroups(step.blocks);
+
+    expect(groups.map((g) => [g.label, g.blocks.map((b) => b.kind)])).toEqual([
+      [null, ["paragraph"]],
+      ["Khẳng định", ["formula"]],
+      ["Phủ định", ["paragraph", "formula", "paragraph"]],
+    ]);
+    expect(groups[2].blocks[0]).toEqual({
+      kind: "paragraph",
+      parts: [
+        { text: "Thêm ", bold: false },
+        { text: "not", bold: true },
+        { text: ".", bold: false },
+      ],
+    });
+    expect(explanationGroups([])).toEqual([]);
   });
 
   it("is summed up by the first sentence of its first paragraph, past any heading", () => {
