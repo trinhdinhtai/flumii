@@ -1,7 +1,7 @@
 import { and, asc, eq, inArray, sql, type SQL } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
-import { baseForms, endsLikeComparison, hyphenated, uncontracted } from "./base-form";
+import { baseForms, endsLikeComparison, hyphenated, phraseBaseForms, uncontracted } from "./base-form";
 import { tidyLine } from "./content-text";
 import { cefrLevel, type CefrLevel } from "./course";
 import { APOSTROPHES, plainApostrophes } from "./dictation-text";
@@ -230,9 +230,12 @@ export function dictionaries(deps: CoreDeps) {
 
   /** What lookUpPressedWord gives for the phrase `text`. */
   async function lookUpPhrase(learnerId: string, text: string): Promise<PressedWordPart> {
-    const byTerm = await wordsByTerm(learnerId, [text], PHRASE_END);
-    const words = (byTerm.get(text) ?? []).map((found) => ({ ...found, viaBaseForm: false }));
-    return { text, words };
+    const bases = phraseBaseForms(text);
+    const byTerm = await wordsByTerm(learnerId, [text, ...bases], PHRASE_END);
+    // Of any part of speech: "give up" may be kept as a phrase, though "gave" is of a verb.
+    const wordsOf = (sought: string, viaBaseForm: boolean) =>
+      (byTerm.get(sought) ?? []).map((found) => ({ ...found, viaBaseForm }));
+    return { text, words: [...wordsOf(text, false), ...bases.flatMap((base) => wordsOf(base, true))] };
   }
 
   return {
@@ -292,8 +295,9 @@ export function dictionaries(deps: CoreDeps) {
      * "don't", and for each that a hyphen joins when it is no Word whole;
      * exactly it first even then; none for a blank or a number in digits, as "26th".
      *
-     * `word` may be a phrase, as "in charge of": always one part, never split
-     * into its words, with the Words that are exactly it.
+     * `word` may be a phrase, as "gave up": always one part, never split into
+     * its words, with the Words that are exactly it, then those that are it
+     * with a Base Form of its first word.
      */
     async lookUpPressedWord(learnerId: string, word: string): Promise<PressedWordPart[]> {
       const text = pressedText(word);

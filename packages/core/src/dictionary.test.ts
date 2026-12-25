@@ -502,6 +502,43 @@ describe("A phrase looked up as a pressed word", () => {
       expect(await pressed(text)).toEqual([{ text: "what's up", words: ["What’s up? (phrase)"] }]);
     }
   });
+
+  it("is found by the Base Form of its first word, whatever its part of speech, after the Words that are exactly it", async () => {
+    const { core, learner, pressed } = await setup([
+      phrase("give up"),
+      wordInput("give up", { partOfSpeech: "v" }),
+      phrase("look forward to"),
+      phrase("left behind"),
+      phrase("leave behind"),
+      phrase("quiz night"),
+      phrase("by foot"),
+    ]);
+
+    expect(await pressed("Gave up")).toEqual([{ text: "gave up", words: ["give up (phrase)", "give up (v)"] }]);
+    expect(await pressed("looking forward to")).toEqual([
+      { text: "looking forward to", words: ["look forward to (phrase)"] },
+    ]);
+    const [part] = await core.lookUpPressedWord(learner.id, "left behind");
+    expect(part.words.map((w) => [w.term, w.viaBaseForm])).toEqual([
+      ["left behind", false],
+      ["leave behind", true],
+    ]);
+    // Of a noun and of a verb, but one Word.
+    expect(await pressed("quizzes night")).toEqual([{ text: "quizzes night", words: ["quiz night (phrase)"] }]);
+    // Only the first word is taken back to its Base Form.
+    expect(await pressed("by feet")).toEqual([{ text: "by feet", words: [] }]);
+  });
+
+  it("is found among the Learner's own Personal Words, never another Learner's", async () => {
+    const { core, learner, saved, signUp, pressed } = await setup(["board"]);
+    const other = await core.ensureLearner(await signUp("minh@example.com"));
+    await core.addPersonalWord(learner.id, saved, { term: "Circle back", partOfSpeech: "v", meaning: "bàn lại sau" });
+
+    for (const text of ["circle back", "circled back"]) {
+      expect(await pressed(text)).toEqual([{ text, words: ["Circle back (v)"] }]);
+      expect(await pressed(text, other.id)).toEqual([{ text, words: [] }]);
+    }
+  });
 });
 
 describe("The term a pressed word is added as", () => {
