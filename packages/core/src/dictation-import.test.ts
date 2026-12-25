@@ -241,9 +241,9 @@ describe("Dictation Lesson import", () => {
           name: "Câu điều kiện loại 2",
           phrases: ["if I had", "I would"],
           explanation: "Chuyện không có thật.",
-          lessonSlug: null,
+          lesson: null,
         },
-        { name: "Thì quá khứ đơn", phrases: ["had"], explanation: "Had là quá khứ của have.", lessonSlug: null },
+        { name: "Thì quá khứ đơn", phrases: ["had"], explanation: "Had là quá khứ của have.", lesson: null },
       ],
       [],
     ]);
