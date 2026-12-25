@@ -2,13 +2,14 @@ import { useEffect, useRef, useState } from "react";
 import { X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
+import type { Chosen } from "@/lib/card-port";
 import { openSignIn, type LookUp } from "@/lib/flumii";
 import { ask } from "@/lib/messages";
 import { Meanings } from "./meanings";
 import type { CardPort } from "./port";
 
 /** What `text`, chosen on a web page, means: looked up in the Dictionary as this shows. */
-export function Card({ text, port }: { text: string; port: CardPort }) {
+export function Card({ chosen: { text }, port }: { chosen: Chosen; port: CardPort }) {
   const [answer, setAnswer] = useState<LookUp | null>(null);
   /** Bumped to ask again. */
   const [tries, setTries] = useState(0);

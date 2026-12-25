@@ -1,5 +1,5 @@
 import icon from "../../../../web/src/app/icon.svg?raw";
-import type { FromCard, ToCard } from "@/lib/card-port";
+import type { Chosen, FromCard, ToCard } from "@/lib/card-port";
 import { float, type Floating } from "./floating";
 import { tabFrom, type Place } from "./place";
 import { readSelection, type Selected } from "./selection";
@@ -10,7 +10,7 @@ const CARD = { width: 352, height: 160, roomFor: 360 };
 /**
  * What the Extension runs in a web page: it reads the text the Learner
  * chose, shows a button beside it, and once that is pressed the card, whose
- * insides the page cannot read (ADR 0017). It asks Flumii for nothing.
+ * insides the page cannot read (ADR 0017), with the sentence the text is in. It asks Flumii for nothing.
  */
 export default defineContentScript({
   matches: ["*://*/*"],
@@ -22,7 +22,7 @@ export default defineContentScript({
   noScriptStartedPostMessage: true,
   main(ctx) {
     let button: { floating: Floating; element: HTMLButtonElement; place: Place } | null = null;
-    let card: { floating: Floating; key: string; text: string } | null = null;
+    let card: { floating: Floating; key: string; chosen: Chosen } | null = null;
     /** What had the focus before the button or the card took it, and where the text is. */
     let left: { focused: Element | null; place: Place } | null = null;
     /** Whether the selection changed since the button was last offered for it. */
@@ -68,7 +68,7 @@ export default defineContentScript({
       button = { floating, element, place: selected.place };
     }
 
-    function showCard({ text, place }: Selected) {
+    function showCard({ place, read }: Selected) {
       if (!button || !hasFocus(button.floating)) left = { focused: document.activeElement, place };
       hideButton();
       const frame = document.createElement("iframe");
@@ -79,7 +79,7 @@ export default defineContentScript({
       // Without it, a page that asks this of its frames (COEP) gets no card.
       frame.setAttribute("credentialless", "");
       const floating = float(frame, place, { align: "start", ...CARD });
-      card = { floating, key, text };
+      card = { floating, key, chosen: read() };
       frame.focus();
     }
 
@@ -87,13 +87,13 @@ export default defineContentScript({
     browser.runtime.onConnect.addListener((port) => {
       const tell = (message: ToCard) => port.postMessage(message);
       if (port.name === card?.key) {
-        const { floating, text } = card;
+        const { floating, chosen } = card;
         port.onMessage.addListener((message: FromCard) => {
           if (card?.floating !== floating) return;
           if (message.type === "height") floating.setHeight(message.height);
           else closeCard(message.refocus);
         });
-        tell({ type: "text", text });
+        tell({ type: "text", ...chosen });
         return;
       }
       const pressed = (event: Event) => {
