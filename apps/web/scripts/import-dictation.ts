@@ -1,12 +1,12 @@
 /**
  * Imports every Dictation Lesson file in content/dictation/, at any depth,
  * into DATABASE_URL, published. Only creates lessons that do not exist
- * yet, and gives those that do the description they lack: see
- * importDictationLessons in packages/core/src/dictation-import.ts. Each line's
+ * yet, and gives those that do the description they lack and, once, the
+ * Grammar Highlights of their file: see importDictationLessons in packages/core/src/dictation-import.ts. Each line's
  * audio is a key in the R2 bucket at R2_PUBLIC_URL; the files must
  * be uploaded first. The audio of every lesson to be created is checked
  * before anything is imported; that of lessons that exist is not, since
- * they are skipped, so a run takes as long as its new lessons, not all of them.
+ * their audio stays as it is, so a run takes as long as its new lessons, not all of them.
  * With GOOGLE_TTS_API_KEY and R2 set, it then gives every word with a
  * pronunciation its audio, said alone; run again to retry any that failed.
  *
@@ -119,9 +119,16 @@ async function main() {
     await checkAudio(keys, audioUrl, problems);
     if (problems.length > 0) throw new DictationImportValidationError(problems.sort());
 
-    const { created, described, skipped } = await core.importDictationLessons(files, audioUrl);
+    const { created, described, filled, unmatched, skipped } = await core.importDictationLessons(files, audioUrl);
     const which = skipped.length ? ` (already exist: ${skipped.join(", ")})` : "";
-    console.log(`Imported ${files.length} Dictation Lesson file(s): ${created} created, ${described} given a description, ${skipped.length} skipped${which}`);
+    console.log(
+      `Imported ${files.length} Dictation Lesson file(s): ${created} created, ${described} given a description, ${filled} given Grammar Highlights, ${skipped.length} skipped${which}`,
+    );
+    if (unmatched.length > 0) {
+      const count = unmatched.reduce((sum, { lines }) => sum + lines.length, 0);
+      console.warn(`Grammar Highlights of ${count} line(s) passed over, their English no longer the file's:`);
+      for (const { lesson, lines } of unmatched) console.warn(`  ${lesson}: ${lines.map((line) => JSON.stringify(line)).join(", ")}`);
+    }
     if (!wordAudio) {
       console.warn("No audio for single words: set GOOGLE_TTS_API_KEY and every R2_ variable, then run again");
       return;
