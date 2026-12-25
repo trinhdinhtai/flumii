@@ -3,6 +3,8 @@
   "compilerOptions": {
     "jsx": "react-jsx",
     "types": ["node"],
+    // WXT turns it on; the packages, checked from source, are written without.
+    "noUncheckedIndexedAccess": false,
     // Also in the file WXT writes, where the shadcn CLI resolves it wrongly.
     "paths": { "@/*": ["./src/*"] }
   }
