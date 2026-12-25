@@ -95,6 +95,15 @@
           "spelling": "rumours"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "present-perfect",
+          "phrases": [
+            "there have been rumors"
+          ],
+          "explanation": "Tin đồn có từ trước và tới giờ vẫn còn nên dùng “have been”. “Rumors” là số nhiều nên là “have”, không phải “has”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "I",
@@ -254,6 +263,15 @@
           "spelling": "I'll"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "future-continuous",
+          "phrases": [
+            "will be relocating"
+          ],
+          "explanation": "“Will be” + V-ing báo một việc đã sắp xếp xong: chuyện Mike chuyển tới Los Angeles là kế hoạch đã định."
+        }
+      ],
       "pronunciations": [
         {
           "word": "I",
@@ -400,6 +418,15 @@
         {
           "phrase": "you are",
           "spelling": "you're"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "indirect-questions",
+          "phrases": [
+            "see if any of you are"
+          ],
+          "explanation": "“If” ở đây là có … hay không, không phải “nếu”: Mike muốn biết có ai quan tâm không."
         }
       ],
       "pronunciations": [
@@ -692,6 +719,16 @@
           "spelling": "Co"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "first-conditional",
+          "phrases": [
+            "If you are interested",
+            "you'll complete"
+          ],
+          "explanation": "Đây là điều có thể xảy ra thật: vế “if” ở hiện tại đơn, chỉ vế kết quả mới dùng “will”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "If",
@@ -839,6 +876,15 @@
         {
           "phrase": "you would",
           "spelling": "You'd"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "passive-voice",
+          "phrases": [
+            "be considered"
+          ],
+          "explanation": "Ứng viên là người được xem xét, nên sau “like to” là bị động: “be” + quá khứ phân từ."
         }
       ],
       "pronunciations": [
