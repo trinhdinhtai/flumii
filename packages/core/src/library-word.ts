@@ -1,7 +1,7 @@
 import { and, eq, isNull, ne, or, sql } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
-import { tidyLine } from "./content-text";
+import { DEFINITION_MAX_LENGTH, tidyLine } from "./content-text";
 import { isUniqueViolation } from "./db-errors";
 import { audioKeptFor } from "./word-audio";
 import {
@@ -11,11 +11,10 @@ import {
 } from "./curated-deck";
 import {
   DEFINITION_FIELDS,
-  DEFINITION_MAX_LENGTH,
   normalizeTerm,
-  PARTS_OF_SPEECH,
   type LibraryWordInput,
 } from "./curated-deck-file";
+import { PARTS_OF_SPEECH } from "./part-of-speech";
 
 /** Only Library Words, not any Learner's Personal Words. */
 export const isLibraryWord = isNull(schema.word.learnerId);

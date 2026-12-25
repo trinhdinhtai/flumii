@@ -2,10 +2,9 @@ import { and, asc, eq, or, sql, type SQL } from "drizzle-orm";
 import type { AnyPgColumn } from "drizzle-orm/pg-core";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
-import { tidyLine } from "./content-text";
+import { DEFINITION_MAX_LENGTH, tidyLine } from "./content-text";
 import {
   DEFINITION_FIELDS,
-  DEFINITION_MAX_LENGTH,
   normalizeTerm,
   sameWordKey,
 } from "./curated-deck-file";

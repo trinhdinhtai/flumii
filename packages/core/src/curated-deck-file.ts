@@ -1,5 +1,6 @@
-import { RESERVED_SLUGS, tidyLine } from "./content-text";
+import { DEFINITION_MAX_LENGTH, RESERVED_SLUGS, tidyLine } from "./content-text";
 import { LEVEL_SCALES, type LevelScale } from "./course";
+import { PARTS_OF_SPEECH } from "./part-of-speech";
 import { VOCABULARY_TOPICS, vocabularyTopic } from "./vocabulary-topic";
 
 /** One course file as the Operator writes it. */
@@ -81,27 +82,8 @@ export type LibraryWordInput = {
   definitionTranslation?: string;
 };
 
-/** The most characters a Definition may have, in each language. */
-export const DEFINITION_MAX_LENGTH = 200;
-
 /** The fields of a Word's Definition, in English and in Vietnamese. */
 export const DEFINITION_FIELDS = ["definition", "definitionTranslation"] as const;
-
-export const PARTS_OF_SPEECH = [
-  "n",
-  "v",
-  "adj",
-  "adv",
-  "prep",
-  "conj",
-  "pron",
-  "art",
-  "det",
-  "num",
-  "interj",
-  "phrase",
-  "phrasal verb",
-];
 
 /** Thrown when course or deck files are malformed. Nothing is imported. */
 export class CuratedDeckValidationError extends Error {

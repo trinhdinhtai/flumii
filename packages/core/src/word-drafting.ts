@@ -2,8 +2,9 @@ import { and, eq, gt, isNull, or, sql } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { AiNotConfiguredError, tryTwice } from "./ai-writing";
-import { tidyLine } from "./content-text";
-import { DEFINITION_MAX_LENGTH, normalizeTerm, PARTS_OF_SPEECH } from "./curated-deck-file";
+import { DEFINITION_MAX_LENGTH, tidyLine } from "./content-text";
+import { normalizeTerm } from "./curated-deck-file";
+import { PARTS_OF_SPEECH } from "./part-of-speech";
 import { localDate, startOfNextDay } from "./time";
 import type { WordDraft, WordWriter } from "./word-writer";
 

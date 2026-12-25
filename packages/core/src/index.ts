@@ -129,11 +129,8 @@ export type Core = ReturnType<typeof createCore>;
 export { CuratedDeckValidationError } from "./curated-deck-file";
 export type { ContentFile, DeckFileWord, LibraryWordInput } from "./curated-deck-file";
 export { deckFileWord, wordFromDeckFile } from "./curated-deck-file";
-export {
-  DEFINITION_FIELDS,
-  DEFINITION_MAX_LENGTH,
-  PARTS_OF_SPEECH,
-} from "./curated-deck-file";
+export { DEFINITION_FIELDS } from "./curated-deck-file";
+export { PARTS_OF_SPEECH } from "./part-of-speech";
 export { NotOperatorError } from "./operator";
 export { AvatarError, AvatarStoreMissingError, MAX_AVATAR_BYTES } from "./avatar";
 export type { AvatarStore, AvatarType } from "./avatar";
@@ -235,7 +232,7 @@ export type {
 } from "./translation";
 export { cefrLevel, CourseHasDecksError, LEVEL_SCALES } from "./course";
 export type { CefrLevel, Course, CourseInput, LevelScale } from "./course";
-export { BlankTitleError, slugify } from "./content-text";
+export { BlankTitleError, DEFINITION_MAX_LENGTH, slugify } from "./content-text";
 export { DeckTopicTakenError, LevelNotOnScaleError } from "./curated-deck";
 export { WordInDeckError } from "./deck-words";
 export {
@@ -275,6 +272,13 @@ export {
   WordExistsError,
 } from "./personal-word";
 export type { PersonalWordInput } from "./personal-word";
+export {
+  PERSONAL_WORD_ERRORS,
+  PERSONAL_WORD_FIELDS,
+  personalWordFrom,
+  personalWordProblems,
+} from "./personal-word-form";
+export type { PersonalWordProblem } from "./personal-word-form";
 export { plainApostrophes } from "./dictation-text";
 export { LOOK_UP_PAGE, newWordTerm } from "./dictionary";
 export { bareWord, pressedText, soughtTerm, writtenPart } from "./pressed-text";

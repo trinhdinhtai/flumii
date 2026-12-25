@@ -1,3 +1,20 @@
+/** The parts of speech a Word may have. */
+export const PARTS_OF_SPEECH = [
+  "n",
+  "v",
+  "adj",
+  "adv",
+  "prep",
+  "conj",
+  "pron",
+  "art",
+  "det",
+  "num",
+  "interj",
+  "phrase",
+  "phrasal verb",
+];
+
 /** A part of speech as Learners read it. */
 const LABELS: Record<string, string> = {
   n: "danh từ",
