@@ -2,7 +2,7 @@
 
 ## Workspace
 
-A pnpm workspace. The Next.js app is `apps/web`; shared code lives in `packages/*`. Run scripts from the root (`pnpm dev`, `pnpm test`, `pnpm typecheck`, `pnpm lint`): they reach into the packages. Add a dependency to the package that imports it (`pnpm --filter <package> add <name>`), never to the root, which holds only the tools run across the workspace.
+A pnpm workspace. The Next.js app is `apps/web`; the browser Extension is `apps/extension`; shared code lives in `packages/*`. Run scripts from the root (`pnpm dev`, `pnpm test`, `pnpm typecheck`, `pnpm lint`): they reach into the packages. Add a dependency to the package that imports it (`pnpm --filter <package> add <name>`), never to the root, which holds only the tools run across the workspace.
 
 ## Agent skills
 
@@ -37,7 +37,7 @@ Never merge a PR with a failing check. When you add a new CI check, mark it requ
 
 ## UI
 
-- Build UI with shadcn/ui components (`components.json`, base-ui). When a component is missing from `apps/web/src/components/ui`, add it with `pnpm --filter @flumii/web exec shadcn add <name>` in its own `build:` commit; never fall back to native form controls like `<select>`.
+- Build UI with shadcn/ui components (`components.json`, base-ui). When a component is missing from the app's `src/components/ui`, add it with `pnpm --filter @flumii/web exec shadcn add <name>` (`@flumii/extension` for the Extension) in its own `build:` commit; never fall back to native form controls like `<select>`.
 - Every dialog becomes a drawer from the bottom on phones and upright tablets: pick `Drawer` (with `showSwipeHandle`) over `Dialog` with `useTouchLayout()` from `@/hooks/use-touch-layout`, as `apps/web/src/components/learn-mode-dialog.tsx` does. Never ship a `Dialog` alone.
 - Hover hints use the shadcn `Tooltip`, never the native `title` attribute, which shows late, unstyled and not at all on touch.
 - Everything a person sees is Vietnamese: text, error messages, aria-labels and URL paths (unaccented slugs such as `/hoc/bo-tu`). Glossary terms in English (Curated Deck, Topic, Passage, Operator) stay in code and docs only; `GLOSSARY.md` gives the on-screen names.

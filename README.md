@@ -15,6 +15,19 @@ Stack: Next.js (App Router), Tailwind + shadcn/ui, Drizzle + Postgres (Neon), Be
 4. `pnpm db:migrate` để tạo bảng, rồi `pnpm db:import-decks` để nạp Course và Curated Deck.
 5. `pnpm dev` rồi mở http://localhost:3000.
 
+## Extension (Tiện ích Flumii)
+
+App ở `apps/extension` (WXT, React, Manifest V3), một bản cho cả Chrome và Edge trên máy tính. Extension dùng chung phiên đăng nhập Flumii (ADR 0017), nên cần Flumii chạy ở địa chỉ nó trỏ tới.
+
+| Lệnh | Trỏ tới | Thư mục để nạp |
+|---|---|---|
+| `pnpm dev:extension` | `http://localhost:3000` | `apps/extension/.output/chrome-mv3-dev` |
+| `pnpm build:extension` | `https://flumii.app` | `apps/extension/.output/chrome-mv3` |
+
+Đặt biến môi trường `FLUMII_ORIGIN` khi chạy một trong hai lệnh để trỏ tới địa chỉ khác, ví dụ `http://localhost:3012`. Extension chỉ xin quyền truy cập đúng địa chỉ đó; riêng bản dev có thêm vài quyền (`localhost`, `tabs`, `scripting`) mà WXT cần để tự tải lại.
+
+Nạp vào trình duyệt: mở `chrome://extensions` hoặc `edge://extensions`, bật Developer mode, chọn Load unpacked rồi chọn thư mục ở trên. Khi dev, sửa code thì Extension tự tải lại.
+
 ## Deploy (Vercel)
 
 Database production là Neon, gắn vào project Vercel qua Storage, chỉ cho môi trường Production. Vercel build bằng `pnpm vercel-build`: với bản production, chạy `pnpm db:migrate` rồi `next build`, nên mỗi lần deploy production tự áp migration mới. Bản preview chỉ build, không có database. Migration đi qua kết nối direct `DATABASE_URL_UNPOOLED` nếu có.
@@ -28,6 +41,7 @@ Migration chạy trước khi build xong, nên một migration chỉ nên thêm 
 | Lệnh | Việc |
 |---|---|
 | `pnpm dev` | Dev server |
+| `pnpm dev:extension`, `pnpm build:extension` | Chạy Extension khi dev, dựng bản production (xem Extension) |
 | `pnpm typecheck` | Kiểm tra kiểu |
 | `pnpm lint` | ESLint |
 | `pnpm test` | Test mọi package, gồm lõi nghiệp vụ (PGlite, không cần database) |
