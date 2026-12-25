@@ -69,6 +69,7 @@ describe("Daily Review", () => {
     expect(await core.dailyReview(learner.id)).toEqual({
       dueCount: 0,
       next: null,
+      waiting: null,
       canUndo: false,
     });
   });
@@ -97,6 +98,7 @@ describe("Daily Review", () => {
           exampleTranslation: "Đây là meeting1.",
         },
       },
+      waiting: null,
       canUndo: false,
     });
   });
@@ -116,8 +118,9 @@ describe("Daily Review", () => {
     await learn(["meeting1", "meeting2"], "missed");
 
     expect(await core.dailyReview(learner.id)).toMatchObject({
-      dueCount: 2,
-      next: { word: { term: "meeting1" } },
+      dueCount: 0,
+      next: null,
+      waiting: { count: 2, nextIn: 60_000 },
     });
 
     clock.set(minutesLater(morning, 2));
@@ -153,17 +156,15 @@ describe("Daily Review", () => {
     const { core, clock, learner, learn, rateNext } = await setup();
     await learn(["meeting1"], "missed");
 
-    let minutes = 0;
-    while ((await core.dailyReview(learner.id)).next) {
-      minutes += 15;
-      clock.set(minutesLater(morning, minutes));
-      await rateNext("good");
-    }
+    clock.set(minutesLater(morning, 15));
+    await rateNext("again");
+    clock.set(minutesLater(morning, 30));
+    await rateNext("good");
 
-    expect(minutes).toBeGreaterThan(0);
     expect(await core.dailyReview(learner.id)).toEqual({
       dueCount: 0,
       next: null,
+      waiting: null,
       canUndo: true,
     });
   });
@@ -199,8 +200,8 @@ describe("Daily Review", () => {
     expect((await core.dailyReview(learner.id)).next).toBeNull();
   });
 
-  it("brings a reviewed Card rated Quên back through relearning in the same session", async () => {
-    const { core, learner, learn, rateNext, waitUntilDue, wordIds } = await setup([
+  it("brings a reviewed Card rated Quên back through relearning once its step is up", async () => {
+    const { core, clock, learner, learn, rateNext, waitUntilDue, wordIds } = await setup([
       deck("hop-hanh", ["agenda", "minutes"]),
     ]);
     await learn(["agenda", "minutes"], "known");
@@ -211,7 +212,48 @@ describe("Daily Review", () => {
     expect(relearn.after).toMatchObject({ state: 3, lapses: 1 });
 
     expect(await rateNext("easy")).toBe("minutes");
+    expect((await core.dailyReview(learner.id)).next).toBeNull();
+    clock.set(relearn.after.dueAt);
     expect(await rateNext("good")).toBe("agenda");
+  });
+
+  it("counts a Card rated Quên rồi as waiting, not due, until its 10 phút are up", async () => {
+    const { core, clock, learner, learn, rateNext, waitUntilDue } = await setup();
+    await learn(["meeting1", "meeting2"], "remembered");
+    await waitUntilDue("meeting2");
+    const reviewAt = clock.now();
+    expect(await core.dailyReview(learner.id)).toMatchObject({ dueCount: 2, waiting: null });
+
+    await rateNext("again");
+    const tenMinutes = minutesLater(reviewAt, 10);
+    expect(await core.dailyReview(learner.id)).toMatchObject({
+      dueCount: 1,
+      next: { word: { term: "meeting2" } },
+      waiting: { count: 1, nextIn: 10 * 60_000, lastDueAt: tenMinutes },
+    });
+
+    clock.set(tenMinutes);
+    expect(await core.dailyReview(learner.id)).toMatchObject({ dueCount: 2, waiting: null });
+  });
+
+  it("reviews waiting Cards ahead of time when asked, each once", async () => {
+    const { core, clock, learner, learn } = await setup();
+    await learn(["meeting1", "meeting2"], "missed");
+    const aheadTo = (await core.dailyReview(learner.id)).waiting!.lastDueAt;
+
+    for (const [term, dueCount] of [["meeting1", 2], ["meeting2", 1]] as const) {
+      clock.set(new Date(clock.now().getTime() + 1000));
+      const { next, ...review } = await core.dailyReview(learner.id, { aheadTo });
+      expect(review.dueCount).toBe(dueCount);
+      expect(next!.word.term).toBe(term);
+      await core.rate(learner.id, next!.wordId, "again");
+    }
+
+    expect(await core.dailyReview(learner.id, { aheadTo })).toMatchObject({
+      dueCount: 0,
+      next: null,
+      waiting: { count: 2 },
+    });
   });
 
   it("gives a Learner one Card for a Word that two Decks share", async () => {
@@ -387,8 +429,9 @@ describe("Daily Review", () => {
     });
 
     it("cannot take back a Rating from an earlier day", async () => {
-      const { core, clock, learner, learn, rateNext, wordIds } = await setup();
+      const { core, clock, learner, learn, rateNext, waitUntilDue, wordIds } = await setup();
       await learn(["meeting1"], "missed");
+      await waitUntilDue("meeting1");
       await rateNext("good");
 
       clock.set(new Date("2026-11-30T17:00:00Z")); // midnight, the next day

@@ -123,7 +123,7 @@ export function LearnerFrame({
   );
 }
 
-/** How many Cards are due for Ôn tập today, or nothing when none are. */
+/** How many Cards are due for Ôn tập now, or nothing when none are. */
 async function DueBadge() {
   const { learner } = await requireLearner();
   const { dueCount } = await core.dailyReview(learner.id);
