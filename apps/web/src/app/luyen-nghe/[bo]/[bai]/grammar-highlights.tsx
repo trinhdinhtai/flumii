@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 import type { GrammarHighlightToStudy } from "@flumii/core";
+import { cn } from "@/lib/utils";
 import { keepFocus } from "./keep-focus";
 
 /**
@@ -34,10 +35,16 @@ function LinkOut({ href, name, className, children }: { href: string; name: stri
  * extra beside the listening. Pressed, a row or a link leaves the focus in
  * the box, so Enter still goes on.
  */
-export function GrammarHighlights({ grammar }: { grammar: GrammarHighlightToStudy[] }) {
+export function GrammarHighlights({
+  grammar,
+  className,
+}: {
+  grammar: GrammarHighlightToStudy[];
+  className?: string;
+}) {
   if (grammar.length === 0) return null;
   return (
-    <div className="w-full max-w-md divide-y rounded-xl bg-card text-left ring-1 ring-foreground/10">
+    <div className={cn("w-full max-w-md divide-y rounded-xl bg-card text-left ring-1 ring-foreground/10", className)}>
       {grammar.map(({ name, phrases, explanation, lesson }, i) => (
         <Collapsible key={i}>
           <CollapsibleTrigger

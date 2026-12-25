@@ -12,6 +12,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import type { Accent, DictationLineToStudy } from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { setDictationSetting, useDictationSetting } from "./dictation-settings";
+import { GrammarHighlights } from "./grammar-highlights";
 import { SaidLine } from "./said-line";
 import type { LineSound, SongClip } from "./song-clip";
 
@@ -22,7 +23,7 @@ type Playing = { index: number; through: boolean };
  * Every line of a Dictation Lesson, to hear one by one or one after another.
  * A line not finished shows only its number and speaker, so listening here
  * gives no answer away; a finished one shows its words, each to press as in
- * Từng câu, and its translation.
+ * Từng câu, its translation and its Grammar Highlights.
  * A song is heard from `song`'s video: Nghe cả bài plays the video on from
  * the first line, marking the line being sung.
  */
@@ -252,6 +253,7 @@ export function WholeLesson({
                       onLookUp={onLookUp}
                     />
                     <p className="text-sm text-muted-foreground text-pretty">{line.vietnamese}</p>
+                    <GrammarHighlights grammar={line.grammar} className="mt-2" />
                   </>
                 ) : (
                   <p className="sr-only">Chưa làm, chữ của câu được ẩn</p>
