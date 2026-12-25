@@ -58,6 +58,9 @@ import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import {
   DEFINITION_MAX_LENGTH,
   PARTS_OF_SPEECH,
+  PERSONAL_WORD_ERRORS,
+  PERSONAL_WORD_FIELDS,
+  personalWordFrom,
   type PersonalWordInput,
   type WordDraft,
   type WordListSummary,
@@ -68,8 +71,8 @@ import {
   draftWordsAction,
   editPersonalWordAction,
   wordDraftAllowanceAction,
-  type PersonalWordFormState,
 } from "./personal-word-actions";
+import type { PersonalWordFormState } from "./personal-word-form";
 import { setWordSavedAction } from "./word-list-actions";
 
 const PART_OF_SPEECH_ITEMS = PARTS_OF_SPEECH.map((value) => ({
@@ -77,31 +80,14 @@ const PART_OF_SPEECH_ITEMS = PARTS_OF_SPEECH.map((value) => ({
   label: partOfSpeechLabel(value),
 }));
 
-/** What a Personal Word needs, in the order of the form, and what to say without it. */
-const REQUIRED = {
-  term: "Hãy nhập từ.",
-  partOfSpeech: "Hãy chọn loại từ.",
-  meaning: "Hãy nhập nghĩa.",
-} as const;
-type RequiredField = keyof typeof REQUIRED;
+/** What a Personal Word needs, in the order of the form. */
+const REQUIRED = ["term", "partOfSpeech", "meaning"] as const;
+type RequiredField = (typeof REQUIRED)[number];
 
-const FIELDS = [
-  "term",
-  "partOfSpeech",
-  "meaning",
-  "ipaUk",
-  "ipaUs",
-  "example",
-  "exampleTranslation",
-  "definition",
-  "definitionTranslation",
-] as const satisfies (keyof PersonalWordInput)[];
-
-/** What the form's fields hold in `data`. */
-function fieldsOf(data: FormData) {
-  return Object.fromEntries(
-    FIELDS.map((name) => [name, String(data.get(name) ?? "")]),
-  ) as Required<PersonalWordInput>;
+/** What the fields of `form` hold. */
+function fieldsIn(form: HTMLFormElement) {
+  const data = new FormData(form);
+  return personalWordFrom((name) => data.get(name));
 }
 
 /** In a drawer, as tall as a thumb needs; in a dialog, as every field is. */
@@ -507,7 +493,7 @@ function PersonalWordForm({
   const [state, formAction, pending] = useActionState(
     async (previous: PersonalWordFormState, formData: FormData) => {
       const next = await action(previous, formData).catch(
-        (): PersonalWordFormState => ({ error: NOT_SAVED, values: fieldsOf(formData) }),
+        (): PersonalWordFormState => ({ error: NOT_SAVED, values: personalWordFrom((name) => formData.get(name)) }),
       );
       if (!next.error) onDone();
       else setFilled(null);
@@ -550,14 +536,14 @@ function PersonalWordForm({
    */
   function takeDrafts(drafts: WordDraft[]) {
     if (!form.current) return;
-    const now = fieldsOf(new FormData(form.current));
+    const now = fieldsIn(form.current);
     const draft = drafts.find((d) => d.partOfSpeech === now.partOfSpeech) ?? drafts[0];
     const term = draft.term.toLowerCase();
     if (draftedTerm.current !== null && draftedTerm.current !== term) typed.current.clear();
     draftedTerm.current = term;
     changed.current.clear();
     const next: PersonalWordInput = { ...draft };
-    for (const name of FIELDS) {
+    for (const name of PERSONAL_WORD_FIELDS) {
       if (name !== "term" && name !== "partOfSpeech" && typed.current.has(name) && now[name]) {
         next[name] = now[name];
       }
@@ -570,7 +556,7 @@ function PersonalWordForm({
 
   /** Changes to another draft; coming back finds this one as it was left. */
   function pickDraft(draft: WordDraft) {
-    if (form.current && picked) changed.current.set(picked, fieldsOf(new FormData(form.current)));
+    if (form.current && picked) changed.current.set(picked, fieldsIn(form.current));
     setPicked(draft.partOfSpeech);
     fill(changed.current.get(draft.partOfSpeech) ?? draft);
   }
@@ -582,7 +568,7 @@ function PersonalWordForm({
   const values: PersonalWordInput | undefined =
     filled ?? state.values ?? word ?? (initial && { partOfSpeech: "", meaning: "", ...initial });
 
-  const errorOf = (name: RequiredField) => (missing.includes(name) ? REQUIRED[name] : undefined);
+  const errorOf = (name: RequiredField) => (missing.includes(name) ? PERSONAL_WORD_ERRORS[name] : undefined);
 
   /** The Learner changed the field `name`: what was said of it no longer holds. */
   function changeField(name: string) {
@@ -593,9 +579,7 @@ function PersonalWordForm({
 
   function checkRequired(event: React.SubmitEvent<HTMLFormElement>) {
     const sent = new FormData(event.currentTarget);
-    const empty = (Object.keys(REQUIRED) as RequiredField[]).filter(
-      (name) => !String(sent.get(name) ?? "").trim(),
-    );
+    const empty = REQUIRED.filter((name) => !String(sent.get(name) ?? "").trim());
     setMissing(empty);
     // Enter in a field may send again while the first is on its way.
     if (pending || empty.length > 0) event.preventDefault();

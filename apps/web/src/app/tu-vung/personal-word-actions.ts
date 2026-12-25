@@ -1,123 +1,24 @@
 "use server";
 
 import { refresh } from "next/cache";
-import { after } from "next/server";
 import {
   AiNotConfiguredError,
-  DEFINITION_MAX_LENGTH,
   MAX_DRAFTED_TERM_LENGTH,
+  personalWordFrom,
   WordDraftFailedError,
   WordDraftLimitError,
   WordDraftNoneError,
   WordDraftTermError,
   WORD_DRAFTS_PER_DAY,
   type WordDraft,
-  PersonalWordInputError,
-  PersonalWordNotFoundError,
-  WordExistsError,
-  WordListNotFoundError,
-  type PersonalWordInput,
 } from "@flumii/core";
 import { core } from "@/server/core";
+import { makeAudioSoon } from "@/server/word-audio-soon";
 import { requireLearner } from "@/server/session";
-
-/** A Word the Learner could save instead of writing the same one again. */
-export type ExistingWord = {
-  id: string;
-  term: string;
-  partOfSpeech: string;
-  meaning: string;
-  /** Whether it is one of the Learner's own Personal Words, not a Library Word. */
-  mine: boolean;
-};
-
-export type PersonalWordFormState = {
-  error: string | null;
-  /** Set when the library or the Learner has the Word already. */
-  existing?: ExistingWord;
-  /** What the Learner sent, to show again when it could not be written. */
-  values?: PersonalWordInput;
-};
-
-/** What each field is called, and what is wrong when it is refused. */
-const FIELD_ERRORS = {
-  term: { name: "từ", tooLong: false },
-  partOfSpeech: { name: "loại từ", tooLong: false },
-  meaning: { name: "nghĩa", tooLong: false },
-  definition: { name: "định nghĩa tiếng Anh", tooLong: true },
-  definitionTranslation: { name: "định nghĩa tiếng Việt", tooLong: true },
-} as const;
+import { personalWordRefusal, type PersonalWordFormState } from "./personal-word-form";
 
 function checkId(id: unknown): asserts id is string {
   if (typeof id !== "string") throw new Error("Invalid id");
-}
-
-function inputFrom(formData: FormData): PersonalWordInput {
-  const text = (name: string) => {
-    const value = formData.get(name);
-    return typeof value === "string" ? value : "";
-  };
-  return {
-    term: text("term"),
-    partOfSpeech: text("partOfSpeech"),
-    meaning: text("meaning"),
-    ipaUk: text("ipaUk"),
-    ipaUs: text("ipaUs"),
-    example: text("example"),
-    exampleTranslation: text("exampleTranslation"),
-    definition: text("definition"),
-    definitionTranslation: text("definitionTranslation"),
-  };
-}
-
-/** What to tell the Learner when a Personal Word could not be written. */
-function stateFor(error: unknown): PersonalWordFormState {
-  if (error instanceof PersonalWordInputError) {
-    const fields = error.fields.map((f) => FIELD_ERRORS[f]);
-    const names = (tooLong: boolean) =>
-      fields.filter((f) => f.tooLong === tooLong).map((f) => f.name).join(", ");
-    const missing = names(false);
-    const tooLong = names(true);
-    return {
-      error: [
-        missing && `Hãy nhập ${missing}.`,
-        tooLong && `Hãy rút gọn ${tooLong}, tối đa ${DEFINITION_MAX_LENGTH} ký tự.`,
-      ]
-        .filter(Boolean)
-        .join(" "),
-    };
-  }
-  if (error instanceof WordExistsError) {
-    const { id, term, partOfSpeech, meaning } = error.word;
-    return {
-      error: error.mine ? "Bạn đã thêm từ này rồi." : "Thư viện đã có từ này.",
-      existing: { id, term, partOfSpeech, meaning, mine: error.mine },
-    };
-  }
-  if (error instanceof WordListNotFoundError) {
-    return { error: "Không tìm thấy danh sách này." };
-  }
-  if (error instanceof PersonalWordNotFoundError) {
-    return { error: "Không tìm thấy từ này." };
-  }
-  throw error;
-}
-
-/** How long saving a Personal Word waits for its audio before answering, in ms. */
-const AUDIO_WAIT_MS = 3000;
-
-/**
- * Makes the Word's missing audio, waiting up to AUDIO_WAIT_MS so the page
- * the Learner sees next usually has it. Audio that takes longer is finished
- * once the Learner has the answer; the Word works without it.
- */
-async function makeAudioSoon(wordId: string) {
-  const audio = core.generateWordAudio([wordId]);
-  after(() => audio);
-  await Promise.race([
-    audio.catch(() => undefined),
-    new Promise((resolve) => setTimeout(resolve, AUDIO_WAIT_MS)),
-  ]);
 }
 
 /** Writes a Personal Word into the Learner's list `listId`. */
@@ -128,12 +29,12 @@ export async function addPersonalWordAction(
 ): Promise<PersonalWordFormState> {
   checkId(listId);
   const { learner } = await requireLearner();
-  const input = inputFrom(formData);
+  const input = personalWordFrom((name) => formData.get(name));
   let wordId: string;
   try {
     wordId = await core.addPersonalWord(learner.id, listId, input);
   } catch (error) {
-    return { ...stateFor(error), values: input };
+    return { ...personalWordRefusal(error), values: input };
   }
   await makeAudioSoon(wordId);
   refresh();
@@ -148,11 +49,11 @@ export async function editPersonalWordAction(
 ): Promise<PersonalWordFormState> {
   checkId(wordId);
   const { learner } = await requireLearner();
-  const input = inputFrom(formData);
+  const input = personalWordFrom((name) => formData.get(name));
   try {
     await core.editPersonalWord(learner.id, wordId, input);
   } catch (error) {
-    return { ...stateFor(error), values: input };
+    return { ...personalWordRefusal(error), values: input };
   }
   // A new term lost its audio; it is made again.
   await makeAudioSoon(wordId);
@@ -167,7 +68,7 @@ export async function deletePersonalWordAction(wordId: string): Promise<Personal
   try {
     await core.deletePersonalWord(learner.id, wordId);
   } catch (error) {
-    return stateFor(error);
+    return personalWordRefusal(error);
   }
   refresh();
   return { error: null };

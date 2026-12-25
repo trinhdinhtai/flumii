@@ -1,8 +1,10 @@
 import { textToLookUp } from "@/lib/selected-text";
+import type { Chosen } from "@/lib/card-port";
+import { readAround } from "./around";
 import { placeOf, type Place } from "./place";
 
-/** What the Learner chose on the page: the text to look up, and where it is. */
-export type Selected = { text: string; place: Place };
+/** What the Learner chose on the page: the text to look up, where it is, and all the card needs of it when asked. */
+export type Selected = { text: string; place: Place; read: () => Chosen };
 
 const TEXT_FIELD = "input, textarea, select, [role=textbox], [role=searchbox], [role=combobox]";
 
@@ -34,6 +36,8 @@ export function readSelection(target: EventTarget | null): Selected | null {
   if (document.designMode === "on" || isEdited(focused())) return null;
   if (isEdited(selection.anchorNode) || isEdited(selection.focusNode)) return null;
   const text = textToLookUp(selection.toString());
+  if (text === null) return null;
   // A copy, as the page's own selection goes on changing.
-  return text === null ? null : { text, place: placeOf(selection.getRangeAt(0).cloneRange()) };
+  const range = selection.getRangeAt(0).cloneRange();
+  return { text, place: placeOf(range), read: () => readAround(range, text) };
 }

@@ -4,10 +4,19 @@
  * tab; a web page can neither hear it nor speak on it.
  */
 
+/** The text the Learner chose on a page, and what is around it, which goes to Flumii only in a Word they save. */
+export type Chosen = {
+  text: string;
+  /** What stands before the text on its line. */
+  before: string;
+  /** The sentence the text is in; null when there is none to be found. */
+  sentence: string | null;
+};
+
 /** From the frames of the page to the card. */
 export type ToCard =
   /** What the Learner chose, from the frame that shows the card. */
-  | { type: "text"; text: string }
+  | ({ type: "text" } & Chosen)
   /** The Learner pressed somewhere in another frame. */
   | { type: "pressed-outside" };
 

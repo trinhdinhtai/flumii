@@ -8,12 +8,10 @@ import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/component
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import type { Saving } from "@/lib/flumii";
-import { ask } from "@/lib/messages";
+import { ask, unreachable } from "@/lib/messages";
 
 /** As the app says it (word-list-controls.tsx). */
 const NO_ANSWER = "Chưa lưu được. Hãy kiểm tra kết nối mạng rồi thử lại.";
-
-const unreachable = () => ({ status: "unreachable" }) as const;
 
 /** The Learner's Word Lists, and whom to tell once saving a Word says more of them. */
 export type Lists = {

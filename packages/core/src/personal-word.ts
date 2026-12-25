@@ -3,8 +3,9 @@ import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
 import type { LibraryWord } from "./curated-deck";
-import { DEFINITION_MAX_LENGTH, normalizeTerm, PARTS_OF_SPEECH } from "./curated-deck-file";
+import { normalizeTerm } from "./curated-deck-file";
 import { libraryWordFields, sameLibraryWord } from "./library-word";
+import { personalWordProblems, type PersonalWordProblem } from "./personal-word-form";
 import { audioKeptFor } from "./word-audio";
 import { ownList, UUID, WordListNotFoundError } from "./word-list";
 
@@ -30,9 +31,7 @@ export type PersonalWordInput = {
  * DEFINITION_MAX_LENGTH.
  */
 export class PersonalWordInputError extends Error {
-  constructor(
-    readonly fields: ("term" | "partOfSpeech" | "meaning" | "definition" | "definitionTranslation")[],
-  ) {
+  constructor(readonly fields: PersonalWordProblem[]) {
     super(`A Personal Word needs a valid ${fields.join(", ")}`);
     this.name = "PersonalWordInputError";
   }
@@ -78,13 +77,7 @@ function tidyPersonalWord(input: PersonalWordInput) {
     meaning: tidyLine(input.meaning),
     ...Object.fromEntries(OPTIONAL_FIELDS.map((field) => [field, tidyLine(input[field] ?? "")])),
   } as Required<PersonalWordInput>;
-  const bad: PersonalWordInputError["fields"] = [];
-  if (!word.term) bad.push("term");
-  if (!PARTS_OF_SPEECH.includes(word.partOfSpeech)) bad.push("partOfSpeech");
-  if (!word.meaning) bad.push("meaning");
-  for (const field of ["definition", "definitionTranslation"] as const) {
-    if (word[field].length > DEFINITION_MAX_LENGTH) bad.push(field);
-  }
+  const bad = personalWordProblems(word);
   if (bad.length > 0) throw new PersonalWordInputError(bad);
   return word;
 }

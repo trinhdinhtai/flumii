@@ -1,17 +1,31 @@
 import { useEffect, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { X } from "lucide-react";
+import type { WordListSummary } from "@flumii/core";
+import { writtenPart } from "@flumii/core/pressed-text";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
+import type { Chosen } from "@/lib/card-port";
 import { openSignIn, type LookUp } from "@/lib/flumii";
 import { ask } from "@/lib/messages";
+import { termToAdd } from "@/lib/sentence";
 import { Meanings } from "./meanings";
+import { NewWord } from "./new-word";
 import type { CardPort } from "./port";
 
-/** What `text`, chosen on a web page, means: looked up in the Dictionary as this shows. */
-export function Card({ text, port }: { text: string; port: CardPort }) {
+/** What the text chosen on a web page means: looked up in the Dictionary as this shows. */
+export function Card({ chosen: { text, before, sentence }, port }: { chosen: Chosen; port: CardPort }) {
+  /** What is looked up: the text, then the term of the Word added last. */
+  const [sought, setSought] = useState(text);
   const [answer, setAnswer] = useState<LookUp | null>(null);
   /** Bumped to ask again. */
   const [tries, setTries] = useState(0);
+  /** The term to write a Word of, once the Learner asked to. */
+  const [writing, setWriting] = useState<string | null>(null);
+  /** Says a Word was added. */
+  const [notice, setNotice] = useState("");
+  /** What opened the form, for the focus to go back to. */
+  const opener = useRef<Element | null>(null);
   const card = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -19,17 +33,26 @@ export function Card({ text, port }: { text: string; port: CardPort }) {
     const show = (found: LookUp) => {
       if (wanted) setAnswer(found);
     };
-    ask({ type: "look-up", text }).then(show, () => show({ status: "unreachable" }));
+    ask({ type: "look-up", text: sought }).then(show, () => show({ status: "unreachable" }));
     return () => {
       wanted = false;
     };
-  }, [text, tries]);
+  }, [sought, tries]);
 
   function askAgain() {
     // The button that asked goes away, and the focus with it.
     card.current?.focus();
     setAnswer(null);
     setTries((count) => count + 1);
+  }
+
+  const takeLists = (lists: WordListSummary[]) =>
+    setAnswer((now) => (now?.status === "found" ? { ...now, lists } : now));
+
+  function closeForm() {
+    // Shown again first: what is hidden takes no focus.
+    flushSync(() => setWriting(null));
+    if (opener.current instanceof HTMLElement) opener.current.focus();
   }
 
   // Back from signing in, in another tab.
@@ -69,9 +92,13 @@ export function Card({ text, port }: { text: string; port: CardPort }) {
       className="relative bg-popover p-4 text-sm text-popover-foreground outline-none"
     >
       <h1 id="title" className="sr-only">
-        Nghĩa của “<span lang="en">{text}</span>”
+        Nghĩa của “<span lang="en">{sought}</span>”
       </h1>
-      <div aria-live="polite" className="flex flex-col gap-3 pr-8">
+      <p role="status" className="pr-8 not-empty:mb-3">
+        {notice}
+      </p>
+      {/* Kept while the form takes its place, with what was opened in it. */}
+      <div aria-live="polite" hidden={writing !== null} className="flex flex-col gap-3 pr-8">
         {answer === null && (
           <>
             <span className="sr-only">Đang tra nghĩa…</span>
@@ -82,11 +109,16 @@ export function Card({ text, port }: { text: string; port: CardPort }) {
         )}
         {answer?.status === "found" && (
           <Meanings
-            text={text}
+            text={sought}
             parts={answer.parts}
             accent={answer.accent}
             lists={answer.lists}
-            onLists={(lists) => setAnswer((now) => (now?.status === "found" ? { ...now, lists } : now))}
+            onWrite={(part) => {
+              opener.current = document.activeElement;
+              setNotice("");
+              setWriting(sought === text ? termToAdd(before, text, part) : writtenPart(sought, part));
+            }}
+            onLists={takeLists}
             onSignedOut={() => {
               // What had the focus goes away.
               card.current?.focus();
@@ -109,6 +141,22 @@ export function Card({ text, port }: { text: string; port: CardPort }) {
           </div>
         )}
       </div>
+      {writing !== null && answer?.status === "found" && (
+        <NewWord
+          term={writing}
+          example={sentence}
+          lists={answer.lists}
+          onLists={takeLists}
+          onDone={(term, said) => {
+            setWriting(null);
+            setNotice(said);
+            // Shown among what is found now, whatever term it was given.
+            setSought(term);
+            askAgain();
+          }}
+          onCancel={closeForm}
+        />
+      )}
       <Button
         variant="ghost"
         size="icon-sm"

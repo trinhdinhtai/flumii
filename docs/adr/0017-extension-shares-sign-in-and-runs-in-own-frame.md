@@ -11,9 +11,9 @@ Về đăng nhập, có thể dùng chung phiên Flumii trong trình duyệt, ho
 
 ## Quyết định
 
-Extension dùng chung phiên đăng nhập Flumii. Mọi request tới Flumii đi từ service worker của Extension, không đi từ trang web. Thẻ tra từ nằm trong iframe của Extension. Phần chạy trong trang chỉ đọc chữ được bôi đen, hiện nút và đặt vị trí cho khung.
+Extension dùng chung phiên đăng nhập Flumii. Mọi request tới Flumii đi từ service worker của Extension, không đi từ trang web. Thẻ tra từ nằm trong iframe của Extension. Phần chạy trong trang chỉ đọc chữ được bôi đen, hiện nút và đặt vị trí cho khung; khi Learner mở thẻ, nó đọc thêm câu chứa chữ đó để điền sẵn ô ví dụ (#420).
 
-Chữ trên trang chỉ được gửi về Flumii khi Learner chủ động bấm. Địa chỉ trang không được gửi.
+Chữ trên trang chỉ được gửi về Flumii khi Learner chủ động bấm: chữ bôi đen khi tra, câu quanh nó khi lưu từ tự viết. Địa chỉ trang không được gửi.
 
 ## Hệ quả
 

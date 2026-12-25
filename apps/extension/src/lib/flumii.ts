@@ -1,4 +1,4 @@
-import type { Accent, PressedWordPart, WordListSummary } from "@flumii/core";
+import type { Accent, LibraryWord, PersonalWordInput, PressedWordPart, WordListSummary } from "@flumii/core";
 
 /** What Flumii tells the Extension of the account (`/api/tien-ich/tai-khoan`). */
 export type Account = { accent: Accent; canDraftWords: boolean };
@@ -29,6 +29,15 @@ export type Saving = { status: "saved"; lists: WordListSummary[] } | NotSaved;
 export type SavingToNewList =
   | { status: "saved"; lists: WordListSummary[]; listId: string; fellBack: boolean }
   | NotSaved;
+
+/** A Word the Learner could save instead of writing the same one again. */
+export type ExistingWord = Pick<LibraryWord, "id" | "term" | "partOfSpeech" | "meaning">;
+
+/** What came of adding a Personal Word; `existing` when the library or the Learner has it already. */
+export type Adding =
+  | { status: "saved"; lists: WordListSummary[] }
+  | { status: "refused"; error: string; existing?: ExistingWord; lists: WordListSummary[] }
+  | NoAnswer;
 
 /** What Flumii answers at `path`. */
 async function get<T>(path: string): Promise<{ status: "ok"; body: T } | NoAnswer> {
@@ -104,6 +113,11 @@ export function saveWordToNewList(wordId: string, name: string): Promise<SavingT
     wordId,
     name,
   });
+}
+
+/** Writes a Personal Word into a list. Only for the service worker (ADR 0017). */
+export function addWord(listId: string, word: PersonalWordInput): Promise<Adding> {
+  return write<{ lists: WordListSummary[] }>("/api/tu-dien/so-tay/tu-tu-them", { listId, word });
 }
 
 /** Opens Flumii's sign-in page in a new tab. */

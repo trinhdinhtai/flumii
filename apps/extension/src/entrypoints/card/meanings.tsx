@@ -1,7 +1,8 @@
+import { Fragment } from "react";
 import type { Accent, PressedWord, PressedWordPart } from "@flumii/core";
 import { partOfSpeechLabel } from "@flumii/core/part-of-speech";
-import { writtenPart } from "@flumii/core/pressed-text";
-import { Volume2 } from "lucide-react";
+import { pressedText, writtenPart } from "@flumii/core/pressed-text";
+import { PenLine, Plus, Volume2 } from "lucide-react";
 import { WordDefinition } from "@/components/word-definition";
 import { WordTags } from "@/components/word-tags";
 import { Button } from "@/components/ui/button";
@@ -12,26 +13,55 @@ export function Meanings({
   text,
   parts,
   accent,
+  onWrite,
   ...lists
-}: { text: string; parts: PressedWordPart[]; accent: Accent } & Lists) {
-  if (parts.length === 0) return <Missing written={text} />;
+}: {
+  text: string;
+  parts: PressedWordPart[];
+  accent: Accent;
+  /** Opens the form to write a Word for a part of `text`. */
+  onWrite: (part: string) => void;
+} & Lists) {
+  if (parts.length === 0) return <Missing written={text} onWrite={() => onWrite(pressedText(text))} />;
   return parts.map((part) => {
     const written = writtenPart(text, part.text);
-    if (part.words.length === 0) return <Missing key={part.text} written={written} />;
-    return saidAlike(part.words, accent).map((words, i, all) => {
+    const write = () => onWrite(part.text);
+    if (part.words.length === 0) return <Missing key={part.text} written={written} onWrite={write} />;
+    const said = saidAlike(part.words, accent).map((words, i, all) => {
       const [{ id, term, viaBaseForm }] = words;
       // Said once for each Base Form, however many ways it is read.
       const form = viaBaseForm && term !== all[i - 1]?.[0].term ? written : null;
       return <Said key={id} words={words} form={form} accent={accent} {...lists} />;
     });
+    return (
+      <Fragment key={part.text}>
+        {said}
+        <Button
+          variant="ghost"
+          size="sm"
+          aria-label={`Thêm “${written}” với loại từ khác`}
+          className="-ml-2.5 self-start text-muted-foreground"
+          onClick={write}
+        >
+          <Plus aria-hidden />
+          Thêm loại từ khác
+        </Button>
+      </Fragment>
+    );
   });
 }
 
-function Missing({ written }: { written: string }) {
+function Missing({ written, onWrite }: { written: string; onWrite: () => void }) {
   return (
-    <p className="text-muted-foreground">
-      Thư viện chưa có từ “<span lang="en">{written}</span>”.
-    </p>
+    <div className="flex flex-col gap-3">
+      <p className="text-muted-foreground">
+        Thư viện chưa có từ “<span lang="en">{written}</span>”.
+      </p>
+      <Button aria-label={`Tự viết từ “${written}”`} onClick={onWrite}>
+        <PenLine aria-hidden />
+        Tự viết từ này
+      </Button>
+    </div>
   );
 }
 

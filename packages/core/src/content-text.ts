@@ -10,6 +10,9 @@ export class BlankTitleError extends Error {
   }
 }
 
+/** The most characters a Definition may have, in each language. */
+export const DEFINITION_MAX_LENGTH = 200;
+
 /** `text` in NFC form, trimmed, with runs of spaces collapsed. */
 export function tidyLine(text: string): string {
   return text.normalize("NFC").trim().replace(/\s+/g, " ");
