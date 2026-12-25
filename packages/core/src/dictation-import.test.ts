@@ -2,7 +2,7 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { DictationImportValidationError, type ContentFile } from ".";
-import { createTestCore } from "./testing";
+import { createFakeWordAudio, createTestCore } from "./testing";
 
 const now = new Date("2026-12-13T08:00:00Z");
 const AUDIO = "https://audio.example.com";
@@ -51,11 +51,26 @@ function fileLine(english: string, grammarHighlights?: unknown) {
 }
 
 async function setUp() {
-  const test = await createTestCore({ now });
+  const { wordAudio } = createFakeWordAudio();
+  /** Runs what `during` is set to before each line is spoken. */
+  const speaking: { during?: () => Promise<unknown> } = {};
+  const test = await createTestCore({
+    now,
+    wordAudio: {
+      ...wordAudio,
+      synthesizer: {
+        ...wordAudio.synthesizer,
+        speak: async (...args) => {
+          await speaking.during?.();
+          return wordAudio.synthesizer.speak(...args);
+        },
+      },
+    },
+  });
   const operator = await test.signInOperator();
   const stories = (await operator.getDictationCollection("truyen-ngan"))!;
   const lessons = async () => operator.listDictationLessons(stories.id);
-  return { ...test, operator, lessons };
+  return { ...test, operator, lessons, speaking };
 }
 
 /** The problems an import of `files` refuses with. */
@@ -71,7 +86,7 @@ describe("Dictation Lesson import", () => {
   it("creates a published lesson whose lines play their audio from the bucket, in both accents", async () => {
     const { core, operator, lessons } = await setUp();
 
-    expect(await core.importDictationLessons([lessonFile()], `${AUDIO}/`)).toEqual({ created: 1, described: 0, skipped: [] });
+    expect(await core.importDictationLessons([lessonFile()], `${AUDIO}/`)).toEqual({ created: 1, described: 0, filled: 0, unmatched: [], skipped: [] });
 
     const [summary] = await lessons();
     const lesson = (await operator.getDictationLesson(summary.id))!;
@@ -103,6 +118,8 @@ describe("Dictation Lesson import", () => {
     expect(await core.importDictationLessons([lessonFile({ title: "TUYẾT ĐẦU MÙA" })], AUDIO)).toEqual({
       created: 0,
       described: 0,
+      filled: 0,
+      unmatched: [],
       skipped: ["truyen-ngan/TUYẾT ĐẦU MÙA"],
     });
     expect(await lessons()).toHaveLength(1);
@@ -126,6 +143,8 @@ describe("Dictation Lesson import", () => {
     expect(await core.importDictationLessons([lessonFile({ title: "Đêm Halloween" })], AUDIO)).toEqual({
       created: 0,
       described: 0,
+      filled: 0,
+      unmatched: [],
       skipped: ["truyen-ngan/Đêm Halloween"],
     });
     expect(await lessons()).toHaveLength(1);
@@ -139,7 +158,7 @@ describe("Dictation Lesson import", () => {
     expect(await description()).toBeNull();
 
     const file = lessonFile({ description: " Một  ngày tuyết rơi. " });
-    expect(await core.importDictationLessons([file], AUDIO)).toEqual({ created: 0, described: 1, skipped: [] });
+    expect(await core.importDictationLessons([file], AUDIO)).toEqual({ created: 0, described: 1, filled: 0, unmatched: [], skipped: [] });
     expect(await description()).toBe("Một ngày tuyết rơi.");
 
     await operator.renameDictationLesson(id, { title: "Tuyết đầu mùa", description: "Của Operator." });
@@ -292,5 +311,190 @@ describe("Dictation Lesson import", () => {
     );
 
     expect((await core.importDictationLessons(files, AUDIO)).created).toBe(files.length);
+  });
+});
+
+/** A Grammar Highlight of a file. */
+const past = (phrase: string) => ({ point: "past-simple", phrases: [phrase], explanation: "Chuyện đã xảy ra." });
+
+/**
+ * A lesson saying "It snowed.", "We played." and "They left." imported
+ * before its file had Grammar Highlights, with a Learner to open it.
+ */
+async function withLessonToFill() {
+  const test = await setUp();
+  const { core, operator, lessons } = test;
+  const ENGLISH = ["It snowed.", "We played.", "They left."];
+  /** The lesson's file, with the Grammar Highlights `highlights` gives each line by its English. */
+  const file = (highlights: Record<string, unknown[]> = {}) =>
+    lessonFile({ lines: ENGLISH.map((english) => fileLine(english, highlights[english])) });
+  await core.importDictationLessons([file()], AUDIO);
+  const [{ id }] = await lessons();
+  const learnerId = (await core.ensureLearner(await test.signUp("learner@example.com"))).id;
+  /** The phrases of the Grammar Highlights each line has, as a Learner opens the lesson. */
+  const phrases = async () =>
+    (await core.openDictationLesson(learnerId, id))!.lines.map((line) => line.grammar.flatMap((g) => g.phrases));
+  const run = (highlights?: Record<string, unknown[]>) => core.importDictationLessons([file(highlights)], AUDIO);
+  /** Gives the line at `position` new English, as an Operator, its audio kept. */
+  const edit = async (position: number, english: string) => {
+    const line = (await operator.getDictationLesson(id))!.lines[position];
+    await operator.editDictationLine(id, position, { ...line, voice: "female", english });
+  };
+  return { ...test, id, learnerId, phrases, run, edit };
+}
+
+const NOTHING = { created: 0, described: 0, filled: 0, unmatched: [], skipped: ["truyen-ngan/Tuyết đầu mùa"] };
+
+describe("Filling in the Grammar Highlights of a lesson already there", () => {
+  it("gives them to a lesson never filled, once", async () => {
+    const { phrases, run } = await withLessonToFill();
+
+    expect(await run({ "It snowed.": [past("snowed")], "They left.": [past("left")] })).toEqual({
+      ...NOTHING,
+      filled: 1,
+      skipped: [],
+    });
+    expect(await phrases()).toEqual([["snowed"], [], ["left"]]);
+
+    expect(await run({ "We played.": [past("played")] })).toEqual(NOTHING);
+    expect(await phrases()).toEqual([["snowed"], [], ["left"]]);
+  });
+
+  it("does not count a lesson as filled while its file has none, so a later run fills it", async () => {
+    const { phrases, run } = await withLessonToFill();
+    expect(await run()).toEqual(NOTHING);
+
+    expect((await run({ "It snowed.": [past("snowed")] })).filled).toBe(1);
+    expect(await phrases()).toEqual([["snowed"], [], []]);
+  });
+
+  it("changes nothing else of the lesson, and keeps the Learner's run and Line Notes", async () => {
+    const { core, operator, id, learnerId, run } = await withLessonToFill();
+    await core.saveDictationLine(learnerId, { lessonId: id, run: 1, position: 0 }, { outcome: "answer-seen" });
+    await core.saveDictationLineNote(learnerId, { lessonId: id, position: 0 }, "snowed, không phải snow");
+    const lesson = await operator.getDictationLesson(id);
+    const opened = (await core.openDictationLesson(learnerId, id))!;
+
+    await run({ "It snowed.": [past("snowed")] });
+
+    expect(await operator.getDictationLesson(id)).toEqual(lesson);
+    const after = (await core.openDictationLesson(learnerId, id))!;
+    expect(after.lines[0].grammar).toHaveLength(1);
+    expect({ ...after, lines: after.lines.map((line) => ({ ...line, grammar: [] })) }).toEqual(opened);
+  });
+
+  it("passes over the lines whose English is no longer the file's, and says which", async () => {
+    const { phrases, run, edit } = await withLessonToFill();
+    await edit(0, "It snowed again.");
+
+    const summary = await run({ "It snowed.": [past("snowed")], "They left.": [past("left")] });
+
+    expect(summary).toMatchObject({ filled: 1, unmatched: [{ lesson: "truyen-ngan/Tuyết đầu mùa", lines: ["It snowed."] }] });
+    expect(await phrases()).toEqual([[], [], ["left"]]);
+  });
+
+  it("does not count a lesson as filled when none of its lines matches", async () => {
+    const { phrases, run, edit } = await withLessonToFill();
+    await edit(0, "It snowed again.");
+
+    expect(await run({ "It snowed.": [past("snowed")] })).toEqual({
+      ...NOTHING,
+      unmatched: [{ lesson: "truyen-ngan/Tuyết đầu mùa", lines: ["It snowed."] }],
+    });
+
+    expect((await run({ "They left.": [past("left")] })).filled).toBe(1);
+    expect(await phrases()).toEqual([[], [], ["left"]]);
+  });
+
+  it("does not bring back Grammar Highlights an Operator's change took away, even all of them", async () => {
+    const { phrases, run, edit } = await withLessonToFill();
+    const highlights = { "It snowed.": [past("snowed")] };
+    await run(highlights);
+    await edit(0, "It rained.");
+    await edit(0, "It snowed.");
+    expect(await phrases()).toEqual([[], [], []]);
+
+    expect(await run(highlights)).toEqual(NOTHING);
+    expect(await phrases()).toEqual([[], [], []]);
+  });
+
+  it("keeps those given while an Operator's new voice for the line is being made", async () => {
+    const { operator, id, phrases, run, speaking } = await withLessonToFill();
+    const line = (await operator.getDictationLesson(id))!.lines[0];
+    speaking.during = async () => {
+      speaking.during = undefined;
+      await run({ "It snowed.": [past("snowed")] });
+    };
+
+    await operator.editDictationLine(id, 0, { ...line, voice: "male" });
+
+    expect((await operator.getDictationLesson(id))!.lines[0].voice).toBe("male");
+    expect(await phrases()).toEqual([["snowed"], [], []]);
+  });
+
+  it("counts a lesson created with its Grammar Highlights as filled", async () => {
+    const { core, lessons, operator } = await setUp();
+    const file = lessonFile({ lines: [fileLine("It snowed.", [past("snowed")])] });
+    await core.importDictationLessons([file], AUDIO);
+    const [{ id }] = await lessons();
+    const line = (await operator.getDictationLesson(id))!.lines[0];
+    for (const english of ["It rained.", "It snowed."]) {
+      await operator.editDictationLine(id, 0, { ...line, voice: "female", english });
+    }
+
+    expect(await core.importDictationLessons([file], AUDIO)).toEqual(NOTHING);
+  });
+
+  it("counts a lesson an Operator gave a Grammar Highlight as filled", async () => {
+    const { phrases, run, forgetGrammarFill } = await withLessonToFill();
+    await run({ "It snowed.": [past("snowed")] });
+    // As if it had come from an Operator, not from a file.
+    await forgetGrammarFill();
+
+    expect(await run({ "They left.": [past("left")] })).toEqual(NOTHING);
+    expect(await phrases()).toEqual([["snowed"], [], []]);
+  });
+
+  it("gives each of two lines saying the same its own", async () => {
+    const { core, lessons, signUp } = await setUp();
+    const file = (highlights?: unknown) =>
+      lessonFile({ lines: [fileLine("Yes, it is."), fileLine("Good."), fileLine("Yes, it is.", highlights)] });
+    await core.importDictationLessons([file()], AUDIO);
+
+    await core.importDictationLessons([file([{ point: "to-be", phrases: ["is"], explanation: "Số ít." }])], AUDIO);
+
+    const learnerId = (await core.ensureLearner(await signUp("learner@example.com"))).id;
+    const opened = (await core.openDictationLesson(learnerId, (await lessons())[0].id))!;
+    expect(opened.lines.map(({ grammar }) => grammar.length)).toEqual([0, 0, 1]);
+  });
+
+  it("keeps to the line in the same place when another saying the same was changed", async () => {
+    const { core, lessons, operator, signUp } = await setUp();
+    const file = (highlights?: unknown) =>
+      lessonFile({ lines: [fileLine("Yes, it is."), fileLine("Good."), fileLine("Yes, it is.", highlights)] });
+    await core.importDictationLessons([file()], AUDIO);
+    const [{ id }] = await lessons();
+    const line = (await operator.getDictationLesson(id))!.lines[0];
+    await operator.editDictationLine(id, 0, { ...line, voice: "female", english: "Yes." });
+
+    const summary = await core.importDictationLessons(
+      [file([{ point: "to-be", phrases: ["is"], explanation: "Số ít." }])],
+      AUDIO,
+    );
+
+    expect(summary).toMatchObject({ filled: 1, unmatched: [] });
+    const learnerId = (await core.ensureLearner(await signUp("learner@example.com"))).id;
+    const opened = (await core.openDictationLesson(learnerId, id))!;
+    expect(opened.lines.map(({ grammar }) => grammar.length)).toEqual([0, 0, 1]);
+  });
+
+  it("fills a lesson it also gives a description", async () => {
+    const { core } = await setUp();
+    const lines = [fileLine("It snowed.")];
+    await core.importDictationLessons([lessonFile({ lines })], AUDIO);
+
+    const filled = lessonFile({ description: "Ngày tuyết rơi.", lines: [fileLine("It snowed.", [past("snowed")])] });
+
+    expect(await core.importDictationLessons([filled], AUDIO)).toEqual({ ...NOTHING, described: 1, filled: 1, skipped: [] });
   });
 });

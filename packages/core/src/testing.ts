@@ -103,6 +103,12 @@ export async function createTestCore({
    */
   const forgetXp = () => db.delete(schema.xpEntry);
 
+  /**
+   * Leaves the Grammar Highlights of every Dictation Lesson as if they had
+   * not come from a file.
+   */
+  const forgetGrammarFill = () => db.update(schema.dictationLesson).set({ grammarFilled: false });
+
   /** Stands in for scripts/set-operator.ts. */
   const setOperatorFlag = (email: string, isOperator: boolean) =>
     setOperator(db, email, isOperator);
@@ -160,6 +166,7 @@ export async function createTestCore({
     useCCollationForLessonTitles,
     setTimezone,
     forgetXp,
+    forgetGrammarFill,
     clearDefinition,
     signInOperator,
     setOperator: setOperatorFlag,

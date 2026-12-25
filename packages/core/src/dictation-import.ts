@@ -1,6 +1,6 @@
-import { eq } from "drizzle-orm";
+import { and, asc, eq, inArray, notExists, sql } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
-import type { CoreDeps } from ".";
+import type { CoreDeps, Db } from ".";
 import { tidyLine, tidyTitle } from "./content-text";
 import type { ContentFile } from "./curated-deck-file";
 import {
@@ -27,10 +27,22 @@ export class DictationImportValidationError extends Error {
 
 /**
  * What an import did: how many Dictation Lessons it created, how many that
- * already exist it gave the description they lacked, and which it left as
- * they were.
+ * already exist it gave the description they lacked, how many it gave their
+ * file's Grammar Highlights, and which it left as they were. Lessons are
+ * named "collection/title".
  */
-export type DictationImportSummary = { created: number; described: number; skipped: string[] };
+export type DictationImportSummary = {
+  created: number;
+  described: number;
+  /** How many it gave their file's Grammar Highlights. */
+  filled: number;
+  /**
+   * The lines, by their file's English, whose Grammar Highlights were
+   * passed over because their lesson no longer has that English.
+   */
+  unmatched: { lesson: string; lines: string[] }[];
+  skipped: string[];
+};
 
 /** A Dictation Lesson file, checked: its lines with the audio keys of both accents and their Grammar Highlights. */
 type LessonFile = {
@@ -171,6 +183,118 @@ function lessonKey(collection: string, title: string): string {
   return `${collection}\n${title.toLowerCase()}`;
 }
 
+type FileLines = LessonFile["lines"];
+
+function hasGrammar(lines: FileLines): boolean {
+  return lines.some((line) => line.grammarHighlights.length > 0);
+}
+
+/**
+ * For each of a file's `lines`, the id of the line of its lesson saying the
+ * same, of `rows` in order, each used once; undefined when there is none.
+ * Of lines saying the same, the one in the same place comes first, so that
+ * changing one of them leaves the others matched; the rest go in order.
+ */
+function matchLines(lines: FileLines, rows: { id: string; position: number; english: string }[]) {
+  const left = new Map(rows.map((row) => [row.position, row]));
+  const matched = lines.map(({ english }, position) => {
+    const row = left.get(position);
+    if (row?.english !== english) return undefined;
+    left.delete(position);
+    return row.id;
+  });
+  return lines.map(({ english }, i) => {
+    if (matched[i]) return matched[i];
+    const row = [...left.values()].find((other) => other.english === english);
+    if (row) left.delete(row.position);
+    return row?.id;
+  });
+}
+
+/** The most lines given their Grammar Highlights in one statement. */
+const FILL_BATCH = 500;
+
+/**
+ * Gives each existing lesson of `lessons` the Grammar Highlights of its
+ * file, on the lines that still have the file's English, unless it was
+ * filled before or has some already, which an Operator gave it. A lesson
+ * no line of which matches is not filled, so a later run can. Returns the
+ * ids of those it filled, and the lines it passed over by lesson id.
+ */
+async function fillGrammarHighlights(tx: Db, lessons: { id: string; lines: FileLines }[]) {
+  const filled = new Set<string>();
+  const unmatched = new Map<string, string[]>();
+  const files = new Map(lessons.filter(({ lines }) => hasGrammar(lines)).map(({ id, lines }) => [id, lines]));
+  if (files.size === 0) return { filled, unmatched };
+
+  // Locked against Operators, not Learners: changing the lines of a draft
+  // locks its lesson, while a published line is changed on its own.
+  const unfilled = await tx
+    .select({ id: schema.dictationLesson.id })
+    .from(schema.dictationLesson)
+    .where(
+      and(
+        inArray(schema.dictationLesson.id, [...files.keys()]),
+        eq(schema.dictationLesson.grammarFilled, false),
+        notExists(
+          tx
+            .select({ id: schema.dictationLine.id })
+            .from(schema.dictationLine)
+            .where(
+              and(
+                eq(schema.dictationLine.lessonId, schema.dictationLesson.id),
+                sql`${schema.dictationLine.grammarHighlights} <> '[]'::jsonb`,
+              ),
+            ),
+        ),
+      ),
+    )
+    .for("no key update");
+  if (unfilled.length === 0) return { filled, unmatched };
+  const rows = await tx
+    .select({
+      id: schema.dictationLine.id,
+      lessonId: schema.dictationLine.lessonId,
+      position: schema.dictationLine.position,
+      english: schema.dictationLine.english,
+    })
+    .from(schema.dictationLine)
+    .where(inArray(schema.dictationLine.lessonId, unfilled.map(({ id }) => id)))
+    .orderBy(asc(schema.dictationLine.lessonId), asc(schema.dictationLine.position))
+    .for("no key update");
+  const rowsOf = Map.groupBy(rows, ({ lessonId }) => lessonId);
+
+  const given: { id: string; highlights: GrammarHighlight[] }[] = [];
+  for (const { id: lessonId } of unfilled) {
+    const lines = files.get(lessonId)!;
+    const ids = matchLines(lines, rowsOf.get(lessonId) ?? []);
+    const passedOver: string[] = [];
+    lines.forEach(({ english, grammarHighlights }, i) => {
+      if (grammarHighlights.length === 0) return;
+      const id = ids[i];
+      if (id === undefined) return passedOver.push(english);
+      given.push({ id, highlights: grammarHighlights });
+      filled.add(lessonId);
+    });
+    if (passedOver.length > 0) unmatched.set(lessonId, passedOver);
+  }
+  // In a few statements: thousands of lines one by one take minutes over a network.
+  for (let from = 0; from < given.length; from += FILL_BATCH) {
+    const batch = JSON.stringify(given.slice(from, from + FILL_BATCH));
+    await tx.execute(sql`
+      update ${schema.dictationLine} set grammar_highlights = given.highlights
+      from jsonb_to_recordset(${batch}::jsonb) as given(id uuid, highlights jsonb)
+      where ${schema.dictationLine.id} = given.id`);
+  }
+  if (filled.size > 0) {
+    await tx
+      .update(schema.dictationLesson)
+      .set({ grammarFilled: true })
+      .where(inArray(schema.dictationLesson.id, [...filled]));
+  }
+  return { filled, unmatched };
+}
+
 /** Bringing Dictation Lessons in from content files, as a script does on deploy. */
 export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
   return {
@@ -200,8 +324,11 @@ export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
      * Creates, published, the Dictation Lessons of lesson files that do not
      * exist yet: one whose Dictation Collection already has a lesson of the
      * same title, whatever its case, is skipped, since lessons are edited
-     * in the app, except that one with no description is given the file's. Each line's audio is a key in the audio bucket, served
-     * from `audioUrl`, the bucket's public address. Throws
+     * in the app, except that one with no description is given the file's,
+     * and one never given Grammar Highlights is given the file's, once, on
+     * the lines whose English is still the file's. Each line's audio is a
+     * key in the audio bucket, served from `audioUrl`, the bucket's public
+     * address. Throws
      * DictationImportValidationError, with nothing imported, when any file
      * is wrong or names a Collection there is none of.
      */
@@ -210,7 +337,7 @@ export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
       const lessons = parseLessonFiles(files, problems);
       const base = audioUrl.replace(/\/+$/, "");
       const now = clock.now();
-      const summary: DictationImportSummary = { created: 0, described: 0, skipped: [] };
+      const summary: DictationImportSummary = { created: 0, described: 0, filled: 0, unmatched: [], skipped: [] };
 
       await db.transaction(async (tx) => {
         const collections = new Map(
@@ -239,19 +366,21 @@ export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
           ).map((lesson) => [lessonKey(lesson.collectionId, lesson.title), lesson] as const),
         );
 
+        /** The lessons already there, with their files. */
+        const kept: { id: string; name: string; lines: FileLines; described: boolean }[] = [];
         for (const lesson of lessons) {
           const collectionId = collections.get(lesson.collection)!;
           const old = existing.get(lessonKey(collectionId, lesson.title));
-          if (old && old.description === null && lesson.description !== null) {
-            await tx
-              .update(schema.dictationLesson)
-              .set({ description: lesson.description })
-              .where(eq(schema.dictationLesson.id, old.id));
-            summary.described++;
-            continue;
-          }
           if (old) {
-            summary.skipped.push(`${lesson.collection}/${lesson.title}`);
+            const described = old.description === null && lesson.description !== null;
+            if (described) {
+              await tx
+                .update(schema.dictationLesson)
+                .set({ description: lesson.description })
+                .where(eq(schema.dictationLesson.id, old.id));
+              summary.described++;
+            }
+            kept.push({ id: old.id, name: `${lesson.collection}/${lesson.title}`, lines: lesson.lines, described });
             continue;
           }
           const [created] = await tx
@@ -263,6 +392,7 @@ export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
               level: lesson.level,
               state: "published",
               source: "operator",
+              grammarFilled: hasGrammar(lesson.lines),
               createdAt: now,
               publishedAt: now,
             })
@@ -278,6 +408,14 @@ export function dictationImport({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
             })),
           );
           summary.created++;
+        }
+
+        const { filled, unmatched } = await fillGrammarHighlights(tx, kept);
+        summary.filled = filled.size;
+        for (const { id, name, described } of kept) {
+          const lines = unmatched.get(id);
+          if (lines) summary.unmatched.push({ lesson: name, lines });
+          if (!described && !filled.has(id)) summary.skipped.push(name);
         }
       });
       return summary;
