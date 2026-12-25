@@ -470,6 +470,40 @@ describe("A pressed word made of several", () => {
   });
 });
 
+describe("A phrase looked up as a pressed word", () => {
+  const phrase = (term: string) => wordInput(term, { partOfSpeech: "phrase" });
+
+  it("is found whole, whatever its case, extra spaces, the punctuation around it and its apostrophes", async () => {
+    const { pressed } = await setup([phrase("in charge of"), "in", "charge", phrase("don't mention it"), "well-known fact"]);
+
+    for (const text of ["in charge of", "In  Charge\n of", " “in charge of,” "]) {
+      expect(await pressed(text)).toEqual([{ text: "in charge of", words: ["in charge of (phrase)"] }]);
+    }
+    expect(await pressed("Don’t mention it!")).toEqual([
+      { text: "don't mention it", words: ["don't mention it (phrase)"] },
+    ]);
+    expect(await pressed("well-known fact")).toEqual([{ text: "well-known fact", words: ["well-known fact (n)"] }]);
+  });
+
+  it("stays one part without Words when the library does not have it, never split into its words", async () => {
+    const { pressed } = await setup(["blue", "cheese", "well", "known", "fact", "it", "what", phrase("blue cheese salad")]);
+
+    for (const text of ["blue cheese", "well-known fact", "what it's", "3 blue cheeses"]) {
+      expect(await pressed(text)).toEqual([{ text, words: [] }]);
+    }
+    expect(await pressed("1 500")).toEqual([]);
+  });
+
+  it("is found when the Word itself ends with punctuation", async () => {
+    const { core, learner, saved, pressed } = await setup(["board"]);
+    await core.addPersonalWord(learner.id, saved, { term: "What’s up?", partOfSpeech: "phrase", meaning: "có gì mới không" });
+
+    for (const text of ["What's up?", "what's up"]) {
+      expect(await pressed(text)).toEqual([{ text: "what's up", words: ["What’s up? (phrase)"] }]);
+    }
+  });
+});
+
 describe("The term a pressed word is added as", () => {
   /** The term for `part`, else the whole, of the `at`-th word of `line`. */
   const termOf = (line: string, at: number, part?: string) =>
