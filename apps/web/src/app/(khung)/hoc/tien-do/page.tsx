@@ -30,7 +30,11 @@ async function ProgressReport() {
           value={progress.streak}
           note={progress.studiedToday ? "Hôm nay đã học" : "Hôm nay chưa học"}
         />
-        <Stat label="Thẻ đến hạn hôm nay" value={progress.dueToday} />
+        <Stat
+          label="Thẻ đến hạn hôm nay"
+          value={progress.dueToday}
+          note={progress.waitingToday > 0 ? `${progress.waitingToday} thẻ chờ ôn lại` : undefined}
+        />
         <Stat label="Từ đã học" value={progress.learnedWordCount} />
       </dl>
       <Forecast forecast={progress.forecast} />
