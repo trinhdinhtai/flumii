@@ -8,7 +8,9 @@ import {
   type DictationLessonState,
   type DictationLineProblem,
   type DictationVoice,
+  type GrammarHighlightProblem,
 } from "@flumii/core";
+import { grammarPointLabel } from "../grammar-point-options";
 
 export const LESSON_STATE_LABELS: Record<DictationLessonState, string> = {
   draft: "Nháp",
@@ -75,6 +77,28 @@ export function lineProblemMessage(problem: DictationLineProblem): string {
       return `Cách viết “${problem.spelling}” chưa ghi cụm từ trong câu mà nó thay.`;
     case "blank-part":
       return `Bài đã đăng nên không được để trống ${LINE_PART_LABELS[problem.part]}.`;
+  }
+}
+
+/** Why a line's Grammar Highlights cannot be saved, and which, in words the Operator reads. */
+export function grammarProblemMessage(problem: GrammarHighlightProblem): string {
+  if (problem.kind === "too-many-in-line") return `Mỗi câu có tối đa ${problem.most} mục ngữ pháp.`;
+  const item = `Mục ${problem.index + 1}`;
+  switch (problem.kind) {
+    case "unknown-point":
+      return problem.point
+        ? `${item}: danh mục không có điểm “${problem.point}”.`
+        : `${item}: chưa chọn điểm ngữ pháp.`;
+    case "no-phrases":
+      return `${item}: chưa nhập đoạn chữ nào của câu.`;
+    case "phrase-not-in-line":
+      return `${item}: “${problem.phrase}” không phải các từ trọn vẹn trong câu, hoặc không đúng thứ tự.`;
+    case "blank-explanation":
+      return `${item}: chưa có lời giải thích.`;
+    case "too-many-in-lesson": {
+      const lines = problem.positions.map((position) => position + 1).join(", ");
+      return `${item}: mỗi điểm được giải thích tối đa ${problem.most} lần trong bài${lines && `, mà “${grammarPointLabel(problem.point)}” đã có ở câu ${lines}`}.`;
+    }
   }
 }
 
