@@ -1,7 +1,7 @@
 import { and, count, eq, gte, lt, sql } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
-import { dueCountToday, getLearner } from "./daily-review";
+import { dueCountsToday, getLearner } from "./daily-review";
 import { streakOf } from "./studied-day";
 import { addDays, localDate, startOfLocalDate } from "./time";
 
@@ -19,8 +19,10 @@ export type Progress = {
   streak: number;
   /** Whether today is a Studied Day yet. */
   studiedToday: boolean;
-  /** Cards still to review today, as Daily Review counts them. */
+  /** Cards to review now, as Daily Review counts them. */
   dueToday: number;
+  /** Cards that come back later today, once their learning step is up. */
+  waitingToday: number;
   /** Words that became the Learner's Cards, in any Deck. */
   learnedWordCount: number;
   /** Cards that fall due on each of the next days, from tomorrow. */
@@ -127,16 +129,24 @@ export function progresses({ db, clock }: CoreDeps) {
       const now = clock.now();
       const learner = await getLearner(db, learnerId);
 
-      const [streak, dueToday, forecast, reviewStats, cardStates, learnedWordCount] =
+      const [streak, due, forecast, reviewStats, cardStates, learnedWordCount] =
         await Promise.all([
           streakOf(db, learner, now),
-          dueCountToday(db, learner, now),
+          dueCountsToday(db, learner, now),
           forecastOf(db, learner, now),
           reviewStatsOf(db, learner, now),
           cardStatesOf(db, learner),
           learnedWordCountOf(db, learnerId),
         ]);
-      return { ...streak, dueToday, learnedWordCount, forecast, cardStates, ...reviewStats };
+      return {
+        ...streak,
+        dueToday: due.dueNow,
+        waitingToday: due.waiting,
+        learnedWordCount,
+        forecast,
+        cardStates,
+        ...reviewStats,
+      };
     },
   };
 }
