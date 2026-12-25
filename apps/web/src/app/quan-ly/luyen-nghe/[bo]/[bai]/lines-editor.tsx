@@ -1,10 +1,10 @@
 "use client";
 
-import { useRef, useState, useTransition, type ReactNode } from "react";
+import { useRef, useState, useTransition } from "react";
 import { ArrowDown, ArrowUp, Plus, Trash2 } from "lucide-react";
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Label } from "@/components/ui/label";
 import {
   Select,
   SelectContent,
@@ -13,14 +13,17 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
-import type { DictationLine, DictationVoice } from "@flumii/core";
+import type { DictationLine, DictationVoice, GrammarHighlight } from "@flumii/core";
 import { moveLineAction, removeLineAction, saveLineAction, saveSongLineAction } from "../../actions";
 import {
   formatAcceptedSpellings,
   parseAcceptedSpellings,
   VOICE_ITEMS,
 } from "../../labels";
+import { grammarPointLabel } from "../../../grammar-point-options";
 import { IconButton } from "../../icon-button";
+import { Field } from "./field";
+import { GrammarEditor } from "./grammar-editor";
 import { LineAudio } from "./lesson-publishing";
 
 /**
@@ -28,7 +31,7 @@ import { LineAudio } from "./lesson-publishing";
  * form for one more and lets lines be moved and removed; a published or
  * hidden lesson keeps its lines where they are. The lines of a Song
  * Lesson come from its lyrics: they have no speaker, voice or audio, and
- * none is added here.
+ * none is added here, nor do they have Grammar Highlights.
  */
 export function LinesEditor({
   lessonId,
@@ -53,7 +56,7 @@ export function LinesEditor({
       ) : locked ? (
         <p className="text-sm text-muted-foreground">
           Bài đã đăng (kể cả khi đang ẩn) nên chỉ sửa được chữ của từng câu, không thêm, xoá hay đổi thứ tự câu. Đổi câu tiếng
-          Anh hoặc giọng thì audio mới được tạo trước, xong mới lưu.
+          Anh hoặc giọng thì audio mới được tạo trước, xong mới lưu. Sửa ngữ pháp thì audio giữ nguyên.
         </p>
       ) : (
         lines.length === 0 && (
@@ -62,15 +65,69 @@ export function LinesEditor({
       )}
       <ol className="flex flex-col gap-4">
         {lines.map((line) => (
-          <li key={`${line.position}:${JSON.stringify(line)}`}>
-            <LineForm lessonId={lessonId} line={line} count={lines.length} locked={locked} song={song} />
+          <li key={line.id} className={CARD}>
+            <LineEditor lessonId={lessonId} line={line} count={lines.length} locked={locked} song={song} />
           </li>
         ))}
       </ol>
       {!locked && !song && (
-        <LineForm key={lines.length} lessonId={lessonId} count={lines.length} locked={false} song={false} />
+        <div className={CARD}>
+          <LineForm key={lines.length} lessonId={lessonId} count={lines.length} locked={false} song={false} />
+        </div>
       )}
     </section>
+  );
+}
+
+const CARD = "flex flex-col gap-4 rounded-xl p-4 ring-1 ring-foreground/10";
+
+/** A saved line: its words, then, but for a line of a song, its Grammar Highlights. */
+function LineEditor({
+  line,
+  ...rest
+}: {
+  lessonId: string;
+  line: DictationLine;
+  count: number;
+  locked: boolean;
+  song: boolean;
+}) {
+  /** The Grammar Highlights the last save of the line's words deleted, until each is written again. */
+  const [dropped, setDropped] = useState<GrammarHighlight[]>([]);
+  // The form starts afresh from the line as saved, but keeps what is being
+  // written in it when only the Grammar Highlights were saved.
+  const formKey = JSON.stringify({ ...line, grammarHighlights: undefined });
+  const writtenAgain = (saved: GrammarHighlight[]) =>
+    setDropped(dropped.filter(({ point }) => !saved.some((highlight) => highlight.point === point)));
+  return (
+    <>
+      <LineForm key={formKey} line={line} {...rest} onSaved={setDropped} />
+      {!rest.song && (
+        <div className="flex flex-col gap-4 border-t pt-4">
+          {dropped.length > 0 && <DroppedHighlights dropped={dropped} />}
+          <GrammarEditor lessonId={rest.lessonId} line={line} onSaved={writtenAgain} />
+        </div>
+      )}
+    </>
+  );
+}
+
+/** Tells the Operator which Grammar Highlights new English deleted, with their words, to write again if need be. */
+function DroppedHighlights({ dropped }: { dropped: GrammarHighlight[] }) {
+  return (
+    <Alert>
+      <AlertTitle>Đã xoá {dropped.length} mục ngữ pháp vì câu mới không còn đoạn chữ của mục</AlertTitle>
+      <AlertDescription>
+        <ul className="flex list-disc flex-col gap-1 pl-5">
+          {dropped.map(({ point, phrases, explanation }, i) => (
+            <li key={i}>
+              <span className="font-medium text-foreground">{grammarPointLabel(point)}</span>, đoạn chữ{" "}
+              <span lang="en">“{phrases.join(" … ")}”</span>: {explanation}
+            </li>
+          ))}
+        </ul>
+      </AlertDescription>
+    </Alert>
   );
 }
 
@@ -80,6 +137,7 @@ function LineForm({
   count,
   locked,
   song,
+  onSaved,
 }: {
   lessonId: string;
   /** The line to edit; none for a new line. */
@@ -89,6 +147,8 @@ function LineForm({
   locked: boolean;
   /** Whether the line is a line of a song, with no speaker, voice or audio. */
   song: boolean;
+  /** Told which Grammar Highlights a save deleted. */
+  onSaved?: (dropped: GrammarHighlight[]) => void;
 }) {
   const formRef = useRef<HTMLFormElement>(null);
   const [errors, setErrors] = useState<string[]>([]);
@@ -122,6 +182,7 @@ function LineForm({
       setErrors(result.errors);
       if (result.errors.length === 0) {
         setDirty(false);
+        onSaved?.(result.dropped ?? []);
         if (position === null) formRef.current?.reset();
       }
     });
@@ -139,7 +200,7 @@ function LineForm({
       }}
       onChange={() => setDirty(true)}
       aria-label={position === null ? "Câu mới" : `${song ? "Dòng" : "Câu"} ${position + 1}`}
-      className="flex flex-col gap-4 rounded-xl p-4 ring-1 ring-foreground/10"
+      className="flex flex-col gap-4"
     >
       <div className="flex items-center justify-between gap-2">
         <div className="flex flex-wrap items-center gap-3">
@@ -267,25 +328,5 @@ function LineForm({
         )}
       </Button>
     </form>
-  );
-}
-
-function Field({
-  id,
-  label,
-  hint,
-  children,
-}: {
-  id: string;
-  label: string;
-  hint?: string;
-  children: ReactNode;
-}) {
-  return (
-    <div className="flex flex-col gap-2">
-      <Label htmlFor={id}>{label}</Label>
-      {children}
-      {hint && <p className="text-xs text-muted-foreground">{hint}</p>}
-    </div>
   );
 }

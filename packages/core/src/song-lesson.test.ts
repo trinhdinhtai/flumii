@@ -469,6 +469,7 @@ function song(overrides: Partial<SongLessonInput> = {}): SongLessonInput {
 
 function songLine(position: number, english: string) {
   return {
+    id: expect.any(String),
     position,
     speaker: "",
     voice: null,
@@ -476,6 +477,7 @@ function songLine(position: number, english: string) {
     vietnamese: "",
     acceptedSpellings: [],
     pronunciations: [],
+    grammarHighlights: [],
     audioUk: null,
     audioUs: null,
     startMs: null,

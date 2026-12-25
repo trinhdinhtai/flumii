@@ -106,6 +106,7 @@ describe("Dictation Line", () => {
 
     expect((await operator.getDictationLesson(id))!.lines).toEqual([
       {
+        id: expect.any(String),
         position: 0,
         speaker: "Siobhan",
         voice: "female",
@@ -116,6 +117,7 @@ describe("Dictation Line", () => {
           { phrase: "ten", spelling: "10" },
         ],
         pronunciations: [],
+        grammarHighlights: [],
         audioUk: null,
         audioUs: null,
         startMs: null,

@@ -12,12 +12,7 @@ import {
   useComboboxAnchor,
 } from "@/components/ui/combobox";
 import { Label } from "@/components/ui/label";
-import { GRAMMAR_POINTS, grammarPointName, slugify } from "@flumii/core";
-
-const CODES: string[] = GRAMMAR_POINTS.map(({ code }) => code);
-
-/** What the Grammar Point `code` shows as. */
-const nameOf = (code: string) => grammarPointName(code) ?? code;
+import { GRAMMAR_POINT_CODES, grammarPointLabel, matchesGrammarPoint } from "../../grammar-point-options";
 
 /** Which Grammar Points of the catalogue a Grammar Lesson teaches, by their codes. */
 export function GrammarPointsField({
@@ -38,18 +33,17 @@ export function GrammarPointsField({
       <Combobox
         multiple
         autoHighlight
-        items={CODES}
+        items={GRAMMAR_POINT_CODES}
         value={value}
         disabled={disabled}
-        itemToStringLabel={nameOf}
-        // Found without its accents too: "bi dong" finds "Câu bị động".
-        filter={(code, query) => slugify(nameOf(code)).includes(slugify(query))}
+        itemToStringLabel={grammarPointLabel}
+        filter={matchesGrammarPoint}
         onValueChange={onChange}
       >
         <ComboboxChips ref={anchor}>
           {value.map((code) => (
-            <ComboboxChip key={code} removeLabel={`Bỏ điểm ${nameOf(code)}`}>
-              {nameOf(code)}
+            <ComboboxChip key={code} removeLabel={`Bỏ điểm ${grammarPointLabel(code)}`}>
+              {grammarPointLabel(code)}
             </ComboboxChip>
           ))}
           <ComboboxChipsInput
@@ -63,7 +57,7 @@ export function GrammarPointsField({
           <ComboboxList>
             {(code: string) => (
               <ComboboxItem key={code} value={code}>
-                {nameOf(code)}
+                {grammarPointLabel(code)}
               </ComboboxItem>
             )}
           </ComboboxList>

@@ -17,17 +17,20 @@ import {
   DictationLineAudioError,
   DictationLineError,
   DuplicateDictationCollectionError,
+  GrammarHighlightError,
   InvalidYoutubeLinkError,
   SongCollectionError,
   TtsNotConfiguredError,
   type DictationLessonDetails,
   type DictationLineInput,
+  type GrammarHighlight,
   type SongLineInput,
 } from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { isLevel, isUuid } from "../bai-doc/labels";
 import {
   audioFailureMessage,
+  grammarProblemMessage,
   lineAudioMessage,
   lineProblemMessage,
   publishBlockerMessage,
@@ -211,12 +214,17 @@ export async function deleteLessonAction(id: string, collectionSlug: string): Pr
   redirect(`/quan-ly/luyen-nghe/${collectionSlug}`);
 }
 
-export type LineState = { errors: string[] };
+export type LineState = {
+  errors: string[];
+  /** The Grammar Highlights deleted because the line's new English lost their phrases. */
+  dropped?: GrammarHighlight[];
+};
 
 /**
  * Saves `input` as the line at `position` of `lessonId`, or as a new last
  * line of the draft when `position` is null. Returns why it cannot be
- * saved, including new audio a published line could not get.
+ * saved, including new audio a published line could not get, or which Grammar
+ * Highlights went with the old English.
  */
 export async function saveLineAction(
   lessonId: string,
@@ -224,9 +232,10 @@ export async function saveLineAction(
   input: DictationLineInput,
 ): Promise<LineState> {
   const operator = await requireOperator();
+  let dropped: GrammarHighlight[] = [];
   try {
     if (position === null) await operator.addDictationLine(lessonId, input);
-    else await operator.editDictationLine(lessonId, position, input);
+    else dropped = (await operator.editDictationLine(lessonId, position, input)).dropped;
   } catch (error) {
     if (error instanceof DictationLineError) {
       return { errors: error.problems.map(lineProblemMessage) };
@@ -236,6 +245,25 @@ export async function saveLineAction(
     }
     if (error instanceof TtsNotConfiguredError) {
       return { errors: ["Chưa cấu hình dịch vụ đọc giọng nên chưa đổi được câu tiếng Anh hay giọng."] };
+    }
+    throw error;
+  }
+  refresh();
+  return { errors: [], dropped };
+}
+
+/** Saves `highlights` as the Grammar Highlights of the line `lineId` of `lessonId`, or says what is wrong with them. */
+export async function saveGrammarHighlightsAction(
+  lessonId: string,
+  lineId: string,
+  highlights: GrammarHighlight[],
+): Promise<LineState> {
+  const operator = await requireOperator();
+  try {
+    await operator.setGrammarHighlights(lessonId, lineId, highlights);
+  } catch (error) {
+    if (error instanceof GrammarHighlightError) {
+      return { errors: error.problems.map(grammarProblemMessage) };
     }
     throw error;
   }

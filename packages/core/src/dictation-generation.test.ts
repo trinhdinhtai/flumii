@@ -63,6 +63,7 @@ describe("Drafting Dictation Lessons with AI", () => {
     });
     expect(lesson!.lines).toHaveLength(10);
     expect(lesson!.lines[1]).toEqual({
+      id: expect.any(String),
       position: 1,
       speaker: "Ben",
       voice: "male",
@@ -70,6 +71,7 @@ describe("Drafting Dictation Lessons with AI", () => {
       vietnamese: "Câu 2 của Tình huống 1.",
       acceptedSpellings: [],
       pronunciations: [],
+      grammarHighlights: [],
       audioUk: null,
       audioUs: null,
       startMs: null,
