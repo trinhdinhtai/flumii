@@ -28,9 +28,9 @@ export type GrammarHighlightToStudy = {
 };
 
 /** The most Grammar Highlights a Dictation Line has. */
-const MOST_PER_LINE = 2;
+export const MAX_GRAMMAR_HIGHLIGHTS_PER_LINE = 2;
 /** The most times one Grammar Point is explained in a Dictation Lesson. */
-const MOST_PER_LESSON = 2;
+const MAX_PER_LESSON = 2;
 
 /** Those of `phrases` that do not stand in `english` as whole words, each after the one before. */
 function missingPhrases(english: string, phrases: string[]): string[] {
@@ -81,6 +81,48 @@ function highlightFaults(english: string, { point, phrases, explanation }: Gramm
   return faults;
 }
 
+/** Why the Grammar Highlights given a line cannot be saved: which of them, by index, and what is wrong. */
+export type GrammarHighlightProblem =
+  | { kind: "too-many-in-line"; most: number }
+  | ({ index: number } & HighlightFault)
+  /** `positions` are the other lines of the lesson that explain the Grammar Point already. */
+  | { kind: "too-many-in-lesson"; index: number; point: string; most: number; positions: number[] };
+
+/** Thrown when the Grammar Highlights given a Dictation Line do not fit it or its lesson. */
+export class GrammarHighlightError extends Error {
+  constructor(public readonly problems: GrammarHighlightProblem[]) {
+    super(`The Grammar Highlights cannot be saved: ${problems.map((p) => p.kind).join(", ")}`);
+    this.name = "GrammarHighlightError";
+  }
+}
+
+/**
+ * `highlights` for the line `english`, tidied, checked by the rules a
+ * content file is. `others` are the other lines of its lesson. Throws
+ * GrammarHighlightError listing everything wrong.
+ */
+export function checkHighlights(
+  english: string,
+  highlights: GrammarHighlight[],
+  others: { position: number; grammarHighlights: GrammarHighlight[] }[],
+): GrammarHighlight[] {
+  const problems: GrammarHighlightProblem[] = [];
+  if (highlights.length > MAX_GRAMMAR_HIGHLIGHTS_PER_LINE) problems.push({ kind: "too-many-in-line", most: MAX_GRAMMAR_HIGHLIGHTS_PER_LINE });
+  highlights.forEach((highlight, index) => {
+    problems.push(...highlightFaults(english, highlight).map((fault) => ({ index, ...fault })));
+    const { point } = highlight;
+    const uses = ({ grammarHighlights }: { grammarHighlights: GrammarHighlight[] }) =>
+      grammarHighlights.filter((other) => other.point === point).length;
+    const before = highlights.slice(0, index).filter((other) => other.point === point).length;
+    if (others.reduce((sum, line) => sum + uses(line), before) < MAX_PER_LESSON) return;
+    const positions = others.filter((line) => uses(line) > 0).map(({ position }) => position);
+    problems.push({ kind: "too-many-in-lesson", index, point, most: MAX_PER_LESSON, positions });
+  });
+  if (problems.length > 0) throw new GrammarHighlightError(problems);
+  return highlights.map(tidyHighlight);
+}
+
+/** `highlight` with its phrases and explanation tidied as by tidyLine. */
 function tidyHighlight({ point, phrases, explanation }: GrammarHighlight): GrammarHighlight {
   return { point, phrases: phrases.map(tidyLine), explanation: tidyLine(explanation) };
 }
@@ -126,7 +168,7 @@ export function grammarHighlightCheck(report: Report) {
         report(path, "must be a list of { point, phrases, explanation }");
         return [];
       }
-      if (value.length > MOST_PER_LINE) report(path, `a line has at most ${MOST_PER_LINE}`);
+      if (value.length > MAX_GRAMMAR_HIGHLIGHTS_PER_LINE) report(path, `a line has at most ${MAX_GRAMMAR_HIGHLIGHTS_PER_LINE}`);
       return value.flatMap((highlight: unknown, i) => {
         const at = `${path}[${i}]`;
         if (!isHighlight(highlight)) {
@@ -142,8 +184,8 @@ export function grammarHighlightCheck(report: Report) {
     /** Checks how often each Grammar Point came up in the lines checked. */
     checkLesson(path: string) {
       for (const [point, count] of times) {
-        if (count <= MOST_PER_LESSON) continue;
-        report(path, `the Grammar Point "${point}" is explained ${count} times, at most ${MOST_PER_LESSON} in a lesson`);
+        if (count <= MAX_PER_LESSON) continue;
+        report(path, `the Grammar Point "${point}" is explained ${count} times, at most ${MAX_PER_LESSON} in a lesson`);
       }
     },
   };

@@ -335,7 +335,8 @@ export type {
   UnfinishedDictationLesson,
 } from "./dictation";
 export { GRAMMAR_POINTS, grammarPointName } from "./grammar-point";
-export type { GrammarHighlightToStudy } from "./grammar-highlight";
+export { GrammarHighlightError, MAX_GRAMMAR_HIGHLIGHTS_PER_LINE } from "./grammar-highlight";
+export type { GrammarHighlight, GrammarHighlightProblem, GrammarHighlightToStudy } from "./grammar-highlight";
 export { DictationLineNotRightError } from "./dictation-run";
 export { LINE_NOTE_MAX_LENGTH, LineNoteTooLongError } from "./dictation-note";
 export type { DictationLineRef } from "./dictation-note";

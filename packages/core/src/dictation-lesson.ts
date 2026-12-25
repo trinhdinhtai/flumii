@@ -4,7 +4,7 @@ import type { CoreDeps, Db } from ".";
 import { tidyLine, tidyTitle } from "./content-text";
 import { DictationLineAudioError, speakDictationLine, TtsNotConfiguredError } from "./dictation-line-audio";
 import { dictationWords, findPhrase } from "./dictation-text";
-import { highlightsStillIn } from "./grammar-highlight";
+import { checkHighlights, highlightsStillIn, type GrammarHighlight } from "./grammar-highlight";
 import { LEVELS, type Level } from "./passage";
 import { SONG_COLLECTION_SLUG, SongCollectionError } from "./song-lesson";
 import { songStartProblems } from "./song-timing";
@@ -49,9 +49,13 @@ export type SongLineInput = Pick<DictationLineInput, "english" | "vietnamese" | 
  * made. A line of a Song Lesson has no voice.
  */
 export type DictationLine = Omit<DictationLineInput, "voice"> & {
+  /** Stays the same when the line is edited or moved. */
+  id: string;
   voice: DictationVoice | null;
   position: number;
   pronunciations: WordPronunciation[];
+  /** None for a line of a Song Lesson. */
+  grammarHighlights: GrammarHighlight[];
   audioUk: string | null;
   audioUs: string | null;
   /** When a line of a Song Lesson starts in its video, in milliseconds; null until marked. */
@@ -326,6 +330,44 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
     },
 
     /**
+     * Replaces the Grammar Highlights of the line `lineId` of
+     * `lessonId`, wherever it has moved and whatever the lesson's state,
+     * leaving its words, its audio and the Learners' work on it as they are. Throws GrammarHighlightError when
+     * they break a rule a content file keeps, and SongCollectionError for a
+     * Song Lesson. A lesson given or losing some counts as filled, so an
+     * import never brings back what an Operator deleted.
+     */
+    async setGrammarHighlights(lessonId: string, lineId: string, input: GrammarHighlight[]): Promise<void> {
+      if (await isSongLesson(db, lessonId)) throw new SongCollectionError();
+      await db.transaction(async (tx) => {
+        // Locks the lesson against an import and other Operators, whose
+        // Grammar Highlights count towards its most, but not against Learners.
+        await tx
+          .select({ id: schema.dictationLesson.id })
+          .from(schema.dictationLesson)
+          .where(eq(schema.dictationLesson.id, lessonId))
+          .for("no key update");
+        const lines = await tx
+          .select()
+          .from(schema.dictationLine)
+          .where(eq(schema.dictationLine.lessonId, lessonId))
+          .orderBy(asc(schema.dictationLine.position))
+          // A published line is changed without locking its lesson: its English must stay as checked.
+          .for("no key update");
+        const line = lines.find(({ id }) => id === lineId);
+        if (!line) throw new Error(`No Dictation Line "${lineId}" in the lesson`);
+        const old = line.grammarHighlights;
+        const grammarHighlights = checkHighlights(line.english, input, lines.filter((other) => other !== line));
+        await tx.update(schema.dictationLine).set({ grammarHighlights }).where(eq(schema.dictationLine.id, lineId));
+        if (old.length === 0 && grammarHighlights.length === 0) return;
+        await tx
+          .update(schema.dictationLesson)
+          .set({ grammarFilled: true })
+          .where(eq(schema.dictationLesson.id, lessonId));
+      });
+    },
+
+    /**
      * Replaces the English, translation and Accepted Spellings of the line
      * at `position` of the draft Song Lesson `lessonId`, checked as
      * addDictationLine checks them. Throws SongCollectionError for any
@@ -510,9 +552,10 @@ type DraftLine = Omit<LineRow, "id" | "lessonId" | "position"> & { id?: string }
 
 /** A stored line as an Operator reads it. */
 function toLine(row: LineRow): DictationLine {
-  const { position, speaker, voice, english, vietnamese, acceptedSpellings, pronunciations, audioUk, audioUs, startMs } =
-    row;
+  const { id, position, speaker, voice, english, vietnamese, acceptedSpellings, pronunciations, grammarHighlights } = row;
+  const { audioUk, audioUs, startMs } = row;
   return {
+    id,
     position,
     speaker,
     voice,
@@ -520,6 +563,7 @@ function toLine(row: LineRow): DictationLine {
     vietnamese,
     acceptedSpellings,
     pronunciations,
+    grammarHighlights,
     audioUk,
     audioUs,
     startMs,

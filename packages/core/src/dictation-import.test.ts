@@ -372,12 +372,16 @@ describe("Filling in the Grammar Highlights of a lesson already there", () => {
     const { core, operator, id, learnerId, run } = await withLessonToFill();
     await core.saveDictationLine(learnerId, { lessonId: id, run: 1, position: 0 }, { outcome: "answer-seen" });
     await core.saveDictationLineNote(learnerId, { lessonId: id, position: 0 }, "snowed, không phải snow");
-    const lesson = await operator.getDictationLesson(id);
+    const lesson = (await operator.getDictationLesson(id))!;
     const opened = (await core.openDictationLesson(learnerId, id))!;
 
     await run({ "It snowed.": [past("snowed")] });
 
-    expect(await operator.getDictationLesson(id)).toEqual(lesson);
+    const [first, ...rest] = lesson.lines;
+    expect(await operator.getDictationLesson(id)).toEqual({
+      ...lesson,
+      lines: [{ ...first, grammarHighlights: [past("snowed")] }, ...rest],
+    });
     const after = (await core.openDictationLesson(learnerId, id))!;
     expect(after.lines[0].grammar).toHaveLength(1);
     expect({ ...after, lines: after.lines.map((line) => ({ ...line, grammar: [] })) }).toEqual(opened);
