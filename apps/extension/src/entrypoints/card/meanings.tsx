@@ -5,9 +5,15 @@ import { Volume2 } from "lucide-react";
 import { WordDefinition } from "@/components/word-definition";
 import { WordTags } from "@/components/word-tags";
 import { Button } from "@/components/ui/button";
+import { SaveWord, type Lists } from "./save-word";
 
 /** What the Dictionary has for `text`: each part of it, as "do" and "not" for "don't". */
-export function Meanings({ text, parts, accent }: { text: string; parts: PressedWordPart[]; accent: Accent }) {
+export function Meanings({
+  text,
+  parts,
+  accent,
+  ...lists
+}: { text: string; parts: PressedWordPart[]; accent: Accent } & Lists) {
   if (parts.length === 0) return <Missing written={text} />;
   return parts.map((part) => {
     const written = writtenPart(text, part.text);
@@ -16,7 +22,7 @@ export function Meanings({ text, parts, accent }: { text: string; parts: Pressed
       const [{ id, term, viaBaseForm }] = words;
       // Said once for each Base Form, however many ways it is read.
       const form = viaBaseForm && term !== all[i - 1]?.[0].term ? written : null;
-      return <Said key={id} words={words} form={form} accent={accent} />;
+      return <Said key={id} words={words} form={form} accent={accent} {...lists} />;
     });
   });
 }
@@ -38,7 +44,12 @@ function saidAlike(words: PressedWord[], accent: Accent): PressedWord[][] {
 }
 
 /** Words written and said alike, under how that is, after a line on their Base Form when `form` is a form of it. */
-function Said({ words, form, accent }: { words: PressedWord[]; form: string | null; accent: Accent }) {
+function Said({
+  words,
+  form,
+  accent,
+  ...lists
+}: { words: PressedWord[]; form: string | null; accent: Accent } & Lists) {
   const [{ term }] = words;
   const ipa = ipaOf(words[0], accent);
   const audio = words.map((word) => audioOf(word, accent)).find(Boolean);
@@ -83,6 +94,7 @@ function Said({ words, form, accent }: { words: PressedWord[]; form: string | nu
             </p>
             <p className="text-base text-pretty">{word.meaning}</p>
             <WordDefinition word={word} />
+            <SaveWord word={word} {...lists} />
           </li>
         ))}
       </ul>
