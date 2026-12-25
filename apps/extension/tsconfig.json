@@ -1,0 +1,9 @@
+{
+  "extends": "./.wxt/tsconfig.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": ["node"],
+    // Also in the file WXT writes, where the shadcn CLI resolves it wrongly.
+    "paths": { "@/*": ["./src/*"] }
+  }
+}
