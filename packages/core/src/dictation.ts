@@ -5,6 +5,7 @@ import type { AcceptedSpelling } from "./dictation-lesson";
 import { readLessonLengths } from "./audio-length";
 import { readLineNotes } from "./dictation-note";
 import { foldName } from "./folded-name";
+import { readLessonsTeaching } from "./grammar";
 import { highlightsToStudy, type GrammarHighlightToStudy } from "./grammar-highlight";
 import {
   readProgress,
@@ -285,6 +286,8 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
         .from(schema.dictationLine)
         .where(eq(schema.dictationLine.lessonId, lessonId))
         .orderBy(asc(schema.dictationLine.position));
+      const points = lines.flatMap(({ grammarHighlights }) => grammarHighlights.map(({ point }) => point));
+      const grammarLessonSlugs = await readLessonsTeaching(db, points, lesson.level);
       const notes = await readLineNotes(db, learnerId, lines.map(({ id }) => id));
       return {
         ...opened,
@@ -307,7 +310,7 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
             pronunciations,
             audio: song ? null : line.audio,
             clip,
-            grammar: highlightsToStudy(grammarHighlights),
+            grammar: highlightsToStudy(grammarHighlights, grammarLessonSlugs),
             note: notes.get(id) ?? "",
           };
         }),
