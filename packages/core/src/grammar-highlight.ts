@@ -64,6 +64,27 @@ export function highlightsToStudy(
   });
 }
 
+/** What is wrong with one Grammar Highlight of a line. */
+type HighlightFault =
+  | { kind: "unknown-point"; point: string }
+  | { kind: "no-phrases" }
+  | { kind: "phrase-not-in-line"; phrase: string }
+  | { kind: "blank-explanation" };
+
+/** Everything wrong with `highlight` as one of the line `english`. */
+function highlightFaults(english: string, { point, phrases, explanation }: GrammarHighlight): HighlightFault[] {
+  const faults: HighlightFault[] = [];
+  if (grammarPointName(point) === null) faults.push({ kind: "unknown-point", point });
+  if (phrases.length === 0) faults.push({ kind: "no-phrases" });
+  for (const phrase of missingPhrases(english, phrases)) faults.push({ kind: "phrase-not-in-line", phrase });
+  if (!explanation.trim()) faults.push({ kind: "blank-explanation" });
+  return faults;
+}
+
+function tidyHighlight({ point, phrases, explanation }: GrammarHighlight): GrammarHighlight {
+  return { point, phrases: phrases.map(tidyLine), explanation: tidyLine(explanation) };
+}
+
 /** Tells what is wrong with a content file: where in it, then what. */
 type Report = (path: string, message: string) => void;
 
@@ -84,6 +105,20 @@ function isHighlight(value: unknown): value is GrammarHighlight {
  */
 export function grammarHighlightCheck(report: Report) {
   const times = new Map<string, number>();
+
+  function reportFault(at: string, fault: HighlightFault) {
+    switch (fault.kind) {
+      case "unknown-point":
+        return report(`${at}.point`, `there is no Grammar Point "${fault.point}"`);
+      case "no-phrases":
+        return report(`${at}.phrases`, "must be a list of at least one phrase of the line");
+      case "phrase-not-in-line":
+        return report(`${at}.phrases`, `"${fault.phrase}" is not whole words of the line, in order`);
+      case "blank-explanation":
+        return report(`${at}.explanation`, "must not be blank");
+    }
+  }
+
   return {
     /** `value`, at `path` in the file, as Grammar Highlights of the line `english`, tidied. */
     checkLine(path: string, english: string, value: unknown): GrammarHighlight[] {
@@ -98,15 +133,9 @@ export function grammarHighlightCheck(report: Report) {
           report(at, "must be { point, phrases, explanation }");
           return [];
         }
-        const { point, phrases, explanation } = highlight;
-        times.set(point, (times.get(point) ?? 0) + 1);
-        if (grammarPointName(point) === null) report(`${at}.point`, `there is no Grammar Point "${point}"`);
-        if (phrases.length === 0) report(`${at}.phrases`, "must be a list of at least one phrase of the line");
-        for (const phrase of missingPhrases(english, phrases)) {
-          report(`${at}.phrases`, `"${phrase}" is not whole words of the line, in order`);
-        }
-        if (!explanation.trim()) report(`${at}.explanation`, "must not be blank");
-        return { point, phrases: phrases.map(tidyLine), explanation: tidyLine(explanation) };
+        times.set(highlight.point, (times.get(highlight.point) ?? 0) + 1);
+        for (const fault of highlightFaults(english, highlight)) reportFault(at, fault);
+        return tidyHighlight(highlight);
       });
     },
 
