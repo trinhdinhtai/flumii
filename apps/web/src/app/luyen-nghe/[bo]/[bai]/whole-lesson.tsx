@@ -12,6 +12,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import type { Accent, DictationLineToStudy } from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { setDictationSetting, useDictationSetting } from "./dictation-settings";
+import { GrammarHighlights } from "./grammar-highlights";
 import { SaidLine } from "./said-line";
 import type { LineSound, SongClip } from "./song-clip";
 
@@ -22,7 +23,7 @@ type Playing = { index: number; through: boolean };
  * Every line of a Dictation Lesson, to hear one by one or one after another.
  * A line not finished shows only its number and speaker, so listening here
  * gives no answer away; a finished one shows its words, each to press as in
- * Từng câu, and its translation.
+ * Từng câu, its translation and its Grammar Highlights.
  * A song is heard from `song`'s video: Nghe cả bài plays the video on from
  * the first line, marking the line being sung.
  */
@@ -47,6 +48,8 @@ export function WholeLesson({
   /** How many words show what there is on them: two for a moment, going from one to another. */
   const [lookUps, setLookUps] = useState(0);
   const onLookUp = useCallback((shows: boolean) => setLookUps((count) => count + (shows ? 1 : -1)), []);
+  /** The explanations of Grammar Highlights opened since the Learner last pressed play: `<line position>-<index>`. */
+  const [reading, setReading] = useState<string[]>([]);
   const { addingWord } = useNewWord();
   const repeat = useDictationSetting("repeat-lesson");
   const follow = useDictationSetting("follow-line");
@@ -78,6 +81,12 @@ export function WholeLesson({
       }
       // Any other reason, such as another line taking over, is no fault of the file.
     });
+  }
+
+  /** Plays what the Learner asked for, to be followed even past an explanation they left open. */
+  function start(next: Playing) {
+    setReading([]);
+    play(next);
   }
 
   function fail(at: Playing) {
@@ -130,20 +139,21 @@ export function WholeLesson({
     return () => listeners.forEach(([event, listener]) => sound.removeEventListener(event, listener));
   }, [song]);
 
-  // The line being played, kept in sight; but a word being looked up or added
-  // stays where it is, and a line gone on to meanwhile is caught up with after.
+  // The line being played, kept in sight; but a word being looked up or added,
+  // or an explanation being read, stays where it is, and a line gone on to
+  // meanwhile is caught up with after.
   const index = playing?.index;
-  const lookingUp = lookUps > 0 || addingWord;
+  const held = lookUps > 0 || addingWord || reading.length > 0;
   useEffect(() => {
     if (index === undefined || !follow) {
       scrolledTo.current = null;
       return;
     }
-    if (lookingUp || scrolledTo.current === index) return;
+    if (held || scrolledTo.current === index) return;
     scrolledTo.current = index;
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     items.current[index]?.scrollIntoView({ block: "nearest", behavior: still ? "auto" : "smooth" });
-  }, [index, follow, lookingUp]);
+  }, [index, follow, held]);
 
   // Back on Từng câu, or out of the lesson, nothing goes on playing here.
   useEffect(() => {
@@ -157,7 +167,7 @@ export function WholeLesson({
       {!song && <audio ref={player} preload="none" />}
 
       <div className="sticky top-0 z-10 -mx-1 flex flex-wrap items-center gap-x-4 gap-y-2 bg-background px-1 py-2">
-        <Button size="lg" className="h-11 px-5" onClick={() => (playingAll ? stop() : play({ index: 0, through: true }))}>
+        <Button size="lg" className="h-11 px-5" onClick={() => (playingAll ? stop() : start({ index: 0, through: true }))}>
           {playingAll ? <Square aria-hidden /> : <Play aria-hidden />}
           {playingAll ? "Dừng" : "Nghe cả bài"}
         </Button>
@@ -167,7 +177,14 @@ export function WholeLesson({
             Lặp lại
           </Label>
           <Label className="min-h-11 gap-2 font-normal text-muted-foreground">
-            <Switch checked={follow} onCheckedChange={(on) => setDictationSetting("follow-line", on)} />
+            <Switch
+              checked={follow}
+              onCheckedChange={(on) => {
+                // Asked for again, it goes on past an explanation left open.
+                setReading([]);
+                setDictationSetting("follow-line", on);
+              }}
+            />
             Tự cuộn
           </Label>
         </div>
@@ -188,7 +205,7 @@ export function WholeLesson({
               : `Không tải được âm thanh của câu ${failed.index + 1}. Hãy kiểm tra kết nối mạng rồi thử lại.`}
           </AlertDescription>
           <AlertAction className="top-1/2 -translate-y-1/2">
-            <Button variant="outline" size="sm" onClick={() => play(failed)}>
+            <Button variant="outline" size="sm" onClick={() => start(failed)}>
               Thử lại
             </Button>
           </AlertAction>
@@ -218,7 +235,7 @@ export function WholeLesson({
                       variant={current ? "default" : "outline"}
                       className="size-11 shrink-0 rounded-full"
                       aria-label={current ? `Dừng câu ${i + 1}` : `Nghe câu ${i + 1}`}
-                      onClick={() => (current ? stop() : play({ index: i, through: false }))}
+                      onClick={() => (current ? stop() : start({ index: i, through: false }))}
                     />
                   }
                 >
@@ -252,6 +269,14 @@ export function WholeLesson({
                       onLookUp={onLookUp}
                     />
                     <p className="text-sm text-muted-foreground text-pretty">{line.vietnamese}</p>
+                    <GrammarHighlights
+                      grammar={line.grammar}
+                      className="mt-2"
+                      onOpenChange={(at, open) => {
+                        const key = `${line.position}-${at}`;
+                        setReading((now) => (open ? [...now, key] : now.filter((each) => each !== key)));
+                      }}
+                    />
                   </>
                 ) : (
                   <p className="sr-only">Chưa làm, chữ của câu được ẩn</p>
