@@ -702,6 +702,12 @@ export const dictationLesson = pgTable(
     artist: text("artist"),
     /** What it is about, in a short Vietnamese sentence that gives none of its lines away; null when not written. */
     description: text("description"),
+    /**
+     * Whether its lines were given the Grammar Highlights of its file, which
+     * happens once: from then on they are edited in the app (ADR 0016), and
+     * those an Operator deleted do not come back.
+     */
+    grammarFilled: boolean("grammar_filled").notNull().default(false),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
     publishedAt: timestamp("published_at", { withTimezone: true }),
   },
