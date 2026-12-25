@@ -91,6 +91,15 @@
           "spelling": "I'd"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "reported-speech",
+          "phrases": [
+            "thought that I would be"
+          ],
+          "explanation": "Lúc đó bạn ấy nghĩ: “I will be just fine”. Kể lại sau “thought” thì “will” lùi thành “would”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "I",
@@ -483,6 +492,15 @@
       "english": "I wondered where it was coming from.",
       "vietnamese": "Tôi tự hỏi tiếng đó từ đâu ra.",
       "audio": "dictation/short-stories/128-home-alone/10.mp3",
+      "grammarHighlights": [
+        {
+          "point": "indirect-questions",
+          "phrases": [
+            "where it was coming from"
+          ],
+          "explanation": "Câu hỏi nằm sau “wondered” nên giữ thứ tự thường: “it was”, không đảo thành “was it”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "I",
@@ -576,6 +594,15 @@
       "english": "I turned out the lights so that nobody would see me,",
       "vietnamese": "Tôi tắt đèn để không ai nhìn thấy mình,",
       "audio": "dictation/short-stories/128-home-alone/12.mp3",
+      "grammarHighlights": [
+        {
+          "point": "purpose-clauses",
+          "phrases": [
+            "so that nobody would see me"
+          ],
+          "explanation": "Tắt đèn để không ai nhìn thấy: “so that” đi với cả một câu có chủ ngữ. Chuyện đã qua nên dùng “would”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "I",
@@ -772,6 +799,16 @@
       "english": "It was just a tree branch swaying in the breeze and tapping at my window.",
       "vietnamese": "Đó chỉ là một cành cây đung đưa trong gió và gõ vào cửa sổ.",
       "audio": "dictation/short-stories/128-home-alone/16.mp3",
+      "grammarHighlights": [
+        {
+          "point": "participle-clauses",
+          "phrases": [
+            "swaying",
+            "tapping"
+          ],
+          "explanation": "“A branch swaying” là “a branch that was swaying” nói gọn. Cành cây tự đung đưa và gõ nên dùng V-ing."
+        }
+      ],
       "pronunciations": [
         {
           "word": "It",
@@ -1071,6 +1108,15 @@
       "english": "I think it might have been the furnace.",
       "vietnamese": "Tôi nghĩ có lẽ đó là lò sưởi.",
       "audio": "dictation/short-stories/128-home-alone/22.mp3",
+      "grammarHighlights": [
+        {
+          "point": "modals-of-deduction",
+          "phrases": [
+            "might have been"
+          ],
+          "explanation": "“Might have” + quá khứ phân từ đoán về chuyện đã qua: có lẽ đó là tiếng lò sưởi, bạn ấy không chắc."
+        }
+      ],
       "pronunciations": [
         {
           "word": "I",
@@ -1436,6 +1482,15 @@
           "spelling": "I'd"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "past-perfect",
+          "phrases": [
+            "had heard"
+          ],
+          "explanation": "Nghe tiếng động xảy ra trước, kể với bố mẹ xảy ra sau. Việc trước dùng “had heard”, việc sau là “told”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "I",
@@ -1564,6 +1619,15 @@
           "spelling": "do not"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "so-such",
+          "phrases": [
+            "so busy that"
+          ],
+          "explanation": "“So” + tính từ + “that” nêu kết quả: bận tới mức không nghe thấy những tiếng động trong nhà."
+        }
+      ],
       "pronunciations": [
         {
           "word": "We're",
@@ -1647,6 +1711,15 @@
         {
           "phrase": "I have",
           "spelling": "I've"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "present-perfect",
+          "phrases": [
+            "have stayed"
+          ],
+          "explanation": "“Many times now” là đếm tới bây giờ, sau này còn có thể nữa, nên dùng “have stayed” chứ không dùng “stayed”."
         }
       ],
       "pronunciations": [
@@ -1943,6 +2016,16 @@
         {
           "phrase": "first",
           "spelling": "1st"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "comparatives",
+          "phrases": [
+            "a lot braver",
+            "than"
+          ],
+          "explanation": "Muốn nói hơn nhiều thì đặt “a lot” trước so sánh hơn. Không nói “very braver”."
         }
       ],
       "pronunciations": [

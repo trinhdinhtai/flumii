@@ -316,6 +316,15 @@
           "spelling": "I've"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "must-have-to",
+          "phrases": [
+            "have to collect"
+          ],
+          "explanation": "Đây là việc cửa hàng giao, không tự chọn được, nên dùng “have to” + động từ nguyên dạng."
+        }
+      ],
       "pronunciations": [
         {
           "word": "I",
@@ -613,6 +622,15 @@
       "english": "I also have to put the fruit out on the stands so that it looks nice.",
       "vietnamese": "Tôi cũng phải bày trái cây lên quầy sao cho đẹp mắt.",
       "audio": "dictation/short-stories/80-my-first-job/12.mp3",
+      "grammarHighlights": [
+        {
+          "point": "purpose-clauses",
+          "phrases": [
+            "so that it looks nice"
+          ],
+          "explanation": "“So that” nêu mục đích và đi với cả một câu có chủ ngữ: “it looks nice”. Chỉ có động từ thì dùng “to”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "I",
@@ -1103,6 +1121,15 @@
       "english": "I like talking to people at the grocery store.",
       "vietnamese": "Tôi thích nói chuyện với mọi người ở cửa hàng tạp hóa.",
       "audio": "dictation/short-stories/80-my-first-job/19.mp3",
+      "grammarHighlights": [
+        {
+          "point": "gerund-infinitive",
+          "phrases": [
+            "like talking"
+          ],
+          "explanation": "“Like” + V-ing nói về sở thích: bạn ấy thích trò chuyện với khách."
+        }
+      ],
       "pronunciations": [
         {
           "word": "I",
@@ -1157,6 +1184,16 @@
       "english": "This morning, a lady asked me where the bakery department was.",
       "vietnamese": "Sáng nay, một bà hỏi tôi khu bánh ở đâu.",
       "audio": "dictation/short-stories/80-my-first-job/20.mp3",
+      "grammarHighlights": [
+        {
+          "point": "reported-speech",
+          "phrases": [
+            "asked me where",
+            "was"
+          ],
+          "explanation": "Bà khách hỏi: “Where is the bakery department?”. Kể lại thì chủ ngữ đứng trước, và “is” lùi thành “was”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "This",
@@ -1221,6 +1258,15 @@
       "english": "She needed a loaf of bread.",
       "vietnamese": "Bà cần một ổ bánh mì.",
       "audio": "dictation/short-stories/80-my-first-job/21.mp3",
+      "grammarHighlights": [
+        {
+          "point": "countable-uncountable",
+          "phrases": [
+            "a loaf of bread"
+          ],
+          "explanation": "“Bread” không đếm được nên không nói “a bread”. Muốn đếm thì thêm “a loaf of” (một ổ)."
+        }
+      ],
       "pronunciations": [
         {
           "word": "She",
@@ -1264,6 +1310,15 @@
         {
           "phrase": "I have",
           "spelling": "I've"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "present-perfect",
+          "phrases": [
+            "have directed"
+          ],
+          "explanation": "Kể việc đã từng làm từ khi đi làm tới nay, không nói rõ lúc nào, nên dùng “have directed”."
         }
       ],
       "pronunciations": [
@@ -1353,6 +1408,15 @@
         {
           "phrase": "I would",
           "spelling": "I'd"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "would-like",
+          "phrases": [
+            "would like to work"
+          ],
+          "explanation": "“Would like to” là điều bạn ấy mong muốn, chưa có. “Like working” thì là thích việc đang làm."
         }
       ],
       "pronunciations": [
@@ -1473,6 +1537,15 @@
         {
           "phrase": "It would",
           "spelling": "It'd"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "dummy-it",
+          "phrases": [
+            "It would be fun to bake"
+          ],
+          "explanation": "“It” chỉ giữ chỗ chủ ngữ, điều vui là “to bake breads and cookies”. Dùng “would” vì mới là tưởng tượng."
         }
       ],
       "pronunciations": [
@@ -1632,6 +1705,15 @@
         {
           "phrase": "I am",
           "spelling": "I'm"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "gerund-infinitive",
+          "phrases": [
+            "good at counting"
+          ],
+          "explanation": "Bạn ấy giỏi đếm tiền. “At” là giới từ nên theo sau là “counting”, không phải “good at count”."
         }
       ],
       "pronunciations": [

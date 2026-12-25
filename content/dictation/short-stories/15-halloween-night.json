@@ -40,6 +40,15 @@
           "spelling": "mum"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "present-simple",
+          "phrases": [
+            "buys"
+          ],
+          "explanation": "“My mom” là một người nên “buy” thêm -s. Chuyện được kể như đang diễn ra trước mắt nên dùng hiện tại đơn."
+        }
+      ],
       "pronunciations": [
         {
           "word": "My",
@@ -278,6 +287,15 @@
           "spelling": "I'm"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "be-going-to",
+          "phrases": [
+            "am going to be"
+          ],
+          "explanation": "Bạn nhỏ đã có sẵn bộ đồ ma, nên hoá trang đáng sợ là dự định từ trước: dùng “am going to”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "I",
@@ -376,6 +394,15 @@
       "english": "She will have a wand.",
       "vietnamese": "Em ấy sẽ có một cây đũa phép.",
       "audio": "dictation/short-stories/15-halloween-night/10.mp3",
+      "grammarHighlights": [
+        {
+          "point": "will",
+          "phrases": [
+            "will have"
+          ],
+          "explanation": "Nói về đêm Halloween sắp tới nên dùng “will”. Sau “will” động từ giữ nguyên dạng: “have”, dù chủ ngữ là “she”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "She",
@@ -444,6 +471,15 @@
       "english": "She will look beautiful.",
       "vietnamese": "Em ấy sẽ trông thật xinh đẹp.",
       "audio": "dictation/short-stories/15-halloween-night/12.mp3",
+      "grammarHighlights": [
+        {
+          "point": "linking-verbs",
+          "phrases": [
+            "look beautiful"
+          ],
+          "explanation": "Sau “look” (trông) là tính từ “beautiful”, không cần thêm to be. Không nói “look is beautiful”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "She",
@@ -730,6 +766,15 @@
           "spelling": "neighbour's"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "possessive-s",
+          "phrases": [
+            "neighbor's door"
+          ],
+          "explanation": "Cửa là của người hàng xóm: người có đồ đứng trước và thêm ’s, vật đứng sau. Thứ tự này ngược với tiếng Việt."
+        }
+      ],
       "pronunciations": [
         {
           "word": "We",
@@ -867,6 +912,15 @@
       "english": "We go to many houses.",
       "vietnamese": "Chúng tôi đi đến nhiều nhà.",
       "audio": "dictation/short-stories/15-halloween-night/23.mp3",
+      "grammarHighlights": [
+        {
+          "point": "plural-nouns",
+          "phrases": [
+            "many houses"
+          ],
+          "explanation": "“Many” là nhiều nên “house” phải thêm -s. Tiếng Việt nói “nhiều nhà” thì chữ “nhà” không đổi, nên dễ quên."
+        }
+      ],
       "pronunciations": [
         {
           "word": "We",
@@ -979,6 +1033,15 @@
       "english": "We eat lots of candy.",
       "vietnamese": "Chúng tôi ăn rất nhiều kẹo.",
       "audio": "dictation/short-stories/15-halloween-night/27.mp3",
+      "grammarHighlights": [
+        {
+          "point": "countable-uncountable",
+          "phrases": [
+            "lots of candy"
+          ],
+          "explanation": "“Candy” ở đây nói kẹo chung chung, không đếm từng cái, nên không thêm -s dù có “lots of”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "We",
