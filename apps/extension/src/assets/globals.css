@@ -137,6 +137,13 @@
   }
 }
 
+/* Loading skeletons keep still for a Learner who asked for less motion, as in the app. */
+@media (prefers-reduced-motion: reduce) {
+  [data-slot="skeleton"] {
+    animation: none;
+  }
+}
+
 /* Outside any layer: the browser gives extension pages a body font of its
    own, which wins over a layered rule. */
 body {
