@@ -202,6 +202,15 @@ export function dictionaries(deps: CoreDeps) {
     };
   }
 
+  /** The Words the Learner can see whose term is one of `terms`, each as pressedText gives it, by that term. */
+  async function wordsByTerm(learnerId: string, terms: string[]): Promise<Map<string, DictionaryWord[]>> {
+    const sought = [...new Set(terms)];
+    // The full stop of "Mr." is lost from a pressed word with the line's own.
+    const written = sql`rtrim(translate(${term}, ${APOSTROPHES}::text, ${"'".repeat(APOSTROPHES.length)}::text), '.')`;
+    const { words } = await find(learnerId, inArray(written, sought), term, LOOK_UP_PAGE * sought.length);
+    return Map.groupBy(words, (found) => plainApostrophes(found.term.toLowerCase()).replace(/\.+$/, ""));
+  }
+
   return {
     /**
      * Looks up `text`, whatever its case and extra spaces, among every
@@ -264,12 +273,10 @@ export function dictionaries(deps: CoreDeps) {
       if (!text) return [];
       const parts = uncontracted(text);
       const texts = [text, ...parts.flatMap((part) => [part, ...hyphenatedParts(part)])];
-      const terms = [...new Set(texts.flatMap((each) => [each, ...baseForms(each).map((base) => base.term)]))];
-
-      // The full stop of "Mr." is lost from a pressed word with the line's own.
-      const written = sql`rtrim(translate(${term}, ${APOSTROPHES}::text, ${"'".repeat(APOSTROPHES.length)}::text), '.')`;
-      const { words } = await find(learnerId, inArray(written, terms), term, LOOK_UP_PAGE * terms.length);
-      const byTerm = Map.groupBy(words, (found) => plainApostrophes(found.term.toLowerCase()).replace(/\.+$/, ""));
+      const byTerm = await wordsByTerm(
+        learnerId,
+        texts.flatMap((each) => [each, ...baseForms(each).map((base) => base.term)]),
+      );
 
       function look(part: string): PressedWordPart {
         const exact = byTerm.get(part) ?? [];
