@@ -15,8 +15,8 @@ export type Chosen = {
 
 /** From the frames of the page to the card. */
 export type ToCard =
-  /** What the Learner chose, from the frame that shows the card. */
-  | ({ type: "text" } & Chosen)
+  /** What the Learner chose, from the frame that shows the card, and whether the card has the `focus`. */
+  | ({ type: "text"; focus: boolean } & Chosen)
   /** The Learner pressed somewhere in another frame. */
   | { type: "pressed-outside" };
 

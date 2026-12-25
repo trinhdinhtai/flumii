@@ -1,16 +1,21 @@
 import icon from "../../../../web/src/app/icon.svg?raw";
 import type { Chosen, FromCard, ToCard } from "@/lib/card-port";
+import { isWordDoubleClicked } from "@/lib/double-click";
+import { doubleClickLooksUp } from "@/lib/settings";
 import { float, type Floating } from "./floating";
 import { tabFrom, type Place } from "./place";
 import { readSelection, type Selected } from "./selection";
 
 const BUTTON_SIZE = 30;
 const CARD = { width: 352, height: 160, roomFor: 360 };
+/** How long the card waits for a third click, which chooses the paragraph instead, in milliseconds. */
+const THIRD_CLICK = 300;
 
 /**
  * What the Extension runs in a web page: it reads the text the Learner
  * chose, shows a button beside it, and once that is pressed the card, whose
- * insides the page cannot read (ADR 0017), with the sentence the text is in. It asks Flumii for nothing.
+ * insides the page cannot read (ADR 0017), with the sentence the text is in. A
+ * double click on a word shows the card at once. It asks Flumii for nothing.
  */
 export default defineContentScript({
   matches: ["*://*/*"],
@@ -22,11 +27,17 @@ export default defineContentScript({
   noScriptStartedPostMessage: true,
   main(ctx) {
     let button: { floating: Floating; element: HTMLButtonElement; place: Place } | null = null;
-    let card: { floating: Floating; key: string; chosen: Chosen } | null = null;
+    let card: { floating: Floating; frame: HTMLIFrameElement; key: string; chosen: Chosen; place: Place } | null = null;
     /** What had the focus before the button or the card took it, and where the text is. */
     let left: { focused: Element | null; place: Place } | null = null;
     /** Whether the selection changed since the button was last offered for it. */
     let changed = false;
+    /** Where the mouse was last pressed. */
+    let pressedAt = { clientX: 0, clientY: 0 };
+    /** Stands for the card a double click is about to show; anything else done meanwhile clears it. */
+    let pendingCard: symbol | null = null;
+    /** Reads the selection a moment after a release. */
+    let readingTimer: number | undefined;
 
     function hideButton() {
       button?.floating.remove();
@@ -34,9 +45,11 @@ export default defineContentScript({
     }
 
     function closeCard(refocus: boolean) {
+      // One opened by a double click may never have had it.
+      const hadFocus = card !== null && hasFocus(card.floating);
       card?.floating.remove();
       card = null;
-      if (refocus) giveFocusBack();
+      if (refocus && hadFocus) giveFocusBack();
     }
 
     function giveFocusBack() {
@@ -45,6 +58,14 @@ export default defineContentScript({
       if (focused instanceof HTMLElement && focused !== document.body) focused.focus({ preventScroll: true });
       else tabFrom(place.element);
       left = null;
+    }
+
+    /** Has the Tab of `event` go to `element`, shown beside the text at `place`. */
+    function enter(event: KeyboardEvent, element: HTMLElement, place: Place) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      left = { focused: document.activeElement, place };
+      element.focus();
     }
 
     /** Whether the focus is in what `floating` shows, itself perhaps within a shadow tree. */
@@ -60,7 +81,7 @@ export default defineContentScript({
       element.addEventListener("mousedown", (event) => event.preventDefault());
       element.addEventListener("click", (event) => {
         // Only a press of the Learner's own, not one made by the page's code.
-        if (event.isTrusted) showCard(selected);
+        if (event.isTrusted) showCard(selected, { focus: true });
       });
       const size = { width: BUTTON_SIZE, height: BUTTON_SIZE };
       const hint = `Nhấn Tab để tra “${selected.text}” bằng Flumii`;
@@ -68,7 +89,8 @@ export default defineContentScript({
       button = { floating, element, place: selected.place };
     }
 
-    function showCard({ place, read }: Selected) {
+    /** Without `focus` the page keeps it, so that Ctrl+C still copies the text, and Tab goes to the card. */
+    function showCard({ text, place, read }: Selected, { focus }: { focus: boolean }) {
       if (!button || !hasFocus(button.floating)) left = { focused: document.activeElement, place };
       hideButton();
       const frame = document.createElement("iframe");
@@ -78,9 +100,10 @@ export default defineContentScript({
       frame.title = "Tra từ bằng Flumii";
       // Without it, a page that asks this of its frames (COEP) gets no card.
       frame.setAttribute("credentialless", "");
-      const floating = float(frame, place, { align: "start", ...CARD });
-      card = { floating, key, chosen: read() };
-      frame.focus();
+      const hint = focus ? undefined : `Nhấn Tab để vào thẻ tra “${text}”`;
+      const floating = float(frame, place, { align: "start", ...CARD, hint });
+      card = { floating, frame, key, chosen: read(), place };
+      if (focus) frame.focus();
     }
 
     // A card, in this frame or another of the tab: see card-port.
@@ -93,7 +116,7 @@ export default defineContentScript({
           if (message.type === "height") floating.setHeight(message.height);
           else closeCard(message.refocus);
         });
-        tell({ type: "text", ...chosen });
+        tell({ type: "text", ...chosen, focus: hasFocus(floating) });
         return;
       }
       const pressed = (event: Event) => {
@@ -108,19 +131,36 @@ export default defineContentScript({
 
     ctx.addEventListener(document, "selectionchange", () => {
       changed = true;
+      pendingCard = null;
       hideButton();
     });
+
+    /** Shows the card for a word double-clicked, or the button where the Learner turned that off. */
+    async function lookUpDoubleClicked(selected: Selected) {
+      const mine = (pendingCard = Symbol());
+      const turnedOn = await doubleClickLooksUp.getValue().catch(() => false);
+      if (pendingCard !== mine) return;
+      if (!turnedOn) return showButton(selected);
+      ctx.setTimeout(() => {
+        if (pendingCard === mine) showCard(selected, { focus: false });
+      }, THIRD_CLICK);
+    }
 
     /** Offers the button once the Learner has let go of the mouse or the key. */
     function offer(event: Event) {
       const [target] = event.composedPath();
       if (!event.isTrusted) return;
       // A press on the text chosen clears it only after this event.
-      ctx.setTimeout(() => {
+      readingTimer = ctx.setTimeout(() => {
         if (!changed || card) return;
         changed = false;
         const selected = readSelection(target);
-        if (selected) showButton(selected);
+        if (!selected) return;
+        const { text, place } = selected;
+        const doubleClicked =
+          event instanceof MouseEvent && isWordDoubleClicked(event, pressedAt, text, place.boxes().text);
+        if (doubleClicked) void lookUpDoubleClicked(selected);
+        else showButton(selected);
       }, 0);
     }
     ctx.addEventListener(window, "mouseup", offer, { capture: true });
@@ -130,7 +170,12 @@ export default defineContentScript({
       window,
       "pointerdown",
       (event) => {
-        if (event.isTrusted && card && !event.composedPath().includes(card.floating.host)) closeCard(false);
+        if (!event.isTrusted) return;
+        pressedAt = { clientX: event.clientX, clientY: event.clientY };
+        pendingCard = null;
+        // A busy page may be told of the second click before what the first chose is read.
+        clearTimeout(readingTimer);
+        if (card && !event.composedPath().includes(card.floating.host)) closeCard(false);
       },
       { capture: true },
     );
@@ -140,21 +185,24 @@ export default defineContentScript({
       "keydown",
       (event) => {
         if (!event.isTrusted) return;
+        if (event.key === "Escape") pendingCard = null;
         const onButton = button !== null && hasFocus(button.floating);
         if (event.key === "Escape" && (onButton || card)) {
           // The page's own Escape, such as closing its dialog, waits for the next one.
           event.preventDefault();
           event.stopImmediatePropagation();
           hideButton();
-          closeCard(true);
+          if (card) closeCard(true);
+          else giveFocusBack();
+          // Letting go of this key offers no button for what was chosen under the card.
+          changed = false;
         } else if (event.key === "Escape") {
           hideButton();
         } else if (event.key === "Tab" && button && !onButton && !event.shiftKey) {
           // The button comes right after its text, though it is at the end of the page.
-          event.preventDefault();
-          event.stopImmediatePropagation();
-          left = { focused: document.activeElement, place: button.place };
-          button.element.focus();
+          enter(event, button.element, button.place);
+        } else if (event.key === "Tab" && card && !hasFocus(card.floating) && !event.shiftKey) {
+          enter(event, card.frame, card.place);
         } else if (event.key === "Tab" && onButton) {
           // On from where the Learner was, by the browser's own Tab.
           hideButton();
@@ -165,6 +213,7 @@ export default defineContentScript({
     );
 
     ctx.onInvalidated(() => {
+      pendingCard = null;
       hideButton();
       closeCard(false);
     });
