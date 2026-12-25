@@ -248,6 +248,15 @@
           "spelling": "must've"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "modals-of-deduction",
+          "phrases": [
+            "must have done"
+          ],
+          "explanation": "Hazel suy ra Tom đã làm bài này năm ngoái. “Must have” + quá khứ phân từ là chắc hẳn đã, không phải bắt buộc."
+        }
+      ],
       "pronunciations": [
         {
           "word": "You",
@@ -736,6 +745,15 @@
       "english": "And that shows how important the editor thinks the story is.",
       "vietnamese": "Và điều đó cho thấy biên tập viên nghĩ câu chuyện quan trọng đến mức nào.",
       "audio": "dictation/ielts/cam15-test-3-part-3/14.mp3",
+      "grammarHighlights": [
+        {
+          "point": "indirect-questions",
+          "phrases": [
+            "how important the editor thinks"
+          ],
+          "explanation": "Hỏi thẳng là “How important does the editor think the story is?”. Nằm trong câu khác thì bỏ “does”, còn “the editor thinks”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "And",
@@ -1063,6 +1081,15 @@
         {
           "phrase": "there's",
           "spelling": "there is"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "indirect-questions",
+          "phrases": [
+            "whether there's"
+          ],
+          "explanation": "“Whether” là có … hay không. Sau nó giữ thứ tự thường: “there's”, không đảo thành “is there”."
         }
       ],
       "pronunciations": [
@@ -1648,6 +1675,16 @@
           "spelling": "do not"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "tag-questions",
+          "phrases": [
+            "newspapers sometimes give",
+            "don't they"
+          ],
+          "explanation": "Vế đầu khẳng định, động từ là “give” ở hiện tại đơn, nên đuôi mượn “do” ở dạng phủ định: “don't they”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "And",
@@ -2202,6 +2239,15 @@
       "english": "or to make somebody look ridiculous.",
       "vietnamese": "hoặc làm cho ai đó trông thật lố bịch.",
       "audio": "dictation/ielts/cam15-test-3-part-3/43.mp3",
+      "grammarHighlights": [
+        {
+          "point": "make-let-help",
+          "phrases": [
+            "make somebody look"
+          ],
+          "explanation": "Sau “make” + người là động từ nguyên dạng, không có “to”: khiến ai đó trông thật lố bịch."
+        }
+      ],
       "pronunciations": [
         {
           "word": "or",
@@ -2413,6 +2459,15 @@
         {
           "phrase": "patronised",
           "spelling": "patronized"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "gerund-infinitive",
+          "phrases": [
+            "without feeling patronised"
+          ],
+          "explanation": "Sau “without” là V-ing. Người đọc bị coi thường, không phải coi thường ai, nên dùng “patronised”."
         }
       ],
       "pronunciations": [
@@ -2841,6 +2896,15 @@
           "spelling": "analyzing"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "gerund-infinitive",
+          "phrases": [
+            "worth analysing"
+          ],
+          "explanation": "“Worth” + V-ing là đáng làm gì: tin trong nước đáng để phân tích. Không nói “worth to analyse”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "And",
@@ -3204,6 +3268,16 @@
           "spelling": "analyzing"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "relative-clauses",
+          "phrases": [
+            "two",
+            "that I felt like analysing"
+          ],
+          "explanation": "“That” thay cho “two”, tức hai bài xã luận. Vì vậy sau “analysing” không thêm “them”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "I",
@@ -3494,6 +3568,15 @@
       "english": "raised money so she could go abroad for treatment.",
       "vietnamese": "đã quyên góp tiền để cô bé có thể ra nước ngoài chữa bệnh.",
       "audio": "dictation/ielts/cam15-test-3-part-3/64.mp3",
+      "grammarHighlights": [
+        {
+          "point": "purpose-clauses",
+          "phrases": [
+            "so she could go"
+          ],
+          "explanation": "“So” ở đây là “so that” bỏ “that”: quyên tiền để cô bé đi chữa bệnh. Chuyện đã qua nên dùng “could”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "raised",

@@ -185,6 +185,15 @@
       "english": "Could you send me a brochure?",
       "vietnamese": "Chị có thể gửi cho tôi một cuốn giới thiệu không?",
       "audio": "dictation/ielts/cam10-test-1-part-1/06.mp3",
+      "grammarHighlights": [
+        {
+          "point": "polite-requests",
+          "phrases": [
+            "Could you send me"
+          ],
+          "explanation": "“Could you” là lời nhờ lịch sự, hợp khi gọi cho người lạ. Động từ sau đó giữ nguyên dạng: “send”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "Could",
@@ -614,6 +623,15 @@
       "english": "And can I ask you where you heard about World Tours?",
       "vietnamese": "Cho tôi hỏi chị biết đến World Tours qua đâu?",
       "audio": "dictation/ielts/cam10-test-1-part-1/23.mp3",
+      "grammarHighlights": [
+        {
+          "point": "indirect-questions",
+          "phrases": [
+            "can I ask you where you heard"
+          ],
+          "explanation": "Câu hỏi nằm sau “can I ask you” nên dùng thứ tự thường: “where you heard”, không phải “where did you hear”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "And",
@@ -959,6 +977,15 @@
         {
           "phrase": "I'm",
           "spelling": "I am"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "gerund-infinitive",
+          "phrases": [
+            "interested in going"
+          ],
+          "explanation": "Andrea muốn cùng gia đình đi California. “In” là giới từ nên theo sau là “going”, không phải “go”."
         }
       ],
       "pronunciations": [
@@ -1439,6 +1466,15 @@
       "english": "From San Francisco you can drive to Yosemite Park where you spend a couple of nights.",
       "vietnamese": "Từ San Francisco chị có thể lái xe đến Công viên Yosemite, nơi chị sẽ ở lại vài đêm.",
       "audio": "dictation/ielts/cam10-test-1-part-1/35.mp3",
+      "grammarHighlights": [
+        {
+          "point": "relative-clauses",
+          "phrases": [
+            "where you spend"
+          ],
+          "explanation": "“Where” thay cho “at Yosemite Park”: ở đó gia đình Andrea sẽ nghỉ lại vài đêm."
+        }
+      ],
       "pronunciations": [
         {
           "word": "From",
@@ -1657,6 +1693,15 @@
       "english": "It'd be too hot.",
       "vietnamese": "Sẽ nóng quá.",
       "audio": "dictation/ielts/cam10-test-1-part-1/38.mp3",
+      "grammarHighlights": [
+        {
+          "point": "second-conditional",
+          "phrases": [
+            "It'd be too hot"
+          ],
+          "explanation": "“It'd” là “it would”. Andrea mới tưởng tượng cảnh ngủ lều nên dùng “would”, dù câu không có “if”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "It'd",
@@ -2375,6 +2420,16 @@
           "spelling": "is not"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "tag-questions",
+          "phrases": [
+            "That's",
+            "isn't it"
+          ],
+          "explanation": "Vế đầu khẳng định với “is” nên đuôi là “isn't it”. Andrea đã khá chắc, chỉ hỏi để nghe xác nhận."
+        }
+      ],
       "pronunciations": [
         {
           "word": "That's",
@@ -2422,6 +2477,15 @@
         {
           "phrase": "that's",
           "spelling": "that is"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "gerund-infinitive",
+          "phrases": [
+            "before flying"
+          ],
+          "explanation": "“Before” ở đây là giới từ nên theo sau là V-ing: đi sở thú trước khi bay về."
         }
       ],
       "pronunciations": [
@@ -2775,6 +2839,16 @@
           "spelling": "kilometers"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "relative-clauses",
+          "phrases": [
+            "which lasts",
+            "covers"
+          ],
+          "explanation": "“Which” chỉ một chuyến đi nên cả hai động từ đều thêm -s: “lasts” và “covers”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "which",
@@ -2823,6 +2897,15 @@
         {
           "phrase": "kilometres",
           "spelling": "kilometers"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "superlatives",
+          "phrases": [
+            "The shortest"
+          ],
+          "explanation": "So mọi chặng với nhau nên dùng so sánh nhất. “Short” là tính từ ngắn: thêm -est và có “the” đứng trước."
         }
       ],
       "pronunciations": [
@@ -3202,6 +3285,15 @@
           "spelling": "100"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "comparatives",
+          "phrases": [
+            "almost a hundred pounds cheaper"
+          ],
+          "explanation": "Mức chênh lệch đứng ngay trước so sánh hơn: rẻ hơn gần 100 bảng. Không nói “cheaper a hundred pounds”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "Yes",
@@ -3375,6 +3467,15 @@
           "spelling": "are not"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "passive-voice",
+          "phrases": [
+            "aren't included"
+          ],
+          "explanation": "Vé máy bay không được tính vào giá nên dùng bị động. “They” ở đây là “flights”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "They",
@@ -3501,6 +3602,15 @@
         {
           "phrase": "I've",
           "spelling": "I have"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "time-clauses",
+          "phrases": [
+            "when I've had"
+          ],
+          "explanation": "Andrea chưa xem tờ giới thiệu, nhưng sau “when” không dùng “will”. “I've had” nói tới lúc đã xem xong."
         }
       ],
       "pronunciations": [

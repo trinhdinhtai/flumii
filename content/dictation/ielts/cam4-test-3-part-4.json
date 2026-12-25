@@ -248,6 +248,16 @@
           "spelling": "should've"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "subjunctive",
+          "phrases": [
+            "important that",
+            "should have"
+          ],
+          "explanation": "Sau “it is important that”, tiếng Anh Anh hay dùng “should” + động từ. Ở đây “should” nêu điều cần có, không phải lời khuyên."
+        }
+      ],
       "pronunciations": [
         {
           "word": "but",
@@ -357,6 +367,15 @@
       "english": "If I could start by briefly explaining what steps were taken to find out student opinion",
       "vietnamese": "Cho phép tôi bắt đầu bằng việc giải thích ngắn gọn những bước đã thực hiện để tìm hiểu ý kiến sinh viên",
       "audio": "dictation/ielts/cam4-test-3-part-4/05.mp3",
+      "grammarHighlights": [
+        {
+          "point": "polite-requests",
+          "phrases": [
+            "If I could start by"
+          ],
+          "explanation": "“If I could” ở đây là lối xin phép lịch sự trước khi bắt đầu, không phải điều kiện, nên câu không cần vế kết quả."
+        }
+      ],
       "pronunciations": [
         {
           "word": "If",
@@ -654,6 +673,15 @@
       "english": "placing cards in a suggestion box.",
       "vietnamese": "bỏ phiếu vào một hộp góp ý.",
       "audio": "dictation/ielts/cam4-test-3-part-4/09.mp3",
+      "grammarHighlights": [
+        {
+          "point": "participle-clauses",
+          "phrases": [
+            "placing cards"
+          ],
+          "explanation": "“Placing” cho biết sinh viên gửi góp ý bằng cách nào: bỏ phiếu vào hộp. Người làm vẫn là các sinh viên ở câu trước."
+        }
+      ],
       "pronunciations": [
         {
           "word": "placing",
@@ -761,6 +789,15 @@
         {
           "phrase": "2000",
           "spelling": "two thousand"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "relative-clauses",
+          "phrases": [
+            "which was completed"
+          ],
+          "explanation": "“Which” thay cho bảng câu hỏi vừa nhắc ở câu trước. Bảng được sinh viên điền nên theo sau là bị động."
         }
       ],
       "pronunciations": [
@@ -1822,6 +1859,15 @@
       "english": "It was clear that the Union was mainly to be used after lectures.",
       "vietnamese": "Rõ ràng là tòa nhà Hội chủ yếu sẽ được dùng sau giờ học.",
       "audio": "dictation/ielts/cam4-test-3-part-4/29.mp3",
+      "grammarHighlights": [
+        {
+          "point": "passive-voice",
+          "phrases": [
+            "was mainly to be used"
+          ],
+          "explanation": "“Was to be used” nói về dự định: theo ý sinh viên, toà nhà sẽ chủ yếu được dùng sau giờ học."
+        }
+      ],
       "pronunciations": [
         {
           "word": "It",
@@ -1891,6 +1937,15 @@
       "english": "It was also felt that the larger site would allow more room for a choice of facilities.",
       "vietnamese": "Mọi người cũng cho rằng khu đất rộng hơn sẽ có thêm chỗ cho nhiều loại tiện ích.",
       "audio": "dictation/ielts/cam4-test-3-part-4/30.mp3",
+      "grammarHighlights": [
+        {
+          "point": "passive-voice",
+          "phrases": [
+            "It was also felt that"
+          ],
+          "explanation": "“It was felt that” là nhiều người cho rằng. Báo cáo nêu ý kiến chung mà không cần nói của ai."
+        }
+      ],
       "pronunciations": [
         {
           "word": "It",
@@ -2436,6 +2491,15 @@
           "spelling": "center"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "subjunctive",
+          "phrases": [
+            "request that there be"
+          ],
+          "explanation": "Sau “request that”, lối nói trang trọng giữ động từ nguyên dạng nên là “there be”, dù danh từ theo sau là số nhiều."
+        }
+      ],
       "pronunciations": [
         {
           "word": "We",
@@ -2543,6 +2607,15 @@
         {
           "phrase": "theatre",
           "spelling": "theater"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "indirect-questions",
+          "phrases": [
+            "whether to build"
+          ],
+          "explanation": "“Whether to” + động từ là có nên làm hay không. Trước “to” chỉ dùng “whether”, không dùng “if”."
         }
       ],
       "pronunciations": [
@@ -2741,6 +2814,15 @@
         {
           "phrase": "it is",
           "spelling": "it's"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "participle-clauses",
+          "phrases": [
+            "claiming"
+          ],
+          "explanation": "Người nói vẫn là nhóm phản đối ở câu trước: họ phản đối và nêu lý do. Dùng V-ing để nối hai việc cho gọn."
         }
       ],
       "pronunciations": [
@@ -3091,6 +3173,15 @@
         {
           "phrase": "it would",
           "spelling": "It'd"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "indirect-questions",
+          "phrases": [
+            "doubt if it would be"
+          ],
+          "explanation": "Sau “doubt”, “if” nghĩa là liệu có … không: họ nghĩ việc kiểm tra tất cả mọi người khó làm được."
         }
       ],
       "pronunciations": [
