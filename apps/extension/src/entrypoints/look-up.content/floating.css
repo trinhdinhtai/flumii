@@ -1,0 +1,59 @@
+/* Important rules in here win over any the page has for the host. */
+:host {
+  all: initial !important;
+  direction: ltr !important;
+  color-scheme: light dark !important;
+  position: fixed !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  overflow: clip !important;
+  background: none !important;
+  pointer-events: none !important;
+}
+
+button,
+iframe {
+  position: fixed;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 1px solid light-dark(#dde3e6, #2a3a41);
+  background: light-dark(#ffffff, #17242a);
+  pointer-events: auto;
+}
+
+button {
+  overflow: hidden;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: light-dark(#906309, #f2b12e);
+}
+
+button:focus-visible {
+  outline: 3px solid light-dark(#906309, #f2b12e);
+  outline-offset: 1px;
+}
+
+button svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+iframe {
+  border-radius: 14px;
+}
+
+/* For screen readers only. */
+[role="status"] {
+  position: fixed;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
