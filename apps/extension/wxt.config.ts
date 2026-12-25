@@ -1,5 +1,7 @@
 import tailwindcss from "@tailwindcss/vite";
+import path from "node:path";
 import { defineConfig } from "wxt";
+import { sharedBuildFolder } from "./build-folder";
 import { flumiiOrigin } from "./flumii-origin";
 
 export default defineConfig({
@@ -9,6 +11,16 @@ export default defineConfig({
   webExt: { disabled: true },
   // Away from 3000, where Flumii itself runs.
   dev: { server: { port: 3100 } },
+  hooks: {
+    "config:resolved": ({ config }) => {
+      // A build for another address, to try something out, must not take the place of the one in use.
+      if (config.command !== "build" || process.env.FLUMII_ORIGIN) return;
+      const folder = sharedBuildFolder();
+      if (!folder) return;
+      config.outDir = path.join(folder, path.basename(config.outDir));
+      config.outBaseDir = folder;
+    },
+  },
   manifest: ({ mode }) => ({
     name: "Flumii",
     description: "Tra và lưu từ tiếng Anh vào Sổ tay từ vựng Flumii từ trang web bất kỳ.",
