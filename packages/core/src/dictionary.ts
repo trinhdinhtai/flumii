@@ -1,7 +1,7 @@
 import { and, asc, eq, inArray, sql, type SQL } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
-import { baseForms, endsLikeComparison, hyphenated, uncontracted } from "./base-form";
+import { baseForms, endsLikeComparison, hyphenated, phraseBaseForms, uncontracted } from "./base-form";
 import { tidyLine } from "./content-text";
 import { cefrLevel, type CefrLevel } from "./course";
 import { APOSTROPHES, plainApostrophes } from "./dictation-text";
@@ -20,6 +20,9 @@ const MIN_GUESSED_LENGTH = 4;
 
 /** The longest text to guess for, well within what Postgres compares. */
 const MAX_GUESSED_LENGTH = 50;
+
+/** What a phrase kept as a Word may end with, as "What's up?" does. */
+const PHRASE_END = ".?!…";
 
 /** A Word found in the Dictionary. */
 export type DictionaryWord = WordListWord & {
@@ -40,13 +43,13 @@ export type LookUp = {
   guessed: boolean;
 };
 
-/** A Word found for a word pressed in a line. */
+/** A Word found for a word or phrase pressed in a line. */
 export type PressedWord = DictionaryWord & {
   /** Whether the part it is found for is only a form of it, as "went" is of go. */
   viaBaseForm: boolean;
 };
 
-/** What the Dictionary has for one part of a word pressed in a line. */
+/** What the Dictionary has for one part of a word pressed in a line, or for a whole phrase. */
 export type PressedWordPart = {
   /** The part as it is looked up. */
   text: string;
@@ -71,11 +74,11 @@ export function bareWord(word: string): string {
 /**
  * `word` as it is looked up when pressed in a line: without what stands
  * around it, every apostrophe alike. Blank when there is nothing to look up,
- * as for a number in digits.
+ * as for a number in digits, unless a phrase starts with it: "24 hours".
  */
 export function pressedText(word: string): string {
   const text = plainApostrophes(soughtTerm(bareWord(word.normalize("NFC"))));
-  return /^\p{N}/u.test(text) ? "" : text;
+  return /^\p{N}/u.test(text) && !/ .*\p{L}/u.test(text) ? "" : text;
 }
 
 /** `text`, a part of `word` as it is looked up, as the line writes it: "Tom" for the "tom" of "Tom's". */
@@ -115,6 +118,11 @@ export function newWordTerm(words: string[], at: number, part: string): string {
   // A capital further in is the word's own, as in "NASA".
   const ownCapital = /\p{Lu}/u.test(term.slice(1));
   return leads && !ownCapital && startsSentence(words, at) ? term.toLowerCase() : term;
+}
+
+/** Whether `text`, as pressedText gives it, is of several words with spaces between. */
+function isPhrase(text: string): boolean {
+  return text.includes(" ");
 }
 
 /** The words that hyphens join in `text`, each looked up by itself; none when it has no hyphen. */
@@ -202,6 +210,34 @@ export function dictionaries(deps: CoreDeps) {
     };
   }
 
+  /**
+   * The Words the Learner can see whose term is one of `terms`, each as
+   * pressedText gives it, by that term. Any of the marks `closing` that a
+   * Word's own term ends with do not count: the full stop of "Mr." is lost
+   * from a pressed word with the line's own.
+   */
+  async function wordsByTerm(
+    learnerId: string,
+    terms: string[],
+    closing = ".",
+  ): Promise<Map<string, DictionaryWord[]>> {
+    const sought = [...new Set(terms)];
+    const written = sql`rtrim(translate(${term}, ${APOSTROPHES}::text, ${"'".repeat(APOSTROPHES.length)}::text), ${closing}::text)`;
+    const { words } = await find(learnerId, inArray(written, sought), term, LOOK_UP_PAGE * sought.length);
+    const atEnd = new RegExp(`[${closing}]+$`, "u");
+    return Map.groupBy(words, (found) => plainApostrophes(found.term.toLowerCase()).replace(atEnd, ""));
+  }
+
+  /** What lookUpPressedWord gives for the phrase `text`. */
+  async function lookUpPhrase(learnerId: string, text: string): Promise<PressedWordPart> {
+    const bases = phraseBaseForms(text);
+    const byTerm = await wordsByTerm(learnerId, [text, ...bases], PHRASE_END);
+    // Of any part of speech: "give up" may be kept as a phrase, though "gave" is of a verb.
+    const wordsOf = (sought: string, viaBaseForm: boolean) =>
+      (byTerm.get(sought) ?? []).map((found) => ({ ...found, viaBaseForm }));
+    return { text, words: [...wordsOf(text, false), ...bases.flatMap((base) => wordsOf(base, true))] };
+  }
+
   return {
     /**
      * Looks up `text`, whatever its case and extra spaces, among every
@@ -258,18 +294,22 @@ export function dictionaries(deps: CoreDeps) {
      * Gives one part for each word it is short for, as "do" and "not" for
      * "don't", and for each that a hyphen joins when it is no Word whole;
      * exactly it first even then; none for a blank or a number in digits, as "26th".
+     *
+     * `word` may be a phrase, as "gave up": always one part, never split into
+     * its words, with the Words that are exactly it, then those that are it
+     * with a Base Form of its first word.
      */
     async lookUpPressedWord(learnerId: string, word: string): Promise<PressedWordPart[]> {
       const text = pressedText(word);
       if (!text) return [];
+      if (isPhrase(text)) return [await lookUpPhrase(learnerId, text)];
+
       const parts = uncontracted(text);
       const texts = [text, ...parts.flatMap((part) => [part, ...hyphenatedParts(part)])];
-      const terms = [...new Set(texts.flatMap((each) => [each, ...baseForms(each).map((base) => base.term)]))];
-
-      // The full stop of "Mr." is lost from a pressed word with the line's own.
-      const written = sql`rtrim(translate(${term}, ${APOSTROPHES}::text, ${"'".repeat(APOSTROPHES.length)}::text), '.')`;
-      const { words } = await find(learnerId, inArray(written, terms), term, LOOK_UP_PAGE * terms.length);
-      const byTerm = Map.groupBy(words, (found) => plainApostrophes(found.term.toLowerCase()).replace(/\.+$/, ""));
+      const byTerm = await wordsByTerm(
+        learnerId,
+        texts.flatMap((each) => [each, ...baseForms(each).map((base) => base.term)]),
+      );
 
       function look(part: string): PressedWordPart {
         const exact = byTerm.get(part) ?? [];

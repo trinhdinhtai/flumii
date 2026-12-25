@@ -470,6 +470,77 @@ describe("A pressed word made of several", () => {
   });
 });
 
+describe("A phrase looked up as a pressed word", () => {
+  const phrase = (term: string) => wordInput(term, { partOfSpeech: "phrase" });
+
+  it("is found whole, whatever its case, extra spaces, the punctuation around it and its apostrophes", async () => {
+    const { pressed } = await setup([phrase("in charge of"), "in", "charge", phrase("don't mention it"), "well-known fact"]);
+
+    for (const text of ["in charge of", "In  Charge\n of", " “in charge of,” "]) {
+      expect(await pressed(text)).toEqual([{ text: "in charge of", words: ["in charge of (phrase)"] }]);
+    }
+    expect(await pressed("Don’t mention it!")).toEqual([
+      { text: "don't mention it", words: ["don't mention it (phrase)"] },
+    ]);
+    expect(await pressed("well-known fact")).toEqual([{ text: "well-known fact", words: ["well-known fact (n)"] }]);
+  });
+
+  it("stays one part without Words when the library does not have it, never split into its words", async () => {
+    const { pressed } = await setup(["blue", "cheese", "well", "known", "fact", "it", "what", phrase("blue cheese salad")]);
+
+    for (const text of ["blue cheese", "well-known fact", "what it's", "3 blue cheeses"]) {
+      expect(await pressed(text)).toEqual([{ text, words: [] }]);
+    }
+    expect(await pressed("1 500")).toEqual([]);
+  });
+
+  it("is found when the Word itself ends with punctuation", async () => {
+    const { core, learner, saved, pressed } = await setup(["board"]);
+    await core.addPersonalWord(learner.id, saved, { term: "What’s up?", partOfSpeech: "phrase", meaning: "có gì mới không" });
+
+    for (const text of ["What's up?", "what's up"]) {
+      expect(await pressed(text)).toEqual([{ text: "what's up", words: ["What’s up? (phrase)"] }]);
+    }
+  });
+
+  it("is found by the Base Form of its first word, whatever its part of speech, after the Words that are exactly it", async () => {
+    const { core, learner, pressed } = await setup([
+      phrase("give up"),
+      wordInput("give up", { partOfSpeech: "v" }),
+      phrase("look forward to"),
+      phrase("left behind"),
+      phrase("leave behind"),
+      phrase("quiz night"),
+      phrase("by foot"),
+    ]);
+
+    expect(await pressed("Gave up")).toEqual([{ text: "gave up", words: ["give up (phrase)", "give up (v)"] }]);
+    expect(await pressed("looking forward to")).toEqual([
+      { text: "looking forward to", words: ["look forward to (phrase)"] },
+    ]);
+    const [part] = await core.lookUpPressedWord(learner.id, "left behind");
+    expect(part.words.map((w) => [w.term, w.viaBaseForm])).toEqual([
+      ["left behind", false],
+      ["leave behind", true],
+    ]);
+    // Of a noun and of a verb, but one Word.
+    expect(await pressed("quizzes night")).toEqual([{ text: "quizzes night", words: ["quiz night (phrase)"] }]);
+    // Only the first word is taken back to its Base Form.
+    expect(await pressed("by feet")).toEqual([{ text: "by feet", words: [] }]);
+  });
+
+  it("is found among the Learner's own Personal Words, never another Learner's", async () => {
+    const { core, learner, saved, signUp, pressed } = await setup(["board"]);
+    const other = await core.ensureLearner(await signUp("minh@example.com"));
+    await core.addPersonalWord(learner.id, saved, { term: "Circle back", partOfSpeech: "v", meaning: "bàn lại sau" });
+
+    for (const text of ["circle back", "circled back"]) {
+      expect(await pressed(text)).toEqual([{ text, words: ["Circle back (v)"] }]);
+      expect(await pressed(text, other.id)).toEqual([{ text, words: [] }]);
+    }
+  });
+});
+
 describe("The term a pressed word is added as", () => {
   /** The term for `part`, else the whole, of the `at`-th word of `line`. */
   const termOf = (line: string, at: number, part?: string) =>

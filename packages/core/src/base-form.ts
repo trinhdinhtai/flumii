@@ -285,6 +285,12 @@ export function baseForms(text: string): BaseForm[] {
   return found;
 }
 
+/** The phrases `phrase` may be a form of, by the Base Forms of its first word: "give up" for "gave up". */
+export function phraseBaseForms(phrase: string): string[] {
+  const [first, ...rest] = phrase.split(" ");
+  return [...new Set(baseForms(first).map(({ term }) => [term, ...rest].join(" ")))];
+}
+
 /** Whether `text` may only be a form that compares: "singer" is no form of sing. */
 export function endsLikeComparison(text: string): boolean {
   return /(er|est)$/.test(text);
