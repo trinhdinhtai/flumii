@@ -280,7 +280,8 @@ export {
 } from "./personal-word-form";
 export type { PersonalWordProblem } from "./personal-word-form";
 export { plainApostrophes } from "./dictation-text";
-export { LOOK_UP_PAGE, newWordTerm } from "./dictionary";
+export { LOOK_UP_PAGE } from "./dictionary";
+export { newWordTerm } from "./new-word-term";
 export { bareWord, pressedText, soughtTerm, writtenPart } from "./pressed-text";
 export type { DictionaryWord, LookUp, PressedWord, PressedWordPart } from "./dictionary";
 export {
