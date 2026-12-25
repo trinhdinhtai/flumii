@@ -32,21 +32,24 @@ function LinkOut({ href, name, className, children }: { href: string; name: stri
  * that use it and why, with links to the Grammar Lesson that teaches it, if
  * any, and straight to its exercises, if it has some, in a new tab so the
  * Learner keeps their place. The line itself is not marked: grammar is an
- * extra beside the listening. Pressed, a row or a link leaves the focus in
- * the box, so Enter still goes on.
+ * extra beside the listening. Pressed, a row or a link leaves the focus where
+ * it is: in Từng câu that is the box, so Enter still goes on.
  */
 export function GrammarHighlights({
   grammar,
   className,
+  onOpenChange,
 }: {
   grammar: GrammarHighlightToStudy[];
   className?: string;
+  /** Called as the explanation at `index` is opened or closed. */
+  onOpenChange?: (index: number, open: boolean) => void;
 }) {
   if (grammar.length === 0) return null;
   return (
     <div className={cn("w-full max-w-md divide-y rounded-xl bg-card text-left ring-1 ring-foreground/10", className)}>
       {grammar.map(({ name, phrases, explanation, lesson }, i) => (
-        <Collapsible key={i}>
+        <Collapsible key={i} onOpenChange={(open) => onOpenChange?.(i, open)}>
           <CollapsibleTrigger
             render={<Button variant="ghost" />}
             // As wide as the card, and tall enough for a finger; a long name wraps on a phone.
