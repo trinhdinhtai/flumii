@@ -80,10 +80,23 @@ export function Card({ text, port }: { text: string; port: CardPort }) {
             <Skeleton className="h-5 w-48" />
           </>
         )}
-        {answer?.status === "found" && <Meanings text={text} parts={answer.parts} accent={answer.accent} />}
+        {answer?.status === "found" && (
+          <Meanings
+            text={text}
+            parts={answer.parts}
+            accent={answer.accent}
+            lists={answer.lists}
+            onLists={(lists) => setAnswer((now) => (now?.status === "found" ? { ...now, lists } : now))}
+            onSignedOut={() => {
+              // What had the focus goes away.
+              card.current?.focus();
+              setAnswer({ status: "signed-out" });
+            }}
+          />
+        )}
         {answer?.status === "signed-out" && (
           <div className="flex flex-col items-start gap-3">
-            <p>Đăng nhập Flumii để xem nghĩa của từ.</p>
+            <p>Đăng nhập Flumii để tra và lưu từ.</p>
             <Button onClick={openSignIn}>Đăng nhập Flumii</Button>
           </div>
         )}

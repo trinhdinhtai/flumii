@@ -28,6 +28,8 @@ App ở `apps/extension` (WXT, React, Manifest V3), một bản cho cả Chrome 
 
 Nạp vào trình duyệt: mở `chrome://extensions` hoặc `edge://extensions`, bật Developer mode, chọn Load unpacked rồi chọn thư mục ở trên. Khi dev, sửa code thì Extension tự tải lại.
 
+Để lưu được từ, thêm ID của Extension (ở trang vừa mở) vào `EXTENSION_IDS` trong `apps/web/.env` rồi chạy lại Flumii: các route ghi chỉ nhận request từ chính Flumii và từ những ID đó. Extension nạp từ thư mục khác thì có ID khác. Bản production cần ID do Chrome Web Store và Edge Add-ons cấp.
+
 ## Deploy (Vercel)
 
 Database production là Neon, gắn vào project Vercel qua Storage, chỉ cho môi trường Production. Vercel build bằng `pnpm vercel-build`: với bản production, chạy `pnpm db:migrate` rồi `next build`, nên mỗi lần deploy production tự áp migration mới. Bản preview chỉ build, không có database. Migration đi qua kết nối direct `DATABASE_URL_UNPOOLED` nếu có.
