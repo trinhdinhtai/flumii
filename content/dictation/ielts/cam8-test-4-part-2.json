@@ -402,6 +402,15 @@
           "spelling": "we have"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "present-perfect",
+          "phrases": [
+            "we've tried"
+          ],
+          "explanation": "Graham kể việc hội đồng đã làm tính tới nay, không nói rõ lúc nào, nên dùng “we've tried”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "Yes",
@@ -630,6 +639,15 @@
           "spelling": "there's"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "time-clauses",
+          "phrases": [
+            "before there is"
+          ],
+          "explanation": "Tai nạn chưa xảy ra, người dân mới chỉ lo. Sau “before” vẫn dùng hiện tại “there is”, không dùng “there will be”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "They",
@@ -853,6 +871,22 @@
       "english": "These are very old and a lot of people we spoke to asked if something could be done about them.",
       "vietnamese": "Chúng đã rất cũ và nhiều người chúng tôi trò chuyện đã hỏi liệu có thể làm gì đó với chúng không.",
       "audio": "dictation/ielts/cam8-test-4-part-2/13.mp3",
+      "grammarHighlights": [
+        {
+          "point": "relative-clauses",
+          "phrases": [
+            "people we spoke to"
+          ],
+          "explanation": "“We spoke to” nói rõ là những người nào. “That” được bỏ, nhưng “to” vẫn phải giữ ở cuối."
+        },
+        {
+          "point": "reported-speech",
+          "phrases": [
+            "asked if something could be done"
+          ],
+          "explanation": "“Asked if” là hỏi xem có … không. Câu hỏi gốc là “Can something be done?”, kể lại thì “can” thành “could”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "These",
@@ -1674,6 +1708,15 @@
           "spelling": "we will"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "purpose-clauses",
+          "phrases": [
+            "to provide"
+          ],
+          "explanation": "Trồng cây thông để làm gì? Để có bóng mát và chỗ trú, nên dùng “to” + động từ."
+        }
+      ],
       "pronunciations": [
         {
           "word": "Firstly",
@@ -1822,6 +1865,15 @@
       "english": "the pavements on the corner of Carberry and Thomas Street will be widened.",
       "vietnamese": "vỉa hè ở góc phố Carberry và phố Thomas sẽ được mở rộng.",
       "audio": "dictation/ielts/cam8-test-4-part-2/26.mp3",
+      "grammarHighlights": [
+        {
+          "point": "passive-voice",
+          "phrases": [
+            "will be widened"
+          ],
+          "explanation": "Vỉa hè được mở rộng, ai làm thì không cần nói, nên dùng “will be” + quá khứ phân từ."
+        }
+      ],
       "pronunciations": [
         {
           "word": "the",
@@ -1960,6 +2012,15 @@
       "english": "We think it's very important to separate the local residential streets from the main road.",
       "vietnamese": "Chúng tôi cho rằng việc tách các con phố dân cư khỏi đường chính là rất quan trọng.",
       "audio": "dictation/ielts/cam8-test-4-part-2/28.mp3",
+      "grammarHighlights": [
+        {
+          "point": "dummy-it",
+          "phrases": [
+            "it's very important to separate"
+          ],
+          "explanation": "“It” chỉ giữ chỗ chủ ngữ. Điều quan trọng nằm sau “to”: tách đường khu dân cư khỏi đường chính."
+        }
+      ],
       "pronunciations": [
         {
           "word": "We",
@@ -2216,6 +2277,15 @@
         {
           "phrase": "One",
           "spelling": "1"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "gerund-infinitive",
+          "phrases": [
+            "way of making"
+          ],
+          "explanation": "“Way of making sure” là cách để bảo đảm người đi bộ an toàn. “Of” là giới từ nên theo sau là V-ing."
         }
       ],
       "pronunciations": [
@@ -2727,6 +2797,16 @@
         {
           "phrase": "going to",
           "spelling": "gonna"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "make-let-help",
+          "phrases": [
+            "get school children",
+            "to research"
+          ],
+          "explanation": "“Get” + người + “to” + động từ là nhờ ai làm gì. “Make” và “let” thì không có “to”."
         }
       ],
       "pronunciations": [

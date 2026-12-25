@@ -26,6 +26,7 @@
  *       "acceptedSpellings": [{ "phrase": "26th", "spelling": "twenty-sixth" }],   // optional
  *       // Optional, at most 2 a line and each point twice a lesson: a code from
  *       // packages/core/src/grammar-point.ts, whole words of the line in order, and why, in Vietnamese.
+ *       // How to choose and write them: docs/grammar-highlight-guide.md.
  *       "grammarHighlights": [{ "point": "to-be", "phrases": ["is"], "explanation": "Chủ ngữ today là số ít nên dùng is." }]
  *     }]
  *   }

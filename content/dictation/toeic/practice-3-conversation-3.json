@@ -396,6 +396,15 @@
       "english": "so I need to resign, which I can do today.",
       "vietnamese": "nên tôi cần nộp đơn nghỉ việc, hôm nay tôi có thể làm luôn.",
       "audio": "dictation/toeic/practice-3-conversation-3/09.mp3",
+      "grammarHighlights": [
+        {
+          "point": "relative-clauses",
+          "phrases": [
+            "which I can do today"
+          ],
+          "explanation": "“Which” thay cho cả việc xin nghỉ vừa nói, không phải cho một danh từ: việc đó hôm nay chị Laws làm được."
+        }
+      ],
       "pronunciations": [
         {
           "word": "so",
@@ -538,6 +547,16 @@
       "english": "we were hoping the successful candidate would be able to start next week.",
       "vietnamese": "chúng tôi mong ứng viên trúng tuyển có thể bắt đầu vào tuần sau.",
       "audio": "dictation/toeic/practice-3-conversation-3/12.mp3",
+      "grammarHighlights": [
+        {
+          "point": "past-continuous",
+          "phrases": [
+            "were hoping",
+            "would be able to"
+          ],
+          "explanation": "“We were hoping” không kể chuyện đã qua mà nêu mong muốn cho nhẹ nhàng. Vì vậy vế sau dùng “would”, không dùng “will”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "we",
@@ -616,6 +635,15 @@
         {
           "phrase": "he would",
           "spelling": "He'd"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "reported-speech",
+          "phrases": [
+            "said he would make"
+          ],
+          "explanation": "Lời gốc của giám đốc là “I will make a special exception”. Kể lại sau “said” thì “will” lùi thành “would”."
         }
       ],
       "pronunciations": [
@@ -949,6 +977,15 @@
           "spelling": "Co"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "passive-voice",
+          "phrases": [
+            "have been treated"
+          ],
+          "explanation": "Chị Laws là người được đối xử tốt nên dùng bị động. “Have been” vì chuyện kéo dài tới giờ: chị vẫn đang làm ở đó."
+        }
+      ],
       "pronunciations": [
         {
           "word": "I",
@@ -1113,6 +1150,15 @@
       "english": "How should I contact you after I speak with my manager?",
       "vietnamese": "Sau khi nói chuyện với quản lý, tôi nên liên hệ với anh bằng cách nào?",
       "audio": "dictation/toeic/practice-3-conversation-3/22.mp3",
+      "grammarHighlights": [
+        {
+          "point": "time-clauses",
+          "phrases": [
+            "after I speak"
+          ],
+          "explanation": "Cuộc nói chuyện chưa diễn ra, nhưng sau “after” vẫn dùng hiện tại đơn “speak”, không dùng “will speak”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "How",

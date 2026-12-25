@@ -16,6 +16,15 @@
           "spelling": "twenty-sixth"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "to-be",
+          "phrases": [
+            "is"
+          ],
+          "explanation": "Nói ngày tháng cũng cần to be. “Today” là một ngày, số ít, nên đi với “is”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "Today",
@@ -45,6 +54,15 @@
       "english": "It snowed all day today.",
       "vietnamese": "Hôm nay tuyết rơi cả ngày.",
       "audio": "dictation/short-stories/01-first-snowfall/02.mp3",
+      "grammarHighlights": [
+        {
+          "point": "past-simple",
+          "phrases": [
+            "snowed"
+          ],
+          "explanation": "Tuyết đã rơi cả ngày, giờ kể lại nên thêm -ed: “snowed”. Nói về thời tiết thì chủ ngữ là “it”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "It",
@@ -186,6 +204,15 @@
           "spelling": "does not"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "present-simple",
+          "phrases": [
+            "doesn't like"
+          ],
+          "explanation": "“My mom” là một người nên phủ định dùng “doesn't”. Động từ sau đó không còn -s: “like”, không phải “likes”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "My",
@@ -229,6 +256,15 @@
         {
           "phrase": "mom",
           "spelling": "mum"
+        }
+      ],
+      "grammarHighlights": [
+        {
+          "point": "must-have-to",
+          "phrases": [
+            "has to shovel"
+          ],
+          "explanation": "Tuyết lấp lối xe nên mẹ buộc phải xúc, dù không thích. Chủ ngữ là “my mom” nên dùng “has to”, không phải “have to”."
         }
       ],
       "pronunciations": [
@@ -369,6 +405,15 @@
           "spelling": "mum"
         }
       ],
+      "grammarHighlights": [
+        {
+          "point": "present-simple",
+          "phrases": [
+            "puts on"
+          ],
+          "explanation": "“My mom” là một người nên động từ thêm -s: “puts”. Với “I” thì chỉ là “put”."
+        }
+      ],
       "pronunciations": [
         {
           "word": "My",
@@ -438,6 +483,15 @@
       "english": "My sister puts on her hat and mittens.",
       "vietnamese": "Em gái tôi đội mũ và đeo găng tay.",
       "audio": "dictation/short-stories/01-first-snowfall/12.mp3",
+      "grammarHighlights": [
+        {
+          "point": "possessive-adjectives",
+          "phrases": [
+            "her"
+          ],
+          "explanation": "Mũ và găng tay là của em gái nên dùng “her”. Chữ này chọn theo người có đồ, không theo số đồ."
+        }
+      ],
       "pronunciations": [
         {
           "word": "My",
@@ -611,6 +665,15 @@
       "english": "We begin to make a snowman.",
       "vietnamese": "Chúng tôi bắt đầu đắp người tuyết.",
       "audio": "dictation/short-stories/01-first-snowfall/16.mp3",
+      "grammarHighlights": [
+        {
+          "point": "gerund-infinitive",
+          "phrases": [
+            "begin to make"
+          ],
+          "explanation": "Hai chị em bắt đầu đắp người tuyết. Sau “begin” là “to” + động từ, không nói “begin make”. “Begin making” cũng đúng."
+        }
+      ],
       "pronunciations": [
         {
           "word": "We",
