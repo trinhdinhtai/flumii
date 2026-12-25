@@ -14,6 +14,11 @@ export default defineConfig({
     description: "Tra và lưu từ tiếng Anh vào Sổ tay từ vựng Flumii từ trang web bất kỳ.",
     // Only Flumii: this is what sends the sign-in cookie along (ADR 0017).
     host_permissions: [`${flumiiOrigin(mode)}/*`],
+    // The card, in a frame that the page cannot read. Its address changes with
+    // each browser session, so a page cannot find out who has the Extension by asking for it.
+    web_accessible_resources: [
+      { resources: ["card.html"], matches: ["*://*/*"], use_dynamic_url: true },
+    ],
   }),
   vite: ({ mode }) => ({
     plugins: [tailwindcss()],

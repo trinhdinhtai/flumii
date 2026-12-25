@@ -276,7 +276,8 @@ export {
 } from "./personal-word";
 export type { PersonalWordInput } from "./personal-word";
 export { plainApostrophes } from "./dictation-text";
-export { bareWord, LOOK_UP_PAGE, newWordTerm, pressedText, soughtTerm, writtenPart } from "./dictionary";
+export { LOOK_UP_PAGE, newWordTerm } from "./dictionary";
+export { bareWord, pressedText, soughtTerm, writtenPart } from "./pressed-text";
 export type { DictionaryWord, LookUp, PressedWord, PressedWordPart } from "./dictionary";
 export {
   askedAbout,

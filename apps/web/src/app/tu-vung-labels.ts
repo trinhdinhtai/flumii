@@ -1,25 +1,6 @@
 import { cefrLevel, type LevelScale } from "@flumii/core";
 
-/** A part of speech as Learners read it. */
-const PARTS_OF_SPEECH: Record<string, string> = {
-  n: "danh từ",
-  v: "động từ",
-  adj: "tính từ",
-  adv: "trạng từ",
-  prep: "giới từ",
-  conj: "liên từ",
-  pron: "đại từ",
-  art: "mạo từ",
-  det: "từ hạn định",
-  num: "số từ",
-  interj: "thán từ",
-  phrase: "cụm từ",
-  "phrasal verb": "cụm động từ",
-};
-
-export function partOfSpeechLabel(partOfSpeech: string) {
-  return PARTS_OF_SPEECH[partOfSpeech] ?? partOfSpeech;
-}
+export { partOfSpeechLabel } from "@flumii/core/part-of-speech";
 
 /**
  * A level label of a Course's scale as Learners read it: "B1",

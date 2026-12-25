@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import logoDark from "../../../../web/public/logo-flumii-dark.svg";
 import logo from "../../../../web/public/logo-flumii.svg";
-import type { SignIn } from "@/lib/flumii";
+import { openSignIn, type SignIn } from "@/lib/flumii";
 import { ask } from "@/lib/messages";
 
 const UNREACHABLE: SignIn = { status: "unreachable" };
@@ -12,7 +12,7 @@ export function Popup() {
   const [signIn, setSignIn] = useState<SignIn | null>(null);
 
   function check() {
-    ask("sign-in").then(setSignIn, () => setSignIn(UNREACHABLE));
+    ask({ type: "sign-in" }).then(setSignIn, () => setSignIn(UNREACHABLE));
   }
   useEffect(check, []);
 
@@ -30,7 +30,14 @@ export function Popup() {
         {signIn?.status === "signed-out" && (
           <>
             <p>Bạn chưa đăng nhập Flumii.</p>
-            <Button onClick={openSignIn}>Đăng nhập Flumii</Button>
+            <Button
+              onClick={() => {
+                openSignIn();
+                window.close();
+              }}
+            >
+              Đăng nhập Flumii
+            </Button>
           </>
         )}
         {signIn?.status === "unreachable" && (
@@ -50,9 +57,4 @@ export function Popup() {
       </div>
     </main>
   );
-}
-
-function openSignIn() {
-  void browser.tabs.create({ url: `${__FLUMII_ORIGIN__}/dang-nhap` });
-  window.close();
 }

@@ -26,4 +26,13 @@ describe("the Extension's colours", () => {
     expect(dark.primary).toBeDefined();
     expect(tokens(app, /^\.dark/)).toMatchObject(dark);
   });
+
+  it("are also those of what floats over a web page, which cannot use the tokens", () => {
+    const light = tokens(extension, /^:root/);
+    const dark = tokens(extension, /^ {2}:root/);
+    const pairs = Object.keys(dark).map((name) => `light-dark(${light[name]}, ${dark[name]})`);
+    const used = read("./entrypoints/look-up.content/floating.css").match(/light-dark\([^)]*\)/g) ?? [];
+    expect(used.length).toBeGreaterThan(0);
+    expect(pairs).toEqual(expect.arrayContaining(used));
+  });
 });
