@@ -1,0 +1,58 @@
+import { useEffect, useState } from "react";
+import { Button } from "@/components/ui/button";
+import logoDark from "../../../../web/public/logo-flumii-dark.svg";
+import logo from "../../../../web/public/logo-flumii.svg";
+import type { SignIn } from "@/lib/flumii";
+import { ask } from "@/lib/messages";
+
+const UNREACHABLE: SignIn = { status: "unreachable" };
+
+/** What the toolbar icon opens: whether the Learner is signed in to Flumii. */
+export function Popup() {
+  const [signIn, setSignIn] = useState<SignIn | null>(null);
+
+  function check() {
+    ask("sign-in").then(setSignIn, () => setSignIn(UNREACHABLE));
+  }
+  useEffect(check, []);
+
+  return (
+    <main className="flex w-80 flex-col gap-4 p-4 text-sm">
+      <h1>
+        <picture>
+          <source srcSet={logoDark} media="(prefers-color-scheme: dark)" />
+          <img src={logo} alt="Flumii" className="h-9" />
+        </picture>
+      </h1>
+      <div role="status" className="flex min-h-18 flex-col items-start gap-3">
+        {signIn === null && <p className="text-muted-foreground">Đang kiểm tra đăng nhập…</p>}
+        {signIn?.status === "signed-in" && <p>Bạn đã đăng nhập Flumii.</p>}
+        {signIn?.status === "signed-out" && (
+          <>
+            <p>Bạn chưa đăng nhập Flumii.</p>
+            <Button onClick={openSignIn}>Đăng nhập Flumii</Button>
+          </>
+        )}
+        {signIn?.status === "unreachable" && (
+          <>
+            <p>Không kết nối được với Flumii. Hãy kiểm tra mạng rồi thử lại.</p>
+            <Button
+              variant="outline"
+              onClick={() => {
+                setSignIn(null);
+                check();
+              }}
+            >
+              Thử lại
+            </Button>
+          </>
+        )}
+      </div>
+    </main>
+  );
+}
+
+function openSignIn() {
+  void browser.tabs.create({ url: `${__FLUMII_ORIGIN__}/dang-nhap` });
+  window.close();
+}
