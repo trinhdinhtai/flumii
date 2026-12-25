@@ -52,6 +52,12 @@ Nơi **Learner** tra một từ tiếng Anh trong mọi **Library Word**, kể c
 
 Learner cũng tra được ngay trên một **Dictation Line** đã xong, bằng cách bấm vào từ. Khi đó Dictionary chỉ đưa ra Word trùng hẳn với từ được bấm hoặc với **Base Form** của nó, từ trùng hẳn đứng trước.
 
+Ngoài Flumii, Learner tra được trên trang web bất kỳ bằng **Extension**: cũng chỉ ra Word trùng hẳn hoặc trùng Base Form, và tra được cả cụm từ ngắn, trong đó từ đầu được đưa về Base Form (*gave up* → *give up*).
+
+## Extension (Tiện ích Flumii)
+
+Phần Flumii cài vào trình duyệt trên máy tính, để **Learner** tra một từ hay cụm từ ngắn gặp trên trang web bất kỳ trong **Dictionary** rồi lưu vào **Word List**, hoặc thêm **Personal Word** khi thư viện chưa có, mà không rời trang. Extension chỉ là một lối vào khác của Dictionary: không có từ, danh sách hay hạn mức riêng, và không ghi lại Learner gặp từ ở trang nào.
+
 ## Base Form (Từ gốc)
 
 Dạng của một từ tiếng Anh dùng để tra trong **Dictionary** khi từ gặp trong câu đã biến đổi: *went* → *go*, *children* → *child*, *stopped* → *stop*. Learner lưu Word của Base Form, không lưu dạng biến đổi, trừ khi chính dạng đó cũng là một Word (*left* vừa là một Word vừa là dạng của *leave*). Dạng viết tắt có nhiều Base Form, mỗi phần một từ: *don't* là *do* và *not*. Riêng *'s* và *'d* có nhiều nghĩa nên chỉ lấy từ đứng trước (*it's* → *it*, *people's* → *people*), trừ *let's* là *let* và *us*.
