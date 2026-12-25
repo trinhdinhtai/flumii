@@ -22,9 +22,11 @@ App ở `apps/extension` (WXT, React, Manifest V3), một bản cho cả Chrome 
 | Lệnh | Trỏ tới | Thư mục để nạp |
 |---|---|---|
 | `pnpm dev:extension` | `http://localhost:3000` | `apps/extension/.output/chrome-mv3-dev` |
-| `pnpm build:extension` | `https://flumii.app` | `apps/extension/.output/chrome-mv3` |
+| `pnpm build:extension` | `https://flumii.app` | `.output/extension/chrome-mv3` ở repo chính |
 
 Đặt biến môi trường `FLUMII_ORIGIN` khi chạy một trong hai lệnh để trỏ tới địa chỉ khác, ví dụ `http://localhost:3012`. Extension chỉ xin quyền truy cập đúng địa chỉ đó; riêng bản dev có thêm vài quyền (`localhost`, `tabs`, `scripting`) mà WXT cần để tự tải lại.
+
+`pnpm build:extension` luôn ghi vào thư mục ở repo chính, dù chạy từ worktree nào, và ghi đè bản trước. Nhờ vậy ID của Extension không đổi, và build xong chỉ cần bấm nút tải lại trên thẻ Flumii ở `chrome://extensions`. Khi đặt `FLUMII_ORIGIN`, bản build nằm ở `apps/extension/.output/chrome-mv3` của chính worktree đó để không đè lên bản đang dùng.
 
 Nạp vào trình duyệt: mở `chrome://extensions` hoặc `edge://extensions`, bật Developer mode, chọn Load unpacked rồi chọn thư mục ở trên. Khi dev, sửa code thì Extension tự tải lại.
 
