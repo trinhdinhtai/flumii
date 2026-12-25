@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ChevronDown, ExternalLink, Puzzle } from "lucide-react";
+import { ChevronDown, ExternalLink, ListChecks, Puzzle } from "lucide-react";
+import type { ReactNode } from "react";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 import type { GrammarHighlightToStudy } from "@flumii/core";
@@ -14,19 +15,30 @@ function scrollIntoSight(opened: HTMLElement | null) {
   opened?.scrollIntoView({ block: "nearest", behavior: still ? "auto" : "smooth" });
 }
 
+/** A link out of an explanation, about the Grammar Point `name`, in a new tab. As tall as the row, for a finger. */
+function LinkOut({ href, name, className, children }: { href: string; name: string; className: string; children: ReactNode }) {
+  return (
+    <Link href={href} target="_blank" className={className} onMouseDown={keepFocus}>
+      {children}
+      <span className="sr-only">: {name}, mở ở tab mới</span>
+    </Link>
+  );
+}
+
 /**
- * The Grammar Highlights of a finished line, in one card with a row for
- * each: the name of its Grammar Point, which opens under it the words of the
- * line that use it and why, with a link to the Grammar Lesson that teaches
- * it, if any, in a new tab so the Learner keeps their place. The line itself
- * is not marked: grammar is an extra beside the listening. Pressed, a row or
- * a link leaves the focus in the box, so Enter still goes on.
+ * The Grammar Highlights of a finished line, in one card with a row for each:
+ * the name of its Grammar Point, which opens under it the words of the line
+ * that use it and why, with links to the Grammar Lesson that teaches it, if
+ * any, and straight to its exercises, if it has some, in a new tab so the
+ * Learner keeps their place. The line itself is not marked: grammar is an
+ * extra beside the listening. Pressed, a row or a link leaves the focus in
+ * the box, so Enter still goes on.
  */
 export function GrammarHighlights({ grammar }: { grammar: GrammarHighlightToStudy[] }) {
   if (grammar.length === 0) return null;
   return (
     <div className="w-full max-w-md divide-y rounded-xl bg-card text-left ring-1 ring-foreground/10">
-      {grammar.map(({ name, phrases, explanation, lessonSlug }, i) => (
+      {grammar.map(({ name, phrases, explanation, lesson }, i) => (
         <Collapsible key={i}>
           <CollapsibleTrigger
             render={<Button variant="ghost" />}
@@ -54,18 +66,27 @@ export function GrammarHighlights({ grammar }: { grammar: GrammarHighlightToStud
                 </span>
               </p>
               <p className="leading-relaxed text-pretty">{explanation}</p>
-              {lessonSlug && (
-                <Link
-                  href={`/ngu-phap/${lessonSlug}`}
-                  target="_blank"
-                  // As tall as the row for a finger, its words in line with those above.
-                  className={buttonVariants({ variant: "link", className: "h-11 self-start px-0" })}
-                  onMouseDown={keepFocus}
-                >
-                  Học bài này
-                  <span className="sr-only">: {name}, mở ở tab mới</span>
-                  <ExternalLink aria-hidden />
-                </Link>
+              {lesson && (
+                <div className="mt-1 flex flex-wrap items-center gap-x-5 gap-y-1">
+                  {lesson.hasExercises && (
+                    <LinkOut
+                      href={`/ngu-phap/${lesson.slug}/lam-bai`}
+                      name={name}
+                      className={buttonVariants({ variant: "outline", className: "h-11 px-4" })}
+                    >
+                      <ListChecks aria-hidden />
+                      Làm bài tập
+                    </LinkOut>
+                  )}
+                  <LinkOut
+                    href={`/ngu-phap/${lesson.slug}`}
+                    name={name}
+                    className={buttonVariants({ variant: "link", className: "h-11 px-0" })}
+                  >
+                    Học bài này
+                    <ExternalLink aria-hidden />
+                  </LinkOut>
+                </div>
               )}
             </div>
           </CollapsibleContent>

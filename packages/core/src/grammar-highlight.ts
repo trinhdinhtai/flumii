@@ -3,6 +3,13 @@ import { tidyLine } from "./content-text";
 import { dictationWords, findPhrase } from "./dictation-text";
 import { grammarPointName } from "./grammar-point";
 
+/** The published Grammar Lesson to learn a Grammar Point from. */
+export type LessonTeaching = {
+  slug: string;
+  /** Whether it has Grammar Exercises, to do in a Grammar Run. */
+  hasExercises: boolean;
+};
+
 /**
  * A Grammar Point worth learning in a Dictation Line, by its code, with the
  * phrases of the line that use it, in order, and why the line does, in
@@ -16,8 +23,8 @@ export type GrammarHighlightToStudy = {
   name: string;
   phrases: string[];
   explanation: string;
-  /** The slug of the published Grammar Lesson to learn its Grammar Point from; null when there is none. */
-  lessonSlug: string | null;
+  /** Where to learn its Grammar Point; null when no published Grammar Lesson teaches it. */
+  lesson: LessonTeaching | null;
 };
 
 /** The most Grammar Highlights a Dictation Line has. */
@@ -45,15 +52,15 @@ export function highlightsStillIn(english: string, highlights: GrammarHighlight[
   return highlights.filter(({ phrases }) => missingPhrases(english, phrases).length === 0);
 }
 
-/** `highlights` of a line for a Learner to read, with the slug of the Grammar Lesson for each Grammar Point. */
+/** `highlights` of a line for a Learner to read, with the Grammar Lesson for each Grammar Point. */
 export function highlightsToStudy(
   highlights: GrammarHighlight[],
-  lessonSlugs: Map<string, string>,
+  lessons: Map<string, LessonTeaching>,
 ): GrammarHighlightToStudy[] {
   return highlights.flatMap(({ point, phrases, explanation }) => {
     const name = grammarPointName(point);
     // Checked when it was saved; one the catalogue has lost since is not worth losing the lesson for.
-    return name === null ? [] : [{ name, phrases, explanation, lessonSlug: lessonSlugs.get(point) ?? null }];
+    return name === null ? [] : [{ name, phrases, explanation, lesson: lessons.get(point) ?? null }];
   });
 }
 
