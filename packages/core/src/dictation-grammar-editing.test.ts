@@ -99,6 +99,20 @@ describe("Editing the Grammar Highlights of a Dictation Line", () => {
     });
   });
 
+  it.each(["draft", "published"] as const)("tells which ones a line's new English deleted in a %s lesson", async (state) => {
+    const { operator, id, highlights, set } = await withLesson(state);
+    await set(0, [passive, perfect]);
+
+    const same = await operator.editDictationLine(id, 0, {
+      ...line("So far they have been found here."),
+      vietnamese: "Bản dịch mới.",
+    });
+    expect(same).toEqual({ dropped: [] });
+
+    expect(await operator.editDictationLine(id, 0, line("So far we have seen them here."))).toEqual({ dropped: [passive] });
+    expect(await highlights()).toEqual([[perfect], []]);
+  });
+
   it("refuses them for a Song Lesson", async () => {
     const { operator } = await withLesson("draft");
     const song = await operator.createSongLesson({

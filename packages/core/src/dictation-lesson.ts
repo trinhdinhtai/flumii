@@ -4,7 +4,7 @@ import type { CoreDeps, Db } from ".";
 import { tidyLine, tidyTitle } from "./content-text";
 import { DictationLineAudioError, speakDictationLine, TtsNotConfiguredError } from "./dictation-line-audio";
 import { dictationWords, findPhrase } from "./dictation-text";
-import { checkHighlights, highlightsStillIn, type GrammarHighlight } from "./grammar-highlight";
+import { checkHighlights, keepHighlights, type GrammarHighlight } from "./grammar-highlight";
 import { LEVELS, type Level } from "./passage";
 import { SONG_COLLECTION_SLUG, SongCollectionError } from "./song-lesson";
 import { songStartProblems } from "./song-timing";
@@ -306,27 +306,34 @@ export function dictationLessonEditing({ db, clock, wordAudio }: CoreDeps) {
      * in place and must keep its speaker, English and translation; new
      * English or voice gets new audio first, and a DictationLineAudioError
      * leaves the line as it was. Grammar Highlights whose phrases are no
-     * longer in its English are deleted; the others stay.
+     * longer in its English are deleted and returned; the others stay.
      */
-    async editDictationLine(lessonId: string, position: number, input: DictationLineInput): Promise<void> {
+    async editDictationLine(
+      lessonId: string,
+      position: number,
+      input: DictationLineInput,
+    ): Promise<{ dropped: GrammarHighlight[] }> {
       const line = checkLine(input);
       if (await isSongLesson(db, lessonId)) throw new SongCollectionError();
       if ((await lessonState(db, lessonId)) !== "draft") {
-        await editPublishedLine({ db, wordAudio }, lessonId, position, line);
-        return;
+        return { dropped: await editPublishedLine({ db, wordAudio }, lessonId, position, line) };
       }
+      let dropped: GrammarHighlight[] = [];
       await changeDraftLines(db, lessonId, (lines) => {
         requirePosition(lines, position);
         const old = lines[position];
         // Audio says the English in the voice: change either and it is wrong.
         const heard = old.english === line.english && old.voice === line.voice;
         const changed = { ...old, ...line, ...(heard ? {} : { audioUk: null, audioUs: null }) };
+        const grammar = keepHighlights(changed.english, old.grammarHighlights);
+        dropped = grammar.dropped;
         lines[position] = {
           ...changed,
           pronunciations: wordsOf(changed.english, changed.pronunciations),
-          grammarHighlights: highlightsStillIn(changed.english, old.grammarHighlights),
+          grammarHighlights: grammar.kept,
         };
       });
+      return { dropped };
     },
 
     /**
@@ -615,30 +622,32 @@ async function lessonState(db: Db, id: string): Promise<DictationLessonState> {
  * Learners' outcomes and Line Notes on it. New English or a new voice
  * needs new audio: it is made in both accents first and saved with the
  * words in one go, so Learners never hear audio that says other words.
+ * Returns the Grammar Highlights the new English deleted.
  */
 async function editPublishedLine(
   { db, wordAudio }: Pick<CoreDeps, "db" | "wordAudio">,
   lessonId: string,
   position: number,
   line: DictationLineInput,
-) {
+): Promise<GrammarHighlight[]> {
   const blank = LINE_TEXT.filter((part) => !line[part]);
   if (blank.length > 0) throw new DictationLineError(blank.map((part) => ({ kind: "blank-part", part })));
   // Another Operator may change the line's English or voice meanwhile, or an
   // import give it Grammar Highlights: the save then matches nothing and starts again from the line as it is now.
   for (let attempt = 0; attempt < 3; attempt++) {
-    if (await savePublishedLine({ db, wordAudio }, lessonId, position, line)) return;
+    const dropped = await savePublishedLine({ db, wordAudio }, lessonId, position, line);
+    if (dropped) return dropped;
   }
   throw new Error(`The Dictation Line at position ${position} kept changing while it was saved`);
 }
 
-/** One go of editPublishedLine. False when the line's English, voice or Grammar Highlights changed before it was saved. */
+/** One go of editPublishedLine. Null when the line's English, voice or Grammar Highlights changed before it was saved. */
 async function savePublishedLine(
   { db, wordAudio }: Pick<CoreDeps, "db" | "wordAudio">,
   lessonId: string,
   position: number,
   line: DictationLineInput,
-): Promise<boolean> {
+): Promise<GrammarHighlight[] | null> {
   const [old] = await db
     .select()
     .from(schema.dictationLine)
@@ -665,6 +674,7 @@ async function savePublishedLine(
     const [audioUk, audioUs] = made;
     audio = { audioUk, audioUs };
   }
+  const { kept, dropped } = keepHighlights(english, old.grammarHighlights);
   const saved = await db
     .update(schema.dictationLine)
     .set({
@@ -674,7 +684,7 @@ async function savePublishedLine(
       vietnamese,
       acceptedSpellings,
       pronunciations: wordsOf(english, line.pronunciations ?? old.pronunciations),
-      grammarHighlights: highlightsStillIn(english, old.grammarHighlights),
+      grammarHighlights: kept,
       ...audio,
     })
     .where(
@@ -688,7 +698,7 @@ async function savePublishedLine(
       ),
     )
     .returning({ id: schema.dictationLine.id });
-  return saved.length > 0;
+  return saved.length > 0 ? dropped : null;
 }
 
 async function readLines(db: Db, lessonId: string): Promise<LineRow[]> {

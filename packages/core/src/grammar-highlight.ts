@@ -47,9 +47,17 @@ function missingPhrases(english: string, phrases: string[]): string[] {
   return missing;
 }
 
-/** Those of `highlights` whose phrases are all still in `english`, now the English of their line. */
-export function highlightsStillIn(english: string, highlights: GrammarHighlight[]): GrammarHighlight[] {
-  return highlights.filter(({ phrases }) => missingPhrases(english, phrases).length === 0);
+/**
+ * `highlights` of a line whose English is now `english`: those to keep, as
+ * all their phrases are still in it, and those to drop.
+ */
+export function keepHighlights(english: string, highlights: GrammarHighlight[]) {
+  const kept: GrammarHighlight[] = [];
+  const dropped: GrammarHighlight[] = [];
+  for (const highlight of highlights) {
+    (missingPhrases(english, highlight.phrases).length === 0 ? kept : dropped).push(highlight);
+  }
+  return { kept, dropped };
 }
 
 /** `highlights` of a line for a Learner to read, with the Grammar Lesson for each Grammar Point. */
