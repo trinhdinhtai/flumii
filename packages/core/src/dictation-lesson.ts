@@ -580,15 +580,15 @@ async function editPublishedLine(
 ) {
   const blank = LINE_TEXT.filter((part) => !line[part]);
   if (blank.length > 0) throw new DictationLineError(blank.map((part) => ({ kind: "blank-part", part })));
-  // Another Operator may change the line's English or voice meanwhile: the
-  // save then matches nothing and starts again from the line as it is now.
+  // Another Operator may change the line's English or voice meanwhile, or an
+  // import give it Grammar Highlights: the save then matches nothing and starts again from the line as it is now.
   for (let attempt = 0; attempt < 3; attempt++) {
     if (await savePublishedLine({ db, wordAudio }, lessonId, position, line)) return;
   }
   throw new Error(`The Dictation Line at position ${position} kept changing while it was saved`);
 }
 
-/** One go of editPublishedLine. False when the line's English or voice changed before it was saved. */
+/** One go of editPublishedLine. False when the line's English, voice or Grammar Highlights changed before it was saved. */
 async function savePublishedLine(
   { db, wordAudio }: Pick<CoreDeps, "db" | "wordAudio">,
   lessonId: string,
@@ -639,6 +639,8 @@ async function savePublishedLine(
         // The audio kept or made is right only for the English and voice read above.
         eq(schema.dictationLine.english, old.english),
         old.voice === null ? isNull(schema.dictationLine.voice) : eq(schema.dictationLine.voice, old.voice),
+        // Or those given meanwhile would be lost under the ones read above.
+        eq(schema.dictationLine.grammarHighlights, old.grammarHighlights),
       ),
     )
     .returning({ id: schema.dictationLine.id });
