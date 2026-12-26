@@ -1,7 +1,8 @@
 import icon from "../../../../web/src/app/icon.svg?raw";
 import type { Chosen, FromCard, ToCard } from "@/lib/card-port";
 import { isWordDoubleClicked } from "@/lib/double-click";
-import { doubleClickLooksUp } from "@/lib/settings";
+import type { PageMessage, Site } from "@/lib/page-messages";
+import { buttonShowsOn, doubleClickLooksUp } from "@/lib/settings";
 import { float, type Floating } from "./floating";
 import { tabFrom, type Place } from "./place";
 import { readSelection, type Selected } from "./selection";
@@ -11,11 +12,19 @@ const CARD = { width: 352, height: 160, roomFor: 360 };
 /** How long the card waits for a third click, which chooses the paragraph instead, in milliseconds. */
 const THIRD_CLICK = 300;
 
+/** The site the tab is on: a frame goes by the page it is in, the one the Learner sees the address of. */
+function siteHost(): string {
+  const origin = [...location.ancestorOrigins].at(-1) ?? window.origin;
+  // "null" when that page is sandboxed.
+  return URL.canParse(origin) ? new URL(origin).host : "";
+}
+
 /**
  * What the Extension runs in a web page: it reads the text the Learner
  * chose, shows a button beside it, and once that is pressed the card, whose
  * insides the page cannot read (ADR 0017), with the sentence the text is in. A
- * double click on a word shows the card at once. It asks Flumii for nothing.
+ * double click on a word shows the card at once. Neither happens on a site where
+ * the Learner turned the button off. It asks Flumii for nothing.
  */
 export default defineContentScript({
   matches: ["*://*/*"],
@@ -34,8 +43,8 @@ export default defineContentScript({
     let changed = false;
     /** Where the mouse was last pressed. */
     let pressedAt = { clientX: 0, clientY: 0 };
-    /** Stands for the card a double click is about to show; anything else done meanwhile clears it. */
-    let pendingCard: symbol | null = null;
+    /** Stands for the button or the card about to show; anything else done meanwhile clears it. */
+    let pending: symbol | null = null;
     /** Reads the selection a moment after a release. */
     let readingTimer: number | undefined;
 
@@ -126,23 +135,53 @@ export default defineContentScript({
       port.onDisconnect.addListener(() => window.removeEventListener("pointerdown", pressed, { capture: true }));
     });
 
-    // Flumii has the Dictionary itself, and a sandboxed frame cannot run the card.
-    if (window.origin === __FLUMII_ORIGIN__ || window.origin === "null") return;
+    // A sandboxed frame cannot run the card.
+    if (window.origin === "null") return;
+
+    browser.runtime.onMessage.addListener((message: PageMessage, _sender, sendResponse: (site: Site) => void) => {
+      if (message.type !== "site") return;
+      const pdf = document.contentType === "application/pdf";
+      sendResponse({
+        host: siteHost(),
+        without: window.origin === __FLUMII_ORIGIN__ ? "flumii" : pdf ? "pdf" : null,
+      });
+    });
+
+    // Flumii has the Dictionary itself.
+    if (window.origin === __FLUMII_ORIGIN__) return;
+
+    const showsHere = buttonShowsOn(siteHost());
+    ctx.onInvalidated(
+      showsHere.watch((shows) => {
+        pending = null;
+        hideButton();
+        // Back at once for what is still chosen.
+        const selected = shows && !card ? readSelection(document) : null;
+        if (selected) void respond(selected, false);
+      }),
+    );
 
     ctx.addEventListener(document, "selectionchange", () => {
       changed = true;
-      pendingCard = null;
+      pending = null;
       hideButton();
     });
 
-    /** Shows the card for a word double-clicked, or the button where the Learner turned that off. */
-    async function lookUpDoubleClicked(selected: Selected) {
-      const mine = (pendingCard = Symbol());
-      const turnedOn = await doubleClickLooksUp.getValue().catch(() => false);
-      if (pendingCard !== mine) return;
-      if (!turnedOn) return showButton(selected);
+    /**
+     * Shows the button for `selected`, or the card at once when it was
+     * double-clicked, as far as the Learner has these turned on.
+     */
+    async function respond(selected: Selected, doubleClicked: boolean) {
+      const mine = (pending = Symbol());
+      // Read each time: a page kept for the Back button is not told of a change.
+      const [shows, looksUp] = await Promise.all([
+        showsHere.getValue(),
+        doubleClicked && doubleClickLooksUp.getValue(),
+      ]).catch(() => [false, false]);
+      if (pending !== mine || !shows) return;
+      if (!looksUp) return showButton(selected);
       ctx.setTimeout(() => {
-        if (pendingCard === mine) showCard(selected, { focus: false });
+        if (pending === mine) showCard(selected, { focus: false });
       }, THIRD_CLICK);
     }
 
@@ -159,8 +198,7 @@ export default defineContentScript({
         const { text, place } = selected;
         const doubleClicked =
           event instanceof MouseEvent && isWordDoubleClicked(event, pressedAt, text, place.boxes().text);
-        if (doubleClicked) void lookUpDoubleClicked(selected);
-        else showButton(selected);
+        void respond(selected, doubleClicked);
       }, 0);
     }
     ctx.addEventListener(window, "mouseup", offer, { capture: true });
@@ -172,7 +210,7 @@ export default defineContentScript({
       (event) => {
         if (!event.isTrusted) return;
         pressedAt = { clientX: event.clientX, clientY: event.clientY };
-        pendingCard = null;
+        pending = null;
         // A busy page may be told of the second click before what the first chose is read.
         clearTimeout(readingTimer);
         if (card && !event.composedPath().includes(card.floating.host)) closeCard(false);
@@ -185,7 +223,7 @@ export default defineContentScript({
       "keydown",
       (event) => {
         if (!event.isTrusted) return;
-        if (event.key === "Escape") pendingCard = null;
+        if (event.key === "Escape") pending = null;
         const onButton = button !== null && hasFocus(button.floating);
         if (event.key === "Escape" && (onButton || card)) {
           // The page's own Escape, such as closing its dialog, waits for the next one.
@@ -213,7 +251,7 @@ export default defineContentScript({
     );
 
     ctx.onInvalidated(() => {
-      pendingCard = null;
+      pending = null;
       hideButton();
       closeCard(false);
     });

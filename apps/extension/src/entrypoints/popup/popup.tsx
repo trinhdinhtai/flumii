@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from "react";
+import { useEffect, useId, useState, type ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
@@ -6,7 +6,8 @@ import logoDark from "../../../../web/public/logo-flumii-dark.svg";
 import logo from "../../../../web/public/logo-flumii.svg";
 import { openSignIn, type SignIn } from "@/lib/flumii";
 import { ask } from "@/lib/messages";
-import { doubleClickLooksUp } from "@/lib/settings";
+import { currentSite, type Site } from "@/lib/page-messages";
+import { buttonShowsOn, doubleClickLooksUp } from "@/lib/settings";
 
 const UNREACHABLE: SignIn = { status: "unreachable" };
 
@@ -58,13 +59,66 @@ export function Popup() {
           </>
         )}
       </div>
-      <DoubleClickSwitch />
+      <div className="flex flex-col gap-4 border-t pt-4">
+        <SiteSwitch />
+        <DoubleClickSwitch />
+      </div>
     </main>
   );
 }
 
+/** Why the button never shows on the page of the tab. */
+const WITHOUT_BUTTON = {
+  flumii: "Nút không hiện trên Flumii, vì ở đây đã có Từ điển.",
+  pdf: "Nút không hiện được trong tệp PDF. Bạn gõ từ vào ô ở trên để tra.",
+  "not-run":
+    "Tiện ích không chạy được ở trang này, chẳng hạn trang của trình duyệt. Nếu đây là trang web mở từ trước khi cài tiện ích, hãy tải lại trang.",
+};
+
+/** Turns the button on and off for the site of the tab, or says why it cannot be. */
+function SiteSwitch() {
+  /** Undefined until the page answered, null where the Extension does not run. */
+  const [site, setSite] = useState<Site | null | undefined>(undefined);
+  /** Null until read from the browser. */
+  const [on, setOn] = useState<boolean | null>(null);
+  useEffect(() => {
+    void currentSite().then(async (current) => {
+      if (current && !current.without) setOn(await buttonShowsOn(current.host).getValue());
+      setSite(current);
+    });
+  }, []);
+
+  if (site === undefined) return <Setting label="Hiện nút Flumii ở trang này" hint="Đang xem trang…" on={null} />;
+  if (site === null || site.without) {
+    return (
+      <Setting
+        label="Hiện nút Flumii ở trang này"
+        hint={WITHOUT_BUTTON[site?.without ?? "not-run"]}
+        on={false}
+      />
+    );
+  }
+  return (
+    <Setting
+      label="Hiện nút Flumii ở trang này"
+      hint={
+        <>
+          Áp dụng cho mọi trang của <span className="font-medium wrap-anywhere">{site.host}</span>. Khi tắt, bạn vẫn tra
+          được bằng menu chuột phải.
+        </>
+      }
+      on={on}
+      onChange={(next) => {
+        setOn(next);
+        const shows = buttonShowsOn(site.host);
+        // On is the default: a site turned back on leaves nothing behind.
+        void (next ? shows.removeValue() : shows.setValue(false));
+      }}
+    />
+  );
+}
+
 function DoubleClickSwitch() {
-  const id = useId();
   /** Null until read from the browser. */
   const [on, setOn] = useState<boolean | null>(null);
   useEffect(() => {
@@ -72,11 +126,37 @@ function DoubleClickSwitch() {
   }, []);
 
   return (
-    <div className="flex items-start justify-between gap-4 border-t pt-4">
+    <Setting
+      label="Nhấp đúp để tra ngay"
+      hint="Từ bạn nhấp đúp được gửi về Flumii để tra. Khi tắt, nhấp đúp chỉ hiện nút Flumii."
+      on={on}
+      onChange={(next) => {
+        setOn(next);
+        void doubleClickLooksUp.setValue(next);
+      }}
+    />
+  );
+}
+
+/** A switch with what it does; without `onChange` it cannot be used, and with `on` null it is not there yet. */
+function Setting({
+  label,
+  hint,
+  on,
+  onChange,
+}: {
+  label: string;
+  hint: ReactNode;
+  on: boolean | null;
+  onChange?: (on: boolean) => void;
+}) {
+  const id = useId();
+  return (
+    <div className="flex items-start justify-between gap-4">
       <div className="flex flex-col gap-1">
-        <Label htmlFor={id}>Nhấp đúp để tra ngay</Label>
+        <Label htmlFor={id}>{label}</Label>
         <p id={`${id}-hint`} className="text-xs text-muted-foreground">
-          Từ bạn nhấp đúp được gửi về Flumii để tra. Khi tắt, nhấp đúp chỉ hiện nút Flumii.
+          {hint}
         </p>
       </div>
       {on !== null && (
@@ -84,10 +164,8 @@ function DoubleClickSwitch() {
           id={id}
           aria-describedby={`${id}-hint`}
           checked={on}
-          onCheckedChange={(next) => {
-            setOn(next);
-            void doubleClickLooksUp.setValue(next);
-          }}
+          disabled={!onChange}
+          onCheckedChange={onChange}
         />
       )}
     </div>
