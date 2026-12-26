@@ -1,22 +1,15 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Suspense } from "react";
-import { ArrowRight, Check } from "lucide-react";
-import { BoldText } from "@/components/bold-text";
 import { GrammarPathSkeleton } from "@/components/loading";
-import { buttonVariants } from "@/components/ui/button";
-import type { GrammarLessonInPath, GrammarPathLevel } from "@flumii/core";
-import { cn } from "@/lib/utils";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { LEVEL_NAMES } from "./labels";
-import { LevelNav } from "./level-nav";
+import { LessonPath } from "./lesson-path";
 
 export const metadata: Metadata = { title: "Ngữ pháp · Flumii" };
 
 export default function GrammarPage() {
   return (
-    <div className="flex w-full max-w-6xl flex-col gap-10">
+    <div className="flex w-full max-w-6xl flex-col gap-6">
       <Suspense fallback={<GrammarPathSkeleton />}>
         <GrammarPath />
       </Suspense>
@@ -24,48 +17,22 @@ export default function GrammarPage() {
   );
 }
 
-/** The anchor of a level's part of the path, which the level map links to. */
-function levelId(level: string) {
-  return `trinh-do-${level.toLowerCase()}`;
-}
-
 /**
- * The published Grammar Lessons as one path, easiest level first: a header
- * whose one action opens the first lesson, then one line running from the
- * first lesson to the last, each level a station on it and each lesson a
- * numbered stop. Wide screens keep the levels in a column beside it that
- * follows the reading; narrower ones show them as a map above it.
+ * The published Grammar Lessons as one path, easiest level first, under what
+ * the page is for.
  */
 async function GrammarPath() {
   const { learner } = await requireLearner();
   const path = await core.grammarPath(learner.id);
-  const count = path.reduce((sum, { lessons }) => sum + lessons.length, 0);
-  const first = path[0]?.lessons[0];
 
   return (
     <>
-      <header className="flex flex-col gap-6">
-        <div className="flex max-w-2xl flex-col gap-3">
-          <h1 className="text-3xl font-semibold tracking-tight text-balance">Ngữ pháp</h1>
-          <p className="text-muted-foreground text-pretty">
-            Mọi cấu trúc bạn sẽ gặp trong tiếng Anh thực tế, từ cơ bản đến nâng cao — có công thức, câu ví dụ và bài
-            tập chấm ngay.
-          </p>
-        </div>
-        {first && (
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
-            <Link href={`/ngu-phap/${first.slug}`} className={cn(buttonVariants({ size: "lg" }), "group h-11 px-5")}>
-              Bắt đầu từ bài 1
-              <ArrowRight
-                aria-hidden
-                className="transition-transform duration-200 ease-out group-hover:translate-x-0.5 motion-reduce:transition-none"
-              />
-            </Link>
-            <p className="text-sm text-muted-foreground tabular-nums">
-              {count} bài, {path.length} trình độ
-            </p>
-          </div>
-        )}
+      <header className="flex max-w-2xl flex-col gap-3">
+        <h1 className="text-3xl font-semibold tracking-tight text-balance">Ngữ pháp</h1>
+        <p className="text-muted-foreground text-pretty">
+          Mọi cấu trúc bạn sẽ gặp trong tiếng Anh thực tế, từ cơ bản đến nâng cao — có công thức, câu ví dụ và bài tập
+          chấm ngay.
+        </p>
       </header>
 
       {path.length === 0 ? (
@@ -73,170 +40,8 @@ async function GrammarPath() {
           Chưa có bài ngữ pháp nào. Bài mới sẽ hiện ở đây khi được đăng.
         </p>
       ) : (
-        <div className="flex flex-col gap-10 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-12 xl:gap-16">
-          <aside className="lg:sticky lg:top-[calc(3.75rem+1px)] lg:self-start lg:pt-2">
-            <LevelNav
-              items={path.map(({ level, lessons }) => ({
-                id: levelId(level),
-                level,
-                name: LEVEL_NAMES[level],
-                count: lessons.length,
-                // Done again or not, a lesson completed once stays done.
-                done: lessons.filter(({ best }) => best !== null).length,
-              }))}
-            />
-          </aside>
-          <div className="min-w-0 max-w-3xl">
-            {path.map((level, i) => (
-              <LevelPart key={level.level} level={level} first={i === 0} last={i === path.length - 1} />
-            ))}
-          </div>
-        </div>
+        <LessonPath path={path} />
       )}
     </>
-  );
-}
-
-/** The path's line through one row: from the node's middle when `from`, to it when `to`, else right through. */
-function Rail({ from = false, to = false, top }: { from?: boolean; to?: boolean; top: string }) {
-  if (from && to) return null;
-  return (
-    <span
-      aria-hidden
-      className="absolute left-1/2 w-px -translate-x-1/2 bg-foreground/15"
-      style={{ top: from ? top : 0, bottom: to ? `calc(100% - ${top})` : 0 }}
-    />
-  );
-}
-
-/** One level on the path: a station with its code, the level's name, then its lessons as stops. */
-function LevelPart({
-  level: { level, lessons },
-  first,
-  last,
-}: {
-  level: GrammarPathLevel;
-  first: boolean;
-  last: boolean;
-}) {
-  const id = levelId(level);
-  return (
-    <section id={id} aria-labelledby={`${id}-tieu-de`} className="scroll-mt-16 md:scroll-mt-0">
-      {!first && (
-        <div aria-hidden className="grid grid-cols-[3rem_minmax(0,1fr)] gap-x-4 md:gap-x-6">
-          <span className="relative h-12">
-            <Rail top="0" />
-          </span>
-        </div>
-      )}
-      {/*
-       * Stays under the frame's bar while this level's lessons scroll by, so
-       * a lesson always shows its level; the next level's row pushes it out.
-       */}
-      <div className="sticky top-[calc(3.5rem+1px)] z-10 grid grid-cols-[3rem_minmax(0,1fr)] gap-x-4 bg-background after:pointer-events-none after:absolute after:inset-x-0 after:top-full after:h-4 after:bg-linear-to-b after:from-background md:top-[calc(3.75rem+1px)] md:gap-x-6">
-        <div className="relative flex justify-center py-2">
-          <Rail from={first} top="2rem" />
-          <span
-            aria-hidden
-            className="relative flex size-12 items-center justify-center rounded-xl bg-card text-base font-semibold tracking-tight ring-1 ring-foreground/15"
-          >
-            {level}
-          </span>
-        </div>
-        <div className="flex min-w-0 flex-col justify-center py-2">
-          <h2 id={`${id}-tieu-de`} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
-            <span className="text-2xl font-semibold tracking-tight">
-              <span className="sr-only">Trình độ {level}: </span>
-              {LEVEL_NAMES[level]}
-            </span>
-            <span className="text-sm font-normal text-muted-foreground tabular-nums">{lessons.length} bài</span>
-          </h2>
-        </div>
-      </div>
-      <ol>
-        {lessons.map((lesson, i) => (
-          <li key={lesson.slug}>
-            <LessonStop lesson={lesson} number={i + 1} end={last && i === lessons.length - 1} />
-          </li>
-        ))}
-      </ol>
-    </section>
-  );
-}
-
-/**
- * One lesson on the path: its number in a ring on the line, beside its title,
- * the sentence pattern it teaches and its first sentence. The whole row opens
- * it; the line stops at the very last.
- */
-function LessonStop({ lesson, number, end }: { lesson: GrammarLessonInPath; number: number; end: boolean }) {
-  const describedBy =
-    [
-      lesson.status !== "not-started" && `${lesson.slug}-trang-thai`,
-      lesson.formula && `${lesson.slug}-cau-truc`,
-      lesson.summary && `${lesson.slug}-mo-ta`,
-    ]
-      .filter(Boolean)
-      .join(" ") || undefined;
-  const completed = lesson.best !== null;
-  return (
-    <Link
-      href={`/ngu-phap/${lesson.slug}`}
-      aria-labelledby={`${lesson.slug}-ten`}
-      // Named by its title alone; its pattern and first sentence describe it,
-      // so a list of the page's links reads as a list of lessons.
-      aria-describedby={describedBy}
-      className="group grid grid-cols-[3rem_minmax(0,1fr)] gap-x-4 rounded-xl outline-none focus-visible:ring-3 focus-visible:ring-ring/50 md:gap-x-6"
-    >
-      <span aria-hidden className="relative flex justify-center pt-4">
-        <Rail to={end} top="1.875rem" />
-        <span
-          className={cn(
-            "relative flex size-7 items-center justify-center rounded-full text-xs font-medium tabular-nums",
-            completed
-              ? "bg-primary text-primary-foreground"
-              : "bg-background text-muted-foreground ring-1 ring-foreground/15",
-          )}
-        >
-          {completed ? <Check className="size-3.5" /> : number}
-        </span>
-      </span>
-      <span className="-ml-4 my-0.5 flex min-w-0 items-center gap-4 rounded-xl px-4 py-3.5 ring-foreground/10 transition-[background-color,box-shadow] duration-200 ease-out group-hover:bg-card group-hover:ring-1">
-        <span className="flex min-w-0 flex-1 flex-col gap-1.5">
-          <span id={`${lesson.slug}-ten`} className="font-semibold tracking-tight text-pretty">
-            <span className="sr-only">Bài {number}: </span>
-            {lesson.title}
-          </span>
-          {lesson.status !== "not-started" && (
-            <span id={`${lesson.slug}-trang-thai`} className="text-sm font-medium text-primary tabular-nums">
-              {lesson.status === "in-progress" ? "Đang làm" : "Hoàn thành"}
-              {lesson.best && (
-                <span className="font-normal text-muted-foreground">
-                  {" "}
-                  · điểm cao nhất {lesson.best.right}/{lesson.best.total}
-                </span>
-              )}
-            </span>
-          )}
-          {lesson.formula && (
-            <span
-              id={`${lesson.slug}-cau-truc`}
-              className="self-start rounded-lg bg-card px-2.5 py-1 text-sm leading-6 tracking-tight text-muted-foreground text-pretty ring-1 ring-foreground/10">
-              <span className="sr-only">Công thức: </span>
-              <BoldText parts={lesson.formula} marked />
-            </span>
-          )}
-          {lesson.summary && (
-            <span id={`${lesson.slug}-mo-ta`} className="line-clamp-2 text-sm text-muted-foreground text-pretty">
-              {lesson.summary}
-            </span>
-          )}
-        </span>
-        <ArrowRight
-          aria-hidden
-          className="size-4 shrink-0 text-muted-foreground opacity-0 transition-[opacity,translate] duration-200 ease-out group-hover:translate-x-0.5 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transition-none"
-        />
-      </span>
-    </Link>
   );
 }
