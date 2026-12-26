@@ -4,11 +4,11 @@
  * tab; a web page can neither hear it nor speak on it.
  */
 
-/** The text the Learner chose on a page, and what is around it, which goes to Flumii only in a Word they save. */
+/** The text the Learner chose on a page, or typed in the toolbar popup, and what is around it, which goes to Flumii only in a Word they save. */
 export type Chosen = {
   text: string;
-  /** What stands before the text on its line. */
-  before: string;
+  /** What stands before the text on its line; null when it was not read off a page. */
+  before: string | null;
   /** The sentence the text is in; null when there is none to be found. */
   sentence: string | null;
 };
