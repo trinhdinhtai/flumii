@@ -192,7 +192,7 @@ export function NewWord({
       }}
       className="flex flex-col gap-4"
     >
-      <h2 id={`${id}-title`} className="pr-8 text-base font-semibold">
+      <h2 id={`${id}-title`} className="text-base font-semibold in-[[role=dialog]]:pr-8">
         Thêm từ mới
       </h2>
       <Field id={`${id}-list`} label="Lưu vào">
