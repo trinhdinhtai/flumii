@@ -1,5 +1,7 @@
-import { useEffect, useId, useState, type ReactNode } from "react";
+import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { WordLookUp } from "@/components/look-up/word-look-up";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
 import logoDark from "../../../../web/public/logo-flumii-dark.svg";
@@ -7,11 +9,16 @@ import logo from "../../../../web/public/logo-flumii.svg";
 import { openSignIn, type SignIn } from "@/lib/flumii";
 import { ask } from "@/lib/messages";
 import { currentSite, type Site } from "@/lib/page-messages";
+import { textToLookUp } from "@/lib/selected-text";
 import { buttonShowsOn, doubleClickLooksUp } from "@/lib/settings";
 
 const UNREACHABLE: SignIn = { status: "unreachable" };
 
-/** What the toolbar icon opens: whether the Learner is signed in to Flumii, and how words are looked up. */
+/**
+ * What the toolbar icon opens: a field to look a word up in, for where nothing
+ * can be chosen, as in a PDF; how words are looked up on pages; and whether the
+ * Learner is signed in to Flumii.
+ */
 export function Popup() {
   const [signIn, setSignIn] = useState<SignIn | null>(null);
 
@@ -21,13 +28,14 @@ export function Popup() {
   useEffect(check, []);
 
   return (
-    <main className="flex w-80 flex-col gap-4 p-4 text-sm">
+    <main className="flex w-88 flex-col gap-4 p-4 text-sm">
       <h1>
         <picture>
           <source srcSet={logoDark} media="(prefers-color-scheme: dark)" />
           <img src={logo} alt="Flumii" className="h-9" />
         </picture>
       </h1>
+      <LookUpField />
       <div role="status" className="flex min-h-18 flex-col items-start gap-3">
         {signIn === null && <p className="text-muted-foreground">Đang kiểm tra đăng nhập…</p>}
         {signIn?.status === "signed-in" && <p>Bạn đã đăng nhập Flumii.</p>}
@@ -35,6 +43,7 @@ export function Popup() {
           <>
             <p>Bạn chưa đăng nhập Flumii.</p>
             <Button
+              variant="outline"
               onClick={() => {
                 openSignIn();
                 window.close();
@@ -64,6 +73,58 @@ export function Popup() {
         <DoubleClickSwitch />
       </div>
     </main>
+  );
+}
+
+/** Looks up the word or phrase the Learner types, with what the card beside a text shows under it. */
+function LookUpField() {
+  const id = useId();
+  /** What was asked for last, told apart from the same text asked for before. */
+  const [asked, setAsked] = useState<{ text: string; key: number } | null>(null);
+  const found = useRef<HTMLElement>(null);
+
+  function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const typed = String(new FormData(event.currentTarget).get("text")).trim();
+    if (!typed) return;
+    const text = textToLookUp(typed) ?? typed;
+    setAsked((last) => ({ text, key: (last?.key ?? 0) + 1 }));
+  }
+
+  return (
+    <div className="flex flex-col gap-4">
+      <form role="search" onSubmit={submit} className="flex flex-col gap-2">
+        <Label htmlFor={id}>Tra từ hay cụm từ tiếng Anh</Label>
+        <div className="flex gap-2">
+          <Input
+            id={id}
+            name="text"
+            lang="en"
+            autoFocus
+            autoCapitalize="none"
+            autoCorrect="off"
+            autoComplete="off"
+            spellCheck={false}
+          />
+          <Button type="submit">Tra</Button>
+        </div>
+      </form>
+      {asked && (
+        <section
+          ref={found}
+          tabIndex={-1}
+          aria-labelledby={`${id}-found`}
+          className="rounded-xl border bg-popover p-3 text-popover-foreground outline-none"
+        >
+          <WordLookUp
+            key={asked.key}
+            chosen={{ text: asked.text, before: null, sentence: null }}
+            titleId={`${id}-found`}
+            container={found}
+          />
+        </section>
+      )}
+    </div>
   );
 }
 

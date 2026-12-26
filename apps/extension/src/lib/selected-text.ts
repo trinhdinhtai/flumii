@@ -1,7 +1,7 @@
 import { bareWord, pressedText } from "@flumii/core/pressed-text";
 
-/** The longest selection to look up, in characters. */
-const MAX_LENGTH = 50;
+/** The longest text to look up, in characters. */
+export const MAX_LENGTH = 50;
 
 /** A letter outside the English alphabet, as in "học". */
 const FOREIGN_LETTER = /(?![a-z])\p{L}/iu;

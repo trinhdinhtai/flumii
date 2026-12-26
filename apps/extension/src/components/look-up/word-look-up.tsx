@@ -7,6 +7,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import type { Chosen } from "@/lib/card-port";
 import { openSignIn, type LookUp } from "@/lib/flumii";
 import { ask } from "@/lib/messages";
+import { MAX_LENGTH, textToLookUp } from "@/lib/selected-text";
 import { termToAdd } from "@/lib/sentence";
 import { Meanings } from "./meanings";
 import { NewWord } from "./new-word";
@@ -37,8 +38,11 @@ export function WordLookUp({
   const [notice, setNotice] = useState("");
   /** What opened the form, for the focus to go back to. */
   const opener = useRef<Element | null>(null);
+  /** Whether the text is of the kind the Dictionary has. If not, Flumii is not sent it. */
+  const fits = textToLookUp(text) !== null;
 
   useEffect(() => {
+    if (!fits) return;
     let wanted = true;
     const show = (found: LookUp) => {
       if (wanted) setAnswer(found);
@@ -47,7 +51,7 @@ export function WordLookUp({
     return () => {
       wanted = false;
     };
-  }, [sought, tries]);
+  }, [fits, sought, tries]);
 
   function askAgain() {
     // The button that asked goes away, and the focus with it.
@@ -75,6 +79,19 @@ export function WordLookUp({
     document.addEventListener("visibilitychange", back);
     return () => document.removeEventListener("visibilitychange", back);
   }, [signedOut]);
+
+  if (!fits) {
+    return (
+      <>
+        <h1 id={titleId} className="sr-only">
+          Không tra được
+        </h1>
+        <p role="alert" className="in-[[role=dialog]]:pr-8">
+          Flumii chỉ tra từ hay cụm từ tiếng Anh, dài tối đa {MAX_LENGTH} ký tự.
+        </p>
+      </>
+    );
+  }
 
   return (
     <>
@@ -104,7 +121,7 @@ export function WordLookUp({
             onWrite={(part, draft) => {
               opener.current = document.activeElement;
               setNotice("");
-              const term = sought === text ? termToAdd(before, text, part) : writtenPart(sought, part);
+              const term = sought === text && before !== null ? termToAdd(before, text, part) : writtenPart(sought, part);
               setWriting({ term, draft });
             }}
             onLists={takeLists}
