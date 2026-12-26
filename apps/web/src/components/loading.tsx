@@ -107,7 +107,10 @@ export function GrammarPathSkeleton() {
           <Skeleton className="h-9 w-40" />
           <Skeleton className="h-5 w-[28rem] max-w-full" />
         </div>
-        <Skeleton className="h-11 w-44 rounded-lg" />
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <Skeleton className="h-11 w-44 rounded-lg" />
+          <Skeleton className="h-11 w-full rounded-lg sm:max-w-md lg:w-80" />
+        </div>
       </div>
       <div className="flex flex-col gap-10 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-12 xl:gap-16">
         <div className="-mx-1 flex gap-1 overflow-hidden px-1 lg:mx-0 lg:flex-col lg:px-0 lg:pt-2">

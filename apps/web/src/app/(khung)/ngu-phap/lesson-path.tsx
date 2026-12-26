@@ -1,10 +1,18 @@
+"use client";
+
 import Link from "next/link";
-import { ArrowRight, Check } from "lucide-react";
+import { useMemo, useRef } from "react";
+import { ArrowRight, Check, Search, SearchX } from "lucide-react";
+import { parseAsString, useQueryState } from "nuqs";
 import { BoldText } from "@/components/bold-text";
-import type { GrammarLessonInPath, GrammarPathLevel } from "@flumii/core";
+import { Button, buttonVariants } from "@/components/ui/button";
+import { Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@/components/ui/empty";
+import { Input } from "@/components/ui/input";
+import type { GrammarPathLevel } from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { LEVEL_NAMES } from "./labels";
 import { LevelNav } from "./level-nav";
+import { searchPath, type FoundLevel, type NumberedLesson } from "./path-search";
 
 /** The anchor of a level's part of the path, which the level map links to. */
 function levelId(level: string) {
@@ -12,30 +20,107 @@ function levelId(level: string) {
 }
 
 /**
- * One line running from the first lesson to the last, each level a station on
+ * A row whose one action opens the first lesson, with a search box at its end,
+ * then one line running from the first lesson to the last, each level a station on
  * it and each lesson a numbered stop. Wide screens keep the levels in a column
- * beside it that follows the reading; narrower ones show them as a map above it.
+ * beside it that follows the reading; narrower ones show them as a map above
+ * it. The box keeps only the lessons that match, as the Learner
+ * types: the whole path is already here, so nothing is asked of the server.
+ * The term is the `tim` of the address, so a reload or Back keeps it.
  */
 export function LessonPath({ path }: { path: GrammarPathLevel[] }) {
+  const [term, setTerm] = useQueryState("tim", parseAsString.withDefault(""));
+  const box = useRef<HTMLInputElement>(null);
+  const levels = useMemo(() => searchPath(path, term), [path, term]);
+  const navItems = useMemo(
+    () =>
+      path
+        .filter(({ level }) => levels.some((left) => left.level === level))
+        .map(({ level, lessons }) => ({
+          id: levelId(level),
+          level,
+          name: LEVEL_NAMES[level],
+          count: lessons.length,
+          // Done again or not, a lesson completed once stays done.
+          done: lessons.filter(({ best }) => best !== null).length,
+        })),
+    [path, levels],
+  );
+  const total = path.reduce((sum, { lessons }) => sum + lessons.length, 0);
+  const found = levels.reduce((sum, { lessons }) => sum + lessons.length, 0);
+
   return (
-    <div className="flex flex-col gap-10 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-12 xl:gap-16">
-      <aside className="lg:sticky lg:top-[calc(3.75rem+1px)] lg:self-start lg:pt-2">
-        <LevelNav
-          items={path.map(({ level, lessons }) => ({
-            id: levelId(level),
-            level,
-            name: LEVEL_NAMES[level],
-            count: lessons.length,
-            // Done again or not, a lesson completed once stays done.
-            done: lessons.filter(({ best }) => best !== null).length,
-          }))}
-        />
-      </aside>
-      <div className="min-w-0 max-w-3xl">
-        {path.map((level, i) => (
-          <LevelPart key={level.level} level={level} first={i === 0} last={i === path.length - 1} />
-        ))}
+    <div className="flex flex-col gap-10">
+      <div className="flex flex-wrap items-center gap-x-5 gap-y-4">
+        <Link
+          href={`/ngu-phap/${path[0].lessons[0].slug}`}
+          className={cn(buttonVariants({ size: "lg" }), "group h-11 px-5")}
+        >
+          Bắt đầu từ bài 1
+          <ArrowRight
+            aria-hidden
+            className="transition-transform duration-200 ease-out group-hover:translate-x-0.5 motion-reduce:transition-none"
+          />
+        </Link>
+        <p className="text-sm text-muted-foreground tabular-nums">
+          {total} bài
+        </p>
+        <div role="search" className="relative w-full sm:max-w-md lg:ml-auto lg:w-80">
+          <Search
+            aria-hidden
+            className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground"
+          />
+          <Input
+            ref={box}
+            type="search"
+            value={term}
+            onChange={(event) => void setTerm(event.target.value || null)}
+            placeholder="Tìm bài, ví dụ: câu bị động"
+            aria-label="Tìm bài ngữ pháp theo tên hoặc công thức"
+            autoComplete="off"
+            className="h-11 pl-9"
+          />
+          {/* The list changing as one types shows this to those who see it. */}
+          <p role="status" className="sr-only">
+            {term.trim() && `${found} bài khớp`}
+          </p>
+        </div>
       </div>
+
+      {levels.length === 0 ? (
+        <Empty className="border">
+          <EmptyHeader>
+            <EmptyMedia variant="icon">
+              <SearchX aria-hidden />
+            </EmptyMedia>
+            <EmptyTitle>Không có bài nào khớp</EmptyTitle>
+            <EmptyDescription>Thử từ khoá khác hoặc ngắn hơn.</EmptyDescription>
+          </EmptyHeader>
+          <EmptyContent>
+            <Button
+              variant="outline"
+              onClick={() => {
+                void setTerm(null);
+                // The button goes with the message, so the typing goes on in the box.
+                box.current?.focus();
+              }}
+            >
+              Xoá từ khoá
+            </Button>
+          </EmptyContent>
+        </Empty>
+      ) : (
+        <div className="flex flex-col gap-10 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-12 xl:gap-16">
+          <aside className="lg:sticky lg:top-[calc(3.75rem+1px)] lg:self-start lg:pt-2">
+            <LevelNav items={navItems} />
+          </aside>
+          <div className="min-w-0 max-w-3xl">
+            {levels.map((level, i) => (
+              <LevelPart key={level.level} level={level} first={i === 0} last={i === levels.length - 1} />
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 }
@@ -58,7 +143,7 @@ function LevelPart({
   first,
   last,
 }: {
-  level: GrammarPathLevel;
+  level: FoundLevel;
   first: boolean;
   last: boolean;
 }) {
@@ -99,7 +184,7 @@ function LevelPart({
       <ol>
         {lessons.map((lesson, i) => (
           <li key={lesson.slug}>
-            <LessonStop lesson={lesson} number={i + 1} end={last && i === lessons.length - 1} />
+            <LessonStop lesson={lesson} end={last && i === lessons.length - 1} />
           </li>
         ))}
       </ol>
@@ -112,7 +197,8 @@ function LevelPart({
  * the sentence pattern it teaches and its first sentence. The whole row opens
  * it; the line stops at the very last.
  */
-function LessonStop({ lesson, number, end }: { lesson: GrammarLessonInPath; number: number; end: boolean }) {
+function LessonStop({ lesson, end }: { lesson: NumberedLesson; end: boolean }) {
+  const { number } = lesson;
   const describedBy =
     [
       lesson.status !== "not-started" && `${lesson.slug}-trang-thai`,
