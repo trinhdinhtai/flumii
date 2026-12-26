@@ -1,5 +1,5 @@
 import type { PersonalWordInput } from "@flumii/core";
-import type { Adding, LookUp, Saving, SavingToNewList, SignIn } from "./flumii";
+import type { Adding, Drafting, LookUp, Saving, SavingToNewList, SignIn } from "./flumii";
 
 /** Everything the service worker can be asked. */
 export type ExtensionMessage =
@@ -11,7 +11,9 @@ export type ExtensionMessage =
   /** Makes a list named `name` and saves a Word to it. */
   | { type: "save-word-to-new-list"; wordId: string; name: string }
   /** Writes a Personal Word into a list. */
-  | { type: "add-word"; listId: string; word: PersonalWordInput };
+  | { type: "add-word"; listId: string; word: PersonalWordInput }
+  /** Has AI draft Words for `term`; nothing is saved. */
+  | { type: "draft-words"; term: string };
 
 /** What the service worker answers to each. */
 type Answers = {
@@ -20,6 +22,7 @@ type Answers = {
   "save-word": Saving;
   "save-word-to-new-list": SavingToNewList;
   "add-word": Adding;
+  "draft-words": Drafting;
 };
 
 /** What to take a failed `ask` for, as when the service worker is gone. */
