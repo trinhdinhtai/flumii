@@ -253,6 +253,15 @@ describe("The daily limit on AI drafting", () => {
     expect((await core.wordDraftAllowance(learner.id)).remaining).toBe(WORD_DRAFTS_PER_DAY);
   });
 
+  it("does not count a request AI answers later than the caller waits for", async () => {
+    const writer: WordWriter = { writeDrafts: () => new Promise(() => {}) };
+    const { core, learner } = await setup(writer);
+
+    await expect(core.draftWords(learner.id, "ambergris", 20)).rejects.toThrow(WordDraftFailedError);
+
+    expect((await core.wordDraftAllowance(learner.id)).remaining).toBe(WORD_DRAFTS_PER_DAY);
+  }, 3000);
+
   it("lets no more than 30 requests through when they come at once", async () => {
     const writer = createFakeWordWriter();
     const { core, learner } = await setup(writer);

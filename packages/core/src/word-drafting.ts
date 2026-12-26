@@ -154,6 +154,20 @@ export async function writeWordDrafts(
   return { drafts, costUsd: Math.round(costUsd * 1e6) / 1e6 };
 }
 
+/** What `work` gives, or WordDraftFailedError once it took `ms` milliseconds; no limit without. */
+async function within<T>(ms: number | undefined, work: Promise<T>): Promise<T> {
+  if (ms === undefined) return work;
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const late = new Promise<never>((_, reject) => {
+    timer = setTimeout(() => reject(new WordDraftFailedError()), ms);
+  });
+  try {
+    return await Promise.race([work, late]);
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 export function wordDrafting({ db, clock, wordWriter }: CoreDeps) {
   const use = schema.wordDraftUse;
 
@@ -213,21 +227,22 @@ export function wordDrafting({ db, clock, wordWriter }: CoreDeps) {
      * edit and save as a Personal Word: one per part of speech the library
      * and the Learner do not have yet, for its most common sense. Nothing is
      * saved. Each call takes one of the Learner's WORD_DRAFTS_PER_DAY tries
-     * of the day, handed back when it fails.
+     * of the day, handed back when it fails, as it does when AI takes longer
+     * than `limitMs` milliseconds, for a caller that waits no longer.
      *
      * Throws WordDraftTermError for a blank or too long term,
      * AiNotConfiguredError without AI, WordDraftLimitError when no try is
      * left today, WordDraftNoneError when the AI has nothing to write for the
      * term and WordDraftFailedError when it gives nothing usable.
      */
-    async draftWords(learnerId: string, term: string): Promise<DraftedWords> {
+    async draftWords(learnerId: string, term: string, limitMs?: number): Promise<DraftedWords> {
       const sought = draftedTerm(term);
       if (!wordWriter) throw new AiNotConfiguredError();
       const { day, resetsAt } = await today(learnerId);
       const remaining = await reserve(learnerId, day);
       if (remaining === null) throw new WordDraftLimitError(resetsAt);
       try {
-        return { ...(await writeWordDrafts(db, wordWriter, learnerId, sought)), remaining };
+        return { ...(await within(limitMs, writeWordDrafts(db, wordWriter, learnerId, sought))), remaining };
       } catch (error) {
         await handBack(learnerId, day);
         throw error;
