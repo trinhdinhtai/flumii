@@ -13,8 +13,19 @@ import { Meanings } from "./meanings";
 import { NewWord } from "./new-word";
 import type { CardPort } from "./port";
 
-/** What the text chosen on a web page means: looked up in the Dictionary as this shows. */
-export function Card({ chosen: { text, before, sentence }, port }: { chosen: Chosen; port: CardPort }) {
+/**
+ * What the text chosen on a web page means: looked up in the Dictionary as this
+ * shows. Without `focus` it leaves that to the page until the Learner comes to the card.
+ */
+export function Card({
+  chosen: { text, before, sentence },
+  focus,
+  port,
+}: {
+  chosen: Chosen;
+  focus: boolean;
+  port: CardPort;
+}) {
   /** What is looked up: the text, then the term of the Word added last. */
   const [sought, setSought] = useState(text);
   const [answer, setAnswer] = useState<LookUp | null>(null);
@@ -66,10 +77,19 @@ export function Card({ chosen: { text, before, sentence }, port }: { chosen: Cho
     return () => document.removeEventListener("visibilitychange", back);
   }, [signedOut]);
 
+  useEffect(() => {
+    if (focus) card.current!.focus();
+    // The frame got the focus, as by Tab: on to what is in it.
+    const onFocus = () => {
+      if (document.activeElement === document.body) card.current?.focus();
+    };
+    window.addEventListener("focus", onFocus);
+    return () => window.removeEventListener("focus", onFocus);
+  }, [focus]);
+
   // The page around it gives the card its height.
   useEffect(() => {
     const element = card.current!;
-    element.focus();
     const sizes = new ResizeObserver(() => port.post({ type: "height", height: element.offsetHeight + 2 }));
     sizes.observe(element);
     return () => sizes.disconnect();

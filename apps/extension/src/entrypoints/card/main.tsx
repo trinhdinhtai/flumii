@@ -7,10 +7,10 @@ import { openPort } from "./port";
 const root = createRoot(document.getElementById("root")!);
 
 // Empty when the page put the card there itself: no frame knows its key.
-void openPort(({ chosen, port }) => {
+void openPort(({ chosen, focus, port }) => {
   root.render(
     <StrictMode>
-      <Card chosen={chosen} port={port} />
+      <Card chosen={chosen} focus={focus} port={port} />
     </StrictMode>,
   );
 });

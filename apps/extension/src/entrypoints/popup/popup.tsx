@@ -1,13 +1,16 @@
-import { useEffect, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import { Button } from "@/components/ui/button";
+import { Label } from "@/components/ui/label";
+import { Switch } from "@/components/ui/switch";
 import logoDark from "../../../../web/public/logo-flumii-dark.svg";
 import logo from "../../../../web/public/logo-flumii.svg";
 import { openSignIn, type SignIn } from "@/lib/flumii";
 import { ask } from "@/lib/messages";
+import { doubleClickLooksUp } from "@/lib/settings";
 
 const UNREACHABLE: SignIn = { status: "unreachable" };
 
-/** What the toolbar icon opens: whether the Learner is signed in to Flumii. */
+/** What the toolbar icon opens: whether the Learner is signed in to Flumii, and how words are looked up. */
 export function Popup() {
   const [signIn, setSignIn] = useState<SignIn | null>(null);
 
@@ -55,6 +58,38 @@ export function Popup() {
           </>
         )}
       </div>
+      <DoubleClickSwitch />
     </main>
+  );
+}
+
+function DoubleClickSwitch() {
+  const id = useId();
+  /** Null until read from the browser. */
+  const [on, setOn] = useState<boolean | null>(null);
+  useEffect(() => {
+    void doubleClickLooksUp.getValue().then(setOn);
+  }, []);
+
+  return (
+    <div className="flex items-start justify-between gap-4 border-t pt-4">
+      <div className="flex flex-col gap-1">
+        <Label htmlFor={id}>Nhấp đúp để tra ngay</Label>
+        <p id={`${id}-hint`} className="text-xs text-muted-foreground">
+          Từ bạn nhấp đúp được gửi về Flumii để tra. Khi tắt, nhấp đúp chỉ hiện nút Flumii.
+        </p>
+      </div>
+      {on !== null && (
+        <Switch
+          id={id}
+          aria-describedby={`${id}-hint`}
+          checked={on}
+          onCheckedChange={(next) => {
+            setOn(next);
+            void doubleClickLooksUp.setValue(next);
+          }}
+        />
+      )}
+    </div>
   );
 }
