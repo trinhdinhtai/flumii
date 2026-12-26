@@ -7,6 +7,7 @@
     "build": "pnpm --filter @flumii/web build",
     "dev:extension": "pnpm --filter @flumii/extension dev",
     "build:extension": "pnpm --filter @flumii/extension build",
+    "zip:extension": "pnpm --filter @flumii/extension run zip",
     "start": "pnpm --filter @flumii/web start",
     "lint": "eslint",
     "typecheck": "pnpm -r typecheck",
