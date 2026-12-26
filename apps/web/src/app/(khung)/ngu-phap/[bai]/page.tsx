@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default function GrammarLessonPage({ params }: Props) {
   return (
-    <div className="w-full max-w-5xl">
+    <div className="w-full max-w-7xl">
       {/* The way back is the breadcrumb in the frame's bar (@thanh). */}
       <Suspense fallback={<PageSkeleton />}>
         <Lesson params={params} />
@@ -60,7 +60,7 @@ async function Lesson({ params }: { params: Props["params"] }) {
   ];
 
   return (
-    <div className="grid gap-12 lg:grid-cols-[minmax(0,42rem)_12rem] lg:gap-16 xl:grid-cols-[minmax(0,44rem)_13rem] xl:gap-20">
+    <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_12rem] xl:grid-cols-[minmax(0,1fr)_13rem] xl:gap-16">
       <article className="flex min-w-0 flex-col gap-10">
         <header className="flex flex-col gap-4 border-b pb-8">
           <h1 className="text-3xl font-semibold tracking-tight text-balance md:text-4xl">{lesson.title}</h1>

@@ -44,7 +44,7 @@ export function ExplanationBlocks({ blocks, flat = false }: { blocks: Explanatio
           <p
             key={i}
             className={cn(
-              "max-w-prose text-pretty whitespace-pre-line",
+              "max-w-[80ch] text-pretty whitespace-pre-line",
               flat ? "text-lg leading-8" : "text-base leading-7",
             )}
           >
@@ -53,7 +53,7 @@ export function ExplanationBlocks({ blocks, flat = false }: { blocks: Explanatio
         );
       case "list":
         return (
-          <ul key={i} className="flex max-w-prose flex-col gap-2 text-base leading-7">
+          <ul key={i} className="flex max-w-[80ch] flex-col gap-2 text-base leading-7">
             {block.items.map((item, j) => (
               <li key={j} className="flex gap-3">
                 <span aria-hidden className="mt-[0.7rem] size-1.5 shrink-0 rounded-full bg-muted-foreground/60" />
