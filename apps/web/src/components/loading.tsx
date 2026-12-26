@@ -118,7 +118,7 @@ export function GrammarPathSkeleton() {
             <Skeleton key={i} className="h-12 w-40 shrink-0 rounded-xl lg:w-full" />
           ))}
         </div>
-        <div className="flex max-w-3xl flex-col gap-2">
+        <div className="flex min-w-0 flex-col gap-2">
           <div className="flex items-center gap-4 py-2 md:gap-6">
             <Skeleton className="size-12 rounded-xl" />
             <Skeleton className="h-7 w-32" />

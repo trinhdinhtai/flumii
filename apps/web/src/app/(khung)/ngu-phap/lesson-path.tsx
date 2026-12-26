@@ -114,7 +114,7 @@ export function LessonPath({ path }: { path: GrammarPathLevel[] }) {
           <aside className="lg:sticky lg:top-[calc(3.75rem+1px)] lg:self-start lg:pt-2">
             <LevelNav items={navItems} />
           </aside>
-          <div className="min-w-0 max-w-3xl">
+          <div className="min-w-0">
             {levels.map((level, i) => (
               <LevelPart key={level.level} level={level} first={i === 0} last={i === levels.length - 1} />
             ))}
