@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { NotebookText } from "lucide-react";
 import { WordLookUp } from "@/components/look-up/word-look-up";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -6,7 +7,7 @@ import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
 import logoDark from "../../../../web/public/logo-flumii-dark.svg";
 import logo from "../../../../web/public/logo-flumii.svg";
-import { openSignIn, type SignIn } from "@/lib/flumii";
+import { openSignIn, openWordLists, type SignIn } from "@/lib/flumii";
 import { ask } from "@/lib/messages";
 import { currentSite, type Site } from "@/lib/page-messages";
 import { textToLookUp } from "@/lib/selected-text";
@@ -36,7 +37,11 @@ export function Popup() {
         </picture>
       </h1>
       <LookUpField />
-      <div role="status" className="flex min-h-18 flex-col items-start gap-3">
+      <div className="flex flex-col gap-4 border-t pt-4">
+        <SiteSwitch />
+        <DoubleClickSwitch />
+      </div>
+      <div role="status" className="flex min-h-8 flex-col items-start gap-3 border-t pt-4">
         {signIn === null && <p className="text-muted-foreground">Đang kiểm tra đăng nhập…</p>}
         {signIn?.status === "signed-in" && <p>Bạn đã đăng nhập Flumii.</p>}
         {signIn?.status === "signed-out" && (
@@ -68,10 +73,16 @@ export function Popup() {
           </>
         )}
       </div>
-      <div className="flex flex-col gap-4 border-t pt-4">
-        <SiteSwitch />
-        <DoubleClickSwitch />
-      </div>
+      <Button
+        variant="outline"
+        onClick={() => {
+          openWordLists();
+          window.close();
+        }}
+      >
+        <NotebookText aria-hidden />
+        Mở Sổ tay từ vựng
+      </Button>
     </main>
   );
 }

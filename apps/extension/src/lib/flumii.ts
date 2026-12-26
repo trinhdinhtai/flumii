@@ -160,3 +160,8 @@ export async function draftWords(term: string): Promise<Drafting> {
 export function openSignIn() {
   void browser.tabs.create({ url: `${__FLUMII_ORIGIN__}/dang-nhap` });
 }
+
+/** Opens the Learner's Word Lists on Flumii in a new tab. */
+export function openWordLists() {
+  void browser.tabs.create({ url: `${__FLUMII_ORIGIN__}/tu-vung/so-tay` });
+}
