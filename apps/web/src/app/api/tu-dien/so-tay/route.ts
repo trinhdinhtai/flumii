@@ -19,7 +19,7 @@ export async function GET() {
  * Makes a list named `name` and saves the Word `wordId` to it, or to Đã lưu
  * once all lists are taken (`fellBack`).
  */
-export const POST = writeRoute(async (learnerId, { wordId, name }) => {
+export const POST = writeRoute(async ({ id: learnerId }, { wordId, name }) => {
   if (typeof wordId !== "string" || typeof name !== "string") return new Response(null, { status: 400 });
   return answerWithLists(learnerId, () => core.saveWordToNewList(learnerId, wordId, name));
 });
