@@ -15,6 +15,16 @@ const sections = [
     ],
   },
   {
+    title: "Tiện ích Flumii trên trình duyệt",
+    items: [
+      "Tiện ích cho Chrome và Edge chỉ gửi chữ trên trang web về Flumii khi bạn chủ động tra hoặc lưu: bấm nút Flumii cạnh chữ vừa bôi đen, nhấp đúp vào một từ, chọn tra trong menu chuột phải, hoặc gõ từ vào ô tra trên thanh công cụ rồi bấm tra. Kéo để bôi đen thì chưa gửi gì. Bạn tắt được việc nhấp đúp để tra ngay ở khung trên thanh công cụ.",
+      "Khi bạn tự viết một từ, câu chứa từ đó được điền sẵn vào ô ví dụ ngay trên máy của bạn. Câu này chỉ được gửi về Flumii khi bạn bấm “Lưu từ”, và bạn sửa hoặc xoá được trước khi lưu. Khi bạn nhờ AI soạn, tiện ích chỉ gửi từ cần soạn.",
+      "Tiện ích không gửi địa chỉ trang bạn đang xem và không đọc lịch sử duyệt web. Tên những trang bạn đã tắt nút Flumii chỉ lưu trong trình duyệt của bạn.",
+      "Tiện ích dùng chung phiên đăng nhập Flumii trong trình duyệt: bạn đăng xuất Flumii thì tiện ích cũng đăng xuất.",
+      "Flumii chỉ dùng dữ liệu nhận từ tiện ích để tra, soạn và lưu từ cho bạn, tuân theo Chính sách dữ liệu người dùng của Chrome Web Store, gồm cả các yêu cầu về Sử dụng hạn chế (Limited Use).",
+    ],
+  },
+  {
     title: "Chúng tôi dùng thông tin để làm gì",
     items: [
       "Tạo và giữ tài khoản của bạn, cho bạn đăng nhập.",
@@ -28,13 +38,14 @@ const sections = [
     items: [
       "Dữ liệu được lưu trong cơ sở dữ liệu Neon và ứng dụng chạy trên Vercel.",
       "Email đăng nhập được gửi qua Brevo, chỉ kèm địa chỉ email của bạn.",
+      "Khi bạn nhờ AI soạn một từ, Flumii gửi từ đó, kèm những loại từ đã có sẵn để AI khỏi soạn lại, tới Gemini của Google. Flumii không gửi tên, email hay thông tin tài khoản của bạn. Từ bạn tự thêm được gửi tới dịch vụ đọc văn bản của Google để tạo phát âm, và âm thanh được lưu trên Cloudflare. Khi bạn bấm nghe, trình duyệt tải âm thanh từ đó.",
       "Các bên này chỉ xử lý dữ liệu để Flumii hoạt động, không dùng cho mục đích riêng của họ.",
     ],
   },
   {
     title: "Cookie",
     items: [
-      "Flumii chỉ dùng một cookie phiên đăng nhập để biết bạn đã đăng nhập. Không có cookie quảng cáo hay theo dõi.",
+      "Flumii dùng cookie để biết bạn đã đăng nhập, để việc đăng nhập diễn ra trọn vẹn và để nhớ vài lựa chọn hiển thị, như thu gọn thanh bên. Không có cookie quảng cáo hay theo dõi.",
       "Một vài cài đặt trên thiết bị, như bật hay tắt âm thanh, được lưu ngay trong trình duyệt của bạn.",
     ],
   },
@@ -67,7 +78,7 @@ export default function PrivacyPolicyPage() {
           <h1 className="text-3xl font-medium tracking-[-0.03em] text-balance">
             Chính sách quyền riêng tư
           </h1>
-          <p className="text-sm text-muted-foreground">Cập nhật ngày 6/12/2026</p>
+          <p className="text-sm text-muted-foreground">Cập nhật ngày 26/12/2026</p>
         </div>
 
         <p className="text-pretty">
