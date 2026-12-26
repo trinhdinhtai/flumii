@@ -30,7 +30,21 @@ App ở `apps/extension` (WXT, React, Manifest V3), một bản cho cả Chrome 
 
 Nạp vào trình duyệt: mở `chrome://extensions` hoặc `edge://extensions`, bật Developer mode, chọn Load unpacked rồi chọn thư mục ở trên. Khi dev, sửa code thì Extension tự tải lại.
 
-Để lưu được từ, thêm ID của Extension (ở trang vừa mở) vào `EXTENSION_IDS` trong `apps/web/.env` rồi chạy lại Flumii: các route ghi chỉ nhận request từ chính Flumii và từ những ID đó. Extension nạp từ thư mục khác thì có ID khác. Bản production cần ID do Chrome Web Store và Edge Add-ons cấp.
+Để lưu được từ, thêm ID của Extension (ở trang vừa mở) vào `EXTENSION_IDS` trong `apps/web/.env` rồi chạy lại Flumii: các route ghi chỉ nhận request từ chính Flumii và từ những ID đó. Extension nạp từ thư mục khác thì có ID khác. Bản trên cửa hàng dùng ID do cửa hàng cấp: xem bước 4 dưới đây.
+
+### Nộp lên cửa hàng
+
+Chữ, ảnh, lý do cho từng quyền và phần khai báo dữ liệu có sẵn trong `docs/extension-store/`; `listing.md` ở đó ghi ô nào điền gì.
+
+1. Deploy production trước, để https://flumii.app/chinh-sach-quyen-rieng-tu đã có mục về tiện ích.
+2. Lần nộp sau phải có số phiên bản lớn hơn: tăng `version` trong `apps/extension/package.json`.
+3. Chạy `pnpm zip:extension`. Gói `flumii-<phiên bản>-chrome.zip` nằm trong `.output/extension` ở repo chính, luôn trỏ tới `https://flumii.app` kể cả khi có đặt `FLUMII_ORIGIN`. Lệnh này cũng dựng lại `chrome-mv3` cạnh đó, như `pnpm build:extension`. Cả hai cửa hàng nhận cùng một gói.
+4. **Chrome Web Store**: mở [Developer Dashboard](https://chrome.google.com/webstore/devconsole) (lần đầu cần đăng ký tài khoản và trả phí một lần), chọn Add new item rồi tải gói lên. Bản nháp đã có ID, gồm 32 chữ cái, hiện trên trang của tiện ích trong Dashboard. Đặt ID đó vào production ngay, trước khi nộp, vì người duyệt cũng cần lưu được từ:
+   1. Trên Vercel, vào Settings → Environment Variables của project, thêm ID vào `EXTENSION_IDS` cho môi trường Production. Nhiều ID thì cách nhau bằng dấu phẩy; giữ lại các ID đang có.
+   2. Redeploy bản production: biến môi trường mới chỉ có tác dụng từ lần deploy sau.
+5. Điền các tab Store listing, Privacy và Test instructions theo `listing.md`. Ở Distribution chọn **Unlisted**, rồi bấm Submit for review.
+6. **Edge Add-ons**: mở [Partner Center](https://partner.microsoft.com/dashboard/microsoftedge), tạo extension mới, tải cùng gói đó lên và điền theo `listing.md`. Ở Availability chọn **Hidden**. Edge cấp ID khác Chrome. Tìm ID 32 chữ cái ở trang tổng quan của tiện ích trong Partner Center (không phải Product ID) và thêm vào `EXTENSION_IDS` như bước 4 trước khi nộp. Nếu ở đó chưa có ID thì ghi ở Notes for certification rằng việc lưu từ chỉ bật sau khi có ID; khi được duyệt, lấy ID ở phần cuối địa chỉ trang trên Edge Add-ons, hoặc ở `edge://extensions` sau khi cài, rồi thêm vào và redeploy.
+7. Khi được duyệt, cài từ cửa hàng rồi thử tra, lưu, tự viết, soạn bằng AI và đăng xuất. Tra được mà lưu báo lỗi thì `EXTENSION_IDS` chưa có ID đó, hoặc chưa redeploy.
 
 ## Deploy (Vercel)
 
@@ -46,6 +60,7 @@ Migration chạy trước khi build xong, nên một migration chỉ nên thêm 
 |---|---|
 | `pnpm dev` | Dev server |
 | `pnpm dev:extension`, `pnpm build:extension` | Chạy Extension khi dev, dựng bản production (xem Extension) |
+| `pnpm zip:extension` | Dựng gói Extension để nộp lên Chrome Web Store và Edge Add-ons (xem Nộp lên cửa hàng) |
 | `pnpm typecheck` | Kiểm tra kiểu |
 | `pnpm lint` | ESLint |
 | `pnpm test` | Test mọi package, gồm lõi nghiệp vụ (PGlite, không cần database) |

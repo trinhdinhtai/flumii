@@ -105,8 +105,9 @@ export default defineContentScript({
       if (!button || !hasFocus(button.floating)) left = { focused: document.activeElement, place };
       hideButton();
       const frame = document.createElement("iframe");
-      // The card asks for the text by this key, which nothing else knows.
-      const key = crypto.randomUUID();
+      // The card asks for the text by this key, which nothing else knows. Not
+      // from randomUUID, which a page without HTTPS does not have.
+      const key = crypto.getRandomValues(new Uint32Array(4)).join("-");
       frame.src = `${browser.runtime.getURL("/card.html")}#${key}`;
       frame.title = "Tra từ bằng Flumii";
       // Without it, a page that asks this of its frames (COEP) gets no card.

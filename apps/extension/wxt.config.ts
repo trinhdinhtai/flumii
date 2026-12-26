@@ -11,6 +11,8 @@ export default defineConfig({
   webExt: { disabled: true },
   // Away from 3000, where Flumii itself runs.
   dev: { server: { port: 3100 } },
+  // Named flumii-<version>-chrome.zip, for the stores of both browsers.
+  zip: { name: "flumii" },
   hooks: {
     "config:resolved": ({ config }) => {
       // A build for another address, to try something out, must not take the place of the one in use.

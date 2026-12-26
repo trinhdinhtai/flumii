@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "wxt",
     "build": "wxt build",
+    "zip": "FLUMII_ORIGIN= wxt zip",
     "typecheck": "wxt prepare && tsc --noEmit",
     "test": "vitest run"
   },
