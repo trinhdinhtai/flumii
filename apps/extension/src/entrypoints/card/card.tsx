@@ -31,8 +31,8 @@ export function Card({
   const [answer, setAnswer] = useState<LookUp | null>(null);
   /** Bumped to ask again. */
   const [tries, setTries] = useState(0);
-  /** The term to write a Word of, once the Learner asked to. */
-  const [writing, setWriting] = useState<string | null>(null);
+  /** The term to write a Word of, once the Learner asked to, and whether AI drafts it at once. */
+  const [writing, setWriting] = useState<{ term: string; draft: boolean } | null>(null);
   /** Says a Word was added. */
   const [notice, setNotice] = useState("");
   /** What opened the form, for the focus to go back to. */
@@ -132,11 +132,13 @@ export function Card({
             text={sought}
             parts={answer.parts}
             accent={answer.accent}
+            canDraftWords={answer.canDraftWords}
             lists={answer.lists}
-            onWrite={(part) => {
+            onWrite={(part, draft) => {
               opener.current = document.activeElement;
               setNotice("");
-              setWriting(sought === text ? termToAdd(before, text, part) : writtenPart(sought, part));
+              const term = sought === text ? termToAdd(before, text, part) : writtenPart(sought, part);
+              setWriting({ term, draft });
             }}
             onLists={takeLists}
             onSignedOut={() => {
@@ -163,8 +165,10 @@ export function Card({
       </div>
       {writing !== null && answer?.status === "found" && (
         <NewWord
-          term={writing}
+          term={writing.term}
           example={sentence}
+          canDraft={answer.canDraftWords}
+          draftOnOpen={writing.draft}
           lists={answer.lists}
           onLists={takeLists}
           onDone={(term, said) => {

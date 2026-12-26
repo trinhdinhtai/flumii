@@ -2,7 +2,7 @@ import { Fragment } from "react";
 import type { Accent, PressedWord, PressedWordPart } from "@flumii/core";
 import { partOfSpeechLabel } from "@flumii/core/part-of-speech";
 import { pressedText, writtenPart } from "@flumii/core/pressed-text";
-import { PenLine, Plus, Volume2 } from "lucide-react";
+import { PenLine, Plus, Sparkles, Volume2 } from "lucide-react";
 import { WordDefinition } from "@/components/word-definition";
 import { WordTags } from "@/components/word-tags";
 import { Button } from "@/components/ui/button";
@@ -13,20 +13,28 @@ export function Meanings({
   text,
   parts,
   accent,
+  canDraftWords,
   onWrite,
   ...lists
 }: {
   text: string;
   parts: PressedWordPart[];
   accent: Accent;
-  /** Opens the form to write a Word for a part of `text`. */
-  onWrite: (part: string) => void;
+  /** Whether AI is set up to draft Words. */
+  canDraftWords: boolean;
+  /** Opens the form to write a Word for a part of `text`; with `draft`, AI drafts it at once. */
+  onWrite: (part: string, draft: boolean) => void;
 } & Lists) {
-  if (parts.length === 0) return <Missing written={text} onWrite={() => onWrite(pressedText(text))} />;
+  if (parts.length === 0) {
+    const write = (draft: boolean) => onWrite(pressedText(text), draft);
+    return <Missing written={text} canDraftWords={canDraftWords} onWrite={write} />;
+  }
   return parts.map((part) => {
     const written = writtenPart(text, part.text);
-    const write = () => onWrite(part.text);
-    if (part.words.length === 0) return <Missing key={part.text} written={written} onWrite={write} />;
+    const write = (draft: boolean) => onWrite(part.text, draft);
+    if (part.words.length === 0) {
+      return <Missing key={part.text} written={written} canDraftWords={canDraftWords} onWrite={write} />;
+    }
     const said = saidAlike(part.words, accent).map((words, i, all) => {
       const [{ id, term, viaBaseForm }] = words;
       // Said once for each Base Form, however many ways it is read.
@@ -41,7 +49,7 @@ export function Meanings({
           size="sm"
           aria-label={`Thêm “${written}” với loại từ khác`}
           className="-ml-2.5 self-start text-muted-foreground"
-          onClick={write}
+          onClick={() => write(false)}
         >
           <Plus aria-hidden />
           Thêm loại từ khác
@@ -51,16 +59,37 @@ export function Meanings({
   });
 }
 
-function Missing({ written, onWrite }: { written: string; onWrite: () => void }) {
+/** Says the library has no `written`, and offers to add it: drafted by AI, where that is set up, or written by hand. */
+function Missing({
+  written,
+  canDraftWords,
+  onWrite,
+}: {
+  written: string;
+  canDraftWords: boolean;
+  onWrite: (draft: boolean) => void;
+}) {
   return (
     <div className="flex flex-col gap-3">
       <p className="text-muted-foreground">
         Thư viện chưa có từ “<span lang="en">{written}</span>”.
       </p>
-      <Button aria-label={`Tự viết từ “${written}”`} onClick={onWrite}>
-        <PenLine aria-hidden />
-        Tự viết từ này
-      </Button>
+      <div className="flex flex-col gap-2">
+        {canDraftWords && (
+          <Button aria-label={`Soạn từ “${written}” bằng AI`} onClick={() => onWrite(true)}>
+            <Sparkles aria-hidden />
+            Soạn bằng AI
+          </Button>
+        )}
+        <Button
+          variant={canDraftWords ? "outline" : "default"}
+          aria-label={`Tự viết từ “${written}”`}
+          onClick={() => onWrite(false)}
+        >
+          <PenLine aria-hidden />
+          Tự viết từ này
+        </Button>
+      </div>
     </div>
   );
 }

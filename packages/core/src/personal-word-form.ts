@@ -1,6 +1,7 @@
 import { DEFINITION_MAX_LENGTH, tidyLine } from "./content-text";
 import { PARTS_OF_SPEECH } from "./part-of-speech";
 import type { PersonalWordInput } from "./personal-word";
+import type { WordDraft } from "./word-writer";
 
 /** The fields of a Personal Word, in the order a form asks for them. */
 export const PERSONAL_WORD_FIELDS = [
@@ -53,4 +54,24 @@ export function personalWordProblems(word: PersonalWordInput): PersonalWordProbl
     definitionTranslation: tooLong(word.definitionTranslation),
   };
   return (Object.keys(wrong) as PersonalWordProblem[]).filter((field) => wrong[field]);
+}
+
+/**
+ * What a form that holds `now` holds once AI gave `drafts`, one or more: the
+ * draft for the part of speech picked, else the first, around the fields the
+ * Learner wrote in, named by `typed`. An example of theirs keeps the
+ * translation beside it, as the draft's is of another sentence.
+ */
+export function wordFromDrafts(
+  drafts: WordDraft[],
+  now: Required<PersonalWordInput>,
+  typed: ReadonlySet<string>,
+): Required<PersonalWordInput> {
+  const draft = drafts.find(({ partOfSpeech }) => partOfSpeech === now.partOfSpeech) ?? drafts[0];
+  const word: Required<PersonalWordInput> = { ...draft };
+  for (const name of PERSONAL_WORD_FIELDS) {
+    if (name !== "term" && name !== "partOfSpeech" && typed.has(name) && now[name]) word[name] = now[name];
+  }
+  if (typed.has("example") && now.example) word.exampleTranslation = now.exampleTranslation;
+  return word;
 }

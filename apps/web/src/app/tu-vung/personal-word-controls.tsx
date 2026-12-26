@@ -59,8 +59,8 @@ import {
   DEFINITION_MAX_LENGTH,
   PARTS_OF_SPEECH,
   PERSONAL_WORD_ERRORS,
-  PERSONAL_WORD_FIELDS,
   personalWordFrom,
+  wordFromDrafts,
   type PersonalWordInput,
   type WordDraft,
   type WordListSummary,
@@ -537,20 +537,12 @@ function PersonalWordForm({
   function takeDrafts(drafts: WordDraft[]) {
     if (!form.current) return;
     const now = fieldsIn(form.current);
-    const draft = drafts.find((d) => d.partOfSpeech === now.partOfSpeech) ?? drafts[0];
-    const term = draft.term.toLowerCase();
+    const term = drafts[0].term.toLowerCase();
     if (draftedTerm.current !== null && draftedTerm.current !== term) typed.current.clear();
     draftedTerm.current = term;
     changed.current.clear();
-    const next: PersonalWordInput = { ...draft };
-    for (const name of PERSONAL_WORD_FIELDS) {
-      if (name !== "term" && name !== "partOfSpeech" && typed.current.has(name) && now[name]) {
-        next[name] = now[name];
-      }
-    }
-    // The example the Learner wrote keeps its own translation: the draft's is of another sentence.
-    if (typed.current.has("example") && now.example) next.exampleTranslation = now.exampleTranslation;
-    setPicked(draft.partOfSpeech);
+    const next = wordFromDrafts(drafts, now, typed.current);
+    setPicked(next.partOfSpeech);
     fill(next);
   }
 

@@ -1,4 +1,4 @@
-import type { Accent, LibraryWord, PersonalWordInput, PressedWordPart, WordListSummary } from "@flumii/core";
+import type { Accent, LibraryWord, PersonalWordInput, PressedWordPart, WordDraft, WordListSummary } from "@flumii/core";
 
 /** What Flumii tells the Extension of the account (`/api/tien-ich/tai-khoan`). */
 export type Account = { accent: Accent; canDraftWords: boolean };
@@ -12,9 +12,9 @@ type NoAnswer =
 /** Whether the Learner is signed in to Flumii in this browser. */
 export type SignIn = { status: "signed-in"; account: Account } | NoAnswer;
 
-/** What the Dictionary has for a word or phrase, the accent the Learner reads it in, and their Word Lists. */
+/** What the Dictionary has for a word or phrase, what Flumii says of the account, and the Learner's Word Lists. */
 export type LookUp =
-  | { status: "found"; parts: PressedWordPart[]; accent: Accent; lists: WordListSummary[] }
+  | ({ status: "found"; parts: PressedWordPart[]; lists: WordListSummary[] } & Account)
   | NoAnswer;
 
 /** Why a Word was not saved, with the Learner's Word Lists as they are then when Flumii said so. */
@@ -37,6 +37,13 @@ export type ExistingWord = Pick<LibraryWord, "id" | "term" | "partOfSpeech" | "m
 export type Adding =
   | { status: "saved"; lists: WordListSummary[] }
   | { status: "refused"; error: string; existing?: ExistingWord; lists: WordListSummary[] }
+  | NoAnswer;
+
+/** What came of having AI draft a Word: Word Drafts to pick from, or why not, and the tries left today. */
+export type Drafting =
+  | { status: "drafted"; drafts: WordDraft[]; remaining: number }
+  /** `error` tells the Learner why not; the tries left are said only when none is. */
+  | { status: "refused"; error: string; remaining?: number }
   | NoAnswer;
 
 /** What Flumii answers at `path`. */
@@ -65,17 +72,25 @@ function write<T>(path: string, body: object) {
   return answer;
 }
 
-async function post<T>(path: string, body: object): Promise<({ status: "saved" } & T) | NotSaved> {
+/**
+ * Sends `body` to `path` at once: what Flumii answers, a `Refused` when it
+ * would not do it. Gives up after `timeout` milliseconds.
+ */
+async function post<T, Refused = { error: string; lists: WordListSummary[] }>(
+  path: string,
+  body: object,
+  timeout = 10_000,
+): Promise<({ status: "saved" } & T) | ({ status: "refused" } & Refused) | NoAnswer> {
   try {
     const response = await fetch(`${__FLUMII_ORIGIN__}${path}`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(body),
       credentials: "include",
-      signal: AbortSignal.timeout(10_000),
+      signal: AbortSignal.timeout(timeout),
     });
     if (response.status === 401) return { status: "signed-out" };
-    if (response.status === 422) return { status: "refused", ...(await response.json()) };
+    if (response.status === 422) return { status: "refused", ...((await response.json()) as Refused) };
     if (!response.ok) return { status: "unreachable" };
     return { status: "saved", ...((await response.json()) as T) };
   } catch {
@@ -99,7 +114,7 @@ export async function fetchLookUp(text: string): Promise<LookUp> {
   if (parts.status !== "ok") return parts;
   if (signIn.status !== "signed-in") return signIn;
   if (lists.status !== "ok") return lists;
-  return { status: "found", parts: parts.body, accent: signIn.account.accent, lists: lists.body };
+  return { status: "found", parts: parts.body, lists: lists.body, ...signIn.account };
 }
 
 /** Saves a Word to a list, or takes it out with `saved` false. Only for the service worker (ADR 0017). */
@@ -118,6 +133,27 @@ export function saveWordToNewList(wordId: string, name: string): Promise<SavingT
 /** Writes a Personal Word into a list. Only for the service worker (ADR 0017). */
 export function addWord(listId: string, word: PersonalWordInput): Promise<Adding> {
   return write<{ lists: WordListSummary[] }>("/api/tu-dien/so-tay/tu-tu-them", { listId, word });
+}
+
+/**
+ * How long AI may take to draft a Word, in milliseconds. The browser stops a
+ * service worker whose request is not answered in 30 seconds, and the card
+ * would never hear of it. Flumii itself gives up a little sooner, and then
+ * takes no try of the Learner's.
+ */
+const DRAFTING_TIMEOUT = 28_000;
+
+/**
+ * Has AI draft Words for `term`; nothing is saved, so it does not wait for
+ * the writes. Only for the service worker (ADR 0017).
+ */
+export async function draftWords(term: string): Promise<Drafting> {
+  const answer = await post<{ drafts: WordDraft[]; remaining: number }, { error: string; remaining?: number }>(
+    "/api/tu-dien/soan-tu",
+    { term },
+    DRAFTING_TIMEOUT,
+  );
+  return answer.status === "saved" ? { ...answer, status: "drafted" } : answer;
 }
 
 /** Opens Flumii's sign-in page in a new tab. */

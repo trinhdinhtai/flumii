@@ -1,4 +1,4 @@
-import { addWord, fetchLookUp, fetchSignIn, saveWord, saveWordToNewList } from "@/lib/flumii";
+import { addWord, draftWords, fetchLookUp, fetchSignIn, saveWord, saveWordToNewList } from "@/lib/flumii";
 import type { ExtensionMessage } from "@/lib/messages";
 
 export default defineBackground(() => {
@@ -20,6 +20,9 @@ export default defineBackground(() => {
         return true;
       case "add-word":
         void addWord(message.listId, message.word).then(sendResponse);
+        return true;
+      case "draft-words":
+        void draftWords(String(message.term)).then(sendResponse);
         return true;
     }
   });

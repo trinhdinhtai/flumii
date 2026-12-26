@@ -1,10 +1,12 @@
 import { useEffect, useId, useRef, useState, useTransition, type ComponentProps, type FormEvent, type ReactNode } from "react";
-import type { PersonalWordInput, WordListSummary } from "@flumii/core";
+import type { PersonalWordInput, WordDraft, WordListSummary } from "@flumii/core";
 import { PARTS_OF_SPEECH, partOfSpeechLabel } from "@flumii/core/part-of-speech";
 import {
   PERSONAL_WORD_ERRORS,
+  PERSONAL_WORD_FIELDS,
   personalWordFrom,
   personalWordProblems,
+  wordFromDrafts,
   type PersonalWordProblem,
 } from "@flumii/core/personal-word-form";
 import { LoaderCircle } from "lucide-react";
@@ -15,6 +17,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Textarea } from "@/components/ui/textarea";
 import { openSignIn, type Adding, type ExistingWord, type Saving } from "@/lib/flumii";
 import { ask, unreachable } from "@/lib/messages";
+import { useWordDrafter, WordDrafter } from "./word-drafter";
 
 /** As the app says it (personal-word-controls.tsx). */
 const NOT_SAVED = "Chưa lưu được từ. Hãy kiểm tra kết nối mạng rồi thử lại.";
@@ -27,15 +30,24 @@ const AS_TYPED = { autoCapitalize: "none", autoCorrect: "off", autoComplete: "of
 /** Why the Word was not added. */
 type Refusal = { error: string; existing?: ExistingWord; signedOut?: boolean };
 
+/** What the fields of `form` hold. */
+function fieldsIn(form: HTMLFormElement) {
+  const data = new FormData(form);
+  return personalWordFrom((name) => data.get(name));
+}
+
 /**
  * The form to write a Personal Word into a list the Learner picks, as the
  * app's own (personal-word-controls.tsx). It starts with `term`, and the
  * sentence of the page as its `example`, which goes to Flumii only as the
- * Learner saves the Word.
+ * Learner saves the Word. With `canDraft`, AI can fill the fields in from the
+ * term, and with `draftOnOpen` does so at once; it is sent nothing else.
  */
 export function NewWord({
   term,
   example,
+  canDraft,
+  draftOnOpen,
   lists,
   onLists,
   onDone,
@@ -43,6 +55,8 @@ export function NewWord({
 }: {
   term: string;
   example: string | null;
+  canDraft: boolean;
+  draftOnOpen: boolean;
   lists: WordListSummary[];
   /** Told the lists as they are after a try that failed. */
   onLists: (lists: WordListSummary[]) => void;
@@ -57,6 +71,20 @@ export function NewWord({
   const [pending, startTransition] = useTransition();
   const refused = useRef<HTMLDivElement>(null);
   const id = useId();
+  const form = useRef<HTMLFormElement>(null);
+  /** The part of speech of the draft in the form: there is one draft for each. */
+  const [picked, setPicked] = useState<string | null>(null);
+  /** The fields the Learner wrote in, which a draft must not write over. */
+  const typed = useRef(new Set<string>());
+  /** The drafts left for another, as the Learner had changed them. */
+  const changed = useRef(new Map<string, PersonalWordInput>());
+  const draftedTerm = useRef<string | null>(null);
+  const drafter = useWordDrafter({
+    draftOnOpen,
+    readTerm: () => (form.current ? fieldsIn(form.current).term : ""),
+    onNoTerm: () => document.getElementById(`${id}-term`)?.focus(),
+    onDrafts: takeDrafts,
+  });
 
   // Sent with Enter from a field further up, it would be out of sight.
   useEffect(() => {
@@ -72,12 +100,44 @@ export function NewWord({
     if (name === "term" || name === "partOfSpeech") setRefusal(null);
   }
 
+  function fill(word: PersonalWordInput) {
+    for (const name of PERSONAL_WORD_FIELDS) {
+      const field = form.current?.elements.namedItem(name);
+      // The part of speech is the Select's to change.
+      if (name !== "partOfSpeech" && (field instanceof HTMLInputElement || field instanceof HTMLTextAreaElement)) {
+        field.value = word[name] ?? "";
+      }
+    }
+    setPartOfSpeech(word.partOfSpeech);
+    setProblems([]);
+    setRefusal(null);
+  }
+
+  /** Fills a draft in around what the Learner wrote; but what they wrote for another term goes. */
+  function takeDrafts(drafts: WordDraft[]) {
+    if (!form.current) return;
+    const term = drafts[0].term.toLowerCase();
+    if (draftedTerm.current !== null && draftedTerm.current !== term) typed.current.clear();
+    draftedTerm.current = term;
+    changed.current.clear();
+    const word = wordFromDrafts(drafts, fieldsIn(form.current), typed.current);
+    setPicked(word.partOfSpeech);
+    fill(word);
+  }
+
+  /** Changes to another draft; coming back finds this one as it was left. */
+  function pickDraft(draft: WordDraft) {
+    if (form.current && picked) changed.current.set(picked, fieldsIn(form.current));
+    setPicked(draft.partOfSpeech);
+    fill(changed.current.get(draft.partOfSpeech) ?? draft);
+  }
+
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     // Enter in a field may send again while the first is on its way.
-    if (pending) return;
-    const sent = new FormData(event.currentTarget);
-    const word = { ...personalWordFrom((name) => sent.get(name)), partOfSpeech: partOfSpeech ?? "" };
+    // A draft on its way would fill in the form of a Word already sent.
+    if (pending || drafter.drafting) return;
+    const word = fieldsIn(event.currentTarget);
     const wrong = personalWordProblems(word);
     setProblems(wrong);
     if (wrong.length > 0) {
@@ -120,11 +180,16 @@ export function NewWord({
 
   return (
     <form
+      ref={form}
       // What is wrong is said here, in Vietnamese; the browser says it in its own language.
       noValidate
       aria-labelledby={`${id}-title`}
       onSubmit={submit}
-      onInput={(event) => changeField((event.target as HTMLInputElement).name)}
+      onInput={(event) => {
+        const { name } = event.target as HTMLInputElement;
+        typed.current.add(name);
+        changeField(name);
+      }}
       className="flex flex-col gap-4"
     >
       <h2 id={`${id}-title`} className="pr-8 text-base font-semibold">
@@ -151,11 +216,12 @@ export function NewWord({
         )}
       </Field>
       <Field {...field("term", "Từ", false)}>
-        {(props) => <Input {...props} className="text-sm" name="term" defaultValue={term} autoFocus lang="en" {...AS_TYPED} />}
+        {(props) => <Input {...props} className="text-sm" name="term" defaultValue={term} autoFocus={!draftOnOpen} lang="en" {...AS_TYPED} />}
       </Field>
       <Field {...field("partOfSpeech", "Loại từ", false)}>
         {(props) => (
           <Select
+            name="partOfSpeech"
             items={PART_OF_SPEECH_ITEMS}
             value={partOfSpeech}
             onValueChange={(value) => {
@@ -176,6 +242,15 @@ export function NewWord({
           </Select>
         )}
       </Field>
+      {canDraft && (
+        <WordDrafter
+          drafter={drafter}
+          picked={picked}
+          onPick={pickDraft}
+          disabled={pending}
+          autoFocus={draftOnOpen}
+        />
+      )}
       <Field {...field("meaning", "Nghĩa", false)}>
         {(props) => <Input {...props} className="text-sm" name="meaning" autoComplete="off" />}
       </Field>
@@ -222,7 +297,7 @@ export function NewWord({
 
       <div className="flex gap-2">
         {/* Focusable while it waits, so focus is not lost when the Word is refused. */}
-        <Button type="submit" disabled={pending} focusableWhenDisabled>
+        <Button type="submit" disabled={pending || drafter.drafting} focusableWhenDisabled>
           {pending && <LoaderCircle aria-hidden className="motion-safe:animate-spin" />}
           {pending ? "Đang lưu…" : "Lưu từ"}
         </Button>

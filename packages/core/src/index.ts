@@ -277,6 +277,7 @@ export {
   PERSONAL_WORD_FIELDS,
   personalWordFrom,
   personalWordProblems,
+  wordFromDrafts,
 } from "./personal-word-form";
 export type { PersonalWordProblem } from "./personal-word-form";
 export { plainApostrophes } from "./dictation-text";

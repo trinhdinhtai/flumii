@@ -10,7 +10,7 @@ import { answerWithLists } from "../answer";
  * the Learner has it already, that Word is the `existing` of the answer, to
  * save instead.
  */
-export const POST = writeRoute(async (learnerId, { listId, word }) => {
+export const POST = writeRoute(async ({ id: learnerId }, { listId, word }) => {
   if (typeof listId !== "string" || !word || typeof word !== "object") {
     return new Response(null, { status: 400 });
   }
