@@ -10,6 +10,7 @@ import logo from "../../../../web/public/logo-flumii.svg";
 import { openSignIn, openWordLists, type SignIn } from "@/lib/flumii";
 import { ask } from "@/lib/messages";
 import { currentSite, type Site } from "@/lib/page-messages";
+import { textForPopup } from "@/lib/text-for-popup";
 import { textToLookUp } from "@/lib/selected-text";
 import { buttonShowsOn, doubleClickLooksUp } from "@/lib/settings";
 
@@ -92,14 +93,27 @@ function LookUpField() {
   const id = useId();
   /** What was asked for last, told apart from the same text asked for before. */
   const [asked, setAsked] = useState<{ text: string; key: number } | null>(null);
+  const field = useRef<HTMLInputElement>(null);
   const found = useRef<HTMLElement>(null);
+
+  function lookUp(written: string) {
+    const text = textToLookUp(written) ?? written.trim();
+    if (text) setAsked((last) => ({ text, key: (last?.key ?? 0) + 1 }));
+  }
+
+  // Opened for a text chosen where no card can be shown.
+  useEffect(() => {
+    void textForPopup.getValue().then((text) => {
+      if (!text) return;
+      void textForPopup.removeValue();
+      field.current!.value = text;
+      lookUp(text);
+    });
+  }, []);
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const typed = String(new FormData(event.currentTarget).get("text")).trim();
-    if (!typed) return;
-    const text = textToLookUp(typed) ?? typed;
-    setAsked((last) => ({ text, key: (last?.key ?? 0) + 1 }));
+    lookUp(field.current!.value);
   }
 
   return (
@@ -109,7 +123,8 @@ function LookUpField() {
         <div className="flex gap-2">
           <Input
             id={id}
-            name="text"
+            ref={field}
+            className="text-sm"
             lang="en"
             autoFocus
             autoCapitalize="none"

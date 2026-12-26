@@ -24,6 +24,19 @@ export function placeOf(range: Range): Place {
   };
 }
 
+/** The spot at `x`, `y` of the window, for a text whose box the page does not tell. It moves as `element` does. */
+export function placeAt(element: Element, x: number, y: number): Place {
+  const from = element.getBoundingClientRect();
+  return {
+    boxes() {
+      const now = element.getBoundingClientRect();
+      const spot = new DOMRect(x + now.left - from.left, y + now.top - from.top, 0, 0);
+      return { text: spot, end: spot };
+    },
+    element,
+  };
+}
+
 /** The modal dialog that `element` is in, through any shadow trees between. */
 export function modalAround(element: Element): Element | null {
   for (let at: Element | null = element; at; ) {

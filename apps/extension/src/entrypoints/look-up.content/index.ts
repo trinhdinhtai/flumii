@@ -5,7 +5,7 @@ import type { PageMessage, Site } from "@/lib/page-messages";
 import { buttonShowsOn, doubleClickLooksUp } from "@/lib/settings";
 import { float, type Floating } from "./floating";
 import { tabFrom, type Place } from "./place";
-import { readSelection, type Selected } from "./selection";
+import { readChosen, readSelection, type MenuSpot, type Selected } from "./selection";
 
 const BUTTON_SIZE = 30;
 const CARD = { width: 352, height: 160, roomFor: 360 };
@@ -45,6 +45,8 @@ export default defineContentScript({
     let pressedAt = { clientX: 0, clientY: 0 };
     /** Stands for the button or the card about to show; anything else done meanwhile clears it. */
     let pending: symbol | null = null;
+    /** Where the Learner last asked for the menu of the right mouse button. */
+    let menuSpot: MenuSpot = { target: null, x: 0, y: 0 };
     /** Reads the selection a moment after a release. */
     let readingTimer: number | undefined;
 
@@ -138,13 +140,85 @@ export default defineContentScript({
     // A sandboxed frame cannot run the card.
     if (window.origin === "null") return;
 
-    browser.runtime.onMessage.addListener((message: PageMessage, _sender, sendResponse: (site: Site) => void) => {
-      if (message.type !== "site") return;
-      const pdf = document.contentType === "application/pdf";
-      sendResponse({
-        host: siteHost(),
-        without: window.origin === __FLUMII_ORIGIN__ ? "flumii" : pdf ? "pdf" : null,
-      });
+    ctx.addEventListener(
+      window,
+      "contextmenu",
+      (event) => {
+        if (event.isTrusted) menuSpot = { target: event.composedPath()[0], x: event.clientX, y: event.clientY };
+      },
+      { capture: true },
+    );
+
+    // Only the Extension's own parts can ask: the page's code has no way to.
+    browser.runtime.onMessage.addListener(
+      (message: PageMessage, _sender, sendResponse: (answer: Site | boolean) => void) => {
+        const isPdf = document.contentType === "application/pdf";
+        if (message.type === "site") {
+          const without = window.origin === __FLUMII_ORIGIN__ ? "flumii" : isPdf ? "pdf" : null;
+          sendResponse({ host: siteHost(), without });
+        } else if (message.type === "look-up-chosen") {
+          if (!isPdf) {
+            pending = null;
+            closeCard(false);
+            showCard(readChosen(message.text, menuSpot), { focus: true });
+            // No button for the same text once the card is closed.
+            changed = false;
+          }
+          sendResponse(!isPdf);
+        }
+      },
+    );
+
+    ctx.addEventListener(
+      window,
+      "pointerdown",
+      (event) => {
+        if (!event.isTrusted) return;
+        pressedAt = { clientX: event.clientX, clientY: event.clientY };
+        pending = null;
+        // A busy page may be told of the second click before what the first chose is read.
+        clearTimeout(readingTimer);
+        if (card && !event.composedPath().includes(card.floating.host)) closeCard(false);
+      },
+      { capture: true },
+    );
+
+    ctx.addEventListener(
+      window,
+      "keydown",
+      (event) => {
+        if (!event.isTrusted) return;
+        if (event.key === "Escape") pending = null;
+        const onButton = button !== null && hasFocus(button.floating);
+        if (event.key === "Escape" && (onButton || card)) {
+          // The page's own Escape, such as closing its dialog, waits for the next one.
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          hideButton();
+          if (card) closeCard(true);
+          else giveFocusBack();
+          // Letting go of this key offers no button for what was chosen under the card.
+          changed = false;
+        } else if (event.key === "Escape") {
+          hideButton();
+        } else if (event.key === "Tab" && button && !onButton && !event.shiftKey) {
+          // The button comes right after its text, though it is at the end of the page.
+          enter(event, button.element, button.place);
+        } else if (event.key === "Tab" && card && !hasFocus(card.floating) && !event.shiftKey) {
+          enter(event, card.frame, card.place);
+        } else if (event.key === "Tab" && onButton) {
+          // On from where the Learner was, by the browser's own Tab.
+          hideButton();
+          giveFocusBack();
+        }
+      },
+      { capture: true },
+    );
+
+    ctx.onInvalidated(() => {
+      pending = null;
+      hideButton();
+      closeCard(false);
     });
 
     // Flumii has the Dictionary itself.
@@ -203,57 +277,5 @@ export default defineContentScript({
     }
     ctx.addEventListener(window, "mouseup", offer, { capture: true });
     ctx.addEventListener(window, "keyup", offer, { capture: true });
-
-    ctx.addEventListener(
-      window,
-      "pointerdown",
-      (event) => {
-        if (!event.isTrusted) return;
-        pressedAt = { clientX: event.clientX, clientY: event.clientY };
-        pending = null;
-        // A busy page may be told of the second click before what the first chose is read.
-        clearTimeout(readingTimer);
-        if (card && !event.composedPath().includes(card.floating.host)) closeCard(false);
-      },
-      { capture: true },
-    );
-
-    ctx.addEventListener(
-      window,
-      "keydown",
-      (event) => {
-        if (!event.isTrusted) return;
-        if (event.key === "Escape") pending = null;
-        const onButton = button !== null && hasFocus(button.floating);
-        if (event.key === "Escape" && (onButton || card)) {
-          // The page's own Escape, such as closing its dialog, waits for the next one.
-          event.preventDefault();
-          event.stopImmediatePropagation();
-          hideButton();
-          if (card) closeCard(true);
-          else giveFocusBack();
-          // Letting go of this key offers no button for what was chosen under the card.
-          changed = false;
-        } else if (event.key === "Escape") {
-          hideButton();
-        } else if (event.key === "Tab" && button && !onButton && !event.shiftKey) {
-          // The button comes right after its text, though it is at the end of the page.
-          enter(event, button.element, button.place);
-        } else if (event.key === "Tab" && card && !hasFocus(card.floating) && !event.shiftKey) {
-          enter(event, card.frame, card.place);
-        } else if (event.key === "Tab" && onButton) {
-          // On from where the Learner was, by the browser's own Tab.
-          hideButton();
-          giveFocusBack();
-        }
-      },
-      { capture: true },
-    );
-
-    ctx.onInvalidated(() => {
-      pending = null;
-      hideButton();
-      closeCard(false);
-    });
   },
 });

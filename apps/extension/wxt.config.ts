@@ -26,8 +26,9 @@ export default defineConfig({
     description: "Tra và lưu từ tiếng Anh vào Sổ tay từ vựng Flumii từ trang web bất kỳ.",
     // Only Flumii: this is what sends the sign-in cookie along (ADR 0017).
     host_permissions: [`${flumiiOrigin(mode)}/*`],
-    // For what the Learner chose in the toolbar popup.
-    permissions: ["storage"],
+    // For what the Learner chose in the toolbar popup, and to look up from the
+    // menu of the right mouse button.
+    permissions: ["storage", "contextMenus"],
     // The card, in a frame that the page cannot read. Its address changes with
     // each browser session, so a page cannot find out who has the Extension by asking for it.
     web_accessible_resources: [
