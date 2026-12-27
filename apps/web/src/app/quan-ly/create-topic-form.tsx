@@ -31,7 +31,7 @@ export function CreateTopicForm() {
           placeholder="Ví dụ: Tài chính & Kế toán"
           aria-invalid={state.error ? true : undefined}
           aria-describedby={state.error ? "topic-name-error" : undefined}
-          className="max-w-xs"
+          className="flex-1"
         />
         <Button type="submit" disabled={pending}>
           Thêm

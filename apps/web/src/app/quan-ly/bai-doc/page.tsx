@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { Plus, Sparkles } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
+import { Plus, Sparkles, Tags } from "lucide-react";
 import { Button, buttonVariants } from "@/components/ui/button";
 import type { PassageFilter } from "@flumii/core";
 import { requireOperator } from "@/server/session";
@@ -12,10 +11,26 @@ import {
   isPassageState,
   isUuid,
   LENGTH_LABELS,
+  LEVEL_ITEMS,
   STATE_LABELS,
 } from "./labels";
-import { PassageFilters } from "./passage-filters";
-import { PageSkeleton } from "@/components/loading";
+import { TopicsDialog } from "./topics-dialog";
+import {
+  AiBadge,
+  Cell,
+  ContentTable,
+  EmptyList,
+  Facts,
+  HeadCell,
+  PageHeading,
+  ROW_TITLE,
+  StateBadge,
+  TableHead,
+  TableRow,
+} from "../content-parts";
+import { PASSAGES } from "../trail";
+import { UrlFilters } from "../url-filters";
+import { ListSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
   title: "Bài đọc · Flumii",
@@ -24,40 +39,52 @@ export const metadata: Metadata = {
 
 type SearchParams = PageProps<"/quan-ly/bai-doc">["searchParams"];
 
-export default function PassagesPage({
-  searchParams,
-}: PageProps<"/quan-ly/bai-doc">) {
+export default function PassagesPage({ searchParams }: PageProps<"/quan-ly/bai-doc">) {
   return (
-    <OperatorShell back={{ href: "/quan-ly", label: "Quản lý nội dung" }}>
-      <section className="flex flex-wrap items-end justify-between gap-4">
-        <div className="flex flex-col gap-2">
-          <h1 className="text-2xl font-semibold tracking-tight">Bài đọc</h1>
-          <p className="text-muted-foreground">
-            Bài đọc để người học luyện dịch từng câu, Anh → Việt và Việt → Anh.
-          </p>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          <Suspense
-            fallback={
-              <Button variant="outline" disabled>
-                <Sparkles />
-                Sinh bằng AI
-              </Button>
-            }
-          >
-            <GenerateLink />
-          </Suspense>
-          <Link href="/quan-ly/bai-doc/moi" className={buttonVariants()}>
-            <Plus />
-            Thêm bài đọc
-          </Link>
-        </div>
-      </section>
-      <Suspense fallback={<PageSkeleton />}>
+    <OperatorShell trail={[PASSAGES]}>
+      <PageHeading
+        title="Bài đọc"
+        note="Bài đọc để người học luyện dịch từng câu, Anh → Việt và Việt → Anh."
+        actions={
+          <>
+            <Suspense
+              fallback={
+                <Button variant="outline" disabled>
+                  <Tags />
+                  Chủ đề
+                </Button>
+              }
+            >
+              <Topics />
+            </Suspense>
+            <Suspense
+              fallback={
+                <Button variant="outline" disabled>
+                  <Sparkles />
+                  Sinh bằng AI
+                </Button>
+              }
+            >
+              <GenerateLink />
+            </Suspense>
+            <Link href="/quan-ly/bai-doc/moi" className={buttonVariants()}>
+              <Plus />
+              Thêm bài đọc
+            </Link>
+          </>
+        }
+      />
+      <Suspense fallback={<ListSkeleton />}>
         <PassageList searchParams={searchParams} />
       </Suspense>
     </OperatorShell>
   );
+}
+
+/** The Topics of Passages, looked after in a dialog. */
+async function Topics() {
+  const operator = await requireOperator();
+  return <TopicsDialog topics={await operator.listTopics()} />;
 }
 
 /** The way to AI generation, or a note that AI is not set up. */
@@ -65,7 +92,7 @@ async function GenerateLink() {
   const operator = await requireOperator();
   if (!operator.canGeneratePassages) {
     return (
-      <Button variant="outline" disabled title="Chưa cấu hình AI">
+      <Button variant="outline" disabled>
         <Sparkles />
         Sinh bằng AI (chưa cấu hình AI)
       </Button>
@@ -103,72 +130,70 @@ async function PassageList({ searchParams }: { searchParams: SearchParams }) {
     operator.listPassages(filter),
   ]);
 
+  const filtered = Boolean(filter.state || filter.level || filter.topicId);
+
   return (
     <div className="flex flex-col gap-4">
-      <PassageFilters topics={topics} />
+      <UrlFilters
+        filters={[
+          {
+            name: "trang-thai",
+            label: "Trạng thái",
+            items: Object.entries(STATE_LABELS).map(([value, label]) => ({ value, label })),
+          },
+          { name: "cap-do", label: "Cấp độ", items: LEVEL_ITEMS },
+          {
+            name: "chu-de",
+            label: "Chủ đề",
+            items: topics.map((topic) => ({ value: topic.id, label: topic.name })),
+          },
+        ]}
+        count={`${passages.length} bài đọc`}
+      />
       {passages.length === 0 ? (
-        <p className="text-muted-foreground">Không có bài đọc nào.</p>
+        filtered ? (
+          <EmptyList title="Không có bài đọc nào khớp" description="Đổi hoặc bỏ bớt bộ lọc để xem các bài khác." />
+        ) : (
+          <EmptyList title="Chưa có bài đọc nào" description="Thêm bài đọc đầu tiên, soạn từng cặp câu rồi đăng." />
+        )
       ) : (
-        <div className="overflow-x-auto rounded-xl ring-1 ring-foreground/10">
-          <table className="w-full text-sm">
-            <thead className="bg-muted/50 text-left text-muted-foreground">
-              <tr>
-                <th scope="col" className="px-4 py-3 font-medium">
-                  Câu đầu
-                </th>
-                <th scope="col" className="px-4 py-3 font-medium">
-                  Chủ đề
-                </th>
-                <th scope="col" className="px-4 py-3 font-medium">
-                  Cấp độ
-                </th>
-                <th scope="col" className="px-4 py-3 font-medium">
-                  Độ dài
-                </th>
-                <th scope="col" className="px-4 py-3 text-right font-medium">
-                  Số câu
-                </th>
-                <th scope="col" className="px-4 py-3 font-medium">
-                  Trạng thái
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {passages.map((passage) => (
-                <tr key={passage.id} className="border-t border-foreground/10">
-                  <td className="max-w-md px-4 py-3">
-                    <Link
-                      href={`/quan-ly/bai-doc/${passage.id}`}
-                      className="line-clamp-2 font-medium underline-offset-4 hover:underline"
-                    >
-                      {passage.firstSentence || "(Chưa có câu nào)"}
-                    </Link>
-                  </td>
-                  <td className="px-4 py-3">{passage.topic.name}</td>
-                  <td className="px-4 py-3">{passage.level}</td>
-                  <td className="px-4 py-3">{LENGTH_LABELS[passage.length]}</td>
-                  <td className="px-4 py-3 text-right tabular-nums">
-                    {passage.sentenceCount}
-                  </td>
-                  <td className="px-4 py-3">
-                    <div className="flex gap-1">
-                      <Badge
-                        variant={passage.state === "draft" ? "outline" : "secondary"}
-                      >
-                        {STATE_LABELS[passage.state]}
-                      </Badge>
-                      {passage.source === "ai" && (
-                        <Badge variant="ghost" title="Do AI viết">
-                          AI
-                        </Badge>
-                      )}
-                    </div>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <ContentTable>
+          <TableHead>
+            <HeadCell>Câu đầu</HeadCell>
+            <HeadCell>Chủ đề</HeadCell>
+            <HeadCell>Cấp độ</HeadCell>
+            <HeadCell>Độ dài</HeadCell>
+            <HeadCell className="text-right">Số câu</HeadCell>
+            <HeadCell>Trạng thái</HeadCell>
+          </TableHead>
+          <tbody>
+            {passages.map((passage) => (
+              <TableRow key={passage.id}>
+                <Cell className="md:w-1/2">
+                  <Link href={`/quan-ly/bai-doc/${passage.id}`} className={ROW_TITLE}>
+                    {passage.firstSentence || "(Chưa có câu nào)"}
+                  </Link>
+                  <Facts
+                    className="mt-1.5 md:hidden"
+                    items={[passage.level, passage.topic.name, `${passage.sentenceCount} câu`]}
+                  />
+                </Cell>
+                <Cell wide>{passage.topic.name}</Cell>
+                <Cell wide>{passage.level}</Cell>
+                <Cell wide>{LENGTH_LABELS[passage.length]}</Cell>
+                <Cell wide className="text-right tabular-nums">
+                  {passage.sentenceCount}
+                </Cell>
+                <Cell className="max-md:align-top">
+                  <div className="flex items-center gap-1 max-md:flex-col max-md:items-end">
+                    <StateBadge state={passage.state} />
+                    {passage.source === "ai" && <AiBadge />}
+                  </div>
+                </Cell>
+              </TableRow>
+            ))}
+          </tbody>
+        </ContentTable>
       )}
     </div>
   );

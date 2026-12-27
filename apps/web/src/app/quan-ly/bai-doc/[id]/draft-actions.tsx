@@ -3,16 +3,15 @@
 import { useState, useTransition } from "react";
 import { Send, Trash2 } from "lucide-react";
 import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-  AlertDialogTrigger,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+  ResponsiveDialogTrigger,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
 import type { Length, Level, Topic } from "@flumii/core";
 import {
@@ -114,23 +113,23 @@ export function DeleteDraftButton({ passageId }: { passageId: string }) {
   const [pending, startTransition] = useTransition();
 
   return (
-    <AlertDialog>
-      <AlertDialogTrigger
+    <ResponsiveDialog alert>
+      <ResponsiveDialogTrigger
         render={<Button variant="destructive" className="self-start" />}
       >
         <Trash2 />
         Xoá bản nháp
-      </AlertDialogTrigger>
-      <AlertDialogContent>
-        <AlertDialogHeader>
-          <AlertDialogTitle>Xoá bản nháp này?</AlertDialogTitle>
-          <AlertDialogDescription>
+      </ResponsiveDialogTrigger>
+      <ResponsiveDialogContent>
+        <ResponsiveDialogHeader>
+          <ResponsiveDialogTitle>Xoá bản nháp này?</ResponsiveDialogTitle>
+          <ResponsiveDialogDescription>
             Bài đọc và mọi câu của nó sẽ bị xoá hẳn, không khôi phục được.
-          </AlertDialogDescription>
-        </AlertDialogHeader>
-        <AlertDialogFooter>
-          <AlertDialogCancel>Huỷ</AlertDialogCancel>
-          <AlertDialogAction
+          </ResponsiveDialogDescription>
+        </ResponsiveDialogHeader>
+        <ResponsiveDialogFooter>
+          <ResponsiveDialogClose render={<Button variant="outline" />}>Huỷ</ResponsiveDialogClose>
+          <Button
             variant="destructive"
             disabled={pending}
             onClick={() =>
@@ -138,9 +137,9 @@ export function DeleteDraftButton({ passageId }: { passageId: string }) {
             }
           >
             Xoá
-          </AlertDialogAction>
-        </AlertDialogFooter>
-      </AlertDialogContent>
-    </AlertDialog>
+          </Button>
+        </ResponsiveDialogFooter>
+      </ResponsiveDialogContent>
+    </ResponsiveDialog>
   );
 }

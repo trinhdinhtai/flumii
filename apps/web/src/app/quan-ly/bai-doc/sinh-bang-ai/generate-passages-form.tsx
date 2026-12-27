@@ -4,14 +4,14 @@ import Link from "next/link";
 import { useRef, useState, useTransition } from "react";
 import { Sparkles } from "lucide-react";
 import {
-  AlertDialog,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import {
@@ -81,7 +81,7 @@ export function GeneratePassagesForm({ topics }: { topics: Topic[] }) {
 
   return (
     <div className="flex flex-col gap-6">
-      <form ref={formRef} action={askEstimate} className="flex flex-col gap-4">
+      <form ref={formRef} action={askEstimate} className="flex flex-col gap-4 rounded-xl bg-card p-4 ring-1 ring-foreground/10 sm:p-5">
         <PassageDetailsFields topics={topics} disabled={busy} />
         <div className="flex flex-col gap-2 sm:max-w-[calc((100%-2rem)/3)]">
           <Label htmlFor="passage-count">Số bài</Label>
@@ -122,31 +122,31 @@ export function GeneratePassagesForm({ topics }: { topics: Topic[] }) {
         </div>
       </form>
 
-      <AlertDialog
+      <ResponsiveDialog alert
         open={estimate !== null}
         onOpenChange={(open) => {
           if (!open) setEstimate(null);
         }}
       >
-        <AlertDialogContent>
-          <AlertDialogHeader>
-            <AlertDialogTitle>Sinh {estimate?.count} bài đọc?</AlertDialogTitle>
-            <AlertDialogDescription>
+        <ResponsiveDialogContent>
+          <ResponsiveDialogHeader>
+            <ResponsiveDialogTitle>Sinh {estimate?.count} bài đọc?</ResponsiveDialogTitle>
+            <ResponsiveDialogDescription>
               Dự kiến {estimate?.sentences.min}–{estimate?.sentences.max} câu.
               Chi phí AI ước tính khoảng{" "}
               {estimate ? usd.format(estimate.costUsd) : ""}. Bài sinh ra là
               bản nháp để bạn duyệt trước khi đăng.
-            </AlertDialogDescription>
-          </AlertDialogHeader>
-          <AlertDialogFooter>
-            <AlertDialogCancel>Huỷ</AlertDialogCancel>
+            </ResponsiveDialogDescription>
+          </ResponsiveDialogHeader>
+          <ResponsiveDialogFooter>
+            <ResponsiveDialogClose render={<Button variant="outline" />}>Huỷ</ResponsiveDialogClose>
             <Button onClick={generate}>
               <Sparkles />
               Sinh bài
             </Button>
-          </AlertDialogFooter>
-        </AlertDialogContent>
-      </AlertDialog>
+          </ResponsiveDialogFooter>
+        </ResponsiveDialogContent>
+      </ResponsiveDialog>
 
       {run && <RunResult run={run} />}
     </div>
@@ -157,7 +157,7 @@ function RunResult({ run }: { run: PassageRun }) {
   return (
     <section
       aria-live="polite"
-      className="flex flex-col gap-3 rounded-xl p-4 ring-1 ring-foreground/10"
+      className="flex flex-col gap-3 rounded-xl bg-card p-4 ring-1 ring-foreground/10"
     >
       <h2 className="font-semibold">
         {run.created.length > 0

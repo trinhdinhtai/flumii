@@ -40,7 +40,7 @@ export function SentencePairsEditor({
         {Array.from({ length: rows }, (_, position) => (
           <li
             key={position}
-            className="grid gap-3 rounded-xl p-3 ring-1 ring-foreground/10 md:grid-cols-[2rem_1fr_1fr] md:gap-4"
+            className="grid gap-3 rounded-xl bg-card p-3 ring-1 ring-foreground/10 md:grid-cols-[2rem_1fr_1fr] md:gap-4"
           >
             <span className="pt-2 text-sm text-muted-foreground tabular-nums">
               {position + 1}

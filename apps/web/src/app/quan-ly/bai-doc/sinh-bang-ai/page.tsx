@@ -4,7 +4,9 @@ import { Suspense } from "react";
 import { buttonVariants } from "@/components/ui/button";
 import { MAX_PASSAGES_PER_RUN } from "@flumii/core";
 import { requireOperator } from "@/server/session";
+import { PageHeading } from "../../content-parts";
 import { OperatorShell } from "../../operator-shell";
+import { PASSAGES, here } from "../../trail";
 import { GeneratePassagesForm } from "./generate-passages-form";
 import { PageSkeleton } from "@/components/loading";
 
@@ -18,17 +20,11 @@ export const metadata: Metadata = {
 
 export default function GeneratePassagesPage() {
   return (
-    <OperatorShell back={{ href: "/quan-ly/bai-doc", label: "Bài đọc" }}>
-      <section className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold tracking-tight">
-          Sinh bài đọc bằng AI
-        </h1>
-        <p className="text-muted-foreground">
-          AI viết tối đa {MAX_PASSAGES_PER_RUN} bài mỗi lần, mỗi bài đã chia
-          sẵn thành từng cặp câu Anh – Việt. Bạn xem ước tính chi phí trước khi
-          chạy, và mọi bài sinh ra đều là bản nháp chờ duyệt.
-        </p>
-      </section>
+    <OperatorShell trail={[PASSAGES, here("Sinh bằng AI")]}>
+      <PageHeading
+        title="Sinh bài đọc bằng AI"
+        note={`AI viết tối đa ${MAX_PASSAGES_PER_RUN} bài mỗi lần, mỗi bài đã chia sẵn thành từng cặp câu Anh – Việt. Bạn xem ước tính chi phí trước khi chạy, và mọi bài sinh ra đều là bản nháp chờ duyệt.`}
+      />
       <Suspense fallback={<PageSkeleton />}>
         <Generator />
       </Suspense>
