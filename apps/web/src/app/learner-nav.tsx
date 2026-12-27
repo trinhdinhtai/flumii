@@ -22,7 +22,7 @@ import {
   SidebarMenuItem,
 } from "@/components/ui/sidebar";
 
-type NavItem = {
+export type NavItem = {
   href: string;
   label: string;
   /** A shorter label for the narrow tab bar. */
@@ -120,7 +120,8 @@ export function FriendsNav({ requestBadge }: {
   return <SidebarItemsMenu items={[FRIENDS]} badges={{ [FRIENDS.href]: requestBadge }} />;
 }
 
-function SidebarItemsMenu(props: SidebarItems) {
+/** A menu of the sidebar, which marks the item of the current page. */
+export function SidebarItemsMenu(props: SidebarItems) {
   return (
     <Suspense fallback={<SidebarMenuItems pathname={null} {...props} />}>
       <CurrentSidebarMenuItems {...props} />
@@ -176,25 +177,30 @@ function SidebarMenuItems({
 
 /** The Learner's places, as a tab bar fixed to the bottom on phones. */
 export function TabBar() {
+  return <ItemsTabBar items={ITEMS} />;
+}
+
+/** A tab bar of `items`, at most five, which marks the one of the current page. */
+export function ItemsTabBar({ items }: { items: NavItem[] }) {
   return (
-    <Suspense fallback={<TabBarItems pathname={null} />}>
-      <CurrentTabBarItems />
+    <Suspense fallback={<TabBarItems pathname={null} items={items} />}>
+      <CurrentTabBarItems items={items} />
     </Suspense>
   );
 }
 
-function CurrentTabBarItems() {
-  return <TabBarItems pathname={usePathname()} />;
+function CurrentTabBarItems({ items }: { items: NavItem[] }) {
+  return <TabBarItems pathname={usePathname()} items={items} />;
 }
 
-function TabBarItems({ pathname }: { pathname: string | null }) {
+function TabBarItems({ pathname, items }: { pathname: string | null; items: NavItem[] }) {
   return (
     <nav
       aria-label="Điều hướng"
       className="fixed inset-x-0 bottom-0 z-20 border-t bg-card/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-sm md:hidden"
     >
       <ul className="mx-auto grid max-w-lg grid-cols-5">
-        {ITEMS.filter((item) => !item.sidebarOnly).map((item) => {
+        {items.filter((item) => !item.sidebarOnly).map((item) => {
           if (item.soon) {
             return (
               <li key={item.href}>

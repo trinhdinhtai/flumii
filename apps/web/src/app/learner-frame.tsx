@@ -160,7 +160,7 @@ async function RequestBadge() {
  * sidebar, it also leads to Bạn bè, with how many Friend Requests wait.
  * Operators also get the way to their pages.
  */
-async function Account({ compact = false }: { compact?: boolean }) {
+export async function Account({ compact = false }: { compact?: boolean }) {
   const { user, learner } = await requireLearner();
   const [requestCount, operator] = await Promise.all([
     compact ? core.incomingFriendRequestCount(learner.id) : 0,
@@ -178,7 +178,7 @@ async function Account({ compact = false }: { compact?: boolean }) {
 }
 
 /** The account row while it loads: avatar, name and email. */
-function AccountSkeleton() {
+export function AccountSkeleton() {
   return (
     <div className="flex items-center gap-3 p-2">
       <Skeleton className="size-8 rounded-full" />
