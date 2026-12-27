@@ -27,7 +27,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { cn } from "@/lib/utils";
 import { MY_LISTS_PATH } from "@/app/tu-vung-labels";
 
-type Crumb = { label: string; href: string; icon?: LucideIcon };
+export type Crumb = { label: string; href: string; icon?: LucideIcon };
 
 /** The first step of every trail. */
 const HOME: Crumb = { label: "Trang chủ", href: "/", icon: House };
@@ -65,12 +65,15 @@ export function PageBar({ children }: { children: ReactNode }) {
   );
 }
 
-/** Where a page sits: Trang chủ and the other steps above as links, then the page itself. */
-export function PageTrail({ trail }: { trail: Crumb[] }) {
+/**
+ * Where a page sits: Trang chủ and the other steps above as links, then the
+ * page itself. The Operator's pages are not under Trang chủ: `home={false}`.
+ */
+export function PageTrail({ trail, home = true }: { trail: Crumb[]; home?: boolean }) {
   return (
     <Breadcrumb aria-label="Đường dẫn" className="min-w-0">
       <BreadcrumbList className="flex-nowrap">
-        {[HOME, ...trail].map((crumb, i, all) => {
+        {(home ? [HOME, ...trail] : trail).map((crumb, i, all) => {
           const last = i === all.length - 1;
           const content = (
             <>

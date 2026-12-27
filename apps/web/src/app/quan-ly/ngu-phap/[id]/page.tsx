@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ArrowRight } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { PageSkeleton } from "@/components/loading";
-import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { requireOperator } from "@/server/session";
 import { isUuid } from "../../bai-doc/labels";
+import { PageHeading } from "../../content-parts";
 import { OperatorShell } from "../../operator-shell";
-import { GRAMMAR_STATE_LABELS } from "../labels";
+import { GRAMMAR, here } from "../../trail";
 import { GrammarLessonEditor } from "./lesson-editor";
 import {
   GenerateGrammarAudioButton,
@@ -29,7 +29,7 @@ type Params = PageProps<"/quan-ly/ngu-phap/[id]">["params"];
 
 export default function GrammarLessonPage({ params }: PageProps<"/quan-ly/ngu-phap/[id]">) {
   return (
-    <OperatorShell back={{ href: "/quan-ly/ngu-phap", label: "Ngữ pháp" }}>
+    <OperatorShell trail={[GRAMMAR, here("Soạn bài ngữ pháp")]}>
       <Suspense fallback={<PageSkeleton />}>
         <Lesson params={params} />
       </Suspense>
@@ -51,39 +51,35 @@ async function Lesson({ params }: { params: Params }) {
 
   return (
     <>
-      <section className="flex flex-col gap-2">
-        <div className="flex items-center gap-3">
-          <h1 className="text-2xl font-semibold tracking-tight">{lesson.title}</h1>
-          <Badge variant={draft ? "outline" : "secondary"}>{GRAMMAR_STATE_LABELS[lesson.state]}</Badge>
-        </div>
-        <p className="text-muted-foreground">
-          {lesson.level} · {lesson.examples.length} câu ví dụ · {lesson.exercises.length} câu bài tập
-        </p>
-      </section>
+      <PageHeading
+        title={lesson.title}
+        state={lesson.state}
+        facts={[
+          lesson.level,
+          `${lesson.examples.length} câu ví dụ`,
+          `${lesson.exercises.length} câu bài tập`,
+        ]}
+        note={
+          lesson.state === "hidden" &&
+          "Người học không thấy bài này. Hiện lại thì bài quay về đúng chỗ trong lộ trình, kèm kết quả cũ của người học."
+        }
+        actions={
+          lesson.state === "published" ? (
+            <>
+              <Link href={`/ngu-phap/${lesson.slug}`} className={buttonVariants({ variant: "outline" })}>
+                <ExternalLink />
+                Xem như người học
+              </Link>
+              <HideGrammarLessonButton lessonId={lesson.id} />
+            </>
+          ) : (
+            // Reasons it could not be published go stale once the lesson changes.
+            <PublishGrammarLessonButton key={JSON.stringify(lesson)} lessonId={lesson.id} again={!draft} />
+          )
+        }
+      />
+      {draft && <GenerateGrammarAudioButton lessonId={lesson.id} saved={saved} missing={missingAudio} />}
       <GrammarLessonEditor lesson={lesson} />
-      {draft ? (
-        <>
-          <GenerateGrammarAudioButton lessonId={lesson.id} saved={saved} missing={missingAudio} />
-          {/* Reasons it could not be published go stale once the lesson changes. */}
-          <PublishGrammarLessonButton key={JSON.stringify(lesson)} lessonId={lesson.id} />
-        </>
-      ) : lesson.state === "published" ? (
-        <div className="flex flex-wrap gap-3">
-          <Link href={`/ngu-phap/${lesson.slug}`} className={buttonVariants({ variant: "outline" })}>
-            Xem như người học
-            <ArrowRight />
-          </Link>
-          <HideGrammarLessonButton lessonId={lesson.id} />
-        </div>
-      ) : (
-        <>
-          <p className="text-muted-foreground">
-            Bài đã ẩn: người học không thấy bài này. Hiện lại thì bài quay về đúng chỗ trong lộ trình, kèm kết quả cũ
-            của người học.
-          </p>
-          <PublishGrammarLessonButton lessonId={lesson.id} again />
-        </>
-      )}
     </>
   );
 }

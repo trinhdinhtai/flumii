@@ -5,18 +5,11 @@ import {
   type DictationAudioFailure,
   type DictationLinePart,
   type DictationPublishBlocker,
-  type DictationLessonState,
   type DictationLineProblem,
   type DictationVoice,
   type GrammarHighlightProblem,
 } from "@flumii/core";
 import { grammarPointLabel } from "../grammar-point-options";
-
-export const LESSON_STATE_LABELS: Record<DictationLessonState, string> = {
-  draft: "Nháp",
-  published: "Đã đăng",
-  hidden: "Đã ẩn",
-};
 
 export const VOICE_LABELS: Record<DictationVoice, string> = {
   female: "Giọng nữ",

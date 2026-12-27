@@ -4,14 +4,14 @@ import Link from "next/link";
 import { useRef, useState, useTransition } from "react";
 import { Sparkles } from "lucide-react";
 import {
-  AlertDialog,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -72,7 +72,7 @@ export function GenerateWritingPromptsForm() {
 
   return (
     <div className="flex flex-col gap-6">
-      <form ref={formRef} action={askEstimate} className="flex flex-col gap-4">
+      <form ref={formRef} action={askEstimate} className="flex flex-col gap-4 rounded-xl bg-card p-4 ring-1 ring-foreground/10 sm:p-5">
         <div className="grid gap-4 sm:grid-cols-4">
           <NamedSelect id="ai-writing-type" name="type" label="Dạng bài" placeholder="Chọn dạng bài" items={WRITING_TYPE_ITEMS} disabled={busy} />
           <NamedSelect id="ai-writing-level" name="level" label="Trình độ" placeholder="Chọn trình độ" items={WRITING_LEVEL_ITEMS} disabled={busy} />
@@ -107,30 +107,30 @@ export function GenerateWritingPromptsForm() {
         </div>
       </form>
 
-      <AlertDialog
+      <ResponsiveDialog alert
         open={estimate !== null}
         onOpenChange={(open) => {
           if (!open) setEstimate(null);
         }}
       >
-        <AlertDialogContent>
-          <AlertDialogHeader>
-            <AlertDialogTitle>Soạn {estimate?.count} đề viết?</AlertDialogTitle>
-            <AlertDialogDescription>
+        <ResponsiveDialogContent>
+          <ResponsiveDialogHeader>
+            <ResponsiveDialogTitle>Soạn {estimate?.count} đề viết?</ResponsiveDialogTitle>
+            <ResponsiveDialogDescription>
               Mỗi đề gợi ý viết {estimate?.words.min}–{estimate?.words.max} từ. Chi phí AI ước tính khoảng{" "}
               {estimate ? usd.format(estimate.costUsd) : ""}. Đề soạn ra là bản nháp để bạn sửa và duyệt trước khi
               đăng.
-            </AlertDialogDescription>
-          </AlertDialogHeader>
-          <AlertDialogFooter>
-            <AlertDialogCancel>Huỷ</AlertDialogCancel>
+            </ResponsiveDialogDescription>
+          </ResponsiveDialogHeader>
+          <ResponsiveDialogFooter>
+            <ResponsiveDialogClose render={<Button variant="outline" />}>Huỷ</ResponsiveDialogClose>
             <Button onClick={generate}>
               <Sparkles />
               Soạn đề
             </Button>
-          </AlertDialogFooter>
-        </AlertDialogContent>
-      </AlertDialog>
+          </ResponsiveDialogFooter>
+        </ResponsiveDialogContent>
+      </ResponsiveDialog>
 
       {run && <RunResult run={run} />}
     </div>
@@ -139,7 +139,7 @@ export function GenerateWritingPromptsForm() {
 
 function RunResult({ run }: { run: WritingPromptDraftResult }) {
   return (
-    <section aria-live="polite" className="flex flex-col gap-3 rounded-xl p-4 ring-1 ring-foreground/10">
+    <section aria-live="polite" className="flex flex-col gap-3 rounded-xl bg-card p-4 ring-1 ring-foreground/10">
       <h2 className="font-semibold">Đã tạo {run.created.length} đề nháp</h2>
       <ol className="list-decimal pl-5 text-sm">
         {run.created.map((id, index) => (

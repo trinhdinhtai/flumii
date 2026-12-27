@@ -3,16 +3,15 @@
 import { useActionState, useState, useTransition } from "react";
 import { Trash2 } from "lucide-react";
 import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-  AlertDialogTrigger,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+  ResponsiveDialogTrigger,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
 import type { LibraryWordInput } from "@flumii/core";
 import {
@@ -96,24 +95,24 @@ export function DeleteLibraryWordButton({
 
   return (
     <div className="flex flex-col gap-2">
-      <AlertDialog>
-        <AlertDialogTrigger
+      <ResponsiveDialog alert>
+        <ResponsiveDialogTrigger
           render={<Button variant="destructive" className="self-start" disabled={pending} />}
         >
           <Trash2 />
           Xoá khỏi thư viện
-        </AlertDialogTrigger>
-        <AlertDialogContent>
-          <AlertDialogHeader>
-            <AlertDialogTitle>Xoá từ này khỏi thư viện?</AlertDialogTitle>
-            <AlertDialogDescription>
+        </ResponsiveDialogTrigger>
+        <ResponsiveDialogContent>
+          <ResponsiveDialogHeader>
+            <ResponsiveDialogTitle>Xoá từ này khỏi thư viện?</ResponsiveDialogTitle>
+            <ResponsiveDialogDescription>
               Từ sẽ bị xoá hẳn và gỡ khỏi mọi bộ từ đang chứa nó, không khôi
               phục được.
-            </AlertDialogDescription>
-          </AlertDialogHeader>
-          <AlertDialogFooter>
-            <AlertDialogCancel>Huỷ</AlertDialogCancel>
-            <AlertDialogAction
+            </ResponsiveDialogDescription>
+          </ResponsiveDialogHeader>
+          <ResponsiveDialogFooter>
+            <ResponsiveDialogClose render={<Button variant="outline" />}>Huỷ</ResponsiveDialogClose>
+            <Button
               variant="destructive"
               disabled={pending}
               onClick={() =>
@@ -123,10 +122,10 @@ export function DeleteLibraryWordButton({
               }
             >
               Xoá
-            </AlertDialogAction>
-          </AlertDialogFooter>
-        </AlertDialogContent>
-      </AlertDialog>
+            </Button>
+          </ResponsiveDialogFooter>
+        </ResponsiveDialogContent>
+      </ResponsiveDialog>
       {error && (
         <p role="alert" className="text-sm text-destructive">
           {error}

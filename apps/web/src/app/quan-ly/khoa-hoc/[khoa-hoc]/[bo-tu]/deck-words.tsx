@@ -50,7 +50,7 @@ export function DeckWordList({
           Không cập nhật được bộ từ. Hãy tải lại trang và thử lại.
         </p>
       )}
-      <ol className="divide-y divide-foreground/10 rounded-xl ring-1 ring-foreground/10">
+      <ol className="divide-y divide-foreground/10 rounded-xl bg-card ring-1 ring-foreground/10">
         {words.map((word, index) => (
           <li key={word.id} className="flex items-center gap-3 px-4 py-2.5">
             <span className="w-8 shrink-0 text-right text-sm text-muted-foreground tabular-nums">
@@ -128,9 +128,9 @@ export function AddWordForm({ slug }: { slug: string }) {
     <form
       key={state.round}
       action={formAction}
-      className="flex flex-col gap-4 rounded-xl p-4 ring-1 ring-foreground/10"
+      className="flex flex-col gap-4 rounded-xl bg-card p-4 ring-1 ring-foreground/10 sm:p-5"
     >
-      <h3 className="font-medium">Thêm từ vào bộ</h3>
+      <h2 className="font-medium">Thêm từ vào bộ</h2>
       {state.step === "existing" ? (
         <ExistingWord word={state.word} />
       ) : (
@@ -149,7 +149,7 @@ export function AddWordForm({ slug }: { slug: string }) {
       )}
       <div className="flex flex-wrap items-center gap-3">
         {state.step === "find" && (
-          <Button type="submit" name="intent" value="find" disabled={pending}>
+          <Button type="submit" variant="outline" name="intent" value="find" disabled={pending}>
             <Search />
             Tìm trong thư viện
           </Button>

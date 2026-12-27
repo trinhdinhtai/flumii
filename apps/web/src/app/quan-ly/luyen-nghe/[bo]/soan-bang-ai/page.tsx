@@ -4,7 +4,9 @@ import { Suspense } from "react";
 import { PageSkeleton } from "@/components/loading";
 import { MAX_DICTATION_LESSONS_PER_RUN, SONG_COLLECTION_SLUG } from "@flumii/core";
 import { requireOperator } from "@/server/session";
+import { PageHeading } from "../../../content-parts";
 import { OperatorShell } from "../../../operator-shell";
+import { collectionTrail } from "../../../trail";
 import { GenerateLessonsForm } from "./generate-lessons-form";
 
 // A run may plan twice and write a Dictation Lesson twice, each call up to 60s.
@@ -21,7 +23,7 @@ export default function GenerateLessonsPage({
   params,
 }: PageProps<"/quan-ly/luyen-nghe/[bo]/soan-bang-ai">) {
   return (
-    <OperatorShell back={{ href: "/quan-ly/luyen-nghe", label: "Luyện nghe" }}>
+    <OperatorShell trail={collectionTrail(params, "Soạn bằng AI")}>
       <Suspense fallback={<PageSkeleton />}>
         <Generator params={params} />
       </Suspense>
@@ -38,14 +40,10 @@ async function Generator({ params }: { params: Params }) {
 
   return (
     <>
-      <section className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold tracking-tight">Soạn bài bằng AI · {collection.name}</h1>
-        <p className="text-muted-foreground">
-          AI soạn tối đa {MAX_DICTATION_LESSONS_PER_RUN} bài mỗi lần, mỗi bài 10–20 câu kèm người nói, bản dịch
-          và cách viết khác, tránh trùng tình huống với các bài đã có trong bộ. Bạn xem ước tính chi
-          phí trước khi chạy. AI không bao giờ tự đăng bài: mọi bài là bản nháp chờ bạn duyệt.
-        </p>
-      </section>
+      <PageHeading
+        title={`Soạn bài bằng AI cho ${collection.name}`}
+        note={`AI soạn tối đa ${MAX_DICTATION_LESSONS_PER_RUN} bài mỗi lần, mỗi bài 10–20 câu kèm người nói, bản dịch và cách viết khác, tránh trùng tình huống với các bài đã có trong bộ. Bạn xem ước tính chi phí trước khi chạy. AI không bao giờ tự đăng bài: mọi bài là bản nháp chờ bạn duyệt.`}
+      />
       {operator.canGenerateDictationLessons ? (
         <GenerateLessonsForm collection={collection} />
       ) : (

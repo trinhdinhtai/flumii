@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { requireOperator } from "@/server/session";
+import { PageHeading, Panel } from "../../content-parts";
 import { OperatorShell } from "../../operator-shell";
+import { COURSES, here } from "../../trail";
 import { CreateCourseForm } from "./create-course-form";
 import { PageSkeleton } from "@/components/loading";
 
@@ -12,14 +14,11 @@ export const metadata: Metadata = {
 
 export default function NewCoursePage() {
   return (
-    <OperatorShell back={{ href: "/quan-ly", label: "Quản lý nội dung" }}>
-      <section className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold tracking-tight">Thêm khoá học</h1>
-        <p className="text-muted-foreground">
-          Bộ từ trong khoá học được gắn trình độ theo thang bạn chọn. Đường dẫn
-          của khoá học lấy từ tên và giữ nguyên khi đổi tên sau này.
-        </p>
-      </section>
+    <OperatorShell trail={[COURSES, here("Thêm khoá học")]}>
+      <PageHeading
+        title="Thêm khoá học"
+        note="Bộ từ trong khoá học được gắn trình độ theo thang bạn chọn. Đường dẫn của khoá học lấy từ tên và giữ nguyên khi đổi tên sau này."
+      />
       <Suspense fallback={<PageSkeleton />}>
         <NewCourseForm />
       </Suspense>
@@ -29,5 +28,7 @@ export default function NewCoursePage() {
 
 async function NewCourseForm() {
   await requireOperator();
-  return <CreateCourseForm />;
+  return <Panel>
+        <CreateCourseForm />
+      </Panel>;
 }

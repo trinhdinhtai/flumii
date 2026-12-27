@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { Plus, Sparkles } from "lucide-react";
-import { PageSkeleton } from "@/components/loading";
-import { Badge } from "@/components/ui/badge";
+import { ListSkeleton } from "@/components/loading";
 import { buttonVariants } from "@/components/ui/button";
 import type { WritingPromptFilter } from "@flumii/core";
 import { requireOperator } from "@/server/session";
@@ -13,11 +12,27 @@ import {
   isWritingPromptState,
   isWritingTopic,
   isWritingType,
-  WRITING_STATE_LABELS,
+  WRITING_LEVEL_ITEMS,
+  WRITING_STATE_ITEMS,
+  WRITING_TOPIC_ITEMS,
   WRITING_TOPIC_NAMES,
+  WRITING_TYPE_ITEMS,
   WRITING_TYPE_NAMES,
 } from "./labels";
-import { WritingPromptFilters } from "./writing-prompt-filters";
+import {
+  Cell,
+  ContentTable,
+  EmptyList,
+  Facts,
+  HeadCell,
+  PageHeading,
+  ROW_TITLE,
+  StateBadge,
+  TableHead,
+  TableRow,
+} from "../content-parts";
+import { WRITING } from "../trail";
+import { UrlFilters } from "../url-filters";
 
 export const metadata: Metadata = {
   title: "Đề viết · Quản lý nội dung · Flumii",
@@ -28,26 +43,24 @@ type SearchParams = PageProps<"/quan-ly/de-viet">["searchParams"];
 
 export default function WritingPromptsPage({ searchParams }: PageProps<"/quan-ly/de-viet">) {
   return (
-    <OperatorShell back={{ href: "/quan-ly", label: "Quản lý nội dung" }}>
-      <section className="flex flex-wrap items-end justify-between gap-4">
-        <div className="flex flex-col gap-2">
-          <h1 className="text-2xl font-semibold tracking-tight">Đề viết</h1>
-          <p className="text-muted-foreground">
-            Đề để người học luyện viết. Đề mới bắt đầu là bản nháp; người học chỉ thấy đề đã đăng.
-          </p>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          <Link href="/quan-ly/de-viet/soan-bang-ai" className={buttonVariants({ variant: "outline" })}>
-            <Sparkles />
-            Soạn bằng AI
-          </Link>
-          <Link href="/quan-ly/de-viet/moi" className={buttonVariants()}>
-            <Plus />
-            Thêm đề viết
-          </Link>
-        </div>
-      </section>
-      <Suspense fallback={<PageSkeleton />}>
+    <OperatorShell trail={[WRITING]}>
+      <PageHeading
+        title="Đề viết"
+        note="Đề để người học luyện viết. Đề mới bắt đầu là bản nháp; người học chỉ thấy đề đã đăng."
+        actions={
+          <>
+            <Link href="/quan-ly/de-viet/soan-bang-ai" className={buttonVariants({ variant: "outline" })}>
+              <Sparkles />
+              Soạn bằng AI
+            </Link>
+            <Link href="/quan-ly/de-viet/moi" className={buttonVariants()}>
+              <Plus />
+              Thêm đề viết
+            </Link>
+          </>
+        }
+      />
+      <Suspense fallback={<ListSkeleton />}>
         <PromptList searchParams={searchParams} />
       </Suspense>
     </OperatorShell>
@@ -74,64 +87,60 @@ async function PromptList({ searchParams }: { searchParams: SearchParams }) {
   };
   const prompts = await operator.listWritingPrompts(filter);
 
+  const filtered = Object.values(filter).some(Boolean);
+
   return (
     <div className="flex flex-col gap-4">
-      <WritingPromptFilters />
+      <UrlFilters
+        filters={[
+          { name: "trang-thai", label: "Trạng thái", items: WRITING_STATE_ITEMS },
+          { name: "trinh-do", label: "Trình độ", items: WRITING_LEVEL_ITEMS },
+          { name: "dang-bai", label: "Dạng bài", items: WRITING_TYPE_ITEMS },
+          { name: "chu-de", label: "Chủ đề", items: WRITING_TOPIC_ITEMS },
+        ]}
+        count={`${prompts.length} đề viết`}
+      />
       {prompts.length === 0 ? (
-        <p className="text-muted-foreground">Không có đề viết nào.</p>
+        filtered ? (
+          <EmptyList title="Không có đề viết nào khớp" description="Đổi hoặc bỏ bớt bộ lọc để xem các đề khác." />
+        ) : (
+          <EmptyList title="Chưa có đề viết nào" description="Tự viết đề đầu tiên hoặc để AI soạn bản nháp." />
+        )
       ) : (
-        <div className="overflow-x-auto rounded-xl ring-1 ring-foreground/10">
-          <table className="w-full text-sm">
-            <thead className="bg-muted/50 text-left text-muted-foreground">
-              <tr>
-                <th scope="col" className="px-4 py-3 font-medium">
-                  Đề
-                </th>
-                <th scope="col" className="px-4 py-3 font-medium">
-                  Dạng bài
-                </th>
-                <th scope="col" className="px-4 py-3 font-medium">
-                  Chủ đề
-                </th>
-                <th scope="col" className="px-4 py-3 font-medium">
-                  Trình độ
-                </th>
-                <th scope="col" className="px-4 py-3 text-right font-medium">
-                  Số từ gợi ý
-                </th>
-                <th scope="col" className="px-4 py-3 font-medium">
-                  Trạng thái
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {prompts.map((prompt) => (
-                <tr key={prompt.id} className="border-t border-foreground/10">
-                  <td className="max-w-md px-4 py-3">
-                    <Link
-                      href={`/quan-ly/de-viet/${prompt.id}`}
-                      lang="en"
-                      className="line-clamp-2 font-medium underline-offset-4 hover:underline"
-                    >
-                      {prompt.english}
-                    </Link>
-                  </td>
-                  <td className="px-4 py-3">{WRITING_TYPE_NAMES[prompt.type]}</td>
-                  <td className="px-4 py-3">{WRITING_TOPIC_NAMES[prompt.topic]}</td>
-                  <td className="px-4 py-3">{prompt.level}</td>
-                  <td className="px-4 py-3 text-right tabular-nums">
-                    {prompt.minWords}–{prompt.maxWords}
-                  </td>
-                  <td className="px-4 py-3">
-                    <Badge variant={prompt.state === "draft" ? "outline" : "secondary"}>
-                      {WRITING_STATE_LABELS[prompt.state]}
-                    </Badge>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <ContentTable>
+          <TableHead>
+            <HeadCell>Đề</HeadCell>
+            <HeadCell>Dạng bài</HeadCell>
+            <HeadCell>Chủ đề</HeadCell>
+            <HeadCell>Trình độ</HeadCell>
+            <HeadCell className="text-right">Số từ gợi ý</HeadCell>
+            <HeadCell>Trạng thái</HeadCell>
+          </TableHead>
+          <tbody>
+            {prompts.map((prompt) => (
+              <TableRow key={prompt.id}>
+                <Cell className="md:w-1/2">
+                  <Link href={`/quan-ly/de-viet/${prompt.id}`} lang="en" className={ROW_TITLE}>
+                    {prompt.english}
+                  </Link>
+                  <Facts
+                    className="mt-1.5 md:hidden"
+                    items={[prompt.level, WRITING_TYPE_NAMES[prompt.type], WRITING_TOPIC_NAMES[prompt.topic]]}
+                  />
+                </Cell>
+                <Cell wide>{WRITING_TYPE_NAMES[prompt.type]}</Cell>
+                <Cell wide>{WRITING_TOPIC_NAMES[prompt.topic]}</Cell>
+                <Cell wide>{prompt.level}</Cell>
+                <Cell wide className="text-right tabular-nums">
+                  {prompt.minWords}–{prompt.maxWords}
+                </Cell>
+                <Cell className="max-md:text-right max-md:align-top">
+                  <StateBadge state={prompt.state} />
+                </Cell>
+              </TableRow>
+            ))}
+          </tbody>
+        </ContentTable>
       )}
     </div>
   );

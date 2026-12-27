@@ -41,18 +41,33 @@ export function PageSkeleton() {
   return (
     <Loading>
       <HeadingSkeleton />
-      <div className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
-        {Array.from({ length: 4 }, (_, i) => (
-          <div key={i} className="flex items-center gap-4 px-5 py-4">
-            <div className="flex flex-1 flex-col gap-2">
-              <Skeleton className="h-4 w-2/5" />
-              <Skeleton className="h-3 w-3/5" />
-            </div>
-            <Skeleton className="h-4 w-12" />
-          </div>
-        ))}
-      </div>
+      <RowsSkeleton />
     </Loading>
+  );
+}
+
+/** A list under a heading that is already there. */
+export function ListSkeleton() {
+  return (
+    <Loading>
+      <RowsSkeleton />
+    </Loading>
+  );
+}
+
+function RowsSkeleton() {
+  return (
+    <div className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
+      {Array.from({ length: 4 }, (_, i) => (
+        <div key={i} className="flex items-center gap-4 px-5 py-4">
+          <div className="flex flex-1 flex-col gap-2">
+            <Skeleton className="h-4 w-2/5" />
+            <Skeleton className="h-3 w-3/5" />
+          </div>
+          <Skeleton className="h-4 w-12" />
+        </div>
+      ))}
+    </div>
   );
 }
 

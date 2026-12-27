@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { ChevronRight } from "lucide-react";
-import { PageSkeleton } from "@/components/loading";
-import { Badge } from "@/components/ui/badge";
+import { ListSkeleton } from "@/components/loading";
 import { GRAMMAR_LEVELS } from "@flumii/core";
 import { requireOperator } from "@/server/session";
+import { EmptyList, Facts, PageHeading, ROW_LINK, RowList, StateBadge } from "../content-parts";
 import { OperatorShell } from "../operator-shell";
+import { GRAMMAR } from "../trail";
 import { CreateGrammarLessonForm } from "./create-lesson-form";
-import { GRAMMAR_STATE_LABELS } from "./labels";
 import { LessonOrderControls } from "./lesson-order-controls";
 
 export const metadata: Metadata = {
@@ -18,18 +17,15 @@ export const metadata: Metadata = {
 
 export default function GrammarLessonsPage() {
   return (
-    <OperatorShell back={{ href: "/quan-ly", label: "Quản lý nội dung" }}>
-      <section className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold tracking-tight">Ngữ pháp</h1>
-        <p className="text-muted-foreground">
-          Mỗi bài dạy một hoặc vài điểm ngữ pháp gần nhau ở một trình độ. Người học thấy các bài đã đăng theo thứ tự dưới đây;
-          bài mới đứng cuối trình độ của nó và bắt đầu là bản nháp. Dùng mũi tên để đổi thứ tự trong một trình độ.
-        </p>
-      </section>
-      <Suspense fallback={<PageSkeleton />}>
+    <OperatorShell trail={[GRAMMAR]}>
+      <PageHeading
+        title="Ngữ pháp"
+        note="Người học thấy các bài đã đăng theo thứ tự dưới đây. Dùng mũi tên để đổi thứ tự trong một trình độ; bài mới đứng cuối trình độ của nó."
+        actions={<CreateGrammarLessonForm />}
+      />
+      <Suspense fallback={<ListSkeleton />}>
         <LessonList />
       </Suspense>
-      <CreateGrammarLessonForm />
     </OperatorShell>
   );
 }
@@ -39,35 +35,42 @@ async function LessonList() {
   const lessons = await operator.listGrammarLessons();
 
   if (lessons.length === 0) {
-    return <p className="text-muted-foreground">Chưa có bài ngữ pháp nào.</p>;
+    return (
+      <EmptyList
+        title="Chưa có bài ngữ pháp nào"
+        description="Mỗi bài dạy một hoặc vài điểm ngữ pháp gần nhau ở một trình độ."
+      />
+    );
   }
 
   return GRAMMAR_LEVELS.map((level) => {
     const ofLevel = lessons.filter((lesson) => lesson.level === level);
     if (ofLevel.length === 0) return null;
+    const drafts = ofLevel.filter((lesson) => lesson.state === "draft").length;
     return (
-      <section key={level} aria-labelledby={`trinh-do-${level}`} className="flex flex-col gap-3">
-        <h2 id={`trinh-do-${level}`} className="text-lg font-semibold tracking-tight">
-          {level}
-        </h2>
-        <ul className="flex flex-col divide-y rounded-xl ring-1 ring-foreground/10">
+      <section key={level} aria-labelledby={`trinh-do-${level}`} className="flex flex-col gap-3 not-first:mt-2">
+        <div className="flex items-baseline gap-3">
+          <h2 id={`trinh-do-${level}`} className="text-lg font-semibold tracking-tight">
+            {level}
+          </h2>
+          <Facts items={[`${ofLevel.length} bài`, drafts > 0 && `${drafts} bản nháp`]} />
+        </div>
+        <RowList>
           {ofLevel.map((lesson, i) => (
             <li key={lesson.id} className="flex items-center">
-              <Link
-                href={`/quan-ly/ngu-phap/${lesson.id}`}
-                className="flex flex-1 items-center gap-4 rounded-xl px-4 py-3 outline-none transition-colors hover:bg-muted/60 focus-visible:ring-3 focus-visible:ring-ring/50"
-              >
-                <span className="flex-1 font-medium">{lesson.title}</span>
-                <span className="text-sm text-muted-foreground tabular-nums">{lesson.exampleCount} câu ví dụ</span>
-                <Badge variant={lesson.state === "draft" ? "outline" : "secondary"}>
-                  {GRAMMAR_STATE_LABELS[lesson.state]}
-                </Badge>
-                <ChevronRight aria-hidden className="size-4 shrink-0 text-muted-foreground" />
+              <Link href={`/quan-ly/ngu-phap/${lesson.id}`} className={ROW_LINK}>
+                <span className="flex min-w-0 flex-1 flex-col gap-x-4 gap-y-1 sm:flex-row sm:items-center">
+                  <span className="flex-1 font-medium">{lesson.title}</span>
+                  <span className="text-sm text-muted-foreground tabular-nums">{lesson.exampleCount} câu ví dụ</span>
+                </span>
+                <span className="shrink-0 sm:w-24">
+                  <StateBadge state={lesson.state} />
+                </span>
               </Link>
               <LessonOrderControls lesson={lesson} first={i === 0} last={i === ofLevel.length - 1} />
             </li>
           ))}
-        </ul>
+        </RowList>
       </section>
     );
   });

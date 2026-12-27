@@ -79,7 +79,7 @@ export function LinesEditor({
   );
 }
 
-const CARD = "flex flex-col gap-4 rounded-xl p-4 ring-1 ring-foreground/10";
+const CARD = "flex flex-col gap-4 rounded-xl bg-card p-4 ring-1 ring-foreground/10";
 
 /** A saved line: its words, then, but for a line of a song, its Grammar Highlights. */
 function LineEditor({

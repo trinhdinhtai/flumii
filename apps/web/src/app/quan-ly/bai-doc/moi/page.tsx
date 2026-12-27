@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { requireOperator } from "@/server/session";
+import { PageHeading, Panel } from "../../content-parts";
 import { OperatorShell } from "../../operator-shell";
+import { PASSAGES, here } from "../../trail";
 import { CreatePassageForm } from "./create-passage-form";
 import { PageSkeleton } from "@/components/loading";
 
@@ -12,13 +14,11 @@ export const metadata: Metadata = {
 
 export default function NewPassagePage() {
   return (
-    <OperatorShell back={{ href: "/quan-ly/bai-doc", label: "Bài đọc" }}>
-      <section className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold tracking-tight">Thêm bài đọc</h1>
-        <p className="text-muted-foreground">
-          Bài đọc mới là bản nháp: người học chưa thấy cho đến khi bạn đăng.
-        </p>
-      </section>
+    <OperatorShell trail={[PASSAGES, here("Thêm bài đọc")]}>
+      <PageHeading
+        title="Thêm bài đọc"
+        note="Bài đọc mới là bản nháp: người học chưa thấy cho đến khi bạn đăng."
+      />
       <Suspense fallback={<PageSkeleton />}>
         <NewPassageForm />
       </Suspense>
@@ -28,5 +28,7 @@ export default function NewPassagePage() {
 
 async function NewPassageForm() {
   const operator = await requireOperator();
-  return <CreatePassageForm topics={await operator.listTopics()} />;
+  return <Panel>
+        <CreatePassageForm topics={await operator.listTopics()} />
+      </Panel>;
 }

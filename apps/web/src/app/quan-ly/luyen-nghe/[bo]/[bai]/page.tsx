@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
 import { PageSkeleton } from "@/components/loading";
-import { Badge } from "@/components/ui/badge";
 import { SONG_COLLECTION_SLUG } from "@flumii/core";
 import { requireOperator } from "@/server/session";
 import { isUuid } from "../../../bai-doc/labels";
+import { PageHeading, Panel } from "../../../content-parts";
 import { OperatorShell } from "../../../operator-shell";
-import { LESSON_STATE_LABELS } from "../../labels";
+import { collectionTrail } from "../../../trail";
 import { DeleteLessonButton, LessonDetailsForm, RenameLessonForm } from "../../lesson-forms";
 import {
   GenerateAudioButton,
@@ -33,7 +32,7 @@ export default function DictationLessonPage({
   params,
 }: PageProps<"/quan-ly/luyen-nghe/[bo]/[bai]">) {
   return (
-    <OperatorShell back={{ href: "/quan-ly/luyen-nghe", label: "Luyện nghe" }}>
+    <OperatorShell trail={collectionTrail(params, "Soạn bài nghe")}>
       <Suspense fallback={<PageSkeleton />}>
         <LessonEditor params={params} />
       </Suspense>
@@ -55,37 +54,36 @@ async function LessonEditor({ params }: { params: Params }) {
   }
   const draft = lesson.state === "draft";
   const header = (
-    <section className="flex flex-col gap-2">
-      <div className="flex items-center gap-3">
-        <h1 className="text-2xl font-semibold tracking-tight">{lesson.title}</h1>
-        <Badge variant={draft ? "outline" : "secondary"}>{LESSON_STATE_LABELS[lesson.state]}</Badge>
-      </div>
-      <p className="text-muted-foreground">
-        {lesson.level} ·{" "}
-        {lesson.song && <>{lesson.song.artist} · </>}
-        <Link href={`/quan-ly/luyen-nghe/${lesson.collection.slug}`} className="underline-offset-4 hover:underline">
-          {lesson.collection.name}
-        </Link>
-      </p>
-    </section>
+    <PageHeading
+      title={lesson.title}
+      state={lesson.state}
+      facts={[lesson.level, lesson.song?.artist, `${lesson.lines.length} ${lesson.song ? "dòng" : "câu"}`]}
+      actions={
+        lesson.state === "published" ? (
+          <HideLessonButton lessonId={lesson.id} />
+        ) : (
+          <>
+            {draft && <DeleteLessonButton lessonId={lesson.id} collectionSlug={lesson.collection.slug} />}
+            <PublishLessonButton lessonId={lesson.id} again={!draft} />
+          </>
+        )
+      }
+    />
   );
 
   if (lesson.song) {
     // A Song Lesson's lines come from its lyrics and are heard from its
     // video, so it has no audio to make and stays in Học qua bài hát. A
     // draft's lines are marked against its video before it is published.
-    const songTitle = `${lesson.title} · ${lesson.song.artist}`;
+    const songTitle = `${lesson.title}, ${lesson.song.artist}`;
     return (
       <>
         {header}
-        {lesson.state === "published" ? (
-          <HideLessonButton lessonId={lesson.id} />
-        ) : (
-          <PublishLessonButton lessonId={lesson.id} again={!draft} />
-        )}
-        <RenameLessonForm lessonId={lesson.id} title={lesson.title} description={lesson.description} />
+        <Panel>
+          <RenameLessonForm lessonId={lesson.id} title={lesson.title} description={lesson.description} />
+        </Panel>
         <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
-          <div className="lg:sticky lg:top-6">
+          <div className="lg:sticky lg:top-20">
             {draft ? (
               <SongTiming
                 lessonId={lesson.id}
@@ -99,7 +97,6 @@ async function LessonEditor({ params }: { params: Params }) {
           </div>
           <LinesEditor lessonId={lesson.id} lines={lesson.lines} locked={!draft} song />
         </div>
-        {draft && <DeleteLessonButton lessonId={lesson.id} collectionSlug={lesson.collection.slug} />}
       </>
     );
   }
@@ -113,29 +110,26 @@ async function LessonEditor({ params }: { params: Params }) {
       {header}
       {draft ? (
         <>
-          <LessonDetailsForm
-            lessonId={lesson.id}
-            collectionSlug={lesson.collection.slug}
-            // Học qua bài hát holds Song Lessons only.
-            collections={collections.filter((c) => c.slug !== SONG_COLLECTION_SLUG)}
-            title={lesson.title}
-            description={lesson.description}
-            level={lesson.level}
-            collectionId={lesson.collection.id}
-          />
+          <Panel>
+            <LessonDetailsForm
+              lessonId={lesson.id}
+              collectionSlug={lesson.collection.slug}
+              // Học qua bài hát holds Song Lessons only.
+              collections={collections.filter((c) => c.slug !== SONG_COLLECTION_SLUG)}
+              title={lesson.title}
+              description={lesson.description}
+              level={lesson.level}
+              collectionId={lesson.collection.id}
+            />
+          </Panel>
           <GenerateAudioButton lessonId={lesson.id} missing={missingAudio} />
           <LinesEditor lessonId={lesson.id} lines={lesson.lines} />
-          <PublishLessonButton lessonId={lesson.id} again={false} />
-          <DeleteLessonButton lessonId={lesson.id} collectionSlug={lesson.collection.slug} />
         </>
       ) : (
         <>
-          {lesson.state === "published" ? (
-            <HideLessonButton lessonId={lesson.id} />
-          ) : (
-            <PublishLessonButton lessonId={lesson.id} again />
-          )}
-          <RenameLessonForm lessonId={lesson.id} title={lesson.title} description={lesson.description} />
+          <Panel>
+            <RenameLessonForm lessonId={lesson.id} title={lesson.title} description={lesson.description} />
+          </Panel>
           <LinesEditor lessonId={lesson.id} lines={lesson.lines} locked />
         </>
       )}
