@@ -20,7 +20,7 @@ export function LessonOrderControls({
     startTransition(() => moveGrammarLessonAction(lesson.id, direction));
 
   return (
-    <div className="flex items-center gap-1 pr-2">
+    <div className="flex shrink-0 items-center pr-2 sm:gap-1">
       <IconButton
         label={`Đưa “${lesson.title}” lên trên`}
         hint="Lên trên"

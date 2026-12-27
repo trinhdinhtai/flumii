@@ -139,10 +139,10 @@ export function ExerciseEditor({
         {rows.map((row, index) => {
           const id = `exercise-${row.key}`;
           return (
-            <li key={row.key} className="flex flex-col gap-3 rounded-xl p-4 ring-1 ring-foreground/10">
+            <li key={row.key} className="flex flex-col gap-3 rounded-xl bg-card p-4 ring-1 ring-foreground/10">
               <div className="flex items-center gap-2">
                 <span className="flex-1 text-sm font-medium text-muted-foreground">
-                  Câu {index + 1} · {KIND_LABELS[row.kind]}
+                  Câu {index + 1}: {KIND_LABELS[row.kind]}
                 </span>
                 <IconButton
                   label={`Đưa câu bài tập ${index + 1} lên`}

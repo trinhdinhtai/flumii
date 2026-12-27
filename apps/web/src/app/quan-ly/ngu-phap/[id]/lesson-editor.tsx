@@ -111,55 +111,57 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
         save();
       }}
     >
-      <div className="grid gap-4 sm:grid-cols-[1fr_10rem]">
-        <div className="flex flex-col gap-2">
-          <Label htmlFor="grammar-title">Tên bài</Label>
-          <Input
-            id="grammar-title"
-            required
-            maxLength={120}
-            value={title}
+      <div className="flex flex-col gap-4 rounded-xl bg-card p-4 ring-1 ring-foreground/10 sm:p-5">
+        <div className="grid gap-4 sm:grid-cols-[1fr_10rem]">
+          <div className="flex flex-col gap-2">
+            <Label htmlFor="grammar-title">Tên bài</Label>
+            <Input
+              id="grammar-title"
+              required
+              maxLength={120}
+              value={title}
+              disabled={pending}
+              onChange={(event) => {
+                setTitle(event.target.value);
+                change();
+              }}
+            />
+          </div>
+          <GrammarLevelField
+            id="grammar-level"
+            value={level}
             disabled={pending}
-            onChange={(event) => {
-              setTitle(event.target.value);
+            onChange={(next) => {
+              setLevel(next);
               change();
             }}
           />
         </div>
-        <GrammarLevelField
-          id="grammar-level"
-          value={level}
+
+        <GrammarPointsField
+          id="grammar-points"
+          value={points}
           disabled={pending}
           onChange={(next) => {
-            setLevel(next);
+            setPoints(next);
             change();
           }}
         />
-      </div>
 
-      <GrammarPointsField
-        id="grammar-points"
-        value={points}
-        disabled={pending}
-        onChange={(next) => {
-          setPoints(next);
-          change();
-        }}
-      />
-
-      <div className="flex flex-col gap-2">
-        <Label htmlFor="grammar-explanation">Giải thích</Label>
-        <Textarea
-          id="grammar-explanation"
-          rows={8}
-          value={explanation}
-          disabled={pending}
-          placeholder="Giải thích bằng tiếng Việt. Để một dòng trống giữa hai đoạn; viết **chữ** để tô đậm. Dòng ## mở một phần mới, dòng - thành danh sách (I → am thành bảng), dòng > thành mẫu câu, dòng ✗ câu sai → câu đúng thành lỗi hay mắc, dòng viết liền ngay dưới nó là lý do."
-          onChange={(event) => {
-            setExplanation(event.target.value);
-            change();
-          }}
-        />
+        <div className="flex flex-col gap-2">
+          <Label htmlFor="grammar-explanation">Giải thích</Label>
+          <Textarea
+            id="grammar-explanation"
+            rows={8}
+            value={explanation}
+            disabled={pending}
+            placeholder="Giải thích bằng tiếng Việt. Để một dòng trống giữa hai đoạn; viết **chữ** để tô đậm. Dòng ## mở một phần mới, dòng - thành danh sách (I → am thành bảng), dòng > thành mẫu câu, dòng ✗ câu sai → câu đúng thành lỗi hay mắc, dòng viết liền ngay dưới nó là lý do."
+            onChange={(event) => {
+              setExplanation(event.target.value);
+              change();
+            }}
+          />
+        </div>
       </div>
 
       <section aria-labelledby="cau-vi-du" className="flex flex-col gap-3">
@@ -174,7 +176,7 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
         {rows.length === 0 && <p className="text-sm text-muted-foreground">Bài chưa có câu ví dụ nào.</p>}
         <ol className="flex flex-col gap-3">
           {rows.map((row, index) => (
-            <li key={row.key} className="flex flex-col gap-3 rounded-xl p-4 ring-1 ring-foreground/10">
+            <li key={row.key} className="flex flex-col gap-3 rounded-xl bg-card p-4 ring-1 ring-foreground/10">
               <div className="flex items-center gap-2">
                 <span className="flex-1 text-sm font-medium text-muted-foreground">Câu {index + 1}</span>
                 <IconButton
@@ -266,7 +268,7 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
         </p>
       )}
 
-      <div className="sticky bottom-0 flex flex-wrap items-center gap-3 border-t bg-background py-3">
+      <div className="sticky bottom-[calc(3.5rem+env(safe-area-inset-bottom))] z-10 flex md:bottom-0 flex-wrap items-center gap-3 border-t bg-background py-3">
         <Button type="submit" disabled={!dirty || pending}>
           <Save />
           {pending ? "Đang lưu…" : "Lưu bài"}

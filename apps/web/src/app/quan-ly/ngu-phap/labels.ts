@@ -5,17 +5,10 @@ import {
   type GrammarExamplePart,
   type GrammarExerciseProblem,
   type GrammarExerciseText,
-  type GrammarLessonState,
   type GrammarLevel,
   type GrammarPublishBlocker,
 } from "@flumii/core";
 import { ACCENT_LABELS } from "../luyen-nghe/labels";
-
-export const GRAMMAR_STATE_LABELS: Record<GrammarLessonState, string> = {
-  draft: "Nháp",
-  published: "Đã đăng",
-  hidden: "Đã ẩn",
-};
 
 export const GRAMMAR_LEVEL_ITEMS = GRAMMAR_LEVELS.map((level) => ({ value: level, label: level }));
 
