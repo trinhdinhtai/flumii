@@ -4,16 +4,15 @@ import { useState, useTransition } from "react";
 import { AudioLines, EyeOff, Send, Volume2 } from "lucide-react";
 import { playAudio } from "@/components/word-audio-button";
 import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-  AlertDialogTrigger,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+  ResponsiveDialogTrigger,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
 import type { DictationLine } from "@flumii/core";
 import {
@@ -146,25 +145,25 @@ export function HideLessonButton({ lessonId }: { lessonId: string }) {
   const [pending, startTransition] = useTransition();
 
   return (
-    <AlertDialog>
-      <AlertDialogTrigger render={<Button variant="outline" className="self-start" />}>
+    <ResponsiveDialog alert>
+      <ResponsiveDialogTrigger render={<Button variant="outline" className="self-start" />}>
         <EyeOff />
         Ẩn bài
-      </AlertDialogTrigger>
-      <AlertDialogContent>
-        <AlertDialogHeader>
-          <AlertDialogTitle>Ẩn bài này?</AlertDialogTitle>
-          <AlertDialogDescription>
+      </ResponsiveDialogTrigger>
+      <ResponsiveDialogContent>
+        <ResponsiveDialogHeader>
+          <ResponsiveDialogTitle>Ẩn bài này?</ResponsiveDialogTitle>
+          <ResponsiveDialogDescription>
             Người học sẽ không thấy bài nữa cho tới khi bạn đăng lại.
-          </AlertDialogDescription>
-        </AlertDialogHeader>
-        <AlertDialogFooter>
-          <AlertDialogCancel>Huỷ</AlertDialogCancel>
-          <AlertDialogAction disabled={pending} onClick={() => startTransition(() => hideLessonAction(lessonId))}>
+          </ResponsiveDialogDescription>
+        </ResponsiveDialogHeader>
+        <ResponsiveDialogFooter>
+          <ResponsiveDialogClose render={<Button variant="outline" />}>Huỷ</ResponsiveDialogClose>
+          <Button disabled={pending} onClick={() => startTransition(() => hideLessonAction(lessonId))}>
             Ẩn bài
-          </AlertDialogAction>
-        </AlertDialogFooter>
-      </AlertDialogContent>
-    </AlertDialog>
+          </Button>
+        </ResponsiveDialogFooter>
+      </ResponsiveDialogContent>
+    </ResponsiveDialog>
   );
 }

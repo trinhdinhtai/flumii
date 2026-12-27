@@ -4,14 +4,14 @@ import Link from "next/link";
 import { useRef, useState, useTransition } from "react";
 import { Sparkles } from "lucide-react";
 import {
-  AlertDialog,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import {
@@ -81,7 +81,7 @@ export function GenerateLessonsForm({
 
   return (
     <div className="flex flex-col gap-6">
-      <form ref={formRef} action={askEstimate} className="flex flex-col gap-4">
+      <form ref={formRef} action={askEstimate} className="flex flex-col gap-4 rounded-xl bg-card p-4 ring-1 ring-foreground/10 sm:p-5">
         <input type="hidden" name="collectionId" value={collection.id} />
         <div className="grid gap-4 sm:grid-cols-2 sm:max-w-md">
           <LevelField id="generate-level" disabled={busy} />
@@ -119,30 +119,30 @@ export function GenerateLessonsForm({
         </div>
       </form>
 
-      <AlertDialog
+      <ResponsiveDialog alert
         open={estimate !== null}
         onOpenChange={(open) => {
           if (!open) setEstimate(null);
         }}
       >
-        <AlertDialogContent>
-          <AlertDialogHeader>
-            <AlertDialogTitle>Soạn {estimate?.count} bài nghe?</AlertDialogTitle>
-            <AlertDialogDescription>
+        <ResponsiveDialogContent>
+          <ResponsiveDialogHeader>
+            <ResponsiveDialogTitle>Soạn {estimate?.count} bài nghe?</ResponsiveDialogTitle>
+            <ResponsiveDialogDescription>
               Dự kiến {estimate?.lines.min}–{estimate?.lines.max} câu cho bộ “{collection.name}”. Chi phí AI
               ước tính khoảng {estimate ? usd.format(estimate.costUsd) : ""}. Bài soạn ra là bản nháp để bạn
               sửa, tạo audio và duyệt trước khi đăng.
-            </AlertDialogDescription>
-          </AlertDialogHeader>
-          <AlertDialogFooter>
-            <AlertDialogCancel>Huỷ</AlertDialogCancel>
+            </ResponsiveDialogDescription>
+          </ResponsiveDialogHeader>
+          <ResponsiveDialogFooter>
+            <ResponsiveDialogClose render={<Button variant="outline" />}>Huỷ</ResponsiveDialogClose>
             <Button onClick={generate}>
               <Sparkles />
               Soạn bài
             </Button>
-          </AlertDialogFooter>
-        </AlertDialogContent>
-      </AlertDialog>
+          </ResponsiveDialogFooter>
+        </ResponsiveDialogContent>
+      </ResponsiveDialog>
 
       {run && <RunResult run={run} collectionSlug={collection.slug} />}
     </div>
@@ -151,7 +151,7 @@ export function GenerateLessonsForm({
 
 function RunResult({ run, collectionSlug }: { run: DictationDraftResult; collectionSlug: string }) {
   return (
-    <section aria-live="polite" className="flex flex-col gap-3 rounded-xl p-4 ring-1 ring-foreground/10">
+    <section aria-live="polite" className="flex flex-col gap-3 rounded-xl bg-card p-4 ring-1 ring-foreground/10">
       <h2 className="font-semibold">
         {run.created.length > 0 ? `Đã tạo ${run.created.length} bài nháp` : "Chưa tạo được bài nào"}
       </h2>

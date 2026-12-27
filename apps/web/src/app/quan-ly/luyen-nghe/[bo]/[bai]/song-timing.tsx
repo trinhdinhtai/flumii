@@ -218,7 +218,7 @@ export function SongTiming({
           {pending ? "Đang lưu…" : "Lưu mốc"}
         </Button>
         <p className="text-sm text-muted-foreground">
-          Đã có mốc {marked}/{lines.length} dòng{dirty && " · chưa lưu"}
+          Đã có mốc {marked}/{lines.length} dòng{dirty && ", chưa lưu"}
         </p>
       </div>
       <p className="text-xs text-muted-foreground">
@@ -236,7 +236,7 @@ export function SongTiming({
         </p>
       )}
 
-      <FadeScrollArea className="max-h-[50vh] rounded-xl ring-1 ring-foreground/10">
+      <FadeScrollArea className="max-h-[50vh] rounded-xl bg-card ring-1 ring-foreground/10">
         <ol className="flex flex-col">
           {lines.map((line, i) => {
             const start = starts[i];

@@ -1,18 +1,17 @@
 "use client";
 
 import { useActionState, useState, useTransition } from "react";
-import { Plus, Trash2 } from "lucide-react";
+import { Trash2 } from "lucide-react";
 import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-  AlertDialogTrigger,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+  ResponsiveDialogTrigger,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -25,6 +24,7 @@ import {
 } from "@/components/ui/select";
 import { DICTATION_DESCRIPTION_MAX_LENGTH, type Level } from "@flumii/core";
 import { LEVEL_ITEMS } from "../bai-doc/labels";
+import { CreateDialog } from "../create-dialog";
 import {
   createLessonAction,
   deleteLessonAction,
@@ -37,29 +37,21 @@ const TITLE_MAX = 120;
 
 type CollectionOption = { id: string; name: string };
 
-/** Starts a draft Dictation Lesson in the Collection `collectionId`. */
+/** Starts a draft Dictation Lesson in the Collection `collectionId`, then opens it. */
 export function CreateLessonForm({ collectionId }: { collectionId: string }) {
-  const [state, formAction, pending] = useActionState(createLessonAction, { error: null });
-
   return (
-    <form action={formAction} className="flex flex-col gap-3">
-      <h2 className="text-lg font-semibold tracking-tight">Soạn bài mới</h2>
+    <CreateDialog
+      trigger="Soạn bài mới"
+      title="Soạn bài nghe mới"
+      description="Bài mới là bản nháp: người học chưa thấy cho đến khi bạn đăng."
+      submit="Tạo bản nháp"
+      action={createLessonAction}
+    >
       <input type="hidden" name="collectionId" value={collectionId} />
-      <div className="grid gap-4 sm:grid-cols-[1fr_10rem]">
-        <TitleField id="new-lesson-title" disabled={pending} />
-        <LevelField id="new-lesson-level" disabled={pending} />
-      </div>
-      <DescriptionField id="new-lesson-description" disabled={pending} />
-      <div className="flex flex-wrap items-center gap-3">
-        <Button type="submit" disabled={pending}>
-          <Plus />
-          Tạo bản nháp
-        </Button>
-        <p aria-live="polite" className="text-sm text-destructive">
-          {state.error}
-        </p>
-      </div>
-    </form>
+      <TitleField id="new-lesson-title" />
+      <LevelField id="new-lesson-level" />
+      <DescriptionField id="new-lesson-description" />
+    </CreateDialog>
   );
 }
 
@@ -196,30 +188,30 @@ export function DeleteLessonButton({
   const [pending, startTransition] = useTransition();
 
   return (
-    <AlertDialog>
-      <AlertDialogTrigger render={<Button variant="destructive" className="self-start" />}>
+    <ResponsiveDialog alert>
+      <ResponsiveDialogTrigger render={<Button variant="destructive" className="self-start" />}>
         <Trash2 />
         Xoá bản nháp
-      </AlertDialogTrigger>
-      <AlertDialogContent>
-        <AlertDialogHeader>
-          <AlertDialogTitle>Xoá bản nháp này?</AlertDialogTitle>
-          <AlertDialogDescription>
+      </ResponsiveDialogTrigger>
+      <ResponsiveDialogContent>
+        <ResponsiveDialogHeader>
+          <ResponsiveDialogTitle>Xoá bản nháp này?</ResponsiveDialogTitle>
+          <ResponsiveDialogDescription>
             Bài nghe và mọi câu của nó sẽ bị xoá hẳn, không khôi phục được.
-          </AlertDialogDescription>
-        </AlertDialogHeader>
-        <AlertDialogFooter>
-          <AlertDialogCancel>Huỷ</AlertDialogCancel>
-          <AlertDialogAction
+          </ResponsiveDialogDescription>
+        </ResponsiveDialogHeader>
+        <ResponsiveDialogFooter>
+          <ResponsiveDialogClose render={<Button variant="outline" />}>Huỷ</ResponsiveDialogClose>
+          <Button
             variant="destructive"
             disabled={pending}
             onClick={() => startTransition(() => deleteLessonAction(lessonId, collectionSlug))}
           >
             Xoá
-          </AlertDialogAction>
-        </AlertDialogFooter>
-      </AlertDialogContent>
-    </AlertDialog>
+          </Button>
+        </ResponsiveDialogFooter>
+      </ResponsiveDialogContent>
+    </ResponsiveDialog>
   );
 }
 

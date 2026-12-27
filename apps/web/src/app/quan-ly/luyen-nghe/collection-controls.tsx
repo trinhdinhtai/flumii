@@ -1,27 +1,18 @@
 "use client";
 
-import { useActionState, useRef, useState, useTransition } from "react";
+import { useState, useTransition } from "react";
 import { ArrowDown, ArrowUp, Pencil, Trash2 } from "lucide-react";
 import {
-  AlertDialog,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-  AlertDialogTrigger,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+  ResponsiveDialogTrigger,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
-import {
-  Dialog,
-  DialogClose,
-  DialogContent,
-  DialogFooter,
-  DialogHeader,
-  DialogTitle,
-  DialogTrigger,
-} from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
@@ -30,46 +21,33 @@ import {
   deleteCollectionAction,
   moveCollectionAction,
   renameCollectionAction,
-  type FormState,
 } from "./actions";
+import { CreateDialog } from "../create-dialog";
 import { IconButton } from "./icon-button";
 
 const NAME_MAX = 60;
 
 /** Adds a Dictation Collection at the end of the list. */
 export function CreateCollectionForm() {
-  const formRef = useRef<HTMLFormElement>(null);
-  const [state, formAction, pending] = useActionState(
-    async (previous: FormState, formData: FormData) => {
-      const next = await createCollectionAction(previous, formData);
-      if (!next.error) formRef.current?.reset();
-      return next;
-    },
-    { error: null },
-  );
-
   return (
-    <form ref={formRef} action={formAction} className="flex flex-col gap-2">
-      <Label htmlFor="collection-name">Thêm bộ bài nghe</Label>
-      <div className="flex gap-2">
+    <CreateDialog
+      trigger="Thêm bộ bài nghe"
+      title="Thêm bộ bài nghe"
+      description="Bộ mới đứng cuối danh sách."
+      submit="Thêm bộ"
+      action={createCollectionAction}
+    >
+      <div className="flex flex-col gap-2">
+        <Label htmlFor="collection-name">Tên bộ</Label>
         <Input
           id="collection-name"
           name="name"
           required
           maxLength={NAME_MAX}
           placeholder="Ví dụ: Phỏng vấn xin việc"
-          aria-invalid={state.error ? true : undefined}
-          aria-describedby={state.error ? "collection-name-error" : undefined}
-          className="max-w-xs"
         />
-        <Button type="submit" disabled={pending}>
-          Thêm
-        </Button>
       </div>
-      <p id="collection-name-error" aria-live="polite" className="min-h-5 text-sm text-destructive">
-        {state.error}
-      </p>
-    </form>
+    </CreateDialog>
   );
 }
 
@@ -88,7 +66,7 @@ export function CollectionControls({
     startTransition(() => moveCollectionAction(collection.id, direction));
 
   return (
-    <div className="flex items-center gap-1">
+    <div className="flex shrink-0 items-center pr-2 sm:gap-1">
       <IconButton
         label={`Đưa “${collection.name}” lên trên`}
         hint="Lên trên"
@@ -126,7 +104,7 @@ function RenameCollection({ collection }: { collection: { id: string; name: stri
   }
 
   return (
-    <Dialog
+    <ResponsiveDialog
       open={open}
       onOpenChange={(next) => {
         setOpen(next);
@@ -136,7 +114,7 @@ function RenameCollection({ collection }: { collection: { id: string; name: stri
       <Tooltip>
         <TooltipTrigger
           render={
-            <DialogTrigger
+            <ResponsiveDialogTrigger
               render={<Button variant="ghost" size="icon" aria-label={`Đổi tên “${collection.name}”`} />}
             />
           }
@@ -145,7 +123,7 @@ function RenameCollection({ collection }: { collection: { id: string; name: stri
         </TooltipTrigger>
         <TooltipContent>Đổi tên</TooltipContent>
       </Tooltip>
-      <DialogContent>
+      <ResponsiveDialogContent>
         <form
           onSubmit={(event) => {
             event.preventDefault();
@@ -153,9 +131,9 @@ function RenameCollection({ collection }: { collection: { id: string; name: stri
           }}
           className="flex flex-col gap-4"
         >
-          <DialogHeader>
-            <DialogTitle>Đổi tên bộ bài nghe</DialogTitle>
-          </DialogHeader>
+          <ResponsiveDialogHeader>
+            <ResponsiveDialogTitle>Đổi tên bộ bài nghe</ResponsiveDialogTitle>
+          </ResponsiveDialogHeader>
           <div className="flex flex-col gap-2">
             <Label htmlFor={inputId}>Tên mới</Label>
             <Input
@@ -171,15 +149,15 @@ function RenameCollection({ collection }: { collection: { id: string; name: stri
               {error}
             </p>
           </div>
-          <DialogFooter>
-            <DialogClose render={<Button type="button" variant="outline" />}>Huỷ</DialogClose>
+          <ResponsiveDialogFooter>
+            <ResponsiveDialogClose render={<Button type="button" variant="outline" />}>Huỷ</ResponsiveDialogClose>
             <Button type="submit" disabled={pending}>
               Lưu
             </Button>
-          </DialogFooter>
+          </ResponsiveDialogFooter>
         </form>
-      </DialogContent>
-    </Dialog>
+      </ResponsiveDialogContent>
+    </ResponsiveDialog>
   );
 }
 
@@ -192,11 +170,11 @@ function DeleteCollection({
   const [pending, startTransition] = useTransition();
 
   return (
-    <AlertDialog onOpenChange={() => setError(null)}>
+    <ResponsiveDialog alert onOpenChange={() => setError(null)}>
       <Tooltip>
         <TooltipTrigger
           render={
-            <AlertDialogTrigger
+            <ResponsiveDialogTrigger
               render={
                 <Button
                   variant="ghost"
@@ -212,22 +190,22 @@ function DeleteCollection({
         </TooltipTrigger>
         <TooltipContent>Xoá bộ</TooltipContent>
       </Tooltip>
-      <AlertDialogContent>
-        <AlertDialogHeader>
-          <AlertDialogTitle>Xoá bộ “{collection.name}”?</AlertDialogTitle>
-          <AlertDialogDescription>
+      <ResponsiveDialogContent>
+        <ResponsiveDialogHeader>
+          <ResponsiveDialogTitle>Xoá bộ “{collection.name}”?</ResponsiveDialogTitle>
+          <ResponsiveDialogDescription>
             {collection.lessonCount > 0
               ? `Bộ này còn ${collection.lessonCount} bài. Chỉ xoá được bộ không còn bài nào.`
               : "Bộ bài nghe trống này sẽ bị xoá hẳn."}
-          </AlertDialogDescription>
-        </AlertDialogHeader>
+          </ResponsiveDialogDescription>
+        </ResponsiveDialogHeader>
         {error && (
           <p role="alert" className="text-sm text-destructive">
             {error}
           </p>
         )}
-        <AlertDialogFooter>
-          <AlertDialogCancel>Huỷ</AlertDialogCancel>
+        <ResponsiveDialogFooter>
+          <ResponsiveDialogClose render={<Button variant="outline" />}>Huỷ</ResponsiveDialogClose>
           <Button
             variant="destructive"
             disabled={pending}
@@ -239,8 +217,8 @@ function DeleteCollection({
           >
             Xoá
           </Button>
-        </AlertDialogFooter>
-      </AlertDialogContent>
-    </AlertDialog>
+        </ResponsiveDialogFooter>
+      </ResponsiveDialogContent>
+    </ResponsiveDialog>
   );
 }
