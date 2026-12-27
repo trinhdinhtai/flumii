@@ -4,16 +4,15 @@ import { unstable_rethrow } from "next/navigation";
 import { useState, useTransition } from "react";
 import { Eye, EyeOff, Send, Trash2 } from "lucide-react";
 import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-  AlertDialogTrigger,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+  ResponsiveDialogTrigger,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
 import type { WritingPromptState } from "@flumii/core";
 import { deleteWritingPromptAction, hideWritingPromptAction, publishWritingPromptAction } from "../actions";
@@ -79,28 +78,28 @@ export function DeletePromptButton({ promptId }: { promptId: string }) {
 
   return (
     <div className="flex flex-col gap-2">
-    <AlertDialog>
-      <AlertDialogTrigger render={<Button variant="destructive" />}>
+    <ResponsiveDialog alert>
+      <ResponsiveDialogTrigger render={<Button variant="destructive" />}>
         <Trash2 />
         Xoá đề
-      </AlertDialogTrigger>
-      <AlertDialogContent>
-        <AlertDialogHeader>
-          <AlertDialogTitle>Xoá đề viết này?</AlertDialogTitle>
-          <AlertDialogDescription>Đề sẽ bị xoá hẳn, không khôi phục được.</AlertDialogDescription>
-        </AlertDialogHeader>
-        <AlertDialogFooter>
-          <AlertDialogCancel>Huỷ</AlertDialogCancel>
-          <AlertDialogAction
+      </ResponsiveDialogTrigger>
+      <ResponsiveDialogContent>
+        <ResponsiveDialogHeader>
+          <ResponsiveDialogTitle>Xoá đề viết này?</ResponsiveDialogTitle>
+          <ResponsiveDialogDescription>Đề sẽ bị xoá hẳn, không khôi phục được.</ResponsiveDialogDescription>
+        </ResponsiveDialogHeader>
+        <ResponsiveDialogFooter>
+          <ResponsiveDialogClose render={<Button variant="outline" />}>Huỷ</ResponsiveDialogClose>
+          <Button
             variant="destructive"
             disabled={pending}
             onClick={remove}
           >
             Xoá
-          </AlertDialogAction>
-        </AlertDialogFooter>
-      </AlertDialogContent>
-    </AlertDialog>
+          </Button>
+        </ResponsiveDialogFooter>
+      </ResponsiveDialogContent>
+    </ResponsiveDialog>
       {error && (
         <p role="alert" className="text-sm text-destructive">
           {error}
