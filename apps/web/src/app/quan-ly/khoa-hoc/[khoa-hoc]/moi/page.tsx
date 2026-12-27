@@ -3,7 +3,9 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { requireOperator } from "@/server/session";
 import { levelLabel } from "@/app/tu-vung-labels";
+import { PageHeading, Panel } from "../../../content-parts";
 import { OperatorShell } from "../../../operator-shell";
+import { COURSES, here } from "../../../trail";
 import { CreateDeckForm } from "./create-deck-form";
 import { PageSkeleton } from "@/components/loading";
 
@@ -18,7 +20,7 @@ export default function NewDeckPage({ params }: Props) {
   return (
     <Suspense
       fallback={
-        <OperatorShell>
+        <OperatorShell trail={[COURSES]}>
           <PageSkeleton />
         </OperatorShell>
       }
@@ -36,23 +38,25 @@ async function NewDeck({ params }: { params: Props["params"] }) {
 
   return (
     <OperatorShell
-      back={{ href: `/quan-ly/khoa-hoc/${course.slug}`, label: course.title }}
+      trail={[
+        COURSES,
+        { label: course.title, href: `/quan-ly/khoa-hoc/${course.slug}` },
+        here("Thêm bộ từ"),
+      ]}
     >
-      <section className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold tracking-tight">
-          Thêm bộ từ vào {course.title}
-        </h1>
-        <p className="text-muted-foreground">
-          Bộ từ mới là bản nháp: người học chưa thấy cho đến khi bạn đăng.
-        </p>
-      </section>
-      <CreateDeckForm
-        courseSlug={course.slug}
-        levels={course.levels.map((level) => ({
-          value: level,
-          label: levelLabel(course.levelScale, level),
-        }))}
+      <PageHeading
+        title={`Thêm bộ từ vào ${course.title}`}
+        note="Bộ từ mới là bản nháp: người học chưa thấy cho đến khi bạn đăng."
       />
+      <Panel>
+        <CreateDeckForm
+          courseSlug={course.slug}
+          levels={course.levels.map((level) => ({
+            value: level,
+            label: levelLabel(course.levelScale, level),
+          }))}
+        />
+      </Panel>
     </OperatorShell>
   );
 }

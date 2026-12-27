@@ -3,16 +3,15 @@
 import { useActionState, useState, useTransition } from "react";
 import { EyeOff, Send, Trash2 } from "lucide-react";
 import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-  AlertDialogTrigger,
-} from "@/components/ui/alert-dialog";
+  ResponsiveDialog,
+  ResponsiveDialogClose,
+  ResponsiveDialogContent,
+  ResponsiveDialogDescription,
+  ResponsiveDialogFooter,
+  ResponsiveDialogHeader,
+  ResponsiveDialogTitle,
+  ResponsiveDialogTrigger,
+} from "@/components/responsive-dialog";
 import { Button } from "@/components/ui/button";
 import type { CuratedDeckDetails, DeckState } from "@flumii/core";
 import {
@@ -102,29 +101,29 @@ export function DeckStateActions({
   return (
     <div className="flex flex-col gap-2">
       {state === "published" ? (
-        <AlertDialog>
-          <AlertDialogTrigger
+        <ResponsiveDialog alert>
+          <ResponsiveDialogTrigger
             render={<Button variant="outline" className="self-start" disabled={pending} />}
           >
             <EyeOff />
             Ẩn bộ từ
-          </AlertDialogTrigger>
-          <AlertDialogContent>
-            <AlertDialogHeader>
-              <AlertDialogTitle>Ẩn bộ từ này?</AlertDialogTitle>
-              <AlertDialogDescription>
+          </ResponsiveDialogTrigger>
+          <ResponsiveDialogContent>
+            <ResponsiveDialogHeader>
+              <ResponsiveDialogTitle>Ẩn bộ từ này?</ResponsiveDialogTitle>
+              <ResponsiveDialogDescription>
                 Bộ từ không còn hiện trong khoá học. Thẻ ôn tập người học đã có
                 từ bộ này vẫn giữ nguyên. Bạn có thể đăng lại bất cứ lúc nào.
-              </AlertDialogDescription>
-            </AlertDialogHeader>
-            <AlertDialogFooter>
-              <AlertDialogCancel>Huỷ</AlertDialogCancel>
-              <AlertDialogAction onClick={() => run(hideDeckAction)}>
+              </ResponsiveDialogDescription>
+            </ResponsiveDialogHeader>
+            <ResponsiveDialogFooter>
+              <ResponsiveDialogClose render={<Button variant="outline" />}>Huỷ</ResponsiveDialogClose>
+              <Button onClick={() => run(hideDeckAction)}>
                 Ẩn bộ từ
-              </AlertDialogAction>
-            </AlertDialogFooter>
-          </AlertDialogContent>
-        </AlertDialog>
+              </Button>
+            </ResponsiveDialogFooter>
+          </ResponsiveDialogContent>
+        </ResponsiveDialog>
       ) : (
         <>
           <Button
@@ -162,24 +161,24 @@ export function DeleteDraftDeckButton({
   const [pending, startTransition] = useTransition();
 
   return (
-    <AlertDialog>
-      <AlertDialogTrigger
+    <ResponsiveDialog alert>
+      <ResponsiveDialogTrigger
         render={<Button variant="destructive" className="self-start" disabled={pending} />}
       >
         <Trash2 />
         Xoá bản nháp
-      </AlertDialogTrigger>
-      <AlertDialogContent>
-        <AlertDialogHeader>
-          <AlertDialogTitle>Xoá bản nháp này?</AlertDialogTitle>
-          <AlertDialogDescription>
+      </ResponsiveDialogTrigger>
+      <ResponsiveDialogContent>
+        <ResponsiveDialogHeader>
+          <ResponsiveDialogTitle>Xoá bản nháp này?</ResponsiveDialogTitle>
+          <ResponsiveDialogDescription>
             Bộ từ sẽ bị xoá hẳn, không khôi phục được. Các từ trong bộ vẫn còn
             trong thư viện từ.
-          </AlertDialogDescription>
-        </AlertDialogHeader>
-        <AlertDialogFooter>
-          <AlertDialogCancel>Huỷ</AlertDialogCancel>
-          <AlertDialogAction
+          </ResponsiveDialogDescription>
+        </ResponsiveDialogHeader>
+        <ResponsiveDialogFooter>
+          <ResponsiveDialogClose render={<Button variant="outline" />}>Huỷ</ResponsiveDialogClose>
+          <Button
             variant="destructive"
             disabled={pending}
             onClick={() =>
@@ -187,9 +186,9 @@ export function DeleteDraftDeckButton({
             }
           >
             Xoá
-          </AlertDialogAction>
-        </AlertDialogFooter>
-      </AlertDialogContent>
-    </AlertDialog>
+          </Button>
+        </ResponsiveDialogFooter>
+      </ResponsiveDialogContent>
+    </ResponsiveDialog>
   );
 }

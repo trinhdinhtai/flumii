@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { Badge } from "@/components/ui/badge";
 import { deckLabel, partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { requireOperator } from "@/server/session";
+import { PageHeading, Panel, StateBadge } from "../../content-parts";
 import { OperatorShell } from "../../operator-shell";
-import { DECK_STATE_LABELS } from "../../khoa-hoc/labels";
+import { COURSES, here } from "../../trail";
 import {
   DeleteLibraryWordButton,
   EditLibraryWordForm,
@@ -24,7 +24,7 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 export default function LibraryWordPage({ params }: Props) {
   return (
-    <OperatorShell back={{ href: "/quan-ly", label: "Quản lý nội dung" }}>
+    <OperatorShell trail={[COURSES, here("Từ trong thư viện")]}>
       <Suspense fallback={<PageSkeleton />}>
         <LibraryWordEditor params={params} />
       </Suspense>
@@ -41,16 +41,10 @@ async function LibraryWordEditor({ params }: { params: Props["params"] }) {
 
   return (
     <>
-      <section className="flex flex-col gap-1">
-        <p className="text-sm text-muted-foreground">Thư viện từ</p>
-        <h1 className="text-2xl font-semibold tracking-tight">
-          {word.term}{" "}
-          <span className="text-lg font-normal text-muted-foreground">
-            ({partOfSpeechLabel(word.partOfSpeech)})
-          </span>
-        </h1>
-      </section>
-      <EditLibraryWordForm id={word.id} word={word} deckCount={decks.length} />
+      <PageHeading title={word.term} facts={[partOfSpeechLabel(word.partOfSpeech), word.ipaUk]} />
+      <Panel>
+        <EditLibraryWordForm id={word.id} word={word} deckCount={decks.length} />
+      </Panel>
       <section className="flex flex-col gap-3 border-t border-foreground/10 pt-6">
         <h2 className="text-lg font-semibold tracking-tight">
           {decks.length > 0 ? (
@@ -71,9 +65,7 @@ async function LibraryWordEditor({ params }: { params: Props["params"] }) {
                 >
                   {deckLabel(deck)}
                 </Link>
-                <Badge variant={deck.state === "published" ? "secondary" : "outline"}>
-                  {DECK_STATE_LABELS[deck.state]}
-                </Badge>
+                <StateBadge state={deck.state} />
               </li>
             ))}
           </ul>
