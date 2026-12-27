@@ -1,28 +1,22 @@
-import Link from "next/link";
 import { Suspense, type ReactNode } from "react";
-import { ArrowLeft } from "lucide-react";
 import { BreadcrumbSkeleton, PageBar, PageTrail, type Crumb } from "@/app/(khung)/@thanh/page-trail";
 import { SidebarToggle } from "@/app/learner-sidebar";
-import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 /**
  * An Operator page inside the frame of layout.tsx: the bar with the sidebar
  * button and where the page sits, then the page. A trail that names
- * something from the database is a promise, and streams in. Pages without a
- * trail yet pass `back`, a link up.
+ * something from the database is a promise, and streams in.
  */
 export function OperatorShell({
-  trail = [],
-  back,
+  trail,
   children,
 }: {
-  trail?: Crumb[] | Promise<Crumb[]>;
-  back?: { href: string; label: string };
+  trail: Crumb[] | Promise<Crumb[]>;
   children: ReactNode;
 }) {
   // A trail of one step only repeats the heading; phones do without it.
-  const top = Array.isArray(trail) && trail.length <= 1;
+  const top = Array.isArray(trail) && trail.length === 1;
   return (
     <>
       <div
@@ -46,15 +40,6 @@ export function OperatorShell({
           !top && "max-md:pt-3",
         )}
       >
-        {back && (
-          <Link
-            href={back.href}
-            className={buttonVariants({ variant: "ghost", size: "sm", className: "-mb-4 -ml-2 self-start" })}
-          >
-            <ArrowLeft />
-            {back.label}
-          </Link>
-        )}
         {children}
       </div>
     </>
