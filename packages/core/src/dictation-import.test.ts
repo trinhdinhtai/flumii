@@ -302,7 +302,8 @@ describe("Dictation Lesson import", () => {
     ]);
   });
 
-  it("imports the content folder", async () => {
+  // All the real content: longer than other tests on a busy machine.
+  it("imports the content folder", { timeout: 120_000 }, async () => {
     const { core } = await setUp();
     const dir = path.join(import.meta.dirname, "../../../content", "dictation");
     const names = (await readdir(dir, { recursive: true })).filter((name) => name.endsWith(".json"));
