@@ -1,5 +1,5 @@
 import { randomInt } from "node:crypto";
-import { and, asc, count, eq, isNotNull, isNull, sql } from "drizzle-orm";
+import { and, asc, count, eq, inArray, isNotNull, isNull, sql } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { GrammarAnswerRow, GrammarExerciseDataRow } from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
@@ -71,7 +71,7 @@ export type GrammarExerciseToDo = { id: string; prompt: string } & (
     }
 );
 
-/** A Learner's Grammar Run not completed yet, with every exercise of the lesson in order. */
+/** A Learner's Grammar Run not completed yet, with the exercises it began with, in order. */
 export type GrammarRunToDo = { runId: string; exercises: GrammarExerciseToDo[] };
 
 /** A Grammar Run's score: how many exercises were answered right of how many there were. */
@@ -108,38 +108,55 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
     /**
      * The Learner's Grammar Run of the published lesson `slug` not completed
      * yet, begun now when they have none: their first, or a new one to do
-     * the lesson again. A new run shuffles each exercise's options, or its
-     * pieces, and keeps that order. Null when the lesson is not published or has no exercises.
+     * the lesson again. A new run is made of the exercises the lesson has
+     * now, in order, and stays so whatever is added later; it shuffles each
+     * one's options, or its pieces, and keeps that order. Null when the
+     * lesson is not published or has no exercises.
      */
     async startGrammarRun(learnerId: string, slug: string): Promise<GrammarRunToDo | null> {
-      const [lesson] = await db
-        .select({ id: schema.grammarLesson.id })
-        .from(schema.grammarLesson)
-        .where(and(eq(schema.grammarLesson.slug, slug), eq(schema.grammarLesson.state, "published")));
-      if (!lesson) return null;
-      const exercises = await readExercises(db, lesson.id);
-      if (exercises.length === 0) return null;
+      const run = await db.transaction(async (tx) => {
+        // Locked so no Operator removes an exercise while a run is begun with it.
+        const [lesson] = await tx
+          .select({ id: schema.grammarLesson.id })
+          .from(schema.grammarLesson)
+          .where(and(eq(schema.grammarLesson.slug, slug), eq(schema.grammarLesson.state, "published")))
+          .for("share");
+        if (!lesson) return null;
+        const exercises = await tx
+          .select({ id: schema.grammarExercise.id, data: schema.grammarExercise.data })
+          .from(schema.grammarExercise)
+          .where(eq(schema.grammarExercise.lessonId, lesson.id))
+          .orderBy(asc(schema.grammarExercise.position));
+        if (exercises.length === 0) return null;
 
-      // Does nothing when the Learner has a run not completed, begun from another tab too.
-      await db
-        .insert(schema.grammarRun)
-        .values({
-          learnerId,
-          lessonId: lesson.id,
-          shuffles: Object.fromEntries(
-            exercises.flatMap(({ id, data }) => {
-              if (data.kind === "choice") return [[id, shuffled(data.options.length)]];
-              if (data.kind === "order") return [[id, unsolvedShuffle(data)]];
-              return [];
-            }),
-          ),
-          startedAt: clock.now(),
-        })
-        .onConflictDoNothing();
-      const [run] = await db
-        .select({ id: schema.grammarRun.id, shuffles: schema.grammarRun.shuffles })
-        .from(schema.grammarRun)
-        .where(unfinishedRun(learnerId, lesson.id));
+        // Does nothing when the Learner has a run not completed, begun from another tab too.
+        await tx
+          .insert(schema.grammarRun)
+          .values({
+            learnerId,
+            lessonId: lesson.id,
+            exerciseIds: exercises.map(({ id }) => id),
+            shuffles: Object.fromEntries(
+              exercises.flatMap(({ id, data }) => {
+                if (data.kind === "choice") return [[id, shuffled(data.options.length)]];
+                if (data.kind === "order") return [[id, unsolvedShuffle(data)]];
+                return [];
+              }),
+            ),
+            startedAt: clock.now(),
+          })
+          .onConflictDoNothing();
+        const [unfinished] = await tx
+          .select({
+            id: schema.grammarRun.id,
+            exerciseIds: schema.grammarRun.exerciseIds,
+            shuffles: schema.grammarRun.shuffles,
+          })
+          .from(schema.grammarRun)
+          .where(unfinishedRun(learnerId, lesson.id));
+        return { ...unfinished, exercises: await readRunExercises(tx, unfinished.exerciseIds) };
+      });
+      if (!run) return null;
       const answers = new Map(
         (await db.select().from(schema.grammarAnswer).where(eq(schema.grammarAnswer.runId, run.id))).map((answer) => [
           answer.exerciseId,
@@ -149,7 +166,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
 
       return {
         runId: run.id,
-        exercises: exercises.map((exercise): GrammarExerciseToDo => {
+        exercises: run.exercises.map((exercise): GrammarExerciseToDo => {
           const { id, prompt, data, explanation } = exercise;
           const answer = answers.get(id);
           if (data.kind === "gap") {
@@ -211,6 +228,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         const [run] = await tx
           .select({
             lessonId: schema.grammarRun.lessonId,
+            exerciseIds: schema.grammarRun.exerciseIds,
             shuffles: schema.grammarRun.shuffles,
             completedAt: schema.grammarRun.completedAt,
             state: schema.grammarLesson.state,
@@ -223,7 +241,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         if (!run) throw new GrammarRunCancelledError();
         if (run.state !== "published") return null;
         if (run.completedAt) throw new GrammarExerciseAnsweredError();
-        const exercises = await readExercises(tx, run.lessonId);
+        const exercises = await readRunExercises(tx, run.exerciseIds);
         const exercise = exercises.find(({ id }) => id === exerciseId);
         if (!exercise) throw new Error(`No Grammar Exercise "${exerciseId}" in this Grammar Run`);
         const { data, explanation } = exercise;
@@ -305,18 +323,19 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
   };
 }
 
-function readExercises(db: Db, lessonId: string) {
-  return db
+/** The Grammar Exercises `ids`, in that order. */
+async function readRunExercises(db: Db, ids: string[]) {
+  const rows = await db
     .select({
       id: schema.grammarExercise.id,
-      kind: schema.grammarExercise.kind,
       prompt: schema.grammarExercise.prompt,
       data: schema.grammarExercise.data,
       explanation: schema.grammarExercise.explanation,
     })
     .from(schema.grammarExercise)
-    .where(eq(schema.grammarExercise.lessonId, lessonId))
-    .orderBy(asc(schema.grammarExercise.position));
+    .where(inArray(schema.grammarExercise.id, ids));
+  const byId = new Map(rows.map((row) => [row.id, row]));
+  return ids.flatMap((id) => byId.get(id) ?? []);
 }
 
 function unfinishedRun(learnerId: string, lessonId: string) {
