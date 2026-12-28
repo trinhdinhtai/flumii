@@ -320,6 +320,7 @@ describe("Writing a Grammar Lesson's exercises", () => {
 
     expect((await operator.getGrammarLesson(id))!.exercises).toEqual([
       {
+        id: expect.any(String),
         position: 0,
         kind: "choice",
         prompt: "She ___ a teacher.",
@@ -328,6 +329,7 @@ describe("Writing a Grammar Lesson's exercises", () => {
         explanation: "Chủ ngữ số ít dùng is.",
       },
       {
+        id: expect.any(String),
         position: 1,
         kind: "choice",
         prompt: "They ___ here.",
@@ -386,6 +388,7 @@ describe("Writing a Grammar Lesson's exercises", () => {
 
     expect((await operator.getGrammarLesson(id))!.exercises).toEqual([
       {
+        id: expect.any(String),
         position: 0,
         kind: "gap",
         prompt: "She ___ like coffee.",
@@ -452,6 +455,7 @@ describe("Writing a Grammar Lesson's exercises", () => {
 
     expect((await operator.getGrammarLesson(id))!.exercises).toEqual([
       {
+        id: expect.any(String),
         position: 0,
         kind: "order",
         prompt: "Hôm qua tôi đi học.",

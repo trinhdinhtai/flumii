@@ -943,9 +943,11 @@ export const grammarExercise = pgTable(
 
 /**
  * A Grammar Run: one go of a Learner at a Grammar Lesson from its start.
- * `shuffles` keeps, by Grammar Exercise id, the order its options, or its
- * pieces, are shown in, so a run picked up again shows them the same. It is completed once
- * every exercise is answered, and keeps its score: how many were right of
+ * `exerciseIds` keeps the Grammar Exercises it is made of, in the order it
+ * shows them, fixed when it begins; a completed run still lists one removed
+ * since. `shuffles` keeps, by Grammar Exercise id, the order its options, or
+ * its pieces, are shown in, so a run picked up again shows them the same. It
+ * is completed once every exercise is answered, and keeps its score: how many were right of
  * how many there were. A Learner has at most one run of a lesson not
  * completed.
  */
@@ -959,6 +961,7 @@ export const grammarRun = pgTable(
     lessonId: uuid("lesson_id")
       .notNull()
       .references(() => grammarLesson.id, { onDelete: "cascade" }),
+    exerciseIds: uuid("exercise_ids").array().notNull(),
     shuffles: jsonb("shuffles").$type<Record<string, number[]>>().notNull(),
     startedAt: timestamp("started_at", { withTimezone: true }).notNull(),
     completedAt: timestamp("completed_at", { withTimezone: true }),

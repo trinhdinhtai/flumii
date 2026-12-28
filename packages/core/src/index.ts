@@ -442,8 +442,8 @@ export { GrammarImportValidationError } from "./grammar-import";
 export type { GrammarImportSummary } from "./grammar-import";
 export {
   GAP_ANSWER_MAX,
-  cancelsGrammarRuns,
   exampleParts,
+  exercisesCancellingRuns,
   gapAnswerKey,
   gapParts,
   isGapAnswerBlank,

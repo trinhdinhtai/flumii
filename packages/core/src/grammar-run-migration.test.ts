@@ -1,0 +1,83 @@
+import { randomUUID } from "node:crypto";
+import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { PGlite } from "@electric-sql/pglite";
+import { fuzzystrmatch } from "@electric-sql/pglite/contrib/fuzzystrmatch";
+import { sql } from "drizzle-orm";
+import { drizzle } from "drizzle-orm/pglite";
+import { migrate } from "drizzle-orm/pglite/migrator";
+import { expect, it } from "vitest";
+import { migrationsFolder } from "@flumii/db/migrations";
+import * as schema from "@flumii/db/schema";
+import { createCore } from ".";
+
+const now = new Date("2026-12-28T08:00:00Z");
+
+/** Migrates `db` up to the migration `tag`, included, and no further. */
+async function migrateUpTo(db: Parameters<typeof migrate>[0], tag: string) {
+  const folder = mkdtempSync(join(tmpdir(), "flumii-migrations-"));
+  try {
+    cpSync(migrationsFolder, folder, { recursive: true });
+    const path = join(folder, "meta", "_journal.json");
+    const journal = JSON.parse(readFileSync(path, "utf8")) as { entries: { tag: string }[] };
+    const last = journal.entries.findIndex((entry) => entry.tag === tag);
+    writeFileSync(path, JSON.stringify({ ...journal, entries: journal.entries.slice(0, last + 1) }));
+    await migrate(db, { migrationsFolder: folder });
+  } finally {
+    rmSync(folder, { recursive: true, force: true });
+  }
+}
+
+/** A database as it was before runs kept their exercises, with a lesson of two exercises and a Learner. */
+async function beforeRunExercises() {
+  const db = drizzle({ client: new PGlite({ extensions: { fuzzystrmatch } }), schema });
+  await migrateUpTo(db, "0058_grammar_filled");
+  const [userId, learnerId, lessonId, first, second] = Array.from({ length: 5 }, () => randomUUID());
+  await db.execute(sql`insert into "user" (id, name, email) values (${userId}, '', 'learner@example.com')`);
+  await db.execute(sql`insert into learner (id, user_id, timezone, created_at) values (${learnerId}, ${userId}, 'Asia/Ho_Chi_Minh', ${now.toISOString()})`);
+  await db.execute(sql`
+    insert into grammar_lesson (id, slug, title, level, position, state, source, explanation, created_at)
+    values (${lessonId}, 'to-be-a1', 'To be', 'A1', 0, 'published', 'operator', 'Giải thích.', ${now.toISOString()})`);
+  // Written last first, so that only their positions give their order.
+  await db.execute(sql`
+    insert into grammar_exercise (id, lesson_id, position, kind, prompt, data, explanation) values
+      (${second}, ${lessonId}, 1, 'gap', 'They ___ here.', '{"kind":"gap","answers":["are"]}', 'Số nhiều.'),
+      (${first}, ${lessonId}, 0, 'gap', 'She ___ here.', '{"kind":"gap","answers":["is"]}', 'Số ít.')`);
+  return { db, learnerId, lessonId, first, second };
+}
+
+it("goes on with a Grammar Run begun before runs kept their exercises", async () => {
+  const { db, learnerId, lessonId, first, second } = await beforeRunExercises();
+  const runId = randomUUID();
+  await db.execute(sql`
+    insert into grammar_run (id, learner_id, lesson_id, shuffles, started_at)
+    values (${runId}, ${learnerId}, ${lessonId}, '{}', ${now.toISOString()})`);
+  await db.execute(sql`
+    insert into grammar_answer (run_id, exercise_id, answer, "right", answered_at)
+    values (${runId}, ${first}, '{"kind":"gap","text":"is"}', true, ${now.toISOString()})`);
+
+  await migrate(db, { migrationsFolder });
+
+  const core = createCore({ db, clock: { now: () => now } });
+  const run = (await core.startGrammarRun(learnerId, "to-be-a1"))!;
+  expect(run.runId).toBe(runId);
+  expect(run.exercises.map(({ id, answered }) => [id, answered?.right ?? null])).toEqual([
+    [first, true],
+    [second, null],
+  ]);
+  const last = await core.answerGrammarExercise(learnerId, runId, second, { kind: "gap", text: "are" });
+  expect(last!.completed).toMatchObject({ right: 2, total: 2 });
+});
+
+it("begins a Grammar Run for the app not updated yet, which gives no exercises", async () => {
+  const { db, learnerId, lessonId, first, second } = await beforeRunExercises();
+  await migrate(db, { migrationsFolder });
+
+  await db.execute(sql`
+    insert into grammar_run (learner_id, lesson_id, shuffles, started_at)
+    values (${learnerId}, ${lessonId}, '{}', ${now.toISOString()}) on conflict do nothing`);
+
+  const run = (await createCore({ db, clock: { now: () => now } }).startGrammarRun(learnerId, "to-be-a1"))!;
+  expect(run.exercises.map(({ id }) => id)).toEqual([first, second]);
+});
