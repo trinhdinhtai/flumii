@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, Pencil } from "lucide-react";
 import { PageSkeleton } from "@/components/loading";
 import { ScrollToTop } from "@/components/scroll-to-top";
 import { Badge } from "@/components/ui/badge";
-import { buttonVariants } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
-import { RUN_EXERCISES, type GrammarLessonInPath, type GrammarLevel, type GrammarPathLevel } from "@flumii/core";
+import type { GrammarLessonInPath, GrammarLevel, GrammarPathLevel } from "@flumii/core";
 import { explanationGroups, explanationSections, type ExplanationSection } from "@flumii/core/grammar-text";
 import { cn } from "@/lib/utils";
 import { core } from "@/server/core";
@@ -160,8 +159,9 @@ function placeIn(path: GrammarPathLevel[], slug: string) {
 }
 
 /**
- * The way into the lesson's exercises: to begin them, pick them up where
- * they were left, or do them again, with the best score so far.
+ * The way into the lesson's exercises, the whole card a link: to begin
+ * them, pick them up where they were left, or do them again, with the best
+ * score so far.
  */
 function Exercises({
   slug,
@@ -174,28 +174,24 @@ function Exercises({
   const best = standing?.best ?? null;
   const action = { "not-started": "Luyện tập", "in-progress": "Làm tiếp", completed: "Làm lại" }[status];
   return (
-    <div className="flex flex-col gap-4 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 sm:flex-row sm:items-center sm:justify-between md:p-6">
-      <div className="flex min-w-0 flex-col gap-1">
-        <p className="font-medium tabular-nums">Mỗi lượt {RUN_EXERCISES} câu, từ dễ đến khó</p>
-        <p className="text-sm text-muted-foreground text-pretty tabular-nums">
+    <Link href={`/ngu-phap/${slug}/lam-bai`} className={cn(LINK_CARD, "hover:ring-primary/50")}>
+      <span
+        aria-hidden
+        className="grid size-12 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary"
+      >
+        <Pencil className="size-5" />
+      </span>
+      <span className="flex min-w-0 flex-col gap-0.5">
+        <span className="text-lg leading-snug font-semibold">{action}</span>
+        <span className="text-sm text-muted-foreground text-pretty tabular-nums">
           {best
             ? `Điểm cao nhất của bạn: đúng ${best.right}/${best.total} câu.`
             : status === "in-progress"
               ? "Bạn đang làm dở, làm tiếp từ câu đang dừng."
               : "Mỗi câu trả lời một lần, có đáp án và giải thích ngay."}
-        </p>
-      </div>
-      <Link
-        href={`/ngu-phap/${slug}/lam-bai`}
-        className={cn(buttonVariants({ size: "lg" }), "group h-11 shrink-0 px-5")}
-      >
-        {action}
-        <ArrowRight
-          aria-hidden
-          className="transition-transform duration-200 ease-out group-hover:translate-x-0.5 motion-reduce:transition-none"
-        />
-      </Link>
-    </div>
+        </span>
+      </span>
+    </Link>
   );
 }
 
@@ -209,7 +205,7 @@ function LessonEnd({ level, place }: { level: GrammarLevel; place: Place }) {
   const previous = place?.previous;
   return (
     <nav aria-label="Bài khác" className={cn("grid gap-3", previous && "sm:grid-cols-2")}>
-      <Link href={next ? `/ngu-phap/${next.slug}` : "/ngu-phap"} className={cn(END_CARD, "justify-between sm:order-last")}>
+      <Link href={next ? `/ngu-phap/${next.slug}` : "/ngu-phap"} className={cn(LINK_CARD, "justify-between sm:order-last")}>
         <span className="flex min-w-0 flex-col gap-1">
           <span className="text-sm text-muted-foreground">
             {next ? "Bài tiếp theo" : "Bạn đã tới bài cuối"}
@@ -225,7 +221,7 @@ function LessonEnd({ level, place }: { level: GrammarLevel; place: Place }) {
         </span>
       </Link>
       {previous && (
-        <Link href={`/ngu-phap/${previous.slug}`} className={END_CARD}>
+        <Link href={`/ngu-phap/${previous.slug}`} className={LINK_CARD}>
           <span
             aria-hidden
             className="flex size-10 shrink-0 items-center justify-center rounded-full bg-muted text-muted-foreground transition-transform duration-200 ease-out group-hover:-translate-x-0.5 motion-reduce:transition-none"
@@ -242,5 +238,6 @@ function LessonEnd({ level, place }: { level: GrammarLevel; place: Place }) {
   );
 }
 
-const END_CARD =
+/** A card that is a link as a whole. */
+const LINK_CARD =
   "group flex items-center gap-4 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 outline-none transition-shadow duration-200 ease-out hover:ring-foreground/25 focus-visible:ring-3 focus-visible:ring-ring/50";
