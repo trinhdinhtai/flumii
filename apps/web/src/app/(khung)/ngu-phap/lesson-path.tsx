@@ -42,7 +42,7 @@ export function LessonPath({ path }: { path: GrammarPathLevel[] }) {
           name: LEVEL_NAMES[level],
           count: lessons.length,
           // Done again or not, a lesson completed once stays done.
-          done: lessons.filter(({ best }) => best !== null).length,
+          done: lessons.filter(({ completed }) => completed).length,
         })),
     [path, levels],
   );
@@ -192,10 +192,13 @@ function LevelPart({
   );
 }
 
+/** What the path calls where a Learner is with a lesson they have begun. */
+const STATUS_LABELS = { "in-progress": "Đang làm", practiced: "Đã luyện", completed: "Hoàn thành" };
+
 /**
- * One lesson on the path: its number in a ring on the line, beside its title,
- * the sentence pattern it teaches and its first sentence. The whole row opens
- * it; the line stops at the very last.
+ * One lesson on the path: its number in a ring on the line, a tick instead once
+ * it is completed, beside its title, the sentence pattern it teaches and its
+ * first sentence. The whole row opens it; the line stops at the very last.
  */
 function LessonStop({ lesson, end }: { lesson: NumberedLesson; end: boolean }) {
   const { number } = lesson;
@@ -207,7 +210,7 @@ function LessonStop({ lesson, end }: { lesson: NumberedLesson; end: boolean }) {
     ]
       .filter(Boolean)
       .join(" ") || undefined;
-  const completed = lesson.best !== null;
+  const { completed } = lesson;
   return (
     <Link
       href={`/ngu-phap/${lesson.slug}`}
@@ -237,8 +240,15 @@ function LessonStop({ lesson, end }: { lesson: NumberedLesson; end: boolean }) {
             {lesson.title}
           </span>
           {lesson.status !== "not-started" && (
-            <span id={`${lesson.slug}-trang-thai`} className="text-sm font-medium text-primary tabular-nums">
-              {lesson.status === "in-progress" ? "Đang làm" : "Hoàn thành"}
+            <span
+              id={`${lesson.slug}-trang-thai`}
+              className={cn(
+                "text-sm font-medium tabular-nums",
+                lesson.status === "practiced" ? "text-muted-foreground" : "text-primary",
+              )}
+            >
+              {/* The tick alone would not tell those who do not see it. */}
+              {completed && lesson.status === "in-progress" ? "Hoàn thành · đang làm lại" : STATUS_LABELS[lesson.status]}
               {lesson.best && (
                 <span className="font-normal text-muted-foreground">
                   {" "}

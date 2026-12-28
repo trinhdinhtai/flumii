@@ -8,6 +8,7 @@ import { ScrollToTop } from "@/components/scroll-to-top";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import type { GrammarLessonInPath, GrammarLevel, GrammarPathLevel } from "@flumii/core";
+import { GRAMMAR_PASS_PERCENT } from "@flumii/core/grammar-pass";
 import { explanationGroups, explanationSections, type ExplanationSection } from "@flumii/core/grammar-text";
 import { cn } from "@/lib/utils";
 import { core } from "@/server/core";
@@ -161,14 +162,14 @@ function placeIn(path: GrammarPathLevel[], slug: string) {
 /**
  * The way into the lesson's exercises, the whole card a link: to begin
  * them, pick them up where they were left, or do them again, with the best
- * score so far.
+ * score so far and whether it completed the lesson.
  */
 function Exercises({
   slug,
   standing,
 }: {
   slug: string;
-  standing: Pick<GrammarLessonInPath, "status" | "best"> | null;
+  standing: Pick<GrammarLessonInPath, "status" | "completed" | "best"> | null;
 }) {
   const status = standing?.status ?? "not-started";
   const best = standing?.best ?? null;
@@ -185,7 +186,9 @@ function Exercises({
         <span className="text-lg leading-snug font-semibold">{action}</span>
         <span className="text-sm text-muted-foreground text-pretty tabular-nums">
           {best
-            ? `Điểm cao nhất của bạn: đúng ${best.right}/${best.total} câu.`
+            ? `Điểm cao nhất của bạn: đúng ${best.right}/${best.total} câu. ${
+                standing?.completed ? "Bạn đã hoàn thành bài này." : `Đạt từ ${GRAMMAR_PASS_PERCENT}% để hoàn thành bài.`
+              }`
             : status === "in-progress"
               ? "Bạn đang làm dở, làm tiếp từ câu đang dừng."
               : "Mỗi câu trả lời một lần, có đáp án và giải thích ngay."}
