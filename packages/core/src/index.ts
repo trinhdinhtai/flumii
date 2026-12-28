@@ -420,6 +420,7 @@ export {
 } from "./grammar-lesson";
 export type {
   GrammarChoiceInput,
+  GrammarCorrectionInput,
   GrammarExample,
   GrammarExercise,
   GrammarExerciseDifficulty,

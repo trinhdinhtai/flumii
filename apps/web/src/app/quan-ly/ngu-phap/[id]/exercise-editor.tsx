@@ -14,6 +14,7 @@ import {
   CHOICE_OPTIONS,
   EXERCISE_DIFFICULTIES,
   type GrammarChoiceInput,
+  type GrammarCorrectionInput,
   type GrammarExercise,
   type GrammarExerciseDifficulty,
   type GrammarExerciseInput,
@@ -31,6 +32,7 @@ import { IconButton } from "../../luyen-nghe/icon-button";
 export type ExerciseRow = { key: number; difficulty: GrammarExerciseDifficulty } & (
   | (GrammarChoiceInput & { options: string[] })
   | (GrammarGapInput & { answers: string[] })
+  | (GrammarCorrectionInput & { answers: string[] })
   | (Omit<GrammarOrderInput, "pieces" | "orders"> & { pieces: string; orders: string[] })
 );
 
@@ -52,7 +54,7 @@ let nextKey = 0;
 /** A new empty row of `kind`. */
 function emptyExerciseRow(kind: ExerciseRow["kind"]): ExerciseRow {
   const shared = { prompt: "", explanation: "", difficulty: EXERCISE_DIFFICULTIES[0], key: nextKey++ };
-  if (kind === "gap") return { ...shared, kind, answers: [""] };
+  if (kind === "gap" || kind === "correction") return { ...shared, kind, answers: [""] };
   if (kind === "order") return { ...shared, kind, pieces: "", end: ".", orders: [""] };
   return { ...shared, kind, options: Array.from({ length: CHOICE_OPTIONS }, () => ""), answer: 0 };
 }
@@ -103,19 +105,29 @@ const PROMPT_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
   choice: "She ___ a teacher.",
   gap: "She ___ like coffee.",
   order: "Hôm qua tôi đã đi học.",
+  correction: "She very tall.",
 };
 
 const EXPLANATION_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
   choice: "Chủ ngữ số ít nên dùng is.",
   gap: "Chủ ngữ số ít nên dùng doesn't.",
   order: "Trạng từ chỉ thời gian đứng đầu hoặc cuối câu.",
+  correction: "Trước tính từ cần có to be.",
+};
+
+/** What the prompt of each kind is called. */
+const PROMPT_LABELS: Record<ExerciseRow["kind"], string> = {
+  choice: "Đề",
+  gap: "Đề",
+  order: "Đề",
+  correction: "Câu sai",
 };
 
 /**
  * The Grammar Exercises of a lesson, each a prompt, its answer and why it
  * is right: four options with the right one picked; a gap with every
- * answer accepted in it; or pieces to put in order, with every right
- * order. Each has a difficulty and one of the `points` the lesson teaches.
+ * answer accepted in it; pieces to put in order, with every right
+ * order; or a wrong sentence, with every right one accepted. Each has a difficulty and one of the `points` the lesson teaches.
  * The list can be narrowed to one difficulty or kind. Saved with the rest
  * of the lesson.
  */
@@ -167,6 +179,8 @@ export function ExerciseEditor({
           (be, phủ định), không tính vào câu. Câu sắp xếp: viết
           đề (thường là nghĩa tiếng Việt), các mảnh từ cách nhau bằng /, dấu câu cuối câu và mọi thứ tự đúng, mỗi
           thứ tự dùng đúng đủ các mảnh. Người học thấy các mảnh theo thứ tự xáo trộn; khi chấm không tính chữ hoa và dấu phẩy.
+          Câu sửa lỗi: viết một câu sai và mọi câu đúng được chấp nhận; người học gõ lại cả câu, nên câu sai phải khác
+          câu đúng ở điểm có chấm. Dạng này chỉ có từ lượt thứ hai của người học.
         </p>
       </div>
       {rows.length < BANK_EXERCISES && (
@@ -243,7 +257,7 @@ export function ExerciseEditor({
                 />
               </div>
               <div className="flex flex-col gap-2">
-                <Label htmlFor={`${id}-prompt`}>Đề</Label>
+                <Label htmlFor={`${id}-prompt`}>{PROMPT_LABELS[row.kind]}</Label>
                 <Input
                   id={`${id}-prompt`}
                   value={row.prompt}
@@ -253,7 +267,26 @@ export function ExerciseEditor({
                 />
               </div>
               {row.kind === "choice" && <ChoiceOptions row={row} disabled={disabled} onChange={change} />}
-              {row.kind === "gap" && <GapAnswers row={row} disabled={disabled} onChange={change} />}
+              {row.kind === "gap" && (
+                <AcceptedAnswers
+                  legend="Đáp án được chấp nhận (đáp án đầu tiên hiện cho người học)"
+                  noun="đáp án"
+                  placeholders={["if", "whether"]}
+                  answers={row.answers}
+                  disabled={disabled}
+                  onChange={(answers) => change({ ...row, answers })}
+                />
+              )}
+              {row.kind === "correction" && (
+                <AcceptedAnswers
+                  legend="Câu đúng được chấp nhận (câu đầu tiên hiện cho người học)"
+                  noun="câu đúng"
+                  placeholders={["She is very tall."]}
+                  answers={row.answers}
+                  disabled={disabled}
+                  onChange={(answers) => change({ ...row, answers })}
+                />
+              )}
               {row.kind === "order" && <OrderPieces id={id} row={row} disabled={disabled} onChange={change} />}
               <div className="flex flex-col gap-2">
                 <Label htmlFor={`${id}-explanation`}>Lời giải thích</Label>
@@ -291,6 +324,10 @@ export function ExerciseEditor({
         >
           <Plus />
           Thêm câu sắp xếp
+        </Button>
+        <Button type="button" variant="outline" disabled={disabled} onClick={() => add("correction")}>
+          <Plus />
+          Thêm câu sửa lỗi
         </Button>
       </div>
     </section>
@@ -378,7 +415,6 @@ function PointField({
 }
 
 type ChoiceRow = Extract<ExerciseRow, { kind: "choice" }>;
-type GapRow = Extract<ExerciseRow, { kind: "gap" }>;
 type OrderRow = Extract<ExerciseRow, { kind: "order" }>;
 
 /** The four options of a multiple choice exercise, with the right one picked. */
@@ -418,35 +454,41 @@ function ChoiceOptions({
   );
 }
 
-/** Every answer accepted in a gap, the first shown to Learners as the answer. */
-function GapAnswers({
-  row,
+/** Every answer accepted to an exercise a Learner types, each called `noun`, the first shown to them as the answer. */
+function AcceptedAnswers({
+  legend,
+  noun,
+  placeholders,
+  answers,
   disabled,
   onChange,
 }: {
-  row: GapRow;
+  legend: string;
+  noun: string;
+  /** What the first fields show while empty, one each. */
+  placeholders: string[];
+  answers: string[];
   disabled: boolean;
-  onChange: (row: GapRow) => void;
+  onChange: (answers: string[]) => void;
 }) {
-  const setAnswers = (answers: string[]) => onChange({ ...row, answers });
   return (
     <fieldset className="flex flex-col gap-2">
-      <legend className="mb-2 text-sm font-medium">Đáp án được chấp nhận (đáp án đầu tiên hiện cho người học)</legend>
+      <legend className="mb-2 text-sm font-medium">{legend}</legend>
       <ul className="flex flex-col gap-2">
-        {row.answers.map((answer, i) => (
+        {answers.map((answer, i) => (
           <li key={i} className="flex items-center gap-2">
             <Input
-              aria-label={`Đáp án ${i + 1}`}
+              aria-label={`${noun[0].toLocaleUpperCase("vi")}${noun.slice(1)} ${i + 1}`}
               value={answer}
               disabled={disabled}
-              placeholder={i === 0 ? "if" : "whether"}
-              onChange={(event) => setAnswers(row.answers.map((other, j) => (j === i ? event.target.value : other)))}
+              placeholder={placeholders[i]}
+              onChange={(event) => onChange(answers.map((other, j) => (j === i ? event.target.value : other)))}
             />
             <IconButton
-              label={`Xoá đáp án ${i + 1}`}
-              hint="Xoá đáp án"
-              disabled={disabled || row.answers.length === 1}
-              onClick={() => setAnswers(row.answers.filter((_, j) => j !== i))}
+              label={`Xoá ${noun} ${i + 1}`}
+              hint={`Xoá ${noun}`}
+              disabled={disabled || answers.length === 1}
+              onClick={() => onChange(answers.filter((_, j) => j !== i))}
             >
               <X />
             </IconButton>
@@ -459,10 +501,10 @@ function GapAnswers({
         size="sm"
         className="self-start"
         disabled={disabled}
-        onClick={() => setAnswers([...row.answers, ""])}
+        onClick={() => onChange([...answers, ""])}
       >
         <Plus />
-        Thêm đáp án
+        Thêm {noun}
       </Button>
     </fieldset>
   );

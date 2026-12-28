@@ -5,14 +5,16 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, useTransition, type ReactNode } from "react";
 import { Check, PartyPopper, RotateCcw, Target, X } from "lucide-react";
 import { playFeedback, readyFeedback } from "@/components/feedback-sound";
-import { Message, ProgressMarks, SessionHeader } from "@/components/lesson";
+import { isComposing, Message, ProgressMarks, SessionHeader } from "@/components/lesson";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
 import { XpEarned } from "@/components/xp-earned";
 import {
   TYPED_ANSWER_MAX,
   gapParts,
   isTypedAnswerBlank,
+  matchedAnswer,
   matchedGapAnswer,
   matchedOrder,
   type GrammarAnswer,
@@ -33,6 +35,7 @@ const LETTERS = ["A", "B", "C", "D"];
 
 type ChoiceExercise = Extract<GrammarExerciseToDo, { kind: "choice" }>;
 type GapExercise = Extract<GrammarExerciseToDo, { kind: "gap" }>;
+type SentenceExercise = Extract<GrammarExerciseToDo, { kind: "correction" }>;
 type OrderExercise = Extract<GrammarExerciseToDo, { kind: "order" }>;
 
 /**
@@ -121,7 +124,7 @@ export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: {
 /** `exercise` with how it went, when `answered` is of its kind. */
 function withAnswer(exercise: GrammarExerciseToDo, answered: GrammarAnswered): GrammarExerciseToDo {
   if (exercise.kind === "order" && "orders" in answered) return { ...exercise, answered };
-  if (exercise.kind === "gap" && "answers" in answered) return { ...exercise, answered };
+  if ((exercise.kind === "gap" || exercise.kind === "correction") && "answers" in answered) return { ...exercise, answered };
   if (exercise.kind === "choice" && "chosen" in answered) return { ...exercise, answered };
   return exercise;
 }
@@ -158,6 +161,11 @@ function ExerciseView({
             filled={exercise.kind === "gap" && exercise.answered ? shownAnswer(exercise.answered, exercise.prompt) : null}
           />
         </h1>
+        {exercise.kind === "correction" && (
+          <p id="yeu-cau" className="text-pretty">
+            Câu này có lỗi. Hãy viết lại cả câu cho đúng.
+          </p>
+        )}
       </div>
 
       {exercise.kind === "choice" && (
@@ -165,6 +173,13 @@ function ExerciseView({
       )}
       {exercise.kind === "gap" && (
         <GapField exercise={exercise} pending={pending} onAnswer={(text) => onAnswer({ kind: "gap", text })} />
+      )}
+      {exercise.kind === "correction" && (
+        <SentenceField
+          exercise={exercise}
+          pending={pending}
+          onAnswer={(text) => onAnswer({ kind: exercise.kind, text })}
+        />
       )}
       {exercise.kind === "order" && (
         <OrderBoard exercise={exercise} pending={pending} onAnswer={(pieces) => onAnswer({ kind: "order", pieces })} />
@@ -177,6 +192,9 @@ function ExerciseView({
         )}
         {exercise.kind === "gap" && exercise.answered && (
           <Feedback answered={exercise.answered}>{gapVerdict(exercise.answered, exercise.prompt)}</Feedback>
+        )}
+        {exercise.kind === "correction" && exercise.answered && (
+          <Feedback answered={exercise.answered}>{sentenceVerdict(exercise.answered)}</Feedback>
         )}
         {exercise.kind === "order" && exercise.answered && (
           <Feedback answered={exercise.answered}>{orderVerdict(exercise.answered, exercise.end)}</Feedback>
@@ -383,6 +401,63 @@ function GapField({
   );
 }
 
+/** Where a Learner types a whole sentence, on as many lines as it takes; Enter checks it. */
+function SentenceField({
+  exercise,
+  pending,
+  onAnswer,
+}: {
+  exercise: SentenceExercise;
+  pending: boolean;
+  onAnswer: (text: string) => void;
+}) {
+  const { answered } = exercise;
+  const [text, setText] = useState(answered?.given ?? "");
+  const blank = isTypedAnswerBlank(text);
+  return (
+    <form
+      className="flex flex-col gap-5"
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (!blank) onAnswer(text);
+      }}
+    >
+      <Textarea
+        aria-label="Câu của bạn"
+        aria-describedby="yeu-cau"
+        value={text}
+        rows={2}
+        maxLength={TYPED_ANSWER_MAX}
+        autoFocus
+        autoComplete="off"
+        autoCorrect="off"
+        spellCheck={false}
+        enterKeyHint="done"
+        disabled={!!answered || pending}
+        placeholder="Gõ cả câu vào đây"
+        aria-invalid={answered ? !answered.right : undefined}
+        onChange={(event) => setText(event.target.value)}
+        onKeyDown={(event) => {
+          // While composing, as with a Vietnamese keyboard, Enter only ends the word.
+          if (event.key !== "Enter" || isComposing(event.nativeEvent)) return;
+          event.preventDefault();
+          if (!event.repeat) event.currentTarget.form?.requestSubmit();
+        }}
+        className={cn(
+          "resize-none text-base disabled:opacity-100 md:text-base",
+          answered?.right && "border-emerald-600 bg-emerald-500/10 dark:border-emerald-500",
+          answered && !answered.right && "border-destructive bg-destructive/10 line-through",
+        )}
+      />
+      {!answered && (
+        <div className="flex justify-end">
+          <CheckButton ready={!blank} pending={pending} />
+        </div>
+      )}
+    </form>
+  );
+}
+
 /**
  * Where a Learner puts the pieces of a word order exercise in order: a tap
  * on a piece below puts it at the end of the sentence, a tap on one in the
@@ -512,6 +587,14 @@ function gapVerdict(answered: GrammarTypedAnswered, prompt: string): string {
   const also = others.length > 0 ? ` (cũng đúng: ${others.join(", ")})` : "";
   if (answered.right) return `Chính xác!${also}`;
   return `Chưa đúng. Đáp án là: ${shown}${also}`;
+}
+
+/** Whether a sentence typed in full was right, with the right one it matched, else the main one, and every other one accepted. */
+function sentenceVerdict({ given, right, answers }: GrammarTypedAnswered): string {
+  const shown = (right && matchedAnswer(given, answers)) || answers[0];
+  const others = answers.filter((answer) => answer !== shown);
+  const also = others.length > 0 ? ` (cũng đúng: ${others.join("; ")})` : "";
+  return `${right ? "Chính xác!" : "Chưa đúng."} Câu đúng là: ${shown}${also}`;
 }
 
 /** Whether a sentence put in order was right, with the main right order when not and every other one. */

@@ -6,18 +6,19 @@ import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
 import { isPassingScore } from "./grammar-pass";
 import { drawExercises, type GrammarRunHistory } from "./grammar-draw";
-import { isTypedAnswerBlank, matchedGapAnswer, matchedOrder } from "./grammar-text";
+import { isTypedAnswerBlank, matchedAnswer, matchedGapAnswer, matchedOrder } from "./grammar-text";
 import { grammarRunXp } from "./xp-rules";
 
 /**
  * What a Learner answers to a Grammar Exercise: to a multiple choice one,
  * the option chosen, as shown to them, from 0; to a gap one, what they
- * typed in the gap; to a word order one, every piece in the order they
+ * typed in the gap; to an error correction one, the whole sentence they
+ * typed; to a word order one, every piece in the order they
  * put them, each as shown to them, from 0.
  */
 export type GrammarAnswer =
   | { kind: "choice"; option: number }
-  | { kind: "gap"; text: string }
+  | { kind: "gap" | "correction"; text: string }
   | { kind: "order"; pieces: number[] };
 
 /** How an answered multiple choice Grammar Exercise went, its options numbered as shown to the Learner. */
@@ -58,12 +59,13 @@ export type GrammarAnswered = GrammarChoiceAnswered | GrammarTypedAnswered | Gra
 /**
  * A Grammar Exercise in a Learner's Grammar Run: a multiple choice one with
  * its options in the order the run shows them; a gap one, its prompt alone;
- * or a word order one with its pieces in the order the run shows them and
+ * an error correction one, its wrong sentence as the prompt; or a word order one with its pieces in the order the run shows them and
  * the punctuation that ends the sentence.
  */
 export type GrammarExerciseToDo = { id: string; prompt: string } & (
   | { kind: "choice"; options: string[]; /** How it went; null until answered. */ answered: GrammarChoiceAnswered | null }
   | { kind: "gap"; /** How it went; null until answered. */ answered: GrammarTypedAnswered | null }
+  | { kind: "correction"; /** How it went; null until answered. */ answered: GrammarTypedAnswered | null }
   | {
       kind: "order";
       pieces: string[];
@@ -176,11 +178,11 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         exercises: run.exercises.map((exercise): GrammarExerciseToDo => {
           const { id, prompt, data, explanation } = exercise;
           const answer = answers.get(id);
-          if (data.kind === "gap") {
-            const given = answer?.answer.kind === "gap" ? answer.answer.text : null;
+          if (data.kind === "gap" || data.kind === "correction") {
+            const given = answer?.answer.kind === data.kind ? answer.answer.text : null;
             return {
               id,
-              kind: "gap",
+              kind: data.kind,
               prompt,
               answered: given === null ? null : { given, right: answer!.right, answers: data.answers, explanation },
             };
@@ -255,12 +257,14 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         const { prompt, data, explanation } = exercise;
         let saving: { answer: GrammarAnswerRow; right: boolean };
         let result: GrammarAnswered;
-        if (data.kind === "gap") {
-          if (answer.kind !== "gap") throw new GrammarAnswerKindError(answer.kind, data.kind);
+        if (data.kind === "gap" || data.kind === "correction") {
+          if (answer.kind !== data.kind) throw new GrammarAnswerKindError(answer.kind, data.kind);
           const given = tidyLine(answer.text);
-          if (isTypedAnswerBlank(given)) throw new Error("A gap Grammar Exercise cannot be answered blank");
-          const right = matchedGapAnswer(given, { prompt, answers: data.answers }) !== null;
-          saving = { answer: { kind: "gap", text: given }, right };
+          if (isTypedAnswerBlank(given)) throw new Error("A Grammar Exercise answered by typing cannot be answered blank");
+          const matched =
+            data.kind === "gap" ? matchedGapAnswer(given, { prompt, answers: data.answers }) : matchedAnswer(given, data.answers);
+          const right = matched !== null;
+          saving = { answer: { kind: data.kind, text: given }, right };
           result = { given, right, answers: data.answers, explanation };
         } else if (data.kind === "order") {
           if (answer.kind !== "order") throw new GrammarAnswerKindError(answer.kind, data.kind);

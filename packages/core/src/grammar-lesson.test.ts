@@ -6,6 +6,7 @@ import {
   GrammarLessonNotDraftError,
   NotOperatorError,
   TtsNotConfiguredError,
+  type GrammarExerciseInput,
   type GrammarLessonDetails,
   type GrammarLessonInput,
   type WordAudio,
@@ -457,6 +458,58 @@ describe("Writing a Grammar Lesson's exercises", () => {
       published: false,
       reasons: [{ kind: "incomplete-exercise", position: 0, missing: ["explanation"] }],
     });
+  });
+
+  const correction = (prompt: string, answers: string[], explanation = "Giải thích."): GrammarExerciseInput => ({
+    kind: "correction",
+    prompt,
+    answers,
+    explanation,
+  });
+
+  it("saves error correction exercises with their accepted sentences, tidied, blanks and repeats left out", async () => {
+    const { operator, id } = await withDraft();
+
+    await operator.saveGrammarLesson(id, {
+      ...blank,
+      exercises: [correction(" She very  tall. ", [" She is very tall. ", "", "she is very tall", "She's really tall."])],
+    });
+
+    expect((await operator.getGrammarLesson(id))!.exercises).toEqual([
+      {
+        id: expect.any(String),
+        position: 0,
+        difficulty: 1,
+        point: null,
+        kind: "correction",
+        prompt: "She very tall.",
+        answers: ["She is very tall.", "She's really tall."],
+        explanation: "Giải thích.",
+      },
+    ]);
+  });
+
+  it("refuses an error correction exercise without a right sentence, or whose wrong one would be graded right", async () => {
+    const { operator, id } = await withDraft();
+
+    await expect(
+      operator.saveGrammarLesson(id, {
+        ...blank,
+        exercises: [
+          correction("She very tall.", ["She is very tall."]),
+          correction("She very tall.", ["", " . "]),
+          correction("If it rains we stay.", ["We stay if it rains.", "If it rains, we stay."]),
+          correction("She's gone to school yesterday.", ["She has gone to school yesterday."]),
+        ],
+      }),
+    ).rejects.toThrow(
+      new GrammarExerciseError([
+        { position: 1, problem: "no-answers" },
+        { position: 2, problem: "prompt-accepted" },
+        { position: 3, problem: "prompt-accepted" },
+      ]),
+    );
+    expect((await operator.getGrammarLesson(id))!.exercises).toEqual([]);
   });
 
   it("saves word order exercises with their pieces, end and right orders, tidied, blanks and repeats left out", async () => {
