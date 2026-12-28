@@ -1,6 +1,6 @@
 # Mẫu soạn bài ngữ pháp
 
-Đây là quy ước khi soạn một Grammar Lesson, trong trình soạn của Operator hay trong file `content/grammar/<level>/<nn>-<slug>.json` (import bằng `pnpm db:import-grammar`; thêm `--update` để thay phần giải thích của bài đã có bằng bản trong file, kể cả khi Operator đã sửa bài đó, và thêm bài tập cho bài chưa có câu nào). Trong file, `points` ghi mã các điểm ngữ pháp bài dạy, lấy từ danh mục `packages/core/src/grammar-point.ts`; bài đã có mà chưa gắn điểm nào sẽ được gắn khi chạy lại script, không cần `--update`. App không bắt buộc theo mẫu này: tiêu đề `##` vẫn viết tự do, và bài nào không cần một phần thì bỏ phần đó.
+Đây là quy ước khi soạn một Grammar Lesson, trong trình soạn của Operator hay trong file `content/grammar/<level>/<nn>-<slug>.json` (import bằng `pnpm db:import-grammar`; thêm `--update` để thay phần giải thích của bài đã có bằng bản trong file, kể cả khi Operator đã sửa bài đó, thêm các câu bài tập bài còn thiếu, và đặt lại độ khó, điểm ngữ pháp của các câu đã có theo file). Trong file, `points` ghi mã các điểm ngữ pháp bài dạy, lấy từ danh mục `packages/core/src/grammar-point.ts`; bài đã có mà chưa gắn điểm nào sẽ được gắn khi chạy lại script, không cần `--update`. App không bắt buộc theo mẫu này: tiêu đề `##` vẫn viết tự do, và bài nào không cần một phần thì bỏ phần đó.
 
 ## Sáu phần của một bài
 
@@ -43,6 +43,13 @@ Mỗi bài 10 câu, từ dễ tới khó: 4 trắc nghiệm, 4 điền vào ch�
 - **Sắp xếp** (`order`): `prompt` là nghĩa tiếng Việt. `orders` ghi mọi thứ tự đúng; các mảnh viết thường, trừ I và tên riêng.
 
 `explanation` nói vì sao đáp án đúng, một hai câu tiếng Việt.
+
+Mỗi câu còn có hai giá trị, trong file hay trong trình soạn:
+
+- `difficulty`: độ khó 1 (dễ), 2 (vừa) hoặc 3 (khó). Câu mới không ghi thì là 1.
+- `point`: mã điểm ngữ pháp của câu, phải là một trong các `points` của bài. Câu mới không ghi thì là điểm đầu tiên của bài.
+
+Khi nạp lại với `--update`, một câu được nhận ra bằng dạng và đề (`prompt`), nên trong một file không được có hai câu trùng cả hai. Câu đã có chỉ được đặt lại hai giá trị trên khi file có ghi; chữ của câu giữ nguyên và không câu nào bị xoá. Nếu Operator đã sửa đề hay xoá một câu thì câu trong file được coi là câu còn thiếu và được thêm vào. Bài trong app không dạy điểm mà câu trong file ghi thì câu mới không được thêm, câu đã có giữ điểm cũ, và script báo ra.
 
 ## Ví dụ
 
