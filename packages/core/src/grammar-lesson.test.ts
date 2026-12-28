@@ -182,7 +182,7 @@ describe("Publishing a Grammar Lesson", () => {
 
     expect(await operator.publishGrammarLesson(id)).toEqual({
       published: false,
-      reasons: [{ kind: "no-explanation" }, { kind: "no-examples" }],
+      reasons: [{ kind: "no-explanation" }, { kind: "no-examples" }, { kind: "few-exercises", fit: 0 }],
     });
 
     await operator.saveGrammarLesson(id, { ...blank, examples: [{ english: "Go.", vietnamese: "" }] });
@@ -191,8 +191,22 @@ describe("Publishing a Grammar Lesson", () => {
       reasons: [
         { kind: "no-explanation" },
         { kind: "incomplete-example", position: 0, missing: ["vietnamese", "audioUk", "audioUs"] },
+        { kind: "few-exercises", fit: 0 },
       ],
     });
+  });
+
+  it("refuses a draft until it has eight exercises for a first Grammar Run, hard ones not counted", async () => {
+    const { wordAudio } = createFakeWordAudio();
+    const { operator, id } = await withDraft(undefined, wordAudio);
+    const [first, ...rest] = complete.exercises;
+    await operator.saveGrammarLesson(id, { ...complete, exercises: [{ ...first, difficulty: 3 }, ...rest] });
+    await operator.generateGrammarAudio(id);
+
+    expect(await operator.publishGrammarLesson(id)).toEqual({ published: false, reasons: [{ kind: "few-exercises", fit: 7 }] });
+
+    await operator.saveGrammarLesson(id, { ...complete, exercises: [{ ...first, difficulty: 2 }, ...rest] });
+    expect(await operator.publishGrammarLesson(id)).toEqual({ published: true });
   });
 
   it("publishes a complete draft, whose audio is then no longer made on demand", async () => {

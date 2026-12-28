@@ -4,6 +4,7 @@ import * as schema from "@flumii/db/schema";
 import type { Accent, CoreDeps, Db, WordAudio } from ".";
 import { freeSlug, tidyLine, tidyTitle } from "./content-text";
 import { TtsNotConfiguredError } from "./dictation-line-audio";
+import { fitsFirstRun, RUN_EXERCISES } from "./grammar-draw";
 import {
   exampleParts,
   exercisesCancellingRuns,
@@ -146,7 +147,9 @@ export type GrammarPublishBlocker =
   | { kind: "no-explanation" }
   | { kind: "no-examples" }
   | { kind: "incomplete-example"; position: number; missing: GrammarExamplePart[] }
-  | { kind: "incomplete-exercise"; position: number; missing: GrammarExerciseText[] };
+  | { kind: "incomplete-exercise"; position: number; missing: GrammarExerciseText[] }
+  /** Only `fit` exercises can be in a Learner's first Grammar Run, fewer than it draws. */
+  | { kind: "few-exercises"; fit: number };
 
 /** A text of a Grammar Exercise a published Grammar Lesson needs: "options" when any option is blank. */
 export type GrammarExerciseText = "prompt" | "options" | "explanation";
@@ -422,9 +425,10 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
 
     /**
      * Publishes the draft or hidden Grammar Lesson `id` when it has an
-     * explanation and at least one example, each with its English,
-     * translation and audio in both accents. Otherwise returns every
-     * reason it cannot be published yet. A published lesson stays as it is.
+     * explanation, at least one example, each with its English,
+     * translation and audio in both accents, and exercises enough for a
+     * Learner's first Grammar Run. Otherwise returns every reason it
+     * cannot be published yet. A published lesson stays as it is.
      */
     async publishGrammarLesson(id: string): Promise<GrammarPublishResult> {
       return db.transaction(async (tx) => {
@@ -579,6 +583,8 @@ function publishBlockers(
     if (!exercise.explanation) missing.push("explanation");
     if (missing.length > 0) reasons.push({ kind: "incomplete-exercise", position: exercise.position, missing });
   }
+  const fit = exercises.filter(fitsFirstRun).length;
+  if (fit < RUN_EXERCISES) reasons.push({ kind: "few-exercises", fit });
   return reasons;
 }
 

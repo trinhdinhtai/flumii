@@ -305,6 +305,16 @@ describe("Keeping a published Grammar Lesson whole", () => {
     expect(await kept()).toBe(true);
   });
 
+  it("refuses a save that would leave too few exercises for a first Grammar Run", async () => {
+    const { edit, saved, kept } = await withRunUnderWay();
+
+    await expect(edit((exercises) => exercises.slice(1))).rejects.toMatchObject({
+      reasons: [{ kind: "few-exercises", fit: 7 }],
+    });
+    expect(await saved()).toHaveLength(8);
+    expect(await kept()).toBe(true);
+  });
+
   it("makes audio in both accents for an example with new words, and saves it with them", async () => {
     const { core, operator, id, slug, save, heard } = await withRunUnderWay();
 

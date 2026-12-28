@@ -3,8 +3,11 @@ import type { GrammarExerciseDifficulty, GrammarExerciseInput } from "./grammar-
 /** How many Grammar Exercises a Grammar Run draws. */
 export const RUN_EXERCISES = 8;
 
+/** How many Grammar Exercises a bank should have, so that runs keep having new ones. */
+export const BANK_EXERCISES = 40;
+
 /** The kinds of Grammar Exercise a Learner's first Grammar Run of a lesson is made of. */
-const FIRST_RUN_KINDS: readonly string[] = ["choice", "gap", "order"] satisfies GrammarExerciseInput["kind"][];
+export const FIRST_RUN_KINDS: readonly GrammarExerciseInput["kind"][] = ["choice", "gap", "order"];
 
 /** How many exercises of each difficulty, 1 to 3, a run draws when the bank has them. */
 const FIRST_RUN_MIX: Counts = [4, 4, 0];
@@ -31,7 +34,7 @@ export type GrammarRunHistory = {
 
 /** Whether a Learner's first Grammar Run of a lesson may have `exercise`. */
 export function fitsFirstRun({ kind, difficulty }: Pick<Drawable, "kind" | "difficulty">): boolean {
-  return difficulty <= 2 && FIRST_RUN_KINDS.includes(kind);
+  return difficulty <= 2 && (FIRST_RUN_KINDS as readonly string[]).includes(kind);
 }
 
 /**
