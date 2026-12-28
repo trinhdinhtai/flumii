@@ -48,6 +48,10 @@ type ExerciseBase = {
   prompt: string;
   /** Why the answer is right, in Vietnamese, shown once answered. */
   explanation: string;
+  /** How hard it is; easy when left out. */
+  difficulty?: GrammarExerciseDifficulty;
+  /** The code of the Grammar Point it is about, one the lesson teaches; the first of them when left out. */
+  point?: string | null;
 };
 
 /** A multiple choice Grammar Exercise as an Operator writes it: its options, `answer` the index of the right one. */
@@ -171,7 +175,7 @@ export class GrammarExampleError extends Error {
  * whose prompt, once written, has no gap or more than one, or with no
  * answer accepted; a word order one with fewer than two pieces, an end
  * that is not punctuation, no right order, or a right order that does not
- * use every piece exactly once.
+ * use every piece exactly once; any with a difficulty other than 1, 2 or 3.
  */
 export type GrammarExerciseProblem =
   | "option-count"
@@ -182,13 +186,24 @@ export type GrammarExerciseProblem =
   | "piece-count"
   | "end"
   | "no-orders"
-  | "order-pieces";
+  | "order-pieces"
+  | "difficulty";
 
 /** Thrown when Grammar Exercises are not made as their kind needs. */
 export class GrammarExerciseError extends Error {
   constructor(public readonly problems: { position: number; problem: GrammarExerciseProblem }[]) {
     super(`Grammar Exercises ${problems.map((p) => `${p.position} (${p.problem})`).join(", ")} are not made right`);
     this.name = "GrammarExerciseError";
+  }
+}
+
+/** Thrown when Grammar Exercises, at `positions`, are about Grammar Points their lesson does not teach. */
+export class GrammarExercisePointError extends Error {
+  constructor(public readonly untaught: { point: string; positions: number[] }[]) {
+    super(
+      `Grammar Exercises are about points the lesson does not teach: ${untaught.map((u) => `${u.point} (${u.positions.join(", ")})`).join(", ")}`,
+    );
+    this.name = "GrammarExercisePointError";
   }
 }
 
@@ -277,8 +292,10 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
      * lesson at its end. A new title or level gives a draft a new slug; a
      * published or hidden lesson keeps its slug, so its page stays where
      * Learners found it. Throws GrammarExampleError when an example's `**`
-     * marks are not paired, and GrammarExerciseError when an exercise is
-     * not made as its kind needs.
+     * marks are not paired, GrammarExerciseError when an exercise is
+     * not made as its kind needs, and GrammarExercisePointError when one is
+     * about a Grammar Point the lesson does not teach, as when that point
+     * is taken away.
      *
      * A published or hidden lesson stays fit to publish: an example with
      * new words gets its audio in both accents first, saved with them, or
@@ -296,7 +313,7 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
       const details = checkDetails(input);
       const points = checkPoints(input.points ?? []);
       const examples = checkExamples(input.examples);
-      const exercises = checkExercises(input.exercises ?? []);
+      const exercises = placeInPoints(checkExercises(input.exercises ?? []), points);
       // Made before the transaction: TTS is too slow to hold the lesson locked.
       const made = await speakNewExamples(id, examples);
       await db.transaction(async (tx) => {
@@ -570,7 +587,10 @@ function publishBlockers(
  */
 export function checkExercises(exercises: readonly GrammarExerciseInput[]): GrammarExerciseDraft[] {
   const problems: { position: number; problem: GrammarExerciseProblem }[] = [];
-  const tidied = exercises.map((exercise, position): GrammarExerciseDraft => {
+  const tidied = exercises.map((exercise, position): Tidied => {
+    if (exercise.difficulty !== undefined && !EXERCISE_DIFFICULTIES.includes(exercise.difficulty)) {
+      problems.push({ position, problem: "difficulty" });
+    }
     if (exercise.kind === "gap") {
       const prompt = tidyLine(exercise.prompt);
       // Alike as the Grammar Run compares them, two answers are one; the first written is kept.
@@ -623,7 +643,27 @@ export function checkExercises(exercises: readonly GrammarExerciseInput[]): Gram
     };
   });
   if (problems.length > 0) throw new GrammarExerciseError(problems);
-  return tidied.map((exercise, i) => ({ ...exercise, id: exercises[i].id }));
+  return tidied.map((exercise, i) => {
+    const { id, difficulty = EXERCISE_DIFFICULTIES[0], point = null } = exercises[i];
+    return { ...exercise, id, difficulty, point };
+  });
+}
+
+/**
+ * `exercises` of a lesson that teaches `points`, each about one of them:
+ * the first when it has none. Throws GrammarExercisePointError listing
+ * those about any other.
+ */
+function placeInPoints(exercises: GrammarExerciseDraft[], points: readonly string[]): GrammarExerciseDraft[] {
+  const untaught = new Map<string, number[]>();
+  exercises.forEach(({ point }, position) => {
+    if (point === null || points.includes(point)) return;
+    untaught.set(point, [...(untaught.get(point) ?? []), position]);
+  });
+  if (untaught.size > 0) {
+    throw new GrammarExercisePointError([...untaught].map(([point, positions]) => ({ point, positions })));
+  }
+  return exercises.map((exercise) => ({ ...exercise, point: exercise.point ?? points[0] ?? null }));
 }
 
 function checkDetails(input: GrammarLessonDetails): GrammarLessonDetails {
@@ -712,7 +752,8 @@ async function writeExercises(db: Db, lessonId: string, exercises: GrammarExerci
 
 /** What a row of `exercise` holds beyond its lesson and position. */
 function exerciseRow(exercise: GrammarExerciseDraft) {
-  return { kind: exercise.kind, prompt: exercise.prompt, data: exerciseData(exercise), explanation: exercise.explanation };
+  const { kind, prompt, explanation, difficulty, point } = exercise;
+  return { kind, prompt, data: exerciseData(exercise), explanation, difficulty, point };
 }
 
 /**
@@ -770,7 +811,7 @@ async function readExercises(db: Db, lessonId: string): Promise<GrammarExercise[
 }
 
 /** What `exercise` keeps beyond its prompt and explanation. */
-function exerciseData(exercise: GrammarExerciseDraft): schema.GrammarExerciseDataRow {
+function exerciseData(exercise: Tidied): schema.GrammarExerciseDataRow {
   switch (exercise.kind) {
     case "choice":
       return { kind: exercise.kind, options: exercise.options, answer: exercise.answer };
@@ -783,4 +824,7 @@ function exerciseData(exercise: GrammarExerciseDraft): schema.GrammarExerciseDat
 
 /** A Grammar Exercise checked and tidied, before it has a position; with an id when it was given one. */
 type GrammarExerciseDraft = Unplaced<GrammarExercise>;
-type Unplaced<E> = E extends unknown ? Omit<E, "id" | "position" | "difficulty" | "point"> & { id?: string } : never;
+type Unplaced<E> = E extends unknown ? Omit<E, "id" | "position"> & { id?: string } : never;
+/** What of a Grammar Exercise its kind says how to tidy. */
+type Tidied = TextOf<GrammarExercise>;
+type TextOf<E> = E extends unknown ? Omit<E, "id" | "position" | "difficulty" | "point"> : never;

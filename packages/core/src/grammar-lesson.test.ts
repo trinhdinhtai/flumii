@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   GrammarExampleError,
   GrammarExerciseError,
+  GrammarExercisePointError,
   GrammarLessonNotDraftError,
   NotOperatorError,
   TtsNotConfiguredError,
@@ -538,3 +539,54 @@ function gap(prompt: string, answers: string[], explanation = "Giải thích.") 
 function order(prompt: string, pieces: string[], end: string, orders: string[][], explanation = "Giải thích.") {
   return { kind: "order", prompt, pieces, end, orders, explanation } as const;
 }
+
+describe("The difficulty and Grammar Point of an exercise", () => {
+  const exercise = choice("She ___ a teacher.", ["is", "am", "are", "be"], 0);
+
+  it("are saved as given: easy, and the first point the lesson teaches, when left out", async () => {
+    const { operator, id } = await withDraft();
+
+    await operator.saveGrammarLesson(id, {
+      ...blank,
+      points: ["to-be", "articles"],
+      exercises: [exercise, { ...exercise, difficulty: 3, point: "articles" }],
+    });
+
+    expect((await operator.getGrammarLesson(id))!.exercises.map(({ difficulty, point }) => [difficulty, point])).toEqual([
+      [1, "to-be"],
+      [3, "articles"],
+    ]);
+  });
+
+  it("refuses a difficulty other than 1, 2 or 3", async () => {
+    const { operator, id } = await withDraft();
+
+    await expect(
+      operator.saveGrammarLesson(id, { ...blank, exercises: [exercise, { ...exercise, difficulty: 4 as 3 }] }),
+    ).rejects.toMatchObject({ problems: [{ position: 1, problem: "difficulty" }] });
+  });
+
+  it("refuses to stop teaching a point exercises are about, saying which, until they are about another", async () => {
+    const { operator, id } = await withDraft();
+    const lesson = {
+      ...blank,
+      points: ["to-be", "articles"],
+      exercises: [exercise, { ...exercise, point: "articles" }, exercise, { ...exercise, point: "articles" }],
+    };
+    await operator.saveGrammarLesson(id, lesson);
+    const { exercises } = (await operator.getGrammarLesson(id))!;
+
+    const refused = operator.saveGrammarLesson(id, { ...lesson, points: ["to-be"], exercises });
+
+    await expect(refused).rejects.toThrow(GrammarExercisePointError);
+    await expect(refused).rejects.toMatchObject({ untaught: [{ point: "articles", positions: [1, 3] }] });
+    expect(await operator.getGrammarLesson(id)).toMatchObject({ points: ["to-be", "articles"], exercises });
+
+    await operator.saveGrammarLesson(id, {
+      ...lesson,
+      points: ["to-be"],
+      exercises: exercises.map((saved) => ({ ...saved, point: "to-be" })),
+    });
+    expect((await operator.getGrammarLesson(id))!.points).toEqual(["to-be"]);
+  });
+});

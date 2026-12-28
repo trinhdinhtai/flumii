@@ -3,11 +3,13 @@ import {
   ORDER_PIECES_MIN,
   type GrammarAudioFailure,
   type GrammarExamplePart,
+  type GrammarExercisePointError,
   type GrammarExerciseProblem,
   type GrammarExerciseText,
   type GrammarLevel,
   type GrammarPublishBlocker,
 } from "@flumii/core";
+import { grammarPointLabel } from "../grammar-point-options";
 import { ACCENT_LABELS } from "../luyen-nghe/labels";
 
 export const GRAMMAR_LEVEL_ITEMS = GRAMMAR_LEVELS.map((level) => ({ value: level, label: level }));
@@ -58,6 +60,7 @@ const EXERCISE_PROBLEM_LABELS: Record<GrammarExerciseProblem, string> = {
   end: "chỉ được có dấu câu ở ô dấu câu cuối câu, như . hoặc ?",
   "no-orders": "chưa có thứ tự đúng nào",
   "order-pieces": "có thứ tự đúng không dùng đúng đủ các mảnh từ, mỗi mảnh một lần",
+  difficulty: "phải có độ khó 1, 2 hoặc 3",
 };
 
 /** Why a Grammar Exercise could not be saved, as the Operator reads it. */
@@ -69,4 +72,10 @@ export function grammarExerciseProblemMessage({
   problem: GrammarExerciseProblem;
 }): string {
   return `Câu bài tập ${position + 1} ${EXERCISE_PROBLEM_LABELS[problem]}.`;
+}
+
+/** Why a Grammar Point cannot be taken off a lesson, as the Operator reads it. */
+export function untaughtPointMessage({ point, positions }: GrammarExercisePointError["untaught"][number]): string {
+  const which = positions.map((position) => position + 1).join(", ");
+  return `Câu bài tập ${which} đang dùng điểm "${grammarPointLabel(point)}" mà bài không dạy. Hãy chọn điểm khác cho các câu đó, hoặc thêm lại điểm này vào bài.`;
 }
