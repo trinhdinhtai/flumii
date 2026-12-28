@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, useTransition, type ReactNode } from "react";
-import { Check, PartyPopper, RotateCcw, X } from "lucide-react";
+import { Check, PartyPopper, RotateCcw, Target, X } from "lucide-react";
 import { playFeedback, readyFeedback } from "@/components/feedback-sound";
 import { Message, ProgressMarks, SessionHeader } from "@/components/lesson";
 import { Button, buttonVariants } from "@/components/ui/button";
@@ -24,6 +24,7 @@ import {
   type GrammarRunToDo,
   type GrammarRunCompleted,
 } from "@flumii/core";
+import { GRAMMAR_PASS_PERCENT, isPassingScore, rightsToPass } from "@flumii/core/grammar-pass";
 import { cn } from "@/lib/utils";
 import { answerGrammarExerciseAction } from "../../actions";
 import { EXERCISE_KIND_LABELS } from "../../exercise-kinds";
@@ -74,14 +75,13 @@ export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: {
 
   if (!exercise) {
     // Every exercise answered: its score, from the last answer or, picked up again, from the answers.
-    const right = completedRun?.right ?? exercises.filter(({ answered }) => answered?.right).length;
+    const score = { right: exercises.filter(({ answered }) => answered?.right).length, total };
+    const passed = isPassingScore(score);
     return (
       <>
         <SessionHeader backHref={lessonHref} exitLabel="Thoát bài tập" deckName={lesson.title} modeName="Bài tập" />
         <Summary
-          right={right}
-          total={completedRun?.total ?? total}
-          xp={completedRun?.xp ?? 0}
+          run={completedRun ?? { ...score, xp: 0, passed, lessonCompleted: passed }}
           lessonHref={lessonHref}
           redoing={redoing}
           onRedo={() => startRedo(() => router.refresh())}
@@ -532,32 +532,33 @@ function shownAnswer({ given, right, answers }: GrammarGapAnswered, prompt: stri
   return (right && matchedGapAnswer(given, { prompt, answers })) || answers[0];
 }
 
-/** How the run went: right of all, with no pass mark, the lá it earned, and what to do next. */
+/** How the run went: right of all, whether that passes and so completes the lesson, the lá it earned, and what to do next. */
 function Summary({
-  right,
-  total,
-  xp,
+  run: { right, total, xp, passed, lessonCompleted },
   lessonHref,
   redoing,
   onRedo,
 }: {
-  right: number;
-  total: number;
-  /** The lá completing the run earned: 0 when it was completed before this visit. */
-  xp: number;
+  /** How it went; its lá are 0 when it was completed before this visit. */
+  run: GrammarRunCompleted;
   lessonHref: string;
   redoing: boolean;
   onRedo: () => void;
 }) {
   const result = useRef<HTMLDivElement>(null);
   useEffect(() => result.current?.focus(), []);
+  const verdict = passed
+    ? `Đã đạt ${GRAMMAR_PASS_PERCENT}%, bài này đã hoàn thành.`
+    : lessonCompleted
+      ? `Lượt này chưa đạt ${GRAMMAR_PASS_PERCENT}%, nhưng bài này đã hoàn thành từ trước.`
+      : `Chưa đạt ${GRAMMAR_PASS_PERCENT}%: cần đúng từ ${rightsToPass(total)}/${total} câu để hoàn thành bài.`;
   return (
     <div ref={result} tabIndex={-1} className="flex flex-1 flex-col outline-none">
       <Message
-        icon={<PartyPopper />}
+        icon={passed ? <PartyPopper /> : <Target />}
         title="Xong lượt luyện tập!"
-        description={`Bạn làm đúng ${right}/${total} câu.`}
-        celebrate
+        description={`Bạn làm đúng ${right}/${total} câu. ${verdict}`}
+        celebrate={passed}
       >
         <XpEarned xp={xp} />
         <div className="flex w-full max-w-xs flex-col gap-2">
