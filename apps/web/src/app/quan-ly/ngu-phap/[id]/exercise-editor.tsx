@@ -20,6 +20,7 @@ import {
   type GrammarExerciseInput,
   type GrammarGapInput,
   type GrammarOrderInput,
+  type GrammarRewriteInput,
 } from "@flumii/core";
 import { grammarPointLabel } from "../../grammar-point-options";
 import { IconButton } from "../../luyen-nghe/icon-button";
@@ -33,6 +34,7 @@ export type ExerciseRow = { key: number; difficulty: GrammarExerciseDifficulty }
   | (GrammarChoiceInput & { options: string[] })
   | (GrammarGapInput & { answers: string[] })
   | (GrammarCorrectionInput & { answers: string[] })
+  | (GrammarRewriteInput & { answers: string[] })
   | (Omit<GrammarOrderInput, "pieces" | "orders"> & { pieces: string; orders: string[] })
 );
 
@@ -55,6 +57,7 @@ let nextKey = 0;
 function emptyExerciseRow(kind: ExerciseRow["kind"]): ExerciseRow {
   const shared = { prompt: "", explanation: "", difficulty: EXERCISE_DIFFICULTIES[0], key: nextKey++ };
   if (kind === "gap" || kind === "correction") return { ...shared, kind, answers: [""] };
+  if (kind === "rewrite") return { ...shared, kind, instruction: "", answers: [""] };
   if (kind === "order") return { ...shared, kind, pieces: "", end: ".", orders: [""] };
   return { ...shared, kind, options: Array.from({ length: CHOICE_OPTIONS }, () => ""), answer: 0 };
 }
@@ -76,6 +79,7 @@ export function exerciseInput(row: ExerciseRow): GrammarExerciseInput {
   if (row.kind === "order") {
     return { ...shared, kind: row.kind, pieces: splitPieces(row.pieces), end: row.end, orders: row.orders.map(splitPieces) };
   }
+  if (row.kind === "rewrite") return { ...shared, kind: row.kind, instruction: row.instruction, answers: row.answers };
   return { ...shared, kind: row.kind, answers: row.answers };
 }
 
@@ -106,6 +110,7 @@ const PROMPT_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
   gap: "She ___ like coffee.",
   order: "Hôm qua tôi đã đi học.",
   correction: "She very tall.",
+  rewrite: "Study hard or you will fail.",
 };
 
 const EXPLANATION_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
@@ -113,6 +118,7 @@ const EXPLANATION_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
   gap: "Chủ ngữ số ít nên dùng doesn't.",
   order: "Trạng từ chỉ thời gian đứng đầu hoặc cuối câu.",
   correction: "Trước tính từ cần có to be.",
+  rewrite: "Câu điều kiện loại 1: If + hiện tại đơn, will + động từ.",
 };
 
 /** What the prompt of each kind is called. */
@@ -121,13 +127,15 @@ const PROMPT_LABELS: Record<ExerciseRow["kind"], string> = {
   gap: "Đề",
   order: "Đề",
   correction: "Câu sai",
+  rewrite: "Câu gốc",
 };
 
 /**
  * The Grammar Exercises of a lesson, each a prompt, its answer and why it
  * is right: four options with the right one picked; a gap with every
  * answer accepted in it; pieces to put in order, with every right
- * order; or a wrong sentence, with every right one accepted. Each has a difficulty and one of the `points` the lesson teaches.
+ * order; or a wrong sentence, or one to rewrite as told, with every right
+ * one accepted. Each has a difficulty and one of the `points` the lesson teaches.
  * The list can be narrowed to one difficulty or kind. Saved with the rest
  * of the lesson.
  */
@@ -180,7 +188,9 @@ export function ExerciseEditor({
           đề (thường là nghĩa tiếng Việt), các mảnh từ cách nhau bằng /, dấu câu cuối câu và mọi thứ tự đúng, mỗi
           thứ tự dùng đúng đủ các mảnh. Người học thấy các mảnh theo thứ tự xáo trộn; khi chấm không tính chữ hoa và dấu phẩy.
           Câu sửa lỗi: viết một câu sai và mọi câu đúng được chấp nhận; người học gõ lại cả câu, nên câu sai phải khác
-          câu đúng ở điểm có chấm. Dạng này chỉ có từ lượt thứ hai của người học.
+          câu đúng ở điểm có chấm. Câu viết lại: viết câu gốc, yêu cầu đủ chặt để chỉ có vài cách viết đúng, ví dụ Bắt đầu
+          bằng If, và mọi câu đúng được chấp nhận. Ở hai dạng này, câu đúng nên viết đầy đủ is, has, had,
+          would: ghi She&apos;s thì She is và She has đều được tính đúng. Hai dạng này chỉ có từ lượt thứ hai của người học.
         </p>
       </div>
       {rows.length < BANK_EXERCISES && (
@@ -277,11 +287,23 @@ export function ExerciseEditor({
                   onChange={(answers) => change({ ...row, answers })}
                 />
               )}
-              {row.kind === "correction" && (
+              {row.kind === "rewrite" && (
+                <div className="flex flex-col gap-2">
+                  <Label htmlFor={`${id}-instruction`}>Yêu cầu</Label>
+                  <Input
+                    id={`${id}-instruction`}
+                    value={row.instruction}
+                    disabled={disabled}
+                    placeholder="Bắt đầu bằng If."
+                    onChange={(event) => change({ ...row, instruction: event.target.value })}
+                  />
+                </div>
+              )}
+              {(row.kind === "correction" || row.kind === "rewrite") && (
                 <AcceptedAnswers
                   legend="Câu đúng được chấp nhận (câu đầu tiên hiện cho người học)"
                   noun="câu đúng"
-                  placeholders={["She is very tall."]}
+                  placeholders={[row.kind === "rewrite" ? "If you don't study hard, you will fail." : "She is very tall."]}
                   answers={row.answers}
                   disabled={disabled}
                   onChange={(answers) => change({ ...row, answers })}
@@ -328,6 +350,10 @@ export function ExerciseEditor({
         <Button type="button" variant="outline" disabled={disabled} onClick={() => add("correction")}>
           <Plus />
           Thêm câu sửa lỗi
+        </Button>
+        <Button type="button" variant="outline" disabled={disabled} onClick={() => add("rewrite")}>
+          <Plus />
+          Thêm câu viết lại
         </Button>
       </div>
     </section>

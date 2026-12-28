@@ -8,7 +8,7 @@ const MINUTE = 60_000;
 
 /** The kinds a first run may have, and those only later ones do. */
 const KINDS = ["choice", "gap", "order"] as const;
-const LATER_KINDS = ["correction"] as const;
+const LATER_KINDS = ["correction", "rewrite"] as const;
 type Kind = (typeof KINDS | typeof LATER_KINDS)[number];
 type Difficulty = 1 | 2 | 3;
 
@@ -19,6 +19,7 @@ function some(count: number, difficulty: Difficulty, kinds: readonly Kind[] = KI
     const shared = { prompt: `${difficulty}-${i} ___.`, explanation: "Lời giải thích.", difficulty };
     if (kind === "choice") return { ...shared, kind, options: ["a", "b", "c", "d"], answer: 0 };
     if (kind === "gap" || kind === "correction") return { ...shared, kind, answers: ["accepted"] };
+    if (kind === "rewrite") return { ...shared, kind, instruction: "Dùng not.", answers: ["accepted"] };
     return { ...shared, kind, pieces: ["x", "y", "z"], end: ".", orders: [["x", "y", "z"]] };
   });
 }

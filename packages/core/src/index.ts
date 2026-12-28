@@ -427,6 +427,7 @@ export type {
   GrammarExerciseInput,
   GrammarGapInput,
   GrammarOrderInput,
+  GrammarRewriteInput,
   GrammarExerciseProblem,
   GrammarExerciseText,
   GrammarExampleInput,

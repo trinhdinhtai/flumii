@@ -334,7 +334,7 @@ function scoresAlike(old: GrammarExerciseInput, next: GrammarExerciseInput): boo
       orderPieceKey(next.options[next.answer] ?? "") === orderPieceKey(old.options[old.answer] ?? "")
     );
   }
-  if (old.kind === "gap" || old.kind === "correction") {
+  if (old.kind === "gap" || old.kind === "correction" || old.kind === "rewrite") {
     if (next.kind !== old.kind) return false;
     return old.answers.every((answer) => next.answers.some((accepted) => sentenceCovers(accepted, answer)));
   }

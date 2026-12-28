@@ -350,6 +350,42 @@ describe("Answering an error correction Grammar Exercise", () => {
   });
 });
 
+describe("Answering a rewriting Grammar Exercise", () => {
+  const REWRITE: GrammarExerciseInput = {
+    kind: "rewrite",
+    prompt: "Study hard or you will fail.",
+    instruction: "Bắt đầu bằng If.",
+    answers: ["If you don't study hard, you will fail.", "If you don't study hard, you'll fail the exam."],
+    explanation: "Điều kiện loại 1.",
+  };
+
+  it("shows the first sentence and what to do with it, not answered", async () => {
+    const { start } = await withLaterRun([REWRITE]);
+
+    expect((await start()).exercises[0]).toEqual({
+      id: expect.any(String),
+      kind: "rewrite",
+      prompt: "Study hard or you will fail.",
+      instruction: "Bắt đầu bằng If.",
+      answered: null,
+    });
+  });
+
+  it.each([
+    ["if you do not study hard you'll fail", true],
+    ["Study hard or you will fail.", false],
+  ])("grades %j as right: %s, telling every accepted sentence and why", async (text, right) => {
+    const { core, start, learnerId } = await withLaterRun([REWRITE]);
+    const run = await start();
+
+    const result = await core.answerGrammarExercise(learnerId, run.runId, run.exercises[0].id, { kind: "rewrite", text });
+
+    const answered = { given: text, right, answers: REWRITE.answers, explanation: "Điều kiện loại 1." };
+    expect(result).toEqual({ ...answered, completed: null });
+    expect((await start()).exercises[0].answered).toEqual(answered);
+  });
+});
+
 describe("Answering a word order Grammar Exercise", () => {
   const ORDER = order(
     "Hôm qua tôi đã đi học.",

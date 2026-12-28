@@ -912,13 +912,16 @@ export const grammarExample = pgTable(
  * What a Grammar Exercise holds beyond its prompt, by its kind: for a
  * multiple choice one, its four options and which of them is right; for a
  * gap one, the answers accepted in its gap; for an error correction one,
- * the right sentences accepted; for a word order one, its pieces, the punctuation that ends the sentence, and every right order of
- * the pieces, each as their texts.
+ * the right sentences accepted; for a rewriting one, what to do with the
+ * sentence of its prompt, and the sentences accepted; for a word order one,
+ * its pieces, the punctuation that ends the sentence, and every right order
+ * of the pieces, each as their texts.
  */
 export type GrammarExerciseDataRow =
   | { kind: "choice"; options: string[]; answer: number }
   | { kind: "gap"; answers: string[] }
   | { kind: "correction"; answers: string[] }
+  | { kind: "rewrite"; instruction: string; answers: string[] }
   | { kind: "order"; pieces: string[]; end: string; orders: string[][] };
 
 /**
@@ -934,7 +937,7 @@ export const grammarExercise = pgTable(
       .notNull()
       .references(() => grammarLesson.id, { onDelete: "cascade" }),
     position: integer("position").notNull(),
-    kind: text("kind", { enum: ["choice", "gap", "order", "correction"] }).notNull(),
+    kind: text("kind", { enum: ["choice", "gap", "order", "correction", "rewrite"] }).notNull(),
     prompt: text("prompt").notNull(),
     data: jsonb("data").$type<GrammarExerciseDataRow>().notNull(),
     explanation: text("explanation").notNull(),
@@ -997,7 +1000,7 @@ export const grammarRun = pgTable(
  */
 export type GrammarAnswerRow =
   | { kind: "choice"; option: number }
-  | { kind: "gap" | "correction"; text: string }
+  | { kind: "gap" | "correction" | "rewrite"; text: string }
   | { kind: "order"; pieces: number[] };
 
 /** A Learner's answer to a Grammar Exercise in a Grammar Run. Each exercise is answered once in a run. */

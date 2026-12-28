@@ -58,6 +58,6 @@ function isAnswer(answer: unknown): answer is GrammarAnswer {
   if (kind === "order") {
     return Array.isArray(pieces) && pieces.length <= ORDER_PIECES_MAX && pieces.every((i) => Number.isInteger(i));
   }
-  if (kind === "gap" || kind === "correction") return typeof text === "string" && text.length <= TYPED_ANSWER_MAX;
+  if (kind === "gap" || kind === "correction" || kind === "rewrite") return typeof text === "string" && text.length <= TYPED_ANSWER_MAX;
   return false;
 }

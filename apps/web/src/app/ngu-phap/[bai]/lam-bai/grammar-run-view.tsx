@@ -35,7 +35,7 @@ const LETTERS = ["A", "B", "C", "D"];
 
 type ChoiceExercise = Extract<GrammarExerciseToDo, { kind: "choice" }>;
 type GapExercise = Extract<GrammarExerciseToDo, { kind: "gap" }>;
-type SentenceExercise = Extract<GrammarExerciseToDo, { kind: "correction" }>;
+type SentenceExercise = Extract<GrammarExerciseToDo, { kind: "correction" | "rewrite" }>;
 type OrderExercise = Extract<GrammarExerciseToDo, { kind: "order" }>;
 
 /**
@@ -121,10 +121,15 @@ export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: {
   );
 }
 
+/** Whether `exercise` is answered by typing a whole sentence. */
+function isSentence(exercise: GrammarExerciseToDo): exercise is SentenceExercise {
+  return exercise.kind === "correction" || exercise.kind === "rewrite";
+}
+
 /** `exercise` with how it went, when `answered` is of its kind. */
 function withAnswer(exercise: GrammarExerciseToDo, answered: GrammarAnswered): GrammarExerciseToDo {
   if (exercise.kind === "order" && "orders" in answered) return { ...exercise, answered };
-  if ((exercise.kind === "gap" || exercise.kind === "correction") && "answers" in answered) return { ...exercise, answered };
+  if ((exercise.kind === "gap" || isSentence(exercise)) && "answers" in answered) return { ...exercise, answered };
   if (exercise.kind === "choice" && "chosen" in answered) return { ...exercise, answered };
   return exercise;
 }
@@ -161,9 +166,15 @@ function ExerciseView({
             filled={exercise.kind === "gap" && exercise.answered ? shownAnswer(exercise.answered, exercise.prompt) : null}
           />
         </h1>
-        {exercise.kind === "correction" && (
+        {isSentence(exercise) && (
           <p id="yeu-cau" className="text-pretty">
-            Câu này có lỗi. Hãy viết lại cả câu cho đúng.
+            {exercise.kind === "rewrite" ? (
+              <>
+                <span className="font-medium">Yêu cầu:</span> {exercise.instruction}
+              </>
+            ) : (
+              "Câu này có lỗi. Hãy viết lại cả câu cho đúng."
+            )}
           </p>
         )}
       </div>
@@ -174,7 +185,7 @@ function ExerciseView({
       {exercise.kind === "gap" && (
         <GapField exercise={exercise} pending={pending} onAnswer={(text) => onAnswer({ kind: "gap", text })} />
       )}
-      {exercise.kind === "correction" && (
+      {isSentence(exercise) && (
         <SentenceField
           exercise={exercise}
           pending={pending}
@@ -193,7 +204,7 @@ function ExerciseView({
         {exercise.kind === "gap" && exercise.answered && (
           <Feedback answered={exercise.answered}>{gapVerdict(exercise.answered, exercise.prompt)}</Feedback>
         )}
-        {exercise.kind === "correction" && exercise.answered && (
+        {isSentence(exercise) && exercise.answered && (
           <Feedback answered={exercise.answered}>{sentenceVerdict(exercise.answered)}</Feedback>
         )}
         {exercise.kind === "order" && exercise.answered && (

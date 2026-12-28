@@ -30,6 +30,7 @@ const EXAMPLE_PART_LABELS: Record<GrammarExamplePart, string> = {
 
 const EXERCISE_TEXT_LABELS: Record<GrammarExerciseText, string> = {
   prompt: "đề",
+  instruction: "yêu cầu",
   options: "lựa chọn",
   explanation: "lời giải thích",
 };

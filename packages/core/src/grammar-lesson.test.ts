@@ -512,6 +512,65 @@ describe("Writing a Grammar Lesson's exercises", () => {
     expect((await operator.getGrammarLesson(id))!.exercises).toEqual([]);
   });
 
+  const rewrite = (prompt: string, instruction: string, answers: string[]): GrammarExerciseInput => ({
+    kind: "rewrite",
+    prompt,
+    instruction,
+    answers,
+    explanation: "Giải thích.",
+  });
+
+  it("saves rewriting exercises with their instruction and accepted sentences, tidied", async () => {
+    const { operator, id } = await withDraft();
+
+    await operator.saveGrammarLesson(id, {
+      ...blank,
+      exercises: [rewrite("Study hard  or you will fail.", " Bắt đầu bằng  If. ", ["If you don't study hard, you will fail. ", ""])],
+    });
+
+    expect((await operator.getGrammarLesson(id))!.exercises).toEqual([
+      {
+        id: expect.any(String),
+        position: 0,
+        difficulty: 1,
+        point: null,
+        kind: "rewrite",
+        prompt: "Study hard or you will fail.",
+        instruction: "Bắt đầu bằng If.",
+        answers: ["If you don't study hard, you will fail."],
+        explanation: "Giải thích.",
+      },
+    ]);
+  });
+
+  it("refuses a rewriting exercise without a right sentence, or that takes its first sentence unchanged", async () => {
+    const { operator, id } = await withDraft();
+
+    await expect(
+      operator.saveGrammarLesson(id, {
+        ...blank,
+        exercises: [rewrite("I am tall.", "Dùng not.", []), rewrite("I am tall.", "Viết tắt.", ["I'm tall."])],
+      }),
+    ).rejects.toThrow(
+      new GrammarExerciseError([
+        { position: 0, problem: "no-answers" },
+        { position: 1, problem: "prompt-accepted" },
+      ]),
+    );
+  });
+
+  it("refuses to publish while a rewriting exercise is missing its prompt or instruction", async () => {
+    const { wordAudio } = createFakeWordAudio();
+    const { operator, id } = await withDraft(undefined, wordAudio);
+    await operator.saveGrammarLesson(id, { ...complete, exercises: [rewrite("", " ", ["I am not tall."]), ...complete.exercises] });
+    await operator.generateGrammarAudio(id);
+
+    expect(await operator.publishGrammarLesson(id)).toEqual({
+      published: false,
+      reasons: [{ kind: "incomplete-exercise", position: 0, missing: ["prompt", "instruction"] }],
+    });
+  });
+
   it("saves word order exercises with their pieces, end and right orders, tidied, blanks and repeats left out", async () => {
     const { operator, id } = await withDraft();
 

@@ -75,6 +75,14 @@ export type GrammarGapInput = ExerciseBase & { kind: "gap"; answers: readonly st
 export type GrammarCorrectionInput = ExerciseBase & { kind: "correction"; answers: readonly string[] };
 
 /**
+ * A rewriting Grammar Exercise as an Operator writes it: its prompt a
+ * sentence, what a Learner is to do with it, in Vietnamese, as "Bắt đầu
+ * bằng If", and every new sentence accepted. The first is the one shown
+ * as the answer.
+ */
+export type GrammarRewriteInput = ExerciseBase & { kind: "rewrite"; instruction: string; answers: readonly string[] };
+
+/**
  * A word order Grammar Exercise as an Operator writes it: the pieces a
  * Learner puts in order, the punctuation that ends the sentence, shown in
  * place, and every right order of the pieces, each as their texts, as
@@ -91,8 +99,13 @@ export type GrammarOrderInput = ExerciseBase & {
 /** How few pieces a word order Grammar Exercise may have: one would have nothing to put in order. */
 export const ORDER_PIECES_MIN = 2;
 
-/** A Grammar Exercise as an Operator writes it: multiple choice, gap, word order or error correction. */
-export type GrammarExerciseInput = GrammarChoiceInput | GrammarGapInput | GrammarOrderInput | GrammarCorrectionInput;
+/** A Grammar Exercise as an Operator writes it: multiple choice, gap, word order, error correction or rewriting. */
+export type GrammarExerciseInput =
+  | GrammarChoiceInput
+  | GrammarGapInput
+  | GrammarOrderInput
+  | GrammarCorrectionInput
+  | GrammarRewriteInput;
 
 /** A Grammar Exercise as an Operator reads it. */
 export type GrammarExercise = {
@@ -106,6 +119,7 @@ export type GrammarExercise = {
   | (GrammarGapInput & { answers: string[] })
   | (GrammarOrderInput & { pieces: string[]; orders: string[][] })
   | (GrammarCorrectionInput & { answers: string[] })
+  | (GrammarRewriteInput & { answers: string[] })
 );
 
 /** Everything an Operator writes for a Grammar Lesson, saved in one go. */
@@ -161,7 +175,7 @@ export type GrammarPublishBlocker =
   | { kind: "few-exercises"; fit: number };
 
 /** A text of a Grammar Exercise a published Grammar Lesson needs: "options" when any option is blank. */
-export type GrammarExerciseText = "prompt" | "options" | "explanation";
+export type GrammarExerciseText = "prompt" | "instruction" | "options" | "explanation";
 
 export type GrammarPublishResult =
   | { published: true }
@@ -188,9 +202,9 @@ export class GrammarExampleError extends Error {
  * whose prompt, once written, has no gap or more than one, or with no
  * answer accepted; a word order one with fewer than two pieces, an end
  * that is not punctuation, no right order, or a right order that does not
- * use every piece exactly once; an error correction one with no right
- * sentence accepted, or with one the wrong sentence of its prompt would
- * itself be graded as; any with a difficulty other than 1, 2 or 3.
+ * use every piece exactly once; an error correction or rewriting one with
+ * no right sentence accepted, or whose prompt would itself be graded
+ * right; any with a difficulty other than 1, 2 or 3.
  */
 export type GrammarExerciseProblem =
   | "option-count"
@@ -591,6 +605,7 @@ function publishBlockers(
   for (const exercise of exercises) {
     const missing: GrammarExerciseText[] = [];
     if (!exercise.prompt) missing.push("prompt");
+    if (exercise.kind === "rewrite" && !exercise.instruction) missing.push("instruction");
     if (exercise.kind === "choice" && exercise.options.some((option) => !option)) missing.push("options");
     if (!exercise.explanation) missing.push("explanation");
     if (missing.length > 0) reasons.push({ kind: "incomplete-exercise", position: exercise.position, missing });
@@ -617,13 +632,15 @@ export function checkExercises(exercises: readonly GrammarExerciseInput[]): Gram
       else if (answers.length === 0) problems.push({ position, problem: "no-answers" });
       return { kind: "gap", prompt, answers, explanation: tidyLine(exercise.explanation) };
     }
-    if (exercise.kind === "correction") {
+    if (exercise.kind === "correction" || exercise.kind === "rewrite") {
       const prompt = tidyLine(exercise.prompt);
       const answers = tidyAnswers(exercise.answers);
       if (answers.length === 0) problems.push({ position, problem: "no-answers" });
       // Else a Learner who types the prompt again, as it is, would be right.
       else if (matchedAnswer(prompt, answers) !== null) problems.push({ position, problem: "prompt-accepted" });
-      return { kind: "correction", prompt, answers, explanation: tidyLine(exercise.explanation) };
+      const explanation = tidyLine(exercise.explanation);
+      if (exercise.kind === "correction") return { kind: "correction", prompt, answers, explanation };
+      return { kind: "rewrite", prompt, instruction: tidyLine(exercise.instruction), answers, explanation };
     }
     if (exercise.kind === "order") {
       const pieces = exercise.pieces.map(tidyLine).filter(Boolean);
@@ -922,6 +939,8 @@ function exerciseData(exercise: Tidied): schema.GrammarExerciseDataRow {
     case "gap":
     case "correction":
       return { kind: exercise.kind, answers: exercise.answers };
+    case "rewrite":
+      return { kind: exercise.kind, instruction: exercise.instruction, answers: exercise.answers };
     case "order":
       return { kind: exercise.kind, pieces: exercise.pieces, end: exercise.end, orders: exercise.orders };
   }
