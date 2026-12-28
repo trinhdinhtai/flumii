@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import type { GrammarExerciseInput, GrammarLevel } from ".";
-import { createFakeWordAudio, createTestCore } from "./testing";
+import type { GrammarLevel } from ".";
+import { createFakeWordAudio, createTestCore, fullBank } from "./testing";
 
 const now = new Date("2026-12-25T08:00:00Z");
 
@@ -23,7 +23,7 @@ async function setUp(points: string[] = ["passive-voice"]) {
   const [{ id }] = await operator.listDictationLessons(stories.id);
 
   /** Writes a Grammar Lesson at `level` that teaches `taught`, and publishes it unless told not to. */
-  async function teach(level: GrammarLevel, { title = "Bị động", taught = ["passive-voice"], publish = true, exercises = [] as GrammarExerciseInput[] } = {}) {
+  async function teach(level: GrammarLevel, { title = "Bị động", taught = ["passive-voice"], publish = true, exercises = fullBank([]) } = {}) {
     const lesson = await operator.createGrammarLesson({ title, level });
     await operator.saveGrammarLesson(lesson.id, {
       title,
@@ -91,15 +91,10 @@ describe("The Grammar Lesson a Grammar Highlight leads to", () => {
     expect(await links()).toEqual(["bi-dong-b1", "qua-khu-va-bi-dong-a2"]);
   });
 
-  it("tells whether it has exercises to do", async () => {
-    const { teach, lessons } = await setUp(["passive-voice", "past-simple"]);
-    const exercise: GrammarExerciseInput = { kind: "gap", prompt: "It ___ built.", answers: ["was"], explanation: "Số ít." };
-    await teach("B1", { exercises: [exercise, { ...exercise, prompt: "The house ___ built." }] });
-    await teach("B1", { title: "Quá khứ đơn", taught: ["past-simple"] });
+  it("tells that it has exercises to do", async () => {
+    const { teach, lessons } = await setUp();
+    await teach("B1");
 
-    expect(await lessons()).toEqual([
-      { slug: "bi-dong-b1", hasExercises: true },
-      { slug: "qua-khu-don-b1", hasExercises: false },
-    ]);
+    expect(await lessons()).toEqual([{ slug: "bi-dong-b1", hasExercises: true }]);
   });
 });

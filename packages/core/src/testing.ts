@@ -14,6 +14,9 @@ import {
   type ContentFile,
   type LibraryWordInput,
 } from "./curated-deck-file";
+import { RUN_EXERCISES } from "./grammar-draw";
+import type { GrammarExerciseInput } from "./grammar-lesson";
+import type { GrammarRunToDo } from "./grammar-run";
 import { setOperator } from "./operator";
 import { VOCABULARY_TOPICS } from "./vocabulary-topic";
 import type { DictationVoice } from "./dictation-lesson";
@@ -172,6 +175,27 @@ export async function createTestCore({
     setOperator: setOperatorFlag,
     importDecks,
   };
+}
+
+/**
+ * `exercises` with easy gap exercises added, so that the bank has as many
+ * as a Grammar Run. When all are easy, every run then draws the whole bank.
+ */
+export function fullBank(exercises: readonly GrammarExerciseInput[]): GrammarExerciseInput[] {
+  const fillers = Array.from({ length: Math.max(0, RUN_EXERCISES - exercises.length) }, (_, i) => ({
+    kind: "gap" as const,
+    prompt: `Filler ${i + 1} ___.`,
+    answers: ["right"],
+    explanation: "Vì vậy.",
+  }));
+  return [...exercises, ...fillers];
+}
+
+/** `run` with its exercises in the order `exercises` has them, by their prompts, and any other after them. */
+export function inOrderOf(exercises: readonly { prompt: string }[], run: GrammarRunToDo): GrammarRunToDo {
+  const place = new Map(exercises.map(({ prompt }, i) => [prompt, i]));
+  const at = ({ prompt }: { prompt: string }) => place.get(prompt) ?? exercises.length;
+  return { ...run, exercises: run.exercises.toSorted((a, b) => at(a) - at(b)) };
 }
 
 /** A Word as a deck file lists it, with content made up from its term. */

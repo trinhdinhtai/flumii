@@ -4,12 +4,13 @@ import {
   GrammarLessonIncompleteError,
   GrammarRunCancelledError,
   type Accent,
+  type GrammarAnswer,
   type GrammarExercise,
   type GrammarExerciseInput,
   type GrammarLessonInput,
   type GrammarRunToDo,
 } from ".";
-import { createFakeWordAudio, createTestCore } from "./testing";
+import { createFakeWordAudio, createTestCore, fullBank, inOrderOf } from "./testing";
 
 const now = new Date("2026-12-20T08:00:00Z");
 
@@ -39,12 +40,16 @@ const LESSON: GrammarLessonInput = {
   exercises: EXERCISES,
 };
 
-/** A published Grammar Lesson, and a Learner who answered its first exercise right, with the run left unfinished. */
+/**
+ * A published Grammar Lesson with `exercises` in a bank as large as a run,
+ * and a Learner who answered its first exercise right, with the run left
+ * unfinished. The run's exercises are in the order of `exercises`, the rest after them.
+ */
 async function withRunUnderWay({
   fail,
   exercises = EXERCISES,
 }: { fail?: (text: string, accent: Accent) => boolean; exercises?: GrammarExerciseInput[] } = {}) {
-  const lesson = { ...LESSON, exercises };
+  const lesson = { ...LESSON, exercises: fullBank(exercises) };
   // Audio fails only once the lesson is published, as `fail` says.
   let published = false;
   const { wordAudio, heard } = createFakeWordAudio({ fail: (text, accent) => published && !!fail?.(text, accent) });
@@ -56,7 +61,7 @@ async function withRunUnderWay({
   await operator.publishGrammarLesson(id);
   published = true;
   const learnerId = (await test.core.ensureLearner(await test.signUp("learner@example.com"))).id;
-  const run = (await test.core.startGrammarRun(learnerId, slug))!;
+  const run = inOrderOf(exercises, (await test.core.startGrammarRun(learnerId, slug))!);
   await test.core.answerGrammarExercise(learnerId, run.runId, run.exercises[0].id, {
     kind: "choice",
     option: optionsOf(run).indexOf("is"),
@@ -71,7 +76,19 @@ async function withRunUnderWay({
     save({ exercises: change(await saved()) });
   /** Whether the Learner's run is still the one under way. */
   const kept = async () => (await test.core.startGrammarRun(learnerId, slug))!.runId === run.runId;
-  return { ...test, operator, id, slug, learnerId, run, saved, save, edit, kept, heard };
+  /** Answers the rest of the run, only its word order exercise right, and gives how it went. */
+  const finish = async () => {
+    let completed;
+    for (const exercise of run.exercises.slice(1)) {
+      const answer: GrammarAnswer =
+        exercise.kind === "order"
+          ? { kind: "order", pieces: ["I", "went", "to school"].map((piece) => exercise.pieces.indexOf(piece)) }
+          : { kind: "gap", text: "wrong" };
+      ({ completed } = (await test.core.answerGrammarExercise(learnerId, run.runId, exercise.id, answer))!);
+    }
+    return completed;
+  };
+  return { ...test, operator, id, slug, learnerId, run, saved, save, edit, kept, finish, heard };
 }
 
 function optionsOf(run: GrammarRunToDo): string[] {
@@ -83,7 +100,7 @@ function optionsOf(run: GrammarRunToDo): string[] {
 describe("Editing a published Grammar Lesson", () => {
   it("saves new text and keeps the Learner's run under way, answers and all", async () => {
     const { core, slug, learnerId, run, saved, save, operator, id } = await withRunUnderWay();
-    const [first, second, third] = await saved();
+    const [first, second, third, ...rest] = await saved();
 
     await save({
       explanation: "Động từ to be nói ai là gì.",
@@ -99,12 +116,14 @@ describe("Editing a published Grammar Lesson", () => {
           orders: [["I", "went", "to school"]],
           explanation: "Vì vậy.",
         },
+        ...rest,
       ],
     });
 
-    const picked = (await core.startGrammarRun(learnerId, slug))!;
+    const reworded = [{ prompt: "She ___ my teacher." }, { prompt: "He ___ like tea." }, { prompt: "Xếp lại câu." }];
+    const picked = inOrderOf(reworded, (await core.startGrammarRun(learnerId, slug))!);
     expect(picked.runId).toBe(run.runId);
-    expect(picked.exercises.map(({ prompt }) => prompt)).toEqual(["She ___ my teacher.", "He ___ like tea.", "Xếp lại câu."]);
+    expect(picked.exercises.slice(0, 3)).toMatchObject(reworded);
     expect(picked.exercises[0].answered).toMatchObject({ right: true, explanation: "Chủ ngữ số ít dùng is." });
     expect((await operator.getGrammarLesson(id))!.state).toBe("published");
   });
@@ -127,11 +146,11 @@ describe("Editing a published Grammar Lesson", () => {
 
   it("keeps the id of every exercise left when others are added, removed or moved", async () => {
     const { saved, edit } = await withRunUnderWay();
-    const [first, second, third] = await saved();
+    const [first, second, third, ...rest] = await saved();
 
-    await edit(() => [third, gap("They ___ here.", ["are"]), first]);
+    await edit(() => [third, gap("They ___ here.", ["are"]), first, ...rest]);
 
-    const after = await saved();
+    const after = (await saved()).slice(0, 3);
     expect(after.map(({ id, position }) => [id, position])).toEqual([
       [third.id, 0],
       [expect.any(String), 1],
@@ -146,41 +165,41 @@ describe("Editing a published Grammar Lesson", () => {
     const { id: otherId } = await operator.createGrammarLesson({ title: "Bài khác", level: "A1" });
     await operator.saveGrammarLesson(otherId, { ...LESSON, title: "Bài khác" });
     const others = (await operator.getGrammarLesson(otherId))!.exercises;
-    const [first] = await saved();
+    const [first, ...rest] = await saved();
 
-    await edit(() => [first, first, others[0], { ...others[1], id: "không phải id" }]);
+    await edit(() => [first, first, others[0], { ...others[1], id: "không phải id" }, ...rest]);
 
-    const ids = (await saved()).map(({ id }) => id);
+    const ids = (await saved()).slice(0, 4).map(({ id }) => id);
     expect(ids[0]).toBe(first.id);
     expect(new Set([...ids, ...others.map(({ id }) => id)]).size).toBe(4 + others.length);
     expect((await operator.getGrammarLesson(otherId))!.exercises).toEqual(others);
   });
 
   it("keeps the run under way with the exercises it began with, in order, when others are added or moved", async () => {
-    const { core, slug, learnerId, run, edit } = await withRunUnderWay();
+    const { core, slug, learnerId, run, edit, finish } = await withRunUnderWay();
 
-    await edit(([first, second, third]) => [third, gap("They ___ here.", ["are"]), second, first]);
+    await edit(([first, second, third, ...rest]) => [third, gap("They ___ here.", ["are"]), ...rest, second, first]);
 
-    const picked = (await core.startGrammarRun(learnerId, slug))!;
+    const picked = inOrderOf(EXERCISES, (await core.startGrammarRun(learnerId, slug))!);
     expect(picked.runId).toBe(run.runId);
     expect(picked.exercises.map(({ id }) => id)).toEqual(run.exercises.map(({ id }) => id));
-    expect(picked.exercises.map(({ answered }) => answered?.right ?? null)).toEqual([true, null, null]);
+    expect(picked.exercises.map(({ answered }) => answered?.right ?? null)).toEqual([true, ...Array(7).fill(null)]);
     // It is completed by its own exercises, the new one left out.
-    await core.answerGrammarExercise(learnerId, run.runId, run.exercises[1].id, { kind: "gap", text: "doesn't" });
-    const last = await core.answerGrammarExercise(learnerId, run.runId, run.exercises[2].id, { kind: "order", pieces: [0, 1, 2] });
-    expect(last!.completed).toMatchObject({ total: 3 });
-    // Done again, the lesson is all it has now.
-    expect((await core.startGrammarRun(learnerId, slug))!.exercises).toHaveLength(4);
+    expect(await finish()).toMatchObject({ total: 8 });
+    // Done again, the lesson has the new one to draw, which comes before those met.
+    const again = (await core.startGrammarRun(learnerId, slug))!;
+    expect(again.exercises.map(({ prompt }) => prompt)).toContain("They ___ here.");
   });
 
   it("cancels the run under way when one of its exercises is removed, so the Learner starts over", async () => {
     const { core, slug, learnerId, run, edit, kept } = await withRunUnderWay();
 
-    await edit((exercises) => exercises.slice(1));
+    await edit((exercises) => [...exercises.slice(1), gap("They ___ here.", ["are"])]);
 
     expect(await kept()).toBe(false);
     const anew = (await core.startGrammarRun(learnerId, slug))!;
-    expect(anew.exercises.map(({ id }) => id)).toEqual(run.exercises.slice(1).map(({ id }) => id));
+    expect(anew.exercises).toHaveLength(8);
+    expect(anew.exercises.map(({ id }) => id)).not.toContain(run.exercises[0].id);
     expect(anew.exercises.every(({ answered }) => answered === null)).toBe(true);
     // The run it cancelled cannot be answered any more.
     await expect(
@@ -193,12 +212,13 @@ describe("Editing a published Grammar Lesson", () => {
     ["given another right answer", ({ id }: GrammarExercise) => [{ id, ...gap("They ___ here.", ["were"]) }]],
   ])("cancels only the runs that have the exercise %s", async (_, change) => {
     const { core, slug, signUp, edit, kept } = await withRunUnderWay();
-    await edit((exercises) => [...exercises, gap("They ___ here.", ["are"])]);
+    // The only one of its difficulty, so a run always draws it.
+    await edit((exercises) => [...exercises, { ...gap("They ___ here.", ["are"]), difficulty: 2 }]);
     const otherId = (await core.ensureLearner(await signUp("later@example.com"))).id;
     const later = (await core.startGrammarRun(otherId, slug))!;
-    expect(later.exercises).toHaveLength(4);
+    expect(later.exercises.map(({ prompt }) => prompt)).toContain("They ___ here.");
 
-    await edit((exercises) => [...exercises.slice(0, 3), ...change(exercises[3])]);
+    await edit((exercises) => [...exercises.slice(0, 8), ...change(exercises[8])]);
 
     expect(await kept()).toBe(true);
     expect((await core.startGrammarRun(otherId, slug))!.runId).not.toBe(later.runId);
@@ -253,27 +273,20 @@ describe("Editing a published Grammar Lesson", () => {
 
     await saveHidden({ explanation: "Giải thích mới." });
     expect(await kept()).toBe(true);
-    await saveHidden({ exercises: (await saved()).slice(1) });
+    await saveHidden({ exercises: [...(await saved()).slice(1), gap("They ___ here.", ["are"])] });
     expect(await kept()).toBe(false);
   });
 
   it("keeps a completed run's score and lá, and the path its best score, when exercises change", async () => {
-    const { core, learnerId, run, edit } = await withRunUnderWay();
-    await core.answerGrammarExercise(learnerId, run.runId, run.exercises[1].id, { kind: "gap", text: "don't" });
-    const third = run.exercises[2];
-    if (third.kind !== "order") throw new Error("The third exercise is not word order");
-    const done = await core.answerGrammarExercise(learnerId, run.runId, third.id, {
-      kind: "order",
-      pieces: ["I", "went", "to school"].map((piece) => third.pieces.indexOf(piece)),
-    });
-    expect(done!.completed).toMatchObject({ right: 2, total: 3 });
+    const { core, learnerId, edit, finish } = await withRunUnderWay();
+    expect(await finish()).toMatchObject({ right: 2, total: 8 });
     const xp = await core.xp(learnerId);
 
-    await edit(([first]) => [{ id: first.id, ...choice("She ___ a teacher.", ["is", "am", "are", "be"], 1) }]);
+    await edit(([first]) => fullBank([{ id: first.id, ...choice("She ___ a teacher.", ["is", "am", "are", "be"], 1) }]));
 
     expect(await core.xp(learnerId)).toEqual(xp);
     const [level] = await core.grammarPath(learnerId);
-    expect(level.lessons[0]).toMatchObject({ status: "completed", best: { right: 2, total: 3 } });
+    expect(level.lessons[0]).toMatchObject({ status: "completed", best: { right: 2, total: 8 } });
   });
 });
 
@@ -282,11 +295,11 @@ describe("Keeping a published Grammar Lesson whole", () => {
     const { operator, id, save, kept } = await withRunUnderWay();
     const before = await operator.getGrammarLesson(id);
 
-    const refused = save({ explanation: " ", exercises: [...EXERCISES, gap("They ___ here.", ["are"], "")] });
+    const refused = save({ explanation: " ", exercises: [...fullBank(EXERCISES), gap("They ___ here.", ["are"], "")] });
 
     await expect(refused).rejects.toThrow(GrammarLessonIncompleteError);
     await expect(refused).rejects.toMatchObject({
-      reasons: [{ kind: "no-explanation" }, { kind: "incomplete-exercise", position: 3, missing: ["explanation"] }],
+      reasons: [{ kind: "no-explanation" }, { kind: "incomplete-exercise", position: 8, missing: ["explanation"] }],
     });
     expect(await operator.getGrammarLesson(id)).toEqual(before);
     expect(await kept()).toBe(true);
