@@ -428,6 +428,13 @@
       "when": 1798439377354,
       "tag": "0060_grammar_exercise_difficulty",
       "breakpoints": true
+    },
+    {
+      "idx": 61,
+      "version": "7",
+      "when": 1798445591512,
+      "tag": "0061_cancel_ten_exercise_runs",
+      "breakpoints": true
     }
   ]
 }
