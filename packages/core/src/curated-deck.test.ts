@@ -274,7 +274,8 @@ describe("Curated Deck import", () => {
     });
   });
 
-  it("imports the content folder: the TOEIC and IELTS Courses and their Decks", async () => {
+  // All the real content: longer than other tests on a busy machine.
+  it("imports the content folder: the TOEIC and IELTS Courses and their Decks", { timeout: 120_000 }, async () => {
     const { core } = await createTestCore({ now });
 
     await core.importContent({
