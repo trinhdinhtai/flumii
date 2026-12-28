@@ -26,7 +26,9 @@
  *     "exercises": [
  *       { "kind": "choice", "prompt": "She ___ happy.", "options": ["is", "are", "am", "be"], "answer": 0, "explanation": "…", "difficulty": 1, "point": "to-be" },
  *       { "kind": "gap", "prompt": "They ___ late.", "answers": ["aren't"], "explanation": "…" },
- *       { "kind": "order", "prompt": "Bạn có mệt không?", "orders": [["are", "you", "tired"]], "end": "?", "explanation": "…" }
+ *       { "kind": "order", "prompt": "Bạn có mệt không?", "orders": [["are", "you", "tired"]], "end": "?", "explanation": "…" },
+ *       { "kind": "correction", "prompt": "She very tall.", "answers": ["She is very tall."], "explanation": "…" },
+ *       { "kind": "rewrite", "prompt": "They are late.", "instruction": "Đổi sang phủ định.", "answers": ["They aren't late."], "explanation": "…" }
  *     ]
  *   }
  */

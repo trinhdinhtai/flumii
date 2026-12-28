@@ -12,6 +12,7 @@ import {
   GrammarExerciseError,
   grammarLessonEditing,
   mergeExercises,
+  type ExerciseIdentity,
   type GrammarExerciseDifficulty,
   type GrammarExerciseInput,
   type GrammarLevel,
@@ -87,7 +88,7 @@ function parseExercise(
     problem("", "must be an object");
     return null;
   }
-  const { kind, prompt, explanation, difficulty, point, options, answer, answers, orders, end = "." } = value;
+  const { kind, prompt, explanation, difficulty, point, instruction, options, answer, answers, orders, end = "." } = value;
   if (!isText(prompt)) return problem(".prompt", "must not be blank"), null;
   if (!isText(explanation)) return problem(".explanation", "must not be blank"), null;
   const rightDifficulty = difficulty === undefined || EXERCISE_DIFFICULTIES.includes(difficulty as GrammarExerciseDifficulty);
@@ -107,8 +108,13 @@ function parseExercise(
       if (typeof answer !== "number") return problem(".answer", "must be the index of the right option"), null;
       return { ...shared, kind, options, answer };
     case "gap":
+    case "correction":
       if (!isTextList(answers)) return problem(".answers", "must be a list of texts"), null;
       return { ...shared, kind, answers };
+    case "rewrite":
+      if (!isText(instruction)) return problem(".instruction", "must not be blank"), null;
+      if (!isTextList(answers)) return problem(".answers", "must be a list of texts"), null;
+      return { ...shared, kind, instruction, answers };
     case "order":
       if (!Array.isArray(orders) || orders.length === 0 || !orders.every(isTextList)) {
         return problem(".orders", "must be a list of at least one list of texts"), null;
@@ -116,7 +122,7 @@ function parseExercise(
       if (typeof end !== "string") return problem(".end", "must be a text"), null;
       return { ...shared, kind, pieces: orders[0], orders, end };
     default:
-      return problem(".kind", "must be one of choice, gap, order"), null;
+      return problem(".kind", "must be one of choice, gap, order, correction, rewrite"), null;
   }
 }
 
@@ -159,11 +165,14 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
       const taught = isTextList(points) ? points : [];
       const places = new Map<string, number>();
       exercises.forEach((value, i) => {
-        // Told apart by kind and prompt when imported again, no two may have both alike.
-        if (isObject(value) && isText(value.prompt)) {
-          const key = exerciseKey(value as Pick<GrammarExerciseInput, "kind" | "prompt">);
+        // Told apart by exerciseKey when imported again, no two may have it alike.
+        if (isObject(value) && isText(value.prompt) && (value.kind !== "rewrite" || isText(value.instruction))) {
+          const key = exerciseKey(value as ExerciseIdentity);
           const same = places.get(key);
-          if (same !== undefined) return problem(`exercises[${i}]`, `has the kind and prompt of exercises[${same}]`);
+          if (same !== undefined) {
+            const alike = value.kind === "rewrite" ? "kind, prompt and instruction" : "kind and prompt";
+            return problem(`exercises[${i}]`, `has the ${alike} of exercises[${same}]`);
+          }
           places.set(key, i);
         }
         const exercise = parseExercise(value, taught, (path, message) => problem(`exercises[${i}]${path}`, message));
@@ -209,8 +218,8 @@ export function grammarImport(deps: CoreDeps) {
      * keeps its examples. It also gets the exercises of its file it lacks,
      * and those it has get the difficulty and Grammar Point the file gives
      * them; none is reworded or removed, so no Grammar Run is cancelled. An
-     * exercise is known by its kind and prompt, so one whose prompt an
-     * Operator changed is added again.
+     * exercise is known by its kind and prompt, and a rewriting one by its
+     * instruction too, so one an Operator changed any of these of is added again.
      * Throws GrammarImportValidationError, with nothing imported, when any
      * file is wrong.
      */

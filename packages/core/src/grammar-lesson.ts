@@ -799,9 +799,17 @@ async function writeExercises(db: Db, lessonId: string, exercises: GrammarExerci
   }
 }
 
-/** What two exercises of a content file, or one of a file and one of a lesson, have alike when they are the same one. */
-export function exerciseKey({ kind, prompt }: Pick<GrammarExerciseInput, "kind" | "prompt">): string {
-  return `${kind}\n${tidyLine(prompt)}`;
+/** What exerciseKey tells exercises apart by. */
+export type ExerciseIdentity = Pick<GrammarExerciseInput, "kind" | "prompt"> & { instruction?: string };
+
+/**
+ * What two exercises of a content file, or one of a file and one of a
+ * lesson, have alike when they are the same one: their kind and prompt,
+ * and for rewriting ones what to do, as one sentence may be rewritten in several ways.
+ */
+export function exerciseKey(exercise: ExerciseIdentity): string {
+  const { kind, prompt, instruction = "" } = exercise;
+  return [kind, tidyLine(prompt), ...(kind === "rewrite" ? [tidyLine(instruction)] : [])].join("\n");
 }
 
 /** What mergeExercises did to a lesson. */
