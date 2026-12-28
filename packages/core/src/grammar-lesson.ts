@@ -59,8 +59,9 @@ export type GrammarChoiceInput = ExerciseBase & { kind: "choice"; options: reado
 
 /**
  * A gap Grammar Exercise as an Operator writes it: a prompt with exactly
- * one gap, written as `___`, and every answer accepted in it, as
- * "don't" and "do not". The first is the one shown as the answer.
+ * one gap, written as `___`, and every answer accepted in it, as "if" and
+ * "whether". A contraction and its full form are one answer, so either
+ * will do. The first is the one shown as the answer.
  */
 export type GrammarGapInput = ExerciseBase & { kind: "gap"; answers: readonly string[] };
 

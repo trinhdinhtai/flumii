@@ -208,7 +208,7 @@ describe("Editing a published Grammar Lesson", () => {
 
   it.each<[string, number, GrammarExerciseInput]>([
     ["a new right option", 0, choice("She ___ a teacher.", ["is", "am", "are", "be"], 1)],
-    ["a gap answer no longer accepted", 1, gap("She ___ like coffee.", ["does not"])],
+    ["a gap answer no longer accepted", 1, gap("She ___ like coffee.", ["didn't"])],
     ["new word order pieces", 2, order(["I", "walked", "to school"], [["I", "walked", "to school"]])],
     ["a right order taken away", 2, order(["I", "went", "to school"], [["to school", "I", "went"]])],
     ["an exercise of another kind", 0, gap("She ___ a teacher.", ["is"])],
@@ -224,6 +224,8 @@ describe("Editing a published Grammar Lesson", () => {
   it.each<[string, number, GrammarExerciseInput]>([
     ["new option text", 0, { ...CHOICE, options: ["is", "am", "are", "was"] } as GrammarExerciseInput],
     ["a gap answer accepted more, the main one put second", 1, gap("She ___ like coffee.", ["does not", "Doesn't"])],
+    ["a gap answer written in full in place of its contraction", 1, gap("She ___ like coffee.", ["does not"])],
+    ["a comma added to a word order piece", 2, order(["I", "went,", "to school"], [["I", "went,", "to school"]])],
     ["a right order added", 2, { ...ORDER, orders: [["I", "went", "to school"], ["to school", "I", "went"]] } as GrammarExerciseInput],
   ])("keeps the run under way for %s", async (_, at, exercise) => {
     const { core, learnerId, run, edit, kept } = await withRunUnderWay();

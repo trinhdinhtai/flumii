@@ -213,6 +213,20 @@ describe("Answering a gap Grammar Exercise", () => {
     expect(results).toEqual(typed.map(() => true));
   });
 
+  it("marks right an answer in full for one accepted as a contraction, and the whole sentence typed again", async () => {
+    const { core, slug, signUp } = await withLesson([gap("If so, she ___ here. (be, phủ định)", ["isn't"], "Phủ định.")]);
+    const typed = ["is not", "if so she is not here", "is"];
+
+    const results = [];
+    for (const [i, text] of typed.entries()) {
+      const learnerId = (await core.ensureLearner(await signUp(`l${i}@example.com`))).id;
+      const run = (await core.startGrammarRun(learnerId, slug))!;
+      results.push((await core.answerGrammarExercise(learnerId, run.runId, run.exercises[0].id, { kind: "gap", text }))!.right);
+    }
+
+    expect(results).toEqual([true, true, false]);
+  });
+
   it("marks wrong any other answer, and tells the accepted answers and why, kept when picked up again", async () => {
     const { core, slug, learnerId } = await withLesson([GAP, ...EXERCISES]);
     const run = (await core.startGrammarRun(learnerId, slug))!;

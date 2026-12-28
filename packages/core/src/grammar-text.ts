@@ -1,4 +1,5 @@
 import type { GrammarExerciseInput } from "./grammar-lesson";
+import { sentenceCovers, sentencesMatch } from "./sentence-match";
 
 /** A run of an example sentence's English, bold when the grammar point is about it. */
 export type ExamplePart = { text: string; bold: boolean };
@@ -199,18 +200,51 @@ export function gapParts(prompt: string): { before: string; after: string } | nu
 }
 
 /**
- * `text` as a gap Grammar Exercise compares answers: lowercase, curly
- * apostrophes made straight, spaces collapsed, with no punctuation at its
- * end. Two answers alike in this form are one answer.
+ * A gap answer as it is written: lowercase, curly apostrophes made
+ * straight, spaces collapsed, with no punctuation at its end. Two answers
+ * alike in this form are written once. Grading is looser: see
+ * matchedGapAnswer.
  */
 export function gapAnswerKey(text: string): string {
   return orderPieceKey(text).replace(/[\s.,!?;:…]+$/u, "");
 }
 
-/** Whether `given` is one of the `accepted` answers of a gap Grammar Exercise, as gapAnswerKey compares them. */
-export function gapAnswerMatches(given: string, accepted: readonly string[]): boolean {
+/** A hint in a gap prompt, as "(be, phủ định)": no part of its sentence. */
+const HINT = /\([^)]*\)/g;
+
+/** Where a sentence of a prompt ends and the next begins: after its punctuation, or at the arrow to the sentence made from it. */
+const SENTENCE_BREAK = /[.!?…]+["'”’]?\s+|\s*→\s*/g;
+
+/** What a Learner may type for the sentence of a gap filled with `answer`: the whole prompt, or its sentence alone. */
+function filledSentences(prompt: string, answer: string): string[] {
+  const parts = gapParts(prompt);
+  if (!parts) return [];
+  const before = parts.before.replace(HINT, " ");
+  const after = parts.after.replace(HINT, " ");
+  const lastBreak = [...before.matchAll(SENTENCE_BREAK)].at(-1);
+  const start = lastBreak ? before.slice(lastBreak.index + lastBreak[0].length) : before;
+  const end = after.split(SENTENCE_BREAK)[0];
+  return [before, start].flatMap((from) => [after, end].map((to) => `${from}${answer}${to}`));
+}
+
+/**
+ * The accepted answer of a gap Grammar Exercise that `given` is, or null
+ * when it is wrong. Right is the answer, or its sentence typed again with
+ * the answer in it, compared as sentencesMatch does. Of several, the one
+ * written like `given` comes first.
+ */
+export function matchedGapAnswer(
+  given: string,
+  { prompt, answers }: { prompt: string; answers: readonly string[] },
+): string | null {
   const key = gapAnswerKey(given);
-  return key !== "" && accepted.some((answer) => gapAnswerKey(answer) === key);
+  const sentence = given.replace(HINT, " ");
+  return (
+    answers.find((answer) => key !== "" && gapAnswerKey(answer) === key) ??
+    answers.find((answer) => sentencesMatch(given, answer)) ??
+    answers.find((answer) => filledSentences(prompt, answer).some((filled) => sentencesMatch(sentence, filled))) ??
+    null
+  );
 }
 
 /**
@@ -232,13 +266,18 @@ export function orderKey(order: readonly string[]): string {
   return order.map(orderPieceKey).join(" ");
 }
 
+/** The right order of a word order Grammar Exercise that `given` reads as, compared as sentencesMatch does, or null when it is wrong. */
+export function matchedOrder(given: readonly string[], orders: readonly string[][]): string[] | null {
+  return orders.find((order) => sentencesMatch(given.join(" "), order.join(" "))) ?? null;
+}
+
 /** Whether `order` uses every piece of `pieces` once, as orderPieceKey compares them, and nothing else. */
 export function usesEveryPiece(order: readonly string[], pieces: readonly string[]): boolean {
   const keyed = (list: readonly string[]) => list.map(orderPieceKey).sort().join("\n");
   return order.length === pieces.length && keyed(order) === keyed(pieces);
 }
 
-/** The longest answer a Learner may type in a gap: a word or a short phrase, with room to spare. */
+/** The longest answer a Learner may type in a gap: the whole sentence, with room to spare. */
 export const GAP_ANSWER_MAX = 200;
 
 /** Whether `text` gives nothing to grade in a gap: it has no letter or digit. */
@@ -258,7 +297,8 @@ export function hasWords(text: string): boolean {
  * otherwise is a new kind; a new right option, or new words for it; a gap
  * answer no longer accepted; or word order pieces, or a right order of
  * them, changed or taken away. New text elsewhere, a new accepted gap
- * answer or a new right order keeps every answer given right as it was.
+ * answer or a new right order cancels nothing, and nor does writing one
+ * otherwise that sentencesMatch takes for the same.
  * Exercises are told apart by id, so moving one, or adding another,
  * cancels nothing.
  */
@@ -285,14 +325,16 @@ function scoresAlike(old: GrammarExerciseInput, next: GrammarExerciseInput): boo
   }
   if (old.kind === "gap") {
     if (next.kind !== "gap") return false;
-    const accepted = new Set(next.answers.map(gapAnswerKey));
-    return old.answers.every((answer) => accepted.has(gapAnswerKey(answer)));
+    return old.answers.every((answer) => next.answers.some((accepted) => sentenceCovers(accepted, answer)));
   }
   if (next.kind !== "order") return false;
   // Answers keep pieces by their place, so each must stay the piece it was.
-  const pieces = (list: readonly string[]) => list.map(orderPieceKey).filter(Boolean);
-  const [was, is] = [pieces(old.pieces), pieces(next.pieces)];
-  if (was.length !== is.length || was.some((piece, i) => piece !== is[i])) return false;
-  const right = new Set(next.orders.map((order) => orderKey(pieces(order))));
-  return old.orders.every((order) => right.has(orderKey(pieces(order))));
+  const [was, is] = [old, next].map(({ pieces }) => pieces.filter((piece) => piece.trim() !== ""));
+  if (was.length !== is.length || !was.every((piece, i) => sameOrCovered(is[i], piece))) return false;
+  return old.orders.every((order) => next.orders.some((right) => sameOrCovered(right.join(" "), order.join(" "))));
+}
+
+/** Whether `next` is right for all `old` was: sentenceCovers, or the same text when it has no words, as a dash alone. */
+function sameOrCovered(next: string, old: string): boolean {
+  return orderPieceKey(next) === orderPieceKey(old) || sentenceCovers(next, old);
 }
