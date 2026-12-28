@@ -169,7 +169,7 @@ Mức nhớ của một Card theo khoảng cách ôn hiện tại: bậc 1 dư�
 
 ## Studied Day (Ngày đã học)
 
-Một ngày (theo múi giờ của Learner) mà Learner đạt ít nhất một điều kiện: đã ôn ít nhất 10 lượt Card; đã ôn ít nhất 1 lượt và hết Card đến hạn hôm đó; hoặc đã học xong ít nhất một bài **Learn Session**. Luyện dịch, **Dictation**, **Grammar Lesson** và Luyện viết không tính.
+Một ngày (theo múi giờ của Learner) mà Learner đạt ít nhất một điều kiện: đã ôn ít nhất 10 lượt Card; đã ôn ít nhất 1 lượt và hết Card đến hạn hôm đó; hoặc đã học xong ít nhất một bài **Learn Session**. Luyện dịch, **Dictation**, mọi việc luyện ngữ pháp và Luyện viết không tính.
 
 ## Streak (Chuỗi ngày học)
 
@@ -177,7 +177,7 @@ Số Studied Day liên tiếp kết thúc ở hôm nay, hoặc ở hôm qua nế
 
 ## XP (Lá)
 
-Điểm thưởng một **Learner** nhận khi xong một đơn vị học trọn vẹn: mỗi Card đã chấm trong **Daily Review** (dừng giữa lượt vẫn giữ XP của các Card đã chấm), một bài **Learn Session**, một **Dictation Run** hay **Grammar Run** hoàn thành, một **Passage** dịch xong, hoặc một **Writing** hoàn thành. Trên giao diện gọi là "lá", vì linh vật con lười ăn lá. Số XP tương xứng với công sức của đơn vị đó. **Rating** không làm đổi số XP, nhưng câu Tự gõ đúng trong Dictation và **Grammar Exercise** trả lời đúng được thêm XP, vì app chấm chứ Learner không tự chấm; Rating đã hoàn tác thì không có XP. **Practice** và Word đánh dấu Biết rồi không có XP. Làm lại một Dictation Lesson, Grammar Lesson hay Passage đã hoàn thành trước đó, hay viết Writing mới cho một **Writing Prompt** đã hoàn thành, thì chỉ được một nửa XP; nộp lại trong cùng một Writing không có thêm XP. XP đã nhận không bao giờ bị trừ, kể cả khi nội dung đã học bị xoá hay ẩn.
+Điểm thưởng một **Learner** nhận khi xong một đơn vị học trọn vẹn: mỗi Card đã chấm trong **Daily Review** (dừng giữa lượt vẫn giữ XP của các Card đã chấm), một bài **Learn Session**, một **Dictation Run** hoàn thành, một **Grammar Run** hay **Mixed Grammar Run** xong, mỗi câu trả lời trong **Grammar Review**, một **Passage** dịch xong, hoặc một **Writing** hoàn thành. Trên giao diện gọi là "lá", vì linh vật con lười ăn lá. Số XP tương xứng với công sức của đơn vị đó. **Rating** không làm đổi số XP, nhưng câu Tự gõ đúng trong Dictation và **Grammar Exercise** trả lời đúng trong một lượt được thêm XP, vì app chấm chứ Learner không tự chấm; Rating đã hoàn tác thì không có XP. **Practice**, **Placement Test** và Word đánh dấu Biết rồi không có XP. Làm lại một Dictation Lesson hay Passage đã hoàn thành trước đó, làm Grammar Run từ lượt thứ hai của cùng một bài, làm Mixed Grammar Run, hay viết Writing mới cho một **Writing Prompt** đã hoàn thành, thì chỉ được một nửa XP; nộp lại trong cùng một Writing không có thêm XP. XP đã nhận không bao giờ bị trừ, kể cả khi nội dung đã học bị xoá hay ẩn.
 
 Mỗi Learner có hai con số:
 
@@ -190,7 +190,7 @@ _Tránh_: điểm, điểm kinh nghiệm.
 
 ## Study Time (Thời gian học)
 
-Tổng thời gian một **Learner** thực sự học trên các màn học toàn màn hình: **Daily Review**, **Learn Session**, **Practice**, học Word List, luyện dịch **Passage**, **Dictation**, **Grammar Lesson** và Luyện viết. Chỉ những giây tab đang hiện và Learner có thao tác trong 60 giây gần nhất mới được tính; để màn học mở rồi bỏ đi thì không tính. Được lưu theo ngày, theo múi giờ của Learner, và chỉ có từ ngày tính năng ra mắt (ADR 0011).
+Tổng thời gian một **Learner** thực sự học trên các màn học toàn màn hình: **Daily Review**, **Learn Session**, **Practice**, học Word List, luyện dịch **Passage**, **Dictation**, làm bài ngữ pháp (**Grammar Run**, **Grammar Review**, **Mixed Grammar Run**, **Placement Test**) và Luyện viết. Chỉ những giây tab đang hiện và Learner có thao tác trong 60 giây gần nhất mới được tính; để màn học mở rồi bỏ đi thì không tính. Được lưu theo ngày, theo múi giờ của Learner, và chỉ có từ ngày tính năng ra mắt (ADR 0011).
 
 ## Last Active (Hoạt động lần cuối)
 
@@ -294,21 +294,56 @@ Một quy tắc tiếng Anh nhỏ, học riêng được, ví dụ câu bị đ�
 
 ## Grammar Lesson (Bài ngữ pháp)
 
-Một bài học về một **Grammar Point**, hoặc vài Grammar Point gần nhau như câu điều kiện loại 1 và loại 2, ở một trình độ CEFR (A1, A2…), ví dụ "Câu bị động cơ bản" ở A2. Cùng một điểm ngữ pháp mà học ở nhiều trình độ thì là nhiều Grammar Lesson khác nhau. Mỗi bài gồm phần giải thích bằng tiếng Việt, các câu ví dụ có bản dịch và audio, rồi tới một chuỗi bài tập.
+Một bài học về một **Grammar Point**, hoặc vài Grammar Point gần nhau như câu điều kiện loại 1 và loại 2, ở một trình độ CEFR (A1, A2…), ví dụ "Câu bị động cơ bản" ở A2. Cùng một điểm ngữ pháp mà học ở nhiều trình độ thì là nhiều Grammar Lesson khác nhau. Mỗi bài gồm phần giải thích bằng tiếng Việt, các câu ví dụ có bản dịch và audio, và một ngân hàng câu bài tập (**Grammar Exercise**) để luyện.
 
-Các Grammar Lesson được sắp thành một lộ trình chung, dùng cho mọi **Learner** và không chia theo **Course** hay kỳ thi. Trong mỗi trình độ, bài đi theo thứ tự **Operator** đặt, nhưng Learner mở được bài nào cũng được, không phải học bài trước. Operator tự đặt tên bài, chọn Grammar Point bài dạy, soạn và đăng Grammar Lesson; bài chỉ đăng được khi mọi câu ví dụ có audio giọng Anh và giọng Mỹ. Grammar Lesson ở trạng thái nháp thì Learner không thấy; bài đã ẩn thì không còn hiện trong lộ trình, nhưng kết quả cũ của Learner vẫn giữ. Grammar Lesson không tạo **Card** (ADR 0013).
+Bài **hoàn thành** khi Learner có một **Grammar Run** đạt từ 70% số câu đúng, và hiện điểm cao nhất của Learner. Bài đã hoàn thành từ trước khi có ngưỡng này thì vẫn là hoàn thành.
+
+Bài **đã biết** khi Learner chưa hoàn thành bài nhưng đã chứng tỏ mình biết qua **Placement Test**. Bài đã biết không có điểm; Learner vẫn luyện được, và đạt từ 70% thì bài thành hoàn thành. Cả bài hoàn thành và bài đã biết đều tính vào tiến độ của trình độ. Learner không tự đánh dấu đã biết.
+
+Các Grammar Lesson được sắp thành một lộ trình chung, dùng cho mọi **Learner** và không chia theo **Course** hay kỳ thi. Trong mỗi trình độ, bài đi theo thứ tự **Operator** đặt, nhưng Learner mở được bài nào cũng được, không phải học bài trước. Operator tự đặt tên bài, chọn Grammar Point bài dạy, soạn và đăng Grammar Lesson; bài chỉ đăng được khi mọi câu ví dụ có audio giọng Anh và giọng Mỹ, và ngân hàng có đủ câu cho một lượt đầu tiên. Grammar Lesson ở trạng thái nháp thì Learner không thấy; bài đã ẩn thì không còn hiện trong lộ trình, nhưng kết quả cũ của Learner vẫn giữ. Grammar Lesson không tạo **Card** (ADR 0013).
 
 _Tránh_: gọi tắt là Lesson (dễ lẫn với bài trong **Learn Session** và **Dictation Lesson**).
 
 ## Grammar Exercise (Câu bài tập)
 
-Một câu hỏi trong **Grammar Lesson**, thuộc một trong ba dạng: **trắc nghiệm** (chọn một trong bốn), **điền vào chỗ trống** (gõ từ hoặc cụm từ) và **sắp xếp từ thành câu**. Mỗi Grammar Exercise có đáp án và một lời giải thích ngắn bằng tiếng Việt. Câu điền vào chỗ trống có thể có nhiều đáp án được chấp nhận, kể cả dạng viết tắt và dạng đầy đủ (*don't* / *do not*), vì bài kiểm tra ngữ pháp chứ không kiểm tra tai nghe. Câu sắp xếp từ thành câu cũng có thể có nhiều thứ tự đúng; dấu câu cuối câu có sẵn, Learner không phải xếp. Khi chấm, chữ hoa, khoảng trắng thừa và dấu câu cuối câu không tính.
+Một câu hỏi trong ngân hàng của một **Grammar Lesson**, gắn với một **Grammar Point** mà bài dạy và có độ khó từ 1 (dễ) đến 3 (khó). Mỗi câu có đáp án và một lời giải thích ngắn bằng tiếng Việt, và thuộc một trong tám dạng:
 
-Learner trả lời mỗi Grammar Exercise một lần, rồi thấy ngay đúng hay sai, đáp án và lời giải thích.
+- **Trắc nghiệm** — chọn một trong bốn đáp án.
+- **Điền từ** — viết dạng đúng của từ trong ngoặc.
+- **Sửa lỗi** — viết lại câu sai cho đúng.
+- **Sắp xếp từ** — xếp các từ thành câu; dấu câu cuối câu có sẵn.
+- **Viết lại câu** — viết lại câu theo yêu cầu.
+- **Điền đoạn văn** — điền nhiều chỗ trống trong một đoạn.
+- **Đúng hay sai** — xét một câu đúng hay sai, nếu sai thì sửa.
+- **Ghép vế** — ghép hai vế thành câu.
 
-## Grammar Run (Lần làm bài ngữ pháp)
+App tự chấm, không dùng AI: một câu có thể có nhiều đáp án được chấp nhận. Chữ hoa, dấu phẩy, dấu câu cuối câu và khoảng trắng thừa không tính; dạng viết tắt và dạng đầy đủ (*weren't* / *were not*) là một, vì bài kiểm tra ngữ pháp chứ không kiểm tra tai nghe. Câu Điền từ vẫn đúng khi Learner gõ lại cả câu. Điền đoạn văn và Ghép vế phải đúng hết mới được tính là đúng; ở dạng Đúng hay sai, câu sai phải sửa được mới tính là đúng.
 
-Một lần một **Learner** làm một **Grammar Lesson** từ đầu. Grammar Run **hoàn thành** khi mọi **Grammar Exercise** đã được trả lời, dù đúng hay sai; không có ngưỡng đạt. **Điểm** của Grammar Run là số câu đúng trên tổng số câu, và bài hiện điểm cao nhất của Learner. Bỏ dở thì lần sau làm tiếp từ chỗ đang dừng; làm lại cả bài là bắt đầu Grammar Run mới. Khi Operator thêm, xoá câu hay đổi đáp án đúng của bài, các Grammar Run chưa hoàn thành bị huỷ; Grammar Run đã hoàn thành giữ nguyên điểm.
+Learner trả lời mỗi Grammar Exercise một lần trong một **Grammar Run**, rồi thấy ngay đúng hay sai, đáp án và lời giải thích.
+
+## Grammar Run (Lượt luyện tập)
+
+Một lần một **Learner** làm 8 **Grammar Exercise** rút từ ngân hàng của một **Grammar Lesson**, xếp từ dễ đến khó. 8 câu được chốt lúc bắt đầu lượt; bỏ dở thì lần sau làm tiếp từ chỗ đang dừng. Lượt đầu tiên của Learner ở một bài chỉ có câu độ khó 1–2 thuộc các dạng Trắc nghiệm, Điền từ, Sắp xếp từ, Đúng hay sai và Ghép vế; các lượt sau có đủ ba độ khó và tám dạng. Câu chưa gặp được rút trước, rồi tới câu gặp lâu nhất.
+
+Lượt **xong** khi cả 8 câu đã được trả lời, dù đúng hay sai; câu sai không quay lại trong lượt. **Điểm** của lượt là số câu đúng trên tổng số câu. Khi Operator xoá hay đổi đáp án đúng của một trong 8 câu, lượt chưa xong có câu đó bị huỷ; lượt đã xong giữ nguyên điểm.
+
+_Tránh_: nói một lượt "hoàn thành" (lượt thì "xong", **Grammar Lesson** mới "hoàn thành").
+
+## Grammar Review (Ôn câu sai)
+
+Việc một **Learner** làm lại các **Grammar Exercise** mình từng trả lời sai trong **Grammar Run** hay **Mixed Grammar Run**. Câu sai quay lại vào ngày mai; mỗi lần đúng thì khoảng cách dài thêm, lần lượt 1, 3, 7 rồi 16 ngày, và đúng cả bốn lần thì câu **đã thuộc**, không quay lại nữa. Sai ở bất cứ đâu thì câu về lại mốc 1 ngày; trả lời đúng ngoài Grammar Review không đổi lịch. Mỗi lần ôn tối đa 8 câu, câu quá hạn lâu nhất trước. Câu bị Operator xoá thì rời khỏi Grammar Review.
+
+Grammar Review tách khỏi **Daily Review**: không có **Card**, không có **Rating** (ADR 0018).
+
+_Tránh_: Daily Review, Ôn tập (là ôn Card).
+
+## Mixed Grammar Run (Ôn tập trộn)
+
+Một lần một **Learner** làm 8 **Grammar Exercise** độ khó 2–3 về một nhóm **Grammar Point** dễ nhầm với nhau, ví dụ "Be hay do?". Câu lấy từ ngân hàng của các **Grammar Lesson** dạy những điểm đó, chia đều các điểm, và không cho biết câu thuộc điểm nào khi chưa trả lời. Các nhóm là một danh sách chung, mở được bất cứ lúc nào. Mỗi nhóm giữ điểm cao nhất của Learner, nhưng kết quả không làm Grammar Lesson nào hoàn thành.
+
+## Placement Test (Kiểm tra đầu vào)
+
+Bài kiểm tra cho một trình độ CEFR của lộ trình ngữ pháp, để **Learner** khỏi học lại bài mình đã biết. Mỗi **Grammar Lesson** của trình độ góp 2 câu độ khó 2. Đúng từ 80% số câu là **đạt**: các bài đúng cả 2 câu thành **đã biết**, bài còn sai vẫn phải học. Không đạt thì không bài nào thành đã biết. Làm lại được bất cứ lúc nào, với câu khác. Câu sai ở đây không vào **Grammar Review**, vì Learner có thể chưa học điểm đó. Trên giao diện, một trình độ của lộ trình còn gọi là "chặng".
 
 ## Accepted Spelling (Cách viết khác)
 
