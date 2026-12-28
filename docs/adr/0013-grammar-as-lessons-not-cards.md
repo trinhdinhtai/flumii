@@ -1,6 +1,6 @@
 # 13. Ngữ pháp là bài học riêng, không vào lịch ôn
 
-- Trạng thái: Accepted
+- Trạng thái: Accepted; phần ôn lại và các dạng bài tập được thay bởi ADR 0018
 - Ngày: 2026-12-15
 
 ## Bối cảnh
