@@ -1,5 +1,14 @@
+import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { explanationGroups, explanationSections, lessonFormula, lessonSummary } from "./grammar-text";
+import {
+  explanationGroups,
+  explanationSections,
+  gapParts,
+  lessonFormula,
+  lessonSummary,
+  matchedGapAnswer,
+  matchedOrder,
+} from "./grammar-text";
 
 const plain = (text: string) => [{ text, bold: false }];
 
@@ -165,5 +174,89 @@ describe("A Grammar Lesson's explanation", () => {
       { text: " + động từ", bold: false },
     ]);
     expect(lessonFormula("Không có công thức.")).toBeNull();
+  });
+});
+
+describe("Grading a gap Grammar Exercise", () => {
+  const exercise = { prompt: "Lan and Mai ___ at home, but Nam was. They were out. (be, phủ định)", answers: ["weren't"] };
+
+  it.each(["weren't", "WEREN’T", "were not", " were   not. "])("takes %j for weren't", (given) => {
+    expect(matchedGapAnswer(given, exercise)).toBe("weren't");
+  });
+
+  it.each([
+    ["the sentence", "Lan and Mai weren't at home, but Nam was."],
+    ["the sentence, its contraction in full and no comma", "lan and mai were not at home but Nam was"],
+    ["the whole prompt without its hint", "Lan and Mai weren't at home, but Nam was. They were out."],
+    ["the whole prompt with its hint", "Lan and Mai weren't at home, but Nam was. They were out. (be, phủ định)"],
+  ])("takes %s typed again with the answer in it", (_, given) => {
+    expect(matchedGapAnswer(given, exercise)).toBe("weren't");
+  });
+
+  it.each([
+    "were",
+    "wasn't",
+    "Lan and Mai were at home, but Nam was.",
+    "Lan and Mai weren't",
+    "Lan and Mai weren't at school, but Nam was.",
+    "They were out.",
+    "be, phủ định",
+    ".",
+  ])("does not take %j", (given) => {
+    expect(matchedGapAnswer(given, exercise)).toBeNull();
+  });
+
+  it("takes the sentence alone when another, or the one it is made from, comes before it", () => {
+    const after = { prompt: "Can your sister drive? No, she ___. (can, phủ định)", answers: ["can't"] };
+    expect(matchedGapAnswer("No, she cannot", after)).toBe("can't");
+    const reported = { prompt: '"I am tired." → Yesterday Lan said that she ___ tired. (be)', answers: ["was"] };
+    expect(matchedGapAnswer("Yesterday Lan said that she was tired.", reported)).toBe("was");
+  });
+
+  it("reads a contraction that joins the answer to the word before it", () => {
+    expect(matchedGapAnswer("She's finished.", { prompt: "She ___ finished.", answers: ["has"] })).toBe("has");
+    expect(matchedGapAnswer("She's finished.", { prompt: "She ___ finished.", answers: ["had"] })).toBeNull();
+  });
+
+  it("tells the accepted answer written most like what was typed", () => {
+    const both = { prompt: "She ___ here.", answers: ["isn't", "is not"] };
+    expect(matchedGapAnswer("Is not", both)).toBe("is not");
+    expect(matchedGapAnswer("Isn't", both)).toBe("isn't");
+  });
+});
+
+describe("Grading a word order Grammar Exercise", () => {
+  const orders = [["if", "it rains,", "we", "stay"], ["we", "stay", "if", "it rains,"]];
+
+  it("tells the right order given, whatever the letter case and commas, or none", () => {
+    expect(matchedOrder(["We", "stay", "if", "it rains"], orders)).toBe(orders[1]);
+    expect(matchedOrder(["it rains,", "if", "we", "stay"], orders)).toBeNull();
+  });
+});
+
+describe("The Grammar Exercises of content/grammar", () => {
+  type Exercise = { kind: string; prompt: string; answers: string[]; orders: string[][] };
+  const folder = new URL("../../../content/grammar/", import.meta.url);
+  const exercises = readdirSync(folder, { recursive: true, encoding: "utf8" })
+    .filter((name) => name.endsWith(".json"))
+    .flatMap((name) => JSON.parse(readFileSync(new URL(name.replaceAll("\\", "/"), folder), "utf8")).exercises as Exercise[]);
+  const gaps = exercises.filter(({ kind }) => kind === "gap");
+  const wordOrders = exercises.filter(({ kind }) => kind === "order");
+
+  it("take every answer of theirs, alone and in the sentence", () => {
+    expect(gaps.length).toBeGreaterThan(100);
+    for (const exercise of gaps) {
+      const { before, after } = gapParts(exercise.prompt)!;
+      for (const answer of exercise.answers) {
+        expect(matchedGapAnswer(answer, exercise)).toBe(answer);
+        const sentence = `${before}${answer}${after}`.replace(/\([^)]*\)/g, "");
+        expect(matchedGapAnswer(sentence, exercise), sentence).not.toBeNull();
+      }
+    }
+  });
+
+  it("take every right order of theirs", () => {
+    expect(wordOrders.length).toBeGreaterThan(50);
+    for (const { orders } of wordOrders) for (const order of orders) expect(matchedOrder(order, orders)).toBe(order);
   });
 });

@@ -444,10 +444,10 @@ export {
   GAP_ANSWER_MAX,
   exampleParts,
   exercisesCancellingRuns,
-  gapAnswerKey,
   gapParts,
   isGapAnswerBlank,
-  orderKey,
+  matchedGapAnswer,
+  matchedOrder,
 } from "./grammar-text";
 export type { ExamplePart } from "./grammar-text";
 export type {

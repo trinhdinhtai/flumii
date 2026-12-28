@@ -4,7 +4,7 @@ import * as schema from "@flumii/db/schema";
 import type { GrammarAnswerRow, GrammarExerciseDataRow } from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
-import { gapAnswerMatches, isGapAnswerBlank, orderKey } from "./grammar-text";
+import { isGapAnswerBlank, matchedGapAnswer, matchedOrder } from "./grammar-text";
 import { grammarRunXp } from "./xp-rules";
 
 /**
@@ -244,14 +244,14 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         const exercises = await readRunExercises(tx, run.exerciseIds);
         const exercise = exercises.find(({ id }) => id === exerciseId);
         if (!exercise) throw new Error(`No Grammar Exercise "${exerciseId}" in this Grammar Run`);
-        const { data, explanation } = exercise;
+        const { prompt, data, explanation } = exercise;
         let saving: { answer: GrammarAnswerRow; right: boolean };
         let result: GrammarAnswered;
         if (data.kind === "gap") {
           if (answer.kind !== "gap") throw new GrammarAnswerKindError(answer.kind, data.kind);
           const given = tidyLine(answer.text);
           if (isGapAnswerBlank(given)) throw new Error("A gap Grammar Exercise cannot be answered blank");
-          const right = gapAnswerMatches(given, data.answers);
+          const right = matchedGapAnswer(given, { prompt, answers: data.answers }) !== null;
           saving = { answer: { kind: "gap", text: given }, right };
           result = { given, right, answers: data.answers, explanation };
         } else if (data.kind === "order") {
@@ -374,8 +374,7 @@ function unsolvedShuffle(data: OrderData): number[] {
 
 /** Whether `pieces`, as texts, read as one of the right orders of a word order exercise. */
 function isRightOrder(data: OrderData, pieces: string[]): boolean {
-  const key = orderKey(pieces);
-  return data.orders.some((order) => orderKey(order) === key);
+  return matchedOrder(pieces, data.orders) !== null;
 }
 
 type OrderData = Extract<GrammarExerciseDataRow, { kind: "order" }>;

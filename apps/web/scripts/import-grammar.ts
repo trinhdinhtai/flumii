@@ -23,7 +23,7 @@
  *     "examples": [{ "english": "I **am** a student.", "vietnamese": "Tôi là học sinh." }],
  *     "exercises": [
  *       { "kind": "choice", "prompt": "She ___ happy.", "options": ["is", "are", "am", "be"], "answer": 0, "explanation": "…" },
- *       { "kind": "gap", "prompt": "They ___ late.", "answers": ["aren't", "are not"], "explanation": "…" },
+ *       { "kind": "gap", "prompt": "They ___ late.", "answers": ["aren't"], "explanation": "…" },
  *       { "kind": "order", "prompt": "Bạn có mệt không?", "orders": [["are", "you", "tired"]], "end": "?", "explanation": "…" }
  *     ]
  *   }
