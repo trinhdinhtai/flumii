@@ -34,6 +34,27 @@ let context: AudioContext | undefined;
 let haptics: WebHaptics | undefined;
 
 /**
+ * Readies the tones while the Learner is tapping or pressing a key, for an
+ * answer whose sound plays only once the server has graded it: Safari lets
+ * no sound begin after the tap is over.
+ */
+export function readyFeedback() {
+  if (!soundOn()) return;
+  try {
+    runningContext();
+  } catch {
+    // No Web Audio here.
+  }
+}
+
+/** The shared audio context, made if need be and told to run. */
+function runningContext(): AudioContext {
+  context ??= new AudioContext();
+  if (context.state === "suspended") void context.resume();
+  return context;
+}
+
+/**
  * Taps a phone for `sound`, on Android with the Vibration API and on iOS
  * through the tap of a switch control, then plays it unless the Learner
  * turned sounds off. A browser that can do neither stays still and silent.
@@ -47,8 +68,7 @@ export function playFeedback(sound: FeedbackSound) {
   }
   if (!soundOn()) return;
   try {
-    context ??= new AudioContext();
-    if (context.state === "suspended") void context.resume();
+    const context = runningContext();
     const now = context.currentTime;
     for (const [frequency, start, length] of NOTES[sound]) {
       const oscillator = context.createOscillator();
