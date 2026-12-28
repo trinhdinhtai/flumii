@@ -36,7 +36,7 @@ Với dạng viết tắt, tô cả cụm: viết `**I'm**`, `**It's**`, `**I'm 
 
 ## Bài tập
 
-Mỗi bài 10 câu, từ dễ tới khó: 4 trắc nghiệm, 4 điền vào chỗ trống, 2 sắp xếp. Chỉ hỏi điều bài đã dạy, và có câu cho từng lỗi hay gặp.
+Bài tập của bài là một ngân hàng câu; mỗi lượt luyện tập rút 8 câu từ đó, từ dễ tới khó, nên thứ tự câu trong file không quan trọng. Nên có 40 câu: 15 câu độ khó 1, 15 câu độ khó 2, 10 câu độ khó 3. Bài chỉ đăng được khi có ít nhất 8 câu độ khó 1 hoặc 2 thuộc các dạng của lượt đầu; ba dạng dưới đây đều thuộc. Chỉ hỏi điều bài đã dạy, và có câu cho từng lỗi hay gặp.
 
 - **Trắc nghiệm** (`choice`): bốn lựa chọn, `answer` là vị trí của lựa chọn đúng, tính từ 0. Lựa chọn sai lấy từ lỗi người Việt hay mắc. Chỉ một lựa chọn được đúng.
 - **Điền vào chỗ trống** (`gap`): đúng một chỗ `___`. Cho từ gốc trong ngoặc khi cần chia, như `(work)`. `answers` ghi mọi đáp án đúng. Dạng viết tắt và dạng đầy đủ là một, nên chỉ cần ghi một trong hai; câu mà đảo vị trí khi viết đầy đủ (`Isn't she` / `Is she not`) thì ghi cả hai. Phần trong ngoặc đơn không tính vào câu khi Learner gõ lại cả câu.
