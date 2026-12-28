@@ -1,14 +1,18 @@
-import { and, eq, sql } from "drizzle-orm";
+import { eq } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps } from ".";
 import { tidyTitle } from "./content-text";
 import type { ContentFile } from "./curated-deck-file";
 import {
   checkExercises,
-  checkPoints,
+  EXERCISE_DIFFICULTIES,
+  exerciseKey,
+  givePoints,
   GRAMMAR_LEVELS,
   GrammarExerciseError,
   grammarLessonEditing,
+  mergeExercises,
+  type GrammarExerciseDifficulty,
   type GrammarExerciseInput,
   type GrammarLevel,
   type GrammarPublishBlocker,
@@ -30,8 +34,15 @@ export type GrammarImportSummary = {
   created: string[];
   /** Lessons it already had whose explanation it replaced. */
   updated: string[];
-  /** Lessons it already had, with no exercises until it added theirs. */
+  /** Lessons it already had that it gave exercises of their files they lacked. */
   exercisesAdded: string[];
+  /** Lessons it already had with exercises it gave the difficulty or Grammar Point of their files. */
+  exercisesUpdated: string[];
+  /**
+   * Lessons it already had that do not teach these `points` of their files: exercises
+   * about them the lesson lacked were left out, and those it had keep their own point.
+   */
+  pointsNotTaught: { lesson: string; points: string[] }[];
   /** Lessons it already had, teaching no Grammar Point until it added those of their files. */
   pointsAdded: string[];
   /** Lessons it published, new or left as drafts by an earlier run. */
@@ -62,32 +73,48 @@ function isTextList(value: unknown): value is string[] {
 }
 
 /**
- * A Grammar Exercise as a file writes it, or null with what is wrong told
- * to `problem`. A word order one gives only its right orders: its pieces
+ * A Grammar Exercise as a file of a lesson teaching `points` writes it, or
+ * null with what is wrong told to `problem`. Its difficulty and Grammar
+ * Point may be left out. A word order one gives only its right orders: its pieces
  * are those of the first, and it ends in a full stop unless `end` says otherwise.
  */
-function parseExercise(value: unknown, problem: (path: string, message: string) => void): GrammarExerciseInput | null {
+function parseExercise(
+  value: unknown,
+  points: readonly string[],
+  problem: (path: string, message: string) => void,
+): GrammarExerciseInput | null {
   if (!isObject(value)) {
     problem("", "must be an object");
     return null;
   }
-  const { kind, prompt, explanation, options, answer, answers, orders, end = "." } = value;
+  const { kind, prompt, explanation, difficulty, point, options, answer, answers, orders, end = "." } = value;
   if (!isText(prompt)) return problem(".prompt", "must not be blank"), null;
   if (!isText(explanation)) return problem(".explanation", "must not be blank"), null;
+  const rightDifficulty = difficulty === undefined || EXERCISE_DIFFICULTIES.includes(difficulty as GrammarExerciseDifficulty);
+  const rightPoint = point === undefined || points.includes(point as string);
+  if (!rightDifficulty) problem(".difficulty", "must be 1, 2 or 3");
+  if (!rightPoint) problem(".point", "must be one of the points of the lesson");
+  if (!rightDifficulty || !rightPoint) return null;
+  const shared = {
+    prompt,
+    explanation,
+    difficulty: difficulty as GrammarExerciseDifficulty | undefined,
+    point: point as string | undefined,
+  };
   switch (kind) {
     case "choice":
       if (!isTextList(options)) return problem(".options", "must be a list of texts"), null;
       if (typeof answer !== "number") return problem(".answer", "must be the index of the right option"), null;
-      return { kind, prompt, explanation, options, answer };
+      return { ...shared, kind, options, answer };
     case "gap":
       if (!isTextList(answers)) return problem(".answers", "must be a list of texts"), null;
-      return { kind, prompt, explanation, answers };
+      return { ...shared, kind, answers };
     case "order":
       if (!Array.isArray(orders) || orders.length === 0 || !orders.every(isTextList)) {
         return problem(".orders", "must be a list of at least one list of texts"), null;
       }
       if (typeof end !== "string") return problem(".end", "must be a text"), null;
-      return { kind, prompt, explanation, pieces: orders[0], orders, end };
+      return { ...shared, kind, pieces: orders[0], orders, end };
     default:
       return problem(".kind", "must be one of choice, gap, order"), null;
   }
@@ -129,8 +156,17 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
     if (!Array.isArray(exercises)) {
       problem("exercises", "must be a list");
     } else {
+      const taught = isTextList(points) ? points : [];
+      const places = new Map<string, number>();
       exercises.forEach((value, i) => {
-        const exercise = parseExercise(value, (path, message) => problem(`exercises[${i}]${path}`, message));
+        // Told apart by kind and prompt when imported again, no two may have both alike.
+        if (isObject(value) && isText(value.prompt)) {
+          const key = exerciseKey(value as Pick<GrammarExerciseInput, "kind" | "prompt">);
+          const same = places.get(key);
+          if (same !== undefined) return problem(`exercises[${i}]`, `has the kind and prompt of exercises[${same}]`);
+          places.set(key, i);
+        }
+        const exercise = parseExercise(value, taught, (path, message) => problem(`exercises[${i}]${path}`, message));
         if (exercise) parsed.push(exercise);
       });
       // Only when every one parsed, so that positions are those of the file.
@@ -170,8 +206,11 @@ export function grammarImport(deps: CoreDeps) {
      * published or hidden are otherwise left as they are, unless `update`
      * is set: then every lesson already there gets the
      * explanation of its file, over any change an Operator made to it, and
-     * keeps its examples. One with no exercises yet also gets those of its
-     * file; one that has some keeps them, so no Grammar Run is cancelled.
+     * keeps its examples. It also gets the exercises of its file it lacks,
+     * and those it has get the difficulty and Grammar Point the file gives
+     * them; none is reworded or removed, so no Grammar Run is cancelled. An
+     * exercise is known by its kind and prompt, so one whose prompt an
+     * Operator changed is added again.
      * Throws GrammarImportValidationError, with nothing imported, when any
      * file is wrong.
      */
@@ -184,7 +223,7 @@ export function grammarImport(deps: CoreDeps) {
       if (problems.length > 0) throw new GrammarImportValidationError(problems);
 
       const editing = grammarLessonEditing(deps);
-      const summary: GrammarImportSummary = { created: [], updated: [], exercisesAdded: [], pointsAdded: [], published: [], unpublished: [] };
+      const summary: GrammarImportSummary = { created: [], updated: [], exercisesAdded: [], exercisesUpdated: [], pointsNotTaught: [], pointsAdded: [], published: [], unpublished: [] };
       // Lowercased here, not by the database: under its "C" collation lower()
       // leaves "Đ" as it is.
       const existing = new Map(
@@ -211,25 +250,18 @@ export function grammarImport(deps: CoreDeps) {
           await editing.saveGrammarLesson(id, lesson);
           summary.created.push(name);
           found = { id, title, level: lesson.level, state: "draft", explanation };
-        } else if (lesson.points.length > 0) {
-          // Only while it has none, checked as it is written, so points an Operator is saving are not lost.
-          const given = await db
-            .update(schema.grammarLesson)
-            .set({ points: checkPoints(lesson.points) })
-            .where(and(eq(schema.grammarLesson.id, found.id), sql`cardinality(${schema.grammarLesson.points}) = 0`))
-            .returning({ id: schema.grammarLesson.id });
-          if (given.length > 0) summary.pointsAdded.push(name);
+        } else if (lesson.points.length > 0 && (await givePoints(db, found.id, lesson.points))) {
+          summary.pointsAdded.push(name);
         }
         if (update && found.explanation !== explanation) {
           await db.update(schema.grammarLesson).set({ explanation }).where(eq(schema.grammarLesson.id, found.id));
           summary.updated.push(name);
         }
         if (update && lesson.exercises.length > 0) {
-          const saved = await editing.getGrammarLesson(found.id);
-          if (saved && saved.exercises.length === 0) {
-            await editing.saveGrammarLesson(found.id, { ...saved, exercises: lesson.exercises });
-            summary.exercisesAdded.push(name);
-          }
+          const { added, updated, untaught } = await mergeExercises(db, found.id, lesson.exercises);
+          if (added > 0) summary.exercisesAdded.push(name);
+          if (updated > 0) summary.exercisesUpdated.push(name);
+          if (untaught.length > 0) summary.pointsNotTaught.push({ lesson: name, points: untaught });
         }
         if (found.state !== "draft") continue;
         if (deps.wordAudio) await editing.generateGrammarAudio(found.id);

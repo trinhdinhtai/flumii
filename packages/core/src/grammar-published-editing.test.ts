@@ -110,14 +110,16 @@ describe("Editing a published Grammar Lesson", () => {
   });
 
   it("changes the Grammar Points it teaches and keeps the Learner's run under way", async () => {
-    const { save, kept, operator, id } = await withRunUnderWay();
+    const { saved, save, kept, operator, id } = await withRunUnderWay();
     const points = async () => (await operator.getGrammarLesson(id))!.points;
 
     await save({ points: ["to-be", "personal-pronouns", "to-be"] });
     expect(await points()).toEqual(["to-be", "personal-pronouns"]);
-    await save({ points: ["personal-pronouns"] });
+    // Its exercises are about the first point, which it may then not stop teaching.
+    const about = (point: string | null) => saved().then((all) => all.map((exercise) => ({ ...exercise, point })));
+    await save({ points: ["personal-pronouns"], exercises: await about("personal-pronouns") });
     expect(await points()).toEqual(["personal-pronouns"]);
-    await save({ points: [] });
+    await save({ points: [], exercises: await about(null) });
     expect(await points()).toEqual([]);
 
     expect(await kept()).toBe(true);

@@ -7,6 +7,7 @@ import {
   GrammarExampleAudioError,
   GrammarExampleError,
   GrammarExerciseError,
+  GrammarExercisePointError,
   GrammarLessonIncompleteError,
   TtsNotConfiguredError,
   type GrammarLessonInput,
@@ -17,6 +18,7 @@ import {
   grammarBlockerMessage,
   grammarExerciseProblemMessage,
   isGrammarLevel,
+  untaughtPointMessage,
 } from "./labels";
 
 export type FormState = { error: string | null };
@@ -60,6 +62,9 @@ export async function saveGrammarLessonAction(id: string, input: GrammarLessonIn
     }
     if (error instanceof GrammarExerciseError) {
       return { error: error.problems.map(grammarExerciseProblemMessage).join(" ") };
+    }
+    if (error instanceof GrammarExercisePointError) {
+      return { error: error.untaught.map(untaughtPointMessage).join(" ") };
     }
     if (error instanceof GrammarLessonIncompleteError) {
       const reasons = error.reasons.map(grammarBlockerMessage).join(" ");

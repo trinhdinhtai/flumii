@@ -937,6 +937,10 @@ export const grammarExercise = pgTable(
     prompt: text("prompt").notNull(),
     data: jsonb("data").$type<GrammarExerciseDataRow>().notNull(),
     explanation: text("explanation").notNull(),
+    /** How hard it is, from 1, easy, to 3, hard. */
+    difficulty: integer("difficulty").$type<1 | 2 | 3>().notNull().default(1),
+    /** The code of the Grammar Point it is about, one of those its lesson teaches; null while the lesson teaches none. */
+    point: text("point"),
   },
   (t) => [unique("grammar_exercise_lesson_id_position_unique").on(t.lessonId, t.position)],
 );

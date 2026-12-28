@@ -408,11 +408,13 @@ export { songLineClips, songStartProblems } from "./song-timing";
 export type { SongLineClip, SongStartProblem } from "./song-timing";
 export {
   CHOICE_OPTIONS,
+  EXERCISE_DIFFICULTIES,
   ORDER_PIECES_MIN,
   GRAMMAR_LEVELS,
   GrammarExampleAudioError,
   GrammarExampleError,
   GrammarExerciseError,
+  GrammarExercisePointError,
   GrammarLessonIncompleteError,
   GrammarLessonNotDraftError,
 } from "./grammar-lesson";
@@ -420,6 +422,7 @@ export type {
   GrammarChoiceInput,
   GrammarExample,
   GrammarExercise,
+  GrammarExerciseDifficulty,
   GrammarExerciseInput,
   GrammarGapInput,
   GrammarOrderInput,

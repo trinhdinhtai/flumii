@@ -1,25 +1,31 @@
 "use client";
 
-import { ArrowDown, ArrowUp, Plus, Trash2, X } from "lucide-react";
+import { useState } from "react";
+import { Plus, Trash2, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import {
   CHOICE_OPTIONS,
+  EXERCISE_DIFFICULTIES,
   type GrammarChoiceInput,
+  type GrammarExercise,
+  type GrammarExerciseDifficulty,
   type GrammarExerciseInput,
   type GrammarGapInput,
   type GrammarOrderInput,
 } from "@flumii/core";
+import { grammarPointLabel } from "../../grammar-point-options";
 import { IconButton } from "../../luyen-nghe/icon-button";
 
 /**
- * A Grammar Exercise being written; `key` keeps its row while exercises
- * move. A word order one keeps its pieces, and each right order, as one
+ * A Grammar Exercise being written; `key` keeps its row while others are
+ * added or removed. A word order one keeps its pieces, and each right order, as one
  * line with the pieces split by "/".
  */
-export type ExerciseRow = { key: number } & (
+export type ExerciseRow = { key: number; difficulty: GrammarExerciseDifficulty } & (
   | (GrammarChoiceInput & { options: string[] })
   | (GrammarGapInput & { answers: string[] })
   | (Omit<GrammarOrderInput, "pieces" | "orders"> & { pieces: string; orders: string[] })
@@ -42,20 +48,14 @@ let nextKey = 0;
 
 /** A new empty row of `kind`. */
 function emptyExerciseRow(kind: ExerciseRow["kind"]): ExerciseRow {
-  if (kind === "gap") return { kind, prompt: "", answers: [""], explanation: "", key: nextKey++ };
-  if (kind === "order") return { kind, prompt: "", pieces: "", end: ".", orders: [""], explanation: "", key: nextKey++ };
-  return {
-    kind,
-    prompt: "",
-    options: Array.from({ length: CHOICE_OPTIONS }, () => ""),
-    answer: 0,
-    explanation: "",
-    key: nextKey++,
-  };
+  const shared = { prompt: "", explanation: "", difficulty: EXERCISE_DIFFICULTIES[0], key: nextKey++ };
+  if (kind === "gap") return { ...shared, kind, answers: [""] };
+  if (kind === "order") return { ...shared, kind, pieces: "", end: ".", orders: [""] };
+  return { ...shared, kind, options: Array.from({ length: CHOICE_OPTIONS }, () => ""), answer: 0 };
 }
 
 /** A row for the saved `exercise`. */
-export function exerciseRow(exercise: GrammarExerciseInput): ExerciseRow {
+export function exerciseRow(exercise: GrammarExercise): ExerciseRow {
   if (exercise.kind === "choice") return { ...exercise, options: [...exercise.options], key: nextKey++ };
   if (exercise.kind === "order") {
     return { ...exercise, pieces: joinPieces(exercise.pieces), orders: exercise.orders.map(joinPieces), key: nextKey++ };
@@ -65,16 +65,13 @@ export function exerciseRow(exercise: GrammarExerciseInput): ExerciseRow {
 
 /** What `row` saves, with the id of the saved exercise it is, if any. */
 export function exerciseInput(row: ExerciseRow): GrammarExerciseInput {
-  if (row.kind === "choice") {
-    const { id, kind, prompt, options, answer, explanation } = row;
-    return { id, kind, prompt, options, answer, explanation };
-  }
+  const { id, prompt, explanation, difficulty, point } = row;
+  const shared = { id, prompt, explanation, difficulty, point };
+  if (row.kind === "choice") return { ...shared, kind: row.kind, options: row.options, answer: row.answer };
   if (row.kind === "order") {
-    const { id, kind, prompt, pieces, end, orders, explanation } = row;
-    return { id, kind, prompt, pieces: splitPieces(pieces), end, orders: orders.map(splitPieces), explanation };
+    return { ...shared, kind: row.kind, pieces: splitPieces(row.pieces), end: row.end, orders: row.orders.map(splitPieces) };
   }
-  const { id, kind, prompt, answers, explanation } = row;
-  return { id, kind, prompt, answers, explanation };
+  return { ...shared, kind: row.kind, answers: row.answers };
 }
 
 const OPTION_LETTERS = ["A", "B", "C", "D"];
@@ -84,6 +81,26 @@ const KIND_LABELS: Record<ExerciseRow["kind"], string> = {
   gap: "Điền vào chỗ trống",
   order: "Sắp xếp từ thành câu",
 };
+
+const KINDS = Object.keys(KIND_LABELS) as ExerciseRow["kind"][];
+
+const DIFFICULTY_LABELS: Record<GrammarExerciseDifficulty, string> = { 1: "1 – Dễ", 2: "2 – Vừa", 3: "3 – Khó" };
+
+const DIFFICULTY_ITEMS = EXERCISE_DIFFICULTIES.map((value) => ({ value, label: DIFFICULTY_LABELS[value] }));
+
+/** What a filter is set to while it lets every exercise through. */
+const ANY = "any";
+
+type Item<Value> = { value: Value; label: string };
+
+const DIFFICULTY_FILTER_ITEMS: Item<GrammarExerciseDifficulty | typeof ANY>[] = [
+  { value: ANY, label: "Mọi độ khó" },
+  ...DIFFICULTY_ITEMS,
+];
+const KIND_FILTER_ITEMS: Item<ExerciseRow["kind"] | typeof ANY>[] = [
+  { value: ANY, label: "Mọi dạng" },
+  ...KINDS.map((value) => ({ value, label: KIND_LABELS[value] })),
+];
 
 const PROMPT_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
   choice: "She ___ a teacher.",
@@ -101,23 +118,42 @@ const EXPLANATION_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
  * The Grammar Exercises of a lesson, each a prompt, its answer and why it
  * is right: four options with the right one picked; a gap with every
  * answer accepted in it; or pieces to put in order, with every right
- * order. Saved with the rest of the lesson.
+ * order. Each has a difficulty and one of the `points` the lesson teaches.
+ * The list can be narrowed to one difficulty or kind. Saved with the rest
+ * of the lesson.
  */
 export function ExerciseEditor({
   rows,
+  points,
   disabled,
   onChange,
 }: {
   rows: ExerciseRow[];
+  points: string[];
   disabled: boolean;
   onChange: (rows: ExerciseRow[]) => void;
 }) {
-  const change = (next: ExerciseRow) => onChange(rows.map((row) => (row.key === next.key ? next : row)));
-  const move = (from: number, to: number) => {
-    const next = [...rows];
-    const [row] = next.splice(from, 1);
-    next.splice(to, 0, row);
-    onChange(next);
+  const [difficulty, setDifficulty] = useState<GrammarExerciseDifficulty | typeof ANY>(ANY);
+  const [kind, setKind] = useState<ExerciseRow["kind"] | typeof ANY>(ANY);
+  // Exercises written since the filters were set stay in view, even once they do not match.
+  const [kept, setKept] = useState<ReadonlySet<number>>(new Set());
+  const keep = (key: number) => setKept((all) => new Set(all).add(key));
+  const shown = rows
+    .map((row, index) => ({ row, index }))
+    .filter(
+      ({ row }) =>
+        kept.has(row.key) ||
+        ((difficulty === ANY || row.difficulty === difficulty) && (kind === ANY || row.kind === kind)),
+    );
+
+  const change = (next: ExerciseRow) => {
+    keep(next.key);
+    onChange(rows.map((row) => (row.key === next.key ? next : row)));
+  };
+  const add = (newKind: ExerciseRow["kind"]) => {
+    const row = emptyExerciseRow(newKind);
+    keep(row.key);
+    onChange([...rows, row]);
   };
 
   return (
@@ -136,9 +172,37 @@ export function ExerciseEditor({
           thứ tự dùng đúng đủ các mảnh. Người học thấy các mảnh theo thứ tự xáo trộn; khi chấm không tính chữ hoa và dấu phẩy.
         </p>
       </div>
-      {rows.length === 0 && <p className="text-sm text-muted-foreground">Bài chưa có câu bài tập nào.</p>}
+      {rows.length === 0 ? (
+        <p className="text-sm text-muted-foreground">Bài chưa có câu bài tập nào.</p>
+      ) : (
+        <div className="flex flex-wrap items-center gap-3">
+          <ItemSelect
+            label="Lọc theo độ khó"
+            className="w-40"
+            items={DIFFICULTY_FILTER_ITEMS}
+            value={difficulty}
+            onChange={(value) => {
+              setDifficulty(value);
+              setKept(new Set());
+            }}
+          />
+          <ItemSelect
+            label="Lọc theo dạng câu"
+            className="w-52"
+            items={KIND_FILTER_ITEMS}
+            value={kind}
+            onChange={(value) => {
+              setKind(value);
+              setKept(new Set());
+            }}
+          />
+          <p aria-live="polite" className="text-sm text-muted-foreground">
+            {shown.length === 0 ? "Không có câu nào khớp." : `Hiện ${shown.length}/${rows.length} câu.`}
+          </p>
+        </div>
+      )}
       <ol className="flex flex-col gap-3">
-        {rows.map((row, index) => {
+        {shown.map(({ row, index }) => {
           const id = `exercise-${row.key}`;
           return (
             <li key={row.key} className="flex flex-col gap-3 rounded-xl bg-card p-4 ring-1 ring-foreground/10">
@@ -147,22 +211,6 @@ export function ExerciseEditor({
                   Câu {index + 1}: {KIND_LABELS[row.kind]}
                 </span>
                 <IconButton
-                  label={`Đưa câu bài tập ${index + 1} lên`}
-                  hint="Đưa lên"
-                  disabled={disabled || index === 0}
-                  onClick={() => move(index, index - 1)}
-                >
-                  <ArrowUp />
-                </IconButton>
-                <IconButton
-                  label={`Đưa câu bài tập ${index + 1} xuống`}
-                  hint="Đưa xuống"
-                  disabled={disabled || index === rows.length - 1}
-                  onClick={() => move(index, index + 1)}
-                >
-                  <ArrowDown />
-                </IconButton>
-                <IconButton
                   label={`Xoá câu bài tập ${index + 1}`}
                   hint="Xoá câu"
                   disabled={disabled}
@@ -170,6 +218,26 @@ export function ExerciseEditor({
                 >
                   <Trash2 />
                 </IconButton>
+              </div>
+              <div className="grid gap-3 sm:grid-cols-[10rem_1fr]">
+                <div className="flex flex-col gap-2">
+                  <Label htmlFor={`${id}-difficulty`}>Độ khó</Label>
+                  <ItemSelect
+                    id={`${id}-difficulty`}
+                    className="w-full"
+                    items={DIFFICULTY_ITEMS}
+                    value={row.difficulty}
+                    disabled={disabled}
+                    onChange={(value) => change({ ...row, difficulty: value })}
+                  />
+                </div>
+                <PointField
+                  id={`${id}-point`}
+                  value={row.point ?? points[0] ?? null}
+                  points={points}
+                  disabled={disabled}
+                  onChange={(point) => change({ ...row, point })}
+                />
               </div>
               <div className="flex flex-col gap-2">
                 <Label htmlFor={`${id}-prompt`}>Đề</Label>
@@ -203,12 +271,12 @@ export function ExerciseEditor({
           type="button"
           variant="outline"
           disabled={disabled}
-          onClick={() => onChange([...rows, emptyExerciseRow("choice")])}
+          onClick={() => add("choice")}
         >
           <Plus />
           Thêm câu trắc nghiệm
         </Button>
-        <Button type="button" variant="outline" disabled={disabled} onClick={() => onChange([...rows, emptyExerciseRow("gap")])}>
+        <Button type="button" variant="outline" disabled={disabled} onClick={() => add("gap")}>
           <Plus />
           Thêm câu điền
         </Button>
@@ -216,13 +284,93 @@ export function ExerciseEditor({
           type="button"
           variant="outline"
           disabled={disabled}
-          onClick={() => onChange([...rows, emptyExerciseRow("order")])}
+          onClick={() => add("order")}
         >
           <Plus />
           Thêm câu sắp xếp
         </Button>
       </div>
     </section>
+  );
+}
+
+/** One of `items` to pick, named by `label` when no Label has its `id`. */
+function ItemSelect<Value extends string | number>({
+  id,
+  label,
+  className,
+  items,
+  value,
+  disabled,
+  onChange,
+}: {
+  id?: string;
+  label?: string;
+  className: string;
+  items: Item<Value>[];
+  value: Value;
+  disabled?: boolean;
+  onChange: (value: Value) => void;
+}) {
+  return (
+    <Select<Value> items={items} value={value} disabled={disabled} onValueChange={(next) => next !== null && onChange(next)}>
+      <SelectTrigger id={id} aria-label={label} className={className}>
+        <SelectValue />
+      </SelectTrigger>
+      <SelectContent>
+        {items.map((item) => (
+          <SelectItem key={item.value} value={item.value}>
+            {item.label}
+          </SelectItem>
+        ))}
+      </SelectContent>
+    </Select>
+  );
+}
+
+/** Which of the `points` the lesson teaches an exercise is about. One taken off the lesson still shows, as wrong. */
+function PointField({
+  id,
+  value,
+  points,
+  disabled,
+  onChange,
+}: {
+  id: string;
+  value: string | null;
+  points: string[];
+  disabled: boolean;
+  onChange: (point: string) => void;
+}) {
+  const untaught = value !== null && !points.includes(value);
+  return (
+    <div className="flex min-w-0 flex-col gap-2">
+      <Label htmlFor={id}>Điểm ngữ pháp</Label>
+      <Select value={value} disabled={disabled || points.length === 0} onValueChange={(point) => point && onChange(point)}>
+        <SelectTrigger
+          id={id}
+          className="w-full"
+          aria-invalid={untaught || undefined}
+          aria-describedby={untaught ? `${id}-untaught` : undefined}
+        >
+          <SelectValue>
+            {(point: string | null) => (point === null ? "Chọn điểm bài dạy ở đầu trang trước" : grammarPointLabel(point))}
+          </SelectValue>
+        </SelectTrigger>
+        <SelectContent>
+          {points.map((point) => (
+            <SelectItem key={point} value={point}>
+              {grammarPointLabel(point)}
+            </SelectItem>
+          ))}
+        </SelectContent>
+      </Select>
+      {untaught && (
+        <p id={`${id}-untaught`} className="text-sm text-destructive">
+          Bài không còn dạy điểm này. Chọn điểm khác, hoặc thêm lại điểm này vào bài.
+        </p>
+      )}
+    </div>
   );
 }
 

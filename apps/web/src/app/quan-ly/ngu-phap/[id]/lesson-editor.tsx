@@ -252,6 +252,7 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
 
       <ExerciseEditor
         rows={exercises}
+        points={points}
         disabled={pending}
         onChange={(next) => {
           setExercises(next);
@@ -261,11 +262,11 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
 
       {live && (
         <p className="text-sm text-muted-foreground">
-          Bài này đã đăng nên phải luôn đủ nội dung, kể cả khi đang ẩn. Thêm câu bài tập, đổi thứ tự câu, sửa đề,
-          lời giải thích hay lựa chọn sai, thêm đáp án được chấp nhận hay thứ tự đúng thì lượt dở của người học vẫn
-          giữ; câu mới chỉ có trong lượt bắt đầu sau đó. Xoá một câu, đổi hay bỏ đáp án đúng, thứ tự đúng hoặc mảnh
-          từ của câu thì chỉ các lượt dở có câu đó bị huỷ; lượt đã xong vẫn giữ điểm và lá. Câu ví dụ mới được tạo
-          audio ngay khi lưu.
+          Bài này đã đăng nên phải luôn đủ nội dung, kể cả khi đang ẩn. Thêm câu bài tập, đổi độ khó hay điểm ngữ
+          pháp, sửa đề, lời giải thích hay lựa chọn sai, thêm đáp án được chấp nhận hay thứ tự đúng thì lượt dở của
+          người học vẫn giữ; câu mới chỉ có trong lượt bắt đầu sau đó. Xoá một câu, đổi hay bỏ đáp án đúng, thứ tự
+          đúng hoặc mảnh từ của câu thì chỉ các lượt dở có câu đó bị huỷ; lượt đã xong vẫn giữ điểm và lá. Câu ví dụ
+          mới được tạo audio ngay khi lưu.
         </p>
       )}
 
