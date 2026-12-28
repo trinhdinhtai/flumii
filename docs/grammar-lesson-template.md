@@ -36,11 +36,22 @@ Với dạng viết tắt, tô cả cụm: viết `**I'm**`, `**It's**`, `**I'm 
 
 ## Bài tập
 
-Bài tập của bài là một ngân hàng câu; mỗi lượt luyện tập rút 8 câu từ đó, từ dễ tới khó, nên thứ tự câu trong file không quan trọng. Nên có 40 câu: 15 câu độ khó 1, 15 câu độ khó 2, 10 câu độ khó 3. Bài chỉ đăng được khi có ít nhất 8 câu độ khó 1 hoặc 2 thuộc các dạng của lượt đầu; ba dạng dưới đây đều thuộc. Chỉ hỏi điều bài đã dạy, và có câu cho từng lỗi hay gặp.
+Bài tập của bài là một ngân hàng câu; mỗi lượt luyện tập rút 8 câu từ đó, từ dễ tới khó, nên thứ tự câu trong file không quan trọng. Nên có 40 câu: 15 câu độ khó 1, 15 câu độ khó 2, 10 câu độ khó 3. Bài chỉ đăng được khi có ít nhất 8 câu độ khó 1 hoặc 2 thuộc các dạng của lượt đầu; trong các dạng dưới đây, Trắc nghiệm, Điền vào chỗ trống và Sắp xếp thuộc lượt đầu, còn Sửa lỗi và Viết lại câu chỉ có từ lượt thứ hai. Chỉ hỏi điều bài đã dạy, và có câu cho từng lỗi hay gặp.
 
 - **Trắc nghiệm** (`choice`): bốn lựa chọn, `answer` là vị trí của lựa chọn đúng, tính từ 0. Lựa chọn sai lấy từ lỗi người Việt hay mắc. Chỉ một lựa chọn được đúng.
 - **Điền vào chỗ trống** (`gap`): đúng một chỗ `___`. Cho từ gốc trong ngoặc khi cần chia, như `(work)`. `answers` ghi mọi đáp án đúng. Dạng viết tắt và dạng đầy đủ là một, nên chỉ cần ghi một trong hai; câu mà đảo vị trí khi viết đầy đủ (`Isn't she` / `Is she not`) thì ghi cả hai. Phần trong ngoặc đơn không tính vào câu khi Learner gõ lại cả câu.
 - **Sắp xếp** (`order`): `prompt` là nghĩa tiếng Việt. `orders` ghi mọi thứ tự đúng; các mảnh viết thường, trừ I và tên riêng.
+- **Sửa lỗi** (`correction`): `prompt` là một câu sai, lấy từ lỗi người Việt hay mắc. `answers` ghi mọi câu đúng, câu đầu tiên là câu hiện cho Learner. Learner gõ lại cả câu.
+- **Viết lại câu** (`rewrite`): `prompt` là câu gốc, `instruction` là yêu cầu bằng tiếng Việt, `answers` ghi mọi câu đúng. Yêu cầu phải đủ chặt để chỉ có vài cách viết đúng, ví dụ "Bắt đầu bằng If".
+
+Khi chấm hai dạng này, app không tính chữ hoa, dấu phẩy, dấu câu cuối câu, khoảng trắng thừa và dạng viết tắt. Vì vậy câu trong đề phải khác mọi câu đúng ở điểm khác, nếu không thì file bị báo lỗi `prompt-accepted`: lỗi dấu phẩy chỉ hỏi được bằng trắc nghiệm.
+
+Trong `answers` của hai dạng này, viết đầy đủ *is*, *has*, *had*, *would*, không viết *'s*, *'d*: *'s* được hiểu là cả *is* lẫn *has*, nên ghi `She's very tall.` thì `She has very tall.` cũng được tính đúng. Ghi `She is very tall.` thì `She's very tall.` vẫn đúng.
+
+```json
+{ "kind": "correction", "prompt": "She very tall.", "answers": ["She is very tall."], "explanation": "Trước tính từ cần có to be." }
+{ "kind": "rewrite", "prompt": "Study hard or you will fail.", "instruction": "Bắt đầu bằng If.", "answers": ["If you don't study hard, you will fail."], "explanation": "Điều kiện loại 1: If + hiện tại đơn, will + động từ." }
+```
 
 `explanation` nói vì sao đáp án đúng, một hai câu tiếng Việt.
 
@@ -49,7 +60,7 @@ Mỗi câu còn có hai giá trị, trong file hay trong trình soạn:
 - `difficulty`: độ khó 1 (dễ), 2 (vừa) hoặc 3 (khó). Câu mới không ghi thì là 1.
 - `point`: mã điểm ngữ pháp của câu, phải là một trong các `points` của bài. Câu mới không ghi thì là điểm đầu tiên của bài.
 
-Khi nạp lại với `--update`, một câu được nhận ra bằng dạng và đề (`prompt`), nên trong một file không được có hai câu trùng cả hai. Câu đã có chỉ được đặt lại hai giá trị trên khi file có ghi; chữ của câu giữ nguyên và không câu nào bị xoá. Nếu Operator đã sửa đề hay xoá một câu thì câu trong file được coi là câu còn thiếu và được thêm vào. Bài trong app không dạy điểm mà câu trong file ghi thì câu mới không được thêm, câu đã có giữ điểm cũ, và script báo ra.
+Khi nạp lại với `--update`, một câu được nhận ra bằng dạng và đề (`prompt`), câu Viết lại thì thêm cả yêu cầu (`instruction`), nên trong một file không được có hai câu trùng hết các phần đó. Câu đã có chỉ được đặt lại hai giá trị trên khi file có ghi; chữ của câu giữ nguyên và không câu nào bị xoá. Nếu Operator đã sửa đề, sửa yêu cầu hay xoá một câu thì câu trong file được coi là câu còn thiếu và được thêm vào. Bài trong app không dạy điểm mà câu trong file ghi thì câu mới không được thêm, câu đã có giữ điểm cũ, và script báo ra.
 
 ## Ví dụ
 
