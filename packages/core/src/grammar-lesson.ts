@@ -8,10 +8,10 @@ import { fitsFirstRun, RUN_EXERCISES } from "./grammar-draw";
 import {
   exampleParts,
   exercisesCancellingRuns,
-  gapAnswerKey,
+  typedAnswerKey,
   gapCount,
   hasWords,
-  isGapAnswerBlank,
+  isTypedAnswerBlank,
   orderKey,
   spokenExample,
   tidyExplanation,
@@ -603,8 +603,8 @@ export function checkExercises(exercises: readonly GrammarExerciseInput[]): Gram
       // Alike as the Grammar Run compares them, two answers are one; the first written is kept.
       const keys = new Set<string>();
       const answers = exercise.answers.map(tidyLine).filter((answer) => {
-        const key = gapAnswerKey(answer);
-        if (isGapAnswerBlank(answer) || keys.has(key)) return false;
+        const key = typedAnswerKey(answer);
+        if (isTypedAnswerBlank(answer) || keys.has(key)) return false;
         keys.add(key);
         return true;
       });

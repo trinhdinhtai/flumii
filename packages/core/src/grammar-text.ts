@@ -200,13 +200,26 @@ export function gapParts(prompt: string): { before: string; after: string } | nu
 }
 
 /**
- * A gap answer as it is written: lowercase, curly apostrophes made
+ * A typed answer as it is written: lowercase, curly apostrophes made
  * straight, spaces collapsed, with no punctuation at its end. Two answers
  * alike in this form are written once. Grading is looser: see
- * matchedGapAnswer.
+ * matchedAnswer.
  */
-export function gapAnswerKey(text: string): string {
+export function typedAnswerKey(text: string): string {
   return orderPieceKey(text).replace(/[\s.,!?;:…]+$/u, "");
+}
+
+/**
+ * The one of `answers` that `given` is, compared as sentencesMatch does,
+ * or null when it is none. Of several, the one written like `given` comes first.
+ */
+export function matchedAnswer(given: string, answers: readonly string[]): string | null {
+  const key = typedAnswerKey(given);
+  return (
+    answers.find((answer) => key !== "" && typedAnswerKey(answer) === key) ??
+    answers.find((answer) => sentencesMatch(given, answer)) ??
+    null
+  );
 }
 
 /** A hint in a gap prompt, as "(be, phủ định)": no part of its sentence. */
@@ -237,11 +250,9 @@ export function matchedGapAnswer(
   given: string,
   { prompt, answers }: { prompt: string; answers: readonly string[] },
 ): string | null {
-  const key = gapAnswerKey(given);
   const sentence = given.replace(HINT, " ");
   return (
-    answers.find((answer) => key !== "" && gapAnswerKey(answer) === key) ??
-    answers.find((answer) => sentencesMatch(given, answer)) ??
+    matchedAnswer(given, answers) ??
     answers.find((answer) => filledSentences(prompt, answer).some((filled) => sentencesMatch(sentence, filled))) ??
     null
   );
@@ -277,11 +288,11 @@ export function usesEveryPiece(order: readonly string[], pieces: readonly string
   return order.length === pieces.length && keyed(order) === keyed(pieces);
 }
 
-/** The longest answer a Learner may type in a gap: the whole sentence, with room to spare. */
-export const GAP_ANSWER_MAX = 200;
+/** The longest answer a Learner may type: a whole sentence, with room to spare. */
+export const TYPED_ANSWER_MAX = 300;
 
-/** Whether `text` gives nothing to grade in a gap: it has no letter or digit. */
-export function isGapAnswerBlank(text: string): boolean {
+/** Whether `text`, typed as an answer, gives nothing to grade: it has no letter or digit. */
+export function isTypedAnswerBlank(text: string): boolean {
   return !hasWords(text);
 }
 

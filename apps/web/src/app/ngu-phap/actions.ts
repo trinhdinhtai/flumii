@@ -1,10 +1,10 @@
 "use server";
 
 import {
-  GAP_ANSWER_MAX,
+  TYPED_ANSWER_MAX,
   GrammarExerciseAnsweredError,
   GrammarRunCancelledError,
-  isGapAnswerBlank,
+  isTypedAnswerBlank,
   type GrammarAnswer,
   type GrammarAnswerResult,
 } from "@flumii/core";
@@ -26,7 +26,7 @@ export async function answerGrammarExerciseAction(
 ): Promise<AnswerGrammarExerciseState> {
   const { learner } = await requireLearner();
   if (!isUuid(runId) || !isUuid(exerciseId) || !isAnswer(answer)) throw new Error("Invalid Grammar Exercise answer");
-  if (answer.kind === "gap" && isGapAnswerBlank(answer.text)) {
+  if (answer.kind === "gap" && isTypedAnswerBlank(answer.text)) {
     return { ok: false, error: "Hãy gõ câu trả lời vào chỗ trống." };
   }
   try {
@@ -58,6 +58,6 @@ function isAnswer(answer: unknown): answer is GrammarAnswer {
   if (kind === "order") {
     return Array.isArray(pieces) && pieces.length <= ORDER_PIECES_MAX && pieces.every((i) => Number.isInteger(i));
   }
-  if (kind === "gap") return typeof text === "string" && text.length <= GAP_ANSWER_MAX;
+  if (kind === "gap") return typeof text === "string" && text.length <= TYPED_ANSWER_MAX;
   return false;
 }

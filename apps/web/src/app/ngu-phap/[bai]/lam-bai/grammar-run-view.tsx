@@ -10,15 +10,15 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { XpEarned } from "@/components/xp-earned";
 import {
-  GAP_ANSWER_MAX,
+  TYPED_ANSWER_MAX,
   gapParts,
-  isGapAnswerBlank,
+  isTypedAnswerBlank,
   matchedGapAnswer,
   matchedOrder,
   type GrammarAnswer,
   type GrammarAnswered,
   type GrammarChoiceAnswered,
-  type GrammarGapAnswered,
+  type GrammarTypedAnswered,
   type GrammarOrderAnswered,
   type GrammarExerciseToDo,
   type GrammarRunToDo,
@@ -350,7 +350,7 @@ function GapField({
 }) {
   const { answered } = exercise;
   const [text, setText] = useState(answered?.given ?? "");
-  const blank = isGapAnswerBlank(text);
+  const blank = isTypedAnswerBlank(text);
   return (
     <form
       className="flex flex-col gap-3 sm:flex-row"
@@ -362,7 +362,7 @@ function GapField({
       <Input
         aria-label="Câu trả lời"
         value={text}
-        maxLength={GAP_ANSWER_MAX}
+        maxLength={TYPED_ANSWER_MAX}
         autoFocus
         autoComplete="off"
         autoCapitalize="none"
@@ -506,7 +506,7 @@ function choiceVerdict(answered: GrammarChoiceAnswered, options: string[]): stri
 }
 
 /** Whether a gap answer was right, with the main answer when not and every other one accepted. */
-function gapVerdict(answered: GrammarGapAnswered, prompt: string): string {
+function gapVerdict(answered: GrammarTypedAnswered, prompt: string): string {
   const shown = shownAnswer(answered, prompt);
   const others = answered.answers.filter((answer) => answer !== shown);
   const also = others.length > 0 ? ` (cũng đúng: ${others.join(", ")})` : "";
@@ -528,7 +528,7 @@ function orderVerdict(answered: GrammarOrderAnswered, end: string): string {
  * The accepted answer a gap shows once answered: the one the Learner's
  * answer matched, as the Operator wrote it, else the main one.
  */
-function shownAnswer({ given, right, answers }: GrammarGapAnswered, prompt: string): string {
+function shownAnswer({ given, right, answers }: GrammarTypedAnswered, prompt: string): string {
   return (right && matchedGapAnswer(given, { prompt, answers })) || answers[0];
 }
 

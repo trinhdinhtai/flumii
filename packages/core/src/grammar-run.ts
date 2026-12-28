@@ -6,7 +6,7 @@ import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
 import { isPassingScore } from "./grammar-pass";
 import { drawExercises, type GrammarRunHistory } from "./grammar-draw";
-import { isGapAnswerBlank, matchedGapAnswer, matchedOrder } from "./grammar-text";
+import { isTypedAnswerBlank, matchedGapAnswer, matchedOrder } from "./grammar-text";
 import { grammarRunXp } from "./xp-rules";
 
 /**
@@ -30,12 +30,12 @@ export type GrammarChoiceAnswered = {
   explanation: string;
 };
 
-/** How an answered gap Grammar Exercise went. */
-export type GrammarGapAnswered = {
+/** How a Grammar Exercise answered by typing went. */
+export type GrammarTypedAnswered = {
   /** What the Learner typed, tidied. */
   given: string;
   right: boolean;
-  /** Every answer accepted in the gap, the main one first. */
+  /** Every answer accepted, the main one first. */
   answers: string[];
   /** Why it is right, in Vietnamese. */
   explanation: string;
@@ -53,7 +53,7 @@ export type GrammarOrderAnswered = {
 };
 
 /** How an answered Grammar Exercise went. */
-export type GrammarAnswered = GrammarChoiceAnswered | GrammarGapAnswered | GrammarOrderAnswered;
+export type GrammarAnswered = GrammarChoiceAnswered | GrammarTypedAnswered | GrammarOrderAnswered;
 
 /**
  * A Grammar Exercise in a Learner's Grammar Run: a multiple choice one with
@@ -63,7 +63,7 @@ export type GrammarAnswered = GrammarChoiceAnswered | GrammarGapAnswered | Gramm
  */
 export type GrammarExerciseToDo = { id: string; prompt: string } & (
   | { kind: "choice"; options: string[]; /** How it went; null until answered. */ answered: GrammarChoiceAnswered | null }
-  | { kind: "gap"; /** How it went; null until answered. */ answered: GrammarGapAnswered | null }
+  | { kind: "gap"; /** How it went; null until answered. */ answered: GrammarTypedAnswered | null }
   | {
       kind: "order";
       pieces: string[];
@@ -258,7 +258,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         if (data.kind === "gap") {
           if (answer.kind !== "gap") throw new GrammarAnswerKindError(answer.kind, data.kind);
           const given = tidyLine(answer.text);
-          if (isGapAnswerBlank(given)) throw new Error("A gap Grammar Exercise cannot be answered blank");
+          if (isTypedAnswerBlank(given)) throw new Error("A gap Grammar Exercise cannot be answered blank");
           const right = matchedGapAnswer(given, { prompt, answers: data.answers }) !== null;
           saving = { answer: { kind: "gap", text: given }, right };
           result = { given, right, answers: data.answers, explanation };
