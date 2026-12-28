@@ -1,10 +1,10 @@
 import { randomUUID } from "node:crypto";
+import { openAsBlob } from "node:fs";
 import { PGlite } from "@electric-sql/pglite";
 import { fuzzystrmatch } from "@electric-sql/pglite/contrib/fuzzystrmatch";
 import { and, eq, isNull, sql } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/pglite";
-import { migrate } from "drizzle-orm/pglite/migrator";
-import { migrationsFolder } from "@flumii/db/migrations";
+import { inject } from "vitest";
 import * as schema from "@flumii/db/schema";
 import { createCore, type Accent, type Clock } from ".";
 import type { AvatarStore } from "./avatar";
@@ -38,8 +38,8 @@ function createTestClock(start: Date): TestClock {
 }
 
 /**
- * The core wired to an in-memory PGlite database migrated with the real
- * Drizzle migrations, plus an injectable clock.
+ * The core wired to an in-memory PGlite database of its own, migrated with
+ * the real Drizzle migrations (testing-database.ts), plus an injectable clock.
  */
 export async function createTestCore({
   now,
@@ -61,8 +61,8 @@ export async function createTestCore({
   avatarStore?: AvatarStore;
 }) {
   defaultTopics = 0;
-  const db = drizzle({ client: new PGlite({ extensions: { fuzzystrmatch } }), schema });
-  await migrate(db, { migrationsFolder });
+  const loadDataDir = await openAsBlob(inject("migratedDatabase"));
+  const db = drizzle({ client: new PGlite({ extensions: { fuzzystrmatch }, loadDataDir }), schema });
   const clock = createTestClock(now);
 
   /**
