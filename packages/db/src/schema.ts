@@ -952,7 +952,7 @@ export const grammarExercise = pgTable(
  * since. `shuffles` keeps, by Grammar Exercise id, the order its options, or
  * its pieces, are shown in, so a run picked up again shows them the same. It
  * is completed once every exercise is answered, and keeps its score: how many were right of
- * how many there were. A Learner has at most one run of a lesson not
+ * how many there were, and whether that completes the lesson. A Learner has at most one run of a lesson not
  * completed.
  */
 export const grammarRun = pgTable(
@@ -973,6 +973,13 @@ export const grammarRun = pgTable(
     rightCount: integer("right_count"),
     /** How many exercises the run had; null until completed. */
     exerciseCount: integer("exercise_count"),
+    /**
+     * Whether the run completes its lesson; null until completed. True of
+     * every run from before there was a pass mark, whatever its score. A
+     * completed run with null is one the app of the release before saved,
+     * so it counts as true.
+     */
+    passed: boolean("passed"),
   },
   (t) => [
     index("grammar_run_learner_id_lesson_id_idx").on(t.learnerId, t.lessonId),
