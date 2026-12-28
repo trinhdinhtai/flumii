@@ -129,9 +129,11 @@ export function ExerciseEditor({
         <p className="text-sm text-muted-foreground">
           Câu trắc nghiệm: viết đề, bốn lựa chọn khác nhau và chọn đúng một đáp án. Người học thấy các lựa chọn theo
           thứ tự xáo trộn. Câu điền: viết đề có đúng một chỗ trống ___ và mọi đáp án được chấp nhận, ví dụ
-          don&apos;t và do not. Khi chấm không tính chữ hoa, khoảng trắng thừa và dấu câu cuối câu. Câu sắp xếp: viết
+          if và whether. Chỉ cần ghi don&apos;t hoặc do not: khi chấm, dạng viết tắt và dạng đầy đủ là một. Khi chấm
+          cũng không tính chữ hoa, dấu phẩy, khoảng trắng thừa và dấu câu cuối câu. Gợi ý viết trong ngoặc đơn, ví dụ
+          (be, phủ định), không tính vào câu. Câu sắp xếp: viết
           đề (thường là nghĩa tiếng Việt), các mảnh từ cách nhau bằng /, dấu câu cuối câu và mọi thứ tự đúng, mỗi
-          thứ tự dùng đúng đủ các mảnh. Người học thấy các mảnh theo thứ tự xáo trộn; khi chấm không tính chữ hoa.
+          thứ tự dùng đúng đủ các mảnh. Người học thấy các mảnh theo thứ tự xáo trộn; khi chấm không tính chữ hoa và dấu phẩy.
         </p>
       </div>
       {rows.length === 0 && <p className="text-sm text-muted-foreground">Bài chưa có câu bài tập nào.</p>}
@@ -286,7 +288,7 @@ function GapAnswers({
               aria-label={`Đáp án ${i + 1}`}
               value={answer}
               disabled={disabled}
-              placeholder={i === 0 ? "don't" : "do not"}
+              placeholder={i === 0 ? "if" : "whether"}
               onChange={(event) => setAnswers(row.answers.map((other, j) => (j === i ? event.target.value : other)))}
             />
             <IconButton
