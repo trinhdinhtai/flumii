@@ -65,7 +65,11 @@ it("cancels the Grammar Runs under way with every exercise of their lesson, and 
   await migrate(db, { migrationsFolder });
 
   const core = createCore({ db, clock: { now: () => now } });
-  expect((await core.grammarPath(learnerId))[0].lessons[0]).toMatchObject({ status: "completed", best: { right: 1, total: 2 } });
+  expect((await core.grammarPath(learnerId))[0].lessons[0]).toMatchObject({
+    status: "completed",
+    completed: true,
+    best: { right: 1, total: 2 },
+  });
   expect((await core.xp(learnerId)).total).toBe(5);
   const run = (await core.startGrammarRun(learnerId, "to-be-a1"))!;
   expect(run.runId).not.toBe(underWayId);
@@ -82,6 +86,32 @@ it("begins a Grammar Run for the app not updated yet, which gives no exercises",
 
   const run = (await createCore({ db, clock: { now: () => now } }).startGrammarRun(learnerId, "to-be-a1"))!;
   expect(run.exercises.map(({ id }) => id)).toEqual([first, second]);
+});
+
+it("keeps a lesson completed that was before there was a pass mark, or in the app not updated yet, whatever its score", async () => {
+  const db = drizzle({ client: new PGlite({ extensions: { fuzzystrmatch } }), schema });
+  await migrateUpTo(db, "0061_cancel_ten_exercise_runs");
+  const [userId, learnerId, beforeId, meanwhileId] = Array.from({ length: 4 }, () => randomUUID());
+  await db.execute(sql`insert into "user" (id, name, email) values (${userId}, '', 'learner@example.com')`);
+  await db.execute(sql`insert into learner (id, user_id, timezone, created_at) values (${learnerId}, ${userId}, 'Asia/Ho_Chi_Minh', ${now.toISOString()})`);
+  await db.execute(sql`
+    insert into grammar_lesson (id, slug, title, level, position, state, source, explanation, created_at) values
+      (${beforeId}, 'to-be-a1', 'To be', 'A1', 0, 'published', 'operator', 'Giải thích.', ${now.toISOString()}),
+      (${meanwhileId}, 'can-a1', 'Can', 'A1', 1, 'published', 'operator', 'Giải thích.', ${now.toISOString()})`);
+  const completeRun = (lessonId: string, right: number) =>
+    db.execute(sql`
+      insert into grammar_run (learner_id, lesson_id, exercise_ids, shuffles, started_at, completed_at, right_count, exercise_count)
+      values (${learnerId}, ${lessonId}, '{}', '{}', ${now.toISOString()}, ${now.toISOString()}, ${right}, 10)`);
+  await completeRun(beforeId, 2);
+
+  await migrate(db, { migrationsFolder });
+  await completeRun(meanwhileId, 3);
+
+  const core = createCore({ db, clock: { now: () => now } });
+  expect((await core.grammarPath(learnerId))[0].lessons).toMatchObject([
+    { status: "completed", completed: true, best: { right: 2, total: 10 } },
+    { status: "completed", completed: true, best: { right: 3, total: 10 } },
+  ]);
 });
 
 it("gives the exercises there were a difficulty by their place, and the first Grammar Point of their lesson", async () => {
