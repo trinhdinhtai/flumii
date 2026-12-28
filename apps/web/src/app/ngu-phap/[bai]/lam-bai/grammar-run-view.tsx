@@ -10,10 +10,10 @@ import { Input } from "@/components/ui/input";
 import { XpEarned } from "@/components/xp-earned";
 import {
   GAP_ANSWER_MAX,
-  gapAnswerKey,
   gapParts,
   isGapAnswerBlank,
-  orderKey,
+  matchedGapAnswer,
+  matchedOrder,
   type GrammarAnswer,
   type GrammarAnswered,
   type GrammarChoiceAnswered,
@@ -156,7 +156,7 @@ function ExerciseView({
         <h1 id="de-bai" className="text-2xl font-semibold tracking-tight text-pretty">
           <Prompt
             text={exercise.prompt}
-            filled={exercise.kind === "gap" && exercise.answered ? shownAnswer(exercise.answered) : null}
+            filled={exercise.kind === "gap" && exercise.answered ? shownAnswer(exercise.answered, exercise.prompt) : null}
           />
         </h1>
       </div>
@@ -177,7 +177,7 @@ function ExerciseView({
           <Feedback answered={exercise.answered}>{choiceVerdict(exercise.answered, exercise.options)}</Feedback>
         )}
         {exercise.kind === "gap" && exercise.answered && (
-          <Feedback answered={exercise.answered}>{gapVerdict(exercise.answered)}</Feedback>
+          <Feedback answered={exercise.answered}>{gapVerdict(exercise.answered, exercise.prompt)}</Feedback>
         )}
         {exercise.kind === "order" && exercise.answered && (
           <Feedback answered={exercise.answered}>{orderVerdict(exercise.answered, exercise.end)}</Feedback>
@@ -454,8 +454,8 @@ function choiceVerdict(answered: GrammarChoiceAnswered, options: string[]): stri
 }
 
 /** Whether a gap answer was right, with the main answer when not and every other one accepted. */
-function gapVerdict(answered: GrammarGapAnswered): string {
-  const shown = shownAnswer(answered);
+function gapVerdict(answered: GrammarGapAnswered, prompt: string): string {
+  const shown = shownAnswer(answered, prompt);
   const others = answered.answers.filter((answer) => answer !== shown);
   const also = others.length > 0 ? ` (cũng đúng: ${others.join(", ")})` : "";
   if (answered.right) return `Chính xác!${also}`;
@@ -465,8 +465,7 @@ function gapVerdict(answered: GrammarGapAnswered): string {
 /** Whether a sentence put in order was right, with the main right order when not and every other one. */
 function orderVerdict(answered: GrammarOrderAnswered, end: string): string {
   const said = (order: string[]) => `${order.join(" ")}${end}`;
-  const key = orderKey(answered.given);
-  const matched = (answered.right && answered.orders.find((order) => orderKey(order) === key)) || answered.orders[0];
+  const matched = (answered.right && matchedOrder(answered.given, answered.orders)) || answered.orders[0];
   const others = answered.orders.filter((order) => order !== matched);
   const also = others.length > 0 ? ` (cũng đúng: ${others.map(said).join("; ")})` : "";
   if (answered.right) return `Chính xác!${also}`;
@@ -477,9 +476,8 @@ function orderVerdict(answered: GrammarOrderAnswered, end: string): string {
  * The accepted answer a gap shows once answered: the one the Learner's
  * answer matched, as the Operator wrote it, else the main one.
  */
-function shownAnswer({ given, right, answers }: GrammarGapAnswered): string {
-  const key = gapAnswerKey(given);
-  return (right && answers.find((answer) => gapAnswerKey(answer) === key)) || answers[0];
+function shownAnswer({ given, right, answers }: GrammarGapAnswered, prompt: string): string {
+  return (right && matchedGapAnswer(given, { prompt, answers })) || answers[0];
 }
 
 /** How the run went: right of all, with no pass mark, the lá it earned, and what to do next. */
