@@ -3,7 +3,7 @@ import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import type { LessonTeaching } from "./grammar-highlight";
 import type { GrammarLevel } from "./grammar-lesson";
-import { readGrammarStandings, type GrammarStanding } from "./grammar-run";
+import { NOT_STARTED, readGrammarStandings, type GrammarStanding } from "./grammar-run";
 import { boldRuns, lessonFormula, lessonSummary, type ExamplePart } from "./grammar-text";
 
 /** A published Grammar Lesson as the path lists it, with how the Learner stands with it. */
@@ -102,7 +102,7 @@ export function grammar({ db }: Pick<CoreDeps, "db">) {
           ...lesson,
           summary: lessonSummary(explanation),
           formula: lessonFormula(explanation),
-          ...(standings.get(id) ?? { status: "not-started", best: null }),
+          ...(standings.get(id) ?? NOT_STARTED),
         });
       }
       return path;

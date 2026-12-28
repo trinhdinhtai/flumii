@@ -79,7 +79,7 @@ describe("Hiding a Grammar Lesson", () => {
     await operator.publishGrammarLesson(id);
 
     expect((await core.grammarPath(learnerId))[0].lessons[0]).toMatchObject({
-      status: "completed",
+      status: "practiced",
       best: { right: 1, total: 8 },
     });
   });

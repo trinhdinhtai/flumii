@@ -286,7 +286,7 @@ describe("Editing a published Grammar Lesson", () => {
 
     expect(await core.xp(learnerId)).toEqual(xp);
     const [level] = await core.grammarPath(learnerId);
-    expect(level.lessons[0]).toMatchObject({ status: "completed", best: { right: 2, total: 8 } });
+    expect(level.lessons[0]).toMatchObject({ status: "practiced", best: { right: 2, total: 8 } });
   });
 });
 

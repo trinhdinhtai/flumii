@@ -298,6 +298,8 @@ Một bài học về một **Grammar Point**, hoặc vài Grammar Point gần n
 
 Bài **hoàn thành** khi Learner có một **Grammar Run** đạt từ 70% số câu đúng, và hiện điểm cao nhất của Learner. Bài đã hoàn thành từ trước khi có ngưỡng này thì vẫn là hoàn thành.
 
+Bài **đã luyện** khi Learner đã có lượt xong nhưng chưa lượt nào đạt. Bài đã luyện cũng hiện điểm cao nhất, nhưng không có dấu hoàn thành và không tính vào tiến độ của trình độ.
+
 Bài **đã biết** khi Learner chưa hoàn thành bài nhưng đã chứng tỏ mình biết qua **Placement Test**. Bài đã biết không có điểm; Learner vẫn luyện được, và đạt từ 70% thì bài thành hoàn thành. Cả bài hoàn thành và bài đã biết đều tính vào tiến độ của trình độ. Learner không tự đánh dấu đã biết.
 
 Các Grammar Lesson được sắp thành một lộ trình chung, dùng cho mọi **Learner** và không chia theo **Course** hay kỳ thi. Trong mỗi trình độ, bài đi theo thứ tự **Operator** đặt, nhưng Learner mở được bài nào cũng được, không phải học bài trước. Operator tự đặt tên bài, chọn Grammar Point bài dạy, soạn và đăng Grammar Lesson; bài chỉ đăng được khi mọi câu ví dụ có audio giọng Anh và giọng Mỹ, và ngân hàng có đủ câu cho một lượt đầu tiên. Grammar Lesson ở trạng thái nháp thì Learner không thấy; bài đã ẩn thì không còn hiện trong lộ trình, nhưng kết quả cũ của Learner vẫn giữ. Grammar Lesson không tạo **Card** (ADR 0013).

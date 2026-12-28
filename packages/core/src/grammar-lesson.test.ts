@@ -238,7 +238,7 @@ async function withPublished(details?: GrammarLessonDetails & Partial<GrammarLes
   return test;
 }
 
-const notStarted = { status: "not-started", best: null } as const;
+const notStarted = { status: "not-started", completed: false, best: null } as const;
 
 describe("Studying grammar", () => {
   it("shows only published lessons, by level up to C2, then in the Operator's order", async () => {

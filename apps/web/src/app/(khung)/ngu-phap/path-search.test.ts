@@ -9,6 +9,7 @@ function lesson(title: string, formula: string | null = null, summary = ""): Gra
     summary,
     formula: formula === null ? null : [{ text: formula, bold: false }],
     status: "not-started",
+    completed: false,
     best: null,
   };
 }

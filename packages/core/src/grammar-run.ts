@@ -4,6 +4,7 @@ import * as schema from "@flumii/db/schema";
 import type { GrammarAnswerRow, GrammarExerciseDataRow } from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
+import { isPassingScore } from "./grammar-pass";
 import { drawExercises, type GrammarRunHistory } from "./grammar-draw";
 import { isGapAnswerBlank, matchedGapAnswer, matchedOrder } from "./grammar-text";
 import { grammarRunXp } from "./xp-rules";
@@ -79,7 +80,13 @@ export type GrammarRunToDo = { runId: string; exercises: GrammarExerciseToDo[] }
 export type GrammarScore = { right: number; total: number };
 
 /** A Grammar Run just completed: its score, and the XP (lá) completing it earned. */
-export type GrammarRunCompleted = GrammarScore & { xp: number };
+export type GrammarRunCompleted = GrammarScore & {
+  xp: number;
+  /** Whether this run's score completes the lesson. */
+  passed: boolean;
+  /** Whether the Learner has completed the lesson, by this run or one before. */
+  lessonCompleted: boolean;
+};
 
 /** How an answer went, and how the run went when it was the last exercise left. */
 export type GrammarAnswerResult = GrammarAnswered & { completed: GrammarRunCompleted | null };
@@ -206,8 +213,9 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
     /**
      * Answers the exercise `exerciseId` in the Learner's Grammar Run
      * `runId`, and tells how it went. Answering the last exercise left
-     * completes the run with its score, whatever it is, and earns XP
-     * once: half when the Learner had completed the lesson before. Throws
+     * completes the run with its score, which completes the lesson when it
+     * passes, and earns XP once, passed or not: half when the Learner had
+     * completed a run of the lesson before. Throws
      * GrammarExerciseAnsweredError when the exercise is answered already;
      * null, with nothing saved, when the lesson is no longer published.
      */
@@ -300,8 +308,8 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
           .where(eq(schema.grammarAnswer.runId, runId));
         if (done < exercises.length) return { ...result, completed: null };
         const score = { right: rights, total: exercises.length };
-        const [completedBefore] = await tx
-          .select({ id: schema.grammarRun.id })
+        const completedBefore = await tx
+          .select({ passed: schema.grammarRun.passed })
           .from(schema.grammarRun)
           .where(
             and(
@@ -309,15 +317,16 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
               eq(schema.grammarRun.lessonId, run.lessonId),
               isNotNull(schema.grammarRun.completedAt),
             ),
-          )
-          .limit(1);
-        const xp = grammarRunXp(score, !!completedBefore);
+          );
+        const passed = isPassingScore(score);
+        const lessonCompleted = passed || completedBefore.some(completesLesson);
+        const xp = grammarRunXp(score, completedBefore.length > 0);
         await tx
           .update(schema.grammarRun)
-          .set({ completedAt: now, rightCount: rights, exerciseCount: exercises.length })
+          .set({ completedAt: now, rightCount: rights, exerciseCount: exercises.length, passed })
           .where(eq(schema.grammarRun.id, runId));
         await tx.insert(schema.xpEntry).values({ learnerId, amount: xp, kind: "grammar", earnedAt: now });
-        return { ...result, completed: { ...score, xp } };
+        return { ...result, completed: { ...score, xp, passed, lessonCompleted } };
       });
     },
   };
@@ -458,15 +467,24 @@ function orderAnswered(
   return { given: pieces.map((i) => data.pieces[i]), right, orders: data.orders, explanation };
 }
 
-/** Where a Learner is with a Grammar Lesson: not begun, a run with an answer not completed, or completed at least once. */
-export type GrammarLessonStatus = "not-started" | "in-progress" | "completed";
+/**
+ * Where a Learner is with a Grammar Lesson: not begun; a run with an answer
+ * not completed; no run under way, and the lesson completed; or the same,
+ * but with no run that completes it yet.
+ */
+export type GrammarLessonStatus = "not-started" | "in-progress" | "practiced" | "completed";
 
 /** How a Learner stands with a Grammar Lesson. */
 export type GrammarStanding = {
   status: GrammarLessonStatus;
+  /** Whether they have completed the lesson, which a run under way again does not undo. */
+  completed: boolean;
   /** The best score of their completed runs; null when none is. */
   best: GrammarScore | null;
 };
+
+/** How a Learner stands with a Grammar Lesson they have no Grammar Run of. */
+export const NOT_STARTED: GrammarStanding = { status: "not-started", completed: false, best: null };
 
 /**
  * How the Learner stands with each Grammar Lesson they have a Grammar Run
@@ -480,6 +498,7 @@ export async function readGrammarStandings(db: Db, learnerId: string): Promise<M
       completedAt: schema.grammarRun.completedAt,
       right: schema.grammarRun.rightCount,
       total: schema.grammarRun.exerciseCount,
+      passed: schema.grammarRun.passed,
       answers: count(schema.grammarAnswer.exerciseId),
     })
     .from(schema.grammarRun)
@@ -488,15 +507,21 @@ export async function readGrammarStandings(db: Db, learnerId: string): Promise<M
     .groupBy(schema.grammarRun.id);
   const standings = new Map<string, GrammarStanding>();
   for (const run of runs) {
-    const standing = standings.get(run.lessonId) ?? { status: "not-started", best: null };
+    const standing = standings.get(run.lessonId) ?? { ...NOT_STARTED };
     if (run.completedAt) {
       const score = { right: run.right ?? 0, total: run.total ?? 0 };
       if (!standing.best || better(score, standing.best)) standing.best = score;
-      if (standing.status === "not-started") standing.status = "completed";
+      if (completesLesson(run)) standing.completed = true;
+      if (standing.status !== "in-progress") standing.status = standing.completed ? "completed" : "practiced";
     } else if (run.answers > 0) standing.status = "in-progress";
     standings.set(run.lessonId, standing);
   }
   return standings;
+}
+
+/** Whether a completed run completes its lesson; `passed` is null when the app of the release before the pass mark saved it. */
+function completesLesson({ passed }: { passed: boolean | null }): boolean {
+  return passed ?? true;
 }
 
 /** Whether `a` is a better score than `b`: more right of all, then more right. */

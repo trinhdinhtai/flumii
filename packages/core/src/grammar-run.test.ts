@@ -146,7 +146,7 @@ describe("Doing a Grammar Lesson's exercises", () => {
     expect((await start(learnerId, slug)).exercises[0].answered).toMatchObject({ right: false });
   });
 
-  it("completes the Grammar Run once every exercise is answered, scored right of all, with no pass mark", async () => {
+  it("completes the Grammar Run once every exercise is answered, scored right of all, however few are right", async () => {
     const { core, start, slug, learnerId } = await withLesson();
     const run = await start(learnerId, slug);
 
@@ -154,7 +154,7 @@ describe("Doing a Grammar Lesson's exercises", () => {
 
     expect(results.map((result) => result!.completed)).toEqual([
       ...Array(7).fill(null),
-      { right: 1, total: 8, xp: 17 },
+      { right: 1, total: 8, xp: 17, passed: false, lessonCompleted: false },
     ]);
   });
 
@@ -270,7 +270,7 @@ describe("Answering a gap Grammar Exercise", () => {
     const rest = { ...run, exercises: run.exercises.slice(1) };
     const last = (await answerAll(core, learnerId, rest, ["am"])).at(-1);
 
-    expect(last!.completed).toEqual({ right: 1, total: 8, xp: 17 });
+    expect(last!.completed).toMatchObject({ right: 1, total: 8, xp: 17 });
   });
 });
 
@@ -389,8 +389,67 @@ describe("Answering a word order Grammar Exercise", () => {
   });
 });
 
+describe("Completing a Grammar Lesson", () => {
+  /**
+   * A lesson of eight gap exercises. `finish` does a run of it with `right`
+   * of them right, going on with the one under way; `begin` answers one
+   * exercise right in a new run; `standing` is how the Learner stands with it.
+   */
+  async function withFinish() {
+    const { core, start, slug, learnerId } = await withLesson([]);
+    const standing = async () => {
+      const { status, completed, best } = (await core.grammarPath(learnerId))[0].lessons[0];
+      return { status, completed, best };
+    };
+    const finish = async (right: number) => {
+      const run = await start(learnerId, slug);
+      let last;
+      for (const [i, { id, answered }] of run.exercises.entries()) {
+        if (answered) continue;
+        const text = i < right ? "right" : "wrong";
+        last = await core.answerGrammarExercise(learnerId, run.runId, id, { kind: "gap", text });
+      }
+      return last!.completed;
+    };
+    const begin = async () => {
+      const run = await start(learnerId, slug);
+      await core.answerGrammarExercise(learnerId, run.runId, run.exercises[0].id, { kind: "gap", text: "right" });
+    };
+    return { standing, finish, begin };
+  }
+
+  it("takes a run with 6 of 8 right: 5 leaves the lesson practiced, with its score and its lá", async () => {
+    const { standing, finish } = await withFinish();
+
+    expect(await finish(5)).toEqual({ right: 5, total: 8, xp: 21, passed: false, lessonCompleted: false });
+    expect(await standing()).toEqual({ status: "practiced", completed: false, best: { right: 5, total: 8 } });
+
+    expect(await finish(6)).toEqual({ right: 6, total: 8, xp: 11, passed: true, lessonCompleted: true });
+    expect(await standing()).toEqual({ status: "completed", completed: true, best: { right: 6, total: 8 } });
+  });
+
+  it("is kept, with the best score, whatever a later run scores", async () => {
+    const { standing, finish } = await withFinish();
+    await finish(7);
+
+    expect(await finish(2)).toMatchObject({ right: 2, passed: false, lessonCompleted: true });
+    expect(await standing()).toEqual({ status: "completed", completed: true, best: { right: 7, total: 8 } });
+  });
+
+  it("is kept while a new run is under way, which alone completes nothing", async () => {
+    const { standing, finish, begin } = await withFinish();
+    await finish(5);
+    await begin();
+    expect(await standing()).toEqual({ status: "in-progress", completed: false, best: { right: 5, total: 8 } });
+
+    await finish(8);
+    await begin();
+    expect(await standing()).toEqual({ status: "in-progress", completed: true, best: { right: 8, total: 8 } });
+  });
+});
+
 describe("Grammar Runs on the path", () => {
-  it("shows each lesson not begun, under way once answered, or completed, with its best score", async () => {
+  it("shows each lesson not begun, under way once answered, or practiced, with its best score", async () => {
     const { core, start, operator, learnerId } = await withLesson();
     const slugs = ["Bài hai", "Bài ba"];
     for (const title of slugs) await publish(operator, title, fullBank(EXERCISES));
@@ -406,7 +465,7 @@ describe("Grammar Runs on the path", () => {
     await answerAll(core, learnerId, run, ["is", "is", "is"]);
 
     expect((await core.grammarPath(learnerId))[0].lessons.map(({ status, best }) => ({ status, best }))).toEqual([
-      { status: "completed", best: { right: 3, total: 8 } },
+      { status: "practiced", best: { right: 3, total: 8 } },
       { status: "in-progress", best: null },
       { status: "not-started", best: null },
     ]);
@@ -420,7 +479,7 @@ describe("Grammar Runs on the path", () => {
     const other = (await core.ensureLearner(await signUp("other@example.com"))).id;
 
     expect((await core.grammarPath(learnerId))[0].lessons[0]).toMatchObject({
-      status: "completed",
+      status: "practiced",
       best: { right: 2, total: 8 },
     });
     expect((await core.grammarPath(other))[0].lessons[0]).toMatchObject({ status: "not-started", best: null });
@@ -428,7 +487,7 @@ describe("Grammar Runs on the path", () => {
 });
 
 describe("Grammar Runs on the path, done again", () => {
-  it("shows a completed lesson under way again once a new run has an answer, keeping its best score", async () => {
+  it("shows a practiced lesson under way again once a new run has an answer, keeping its best score", async () => {
     const { core, start, slug, learnerId } = await withLesson();
     await answerAll(core, learnerId, await start(learnerId, slug), ["is", "are", "is"]);
     const again = await start(learnerId, slug);
@@ -462,7 +521,7 @@ describe("Earning lá for a Grammar Run", () => {
       earned.push((await answerAll(core, learnerId, await start(learnerId, slug), answers)).at(-1)!.completed);
     }
 
-    expect(earned).toEqual([
+    expect(earned).toMatchObject([
       { right: 0, total: 8, xp: 16 },
       { right: 3, total: 8, xp: 9 },
       { right: 3, total: 8, xp: 9 },

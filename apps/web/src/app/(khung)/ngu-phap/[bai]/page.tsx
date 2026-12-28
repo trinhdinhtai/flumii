@@ -172,7 +172,7 @@ function Exercises({
 }) {
   const status = standing?.status ?? "not-started";
   const best = standing?.best ?? null;
-  const action = { "not-started": "Luyện tập", "in-progress": "Làm tiếp", completed: "Làm lại" }[status];
+  const action = { "not-started": "Luyện tập", "in-progress": "Làm tiếp", practiced: "Làm lại", completed: "Làm lại" }[status];
   return (
     <Link href={`/ngu-phap/${slug}/lam-bai`} className={cn(LINK_CARD, "hover:ring-primary/50")}>
       <span
