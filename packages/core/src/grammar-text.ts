@@ -252,39 +252,26 @@ export function hasWords(text: string): boolean {
 }
 
 /**
- * Whether saving `next` over the `saved` exercises of a published Grammar
- * Lesson cancels the Grammar Runs under way: when an exercise is added or
- * removed, an exercise moved to another place, or the exercise at a place
- * scores answers otherwise. That is a new kind; a new right option, or new
- * words for it; a gap answer no longer accepted; or word order pieces, or
- * a right order of them, changed or taken away. New text elsewhere, a new
- * accepted gap answer or a new right order keeps every answer given right
- * as it was, so the runs go on. Exercises are told apart by place, so one
- * moved and changed at once reads as changed where it now is.
+ * The ids of the `saved` exercises of a published Grammar Lesson that
+ * saving `next` over them removes or scores otherwise: the Grammar Runs
+ * under way that have one of them are cancelled, and no others. Scored
+ * otherwise is a new kind; a new right option, or new words for it; a gap
+ * answer no longer accepted; or word order pieces, or a right order of
+ * them, changed or taken away. New text elsewhere, a new accepted gap
+ * answer or a new right order keeps every answer given right as it was.
+ * Exercises are told apart by id, so moving one, or adding another,
+ * cancels nothing.
  */
-export function cancelsGrammarRuns(
-  saved: readonly GrammarExerciseInput[],
+export function exercisesCancellingRuns(
+  saved: readonly (GrammarExerciseInput & { id: string })[],
   next: readonly GrammarExerciseInput[],
-): boolean {
-  if (saved.length !== next.length || saved.some((old, i) => !scoresAlike(old, next[i]))) return true;
-  // One just as it was at another place has moved, and its answers would stay with the place.
-  const keys = saved.map(exerciseKey);
-  return next.some((exercise, i) => {
-    const key = exerciseKey(exercise);
-    return key !== keys[i] && keys.some((other, j) => j !== i && other === key);
-  });
-}
-
-/** `exercise` as cancelsGrammarRuns tells exercises apart: two alike this way are the same exercise. */
-function exerciseKey(exercise: GrammarExerciseInput): string {
-  const keyed = (list: readonly string[]) => list.map(orderPieceKey).filter(Boolean);
-  const data =
-    exercise.kind === "choice"
-      ? [keyed(exercise.options), exercise.answer]
-      : exercise.kind === "gap"
-        ? exercise.answers.map(gapAnswerKey).filter(Boolean)
-        : [keyed(exercise.pieces), orderPieceKey(exercise.end), exercise.orders.map((order) => orderKey(keyed(order)))];
-  return JSON.stringify([exercise.kind, orderPieceKey(exercise.prompt), data]);
+): string[] {
+  return saved
+    .filter((old) => {
+      const now = next.find(({ id }) => id === old.id);
+      return !now || !scoresAlike(old, now);
+    })
+    .map(({ id }) => id);
 }
 
 /** Whether `next`, in place of `old`, scores every answer `old` scored as `old` did, or one once wrong as right. */

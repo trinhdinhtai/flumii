@@ -1,12 +1,12 @@
 import { createHash } from "node:crypto";
-import { and, asc, count, eq, isNull, max } from "drizzle-orm";
+import { and, arrayOverlaps, asc, count, eq, inArray, isNull, max, sql } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { Accent, CoreDeps, Db, WordAudio } from ".";
 import { freeSlug, tidyLine, tidyTitle } from "./content-text";
 import { TtsNotConfiguredError } from "./dictation-line-audio";
 import {
-  cancelsGrammarRuns,
   exampleParts,
+  exercisesCancellingRuns,
   gapAnswerKey,
   gapCount,
   hasWords,
@@ -39,6 +39,8 @@ export type GrammarExampleInput = {
 export const CHOICE_OPTIONS = 4;
 
 type ExerciseBase = {
+  /** The exercise of the lesson this is, however changed or moved; a new one when left out. */
+  id?: string;
   prompt: string;
   /** Why the answer is right, in Vietnamese, shown once answered. */
   explanation: string;
@@ -75,7 +77,7 @@ export const ORDER_PIECES_MIN = 2;
 export type GrammarExerciseInput = GrammarChoiceInput | GrammarGapInput | GrammarOrderInput;
 
 /** A Grammar Exercise as an Operator reads it. */
-export type GrammarExercise = { position: number } & (
+export type GrammarExercise = { id: string; position: number } & (
   | (GrammarChoiceInput & { options: string[] })
   | (GrammarGapInput & { answers: string[] })
   | (GrammarOrderInput & { pieces: string[]; orders: string[][] })
@@ -272,10 +274,13 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
      * new words gets its audio in both accents first, saved with them, or
      * GrammarExampleAudioError when it cannot be made; anything else that
      * would stop publishing throws GrammarLessonIncompleteError. Either
-     * way nothing is saved. Its Grammar Exercises are matched by place:
-     * when cancelsGrammarRuns says so, every Grammar Run of it under way
-     * is cancelled, and completed ones keep their score; otherwise each
-     * exercise is changed in place and runs go on.
+     * way nothing is saved.
+     *
+     * An exercise given with its id stays the same one, however changed or
+     * moved, with the Learners' answers to it; one without an id, or with
+     * one the lesson does not have, is new. The Grammar Runs under way that
+     * have an exercise exercisesCancellingRuns lists are cancelled; other
+     * runs go on, and completed ones keep their score.
      */
     async saveGrammarLesson(id: string, input: GrammarLessonInput): Promise<void> {
       const details = checkDetails(input);
@@ -323,27 +328,8 @@ export function grammarLessonEditing({ db, clock, wordAudio }: CoreDeps) {
           );
         }
 
-        if (draft) {
-          // A draft has no Grammar Runs, so its exercises can be written anew.
-          await writeExercises(tx, id, exercises);
-          return;
-        }
-        if (cancelsGrammarRuns(await readExercises(tx, id), exercises)) {
-          // Gone first, so no Learner answers an exercise about to go. Completed runs keep
-          // their score on the run, while their answers go with the exercises.
-          await tx
-            .delete(schema.grammarRun)
-            .where(and(eq(schema.grammarRun.lessonId, id), isNull(schema.grammarRun.completedAt)));
-          await writeExercises(tx, id, exercises);
-        } else {
-          // Changed in place, each exercise keeps its id, and the Learners' answers to it.
-          for (const [position, exercise] of exercises.entries()) {
-            await tx
-              .update(schema.grammarExercise)
-              .set(exerciseRow(exercise))
-              .where(and(eq(schema.grammarExercise.lessonId, id), eq(schema.grammarExercise.position, position)));
-          }
-        }
+        await writeExercises(tx, id, exercises);
+        if (draft) return;
         const reasons = publishBlockers(
           tidyExplanation(input.explanation),
           await readExamples(tx, id),
@@ -627,7 +613,7 @@ export function checkExercises(exercises: readonly GrammarExerciseInput[]): Gram
     };
   });
   if (problems.length > 0) throw new GrammarExerciseError(problems);
-  return tidied;
+  return tidied.map((exercise, i) => ({ ...exercise, id: exercises[i].id }));
 }
 
 function checkDetails(input: GrammarLessonDetails): GrammarLessonDetails {
@@ -672,13 +658,46 @@ async function lockLesson(db: Db, id: string) {
   return row;
 }
 
-/** Writes `exercises` as every exercise of the lesson `lessonId`, in order, in place of those it had. */
+/**
+ * Writes `exercises` as every exercise of the lesson `lessonId`, in order.
+ * Each that has the id of one the lesson has changes that one in place;
+ * the others are new, and those the lesson has no more are removed. The
+ * Grammar Runs under way it leaves unfair are cancelled. Call it in a
+ * transaction with the lesson locked, so no run begins meanwhile.
+ */
 async function writeExercises(db: Db, lessonId: string, exercises: GrammarExerciseDraft[]) {
-  await db.delete(schema.grammarExercise).where(eq(schema.grammarExercise.lessonId, lessonId));
-  if (exercises.length === 0) return;
+  const saved = await readExercises(db, lessonId);
+  const cancelling = exercisesCancellingRuns(saved, exercises);
+  if (cancelling.length > 0) {
+    // Gone first, so no Learner answers an exercise about to go. Completed runs keep
+    // their score on the run, while their answers go with the exercises.
+    await db
+      .delete(schema.grammarRun)
+      .where(
+        and(
+          eq(schema.grammarRun.lessonId, lessonId),
+          isNull(schema.grammarRun.completedAt),
+          arrayOverlaps(schema.grammarRun.exerciseIds, cancelling),
+        ),
+      );
+  }
+
+  const left = new Set(saved.map(({ id }) => id));
+  const placed = exercises.map((exercise, position) => {
+    // Given twice, an id is the first one's.
+    const known = exercise.id !== undefined && left.delete(exercise.id);
+    return { id: known ? exercise.id : undefined, position, ...exerciseRow(exercise) };
+  });
+  if (left.size > 0) await db.delete(schema.grammarExercise).where(inArray(schema.grammarExercise.id, [...left]));
+  // Out of the way first, below 0: no two exercises of a lesson may share a place, even for a moment.
   await db
-    .insert(schema.grammarExercise)
-    .values(exercises.map((exercise, position) => ({ lessonId, position, ...exerciseRow(exercise) })));
+    .update(schema.grammarExercise)
+    .set({ position: sql`-1 - ${schema.grammarExercise.position}` })
+    .where(eq(schema.grammarExercise.lessonId, lessonId));
+  for (const { id, ...row } of placed) {
+    if (id) await db.update(schema.grammarExercise).set(row).where(eq(schema.grammarExercise.id, id));
+    else await db.insert(schema.grammarExercise).values({ lessonId, ...row });
+  }
 }
 
 /** What a row of `exercise` holds beyond its lesson and position. */
@@ -726,6 +745,7 @@ async function readExamples(db: Db, lessonId: string): Promise<GrammarExample[]>
 async function readExercises(db: Db, lessonId: string): Promise<GrammarExercise[]> {
   const rows = await db
     .select({
+      id: schema.grammarExercise.id,
       position: schema.grammarExercise.position,
       prompt: schema.grammarExercise.prompt,
       data: schema.grammarExercise.data,
@@ -734,7 +754,7 @@ async function readExercises(db: Db, lessonId: string): Promise<GrammarExercise[
     .from(schema.grammarExercise)
     .where(eq(schema.grammarExercise.lessonId, lessonId))
     .orderBy(asc(schema.grammarExercise.position));
-  return rows.map(({ position, prompt, data, explanation }) => ({ position, prompt, explanation, ...data }));
+  return rows.map(({ id, position, prompt, data, explanation }) => ({ id, position, prompt, explanation, ...data }));
 }
 
 /** What `exercise` keeps beyond its prompt and explanation. */
@@ -749,6 +769,6 @@ function exerciseData(exercise: GrammarExerciseDraft): schema.GrammarExerciseDat
   }
 }
 
-/** A Grammar Exercise checked and tidied, before it has a position. */
-type GrammarExerciseDraft = Unpositioned<GrammarExercise>;
-type Unpositioned<E> = E extends unknown ? Omit<E, "position"> : never;
+/** A Grammar Exercise checked and tidied, before it has a position; with an id when it was given one. */
+type GrammarExerciseDraft = Unplaced<GrammarExercise>;
+type Unplaced<E> = E extends unknown ? Omit<E, "id" | "position"> & { id?: string } : never;

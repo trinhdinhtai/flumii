@@ -63,18 +63,18 @@ export function exerciseRow(exercise: GrammarExerciseInput): ExerciseRow {
   return { ...exercise, answers: [...exercise.answers], key: nextKey++ };
 }
 
-/** What `row` saves. */
+/** What `row` saves, with the id of the saved exercise it is, if any. */
 export function exerciseInput(row: ExerciseRow): GrammarExerciseInput {
   if (row.kind === "choice") {
-    const { kind, prompt, options, answer, explanation } = row;
-    return { kind, prompt, options, answer, explanation };
+    const { id, kind, prompt, options, answer, explanation } = row;
+    return { id, kind, prompt, options, answer, explanation };
   }
   if (row.kind === "order") {
-    const { kind, prompt, pieces, end, orders, explanation } = row;
-    return { kind, prompt, pieces: splitPieces(pieces), end, orders: orders.map(splitPieces), explanation };
+    const { id, kind, prompt, pieces, end, orders, explanation } = row;
+    return { id, kind, prompt, pieces: splitPieces(pieces), end, orders: orders.map(splitPieces), explanation };
   }
-  const { kind, prompt, answers, explanation } = row;
-  return { kind, prompt, answers, explanation };
+  const { id, kind, prompt, answers, explanation } = row;
+  return { id, kind, prompt, answers, explanation };
 }
 
 const OPTION_LETTERS = ["A", "B", "C", "D"];

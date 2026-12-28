@@ -4,6 +4,7 @@ import {
   GrammarLessonIncompleteError,
   GrammarRunCancelledError,
   type Accent,
+  type GrammarExercise,
   type GrammarExerciseInput,
   type GrammarLessonInput,
   type GrammarRunToDo,
@@ -60,11 +61,17 @@ async function withRunUnderWay({
     kind: "choice",
     option: optionsOf(run).indexOf("is"),
   });
+  /** The lesson's exercises as saved now, each with its id. */
+  const saved = async () => (await operator.getGrammarLesson(id))!.exercises;
   /** Saves `change` over the lesson, the rest left as it was. */
-  const save = (change: Partial<GrammarLessonInput>) => operator.saveGrammarLesson(id, { ...lesson, ...change });
+  const save = async (change: Partial<GrammarLessonInput>) =>
+    operator.saveGrammarLesson(id, { ...lesson, exercises: await saved(), ...change });
+  /** Saves what `change` makes of the lesson's exercises, the rest left as it was. */
+  const edit = async (change: (exercises: GrammarExercise[]) => GrammarExerciseInput[]) =>
+    save({ exercises: change(await saved()) });
   /** Whether the Learner's run is still the one under way. */
   const kept = async () => (await test.core.startGrammarRun(learnerId, slug))!.runId === run.runId;
-  return { ...test, operator, id, slug, learnerId, run, save, kept, heard };
+  return { ...test, operator, id, slug, learnerId, run, saved, save, edit, kept, heard };
 }
 
 function optionsOf(run: GrammarRunToDo): string[] {
@@ -75,14 +82,16 @@ function optionsOf(run: GrammarRunToDo): string[] {
 
 describe("Editing a published Grammar Lesson", () => {
   it("saves new text and keeps the Learner's run under way, answers and all", async () => {
-    const { core, slug, learnerId, run, save, operator, id } = await withRunUnderWay();
+    const { core, slug, learnerId, run, saved, save, operator, id } = await withRunUnderWay();
+    const [first, second, third] = await saved();
 
     await save({
       explanation: "Động từ to be nói ai là gì.",
       exercises: [
-        choice("She ___ my teacher.", ["is", "am", "are", "was"], 0, "Chủ ngữ số ít dùng is."),
-        gap("He ___ like tea.", ["doesn't"], "Phủ định ngôi thứ ba."),
+        { id: first.id, ...choice("She ___ my teacher.", ["is", "am", "are", "was"], 0, "Chủ ngữ số ít dùng is.") },
+        { id: second.id, ...gap("He ___ like tea.", ["doesn't"], "Phủ định ngôi thứ ba.") },
         {
+          id: third.id,
           kind: "order",
           prompt: "Xếp lại câu.",
           pieces: ["I", "went", "to school"],
@@ -114,71 +123,122 @@ describe("Editing a published Grammar Lesson", () => {
     expect(await kept()).toBe(true);
   });
 
-  it("cancels the run under way when an exercise is added or removed, so the Learner starts over", async () => {
-    for (const exercises of [[...EXERCISES, gap("They ___ here.", ["are"])], EXERCISES.slice(1)]) {
-      const { core, slug, learnerId, run, save, kept } = await withRunUnderWay();
+  it("keeps the id of every exercise left when others are added, removed or moved", async () => {
+    const { saved, edit } = await withRunUnderWay();
+    const [first, second, third] = await saved();
 
-      await save({ exercises });
+    await edit(() => [third, gap("They ___ here.", ["are"]), first]);
 
-      expect(await kept()).toBe(false);
-      const anew = (await core.startGrammarRun(learnerId, slug))!;
-      expect(anew.exercises.map(({ prompt }) => prompt)).toEqual(exercises.map(({ prompt }) => prompt));
-      expect(anew.exercises.every(({ answered }) => answered === null)).toBe(true);
-      // The run it cancelled cannot be answered any more.
-      await expect(
-        core.answerGrammarExercise(learnerId, run.runId, run.exercises[1].id, { kind: "gap", text: "doesn't" }),
-      ).rejects.toThrow(GrammarRunCancelledError);
-    }
+    const after = await saved();
+    expect(after.map(({ id, position }) => [id, position])).toEqual([
+      [third.id, 0],
+      [expect.any(String), 1],
+      [first.id, 2],
+    ]);
+    expect([first.id, second.id, third.id]).not.toContain(after[1].id);
+    expect(after[2]).toEqual({ ...first, position: 2 });
+  });
+
+  it("takes an exercise whose id the lesson does not have, or has given already, as a new one", async () => {
+    const { operator, saved, edit } = await withRunUnderWay();
+    const { id: otherId } = await operator.createGrammarLesson({ title: "Bài khác", level: "A1" });
+    await operator.saveGrammarLesson(otherId, { ...LESSON, title: "Bài khác" });
+    const others = (await operator.getGrammarLesson(otherId))!.exercises;
+    const [first] = await saved();
+
+    await edit(() => [first, first, others[0], { ...others[1], id: "không phải id" }]);
+
+    const ids = (await saved()).map(({ id }) => id);
+    expect(ids[0]).toBe(first.id);
+    expect(new Set([...ids, ...others.map(({ id }) => id)]).size).toBe(4 + others.length);
+    expect((await operator.getGrammarLesson(otherId))!.exercises).toEqual(others);
+  });
+
+  it("keeps the run under way with the exercises it began with, in order, when others are added or moved", async () => {
+    const { core, slug, learnerId, run, edit } = await withRunUnderWay();
+
+    await edit(([first, second, third]) => [third, gap("They ___ here.", ["are"]), second, first]);
+
+    const picked = (await core.startGrammarRun(learnerId, slug))!;
+    expect(picked.runId).toBe(run.runId);
+    expect(picked.exercises.map(({ id }) => id)).toEqual(run.exercises.map(({ id }) => id));
+    expect(picked.exercises.map(({ answered }) => answered?.right ?? null)).toEqual([true, null, null]);
+    // It is completed by its own exercises, the new one left out.
+    await core.answerGrammarExercise(learnerId, run.runId, run.exercises[1].id, { kind: "gap", text: "doesn't" });
+    const last = await core.answerGrammarExercise(learnerId, run.runId, run.exercises[2].id, { kind: "order", pieces: [0, 1, 2] });
+    expect(last!.completed).toMatchObject({ total: 3 });
+    // Done again, the lesson is all it has now.
+    expect((await core.startGrammarRun(learnerId, slug))!.exercises).toHaveLength(4);
+  });
+
+  it("cancels the run under way when one of its exercises is removed, so the Learner starts over", async () => {
+    const { core, slug, learnerId, run, edit, kept } = await withRunUnderWay();
+
+    await edit((exercises) => exercises.slice(1));
+
+    expect(await kept()).toBe(false);
+    const anew = (await core.startGrammarRun(learnerId, slug))!;
+    expect(anew.exercises.map(({ id }) => id)).toEqual(run.exercises.slice(1).map(({ id }) => id));
+    expect(anew.exercises.every(({ answered }) => answered === null)).toBe(true);
+    // The run it cancelled cannot be answered any more.
+    await expect(
+      core.answerGrammarExercise(learnerId, run.runId, run.exercises[1].id, { kind: "gap", text: "doesn't" }),
+    ).rejects.toThrow(GrammarRunCancelledError);
+  });
+
+  it.each([
+    ["removed", () => [] as GrammarExerciseInput[]],
+    ["given another right answer", ({ id }: GrammarExercise) => [{ id, ...gap("They ___ here.", ["were"]) }]],
+  ])("cancels only the runs that have the exercise %s", async (_, change) => {
+    const { core, slug, signUp, edit, kept } = await withRunUnderWay();
+    await edit((exercises) => [...exercises, gap("They ___ here.", ["are"])]);
+    const otherId = (await core.ensureLearner(await signUp("later@example.com"))).id;
+    const later = (await core.startGrammarRun(otherId, slug))!;
+    expect(later.exercises).toHaveLength(4);
+
+    await edit((exercises) => [...exercises.slice(0, 3), ...change(exercises[3])]);
+
+    expect(await kept()).toBe(true);
+    expect((await core.startGrammarRun(otherId, slug))!.runId).not.toBe(later.runId);
   });
 
   const [CHOICE, GAP, ORDER] = EXERCISES;
-  const changing = (at: number, exercise: GrammarExerciseInput) => EXERCISES.with(at, exercise);
 
-  it.each([
-    ["a new right option", changing(0, choice("She ___ a teacher.", ["is", "am", "are", "be"], 1))],
-    ["a gap answer no longer accepted", changing(1, gap("She ___ like coffee.", ["does not"]))],
-    ["new word order pieces", changing(2, order(["I", "walked", "to school"], [["I", "walked", "to school"]]))],
-    ["a right order taken away", changing(2, order(["I", "went", "to school"], [["to school", "I", "went"]]))],
-    ["an exercise of another kind", changing(0, gap("She ___ a teacher.", ["is"]))],
-    ["new text for the right option", changing(0, { ...CHOICE, options: ["are", "am", "is", "be"] } as GrammarExerciseInput)],
-  ])("cancels the run under way for %s", async (_, exercises) => {
-    const { save, kept } = await withRunUnderWay();
+  it.each<[string, number, GrammarExerciseInput]>([
+    ["a new right option", 0, choice("She ___ a teacher.", ["is", "am", "are", "be"], 1)],
+    ["a gap answer no longer accepted", 1, gap("She ___ like coffee.", ["does not"])],
+    ["new word order pieces", 2, order(["I", "walked", "to school"], [["I", "walked", "to school"]])],
+    ["a right order taken away", 2, order(["I", "went", "to school"], [["to school", "I", "went"]])],
+    ["an exercise of another kind", 0, gap("She ___ a teacher.", ["is"])],
+    ["new text for the right option", 0, { ...CHOICE, options: ["are", "am", "is", "be"] } as GrammarExerciseInput],
+  ])("cancels the run under way for %s", async (_, at, exercise) => {
+    const { edit, kept } = await withRunUnderWay();
 
-    await save({ exercises });
+    await edit((exercises) => exercises.with(at, { ...exercise, id: exercises[at].id } as GrammarExercise));
 
     expect(await kept()).toBe(false);
   });
 
-  it.each([
-    ["new option text", changing(0, { ...CHOICE, options: ["is", "am", "are", "was"] } as GrammarExerciseInput)],
-    ["a gap answer accepted more, the main one put second", changing(1, gap("She ___ like coffee.", ["does not", "Doesn't"]))],
-    ["a right order added", changing(2, { ...ORDER, orders: [["I", "went", "to school"], ["to school", "I", "went"]] } as GrammarExerciseInput)],
-  ])("keeps the run under way for %s", async (_, exercises) => {
-    const { core, learnerId, run, save, kept } = await withRunUnderWay();
+  it.each<[string, number, GrammarExerciseInput]>([
+    ["new option text", 0, { ...CHOICE, options: ["is", "am", "are", "was"] } as GrammarExerciseInput],
+    ["a gap answer accepted more, the main one put second", 1, gap("She ___ like coffee.", ["does not", "Doesn't"])],
+    ["a right order added", 2, { ...ORDER, orders: [["I", "went", "to school"], ["to school", "I", "went"]] } as GrammarExerciseInput],
+  ])("keeps the run under way for %s", async (_, at, exercise) => {
+    const { core, learnerId, run, edit, kept } = await withRunUnderWay();
 
-    await save({ exercises });
+    await edit((exercises) => exercises.with(at, { ...exercise, id: exercises[at].id } as GrammarExercise));
 
     expect(await kept()).toBe(true);
     // The new accepted answer counts for the Learner at once.
-    if (exercises[1] !== GAP) {
+    if (exercise.kind === GAP.kind) {
       await expect(
         core.answerGrammarExercise(learnerId, run.runId, run.exercises[1].id, { kind: "gap", text: "does not" }),
       ).resolves.toMatchObject({ right: true });
     }
   });
 
-  it("cancels the run under way when exercises that score alike swap places", async () => {
-    const she = choice("She ___ a teacher.", ["is", "am", "are", "be"], 0);
-    const he = choice("He ___ a doctor.", ["is", "am", "are", "be"], 0);
-    const { save, kept } = await withRunUnderWay({ exercises: [she, he] });
-
-    await save({ exercises: [he, she] });
-
-    expect(await kept()).toBe(false);
-  });
-
-  it("edits a hidden lesson the same way, its run under way cancelled by a new exercise", async () => {
-    const { operator, id, save, kept } = await withRunUnderWay();
+  it("edits a hidden lesson the same way, its run under way cancelled by an exercise removed", async () => {
+    const { operator, id, saved, save, kept } = await withRunUnderWay();
     /** Saves `change` while the lesson is hidden, then publishes it again. */
     const saveHidden = async (change: Partial<GrammarLessonInput>) => {
       await operator.hideGrammarLesson(id);
@@ -189,12 +249,12 @@ describe("Editing a published Grammar Lesson", () => {
 
     await saveHidden({ explanation: "Giải thích mới." });
     expect(await kept()).toBe(true);
-    await saveHidden({ exercises: EXERCISES.slice(1) });
+    await saveHidden({ exercises: (await saved()).slice(1) });
     expect(await kept()).toBe(false);
   });
 
   it("keeps a completed run's score and lá, and the path its best score, when exercises change", async () => {
-    const { core, learnerId, run, save } = await withRunUnderWay();
+    const { core, learnerId, run, edit } = await withRunUnderWay();
     await core.answerGrammarExercise(learnerId, run.runId, run.exercises[1].id, { kind: "gap", text: "don't" });
     const third = run.exercises[2];
     if (third.kind !== "order") throw new Error("The third exercise is not word order");
@@ -205,7 +265,7 @@ describe("Editing a published Grammar Lesson", () => {
     expect(done!.completed).toMatchObject({ right: 2, total: 3 });
     const xp = await core.xp(learnerId);
 
-    await save({ exercises: EXERCISES.slice(0, 2) });
+    await edit(([first]) => [{ id: first.id, ...choice("She ___ a teacher.", ["is", "am", "are", "be"], 1) }]);
 
     expect(await core.xp(learnerId)).toEqual(xp);
     const [level] = await core.grammarPath(learnerId);

@@ -15,7 +15,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { cancelsGrammarRuns, type GrammarExample, type GrammarLesson, type GrammarLevel } from "@flumii/core";
+import { exercisesCancellingRuns, type GrammarExample, type GrammarLesson, type GrammarLevel } from "@flumii/core";
 import { IconButton } from "../../luyen-nghe/icon-button";
 import { LineAudio } from "../../luyen-nghe/[bo]/[bai]/lesson-publishing";
 import { saveGrammarLessonAction, type SaveState } from "../actions";
@@ -35,7 +35,8 @@ let nextKey = 0;
  * level, Grammar Points, explanation, examples and exercises. An example's audio
  * shows until its words change; saving a draft then drops it, while saving
  * a lesson Learners can see makes it anew. Before a save that would cancel
- * the Learners' Grammar Runs under way, the Operator is asked to confirm.
+ * some of the Learners' Grammar Runs under way, the Operator is asked to
+ * confirm.
  */
 export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
   const [title, setTitle] = useState(lesson.title);
@@ -51,19 +52,18 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
   const live = lesson.state !== "draft";
 
   // What was saved changes after saving and once audio is made: show it,
-  // unless the Operator is still writing.
+  // unless the Operator is still writing. Then it shows once they save, so
+  // that a new exercise has its id before it is saved again.
   const saved = JSON.stringify(lesson);
   const [shown, setShown] = useState(saved);
-  if (saved !== shown) {
+  if (saved !== shown && !dirty) {
     setShown(saved);
-    if (!dirty) {
-      setTitle(lesson.title);
-      setLevel(lesson.level);
-      setPoints(lesson.points);
-      setExplanation(lesson.explanation);
-      setRows(lesson.examples.map((e) => ({ ...e, key: nextKey++ })));
-      setExercises(lesson.exercises.map(exerciseRow));
-    }
+    setTitle(lesson.title);
+    setLevel(lesson.level);
+    setPoints(lesson.points);
+    setExplanation(lesson.explanation);
+    setRows(lesson.examples.map((e) => ({ ...e, key: nextKey++ })));
+    setExercises(lesson.exercises.map(exerciseRow));
   }
 
   const change = () => {
@@ -99,7 +99,7 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
       if (next.saved) setDirty(false);
     });
   const save = () => {
-    if (live && cancelsGrammarRuns(lesson.exercises, lessonInput().exercises)) setConfirming(true);
+    if (live && exercisesCancellingRuns(lesson.exercises, lessonInput().exercises).length > 0) setConfirming(true);
     else saveNow();
   };
 
@@ -261,10 +261,11 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
 
       {live && (
         <p className="text-sm text-muted-foreground">
-          Bài này đã đăng nên phải luôn đủ nội dung, kể cả khi đang ẩn. Sửa chữ, thêm đáp án được chấp nhận hay thêm thứ tự
-          đúng thì lần làm dở của người học vẫn giữ. Thêm, xoá, đổi thứ tự câu bài tập, đổi dạng câu, đổi đáp án đúng hay
-          đổi mảnh từ thì mọi lần làm dở bị huỷ; lần làm đã xong vẫn giữ điểm và lá. Câu ví dụ mới được tạo audio ngay khi
-          lưu.
+          Bài này đã đăng nên phải luôn đủ nội dung, kể cả khi đang ẩn. Thêm câu bài tập, đổi thứ tự câu, sửa đề,
+          lời giải thích hay lựa chọn sai, thêm đáp án được chấp nhận hay thứ tự đúng thì lượt dở của người học vẫn
+          giữ; câu mới chỉ có trong lượt bắt đầu sau đó. Xoá một câu, đổi hay bỏ đáp án đúng, thứ tự đúng hoặc mảnh
+          từ của câu thì chỉ các lượt dở có câu đó bị huỷ; lượt đã xong vẫn giữ điểm và lá. Câu ví dụ mới được tạo
+          audio ngay khi lưu.
         </p>
       )}
 
@@ -286,10 +287,10 @@ export function GrammarLessonEditor({ lesson }: { lesson: GrammarLesson }) {
       <ResponsiveDialog alert open={confirming} onOpenChange={setConfirming}>
         <ResponsiveDialogContent>
           <ResponsiveDialogHeader>
-            <ResponsiveDialogTitle>Huỷ các lần làm dở của người học?</ResponsiveDialogTitle>
+            <ResponsiveDialogTitle>Huỷ các lượt dở có câu bị đổi?</ResponsiveDialogTitle>
             <ResponsiveDialogDescription>
-              Thay đổi này thêm, xoá hay đổi thứ tự câu bài tập, hoặc đổi cách chấm một câu. Người học đang làm dở bài này
-              sẽ phải làm lại từ đầu. Lần làm đã xong vẫn giữ điểm và lá.
+              Thay đổi này xoá câu bài tập, hoặc đổi hay bỏ đáp án đúng, thứ tự đúng hoặc mảnh từ của câu. Người học đang
+              làm dở một lượt có câu đó sẽ phải làm lại từ đầu. Các lượt dở khác vẫn giữ, lượt đã xong vẫn giữ điểm và lá.
             </ResponsiveDialogDescription>
           </ResponsiveDialogHeader>
           <ResponsiveDialogFooter>
