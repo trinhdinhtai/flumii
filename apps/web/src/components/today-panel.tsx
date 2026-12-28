@@ -22,7 +22,7 @@ export function TodayPanel({
   /** The Deck in progress the Learner last sorted a Word of, if any. */
   resume?: DeckInProgress;
 }) {
-  const { dueToday, reviewCount, accuracy } = progress;
+  const { dueToday, waitingToday, reviewCount, accuracy } = progress;
   const dueTomorrow = progress.forecast[0]?.dueCount ?? 0;
   const due = dueToday > 0;
 
@@ -52,12 +52,21 @@ export function TodayPanel({
         {!due && (
           <p className="flex items-start gap-2 text-sm">
             <CircleCheck aria-hidden className="mt-0.5 size-4 shrink-0 text-primary" />
-            <span>
-              Đã ôn hết hôm nay.{" "}
-              <span className="text-muted-foreground">
-                {dueTomorrow > 0 ? `Mai có ${dueTomorrow} thẻ.` : "Hẹn gặp lại ngày mai!"}
+            {waitingToday > 0 ? (
+              <span>
+                Đã ôn hết thẻ đến hạn.{" "}
+                <span className="text-muted-foreground">
+                  Lát nữa có {count(waitingToday)} thẻ chờ ôn lại.
+                </span>
               </span>
-            </span>
+            ) : (
+              <span>
+                Đã ôn hết hôm nay.{" "}
+                <span className="text-muted-foreground">
+                  {dueTomorrow > 0 ? `Mai có ${dueTomorrow} thẻ.` : "Hẹn gặp lại ngày mai!"}
+                </span>
+              </span>
+            )}
           </p>
         )}
         {(due || resume) && (

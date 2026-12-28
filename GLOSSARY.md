@@ -151,6 +151,8 @@ Daily Review chia thành từng **lượt** tối đa 20 Card. Hết một lư�
 - **Ôn nhanh** — lật thẻ: hiện từ tiếng Anh, Learner nhớ nghĩa (Anh → Việt) rồi tự chấm.
 - **Ôn sâu** — Learner gõ lại từ tiếng Anh (Việt → Anh) hoặc nghe rồi viết.
 
+Card vừa bị chấm Quên rồi là **chờ ôn lại**: không tính là đến hạn cho tới khi hết thời gian chờ (10 phút). Khi hôm nay chỉ còn Card chờ ôn lại, Learner có thể đợi hoặc chọn **Ôn luôn** để ôn trước giờ.
+
 ## Rating (Tự chấm)
 
 Đánh giá cho một lượt ôn Card: **Quên rồi / Mơ hồ / Đã nhớ / Quá dễ**. Rating quyết định lần ôn tiếp theo của Card. Ở Ôn sâu, app gợi ý Rating theo câu trả lời: sai hoặc hiện đáp án là Quên rồi, dùng gợi ý là Mơ hồ.
@@ -169,7 +171,7 @@ Mức nhớ của một Card theo khoảng cách ôn hiện tại: bậc 1 dư�
 
 ## Studied Day (Ngày đã học)
 
-Một ngày (theo múi giờ của Learner) mà Learner đạt ít nhất một điều kiện: đã ôn ít nhất 10 lượt Card; đã ôn ít nhất 1 lượt và hết Card đến hạn hôm đó; hoặc đã học xong ít nhất một bài **Learn Session**. Luyện dịch, **Dictation**, **Grammar Lesson** và Luyện viết không tính.
+Một ngày (theo múi giờ của Learner) mà Learner đạt ít nhất một điều kiện: đã ôn ít nhất 10 lượt Card; đã ôn ít nhất 1 lượt và hết Card đến hạn hôm đó, kể cả Card chờ ôn lại; hoặc đã học xong ít nhất một bài **Learn Session**. Luyện dịch, **Dictation**, **Grammar Lesson** và Luyện viết không tính.
 
 ## Streak (Chuỗi ngày học)
 

@@ -152,10 +152,11 @@ describe("Studied Day and Streak", () => {
   });
 
   it("keeps a Studied Day once earned, even when later Ratings leave Cards due", async () => {
-    const { core, learner, rate, learn } = await setup({ due: 1 });
+    const { core, clock, learner, rate, learn } = await setup({ due: 1 });
     await rate(1, "easy");
 
     await learn(1, "missed");
+    clock.set(new Date(clock.now().getTime() + 60_000)); // its step is up
     await rate(1, "again");
     expect(await core.progress(learner.id)).toMatchObject({ streak: 1, studiedToday: true });
 
@@ -213,10 +214,11 @@ describe("Studied Day and Streak", () => {
 });
 
 describe("Progress", () => {
-  it("counts the Cards due today and the Words the Learner has learned", async () => {
-    const { core, learner, learn } = await setup({ due: 0 });
+  it("counts the Cards due now, those waiting and the Words the Learner has learned", async () => {
+    const { core, clock, learner, learn } = await setup({ due: 0 });
     expect(await core.progress(learner.id)).toMatchObject({
       dueToday: 0,
+      waitingToday: 0,
       learnedWordCount: 0,
     });
 
@@ -224,9 +226,13 @@ describe("Progress", () => {
     await learn(1, "known");
 
     expect(await core.progress(learner.id)).toMatchObject({
-      dueToday: 2,
+      dueToday: 0,
+      waitingToday: 2,
       learnedWordCount: 3,
     });
+
+    clock.set(new Date(clock.now().getTime() + 60_000)); // their step is up
+    expect(await core.progress(learner.id)).toMatchObject({ dueToday: 2, waitingToday: 0 });
   });
 
   it("counts the Ratings of Ôn tập, not those of lessons or Biết rồi", async () => {

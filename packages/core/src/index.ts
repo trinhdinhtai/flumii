@@ -140,6 +140,7 @@ export type { Operator } from "./operator";
 export { RATINGS } from "./daily-review";
 export type {
   DailyReview,
+  WaitingCards,
   FsrsState,
   Rating,
   ReviewItem,

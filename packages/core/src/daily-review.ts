@@ -46,10 +46,21 @@ export type ReviewItem = {
   intervals: Record<Rating, number>;
 };
 
+export type WaitingCards = {
+  count: number;
+  /** How long until the first of them is due, in milliseconds. */
+  nextIn: number;
+  /** When the last of them is due. */
+  lastDueAt: Date;
+};
+
 export type DailyReview = {
-  /** Cards still to review today. */
+  /** Cards to review now. */
   dueCount: number;
+  /** The Card to review now, or null when none is due yet. */
   next: ReviewItem | null;
+  /** Cards that come back later today, once their learning step is up; null when none do. */
+  waiting: WaitingCards | null;
   /** Whether the Learner's latest Rating can still be undone. */
   canUndo: boolean;
 };
@@ -261,9 +272,10 @@ function reviewItem(
 /**
  * The Learner's Cards due today, soonest first: Cards in review are due
  * for the whole day, Cards in learning or relearning steps once their step
- * is up (`dueNow`) and ahead of time otherwise (`later`).
+ * is up (`dueNow`), and wait for it otherwise (`later`). Steps that are up by
+ * `upTo` count as up already.
  */
-async function dueCardsToday(q: Db, learner: Learner, now: Date) {
+async function dueCardsToday(q: Db, learner: Learner, now: Date, upTo = now) {
   const cards = await q
     .select({
       wordId: schema.word.id,
@@ -282,17 +294,23 @@ async function dueCardsToday(q: Db, learner: Learner, now: Date) {
     .orderBy(asc(schema.card.dueAt), asc(schema.card.seq));
 
   const isDueNow = (c: (typeof cards)[number]) =>
-    c.scheduleStatus === "review" || c.dueAt <= now;
+    c.scheduleStatus === "review" || c.dueAt <= now || c.dueAt <= upTo;
   return {
     dueNow: cards.filter(isDueNow),
     later: cards.filter((c) => !isDueNow(c)),
   };
 }
 
-/** How many of the Learner's Cards are still due today. */
-export async function dueCountToday(q: Db, learner: Learner, now: Date) {
+/** How many of the Learner's Cards are due now, and how many wait to come back today. */
+export async function dueCountsToday(q: Db, learner: Learner, now: Date) {
   const { dueNow, later } = await dueCardsToday(q, learner, now);
-  return dueNow.length + later.length;
+  return { dueNow: dueNow.length, waiting: later.length };
+}
+
+/** How many of the Learner's Cards are still to review today, waiting ones too. */
+export async function dueCountToday(q: Db, learner: Learner, now: Date) {
+  const { dueNow, waiting } = await dueCountsToday(q, learner, now);
+  return dueNow + waiting;
 }
 
 export function dailyReviews({ db, clock }: CoreDeps) {
@@ -317,19 +335,24 @@ export function dailyReviews({ db, clock }: CoreDeps) {
 
   return {
     /**
-     * Today's Daily Review for the Learner and what to show next: Cards due
-     * now, then Cards whose learning step is not up yet. New Words come in
+     * Today's Daily Review for the Learner and what to show next. Cards whose
+     * learning step is not up yet wait, unless the Learner chose to review
+     * ahead: then those due by `aheadTo` count as due now. A Card rated Quên
+     * rồi meanwhile is due after it, so it waits again. New Words come in
      * through Learn Sessions only.
      */
-    async dailyReview(learnerId: string): Promise<DailyReview> {
+    async dailyReview(
+      learnerId: string,
+      { aheadTo }: { aheadTo?: Date } = {},
+    ): Promise<DailyReview> {
       const now = clock.now();
       const learner = await getLearner(db, learnerId);
       const [{ dueNow, later }, undoable] = await Promise.all([
-        dueCardsToday(db, learner, now),
+        dueCardsToday(db, learner, now, aheadTo),
         undoableRating(db, learner, now),
       ]);
 
-      const nextCard = dueNow[0] ?? later[0];
+      const nextCard = dueNow.at(0);
       let next: ReviewItem | null = null;
       if (nextCard) {
         const [card] = await db
@@ -348,8 +371,16 @@ export function dailyReviews({ db, clock }: CoreDeps) {
       }
 
       return {
-        dueCount: dueNow.length + later.length,
+        dueCount: dueNow.length,
         next,
+        waiting:
+          later.length > 0
+            ? {
+                count: later.length,
+                nextIn: later[0].dueAt.getTime() - now.getTime(),
+                lastDueAt: later[later.length - 1].dueAt,
+              }
+            : null,
         canUndo: undoable !== undefined,
       };
     },
