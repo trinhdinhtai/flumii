@@ -11,9 +11,11 @@
  *   pnpm db:import-grammar --update   also replaces the explanation of lessons
  *                                     already there with the one in their file,
  *                                     over any change an Operator made to it,
- *                                     and adds the file's exercises to those with none
+ *                                     adds the file's exercises they lack, and gives
+ *                                     those they have the file's difficulty and point
  *
- * `points` are codes of packages/core/src/grammar-point.ts. A file, e.g. content/grammar/a1/01-to-be.json:
+ * `points` are codes of packages/core/src/grammar-point.ts. An exercise may say its
+ * `difficulty`, 1 to 3, and its `point`, one of the lesson's. A file, e.g. content/grammar/a1/01-to-be.json:
  *
  *   {
  *     "title": "Động từ to be",
@@ -22,7 +24,7 @@
  *     "explanation": "Động từ **to be** có ba dạng ở hiện tại…\n\nĐoạn sau…",
  *     "examples": [{ "english": "I **am** a student.", "vietnamese": "Tôi là học sinh." }],
  *     "exercises": [
- *       { "kind": "choice", "prompt": "She ___ happy.", "options": ["is", "are", "am", "be"], "answer": 0, "explanation": "…" },
+ *       { "kind": "choice", "prompt": "She ___ happy.", "options": ["is", "are", "am", "be"], "answer": 0, "explanation": "…", "difficulty": 1, "point": "to-be" },
  *       { "kind": "gap", "prompt": "They ___ late.", "answers": ["aren't", "are not"], "explanation": "…" },
  *       { "kind": "order", "prompt": "Bạn có mệt không?", "orders": [["are", "you", "tired"]], "end": "?", "explanation": "…" }
  *     ]
@@ -71,14 +73,17 @@ async function main() {
   const client = postgres(process.env.DATABASE_URL, { max: 1 });
   try {
     const core = createCore({ db: drizzle({ client, schema }), clock: { now: () => new Date() }, wordAudio });
-    const { created, updated, exercisesAdded, pointsAdded, published, unpublished } = await core.importGrammarLessons(files, {
-      update: args.includes("--update"),
-    });
+    const { created, updated, exercisesAdded, exercisesUpdated, pointsNotTaught, pointsAdded, published, unpublished } =
+      await core.importGrammarLessons(files, { update: args.includes("--update") });
     console.log(
-      `Read ${files.length} Grammar Lesson file(s): ${created.length} created, ${updated.length} updated, ${exercisesAdded.length} given exercises, ${pointsAdded.length} given Grammar Points, ${published.length} published, ${unpublished.length} still drafts`,
+      `Read ${files.length} Grammar Lesson file(s): ${created.length} created, ${updated.length} updated, ${exercisesAdded.length} given exercises, ${exercisesUpdated.length} given difficulties or points of exercises, ${pointsAdded.length} given Grammar Points, ${published.length} published, ${unpublished.length} still drafts`,
     );
     for (const lesson of updated) console.log(`  updated ${lesson}`);
     for (const lesson of exercisesAdded) console.log(`  added exercises to ${lesson}`);
+    for (const lesson of exercisesUpdated) console.log(`  updated difficulties or points of exercises of ${lesson}`);
+    for (const { lesson, points } of pointsNotTaught) {
+      console.warn(`  ${lesson} does not teach ${points.join(", ")}: new exercises about it were left out`);
+    }
     for (const lesson of pointsAdded) console.log(`  added Grammar Points to ${lesson}`);
     for (const { lesson, reasons } of unpublished) {
       console.warn(`  ${lesson}: ${reasons.map((r) => JSON.stringify(r)).join(", ")}`);

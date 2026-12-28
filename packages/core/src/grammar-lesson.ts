@@ -672,7 +672,7 @@ function checkDetails(input: GrammarLessonDetails): GrammarLessonDetails {
 }
 
 /** `points`, each once. Throws when one is not in the catalogue. */
-export function checkPoints(points: readonly string[]): string[] {
+function checkPoints(points: readonly string[]): string[] {
   const unknown = points.find((point) => grammarPointName(point) === null);
   if (unknown !== undefined) throw new Error(`No Grammar Point "${unknown}"`);
   return [...new Set(points)];
@@ -700,6 +700,7 @@ async function lockLesson(db: Db, id: string) {
       slug: schema.grammarLesson.slug,
       title: schema.grammarLesson.title,
       level: schema.grammarLesson.level,
+      points: schema.grammarLesson.points,
     })
     .from(schema.grammarLesson)
     .where(eq(schema.grammarLesson.id, id))
@@ -748,6 +749,78 @@ async function writeExercises(db: Db, lessonId: string, exercises: GrammarExerci
     if (id) await db.update(schema.grammarExercise).set(row).where(eq(schema.grammarExercise.id, id));
     else await db.insert(schema.grammarExercise).values({ lessonId, ...row });
   }
+}
+
+/** What two exercises of a content file, or one of a file and one of a lesson, have alike when they are the same one. */
+export function exerciseKey({ kind, prompt }: Pick<GrammarExerciseInput, "kind" | "prompt">): string {
+  return `${kind}\n${tidyLine(prompt)}`;
+}
+
+/** What mergeExercises did to a lesson. */
+export type ExercisesMerged = {
+  added: number;
+  /** How many exercises it had were given another difficulty or Grammar Point. */
+  updated: number;
+  /** The Grammar Points given that the lesson does not teach. */
+  untaught: string[];
+};
+
+/**
+ * Adds to the lesson `lessonId`, after those it has, each of `exercises`
+ * it lacks, told apart by exerciseKey. Each it has gets the difficulty
+ * and Grammar Point given, when given, and is otherwise left as it is, so
+ * no Grammar Run is cancelled. Given a point the lesson does not teach,
+ * one it has keeps its own, and one it lacks is left out.
+ */
+export async function mergeExercises(
+  db: Db,
+  lessonId: string,
+  exercises: readonly GrammarExerciseInput[],
+): Promise<ExercisesMerged> {
+  const tidied = checkExercises(exercises);
+  return db.transaction(async (tx) => {
+    const { points } = await lockLesson(tx, lessonId);
+    const saved = await readExercises(tx, lessonId);
+    const known = new Map(saved.map((exercise) => [exerciseKey(exercise), exercise]));
+    const merged: ExercisesMerged = { added: 0, updated: 0, untaught: [] };
+    let position = (saved.at(-1)?.position ?? -1) + 1;
+    for (const [i, exercise] of tidied.entries()) {
+      const { point } = exercise;
+      const taught = point === null || points.includes(point);
+      if (!taught && !merged.untaught.includes(point)) merged.untaught.push(point);
+      const old = known.get(exerciseKey(exercise));
+      if (!old) {
+        if (!taught) continue;
+        const [placed] = placeInPoints([exercise], points);
+        await tx.insert(schema.grammarExercise).values({ lessonId, position: position++, ...exerciseRow(placed) });
+        merged.added++;
+        continue;
+      }
+      const next = { difficulty: exercises[i].difficulty ?? old.difficulty, point: (taught && point) || old.point };
+      if (next.difficulty === old.difficulty && next.point === old.point) continue;
+      await tx.update(schema.grammarExercise).set(next).where(eq(schema.grammarExercise.id, old.id));
+      merged.updated++;
+    }
+    return merged;
+  });
+}
+
+/**
+ * Makes the lesson `lessonId` teach `points` when it teaches none, its
+ * exercises about the first of them. Returns whether it taught none.
+ */
+export async function givePoints(db: Db, lessonId: string, points: readonly string[]): Promise<boolean> {
+  const checked = checkPoints(points);
+  return db.transaction(async (tx) => {
+    // Checked with the lesson locked, so points an Operator is saving are not lost.
+    if ((await lockLesson(tx, lessonId)).points.length > 0) return false;
+    await tx.update(schema.grammarLesson).set({ points: checked }).where(eq(schema.grammarLesson.id, lessonId));
+    await tx
+      .update(schema.grammarExercise)
+      .set({ point: checked[0] })
+      .where(and(eq(schema.grammarExercise.lessonId, lessonId), isNull(schema.grammarExercise.point)));
+    return true;
+  });
 }
 
 /** What a row of `exercise` holds beyond its lesson and position. */
