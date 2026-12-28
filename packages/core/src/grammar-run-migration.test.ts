@@ -81,3 +81,27 @@ it("begins a Grammar Run for the app not updated yet, which gives no exercises",
   const run = (await createCore({ db, clock: { now: () => now } }).startGrammarRun(learnerId, "to-be-a1"))!;
   expect(run.exercises.map(({ id }) => id)).toEqual([first, second]);
 });
+
+it("gives the exercises there were a difficulty by their place, and the first Grammar Point of their lesson", async () => {
+  const db = drizzle({ client: new PGlite({ extensions: { fuzzystrmatch } }), schema });
+  await migrateUpTo(db, "0059_grammar_run_exercises");
+  const [taughtId, untaughtId] = [randomUUID(), randomUUID()];
+  await db.execute(sql`
+    insert into grammar_lesson (id, slug, title, level, position, state, source, explanation, points, created_at) values
+      (${taughtId}, 'to-be-a1', 'To be', 'A1', 0, 'published', 'operator', 'Giải thích.', '{to-be,articles}', ${now.toISOString()}),
+      (${untaughtId}, 'can-a1', 'Can', 'A1', 1, 'draft', 'operator', '', '{}', ${now.toISOString()})`);
+  await db.execute(sql`
+    insert into grammar_exercise (lesson_id, position, kind, prompt, data, explanation)
+    select lesson, n, 'gap', 'They ___ here. ' || n, '{"kind":"gap","answers":["are"]}', 'Số nhiều.'
+    from unnest(array[${taughtId}, ${untaughtId}]::uuid[]) lesson, generate_series(0, 6) n`);
+
+  await migrate(db, { migrationsFolder });
+
+  const operatorId = randomUUID();
+  await db.execute(sql`insert into "user" (id, name, email, is_operator) values (${operatorId}, '', 'operator@example.com', true)`);
+  const operator = await createCore({ db, clock: { now: () => now } }).asOperator(operatorId);
+  const values = async (id: string) =>
+    (await operator.getGrammarLesson(id))!.exercises.map(({ difficulty, point }) => [difficulty, point]);
+  expect(await values(taughtId)).toEqual([1, 1, 1, 1, 1, 2, 2].map((difficulty) => [difficulty, "to-be"]));
+  expect(await values(untaughtId)).toEqual([1, 1, 1, 1, 1, 2, 2].map((difficulty) => [difficulty, null]));
+});

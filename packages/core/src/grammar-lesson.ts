@@ -38,6 +38,10 @@ export type GrammarExampleInput = {
 /** How many options a multiple choice Grammar Exercise has. */
 export const CHOICE_OPTIONS = 4;
 
+/** How hard a Grammar Exercise may be, easiest first. */
+export const EXERCISE_DIFFICULTIES = [1, 2, 3] as const;
+export type GrammarExerciseDifficulty = (typeof EXERCISE_DIFFICULTIES)[number];
+
 type ExerciseBase = {
   /** The exercise of the lesson this is, however changed or moved; a new one when left out. */
   id?: string;
@@ -77,7 +81,13 @@ export const ORDER_PIECES_MIN = 2;
 export type GrammarExerciseInput = GrammarChoiceInput | GrammarGapInput | GrammarOrderInput;
 
 /** A Grammar Exercise as an Operator reads it. */
-export type GrammarExercise = { id: string; position: number } & (
+export type GrammarExercise = {
+  id: string;
+  position: number;
+  difficulty: GrammarExerciseDifficulty;
+  /** The code of the Grammar Point it is about, one of those its lesson teaches; null while the lesson teaches none. */
+  point: string | null;
+} & (
   | (GrammarChoiceInput & { options: string[] })
   | (GrammarGapInput & { answers: string[] })
   | (GrammarOrderInput & { pieces: string[]; orders: string[][] })
@@ -750,11 +760,13 @@ async function readExercises(db: Db, lessonId: string): Promise<GrammarExercise[
       prompt: schema.grammarExercise.prompt,
       data: schema.grammarExercise.data,
       explanation: schema.grammarExercise.explanation,
+      difficulty: schema.grammarExercise.difficulty,
+      point: schema.grammarExercise.point,
     })
     .from(schema.grammarExercise)
     .where(eq(schema.grammarExercise.lessonId, lessonId))
     .orderBy(asc(schema.grammarExercise.position));
-  return rows.map(({ id, position, prompt, data, explanation }) => ({ id, position, prompt, explanation, ...data }));
+  return rows.map(({ data, ...row }) => ({ ...row, ...data }));
 }
 
 /** What `exercise` keeps beyond its prompt and explanation. */
@@ -771,4 +783,4 @@ function exerciseData(exercise: GrammarExerciseDraft): schema.GrammarExerciseDat
 
 /** A Grammar Exercise checked and tidied, before it has a position; with an id when it was given one. */
 type GrammarExerciseDraft = Unplaced<GrammarExercise>;
-type Unplaced<E> = E extends unknown ? Omit<E, "id" | "position"> & { id?: string } : never;
+type Unplaced<E> = E extends unknown ? Omit<E, "id" | "position" | "difficulty" | "point"> & { id?: string } : never;

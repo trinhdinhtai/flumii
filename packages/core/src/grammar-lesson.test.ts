@@ -322,6 +322,8 @@ describe("Writing a Grammar Lesson's exercises", () => {
       {
         id: expect.any(String),
         position: 0,
+        difficulty: 1,
+        point: null,
         kind: "choice",
         prompt: "She ___ a teacher.",
         options: ["is", "am", "are", "be"],
@@ -331,6 +333,8 @@ describe("Writing a Grammar Lesson's exercises", () => {
       {
         id: expect.any(String),
         position: 1,
+        difficulty: 1,
+        point: null,
         kind: "choice",
         prompt: "They ___ here.",
         options: ["is", "am", "are", "be"],
@@ -390,6 +394,8 @@ describe("Writing a Grammar Lesson's exercises", () => {
       {
         id: expect.any(String),
         position: 0,
+        difficulty: 1,
+        point: null,
         kind: "gap",
         prompt: "She ___ like coffee.",
         answers: ["don't", "do not"],
@@ -457,6 +463,8 @@ describe("Writing a Grammar Lesson's exercises", () => {
       {
         id: expect.any(String),
         position: 0,
+        difficulty: 1,
+        point: null,
         kind: "order",
         prompt: "Hôm qua tôi đi học.",
         pieces: ["I", "went", "to school", "yesterday"],
