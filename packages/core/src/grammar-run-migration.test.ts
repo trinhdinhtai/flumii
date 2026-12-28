@@ -47,27 +47,29 @@ async function beforeRunExercises() {
   return { db, learnerId, lessonId, first, second };
 }
 
-it("goes on with a Grammar Run begun before runs kept their exercises", async () => {
+it("cancels the Grammar Runs under way with every exercise of their lesson, and keeps completed ones and their lá", async () => {
   const { db, learnerId, lessonId, first, second } = await beforeRunExercises();
-  const runId = randomUUID();
+  const [completedId, underWayId] = [randomUUID(), randomUUID()];
   await db.execute(sql`
-    insert into grammar_run (id, learner_id, lesson_id, shuffles, started_at)
-    values (${runId}, ${learnerId}, ${lessonId}, '{}', ${now.toISOString()})`);
+    insert into grammar_run (id, learner_id, lesson_id, shuffles, started_at, completed_at, right_count, exercise_count) values
+      (${completedId}, ${learnerId}, ${lessonId}, '{}', ${now.toISOString()}, ${now.toISOString()}, 1, 2),
+      (${underWayId}, ${learnerId}, ${lessonId}, '{}', ${now.toISOString()}, null, null, null)`);
   await db.execute(sql`
-    insert into grammar_answer (run_id, exercise_id, answer, "right", answered_at)
-    values (${runId}, ${first}, '{"kind":"gap","text":"is"}', true, ${now.toISOString()})`);
+    insert into grammar_answer (run_id, exercise_id, answer, "right", answered_at) values
+      (${completedId}, ${first}, '{"kind":"gap","text":"is"}', true, ${now.toISOString()}),
+      (${completedId}, ${second}, '{"kind":"gap","text":"is"}', false, ${now.toISOString()}),
+      (${underWayId}, ${first}, '{"kind":"gap","text":"is"}', true, ${now.toISOString()})`);
+  await db.execute(sql`
+    insert into xp_entry (learner_id, amount, kind, earned_at) values (${learnerId}, 5, 'grammar', ${now.toISOString()})`);
 
   await migrate(db, { migrationsFolder });
 
   const core = createCore({ db, clock: { now: () => now } });
+  expect((await core.grammarPath(learnerId))[0].lessons[0]).toMatchObject({ status: "completed", best: { right: 1, total: 2 } });
+  expect((await core.xp(learnerId)).total).toBe(5);
   const run = (await core.startGrammarRun(learnerId, "to-be-a1"))!;
-  expect(run.runId).toBe(runId);
-  expect(run.exercises.map(({ id, answered }) => [id, answered?.right ?? null])).toEqual([
-    [first, true],
-    [second, null],
-  ]);
-  const last = await core.answerGrammarExercise(learnerId, runId, second, { kind: "gap", text: "are" });
-  expect(last!.completed).toMatchObject({ right: 2, total: 2 });
+  expect(run.runId).not.toBe(underWayId);
+  expect(run.exercises.every(({ answered }) => answered === null)).toBe(true);
 });
 
 it("begins a Grammar Run for the app not updated yet, which gives no exercises", async () => {

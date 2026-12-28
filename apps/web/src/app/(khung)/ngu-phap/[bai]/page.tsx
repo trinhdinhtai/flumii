@@ -8,7 +8,7 @@ import { ScrollToTop } from "@/components/scroll-to-top";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
-import type { GrammarLessonInPath, GrammarLevel, GrammarPathLevel } from "@flumii/core";
+import { RUN_EXERCISES, type GrammarLessonInPath, type GrammarLevel, type GrammarPathLevel } from "@flumii/core";
 import { explanationGroups, explanationSections, type ExplanationSection } from "@flumii/core/grammar-text";
 import { cn } from "@/lib/utils";
 import { core } from "@/server/core";
@@ -105,7 +105,7 @@ async function Lesson({ params }: { params: Props["params"] }) {
           <ExampleList id={EXAMPLES_ID} examples={lesson.examples} accent={learner.accent} />
           {lesson.exerciseCount > 0 && (
             <LessonSection id={EXERCISES_ID} title="Bài tập">
-              <Exercises slug={lesson.slug} count={lesson.exerciseCount} standing={place?.lesson ?? null} />
+              <Exercises slug={lesson.slug} standing={place?.lesson ?? null} />
             </LessonSection>
           )}
         </div>
@@ -165,20 +165,18 @@ function placeIn(path: GrammarPathLevel[], slug: string) {
  */
 function Exercises({
   slug,
-  count,
   standing,
 }: {
   slug: string;
-  count: number;
   standing: Pick<GrammarLessonInPath, "status" | "best"> | null;
 }) {
   const status = standing?.status ?? "not-started";
   const best = standing?.best ?? null;
-  const action = { "not-started": "Làm bài tập", "in-progress": "Làm tiếp", completed: "Làm lại" }[status];
+  const action = { "not-started": "Luyện tập", "in-progress": "Làm tiếp", completed: "Làm lại" }[status];
   return (
     <div className="flex flex-col gap-4 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 sm:flex-row sm:items-center sm:justify-between md:p-6">
       <div className="flex min-w-0 flex-col gap-1">
-        <p className="font-medium tabular-nums">{count} câu bài tập</p>
+        <p className="font-medium tabular-nums">Mỗi lượt {RUN_EXERCISES} câu, từ dễ đến khó</p>
         <p className="text-sm text-muted-foreground text-pretty tabular-nums">
           {best
             ? `Điểm cao nhất của bạn: đúng ${best.right}/${best.total} câu.`

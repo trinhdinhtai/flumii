@@ -2,12 +2,15 @@
 
 import { useState } from "react";
 import { Plus, Trash2, X } from "lucide-react";
+import { EXERCISE_KIND_LABELS } from "@/app/ngu-phap/exercise-kinds";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import {
+  BANK_EXERCISES,
+  RUN_EXERCISES,
   CHOICE_OPTIONS,
   EXERCISE_DIFFICULTIES,
   type GrammarChoiceInput,
@@ -76,13 +79,7 @@ export function exerciseInput(row: ExerciseRow): GrammarExerciseInput {
 
 const OPTION_LETTERS = ["A", "B", "C", "D"];
 
-const KIND_LABELS: Record<ExerciseRow["kind"], string> = {
-  choice: "Trắc nghiệm",
-  gap: "Điền vào chỗ trống",
-  order: "Sắp xếp từ thành câu",
-};
-
-const KINDS = Object.keys(KIND_LABELS) as ExerciseRow["kind"][];
+const KINDS = Object.keys(EXERCISE_KIND_LABELS) as ExerciseRow["kind"][];
 
 const DIFFICULTY_LABELS: Record<GrammarExerciseDifficulty, string> = { 1: "1 – Dễ", 2: "2 – Vừa", 3: "3 – Khó" };
 
@@ -99,7 +96,7 @@ const DIFFICULTY_FILTER_ITEMS: Item<GrammarExerciseDifficulty | typeof ANY>[] = 
 ];
 const KIND_FILTER_ITEMS: Item<ExerciseRow["kind"] | typeof ANY>[] = [
   { value: ANY, label: "Mọi dạng" },
-  ...KINDS.map((value) => ({ value, label: KIND_LABELS[value] })),
+  ...KINDS.map((value) => ({ value, label: EXERCISE_KIND_LABELS[value] })),
 ];
 
 const PROMPT_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
@@ -172,6 +169,12 @@ export function ExerciseEditor({
           thứ tự dùng đúng đủ các mảnh. Người học thấy các mảnh theo thứ tự xáo trộn; khi chấm không tính chữ hoa và dấu phẩy.
         </p>
       </div>
+      {rows.length < BANK_EXERCISES && (
+        <p className="text-sm text-muted-foreground">
+          Bài mới có {rows.length}/{BANK_EXERCISES} câu. Mỗi lượt luyện tập rút {RUN_EXERCISES} câu, nên có đủ{" "}
+          {BANK_EXERCISES} câu thì người học làm lại mới gặp nhiều câu mới.
+        </p>
+      )}
       {rows.length === 0 ? (
         <p className="text-sm text-muted-foreground">Bài chưa có câu bài tập nào.</p>
       ) : (
@@ -208,7 +211,7 @@ export function ExerciseEditor({
             <li key={row.key} className="flex flex-col gap-3 rounded-xl bg-card p-4 ring-1 ring-foreground/10">
               <div className="flex items-center gap-2">
                 <span className="flex-1 text-sm font-medium text-muted-foreground">
-                  Câu {index + 1}: {KIND_LABELS[row.kind]}
+                  Câu {index + 1}: {EXERCISE_KIND_LABELS[row.kind]}
                 </span>
                 <IconButton
                   label={`Xoá câu bài tập ${index + 1}`}

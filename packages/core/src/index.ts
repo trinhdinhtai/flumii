@@ -459,6 +459,7 @@ export type {
   GrammarLessonToStudy,
   GrammarPathLevel,
 } from "./grammar";
+export { BANK_EXERCISES, FIRST_RUN_KINDS, RUN_EXERCISES } from "./grammar-draw";
 export { GrammarExerciseAnsweredError, GrammarRunCancelledError } from "./grammar-run";
 export type {
   GrammarAnswer,

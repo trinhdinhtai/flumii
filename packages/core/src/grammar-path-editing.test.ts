@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { GrammarExerciseInput, GrammarLevel, GrammarRunToDo } from ".";
-import { createFakeWordAudio, createTestCore } from "./testing";
+import { createFakeWordAudio, createTestCore, fullBank, inOrderOf } from "./testing";
 
 const now = new Date("2026-12-20T08:00:00Z");
 
@@ -22,7 +22,7 @@ async function withPath() {
       level,
       explanation: "Dùng để nói ai là gì.",
       examples: [{ english: "I **am** here.", vietnamese: "Tôi ở đây." }],
-      exercises: EXERCISES,
+      exercises: fullBank(EXERCISES),
     });
     await operator.generateGrammarAudio(id);
     expect(await operator.publishGrammarLesson(id)).toEqual({ published: true });
@@ -35,13 +35,18 @@ async function withPath() {
 
 type TestCore = Awaited<ReturnType<typeof withPath>>["core"];
 
-/** Answers every exercise of `run` with the option `texts[i]`. */
+/** Answers EXERCISES in `run` with the options `texts`, and the rest wrong. */
 async function answerAll(core: TestCore, learnerId: string, run: GrammarRunToDo, texts: string[]) {
-  for (const [i, text] of texts.entries()) {
-    await core.answerGrammarExercise(learnerId, run.runId, run.exercises[i].id, {
-      kind: "choice",
-      option: optionsOf(run, i).indexOf(text),
-    });
+  const ordered = inOrderOf(EXERCISES, run);
+  for (const [i, { id }] of ordered.exercises.entries()) {
+    await core.answerGrammarExercise(
+      learnerId,
+      run.runId,
+      id,
+      i < texts.length
+        ? { kind: "choice", option: optionsOf(ordered, i).indexOf(texts[i]) }
+        : { kind: "gap", text: "wrong" },
+    );
   }
 }
 
@@ -75,7 +80,7 @@ describe("Hiding a Grammar Lesson", () => {
 
     expect((await core.grammarPath(learnerId))[0].lessons[0]).toMatchObject({
       status: "completed",
-      best: { right: 1, total: 2 },
+      best: { right: 1, total: 8 },
     });
   });
 

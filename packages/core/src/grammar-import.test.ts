@@ -2,9 +2,12 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { GrammarImportValidationError, type ContentFile, type GrammarExerciseInput } from ".";
-import { createFakeWordAudio, createTestCore } from "./testing";
+import { createFakeWordAudio, createTestCore, fullBank, inOrderOf } from "./testing";
 
 const now = new Date("2026-12-17T08:00:00Z");
+
+/** As many exercises as a published lesson needs, none of EXERCISES. */
+const BANK = fullBank([]);
 
 /** A Grammar Lesson file, with `overrides` on top. */
 function lessonFile(overrides: Record<string, unknown> = {}, source = "content/grammar/a1/01-to-be.json"): ContentFile {
@@ -18,6 +21,7 @@ function lessonFile(overrides: Record<string, unknown> = {}, source = "content/g
         { english: "I **am** a student.", vietnamese: "Tôi là học sinh." },
         { english: "She **is** happy.", vietnamese: "Cô ấy vui." },
       ],
+      exercises: BANK,
       ...overrides,
     },
   };
@@ -109,10 +113,10 @@ describe("Grammar Lesson import", () => {
   it("creates lessons with the exercises of their files", async () => {
     const { core, learnerId } = await setUp();
 
-    await core.importGrammarLessons([lessonFile({ exercises: EXERCISES })]);
+    await core.importGrammarLessons([lessonFile({ exercises: [...EXERCISES, ...BANK.slice(3)] })]);
 
-    const run = (await core.startGrammarRun(learnerId, "dong-tu-to-be-a1"))!;
-    expect(run.exercises.map(({ kind, prompt }) => [kind, prompt])).toEqual([
+    const run = inOrderOf(EXERCISES, (await core.startGrammarRun(learnerId, "dong-tu-to-be-a1"))!);
+    expect(run.exercises.slice(0, 3).map(({ kind, prompt }) => [kind, prompt])).toEqual([
       ["choice", "She ___ happy."],
       ["gap", "They ___ here. (not)"],
       ["order", "Bạn có mệt không?"],
@@ -121,7 +125,7 @@ describe("Grammar Lesson import", () => {
     expect([...(run.exercises[2] as { pieces: string[] }).pieces].sort()).toEqual(["are", "tired", "you"]);
   });
 
-  it("gives a published lesson its first exercises when told to update, and never takes any away", async () => {
+  it("gives a published lesson more exercises when told to update, and never takes any away", async () => {
     const { core, learnerId } = await setUp();
     await core.importGrammarLessons([lessonFile()]);
     const before = (await core.grammarLesson("dong-tu-to-be-a1"))!;
@@ -130,7 +134,7 @@ describe("Grammar Lesson import", () => {
     const summary = await core.importGrammarLessons([lessonFile({ exercises: EXERCISES })], { update: true });
 
     expect(summary).toMatchObject({ updated: [], exercisesAdded: ["A1/Động từ to be"] });
-    expect(await core.grammarLesson("dong-tu-to-be-a1")).toEqual({ ...before, exerciseCount: 3 });
+    expect(await core.grammarLesson("dong-tu-to-be-a1")).toEqual({ ...before, exerciseCount: 11 });
     const run = await core.startGrammarRun(learnerId, "dong-tu-to-be-a1");
     const again = await core.importGrammarLessons([lessonFile({ exercises: EXERCISES.slice(1) })], { update: true });
     expect(again.exercisesAdded).toEqual([]);
@@ -148,10 +152,10 @@ describe("Grammar Lesson import", () => {
 
   it("gives a lesson already there the Grammar Points of its file, and changes nothing else", async () => {
     const { core, operator, learnerId } = await setUp();
-    await core.importGrammarLessons([lessonFile({ exercises: EXERCISES })]);
+    await core.importGrammarLessons([lessonFile()]);
     const before = await onlyLesson(operator);
     const run = await core.startGrammarRun(learnerId, "dong-tu-to-be-a1");
-    const file = lessonFile({ points: ["to-be"], explanation: "Khác.", exercises: EXERCISES.slice(1) });
+    const file = lessonFile({ points: ["to-be"], explanation: "Khác.", exercises: EXERCISES });
 
     const summary = await core.importGrammarLessons([file]);
 
@@ -169,7 +173,8 @@ describe("Grammar Lesson import", () => {
     const { core, operator } = await setUp();
     await core.importGrammarLessons([lessonFile({ points: ["to-be"] })]);
     const { id, ...lesson } = await onlyLesson(operator);
-    await operator.saveGrammarLesson(id, { ...lesson, points: ["articles"] });
+    const exercises = lesson.exercises.map((exercise) => ({ ...exercise, point: "articles" }));
+    await operator.saveGrammarLesson(id, { ...lesson, points: ["articles"], exercises });
 
     const summary = await core.importGrammarLessons([lessonFile({ points: ["to-be"] })], { update: true });
 
@@ -224,10 +229,10 @@ describe("Grammar Lesson import", () => {
     const { core, operator } = await setUp();
 
     await core.importGrammarLessons([
-      lessonFile({ points: POINTS, exercises: [CHOICE, { ...GAP, difficulty: 3, point: "personal-pronouns" }] }),
+      lessonFile({ points: POINTS, exercises: [CHOICE, { ...GAP, difficulty: 3, point: "personal-pronouns" }, ...BANK] }),
     ]);
 
-    expect(await placed(operator)).toEqual([
+    expect((await placed(operator)).slice(0, 2)).toEqual([
       [CHOICE.prompt, 1, "to-be"],
       [GAP.prompt, 3, "personal-pronouns"],
     ]);
@@ -265,12 +270,12 @@ describe("Grammar Lesson import", () => {
 
   it("adds the exercises a lesson lacks when told to update, and places those it has, over none of the Operator's words", async () => {
     const { core, operator, learnerId } = await setUp();
-    await core.importGrammarLessons([lessonFile({ points: POINTS, exercises: [CHOICE, GAP] })]);
+    await core.importGrammarLessons([lessonFile({ points: POINTS, exercises: [CHOICE, GAP, ...BANK] })]);
     const { id, ...lesson } = await onlyLesson(operator);
     const written: GrammarExerciseInput = { kind: "gap", prompt: "We ___ here.", answers: ["are"], explanation: "We đi với are." };
     await operator.saveGrammarLesson(id, {
       ...lesson,
-      exercises: [{ ...lesson.exercises[0], explanation: "Lời của Operator." }, lesson.exercises[1], written],
+      exercises: [{ ...lesson.exercises[0], explanation: "Lời của Operator." }, ...lesson.exercises.slice(1), written],
     });
     const before = (await onlyLesson(operator)).exercises;
     const run = await core.startGrammarRun(learnerId, "dong-tu-to-be-a1");
@@ -290,8 +295,8 @@ describe("Grammar Lesson import", () => {
 
     expect(summary).toMatchObject({ exercisesAdded: ["A1/Động từ to be"], exercisesUpdated: ["A1/Động từ to be"] });
     const after = (await onlyLesson(operator)).exercises;
-    expect(after.slice(0, 3)).toEqual([{ ...before[0], difficulty: 2, point: "personal-pronouns" }, before[1], before[2]]);
-    expect(after.slice(3)).toMatchObject([{ prompt: ORDER.prompt, position: 3, difficulty: 3, point: "personal-pronouns" }]);
+    expect(after.slice(0, 11)).toEqual([{ ...before[0], difficulty: 2, point: "personal-pronouns" }, ...before.slice(1)]);
+    expect(after.slice(11)).toMatchObject([{ prompt: ORDER.prompt, position: 11, difficulty: 3, point: "personal-pronouns" }]);
     expect(await core.startGrammarRun(learnerId, "dong-tu-to-be-a1")).toEqual(run);
 
     const again = await core.importGrammarLessons([file], { update: true });
@@ -301,7 +306,7 @@ describe("Grammar Lesson import", () => {
 
   it("gives no exercise a point an Operator took off the lesson, leaves out those it lacks about it, and says so", async () => {
     const { core, operator } = await setUp();
-    await core.importGrammarLessons([lessonFile({ points: ["to-be"], exercises: [CHOICE] })]);
+    await core.importGrammarLessons([lessonFile({ points: ["to-be"], exercises: [...BANK, CHOICE] })]);
     const file = lessonFile({
       points: POINTS,
       exercises: [
@@ -314,7 +319,7 @@ describe("Grammar Lesson import", () => {
     const summary = await core.importGrammarLessons([file], { update: true });
 
     expect(summary.pointsNotTaught).toEqual([{ lesson: "A1/Động từ to be", points: ["personal-pronouns"] }]);
-    expect(await placed(operator)).toEqual([
+    expect((await placed(operator)).slice(8)).toEqual([
       [CHOICE.prompt, 2, "to-be"],
       [ORDER.prompt, 2, "to-be"],
     ]);

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, useTransition, type ReactNode } from "react";
 import { Check, PartyPopper, RotateCcw, X } from "lucide-react";
+import { playFeedback, readyFeedback } from "@/components/feedback-sound";
 import { Message, ProgressMarks, SessionHeader } from "@/components/lesson";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -25,6 +26,7 @@ import {
 } from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { answerGrammarExerciseAction } from "../../actions";
+import { EXERCISE_KIND_LABELS } from "../../exercise-kinds";
 
 const LETTERS = ["A", "B", "C", "D"];
 
@@ -32,16 +34,11 @@ type ChoiceExercise = Extract<GrammarExerciseToDo, { kind: "choice" }>;
 type GapExercise = Extract<GrammarExerciseToDo, { kind: "gap" }>;
 type OrderExercise = Extract<GrammarExerciseToDo, { kind: "order" }>;
 
-const KIND_NOTES: Record<GrammarExerciseToDo["kind"], string> = {
-  choice: "Trắc nghiệm",
-  gap: "Điền vào chỗ trống",
-  order: "Sắp xếp từ thành câu",
-};
-
 /**
  * A Grammar Run: one exercise at a time, from the first not answered. Each
- * is answered once, then shows at once whether it was right, the right
- * answer and why. Once every one is answered, the score.
+ * is answered once, checked only when the Learner says so, then shows and
+ * sounds at once whether it was right, with the right answer and why. Once
+ * every one is answered, the score.
  */
 export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: { slug: string; title: string } }) {
   const router = useRouter();
@@ -60,6 +57,7 @@ export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: {
   const answer = (given: GrammarAnswer) => {
     if (!exercise || exercise.answered || pending) return;
     setError(null);
+    readyFeedback();
     startTransition(async () => {
       const saved = await answerGrammarExerciseAction(run.runId, exercise.id, given);
       if (!saved.ok) {
@@ -67,6 +65,7 @@ export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: {
         return;
       }
       const { completed, ...answered } = saved.result;
+      playFeedback(answered.right ? "right" : "wrong");
       setExercises((all) => all.map((other) => (other.id === exercise.id ? withAnswer(other, answered) : other)));
       if (completed) setCompletedRun(completed);
     });
@@ -152,7 +151,7 @@ function ExerciseView({
   return (
     <section aria-labelledby="de-bai" className="flex flex-1 flex-col gap-6 pt-4">
       <div className="flex flex-col gap-3">
-        <p className="text-sm text-muted-foreground">{KIND_NOTES[exercise.kind]}</p>
+        <p className="text-sm text-muted-foreground">{EXERCISE_KIND_LABELS[exercise.kind]}</p>
         <h1 id="de-bai" className="text-2xl font-semibold tracking-tight text-pretty">
           <Prompt
             text={exercise.prompt}
@@ -195,7 +194,37 @@ function ExerciseView({
   );
 }
 
-/** The four options of a multiple choice exercise, as the run shows them. Keys 1–4 choose. */
+/**
+ * Checks the answer when Enter is pressed, wherever the focus is, but on a
+ * control that does something else with it. Off while `check` is null.
+ */
+function useEnterToCheck(check: (() => void) | null) {
+  useEffect(() => {
+    if (!check) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== "Enter" || event.repeat || event.defaultPrevented) return;
+      if (event.metaKey || event.ctrlKey || event.altKey) return;
+      // On the option chosen, as after a click, Enter would only choose it again.
+      const other = event.target instanceof Element && event.target.closest("a, input, button:enabled:not([aria-pressed=true])");
+      if (other) return;
+      event.preventDefault();
+      check();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [check]);
+}
+
+/** The button that checks an answer, in the form that gives it. */
+function CheckButton({ ready, pending }: { ready: boolean; pending: boolean }) {
+  return (
+    <Button type="submit" size="lg" className="h-11 px-6" disabled={!ready || pending}>
+      {pending ? "Đang chấm…" : "Kiểm tra"}
+    </Button>
+  );
+}
+
+/** The four options of a multiple choice exercise, as the run shows them. A tap or keys 1–4 choose, Enter checks. */
 function ChoiceOptions({
   exercise,
   pending,
@@ -205,54 +234,81 @@ function ChoiceOptions({
   pending: boolean;
   onAnswer: (option: number) => void;
 }) {
-  const { answered } = exercise;
+  const { answered, options } = exercise;
+  const [picked, setPicked] = useState<number | null>(null);
+  const chosen = answered ? answered.chosen : picked;
+  const locked = !!answered || pending;
+  const list = useRef<HTMLUListElement>(null);
   useEffect(() => {
+    if (locked) return;
     const onKey = (event: KeyboardEvent) => {
       if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return;
       const option = Number(event.key) - 1;
-      if (!answered && option >= 0 && option < exercise.options.length) onAnswer(option);
+      if (!Number.isInteger(option) || option < 0 || option >= options.length) return;
+      setPicked(option);
+      // The focus goes along: left on another option, Enter would choose that one.
+      list.current?.querySelectorAll("button")[option]?.focus();
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [answered, exercise.options.length, onAnswer]);
+  }, [locked, options.length]);
+  const check = picked === null || locked ? null : () => onAnswer(picked);
+  useEnterToCheck(check);
 
   return (
-    <ul className="flex flex-col gap-2.5" aria-label="Các lựa chọn">
-      {exercise.options.map((option, i) => {
-        const isRight = answered?.answer === i;
-        const isWrongChoice = answered && answered.chosen === i && !answered.right;
-        return (
-          <li key={i}>
-            <Button
-              variant="outline"
-              disabled={!!answered || pending}
-              aria-pressed={answered ? answered.chosen === i : undefined}
-              onClick={() => onAnswer(i)}
-              className={cn(
-                "h-auto w-full justify-start gap-4 rounded-xl px-4 py-3.5 text-left text-base font-normal whitespace-normal disabled:opacity-100",
-                answered && !isRight && !isWrongChoice && "disabled:opacity-60",
-                isRight && "border-emerald-600 bg-emerald-500/10 dark:border-emerald-500 dark:bg-emerald-500/10",
-                isWrongChoice && "border-destructive bg-destructive/10 dark:border-destructive dark:bg-destructive/10",
-              )}
-            >
-              <span
-                aria-hidden
+    <form
+      className="flex flex-col gap-5"
+      onSubmit={(event) => {
+        event.preventDefault();
+        check?.();
+      }}
+    >
+      <ul ref={list} className="flex flex-col gap-2.5" aria-label="Các lựa chọn">
+        {options.map((option, i) => {
+          const isRight = answered?.answer === i;
+          const isPicked = !answered && chosen === i;
+          const isWrongChoice = answered && answered.chosen === i && !answered.right;
+          return (
+            <li key={i}>
+              <Button
+                type="button"
+                variant="outline"
+                disabled={locked}
+                aria-pressed={chosen === i}
+                onClick={() => setPicked(i)}
                 className={cn(
-                  "flex size-7 shrink-0 items-center justify-center rounded-lg bg-muted text-sm font-medium text-muted-foreground",
-                  isRight && "bg-emerald-600 text-white dark:bg-emerald-500",
-                  isWrongChoice && "bg-destructive text-white",
+                  "h-auto w-full justify-start gap-4 rounded-xl px-4 py-3.5 text-left text-base font-normal whitespace-normal disabled:opacity-100",
+                  answered && !isRight && !isWrongChoice && "disabled:opacity-60",
+                  isPicked && "border-primary bg-primary/10 dark:border-primary dark:bg-primary/10",
+                  isRight && "border-emerald-600 bg-emerald-500/10 dark:border-emerald-500 dark:bg-emerald-500/10",
+                  isWrongChoice && "border-destructive bg-destructive/10 dark:border-destructive dark:bg-destructive/10",
                 )}
               >
-                {isRight ? <Check className="size-4" /> : isWrongChoice ? <X className="size-4" /> : LETTERS[i]}
-              </span>
-              <span className="min-w-0 flex-1">{option}</span>
-              {isRight && <span className="sr-only">(đáp án đúng)</span>}
-              {isWrongChoice && <span className="sr-only">(bạn chọn, chưa đúng)</span>}
-            </Button>
-          </li>
-        );
-      })}
-    </ul>
+                <span
+                  aria-hidden
+                  className={cn(
+                    "flex size-7 shrink-0 items-center justify-center rounded-lg bg-muted text-sm font-medium text-muted-foreground",
+                    isPicked && "bg-primary text-primary-foreground",
+                    isRight && "bg-emerald-600 text-white dark:bg-emerald-500",
+                    isWrongChoice && "bg-destructive text-white",
+                  )}
+                >
+                  {isRight ? <Check className="size-4" /> : isWrongChoice ? <X className="size-4" /> : LETTERS[i]}
+                </span>
+                <span className="min-w-0 flex-1">{option}</span>
+                {isRight && <span className="sr-only">(đáp án đúng)</span>}
+                {isWrongChoice && <span className="sr-only">(bạn chọn, chưa đúng)</span>}
+              </Button>
+            </li>
+          );
+        })}
+      </ul>
+      {!answered && (
+        <div className="flex justify-end">
+          <CheckButton ready={picked !== null} pending={pending} />
+        </div>
+      )}
+    </form>
   );
 }
 
@@ -322,11 +378,7 @@ function GapField({
           answered && !answered.right && "border-destructive bg-destructive/10 line-through",
         )}
       />
-      {!answered && (
-        <Button type="submit" size="lg" className="h-11 px-6" disabled={blank || pending}>
-          {pending ? "Đang chấm…" : "Kiểm tra"}
-        </Button>
-      )}
+      {!answered && <CheckButton ready={!blank} pending={pending} />}
     </form>
   );
 }
@@ -335,7 +387,7 @@ function GapField({
  * Where a Learner puts the pieces of a word order exercise in order: a tap
  * on a piece below puts it at the end of the sentence, a tap on one in the
  * sentence takes it out again. The punctuation ending it is in place
- * already. Checked once every piece is in.
+ * already. Checked once every piece is in, with the button or Enter.
  */
 function OrderBoard({
   exercise,
@@ -352,13 +404,15 @@ function OrderBoard({
   const done = placed.length === pieces.length;
   const locked = !!answered || pending;
   const sentence = answered ? answered.given : placed.map((i) => pieces[i]);
+  const check = done && !locked ? () => onAnswer(placed) : null;
+  useEnterToCheck(check);
 
   return (
     <form
       className="flex flex-col gap-5"
       onSubmit={(event) => {
         event.preventDefault();
-        if (done && !locked) onAnswer(placed);
+        check?.();
       }}
     >
       <div
@@ -420,9 +474,7 @@ function OrderBoard({
             })}
           </ul>
           <div className="flex justify-end">
-            <Button type="submit" size="lg" className="h-11 px-6" disabled={!done || locked}>
-              {pending ? "Đang chấm…" : "Kiểm tra"}
-            </Button>
+            <CheckButton ready={done} pending={pending} />
           </div>
         </>
       )}
@@ -503,8 +555,8 @@ function Summary({
     <div ref={result} tabIndex={-1} className="flex flex-1 flex-col outline-none">
       <Message
         icon={<PartyPopper />}
-        title="Xong bài tập!"
-        description={`Bạn trả lời đúng ${right}/${total} câu.`}
+        title="Xong lượt luyện tập!"
+        description={`Bạn làm đúng ${right}/${total} câu.`}
         celebrate
       >
         <XpEarned xp={xp} />

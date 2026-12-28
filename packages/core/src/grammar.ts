@@ -34,7 +34,7 @@ export type GrammarLessonToStudy = {
   level: GrammarLevel;
   explanation: string;
   examples: GrammarExampleToStudy[];
-  /** How many Grammar Exercises it has, to do in a Grammar Run. */
+  /** How many Grammar Exercises its bank has, for Grammar Runs to draw from. */
   exerciseCount: number;
 };
 

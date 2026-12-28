@@ -1,6 +1,8 @@
 import {
+  FIRST_RUN_KINDS,
   GRAMMAR_LEVELS,
   ORDER_PIECES_MIN,
+  RUN_EXERCISES,
   type GrammarAudioFailure,
   type GrammarExamplePart,
   type GrammarExercisePointError,
@@ -9,6 +11,7 @@ import {
   type GrammarLevel,
   type GrammarPublishBlocker,
 } from "@flumii/core";
+import { EXERCISE_KIND_LABELS } from "@/app/ngu-phap/exercise-kinds";
 import { grammarPointLabel } from "../grammar-point-options";
 import { ACCENT_LABELS } from "../luyen-nghe/labels";
 
@@ -42,6 +45,10 @@ export function grammarBlockerMessage(blocker: GrammarPublishBlocker): string {
       return `Câu ví dụ ${blocker.position + 1} còn thiếu ${blocker.missing.map((part) => EXAMPLE_PART_LABELS[part]).join(", ")}.`;
     case "incomplete-exercise":
       return `Câu bài tập ${blocker.position + 1} còn thiếu ${blocker.missing.map((text) => EXERCISE_TEXT_LABELS[text]).join(", ")}.`;
+    case "few-exercises": {
+      const kinds = FIRST_RUN_KINDS.map((kind) => EXERCISE_KIND_LABELS[kind]).join(", ");
+      return `Cần ít nhất ${RUN_EXERCISES} câu bài tập độ khó 1 hoặc 2 thuộc các dạng ${kinds} cho lượt đầu của người học, hiện có ${blocker.fit}.`;
+    }
   }
 }
 
