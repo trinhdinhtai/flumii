@@ -1,5 +1,5 @@
 import type { GrammarExerciseInput } from "./grammar-lesson";
-import { sentencesMatch } from "./sentence-match";
+import { sentenceCovers, sentencesMatch } from "./sentence-match";
 
 /** A run of an example sentence's English, bold when the grammar point is about it. */
 export type ExamplePart = { text: string; bold: boolean };
@@ -297,7 +297,8 @@ export function hasWords(text: string): boolean {
  * otherwise is a new kind; a new right option, or new words for it; a gap
  * answer no longer accepted; or word order pieces, or a right order of
  * them, changed or taken away. New text elsewhere, a new accepted gap
- * answer or a new right order keeps every answer given right as it was.
+ * answer or a new right order cancels nothing, and nor does writing one
+ * otherwise that sentencesMatch takes for the same.
  * Exercises are told apart by id, so moving one, or adding another,
  * cancels nothing.
  */
@@ -324,14 +325,16 @@ function scoresAlike(old: GrammarExerciseInput, next: GrammarExerciseInput): boo
   }
   if (old.kind === "gap") {
     if (next.kind !== "gap") return false;
-    const accepted = new Set(next.answers.map(gapAnswerKey));
-    return old.answers.every((answer) => accepted.has(gapAnswerKey(answer)));
+    return old.answers.every((answer) => next.answers.some((accepted) => sentenceCovers(accepted, answer)));
   }
   if (next.kind !== "order") return false;
   // Answers keep pieces by their place, so each must stay the piece it was.
-  const pieces = (list: readonly string[]) => list.map(orderPieceKey).filter(Boolean);
-  const [was, is] = [pieces(old.pieces), pieces(next.pieces)];
-  if (was.length !== is.length || was.some((piece, i) => piece !== is[i])) return false;
-  const right = new Set(next.orders.map((order) => orderKey(pieces(order))));
-  return old.orders.every((order) => right.has(orderKey(pieces(order))));
+  const [was, is] = [old, next].map(({ pieces }) => pieces.filter((piece) => piece.trim() !== ""));
+  if (was.length !== is.length || !was.every((piece, i) => sameOrCovered(is[i], piece))) return false;
+  return old.orders.every((order) => next.orders.some((right) => sameOrCovered(right.join(" "), order.join(" "))));
+}
+
+/** Whether `next` is right for all `old` was: sentenceCovers, or the same text when it has no words, as a dash alone. */
+function sameOrCovered(next: string, old: string): boolean {
+  return orderPieceKey(next) === orderPieceKey(old) || sentenceCovers(next, old);
 }
