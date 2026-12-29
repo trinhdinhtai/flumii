@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "quantifiers",
       "prompt": "How ___ milk do we need?",
       "options": [
         "much",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "countable-uncountable",
       "prompt": "My teacher gave me some good ___.",
       "options": [
         "advice",
@@ -60,6 +64,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "quantifiers",
       "prompt": "How ___ eggs are there in the fridge? (much, many)",
       "answers": [
         "many"
@@ -68,6 +74,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "quantifiers",
       "prompt": "We don't have ___ rice at home. (some, any)",
       "answers": [
         "any"
@@ -76,6 +84,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "countable-uncountable",
       "prompt": "I need ___ information about the course.",
       "options": [
         "some",
@@ -88,6 +98,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "quantifiers",
       "prompt": "Would you like ___ tea? (some, any)",
       "answers": [
         "some"
@@ -96,6 +108,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "quantifiers",
       "prompt": "There are ___ people at the beach today.",
       "options": [
         "a lot of",
@@ -108,6 +122,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "countable-uncountable",
       "prompt": "Can I have a ___ of water, please? (một ly nước)",
       "answers": [
         "glass",
@@ -117,6 +133,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "quantifiers",
       "prompt": "Tôi không có nhiều thời gian.",
       "orders": [
         [
@@ -131,6 +149,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "quantifiers",
       "prompt": "Bạn cần bao nhiêu tiền?",
       "orders": [
         [
@@ -143,6 +163,449 @@
       ],
       "end": "?",
       "explanation": "Money không đếm được nên hỏi bằng how much, rồi tới trợ động từ do."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "countable-uncountable",
+      "prompt": "There is some ___ in the bottle.",
+      "options": [
+        "milk",
+        "milks",
+        "a milk",
+        "bottle of milk"
+      ],
+      "answer": 0,
+      "explanation": "Milk không đếm được nên không thêm -s và không đi với a."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "countable-uncountable",
+      "prompt": "I ate an ___ this morning.",
+      "options": [
+        "apple",
+        "rice",
+        "bread",
+        "apples"
+      ],
+      "answer": 0,
+      "explanation": "An chỉ đi với danh từ đếm được số ít. Rice và bread không đếm được."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "countable-uncountable",
+      "prompt": "The news ___ very good today.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "News có chữ s nhưng là danh từ không đếm được nên đi với is."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "quantifiers",
+      "prompt": "Chọn câu đúng để nói: Tôi có nhiều bạn nhưng không có nhiều thời gian.",
+      "options": [
+        "I have a lot of friends, but I don't have much time.",
+        "I have a lot of friends, but I don't have many time.",
+        "I have much friends, but I don't have much time.",
+        "I have a lot friends, but I don't have much time."
+      ],
+      "answer": 0,
+      "explanation": "Friends đếm được, time không đếm được. A lot of dùng được với cả hai loại nhưng phải có of; much chỉ đi với danh từ không đếm được."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "quantifiers",
+      "prompt": "There aren't ___ chairs in this room. (much, many)",
+      "answers": [
+        "many"
+      ],
+      "explanation": "Chairs đếm được và ở số nhiều nên dùng many."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "countable-uncountable",
+      "prompt": "She drank two glasses of ___. (juice)",
+      "answers": [
+        "juice"
+      ],
+      "explanation": "Chỉ từ chỉ đơn vị glasses ở số nhiều. Juice không đếm được nên giữ nguyên."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "countable-uncountable",
+      "prompt": "Let me give you a ___ of advice. (một lời khuyên)",
+      "answers": [
+        "piece",
+        "bit",
+        "word"
+      ],
+      "explanation": "Advice không đếm được nên cần từ chỉ đơn vị: a piece of advice. A bit of và a word of cũng đúng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "countable-uncountable",
+      "prompt": "Tôi cần một ít thông tin.",
+      "orders": [
+        [
+          "I",
+          "need",
+          "some",
+          "information"
+        ]
+      ],
+      "explanation": "Information không đếm được nên dùng some, không dùng an."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "countable-uncountable",
+      "prompt": "Cô ấy đã mua hai chai sữa.",
+      "orders": [
+        [
+          "she",
+          "bought",
+          "two bottles",
+          "of",
+          "milk"
+        ]
+      ],
+      "explanation": "Milk không đếm được nên đếm bằng chai: two bottles of milk."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "quantifiers",
+      "prompt": "Có bao nhiêu cái cốc trong bếp?",
+      "orders": [
+        [
+          "how many",
+          "cups",
+          "are",
+          "there",
+          "in the kitchen"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Cups đếm được nên hỏi bằng how many, rồi are đảo lên trước there."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "quantifiers",
+      "prompt": "Chúng tôi có nhiều gạo nhưng chúng tôi không có quả trứng nào.",
+      "orders": [
+        [
+          "we",
+          "have",
+          "a lot of",
+          "rice",
+          "but",
+          "we",
+          "don't have",
+          "any",
+          "eggs"
+        ]
+      ],
+      "explanation": "A lot of đi được với rice, danh từ không đếm được. Câu phủ định dùng any."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "countable-uncountable",
+      "prompt": "My luggage is very heavy.",
+      "correct": true,
+      "explanation": "Luggage không đếm được nên không thêm -s và đi với is."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "countable-uncountable",
+      "prompt": "I have a homework tonight.",
+      "correct": false,
+      "corrections": [
+        "I have some homework tonight.",
+        "I have homework tonight.",
+        "I have a lot of homework tonight.",
+        "I have a piece of homework tonight."
+      ],
+      "explanation": "Homework không đếm được nên không đi với a."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "quantifiers",
+      "prompt": "How many water do you drink every day?",
+      "correct": false,
+      "corrections": [
+        "How much water do you drink every day?",
+        "How many glasses of water do you drink every day?",
+        "How many bottles of water do you drink every day?",
+        "How many cups of water do you drink every day?"
+      ],
+      "explanation": "Water không đếm được nên hỏi bằng how much."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "quantifiers",
+      "prompt": "We have a lot of water, but we don't have any cups.",
+      "correct": true,
+      "explanation": "A lot of đi được với water, danh từ không đếm được. Câu phủ định dùng any."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "countable-uncountable",
+      "prompt": "We need some breads and two boxes of rices.",
+      "correct": false,
+      "corrections": [
+        "We need some bread and two boxes of rice."
+      ],
+      "explanation": "Bread và rice đều không đếm được nên không thêm -s. Chỉ boxes ở số nhiều."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "countable-uncountable",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "There is an",
+          "right": "apple on the table."
+        },
+        {
+          "left": "There is some",
+          "right": "rice on the table."
+        },
+        {
+          "left": "There are two",
+          "right": "eggs on the table."
+        },
+        {
+          "left": "There is a",
+          "right": "book on the table."
+        }
+      ],
+      "explanation": "A, an đi với danh từ đếm được số ít. Two đi với số nhiều. Rice không đếm được nên đi với some."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "quantifiers",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "How many",
+          "right": "books do you have?"
+        },
+        {
+          "left": "How much",
+          "right": "money do you have?"
+        },
+        {
+          "left": "I don't have any",
+          "right": "free time today."
+        },
+        {
+          "left": "There are a lot of",
+          "right": "people in the park."
+        }
+      ],
+      "explanation": "Many đi với danh từ đếm được, much đi với danh từ không đếm được. Câu phủ định dùng any."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "countable-uncountable",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "She bought three",
+          "right": "apples."
+        },
+        {
+          "left": "She bought a piece of",
+          "right": "furniture."
+        },
+        {
+          "left": "She bought a bottle of",
+          "right": "water."
+        },
+        {
+          "left": "She bought a",
+          "right": "new bag."
+        }
+      ],
+      "explanation": "Apples đếm được nên đi thẳng với số. Furniture và water không đếm được nên cần từ chỉ đơn vị: a piece of, a bottle of."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "countable-uncountable",
+      "prompt": "Can you give me some informations?",
+      "answers": [
+        "Can you give me some information?",
+        "Can you give me any information?"
+      ],
+      "explanation": "Information không đếm được nên không thêm -s."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "quantifiers",
+      "prompt": "I don't have some friends in this city.",
+      "answers": [
+        "I don't have any friends in this city.",
+        "I don't have many friends in this city.",
+        "I don't have a lot of friends in this city.",
+        "I don't have friends in this city.",
+        "I have no friends in this city.",
+        "I have some friends in this city."
+      ],
+      "explanation": "Câu phủ định dùng any, không dùng some."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "quantifiers",
+      "prompt": "How much people was there at the party?",
+      "answers": [
+        "How many people were there at the party?",
+        "How many people were at the party?"
+      ],
+      "explanation": "People là số nhiều nên dùng how many và đi với were."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "countable-uncountable",
+      "prompt": "I need an advice about my homeworks.",
+      "answers": [
+        "I need some advice about my homework.",
+        "I need advice about my homework.",
+        "I need a piece of advice about my homework.",
+        "I need a bit of advice about my homework."
+      ],
+      "explanation": "Advice và homework đều không đếm được nên không đi với an và không thêm -s."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "quantifiers",
+      "prompt": "We have some bread.",
+      "instruction": "Đổi sang câu phủ định, dùng any.",
+      "answers": [
+        "We don't have any bread."
+      ],
+      "explanation": "Câu phủ định dùng don't have, và some đổi thành any."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "quantifiers",
+      "prompt": "There is a lot of sugar in this cake.",
+      "instruction": "Đặt câu hỏi về số lượng, bắt đầu bằng How much sugar.",
+      "answers": [
+        "How much sugar is there in this cake?",
+        "How much sugar is in this cake?",
+        "How much sugar does this cake have?"
+      ],
+      "explanation": "Sugar không đếm được nên hỏi bằng how much, rồi is đảo lên trước there."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "countable-uncountable",
+      "prompt": "My teacher gave me two suggestions.",
+      "instruction": "Thay suggestions bằng advice, vẫn nói rõ là hai lời khuyên và dùng pieces.",
+      "answers": [
+        "My teacher gave me two pieces of advice.",
+        "My teacher gave me 2 pieces of advice."
+      ],
+      "explanation": "Advice không đếm được nên không nói two advices, phải đếm bằng pieces of."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "countable-uncountable",
+      "prompt": "There are some chairs in the room.",
+      "instruction": "Thay chairs bằng furniture và sửa động từ cho hợp.",
+      "answers": [
+        "There is some furniture in the room."
+      ],
+      "explanation": "Furniture không đếm được nên không thêm -s, và are đổi thành is."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "quantifiers",
+      "prompt": "We don't have ___ (some, any) eggs, but we have ___ (some, any) rice. How ___ (much, many) eggs do we need?",
+      "gaps": [
+        [
+          "any"
+        ],
+        [
+          "some"
+        ],
+        [
+          "many"
+        ]
+      ],
+      "explanation": "Câu phủ định dùng any, câu khẳng định dùng some. Eggs đếm được nên hỏi bằng how many."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "countable-uncountable",
+      "prompt": "There ___ (is, are) a lot of furniture in the room, but there ___ (is, are) only two chairs. The luggage ___ (is, are) on the floor, and two glasses of water ___ (is, are) on the table.",
+      "gaps": [
+        [
+          "is"
+        ],
+        [
+          "are"
+        ],
+        [
+          "is"
+        ],
+        [
+          "are"
+        ]
+      ],
+      "explanation": "Furniture và luggage không đếm được nên đi với is. Two chairs và two glasses là số nhiều nên đi với are."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "countable-uncountable",
+      "prompt": "\"How ___ (much, many) luggage do you have?\" \"I have two ___ (bag), but I don't have ___ (some, any) furniture. Can you give me some ___ (advice) about a new sofa?\"",
+      "gaps": [
+        [
+          "much"
+        ],
+        [
+          "bags"
+        ],
+        [
+          "any"
+        ],
+        [
+          "advice"
+        ]
+      ],
+      "explanation": "Luggage và advice không đếm được: dùng much và không thêm -s. Bag đếm được nên thêm -s sau two. Câu phủ định dùng any."
     }
   ]
 }
