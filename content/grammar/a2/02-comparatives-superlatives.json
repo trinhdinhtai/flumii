@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "comparatives",
       "prompt": "My house is ___ than yours.",
       "options": [
         "bigger",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "comparatives",
       "prompt": "She is taller ___ me.",
       "options": [
         "than",
@@ -60,6 +64,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "comparatives",
       "prompt": "This restaurant is ___ than that one. (good)",
       "answers": [
         "better"
@@ -68,6 +74,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "superlatives",
       "prompt": "This is ___ bag in the shop.",
       "options": [
         "the most expensive",
@@ -80,6 +88,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "superlatives",
       "prompt": "Yesterday was the ___ day of the year. (hot)",
       "answers": [
         "hottest"
@@ -88,6 +98,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "comparatives",
       "prompt": "Your book is ___ than mine. (interesting)",
       "answers": [
         "more interesting"
@@ -96,6 +108,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "superlatives",
       "prompt": "Nam is ___ player in our team.",
       "options": [
         "the best",
@@ -108,6 +122,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "comparatives",
       "prompt": "The traffic was bad yesterday, but today it is ___. (bad)",
       "answers": [
         "worse"
@@ -116,6 +132,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "comparatives",
       "prompt": "Chị tôi cao bằng mẹ tôi.",
       "orders": [
         [
@@ -130,6 +148,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "comparatives",
       "prompt": "Ô tô đắt hơn xe máy nhiều.",
       "orders": [
         [
@@ -142,6 +162,435 @@
         ]
       ],
       "explanation": "Much đứng trước so sánh hơn để nói hơn nhiều."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "superlatives",
+      "prompt": "Everest is ___ mountain in the world.",
+      "options": [
+        "the highest",
+        "higher",
+        "the higher",
+        "the most high"
+      ],
+      "answer": 0,
+      "explanation": "So với mọi ngọn núi trên thế giới thì dùng so sánh nhất. High là tính từ ngắn nên thêm -est."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "superlatives",
+      "prompt": "Nobody liked it. It was ___ film of the year.",
+      "options": [
+        "the worst",
+        "the baddest",
+        "the most bad",
+        "the worse"
+      ],
+      "answer": 0,
+      "explanation": "Bad có dạng so sánh nhất riêng là the worst."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "comparatives",
+      "prompt": "My coffee isn't as ___ as yours.",
+      "options": [
+        "hot",
+        "hotter",
+        "hottest",
+        "more hot"
+      ],
+      "answer": 0,
+      "explanation": "Giữa as và as, tính từ giữ nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "superlatives",
+      "prompt": "Chọn câu đúng để nói: Phim này hay hơn phim kia, nhưng phim đầu tiên là hay nhất.",
+      "options": [
+        "This film is better than that one, but the first one is the best.",
+        "This film is more good than that one, but the first one is the best.",
+        "This film is better than that one, but the first one is the better.",
+        "This film is best than that one, but the first one is the best."
+      ],
+      "answer": 0,
+      "explanation": "So hai phim thì dùng better than. Chọn ra phim đứng đầu thì dùng the best."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "superlatives",
+      "prompt": "February is the ___ month of the year. (short)",
+      "answers": [
+        "shortest"
+      ],
+      "explanation": "So với cả năm thì dùng so sánh nhất. Short là tính từ ngắn nên thêm -est."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "comparatives",
+      "prompt": "This exercise is ___ than the last one. (easy)",
+      "answers": [
+        "easier"
+      ],
+      "explanation": "Easy có hai âm tiết, tận cùng -y nên đổi y thành -ier."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "superlatives",
+      "prompt": "This is the ___ book on the list. (useful)",
+      "answers": [
+        "most useful"
+      ],
+      "explanation": "Useful không phải tính từ ngắn và không tận cùng -y nên dùng most, không thêm -est."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "comparatives",
+      "prompt": "Nam trẻ hơn Lan.",
+      "orders": [
+        [
+          "Nam",
+          "is",
+          "younger",
+          "than",
+          "Lan"
+        ]
+      ],
+      "explanation": "So hai người thì dùng tính từ-er + than."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "superlatives",
+      "prompt": "Đây là căn phòng nhỏ nhất trong nhà.",
+      "orders": [
+        [
+          "this",
+          "is",
+          "the smallest",
+          "room",
+          "in the house"
+        ]
+      ],
+      "explanation": "So sánh nhất the smallest đứng trước danh từ room."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "superlatives",
+      "prompt": "Ai là người cao nhất trong gia đình bạn?",
+      "orders": [
+        [
+          "who",
+          "is",
+          "the tallest",
+          "person",
+          "in your family"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Từ để hỏi who đứng đầu, rồi tới is. So với cả gia đình thì dùng the tallest."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "superlatives",
+      "prompt": "Đây là chiếc túi đắt nhất nhưng không phải chiếc đẹp nhất.",
+      "orders": [
+        [
+          "this",
+          "is",
+          "the most expensive",
+          "bag",
+          "but",
+          "not",
+          "the most beautiful one"
+        ]
+      ],
+      "explanation": "Expensive và beautiful đều là tính từ dài nên dùng the most. Mỗi cụm so sánh nhất đứng trước danh từ của nó."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "comparatives",
+      "prompt": "A car is faster than a bike.",
+      "correct": true,
+      "explanation": "So hai thứ, fast là tính từ ngắn: faster than là đúng."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "superlatives",
+      "prompt": "This is the most big house in the street.",
+      "correct": false,
+      "corrections": [
+        "This is the biggest house in the street."
+      ],
+      "explanation": "Big là tính từ ngắn nên thêm -est và gấp đôi g, không dùng most."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "comparatives",
+      "prompt": "My sister is older me.",
+      "correct": false,
+      "corrections": [
+        "My sister is older than me.",
+        "My sister is older than I am.",
+        "My sister is older than I."
+      ],
+      "explanation": "So sánh hơn luôn cần than."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "superlatives",
+      "prompt": "Of the three hotels, this one is the farthest from the beach.",
+      "correct": true,
+      "explanation": "Chọn ra một trong ba khách sạn thì dùng so sánh nhất. Far có dạng riêng là the farthest."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "comparatives",
+      "prompt": "The blue bag is as cheaper as the red one.",
+      "correct": false,
+      "corrections": [
+        "The blue bag is as cheap as the red one.",
+        "The blue bag is cheaper than the red one."
+      ],
+      "explanation": "Giữa as và as, tính từ giữ nguyên dạng: as cheap as. Muốn nói rẻ hơn thì dùng cheaper than."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "comparatives",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "This shirt is cheaper",
+          "right": "than that one."
+        },
+        {
+          "left": "She is as tall",
+          "right": "as her mother."
+        },
+        {
+          "left": "This is the oldest",
+          "right": "house in the street."
+        },
+        {
+          "left": "My bag is much",
+          "right": "heavier than yours."
+        }
+      ],
+      "explanation": "Sau tính từ-er là than. Sau as + tính từ là as. Sau the + tính từ-est là danh từ, còn much đứng trước so sánh hơn."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "superlatives",
+      "prompt": "Ghép tính từ với dạng so sánh nhất.",
+      "pairs": [
+        {
+          "left": "good",
+          "right": "the best"
+        },
+        {
+          "left": "bad",
+          "right": "the worst"
+        },
+        {
+          "left": "big",
+          "right": "the biggest"
+        },
+        {
+          "left": "far",
+          "right": "the farthest"
+        }
+      ],
+      "explanation": "Good, bad và far có dạng riêng. Big theo quy tắc: gấp đôi g rồi thêm -est."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "superlatives",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Which is faster, the bus or the train?",
+          "right": "The train is."
+        },
+        {
+          "left": "Who is the youngest in your family?",
+          "right": "My sister is."
+        },
+        {
+          "left": "Is your phone better than mine?",
+          "right": "No, it's worse."
+        },
+        {
+          "left": "Which bag is the cheapest?",
+          "right": "The blue one is."
+        }
+      ],
+      "explanation": "So hai thứ thì dùng faster, better, worse. Chọn một trong cả nhóm thì dùng the youngest, the cheapest."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "comparatives",
+      "prompt": "It is getting hot and hot.",
+      "answers": [
+        "It is getting hotter and hotter.",
+        "It is getting hotter."
+      ],
+      "explanation": "Nói một thứ đang thay đổi dần thì lặp lại dạng so sánh hơn: hotter and hotter."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "superlatives",
+      "prompt": "She is best singer in the school.",
+      "answers": [
+        "She is the best singer in the school."
+      ],
+      "explanation": "Trước so sánh nhất cần có the."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "comparatives",
+      "prompt": "The weather today is more worse than yesterday.",
+      "answers": [
+        "The weather today is worse than yesterday.",
+        "The weather today is much worse than yesterday."
+      ],
+      "explanation": "Worse đã là so sánh hơn của bad nên không thêm more. Muốn nói tệ hơn nhiều thì dùng much worse."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "superlatives",
+      "prompt": "My mother is the more beautiful woman in the world.",
+      "answers": [
+        "My mother is the most beautiful woman in the world."
+      ],
+      "explanation": "So với cả thế giới thì dùng so sánh nhất: the most + tính từ dài."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "comparatives",
+      "prompt": "The red car is cheaper than the blue car.",
+      "instruction": "Bắt đầu bằng The blue car và dùng expensive ở dạng so sánh hơn.",
+      "answers": [
+        "The blue car is more expensive than the red car.",
+        "The blue car is more expensive than the red one."
+      ],
+      "explanation": "Xe đỏ rẻ hơn nghĩa là xe xanh đắt hơn. Expensive là tính từ dài nên dùng more."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "comparatives",
+      "prompt": "Nam is taller than Lan.",
+      "instruction": "Giữ nguyên ý, bắt đầu bằng Lan và dùng as tall as.",
+      "answers": [
+        "Lan is not as tall as Nam."
+      ],
+      "explanation": "Nam cao hơn Lan nghĩa là Lan không cao bằng Nam: not as + tính từ nguyên dạng + as."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "superlatives",
+      "prompt": "No river in the country is longer than this one.",
+      "instruction": "Giữ nguyên ý, bắt đầu bằng This is the.",
+      "answers": [
+        "This is the longest river in the country."
+      ],
+      "explanation": "Không sông nào dài hơn nghĩa là sông này dài nhất: the longest."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "superlatives",
+      "prompt": "No student in my class is as funny as Hoa.",
+      "instruction": "Giữ nguyên ý, bắt đầu bằng Hoa is the.",
+      "answers": [
+        "Hoa is the funniest student in my class.",
+        "Hoa is the funniest in my class.",
+        "Hoa is the funniest person in my class."
+      ],
+      "explanation": "Không ai vui tính bằng Hoa nghĩa là Hoa vui tính nhất. Funny tận cùng -y nên đổi thành the funniest."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "comparatives",
+      "prompt": "The bus is ___ (cheap) than the taxi, but the taxi is ___ (comfortable) than the bus. Today the traffic is ___ (bad) than yesterday.",
+      "gaps": [
+        [
+          "cheaper"
+        ],
+        [
+          "more comfortable"
+        ],
+        [
+          "worse"
+        ]
+      ],
+      "explanation": "Than cho biết cả ba chỗ là so sánh hơn. Cheap thêm -er, comfortable dài nên dùng more, bad có dạng riêng là worse."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "superlatives",
+      "prompt": "Hoa is the ___ (young) of three sisters, but she is also the ___ (tall). She is the ___ (intelligent) student in her class, and her marks are the ___ (good).",
+      "gaps": [
+        [
+          "youngest"
+        ],
+        [
+          "tallest"
+        ],
+        [
+          "most intelligent"
+        ],
+        [
+          "best"
+        ]
+      ],
+      "explanation": "The cho biết đây là so sánh nhất. Tính từ ngắn thêm -est, intelligent dùng most, good có dạng riêng là best."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "superlatives",
+      "prompt": "There are three hotels here. The Star is ___ (expensive) than the Moon, but the Sun is the ___ (expensive) of the three. The Moon is the ___ (cheap), but it is as ___ (clean) as the Star.",
+      "gaps": [
+        [
+          "more expensive"
+        ],
+        [
+          "most expensive"
+        ],
+        [
+          "cheapest"
+        ],
+        [
+          "clean"
+        ]
+      ],
+      "explanation": "Có than thì dùng so sánh hơn. So cả ba khách sạn thì dùng so sánh nhất. Giữa as và as, tính từ giữ nguyên dạng."
     }
   ]
 }
