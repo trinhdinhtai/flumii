@@ -214,7 +214,7 @@ describe("Grammar Lesson import", () => {
       "one.json: exercises[0]: option-count",
       "one.json: exercises[1]: gap-count",
       "two.json: exercises[0].explanation: must not be blank",
-      "two.json: exercises[1].kind: must be one of choice, gap, order, correction, rewrite, cloze",
+      "two.json: exercises[1].kind: must be one of choice, gap, order, correction, rewrite, cloze, judge",
     ]);
     expect(await operator.listGrammarLessons()).toEqual([]);
   });
@@ -305,6 +305,58 @@ describe("Grammar Lesson import", () => {
       "two.json: exercises[0]: few-gaps",
       "two.json: exercises[1]: gap-answers",
       "two.json: exercises[2]: no-answers",
+    ]);
+    expect(await operator.listGrammarLessons()).toEqual([]);
+  });
+
+  it("creates right-or-wrong exercises, a wrong sentence with its accepted corrections", async () => {
+    const { core, operator } = await setUp();
+    const correct = { kind: "judge", prompt: "They are late.", correct: true, explanation: "They đi với are." };
+    const wrong = {
+      kind: "judge",
+      prompt: "She very tall.",
+      correct: false,
+      corrections: ["She is very tall."],
+      explanation: "Cần is.",
+    };
+
+    await core.importGrammarLessons([lessonFile({ exercises: [correct, wrong, ...BANK] })]);
+
+    expect((await onlyLesson(operator)).exercises.slice(0, 2)).toMatchObject([{ ...correct, corrections: [] }, wrong]);
+  });
+
+  it("lists what is wrong with right-or-wrong exercises, and imports nothing", async () => {
+    const { core, operator } = await setUp();
+    const written = (prompt: string, rest: object) => ({ kind: "judge", prompt, explanation: "Vì vậy.", ...rest });
+
+    const shapes = lessonFile(
+      {
+        exercises: [
+          written("A is.", { corrections: ["B is."] }),
+          written("B is.", { correct: "false" }),
+          written("C is.", { correct: false }),
+          written("D is.", { correct: true, corrections: ["E is."] }),
+        ],
+      },
+      "one.json",
+    );
+    const corrections = lessonFile(
+      {
+        title: "Bài hai",
+        exercises: [written("A be.", { correct: false, corrections: [] }), written("B be.", { correct: false, corrections: ["b be"] })],
+      },
+      "two.json",
+    );
+    const error = await core.importGrammarLessons([shapes, corrections]).catch((e) => e);
+
+    expect(error).toBeInstanceOf(GrammarImportValidationError);
+    expect(error.problems).toEqual([
+      "one.json: exercises[0].correct: must be true or false",
+      "one.json: exercises[1].correct: must be true or false",
+      "one.json: exercises[2].corrections: must be a list of texts, as the sentence is wrong",
+      "one.json: exercises[3].corrections: must be left out, as the sentence is correct",
+      "two.json: exercises[0]: no-corrections",
+      "two.json: exercises[1]: prompt-accepted",
     ]);
     expect(await operator.listGrammarLessons()).toEqual([]);
   });
