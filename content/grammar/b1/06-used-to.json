@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "used-to",
       "prompt": "I ___ in Hue, but now I live in Hanoi.",
       "options": [
         "used to live",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "used-to",
       "prompt": "Did your father ___ a motorbike?",
       "options": [
         "use to ride",
@@ -60,6 +64,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "used-to",
       "prompt": "There used to ___ a park here. (be)",
       "answers": [
         "be"
@@ -68,6 +74,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "used-to",
       "prompt": "She didn't ___ to like fish, but now she loves it. (use)",
       "answers": [
         "use"
@@ -76,6 +84,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "used-to",
       "prompt": "I'm a nurse, so I'm used to ___ at night.",
       "options": [
         "working",
@@ -88,6 +98,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "used-to",
       "prompt": "The city is noisy, but you'll soon get used to ___ here. (live)",
       "answers": [
         "living"
@@ -96,6 +108,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "used-to",
       "prompt": "Now I ___ to the gym every morning.",
       "options": [
         "go",
@@ -108,6 +122,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "used-to",
       "prompt": "My grandfather ___ smoke, but he stopped years ago. (used to, is used to)",
       "answers": [
         "used to"
@@ -116,6 +132,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "used-to",
       "prompt": "Anh ấy từng rất nhút nhát.",
       "orders": [
         [
@@ -129,6 +147,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "used-to",
       "prompt": "Ngày trước bạn có chơi cờ vua không?",
       "orders": [
         [
@@ -141,6 +161,430 @@
       ],
       "end": "?",
       "explanation": "Câu hỏi đưa did lên đầu, và use to không có -d."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "used-to",
+      "prompt": "My mother ___ long hair when she was young.",
+      "options": [
+        "used to have",
+        "use to have",
+        "used to having",
+        "is used to have"
+      ],
+      "answer": 0,
+      "explanation": "Trạng thái cũ dùng used to + động từ nguyên dạng. Câu khẳng định viết used, có -d."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "used-to",
+      "prompt": "She ___ eat meat, but now she does.",
+      "options": [
+        "didn't use to",
+        "didn't used to",
+        "doesn't use to",
+        "don't use to"
+      ],
+      "answer": 0,
+      "explanation": "Used to nói về quá khứ nên phủ định dùng didn't, và sau didn't thì use không có -d."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "used-to",
+      "prompt": "He has lived in Canada for years, so he ___ in the snow.",
+      "options": [
+        "is used to driving",
+        "is used to drive",
+        "used to driving",
+        "use to drive"
+      ],
+      "answer": 0,
+      "explanation": "Đã quen với việc gì thì dùng be used to + V-ing."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "used-to",
+      "prompt": "Chọn câu đúng để nói: Tôi đã quen dậy sớm.",
+      "options": [
+        "I'm used to getting up early.",
+        "I used to get up early.",
+        "I'm used to get up early.",
+        "I used to getting up early."
+      ],
+      "answer": 0,
+      "explanation": "Đã quen với là be used to + V-ing. I used to get up early nghĩa là trước đây tôi hay dậy sớm, nay không còn."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "used-to",
+      "prompt": "I used to ___ milk every day, but now I hate it. (drink)",
+      "answers": [
+        "drink"
+      ],
+      "explanation": "Sau used to là động từ nguyên dạng khi nói về thói quen cũ."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "used-to",
+      "prompt": "This building ___ be a school. Now it's a hotel. (use)",
+      "answers": [
+        "used to"
+      ],
+      "explanation": "Trạng thái cũ nay không còn: used to + be. Câu khẳng định viết used, có -d."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "used-to",
+      "prompt": "___ your parents use to live in Hue? (do)",
+      "answers": [
+        "Did"
+      ],
+      "explanation": "Used to chỉ dùng cho quá khứ nên câu hỏi bắt đầu bằng did, và use không có -d."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "used-to",
+      "prompt": "Trước đây bà tôi bán hoa ở chợ.",
+      "orders": [
+        [
+          "my grandmother",
+          "used to",
+          "sell",
+          "flowers",
+          "at the market"
+        ]
+      ],
+      "explanation": "Thói quen cũ: used to + động từ nguyên dạng sell."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "used-to",
+      "prompt": "Trước đây anh tôi không thích cà phê.",
+      "orders": [
+        [
+          "my brother",
+          "didn't",
+          "use to",
+          "like",
+          "coffee"
+        ]
+      ],
+      "explanation": "Phủ định là didn't use to + động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "used-to",
+      "prompt": "Bạn đã quen sống một mình chưa?",
+      "orders": [
+        [
+          "are",
+          "you",
+          "used to",
+          "living",
+          "alone"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Đã quen với là be used to + V-ing. Câu hỏi đảo are lên trước you."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "used-to",
+      "prompt": "Trước đây cuối tuần bạn thường làm gì?",
+      "orders": [
+        [
+          "what",
+          "did",
+          "you",
+          "use to",
+          "do",
+          "at weekends"
+        ],
+        [
+          "at weekends",
+          "what",
+          "did",
+          "you",
+          "use to",
+          "do"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Sau từ để hỏi là did + chủ ngữ + use to + động từ nguyên dạng."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "used-to",
+      "prompt": "He used to play tennis, but now he plays golf.",
+      "correct": true,
+      "explanation": "Used to nói thói quen cũ, còn thói quen hiện tại dùng hiện tại đơn plays."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "used-to",
+      "prompt": "I use to have a cat when I was a child.",
+      "correct": false,
+      "corrections": [
+        "I used to have a cat when I was a child.",
+        "I had a cat when I was a child."
+      ],
+      "explanation": "Câu khẳng định viết used to, có -d."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "used-to",
+      "prompt": "We used to lived in a small village.",
+      "correct": false,
+      "corrections": [
+        "We used to live in a small village.",
+        "We lived in a small village."
+      ],
+      "explanation": "Sau used to là động từ nguyên dạng live."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "used-to",
+      "prompt": "There didn't use to be any cars on this street.",
+      "correct": true,
+      "explanation": "Phủ định là didn't use to, không có -d, rồi động từ nguyên dạng be."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "used-to",
+      "prompt": "My grandmother is used to live alone now, so she never feels lonely.",
+      "correct": false,
+      "corrections": [
+        "My grandmother is used to living alone now, so she never feels lonely."
+      ],
+      "explanation": "Bà đã quen sống một mình: be used to + V-ing."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "used-to",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "I used to walk to school,",
+          "right": "but now I take the bus."
+        },
+        {
+          "left": "I didn't use to like carrots,",
+          "right": "but now I love them."
+        },
+        {
+          "left": "There used to be a farm here,",
+          "right": "but now there are only shops."
+        }
+      ],
+      "explanation": "Used to và didn't use to nói chuyện trước đây, vế sau nói điều đã thay đổi ở hiện tại."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "used-to",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "He used to",
+          "right": "live with his parents."
+        },
+        {
+          "left": "He is used to",
+          "right": "living alone now."
+        },
+        {
+          "left": "Now he usually",
+          "right": "cooks his own dinner."
+        }
+      ],
+      "explanation": "Used to đi với động từ nguyên dạng, be used to đi với V-ing, còn thói quen hiện tại dùng hiện tại đơn."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "used-to",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Did you use to live here?",
+          "right": "Yes, I did."
+        },
+        {
+          "left": "Are you used to living here?",
+          "right": "Yes, I am."
+        },
+        {
+          "left": "Do you live here?",
+          "right": "Yes, I do."
+        }
+      ],
+      "explanation": "Câu trả lời ngắn dùng lại trợ động từ của câu hỏi: did, are, do."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "used-to",
+      "prompt": "I didn't used to eat breakfast.",
+      "answers": [
+        "I didn't use to eat breakfast.",
+        "I used not to eat breakfast.",
+        "I used to not eat breakfast.",
+        "I didn't eat breakfast."
+      ],
+      "explanation": "Sau didn't thì bỏ -d: use to."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "used-to",
+      "prompt": "Tom use to work here, but he left last year.",
+      "answers": [
+        "Tom used to work here, but he left last year.",
+        "Tom worked here, but he left last year."
+      ],
+      "explanation": "Câu khẳng định viết used to, có -d."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "used-to",
+      "prompt": "I'm not used to wake up at five, so I'm always tired.",
+      "answers": [
+        "I'm not used to waking up at five, so I'm always tired."
+      ],
+      "explanation": "Chưa quen với việc gì thì dùng be not used to + V-ing."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "used-to",
+      "prompt": "I used to drink two cups of coffee every day now.",
+      "answers": [
+        "I drink two cups of coffee every day now.",
+        "Now I drink two cups of coffee every day.",
+        "I now drink two cups of coffee every day.",
+        "I used to drink two cups of coffee every day.",
+        "I'm used to drinking two cups of coffee every day now."
+      ],
+      "explanation": "Used to chỉ dùng cho quá khứ. Thói quen hiện tại dùng hiện tại đơn; bỏ now thì câu nói về thói quen cũ."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "used-to",
+      "prompt": "She used to sing in a choir.",
+      "instruction": "Đổi sang câu hỏi, bắt đầu bằng Did.",
+      "answers": [
+        "Did she use to sing in a choir?"
+      ],
+      "explanation": "Câu hỏi đưa did lên đầu, và used to bỏ -d thành use to."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "used-to",
+      "prompt": "When he was young, he played football every day. He doesn't play now.",
+      "instruction": "Viết thành một câu, bắt đầu bằng When he was young và dùng used to; bỏ câu thứ hai.",
+      "answers": [
+        "When he was young, he used to play football every day."
+      ],
+      "explanation": "Used to đã cho biết thói quen nay không còn, và theo sau là động từ nguyên dạng play."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "used-to",
+      "prompt": "She didn't eat fish in the past, but now she does.",
+      "instruction": "Viết lại câu, dùng use to thay cho in the past và giữ nguyên vế sau.",
+      "answers": [
+        "She didn't use to eat fish, but now she does."
+      ],
+      "explanation": "Phủ định của used to là didn't use to, không có -d."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "used-to",
+      "prompt": "Working at night is normal for him now.",
+      "instruction": "Viết lại câu, bắt đầu bằng He is used.",
+      "answers": [
+        "He is used to working at night.",
+        "He is used to working at night now."
+      ],
+      "explanation": "Việc đã thành bình thường thì dùng be used to + V-ing."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "used-to",
+      "prompt": "I ___ (be, used to) very shy. I ___ (talk, used to, phủ định) to anyone at school. Now I ___ (have) lots of friends.",
+      "gaps": [
+        [
+          "used to be"
+        ],
+        [
+          "didn't use to talk",
+          "used not to talk",
+          "used to not talk"
+        ],
+        [
+          "have"
+        ]
+      ],
+      "explanation": "Trạng thái cũ dùng used to, phủ định là didn't use to. Now nói về hiện tại nên dùng hiện tại đơn."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "used-to",
+      "prompt": "When we first moved to London, I wasn't used to ___ (drive) on the left. In Vietnam I used to ___ (ride) a motorbike everywhere. Now I'm getting used to ___ (take) the train.",
+      "gaps": [
+        [
+          "driving"
+        ],
+        [
+          "ride"
+        ],
+        [
+          "taking"
+        ]
+      ],
+      "explanation": "Be used to và get used to đi với V-ing. Used to nói thói quen cũ thì đi với động từ nguyên dạng."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "used-to",
+      "prompt": "\"Did you ___ (use) to live in the city?\" \"Yes, I ___ (live, used to) near the station, so I was used to ___ (hear) trains all night.\"",
+      "gaps": [
+        [
+          "use"
+        ],
+        [
+          "used to live"
+        ],
+        [
+          "hearing"
+        ]
+      ],
+      "explanation": "Sau did viết use, không có -d. Used to live là chuyện cũ, còn was used to hearing là đã quen với tiếng tàu."
     }
   ]
 }
