@@ -24,6 +24,9 @@ export const XP_PER_GRAMMAR_EXERCISE = 2;
 /** On top, for each of those answered right. */
 export const XP_PER_GRAMMAR_EXERCISE_RIGHT = 1;
 
+/** Each Grammar Exercise answered in Grammar Review, right or wrong. */
+export const XP_PER_GRAMMAR_REVIEW_EXERCISE = 1;
+
 /** Each Sentence of a Passage translated to the end. */
 export const XP_PER_SENTENCE = 3;
 

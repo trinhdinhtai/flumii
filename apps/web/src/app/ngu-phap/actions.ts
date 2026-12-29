@@ -3,10 +3,13 @@
 import {
   TYPED_ANSWER_MAX,
   GrammarExerciseAnsweredError,
+  GrammarReviewStaleError,
   GrammarRunCancelledError,
   isTypedAnswerBlank,
   type GrammarAnswer,
   type GrammarAnswerResult,
+  type GrammarReviewResult,
+  type GrammarReviewToDo,
 } from "@flumii/core";
 import { isUuid } from "@/app/quan-ly/bai-doc/labels";
 import { core } from "@/server/core";
@@ -28,12 +31,8 @@ export async function answerGrammarExerciseAction(
 ): Promise<AnswerGrammarExerciseState> {
   const { learner } = await requireLearner();
   if (!isUuid(runId) || !isUuid(exerciseId) || !isAnswer(answer)) throw new Error("Invalid Grammar Exercise answer");
-  if ("text" in answer && isTypedAnswerBlank(answer.text)) {
-    return { ok: false, error: "Hãy gõ câu trả lời." };
-  }
-  if (answer.kind === "cloze" && answer.texts.some(isTypedAnswerBlank)) {
-    return { ok: false, error: "Hãy điền hết các chỗ trống." };
-  }
+  const blank = blankError(answer);
+  if (blank) return { ok: false, error: blank };
   try {
     const result = await core.answerGrammarExercise(learner.id, runId, exerciseId, answer);
     if (!result) return { ok: false, error: "Bài này vừa được ẩn nên không làm tiếp được nữa." };
@@ -50,6 +49,46 @@ export async function answerGrammarExerciseAction(
     }
     throw error;
   }
+}
+
+export type AnswerGrammarReviewState = { ok: true; result: GrammarReviewResult } | { ok: false; error: string };
+
+/**
+ * Answers one Grammar Exercise of the Learner's Grammar Review, as shown in
+ * `showingId`, the way answerGrammarExerciseAction does one of a run.
+ */
+export async function answerGrammarReviewAction(
+  exerciseId: string,
+  showingId: string,
+  answer: unknown,
+): Promise<AnswerGrammarReviewState> {
+  const { learner } = await requireLearner();
+  if (!isUuid(exerciseId) || !isUuid(showingId) || !isAnswer(answer)) throw new Error("Invalid Grammar Exercise answer");
+  const blank = blankError(answer);
+  if (blank) return { ok: false, error: blank };
+  try {
+    const result = await core.answerGrammarReview(learner.id, exerciseId, showingId, answer);
+    if (!result) return { ok: false, error: "Bài có câu này vừa được ẩn. Hãy tải lại trang để ôn tiếp các câu khác." };
+    return { ok: true, result };
+  } catch (error) {
+    if (error instanceof GrammarReviewStaleError) {
+      return { ok: false, error: "Câu này đã được trả lời ở nơi khác hoặc vừa được sửa. Hãy tải lại trang để ôn tiếp." };
+    }
+    throw error;
+  }
+}
+
+/** The exercises due in the Learner's Grammar Review now, to go on once those asked before are answered. */
+export async function startGrammarReviewAction(): Promise<GrammarReviewToDo> {
+  const { learner } = await requireLearner();
+  return core.startGrammarReview(learner.id);
+}
+
+/** What to tell a Learner whose answer has nothing typed where something is needed; null when it has. */
+function blankError(answer: GrammarAnswer): string | null {
+  if ("text" in answer && isTypedAnswerBlank(answer.text)) return "Hãy gõ câu trả lời.";
+  if (answer.kind === "cloze" && answer.texts.some(isTypedAnswerBlank)) return "Hãy điền hết các chỗ trống.";
+  return null;
 }
 
 /** More pieces than any word order exercise has: a sentence of a few dozen words at most. */

@@ -1035,6 +1035,40 @@ export const grammarAnswer = pgTable(
 );
 
 /**
+ * When a Grammar Exercise a Learner answered wrong comes back in Grammar
+ * Review (ADR 0018). An exercise never answered wrong has no row.
+ */
+export const grammarReview = pgTable(
+  "grammar_review",
+  {
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    exerciseId: uuid("exercise_id")
+      .notNull()
+      .references(() => grammarExercise.id, { onDelete: "cascade" }),
+    /** How many times in a row it was answered right in Grammar Review since last answered wrong. */
+    rights: integer("rights").notNull(),
+    /** The date it is due from, in the Learner's timezone; null once it is learned. */
+    dueOn: date("due_on"),
+    /** When it was last answered wrong, or right in Grammar Review. */
+    answeredAt: timestamp("answered_at", { withTimezone: true }).notNull(),
+    /**
+     * How the Learner was last asked it: the order its options, its pieces,
+     * or its right halves are shown in, empty for a kind that has none, under
+     * an id of its own, which an answer names. Null until they are asked it,
+     * and again once it is answered or changed.
+     */
+    showing: jsonb("showing").$type<{ id: string; shuffle: number[] }>(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.learnerId, t.exerciseId] }),
+    index("grammar_review_learner_id_due_on_idx").on(t.learnerId, t.dueOn),
+    index("grammar_review_exercise_id_idx").on(t.exerciseId),
+  ],
+);
+
+/**
  * A Writing Prompt: an English task with its Vietnamese translation, for
  * Learners to write to. `type` is a Writing Type key from the fixed list
  * in packages/core/src/writing-prompt.ts. `ideas` and `usefulWords` may be empty.

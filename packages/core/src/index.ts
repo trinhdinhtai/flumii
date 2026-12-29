@@ -14,6 +14,7 @@ import { dictionaries } from "./dictionary";
 import { friendships } from "./friendship";
 import { grammar } from "./grammar";
 import { grammarImport } from "./grammar-import";
+import { grammarReviews } from "./grammar-review";
 import { grammarRuns } from "./grammar-run";
 import { learnSessions } from "./learn-session";
 import { notifications } from "./notification";
@@ -82,6 +83,7 @@ export function createCore(deps: CoreDeps) {
     ...grammar({ db }),
     ...grammarImport(deps),
     ...grammarRuns({ db, clock }),
+    ...grammarReviews({ db, clock }),
     ...learnSessions({ db, clock }),
     ...notifications({ db, clock }),
     ...profiles({ db, clock }),
@@ -471,11 +473,13 @@ export type {
   GrammarPathLevel,
 } from "./grammar";
 export { BANK_EXERCISES, FIRST_RUN_KINDS, RUN_EXERCISES } from "./grammar-draw";
-export { GrammarExerciseAnsweredError, GrammarRunCancelledError } from "./grammar-run";
+export { GrammarExerciseAnsweredError } from "./grammar-answer";
+export { GrammarRunCancelledError } from "./grammar-run";
+export { GrammarReviewStaleError } from "./grammar-review";
+export type { GrammarExerciseToReview, GrammarReviewResult, GrammarReviewToDo } from "./grammar-review";
 export type {
   GrammarAnswer,
   GrammarAnswered,
-  GrammarAnswerResult,
   GrammarChoiceAnswered,
   GrammarClozeAnswered,
   GrammarJudgeAnswered,
@@ -483,6 +487,9 @@ export type {
   GrammarTypedAnswered,
   GrammarOrderAnswered,
   GrammarExerciseToDo,
+} from "./grammar-answer";
+export type {
+  GrammarAnswerResult,
   GrammarLessonStatus,
   GrammarRunCompleted,
   GrammarRunToDo,
