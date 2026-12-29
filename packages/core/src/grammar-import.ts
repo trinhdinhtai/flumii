@@ -88,7 +88,7 @@ function parseExercise(
     problem("", "must be an object");
     return null;
   }
-  const { kind, prompt, explanation, difficulty, point, instruction, options, answer, answers, orders, end = "." } = value;
+  const { kind, prompt, explanation, difficulty, point, instruction, options, answer, answers, orders, end = ".", gaps } = value;
   if (!isText(prompt)) return problem(".prompt", "must not be blank"), null;
   if (!isText(explanation)) return problem(".explanation", "must not be blank"), null;
   const rightDifficulty = difficulty === undefined || EXERCISE_DIFFICULTIES.includes(difficulty as GrammarExerciseDifficulty);
@@ -121,8 +121,13 @@ function parseExercise(
       }
       if (typeof end !== "string") return problem(".end", "must be a text"), null;
       return { ...shared, kind, pieces: orders[0], orders, end };
+    case "cloze":
+      if (!Array.isArray(gaps) || !gaps.every(isTextList)) {
+        return problem(".gaps", "must be a list, for each gap, of a list of texts"), null;
+      }
+      return { ...shared, kind, gaps };
     default:
-      return problem(".kind", "must be one of choice, gap, order, correction, rewrite"), null;
+      return problem(".kind", "must be one of choice, gap, order, correction, rewrite, cloze"), null;
   }
 }
 

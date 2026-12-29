@@ -214,7 +214,7 @@ describe("Grammar Lesson import", () => {
       "one.json: exercises[0]: option-count",
       "one.json: exercises[1]: gap-count",
       "two.json: exercises[0].explanation: must not be blank",
-      "two.json: exercises[1].kind: must be one of choice, gap, order, correction, rewrite",
+      "two.json: exercises[1].kind: must be one of choice, gap, order, correction, rewrite, cloze",
     ]);
     expect(await operator.listGrammarLessons()).toEqual([]);
   });
@@ -265,6 +265,46 @@ describe("Grammar Lesson import", () => {
     expect(await problemsOf({ ...CORRECTION, answers: [] }, { ...CORRECTION, prompt: "She's very tall" })).toEqual([
       "one.json: exercises[0]: no-answers",
       "one.json: exercises[1]: prompt-accepted",
+    ]);
+    expect(await operator.listGrammarLessons()).toEqual([]);
+  });
+
+  it("creates cloze exercises, each gap with its accepted answers", async () => {
+    const { core, operator } = await setUp();
+    const written = {
+      kind: "cloze",
+      prompt: "I ___ (be) tired. They ___ (be) not.",
+      gaps: [["am"], ["are", "were"]],
+      explanation: "I đi với am, they đi với are.",
+    };
+
+    await core.importGrammarLessons([lessonFile({ exercises: [written, ...BANK] })]);
+
+    expect((await onlyLesson(operator)).exercises[0]).toMatchObject(written);
+  });
+
+  it("lists what is wrong with cloze exercises, and imports nothing", async () => {
+    const { core, operator } = await setUp();
+    const written = (prompt: string, gaps: unknown) => ({ kind: "cloze", prompt, gaps, explanation: "Vì vậy." });
+
+    const shapes = lessonFile(
+      { exercises: [written("A ___ b ___.", undefined), written("C ___ d ___.", ["am", "are"]), written("E ___ f ___.", [["am"], [1]])] },
+      "one.json",
+    );
+    const counts = lessonFile(
+      { title: "Bài hai", exercises: [written("A ___.", [["am"]]), written("B ___ c ___.", [["am"]]), written("D ___ e ___.", [["am"], []])] },
+      "two.json",
+    );
+    const error = await core.importGrammarLessons([shapes, counts]).catch((e) => e);
+
+    expect(error).toBeInstanceOf(GrammarImportValidationError);
+    expect(error.problems).toEqual([
+      "one.json: exercises[0].gaps: must be a list, for each gap, of a list of texts",
+      "one.json: exercises[1].gaps: must be a list, for each gap, of a list of texts",
+      "one.json: exercises[2].gaps: must be a list, for each gap, of a list of texts",
+      "two.json: exercises[0]: few-gaps",
+      "two.json: exercises[1]: gap-answers",
+      "two.json: exercises[2]: no-answers",
     ]);
     expect(await operator.listGrammarLessons()).toEqual([]);
   });
