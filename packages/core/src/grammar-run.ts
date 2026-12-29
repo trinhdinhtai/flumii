@@ -13,6 +13,7 @@ import {
 } from "./grammar-answer";
 import { isPassingScore } from "./grammar-pass";
 import { drawExercises, type GrammarRunHistory } from "./grammar-draw";
+import { startReviewOver } from "./grammar-review";
 import { grammarRunXp } from "./xp-rules";
 
 /** A Learner's Grammar Run not completed yet, with the exercises it began with, in order. */
@@ -112,7 +113,8 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
 
     /**
      * Answers the exercise `exerciseId` in the Learner's Grammar Run
-     * `runId`, and tells how it went. Answering the last exercise left
+     * `runId`, and tells how it went. Answered wrong, it is due in Grammar
+     * Review the next day. Answering the last exercise left
      * completes the run with its score, which completes the lesson when it
      * passes, and earns XP once, passed or not: half when the Learner had
      * completed a run of the lesson before. Throws
@@ -127,8 +129,8 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
     ): Promise<GrammarAnswerResult | null> {
       return db.transaction(async (tx) => {
         // Locked like the other actions that award XP, so none races the XP conversion.
-        await tx
-          .select({ id: schema.learner.id })
+        const [learner] = await tx
+          .select({ id: schema.learner.id, timezone: schema.learner.timezone })
           .from(schema.learner)
           .where(eq(schema.learner.id, learnerId))
           .for("update");
@@ -161,6 +163,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
           .onConflictDoNothing()
           .returning({ runId: schema.grammarAnswer.runId });
         if (saved.length === 0) throw new GrammarExerciseAnsweredError();
+        if (!kept.right) await startReviewOver(tx, learner, exerciseId, now);
 
         const [{ done, rights }] = await tx
           .select({

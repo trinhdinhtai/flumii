@@ -845,7 +845,8 @@ async function lockLesson(db: Db, id: string) {
  * Writes `exercises` as every exercise of the lesson `lessonId`, in order.
  * Each that has the id of one the lesson has changes that one in place;
  * the others are new, and those the lesson has no more are removed. The
- * Grammar Runs under way it leaves unfair are cancelled. Call it in a
+ * Grammar Runs under way it leaves unfair are cancelled, and the exercises
+ * that make them so are asked anew in Grammar Review. Call it in a
  * transaction with the lesson locked, so no run begins meanwhile.
  */
 async function writeExercises(db: Db, lessonId: string, exercises: GrammarExerciseDraft[]) {
@@ -863,6 +864,11 @@ async function writeExercises(db: Db, lessonId: string, exercises: GrammarExerci
           arrayOverlaps(schema.grammarRun.exerciseIds, cancelling),
         ),
       );
+    // Asked anew in Grammar Review: an answer to one as it was shown before would be marked wrongly.
+    await db
+      .update(schema.grammarReview)
+      .set({ showing: null })
+      .where(inArray(schema.grammarReview.exerciseId, cancelling));
   }
 
   const left = new Set(saved.map(({ id }) => id));
