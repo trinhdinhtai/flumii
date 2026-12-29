@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "reported-speech",
       "prompt": "Mai ___ me that she had a new job.",
       "options": [
         "told",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "reported-speech",
       "prompt": "\"I am tired.\" → Yesterday Lan said that she ___ tired. (be)",
       "answers": [
         "was"
@@ -56,6 +60,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "reported-speech",
       "prompt": "\"Where do you work?\" → He asked me where ___.",
       "options": [
         "I worked",
@@ -68,6 +74,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "reported-speech",
       "prompt": "\"I will help you.\" → Last week he said that he ___ help me. (will)",
       "answers": [
         "would"
@@ -76,6 +84,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "reported-speech",
       "prompt": "\"I can't come today.\" → Nam said that he ___ that day.",
       "options": [
         "couldn't come",
@@ -88,6 +98,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "reported-speech",
       "prompt": "\"Do you like tea?\" → She asked me ___ I liked tea.",
       "answers": [
         "if",
@@ -97,6 +109,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "reported-speech",
       "prompt": "\"Don't be late.\" → The teacher told us ___ late.",
       "options": [
         "not to be",
@@ -109,6 +123,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "reported-speech",
       "prompt": "\"I'll call you tomorrow.\" → He said he would call me the ___ day.",
       "answers": [
         "next",
@@ -118,6 +134,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "reported-speech",
       "prompt": "Cô ấy bảo tôi đợi ở đó.",
       "orders": [
         [
@@ -132,6 +150,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "reported-speech",
       "prompt": "Họ hỏi tôi có cần giúp không.",
       "orders": [
         [
@@ -145,6 +165,456 @@
         ]
       ],
       "explanation": "Sau if là trật tự câu kể: chủ ngữ rồi tới động từ."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "reported-speech",
+      "prompt": "\"I'm cooking.\" → When I called last night, Hoa said that she ___.",
+      "options": [
+        "was cooking",
+        "is cooking",
+        "has cooking",
+        "cooking"
+      ],
+      "answer": 0,
+      "explanation": "Hiện tại tiếp diễn lùi về quá khứ tiếp diễn: am cooking thành was cooking."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "reported-speech",
+      "prompt": "Linh ___ that she was hungry.",
+      "options": [
+        "said",
+        "told",
+        "asked",
+        "talked"
+      ],
+      "answer": 0,
+      "explanation": "Không có người nghe đứng ngay sau nên dùng said. Told luôn cần người nghe."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "reported-speech",
+      "prompt": "\"I finished the book.\" → Nam told me that he ___ the book.",
+      "options": [
+        "had finished",
+        "would finish",
+        "has finish",
+        "was finished"
+      ],
+      "answer": 0,
+      "explanation": "Quá khứ đơn lùi về quá khứ hoàn thành: finished thành had finished."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "reported-speech",
+      "prompt": "Mai hỏi tôi: \"Where did you buy the bag?\" Chọn câu thuật lại đúng.",
+      "options": [
+        "Mai asked me where I had bought the bag.",
+        "Mai asked me where had I bought the bag.",
+        "Mai asked me where did I buy the bag.",
+        "Mai told me where I had bought the bag."
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi thuật lại bằng asked, giữ trật tự câu kể, và quá khứ đơn lùi về quá khứ hoàn thành."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "reported-speech",
+      "prompt": "\"We are leaving.\" → An hour ago they said that they ___ leaving. (be)",
+      "answers": [
+        "were"
+      ],
+      "explanation": "Hiện tại tiếp diễn lùi về quá khứ tiếp diễn: are thành were."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "reported-speech",
+      "prompt": "\"Open your books.\" → The teacher told us ___ our books. (open)",
+      "answers": [
+        "to open"
+      ],
+      "explanation": "Câu mệnh lệnh thuật lại bằng told + người nghe + to + động từ."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "reported-speech",
+      "prompt": "\"I saw Lan yesterday.\" → Last month Ba said that he had ___ Lan the day before. (see)",
+      "answers": [
+        "seen"
+      ],
+      "explanation": "Quá khứ đơn lùi về quá khứ hoàn thành: had + quá khứ phân từ seen."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "reported-speech",
+      "prompt": "Bố bảo tôi đóng cửa lại.",
+      "orders": [
+        [
+          "my father",
+          "told",
+          "me",
+          "to close",
+          "the door"
+        ]
+      ],
+      "explanation": "Câu mệnh lệnh gián tiếp: told + người nghe + to + động từ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "reported-speech",
+      "prompt": "Anh ấy hỏi tôi nhà ga ở đâu.",
+      "orders": [
+        [
+          "he",
+          "asked",
+          "me",
+          "where",
+          "the station",
+          "was"
+        ]
+      ],
+      "explanation": "Câu hỏi gián tiếp giữ trật tự câu kể: chủ ngữ the station đứng trước was."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "reported-speech",
+      "prompt": "Cô ấy bảo chúng tôi đừng chạm vào bức tranh.",
+      "orders": [
+        [
+          "she",
+          "told us",
+          "not",
+          "to touch",
+          "the picture"
+        ]
+      ],
+      "explanation": "Mệnh lệnh phủ định dùng not đứng trước to + động từ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "reported-speech",
+      "prompt": "Lan nói hôm sau cô ấy sẽ gọi cho tôi.",
+      "orders": [
+        [
+          "Lan",
+          "said",
+          "she",
+          "would",
+          "call me",
+          "the next day"
+        ],
+        [
+          "Lan",
+          "said",
+          "the next day",
+          "she",
+          "would",
+          "call me"
+        ]
+      ],
+      "explanation": "Will lùi thành would, và tomorrow đổi thành the next day."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "reported-speech",
+      "prompt": "He told me that he was busy.",
+      "correct": true,
+      "explanation": "Told có người nghe me đứng ngay sau, và thì đã lùi về quá khứ."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "reported-speech",
+      "prompt": "She said me that she was ill.",
+      "correct": false,
+      "corrections": [
+        "She told me that she was ill.",
+        "She told me she was ill.",
+        "She said to me that she was ill.",
+        "She said to me she was ill.",
+        "She said that she was ill.",
+        "She said she was ill."
+      ],
+      "explanation": "Có người nghe ngay sau thì dùng told. Said phải đi với to me."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "reported-speech",
+      "prompt": "My mother told me clean my room.",
+      "correct": false,
+      "corrections": [
+        "My mother told me to clean my room."
+      ],
+      "explanation": "Thuật lại lời bảo làm gì: told + người nghe + to + động từ."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "reported-speech",
+      "prompt": "They asked whether we had eaten.",
+      "correct": true,
+      "explanation": "Câu hỏi có–không thuật lại bằng if hoặc whether, sau đó là trật tự câu kể."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "reported-speech",
+      "prompt": "He asked me how old was I.",
+      "correct": false,
+      "corrections": [
+        "He asked me how old I was.",
+        "He asked me how old I am."
+      ],
+      "explanation": "Câu hỏi gián tiếp giữ trật tự câu kể: I đứng trước was. Nếu tuổi vẫn đúng ở hiện tại thì giữ am cũng được."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "reported-speech",
+      "prompt": "Ghép lời nói gốc với câu thuật lại.",
+      "pairs": [
+        {
+          "left": "\"Sit down.\"",
+          "right": "He told us to sit down."
+        },
+        {
+          "left": "\"Are you tired?\"",
+          "right": "He asked if we were tired."
+        },
+        {
+          "left": "\"I can help you.\"",
+          "right": "He said he could help us."
+        }
+      ],
+      "explanation": "Mệnh lệnh dùng told + to, câu hỏi có–không dùng asked if, câu kể dùng said."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "reported-speech",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "She told",
+          "right": "me that she was busy."
+        },
+        {
+          "left": "She said",
+          "right": "that the film was boring."
+        },
+        {
+          "left": "She asked",
+          "right": "if I needed any help."
+        }
+      ],
+      "explanation": "Told cần người nghe đứng ngay sau, said thì không cần, còn asked if dùng để thuật lại câu hỏi."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "reported-speech",
+      "prompt": "Ghép lời nói gốc với câu thuật lại đã lùi thì.",
+      "pairs": [
+        {
+          "left": "\"I work in a bank.\"",
+          "right": "She said she worked in a bank."
+        },
+        {
+          "left": "\"I'm working in a bank.\"",
+          "right": "She said she was working in a bank."
+        },
+        {
+          "left": "\"I worked in a bank.\"",
+          "right": "She said she had worked in a bank."
+        },
+        {
+          "left": "\"I'll work in a bank.\"",
+          "right": "She said she would work in a bank."
+        }
+      ],
+      "explanation": "Mỗi thì lùi một bậc: work thành worked, am working thành was working, worked thành had worked, will thành would."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "reported-speech",
+      "prompt": "He told that he didn't like fish.",
+      "answers": [
+        "He said that he didn't like fish.",
+        "He said he didn't like fish.",
+        "He said to me that he didn't like fish.",
+        "He said to me he didn't like fish.",
+        "He told me that he didn't like fish.",
+        "He told us that he didn't like fish.",
+        "He told her that he didn't like fish.",
+        "He told him that he didn't like fish.",
+        "He told them that he didn't like fish.",
+        "He told me he didn't like fish.",
+        "He told us he didn't like fish.",
+        "He told her he didn't like fish.",
+        "He told him he didn't like fish.",
+        "He told them he didn't like fish."
+      ],
+      "explanation": "Tell luôn cần người nghe. Không có người nghe thì dùng said, hoặc thêm người nghe sau told."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "reported-speech",
+      "prompt": "I asked him where was the bank.",
+      "answers": [
+        "I asked him where the bank was.",
+        "I asked him where the bank is."
+      ],
+      "explanation": "Câu hỏi gián tiếp giữ trật tự câu kể: the bank đứng trước was. Ngân hàng vẫn ở đó nên giữ is cũng được."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "reported-speech",
+      "prompt": "Dad told us don't play in the street.",
+      "answers": [
+        "Dad told us not to play in the street.",
+        "Dad told us to not play in the street."
+      ],
+      "explanation": "Mệnh lệnh phủ định thuật lại bằng not to + động từ. To not chỉ gặp khi nói thân mật."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "reported-speech",
+      "prompt": "Last week Mai said she will help me, but she never came.",
+      "answers": [
+        "Last week Mai said she would help me, but she never came.",
+        "Last week Mai said that she would help me, but she never came."
+      ],
+      "explanation": "Said ở quá khứ và lời hứa không còn đúng nữa nên will phải lùi thành would."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "reported-speech",
+      "prompt": "\"I live in a small flat,\" my sister said.",
+      "instruction": "Chuyển sang câu gián tiếp, bắt đầu bằng My sister said và lùi thì.",
+      "answers": [
+        "My sister said that she lived in a small flat.",
+        "My sister said she lived in a small flat."
+      ],
+      "explanation": "I đổi thành she, và hiện tại đơn live lùi thành lived. Có thể bỏ that."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "reported-speech",
+      "prompt": "\"Do you have a car?\" Tom asked me.",
+      "instruction": "Chuyển sang câu gián tiếp, bắt đầu bằng Tom asked me và lùi thì.",
+      "answers": [
+        "Tom asked me if I had a car.",
+        "Tom asked me whether I had a car.",
+        "Tom asked me whether or not I had a car.",
+        "Tom asked me if I had a car or not.",
+        "Tom asked me whether I had a car or not."
+      ],
+      "explanation": "Câu hỏi có–không dùng if hoặc whether. Bỏ do, giữ trật tự câu kể và lùi have thành had."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "reported-speech",
+      "prompt": "\"Don't open the window,\" the driver said to me.",
+      "instruction": "Chuyển sang câu gián tiếp, bắt đầu bằng The driver told me và dùng to.",
+      "answers": [
+        "The driver told me not to open the window.",
+        "The driver told me to not open the window."
+      ],
+      "explanation": "Mệnh lệnh phủ định dùng told + người nghe + not to + động từ. To not chỉ gặp khi nói thân mật."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "reported-speech",
+      "prompt": "\"I will see you here tomorrow,\" he said to me.",
+      "instruction": "Chuyển sang câu gián tiếp, bắt đầu bằng He told me, lùi thì và đổi từ chỉ nơi chốn, thời gian.",
+      "answers": [
+        "He told me that he would see me there the next day.",
+        "He told me he would see me there the next day.",
+        "He told me that he would see me there the following day.",
+        "He told me he would see me there the following day.",
+        "He told me that he would see me there the day after.",
+        "He told me he would see me there the day after."
+      ],
+      "explanation": "Will thành would, here thành there, tomorrow thành the next day hoặc the following day."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "reported-speech",
+      "prompt": "\"I'm tired. I can't walk. I'll take a taxi.\" → After the trip last Sunday, Vy said that she ___ (be) tired, that she ___ (can, phủ định) walk and that she ___ (take, will) a taxi.",
+      "gaps": [
+        [
+          "was"
+        ],
+        [
+          "couldn't"
+        ],
+        [
+          "would take"
+        ]
+      ],
+      "explanation": "Thì lùi một bậc: am thành was, can't thành couldn't, will take thành would take."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "reported-speech",
+      "prompt": "At the hotel last night, the receptionist asked me what my name ___ (be) and ___ (if, that) I had a passport. Then she told me ___ (wait) by the lift.",
+      "gaps": [
+        [
+          "was",
+          "is"
+        ],
+        [
+          "if"
+        ],
+        [
+          "to wait"
+        ]
+      ],
+      "explanation": "Câu hỏi gián tiếp giữ trật tự câu kể, my name đứng trước was; tên vẫn đúng nên is cũng được. Câu hỏi có–không dùng if, lời bảo dùng told me to."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "reported-speech",
+      "prompt": "\"Did you lock the door? Don't forget the tickets.\" → This morning my mother asked me ___ (if, that) I ___ (lock) the door. She also told me ___ (forget, phủ định) the tickets.",
+      "gaps": [
+        [
+          "if"
+        ],
+        [
+          "had locked",
+          "locked"
+        ],
+        [
+          "not to forget",
+          "to not forget"
+        ]
+      ],
+      "explanation": "Câu hỏi có–không dùng if, quá khứ đơn lùi thành had locked; khi nói thân mật có thể giữ locked. Mệnh lệnh phủ định dùng not to."
     }
   ]
 }
