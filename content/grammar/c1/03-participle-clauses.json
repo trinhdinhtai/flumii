@@ -32,6 +32,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "participle-clauses",
       "prompt": "___ hungry, she made herself a sandwich.",
       "options": [
         "Feeling",
@@ -44,6 +46,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "participle-clauses",
       "prompt": "___ in 1920, this hotel is the oldest in town.",
       "options": [
         "Built",
@@ -56,6 +60,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "participle-clauses",
       "prompt": "___ what to do, he called his father. (not, know)",
       "answers": [
         "Not knowing"
@@ -64,6 +70,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "participle-clauses",
       "prompt": "___ finished his homework, Nam went out to play. (have)",
       "answers": [
         "Having"
@@ -72,6 +80,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "participle-clauses",
       "prompt": "Walking down the street, ___.",
       "options": [
         "I saw an accident",
@@ -84,6 +94,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "participle-clauses",
       "prompt": "The woman ___ next to Lan is our new teacher. (sit)",
       "answers": [
         "sitting"
@@ -92,6 +104,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "participle-clauses",
       "prompt": "___ by a famous chef, the dinner was excellent. (cook)",
       "answers": [
         "Cooked"
@@ -100,6 +114,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "participle-clauses",
       "prompt": "The bridge collapsed, ___ the village cut off.",
       "options": [
         "leaving",
@@ -112,13 +128,29 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "participle-clauses",
       "prompt": "Không hiểu câu hỏi, anh ấy im lặng.",
       "orders": [
         [
           "not",
           "understanding",
-          "the question,",
+          "the question",
           "he",
+          "stayed silent"
+        ],
+        [
+          "he",
+          "stayed silent",
+          "not",
+          "understanding",
+          "the question"
+        ],
+        [
+          "he",
+          "not",
+          "understanding",
+          "the question",
           "stayed silent"
         ]
       ],
@@ -126,18 +158,511 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "participle-clauses",
       "prompt": "Ăn tối xong, chúng tôi đi dạo.",
       "orders": [
         [
           "having",
           "finished",
-          "dinner,",
+          "dinner",
           "we",
+          "went",
+          "for a walk"
+        ],
+        [
+          "we",
+          "went",
+          "for a walk",
+          "having",
+          "finished",
+          "dinner"
+        ],
+        [
+          "we",
+          "having",
+          "finished",
+          "dinner",
           "went",
           "for a walk"
         ]
       ],
       "explanation": "Việc ăn tối xong trước nên dùng having + quá khứ phân từ."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "participle-clauses",
+      "prompt": "___ to music, he didn't hear the doorbell.",
+      "options": [
+        "Listening",
+        "Listened",
+        "Listen",
+        "Was listening"
+      ],
+      "answer": 0,
+      "explanation": "Anh ấy tự nghe nhạc, cùng lúc với chuông reo, nên dùng V-ing."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "participle-clauses",
+      "prompt": "The boy ___ a red hat is my cousin.",
+      "options": [
+        "wearing",
+        "wears",
+        "worn",
+        "is wearing"
+      ],
+      "answer": 0,
+      "explanation": "Mệnh đề quan hệ rút gọn, nghĩa chủ động: who is wearing thành wearing. Câu đã có động từ chính is."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "participle-clauses",
+      "prompt": "___ the film twice, I didn't want to see it again.",
+      "options": [
+        "Having seen",
+        "Have seen",
+        "Seen",
+        "Being seen"
+      ],
+      "answer": 0,
+      "explanation": "Việc xem xảy ra trước và mang nghĩa chủ động nên dùng having + quá khứ phân từ."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "participle-clauses",
+      "prompt": "Chọn câu đúng.",
+      "options": [
+        "Opening the box, she found an old photo.",
+        "Opening the box, an old photo was found.",
+        "Opened the box, she found an old photo.",
+        "Opening the box, there was an old photo inside."
+      ],
+      "answer": 0,
+      "explanation": "Người mở hộp là she nên mệnh đề chính phải có chủ ngữ she, và nghĩa chủ động thì dùng opening."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "participle-clauses",
+      "prompt": "___ to work, she saw a deer by the road. (drive)",
+      "answers": [
+        "Driving"
+      ],
+      "explanation": "Cô ấy đang lái xe thì thấy con nai: chủ động, cùng lúc, nên dùng V-ing."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "participle-clauses",
+      "prompt": "___ in French, the letter was hard for me to understand. (write)",
+      "answers": [
+        "Written",
+        "Having been written",
+        "Being written"
+      ],
+      "explanation": "Lá thư được viết nên dùng quá khứ phân từ written."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "participle-clauses",
+      "prompt": "___ his leg, he couldn't play in the match last week. (break, việc xảy ra trước)",
+      "answers": [
+        "Having broken"
+      ],
+      "explanation": "Việc gãy chân xảy ra trước trận đấu nên dùng having + quá khứ phân từ broken."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "participle-clauses",
+      "prompt": "Cô ấy nói khẽ vì không muốn đánh thức em bé.",
+      "orders": [
+        [
+          "she",
+          "spoke quietly",
+          "not",
+          "wanting",
+          "to wake",
+          "the baby"
+        ],
+        [
+          "not",
+          "wanting",
+          "to wake",
+          "the baby",
+          "she",
+          "spoke quietly"
+        ],
+        [
+          "she",
+          "not",
+          "wanting",
+          "to wake",
+          "the baby",
+          "spoke quietly"
+        ]
+      ],
+      "explanation": "Not đứng ngay trước wanting. Mệnh đề phân từ thay cho because she didn't want."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "participle-clauses",
+      "prompt": "Người đàn ông đứng cạnh cửa là thầy giáo của tôi.",
+      "orders": [
+        [
+          "the man",
+          "standing",
+          "by the door",
+          "is",
+          "my teacher"
+        ],
+        [
+          "my teacher",
+          "is",
+          "the man",
+          "standing",
+          "by the door"
+        ]
+      ],
+      "explanation": "Standing by the door là mệnh đề quan hệ rút gọn, đứng ngay sau the man."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "participle-clauses",
+      "prompt": "Được xây năm 1900, cây cầu vẫn còn vững chắc.",
+      "orders": [
+        [
+          "built",
+          "in 1900",
+          "the bridge",
+          "is",
+          "still strong"
+        ],
+        [
+          "the bridge",
+          "built",
+          "in 1900",
+          "is",
+          "still strong"
+        ]
+      ],
+      "explanation": "Cây cầu được xây nên dùng quá khứ phân từ built."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "participle-clauses",
+      "prompt": "Họ lái xe ra biển sau khi đã khoá hết cửa.",
+      "orders": [
+        [
+          "they",
+          "drove",
+          "to the sea",
+          "having",
+          "locked",
+          "all the doors"
+        ],
+        [
+          "having",
+          "locked",
+          "all the doors",
+          "they",
+          "drove",
+          "to the sea"
+        ],
+        [
+          "they",
+          "having",
+          "locked",
+          "all the doors",
+          "drove",
+          "to the sea"
+        ]
+      ],
+      "explanation": "Việc khoá cửa xong trước nên dùng having + quá khứ phân từ, thay cho after they had locked."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "participle-clauses",
+      "prompt": "Feeling cold, I closed the window.",
+      "correct": true,
+      "explanation": "Hai mệnh đề cùng chủ ngữ I, nghĩa chủ động, nên feeling là đúng."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "participle-clauses",
+      "prompt": "Don't knowing the way, we asked a policeman.",
+      "correct": false,
+      "corrections": [
+        "Not knowing the way, we asked a policeman."
+      ],
+      "explanation": "Phủ định của mệnh đề phân từ dùng not, không dùng don't."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "participle-clauses",
+      "prompt": "Painting by a child, the picture is lovely.",
+      "correct": false,
+      "corrections": [
+        "Painted by a child, the picture is lovely.",
+        "Having been painted by a child, the picture is lovely."
+      ],
+      "explanation": "Bức tranh được vẽ, có by a child, nên dùng quá khứ phân từ painted."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "participle-clauses",
+      "prompt": "The factory closed, leaving hundreds of people without jobs.",
+      "correct": true,
+      "explanation": "V-ing sau dấu phẩy nói kết quả của việc phía trước."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "participle-clauses",
+      "prompt": "Not finished her homework, she couldn't go out.",
+      "correct": false,
+      "corrections": [
+        "Not having finished her homework, she couldn't go out.",
+        "Having not finished her homework, she couldn't go out."
+      ],
+      "explanation": "Làm bài tập là việc chủ động, xét tới trước lúc đó, nên cần having + quá khứ phân từ. Not thường đứng trước having, đôi khi đứng sau."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "participle-clauses",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "Written in German,",
+          "right": "the book was hard to read."
+        },
+        {
+          "left": "Cooked by my mother,",
+          "right": "the soup tasted great."
+        },
+        {
+          "left": "Smiling happily,",
+          "right": "the girl opened her present."
+        }
+      ],
+      "explanation": "Chủ ngữ của mệnh đề chính phải là thứ được viết, thứ được nấu, và người đang cười."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "participle-clauses",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "The man driving",
+          "right": "that bus is my uncle."
+        },
+        {
+          "left": "The cake made",
+          "right": "by Lan was delicious."
+        },
+        {
+          "left": "The children playing",
+          "right": "in the garden are noisy."
+        }
+      ],
+      "explanation": "Người lái, trẻ em chơi là chủ động nên dùng V-ing. Cái bánh được làm nên dùng made."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "participle-clauses",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "Having lost my keys,",
+          "right": "I couldn't open the front door."
+        },
+        {
+          "left": "Lost for many years,",
+          "right": "the painting was found last week."
+        },
+        {
+          "left": "Not wanting to lose his money,",
+          "right": "he put it in the bank."
+        }
+      ],
+      "explanation": "Having lost là chủ động và xảy ra trước, lost là bị động, còn not wanting là phủ định."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "participle-clauses",
+      "prompt": "Finished my lunch, I went back to work.",
+      "answers": [
+        "Having finished my lunch, I went back to work.",
+        "After finishing my lunch, I went back to work.",
+        "After having finished my lunch, I went back to work.",
+        "After I finished my lunch, I went back to work.",
+        "After I had finished my lunch, I went back to work.",
+        "When I finished my lunch, I went back to work.",
+        "When I had finished my lunch, I went back to work.",
+        "Once I finished my lunch, I went back to work.",
+        "Once I had finished my lunch, I went back to work."
+      ],
+      "explanation": "Việc xong trước và mang nghĩa chủ động thì dùng having + quá khứ phân từ."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "participle-clauses",
+      "prompt": "Making in Japan, this camera is very good.",
+      "answers": [
+        "Made in Japan, this camera is very good.",
+        "Having been made in Japan, this camera is very good."
+      ],
+      "explanation": "Máy ảnh được sản xuất ra nên dùng quá khứ phân từ made."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "participle-clauses",
+      "prompt": "Didn't hearing the alarm, he woke up late and missing the train.",
+      "answers": [
+        "Not hearing the alarm, he woke up late and missed the train.",
+        "Not having heard the alarm, he woke up late and missed the train.",
+        "Having not heard the alarm, he woke up late and missed the train.",
+        "Not hearing the alarm, he woke up late, missing the train.",
+        "Not having heard the alarm, he woke up late, missing the train.",
+        "He didn't hear the alarm, woke up late and missed the train."
+      ],
+      "explanation": "Phủ định của mệnh đề phân từ là not + V-ing. Sau and, missed phải cùng dạng với woke up."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "participle-clauses",
+      "prompt": "The woman sits next to me is reading a book writing in Chinese.",
+      "answers": [
+        "The woman sitting next to me is reading a book written in Chinese.",
+        "The woman who is sitting next to me is reading a book written in Chinese.",
+        "The woman who sits next to me is reading a book written in Chinese.",
+        "The woman sitting next to me is reading a book which is written in Chinese.",
+        "The woman sitting next to me is reading a book that is written in Chinese.",
+        "The woman who is sitting next to me is reading a book which is written in Chinese.",
+        "The woman who is sitting next to me is reading a book that is written in Chinese.",
+        "The woman who sits next to me is reading a book which is written in Chinese.",
+        "The woman who sits next to me is reading a book that is written in Chinese."
+      ],
+      "explanation": "Người phụ nữ tự ngồi nên dùng sitting, còn cuốn sách được viết nên dùng written."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "participle-clauses",
+      "prompt": "Because she was tired, she went to bed early.",
+      "instruction": "Bắt đầu bằng Being.",
+      "answers": [
+        "Being tired, she went to bed early."
+      ],
+      "explanation": "Hai mệnh đề cùng chủ ngữ she nên bỏ because she, đổi was thành being."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "participle-clauses",
+      "prompt": "After he had paid the bill, he left the restaurant.",
+      "instruction": "Bắt đầu bằng Having.",
+      "answers": [
+        "Having paid the bill, he left the restaurant."
+      ],
+      "explanation": "Việc trả tiền xong trước: had paid thành having paid."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "participle-clauses",
+      "prompt": "I didn't want to be late, so I took a taxi.",
+      "instruction": "Bắt đầu bằng Not, bỏ so.",
+      "answers": [
+        "Not wanting to be late, I took a taxi."
+      ],
+      "explanation": "Mệnh đề nguyên nhân phủ định rút gọn thành not + V-ing: not wanting."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "participle-clauses",
+      "prompt": "The picture was painted in 1750. It is worth a lot of money.",
+      "instruction": "Nối thành một câu, bắt đầu bằng Painted.",
+      "answers": [
+        "Painted in 1750, the picture is worth a lot of money."
+      ],
+      "explanation": "Bức tranh được vẽ nên dùng painted, và the picture phải làm chủ ngữ của mệnh đề chính."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "participle-clauses",
+      "prompt": "___ (walk) in the park, Hoa met a man ___ (sit) on a bench. He was reading a letter ___ (write) in red ink.",
+      "gaps": [
+        [
+          "Walking"
+        ],
+        [
+          "sitting"
+        ],
+        [
+          "written"
+        ]
+      ],
+      "explanation": "Hoa đi bộ, người đàn ông ngồi: chủ động nên dùng V-ing. Lá thư được viết nên dùng written."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "participle-clauses",
+      "prompt": "___ (not, have) enough money, Tom couldn't buy a ticket. ___ (lose) his phone the day before, he couldn't call home either. He waited at the station, ___ (hope) to see a friend.",
+      "gaps": [
+        [
+          "Not having"
+        ],
+        [
+          "Having lost"
+        ],
+        [
+          "hoping"
+        ]
+      ],
+      "explanation": "Phủ định đặt not trước V-ing. Mất điện thoại từ hôm trước nên dùng having lost. Vừa chờ vừa hy vọng nên dùng hoping."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "participle-clauses",
+      "prompt": "___ (build) more than 200 years ago, the old bridge fell last night, ___ (leave) two villages cut off. ___ (not, be) able to cross the river, the villagers called for help.",
+      "gaps": [
+        [
+          "Built",
+          "Having been built"
+        ],
+        [
+          "leaving"
+        ],
+        [
+          "Not being"
+        ]
+      ],
+      "explanation": "Cây cầu được xây nên dùng built. Leaving nói kết quả, not being able nói nguyên nhân."
     }
   ]
 }
