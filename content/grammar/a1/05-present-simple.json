@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "present-simple",
       "prompt": "My sister ___ in a bank.",
       "options": [
         "works",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "present-simple",
       "prompt": "My father ___ the news every evening. (watch)",
       "answers": [
         "watches"
@@ -56,6 +60,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "present-simple",
       "prompt": "___ she speak English?",
       "options": [
         "Does",
@@ -68,6 +74,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "present-simple",
       "prompt": "She ___ English every night. (study)",
       "answers": [
         "studies"
@@ -76,6 +84,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "present-simple",
       "prompt": "He ___ tea.",
       "options": [
         "doesn't like",
@@ -88,6 +98,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "present-simple",
       "prompt": "Bạn có uống cà phê không?",
       "orders": [
         [
@@ -102,6 +114,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "present-simple",
       "prompt": "They ___ meat. (not, eat)",
       "answers": [
         "don't eat",
@@ -111,6 +125,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "present-simple",
       "prompt": "Chọn câu đúng.",
       "options": [
         "I go to school every day.",
@@ -123,6 +139,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "present-simple",
       "prompt": "The train ___ at six every morning. (leave)",
       "answers": [
         "leaves"
@@ -131,6 +149,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "present-simple",
       "prompt": "Cô ấy không sống ở đây.",
       "orders": [
         [
@@ -141,6 +161,435 @@
         ]
       ],
       "explanation": "Doesn't đứng trước động từ nguyên dạng live."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "present-simple",
+      "prompt": "We ___ football every weekend.",
+      "options": [
+        "play",
+        "plays",
+        "playing",
+        "are play"
+      ],
+      "answer": 0,
+      "explanation": "Với we, động từ giữ nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "present-simple",
+      "prompt": "My brother ___ a motorbike.",
+      "options": [
+        "has",
+        "have",
+        "haves",
+        "is have"
+      ],
+      "answer": 0,
+      "explanation": "My brother là he. Với he, have đổi thành has."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "present-simple",
+      "prompt": "\"Does your father cook?\" \"No, he ___.\"",
+      "options": [
+        "doesn't",
+        "don't",
+        "isn't",
+        "not"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi dùng does nên trả lời ngắn cũng dùng does: No, he doesn't."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "present-simple",
+      "prompt": "Chọn câu đúng để nói: Nam không học vào Chủ nhật, nhưng anh ấy làm việc.",
+      "options": [
+        "Nam doesn't study on Sundays, but he works.",
+        "Nam doesn't studies on Sundays, but he works.",
+        "Nam doesn't study on Sundays, but he work.",
+        "Nam don't study on Sundays, but he works."
+      ],
+      "answer": 0,
+      "explanation": "Sau doesn't động từ giữ nguyên dạng study. Vế sau là câu khẳng định với he nên work phải thêm -s."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "present-simple",
+      "prompt": "I ___ up at six every day. (get)",
+      "answers": [
+        "get"
+      ],
+      "explanation": "Thói quen dùng hiện tại đơn. Với I, động từ giữ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "present-simple",
+      "prompt": "___ your parents speak English? (do)",
+      "answers": [
+        "Do"
+      ],
+      "explanation": "Your parents là they nên câu hỏi dùng do."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "present-simple",
+      "prompt": "My mother ___ the dishes every evening. (wash)",
+      "answers": [
+        "washes"
+      ],
+      "explanation": "Động từ tận cùng sh đi với she thì thêm -es."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "present-simple",
+      "prompt": "Chúng tôi ăn sáng lúc bảy giờ.",
+      "orders": [
+        [
+          "we",
+          "have",
+          "breakfast",
+          "at seven"
+        ],
+        [
+          "at seven",
+          "we",
+          "have",
+          "breakfast"
+        ]
+      ],
+      "explanation": "Chủ ngữ đứng trước động từ. Với we, động từ have giữ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "present-simple",
+      "prompt": "Các bạn tôi không chơi bóng đá.",
+      "orders": [
+        [
+          "my friends",
+          "don't",
+          "play",
+          "football"
+        ]
+      ],
+      "explanation": "My friends là they nên dùng don't, rồi động từ nguyên dạng play."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "present-simple",
+      "prompt": "Chị gái bạn có làm việc ở đây không?",
+      "orders": [
+        [
+          "does",
+          "your sister",
+          "work",
+          "here"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Your sister là she nên câu hỏi bắt đầu bằng does, và work giữ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "present-simple",
+      "prompt": "Cô ấy thích trà nhưng không uống cà phê.",
+      "orders": [
+        [
+          "she",
+          "likes",
+          "tea",
+          "but",
+          "doesn't",
+          "drink",
+          "coffee"
+        ]
+      ],
+      "explanation": "Câu khẳng định với she thì động từ thêm -s: likes. Sau doesn't thì drink giữ nguyên dạng."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "present-simple",
+      "prompt": "My cats sleep all day.",
+      "correct": true,
+      "explanation": "My cats là they nên động từ sleep giữ nguyên dạng."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "present-simple",
+      "prompt": "My mother cook very well.",
+      "correct": false,
+      "corrections": [
+        "My mother cooks very well."
+      ],
+      "explanation": "My mother là she nên động từ phải thêm -s."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "present-simple",
+      "prompt": "Do he live in Hue?",
+      "correct": false,
+      "corrections": [
+        "Does he live in Hue?"
+      ],
+      "explanation": "Với he, câu hỏi dùng does."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "present-simple",
+      "prompt": "Does Lan have a bike?",
+      "correct": true,
+      "explanation": "Đã có does thì động từ trở về nguyên dạng: have, không phải has."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "present-simple",
+      "prompt": "My uncle don't works on Sundays.",
+      "correct": false,
+      "corrections": [
+        "My uncle doesn't work on Sundays.",
+        "My uncles don't work on Sundays."
+      ],
+      "explanation": "My uncle là he nên dùng doesn't, và sau doesn't động từ trở về nguyên dạng."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "present-simple",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "The shop",
+          "right": "opens at eight."
+        },
+        {
+          "left": "My friends",
+          "right": "go to the same school."
+        },
+        {
+          "left": "The baby",
+          "right": "sleeps all night."
+        },
+        {
+          "left": "Cows",
+          "right": "eat grass."
+        }
+      ],
+      "explanation": "The shop và the baby là số ít nên động từ có -s. My friends và cows là số nhiều nên động từ giữ nguyên dạng."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "present-simple",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Do you like fish?",
+          "right": "Yes, I do."
+        },
+        {
+          "left": "Does she like fish?",
+          "right": "Yes, she does."
+        },
+        {
+          "left": "Does he work here?",
+          "right": "No, he doesn't."
+        },
+        {
+          "left": "Do they live here?",
+          "right": "No, they don't."
+        }
+      ],
+      "explanation": "Trả lời ngắn dùng lại do hoặc does của câu hỏi. Hỏi you thì trả lời bằng I."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "present-simple",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Does your mother work in an office?",
+          "right": "No, she works at home."
+        },
+        {
+          "left": "Do your parents get up early?",
+          "right": "Yes, they get up at five."
+        },
+        {
+          "left": "Do you and Lan go to the same school?",
+          "right": "No, we go to different schools."
+        },
+        {
+          "left": "Does Nam like tea?",
+          "right": "No, he likes coffee."
+        }
+      ],
+      "explanation": "Câu hỏi có do hoặc does thì động từ giữ nguyên dạng. Câu trả lời khẳng định với he, she thì động từ lại có -s."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "present-simple",
+      "prompt": "She doesn't has a car.",
+      "answers": [
+        "She doesn't have a car."
+      ],
+      "explanation": "Đã có doesn't thì động từ trở về nguyên dạng: have."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "present-simple",
+      "prompt": "I am like coffee.",
+      "answers": [
+        "I like coffee."
+      ],
+      "explanation": "Câu đã có động từ like thì không thêm am."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "present-simple",
+      "prompt": "Does your brother plays the guitar?",
+      "answers": [
+        "Does your brother play the guitar?",
+        "Do your brothers play the guitar?"
+      ],
+      "explanation": "Does đã mang dấu hiệu của he, nên play trở về nguyên dạng."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "present-simple",
+      "prompt": "My aunt teach English and study French.",
+      "answers": [
+        "My aunt teaches English and studies French."
+      ],
+      "explanation": "My aunt là she nên cả hai động từ đều đổi: teach thêm -es, study đổi y thành -ies."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "present-simple",
+      "prompt": "I drink tea every morning.",
+      "instruction": "Đổi chủ ngữ I thành She.",
+      "answers": [
+        "She drinks tea every morning."
+      ],
+      "explanation": "Với she, động từ drink thêm -s."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "present-simple",
+      "prompt": "He goes to the gym.",
+      "instruction": "Đổi sang câu phủ định.",
+      "answers": [
+        "He doesn't go to the gym."
+      ],
+      "explanation": "Với he dùng doesn't, rồi goes trở về nguyên dạng go."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "present-simple",
+      "prompt": "Nam has two sisters.",
+      "instruction": "Đổi sang câu hỏi, bắt đầu bằng Does.",
+      "answers": [
+        "Does Nam have two sisters?"
+      ],
+      "explanation": "Đã có does thì has trở về nguyên dạng have."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "present-simple",
+      "prompt": "I don't study at night.",
+      "instruction": "Đổi chủ ngữ I thành My sister.",
+      "answers": [
+        "My sister doesn't study at night."
+      ],
+      "explanation": "My sister là she nên don't đổi thành doesn't, còn study vẫn giữ nguyên dạng."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "present-simple",
+      "prompt": "My brother ___ (work) in a hotel. He ___ (get) up at five and ___ (go) to work by bike.",
+      "gaps": [
+        [
+          "works"
+        ],
+        [
+          "gets"
+        ],
+        [
+          "goes"
+        ]
+      ],
+      "explanation": "My brother là he nên mọi động từ đều thêm đuôi: works, gets, còn go tận cùng o nên thêm -es."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "present-simple",
+      "prompt": "I ___ (like) coffee, but my wife ___ (like, phủ định) it. She ___ (drink) tea. ___ (do) you ___ (drink) tea?",
+      "gaps": [
+        [
+          "like"
+        ],
+        [
+          "doesn't like"
+        ],
+        [
+          "drinks"
+        ],
+        [
+          "Do"
+        ],
+        [
+          "drink"
+        ]
+      ],
+      "explanation": "I và you đi với động từ nguyên dạng. My wife là she nên dùng doesn't like và drinks."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "present-simple",
+      "prompt": "\"___ (do) your son ___ (like) school?\" \"Yes, he ___ (do). He ___ (study) English every day.\"",
+      "gaps": [
+        [
+          "Does"
+        ],
+        [
+          "like"
+        ],
+        [
+          "does"
+        ],
+        [
+          "studies"
+        ]
+      ],
+      "explanation": "Your son là he nên dùng does, và sau does động từ giữ nguyên dạng. Câu khẳng định thì study đổi thành studies."
     }
   ]
 }
