@@ -32,6 +32,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
       "prompt": "___ you need any help, please call this number.",
       "options": [
         "Should",
@@ -44,6 +46,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
       "prompt": "___ we known the truth, we would have acted differently.",
       "options": [
         "Had",
@@ -56,6 +60,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
       "prompt": "___ I in charge, I would change this rule. (be)",
       "answers": [
         "Were"
@@ -64,6 +70,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
       "prompt": "___ your support, we would never have finished.",
       "options": [
         "Had it not been for",
@@ -76,6 +84,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
       "prompt": "Should the machine ___ working, press the red button. (stop)",
       "answers": [
         "stop"
@@ -84,14 +94,19 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
       "prompt": "Were the bank ___ your request, what would you do? (refuse)",
       "answers": [
-        "to refuse"
+        "to refuse",
+        "refusing"
       ],
-      "explanation": "Đảo ngữ loại 2 với động từ thường: were + chủ ngữ + to + động từ."
+      "explanation": "Đảo ngữ loại 2 với động từ thường: were + chủ ngữ + to + động từ. Refusing cũng đúng."
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
       "prompt": "___ she to win the election, many things would change.",
       "options": [
         "Were",
@@ -104,6 +119,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
       "prompt": "Had they ___ earlier, they would have seen the show. (arrive)",
       "answers": [
         "arrived"
@@ -112,32 +129,499 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
       "prompt": "Nếu tôi trẻ hơn, tôi sẽ đi du lịch nhiều hơn. (không dùng if)",
       "orders": [
         [
           "were",
           "I",
-          "younger,",
+          "younger",
           "I would",
           "travel",
           "more"
+        ],
+        [
+          "I would",
+          "travel",
+          "more",
+          "were",
+          "I",
+          "younger"
         ]
       ],
       "explanation": "Bỏ if và đưa were lên trước chủ ngữ."
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
       "prompt": "Nếu có thắc mắc gì, xin hãy viết thư cho chúng tôi. (không dùng if)",
       "orders": [
         [
           "should",
           "you",
           "have",
-          "any questions,",
+          "any questions",
           "please write to us"
+        ],
+        [
+          "please write to us",
+          "should",
+          "you",
+          "have",
+          "any questions"
         ]
       ],
       "explanation": "Should + chủ ngữ + động từ nguyên dạng, thường gặp trong thư công việc."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
+      "prompt": "___ I a doctor, I would know what to do.",
+      "options": [
+        "Were",
+        "Was",
+        "Had",
+        "Should"
+      ],
+      "answer": 0,
+      "explanation": "Đảo ngữ loại 2 luôn dùng were, kể cả với I."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
+      "prompt": "Should the train ___ late, we will call you.",
+      "options": [
+        "be",
+        "is",
+        "will be",
+        "being"
+      ],
+      "answer": 0,
+      "explanation": "Sau should + chủ ngữ là động từ nguyên dạng be."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
+      "prompt": "Had the driver ___ the red light, he would have stopped.",
+      "options": [
+        "seen",
+        "saw",
+        "see",
+        "to see"
+      ],
+      "answer": 0,
+      "explanation": "Đảo ngữ loại 3: had + chủ ngữ + quá khứ phân từ seen."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "inverted-conditionals",
+      "prompt": "Câu nào cùng nghĩa với: If they hadn't helped us, we would have lost?",
+      "options": [
+        "Had they not helped us, we would have lost.",
+        "Hadn't they helped us, we would have lost.",
+        "Had they helped us, we would have lost.",
+        "If had they not helped us, we would have lost."
+      ],
+      "answer": 0,
+      "explanation": "Đảo ngữ thì bỏ if, không viết tắt hadn't, và not đứng sau chủ ngữ they."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
+      "prompt": "___ I known about the party, I would have come. (have)",
+      "answers": [
+        "Had"
+      ],
+      "explanation": "Would have come và known cho biết đây là loại 3 nên đưa had lên đầu."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
+      "prompt": "___ it not been for the rain, we would have had a picnic. (have)",
+      "answers": [
+        "Had"
+      ],
+      "explanation": "Cụm Had it not been for nghĩa là nếu không vì, nói về quá khứ."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
+      "prompt": "Had she ___ her glasses, she would have read the sign. (not, forget)",
+      "answers": [
+        "not forgotten"
+      ],
+      "explanation": "Not đứng sau chủ ngữ she, rồi tới quá khứ phân từ forgotten."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
+      "prompt": "Tôi sẽ không bán căn nhà nếu tôi là bạn. (không dùng if)",
+      "orders": [
+        [
+          "I",
+          "wouldn't sell",
+          "the house",
+          "were",
+          "I",
+          "you"
+        ],
+        [
+          "were",
+          "I",
+          "you",
+          "I",
+          "wouldn't sell",
+          "the house"
+        ]
+      ],
+      "explanation": "Bỏ if và đưa were lên trước chủ ngữ I."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
+      "prompt": "Chúng tôi đã có chỗ ngồi tốt hơn nếu đến sớm hơn. (không dùng if)",
+      "orders": [
+        [
+          "we",
+          "would have had",
+          "better seats",
+          "had",
+          "we",
+          "arrived earlier"
+        ],
+        [
+          "had",
+          "we",
+          "arrived earlier",
+          "we",
+          "would have had",
+          "better seats"
+        ]
+      ],
+      "explanation": "Đảo ngữ loại 3: had + chủ ngữ + quá khứ phân từ, đứng trước hay sau mệnh đề chính đều được."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
+      "prompt": "Hãy gọi cho tôi nếu bạn đổi ý. (không dùng if)",
+      "orders": [
+        [
+          "call me",
+          "should",
+          "you",
+          "change",
+          "your mind"
+        ],
+        [
+          "should",
+          "you",
+          "change",
+          "your mind",
+          "call me"
+        ]
+      ],
+      "explanation": "Should + chủ ngữ + động từ nguyên dạng thay cho mệnh đề if loại 1."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "inverted-conditionals",
+      "prompt": "Nhiều người sẽ mất việc nếu nhà máy đóng cửa. (không dùng if)",
+      "orders": [
+        [
+          "many people",
+          "would lose",
+          "their jobs",
+          "were",
+          "the factory",
+          "to close"
+        ],
+        [
+          "were",
+          "the factory",
+          "to close",
+          "many people",
+          "would lose",
+          "their jobs"
+        ]
+      ],
+      "explanation": "Với động từ thường, đảo ngữ loại 2 là were + chủ ngữ + to + động từ."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
+      "prompt": "Had we known, we would have helped.",
+      "correct": true,
+      "explanation": "Had + chủ ngữ + quá khứ phân từ, và không còn if."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
+      "prompt": "If had I seen him, I would have said hello.",
+      "correct": false,
+      "corrections": [
+        "Had I seen him, I would have said hello.",
+        "If I had seen him, I would have said hello."
+      ],
+      "explanation": "Đã đảo ngữ thì bỏ if. Giữ if thì không đảo."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
+      "prompt": "Was I rich, I would buy a boat.",
+      "correct": false,
+      "corrections": [
+        "Were I rich, I would buy a boat.",
+        "If I were rich, I would buy a boat.",
+        "If I was rich, I would buy a boat."
+      ],
+      "explanation": "Đảo ngữ loại 2 luôn dùng were. Chỉ khi có if, người ta mới nói cả was."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
+      "prompt": "Were he to ask me, I would say yes.",
+      "correct": true,
+      "explanation": "Với động từ thường: were + chủ ngữ + to + động từ."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "inverted-conditionals",
+      "prompt": "Should the guests will arrive early, please let me know.",
+      "correct": false,
+      "corrections": [
+        "Should the guests arrive early, please let me know.",
+        "If the guests arrive early, please let me know.",
+        "If the guests should arrive early, please let me know."
+      ],
+      "explanation": "Sau should + chủ ngữ là động từ nguyên dạng, không có will."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "Should you need a towel,",
+          "right": "ask at the front desk."
+        },
+        {
+          "left": "Were I you,",
+          "right": "I would take the job."
+        },
+        {
+          "left": "Had Nam set an alarm,",
+          "right": "he would have woken up on time."
+        }
+      ],
+      "explanation": "Should đi với lời hướng dẫn, were đi với would + động từ, had đi với would have + quá khứ phân từ."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "inverted-conditionals",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "Should",
+          "right": "you have a question, email us."
+        },
+        {
+          "left": "Were",
+          "right": "I taller, I could play basketball."
+        },
+        {
+          "left": "Had",
+          "right": "she left earlier, she would have caught the bus."
+        }
+      ],
+      "explanation": "Sau should + chủ ngữ là động từ nguyên dạng, sau were + chủ ngữ là tính từ, sau had + chủ ngữ là quá khứ phân từ."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "Were the company to close,",
+          "right": "we would look for new jobs next month."
+        },
+        {
+          "left": "Had the company closed last year,",
+          "right": "we would have lost our jobs."
+        },
+        {
+          "left": "Should nobody answer the door,",
+          "right": "please ring again."
+        }
+      ],
+      "explanation": "Next month đi với giả định về tương lai, last year đi với would have, còn should đi với lời hướng dẫn."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
+      "prompt": "Hadn't we had a map, we would have got lost.",
+      "answers": [
+        "Had we not had a map, we would have got lost.",
+        "If we hadn't had a map, we would have got lost."
+      ],
+      "explanation": "Đảo ngữ không viết tắt: had lên đầu, not đứng sau chủ ngữ we."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
+      "prompt": "Were he win the race, he would be famous.",
+      "answers": [
+        "Were he to win the race, he would be famous.",
+        "If he were to win the race, he would be famous.",
+        "If he was to win the race, he would be famous.",
+        "If he won the race, he would be famous.",
+        "Should he win the race, he would be famous."
+      ],
+      "explanation": "Với động từ thường, were + chủ ngữ phải có to rồi mới tới động từ."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "inverted-conditionals",
+      "prompt": "If should you will have any problems, please call me.",
+      "answers": [
+        "Should you have any problems, please call me.",
+        "If you have any problems, please call me.",
+        "If you should have any problems, please call me."
+      ],
+      "explanation": "Đã đảo should thì bỏ if, và sau chủ ngữ là động từ nguyên dạng, không có will."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "inverted-conditionals",
+      "prompt": "Hadn't I been ill, I would went to the party.",
+      "answers": [
+        "Had I not been ill, I would have gone to the party.",
+        "If I hadn't been ill, I would have gone to the party."
+      ],
+      "explanation": "Đảo ngữ không viết tắt hadn't. Kết quả trong quá khứ dùng would have + quá khứ phân từ gone."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
+      "prompt": "If she were here, she would know what to do.",
+      "instruction": "Bắt đầu bằng Were.",
+      "answers": [
+        "Were she here, she would know what to do."
+      ],
+      "explanation": "Bỏ if và đưa were lên trước chủ ngữ she."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "inverted-conditionals",
+      "prompt": "If they hadn't warned us, we would have been in danger.",
+      "instruction": "Bắt đầu bằng Had.",
+      "answers": [
+        "Had they not warned us, we would have been in danger."
+      ],
+      "explanation": "Bỏ if, đưa had lên đầu; not tách ra và đứng sau chủ ngữ they."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "inverted-conditionals",
+      "prompt": "If the price went up, nobody would buy it.",
+      "instruction": "Bắt đầu bằng Were the price.",
+      "answers": [
+        "Were the price to go up, nobody would buy it."
+      ],
+      "explanation": "Động từ thường went đổi thành were + chủ ngữ + to go."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "inverted-conditionals",
+      "prompt": "Thanks to your advice, I didn't fail the exam.",
+      "instruction": "Bắt đầu bằng Had it not been for và dùng would.",
+      "answers": [
+        "Had it not been for your advice, I would have failed the exam."
+      ],
+      "explanation": "Had it not been for + danh từ nghĩa là nếu không nhờ. Kết quả ngược với thực tế: would have failed."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "inverted-conditionals",
+      "prompt": "Welcome to our hotel! Should you ___ (need) anything, please call reception. Should the room ___ (be) too cold, there is a heater in the wardrobe. Had we ___ (know) about your birthday, we would have prepared a cake.",
+      "gaps": [
+        [
+          "need"
+        ],
+        [
+          "be"
+        ],
+        [
+          "known"
+        ]
+      ],
+      "explanation": "Sau should + chủ ngữ là động từ nguyên dạng. Sau had + chủ ngữ là quá khứ phân từ."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "inverted-conditionals",
+      "prompt": "The storm last week was terrible. ___ (have) it not been for the firefighters, many people would have died. Had the rain ___ (not, stop), the river would have flooded the town. ___ (be) such a storm to hit us again, we would leave at once.",
+      "gaps": [
+        [
+          "Had"
+        ],
+        [
+          "not stopped"
+        ],
+        [
+          "Were"
+        ]
+      ],
+      "explanation": "Hai câu đầu nói về tuần trước nên dùng had, và not đứng sau chủ ngữ. Câu cuối giả định về tương lai: were + chủ ngữ + to hit."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "inverted-conditionals",
+      "prompt": "___ (be) this company mine, I would change two things. Had he ___ (listen) to us last year, we would have kept our best customers. And were he ___ (leave) tomorrow, nobody would miss him.",
+      "gaps": [
+        [
+          "Were"
+        ],
+        [
+          "listened"
+        ],
+        [
+          "to leave",
+          "leaving"
+        ]
+      ],
+      "explanation": "Were this company giả định về hiện tại, had he listened nói về năm ngoái, were he to leave giả định về ngày mai. Were he leaving tomorrow cũng đúng."
     }
   ]
 }
