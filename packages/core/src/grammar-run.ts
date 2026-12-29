@@ -16,14 +16,17 @@ import { grammarRunXp } from "./xp-rules";
  * sentence they typed; to a word order one, every piece in the order they
  * put them, each as shown to them, from 0; to a cloze one, what they typed
  * in each gap of the text, in order; to a right-or-wrong one, whether they
- * judge its sentence correct, with the whole sentence corrected when not.
+ * judge its sentence correct, with the whole sentence corrected when not; to
+ * a matching one, for each left half in order, the right half matched with
+ * it, as shown to them, from 0.
  */
 export type GrammarAnswer =
   | { kind: "choice"; option: number }
   | { kind: "gap" | "correction" | "rewrite"; text: string }
   | { kind: "order"; pieces: number[] }
   | { kind: "cloze"; texts: string[] }
-  | GrammarJudgeAnswer;
+  | GrammarJudgeAnswer
+  | { kind: "matching"; matches: number[] };
 
 /** What a Learner answers to a right-or-wrong Grammar Exercise. */
 type GrammarJudgeAnswer = { kind: "judge"; judged: true } | { kind: "judge"; judged: false; text: string };
@@ -86,22 +89,34 @@ export type GrammarJudgeAnswered = {
   explanation: string;
 };
 
+/** How an answered matching Grammar Exercise went. */
+export type GrammarMatchingAnswered = {
+  /** Whether every pair is right. */
+  right: boolean;
+  /** Each left half in order: the right half the Learner matched it with, whether that is right, and the one that goes with it. */
+  pairs: { left: string; given: string; right: boolean; answer: string }[];
+  /** Why the pairs are right, in Vietnamese. */
+  explanation: string;
+};
+
 /** How an answered Grammar Exercise went. */
 export type GrammarAnswered =
   | GrammarChoiceAnswered
   | GrammarTypedAnswered
   | GrammarOrderAnswered
   | GrammarClozeAnswered
-  | GrammarJudgeAnswered;
+  | GrammarJudgeAnswered
+  | GrammarMatchingAnswered;
 
 /**
  * A Grammar Exercise in a Learner's Grammar Run: a multiple choice one with
  * its options in the order the run shows them; a gap, cloze or
  * right-or-wrong one, its prompt alone;
  * an error correction one, its wrong sentence as the prompt; a rewriting
- * one, its sentence as the prompt and what to do with it; or a word order
+ * one, its sentence as the prompt and what to do with it; a word order
  * one with its pieces in the order the run shows them and the punctuation
- * that ends the sentence.
+ * that ends the sentence; or a matching one with its left halves, and its
+ * right ones in the order the run shows them.
  */
 export type GrammarExerciseToDo = { id: string; prompt: string } & (
   | { kind: "choice"; options: string[]; /** How it went; null until answered. */ answered: GrammarChoiceAnswered | null }
@@ -110,6 +125,13 @@ export type GrammarExerciseToDo = { id: string; prompt: string } & (
   | { kind: "rewrite"; instruction: string; /** How it went; null until answered. */ answered: GrammarTypedAnswered | null }
   | { kind: "cloze"; /** How it went; null until answered. */ answered: GrammarClozeAnswered | null }
   | { kind: "judge"; /** How it went; null until answered. */ answered: GrammarJudgeAnswered | null }
+  | {
+      kind: "matching";
+      lefts: string[];
+      rights: string[];
+      /** How it went; null until answered. */
+      answered: GrammarMatchingAnswered | null;
+    }
   | {
       kind: "order";
       pieces: string[];
@@ -164,7 +186,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
      * yet, begun now when they have none: their first, or a new one to do
      * the lesson again. A new run is made of exercises drawExercises draws
      * from the lesson's bank, and stays so whatever is added later; it
-     * shuffles each one's options, or its pieces, and keeps that order.
+     * shuffles each one's options, pieces or right halves, and keeps that order.
      * Null when the lesson is not published or has no exercises to draw.
      */
     async startGrammarRun(learnerId: string, slug: string): Promise<GrammarRunToDo | null> {
@@ -201,6 +223,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
               exercises.flatMap(({ id, data }) => {
                 if (data.kind === "choice") return [[id, shuffled(data.options.length)]];
                 if (data.kind === "order") return [[id, unsolvedShuffle(data)]];
+                if (data.kind === "matching") return [[id, unmatchedShuffle(data.pairs.length)]];
                 return [];
               }),
             ),
@@ -252,6 +275,18 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
           if (data.kind === "judge") {
             const kept = answer?.answer.kind === "judge" ? answer.answer : null;
             return { id, kind: "judge", prompt, answered: kept && judgeAnswered(data, kept, explanation, answer!.right) };
+          }
+          if (data.kind === "matching") {
+            const order = orderOf(run.shuffles, id, data.pairs.length);
+            const matches = answer?.answer.kind === "matching" ? answer.answer.matches : null;
+            return {
+              id,
+              kind: "matching",
+              prompt,
+              lefts: data.pairs.map(({ left }) => left),
+              rights: order.map((i) => data.pairs[i].right),
+              answered: matches && matchingAnswered(data.pairs, matches, explanation),
+            };
           }
           const order = orderOf(run.shuffles, id, data.options.length);
           const option = answer?.answer.kind === "choice" ? answer.answer.option : null;
@@ -324,11 +359,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
           if (answer.kind !== "order") throw new GrammarAnswerKindError(answer.kind, data.kind);
           const order = orderOf(run.shuffles, exerciseId, data.pieces.length);
           const shown = answer.pieces;
-          if (
-            shown.length !== order.length ||
-            new Set(shown).size !== shown.length ||
-            !shown.every((i) => Number.isInteger(i) && i >= 0 && i < order.length)
-          ) {
+          if (!hasEachOnce(shown, order.length)) {
             throw new Error("A word order Grammar Exercise is answered with every piece, once each");
           }
           const pieces = shown.map((i) => order[i]);
@@ -358,6 +389,16 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
           const right = given.judged ? data.correct : matchedAnswer(given.text, data.corrections) !== null;
           saving = { answer: given, right };
           result = judgeAnswered(data, given, explanation, right);
+        } else if (data.kind === "matching") {
+          if (answer.kind !== "matching") throw new GrammarAnswerKindError(answer.kind, data.kind);
+          const order = orderOf(run.shuffles, exerciseId, data.pairs.length);
+          if (!hasEachOnce(answer.matches, order.length)) {
+            throw new Error("A matching Grammar Exercise is answered with a right half for every left one, once each");
+          }
+          const matches = answer.matches.map((i) => order[i]);
+          const answered = matchingAnswered(data.pairs, matches, explanation);
+          saving = { answer: { kind: "matching", matches }, right: answered.right };
+          result = answered;
         } else {
           if (answer.kind !== "choice") throw new GrammarAnswerKindError(answer.kind, data.kind);
           const shown = answer.option;
@@ -498,6 +539,22 @@ function unsolvedShuffle(data: OrderData): number[] {
   return order;
 }
 
+/**
+ * The numbers 0 to `n` - 1 in a random order other than their own, in
+ * which the right halves of a matching exercise would face their left ones.
+ */
+function unmatchedShuffle(n: number): number[] {
+  const order = shuffled(n);
+  return order.every((i, at) => i === at) ? [...order.slice(1), order[0]] : order;
+}
+
+/** Whether `numbers` are 0 to `n` - 1, each once, in any order. */
+function hasEachOnce(numbers: number[], n: number): boolean {
+  return (
+    numbers.length === n && new Set(numbers).size === n && numbers.every((i) => Number.isInteger(i) && i >= 0 && i < n)
+  );
+}
+
 /** Whether `pieces`, as texts, read as one of the right orders of a word order exercise. */
 function isRightOrder(data: OrderData, pieces: string[]): boolean {
   return matchedOrder(pieces, data.orders) !== null;
@@ -513,13 +570,13 @@ class GrammarAnswerKindError extends Error {
 }
 
 /**
- * The order a run shows the `n` options, or pieces, of the exercise
+ * The order a run shows the `n` options, pieces or right halves of the exercise
  * `exerciseId` in, as indexes into them. One the run kept no order for,
  * or one that no longer fits it, shows them as written.
  */
 function orderOf(shuffles: Record<string, number[]>, exerciseId: string, n: number): number[] {
   const kept = shuffles[exerciseId];
-  if (kept?.length === n && new Set(kept).size === n && kept.every((i) => i >= 0 && i < n)) return kept;
+  if (kept && hasEachOnce(kept, n)) return kept;
   return Array.from({ length: n }, (_, i) => i);
 }
 
@@ -573,6 +630,19 @@ function judgeAnswered(
   right: boolean,
 ): GrammarJudgeAnswered {
   return { judged: given.judged, given: given.judged ? null : given.text, right, correct, corrections, explanation };
+}
+
+/** How a matching exercise went with the left half of each of its `pairs` matched with the right half of the pair `matches` tells. */
+function matchingAnswered(
+  pairs: { left: string; right: string }[],
+  matches: number[],
+  explanation: string,
+): GrammarMatchingAnswered {
+  return {
+    right: matches.every((match, i) => match === i),
+    pairs: pairs.map(({ left, right }, i) => ({ left, given: pairs[matches[i]].right, right: matches[i] === i, answer: right })),
+    explanation,
+  };
 }
 
 /**

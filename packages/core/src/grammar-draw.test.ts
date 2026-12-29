@@ -54,6 +54,7 @@ function anyAnswer({ kind }: GrammarRunToDo["exercises"][number]) {
   if (kind === "choice") return { kind, option: 0 };
   if (kind === "cloze") return { kind, texts: ["any", "any"] };
   if (kind === "judge") return { kind, judged: true } as const;
+  if (kind === "matching") return { kind, matches: [0, 1, 2] };
   if (kind !== "order") return { kind, text: "any" };
   return { kind, pieces: [0, 1, 2] };
 }

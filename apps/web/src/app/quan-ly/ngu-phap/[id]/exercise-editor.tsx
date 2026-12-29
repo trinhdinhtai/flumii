@@ -15,6 +15,7 @@ import {
   CHOICE_OPTIONS,
   CLOZE_GAPS_MIN,
   EXERCISE_DIFFICULTIES,
+  MATCHING_PAIRS_MIN,
   gapCount,
   textsAroundGaps,
   type GrammarChoiceInput,
@@ -25,7 +26,9 @@ import {
   type GrammarExerciseInput,
   type GrammarGapInput,
   type GrammarJudgeInput,
+  type GrammarMatchingInput,
   type GrammarOrderInput,
+  type GrammarPair,
   type GrammarRewriteInput,
 } from "@flumii/core";
 import { grammarPointLabel } from "../../grammar-point-options";
@@ -44,6 +47,7 @@ export type ExerciseRow = { key: number; difficulty: GrammarExerciseDifficulty }
   | (Omit<GrammarOrderInput, "pieces" | "orders"> & { pieces: string; orders: string[] })
   | (Omit<GrammarClozeInput, "gaps"> & { gaps: string[][] })
   | (GrammarJudgeInput & { corrections: string[] })
+  | (GrammarMatchingInput & { pairs: GrammarPair[] })
 );
 
 /** What splits the pieces of a word order exercise written on one line. */
@@ -61,6 +65,9 @@ function joinPieces(pieces: readonly string[]): string {
 
 let nextKey = 0;
 
+/** What to do in most matching exercises: a new one starts with it. */
+const MATCHING_PROMPT = "Ghép hai vế thành câu đúng.";
+
 /** A new empty row of `kind`. */
 function emptyExerciseRow(kind: ExerciseRow["kind"]): ExerciseRow {
   const shared = { prompt: "", explanation: "", difficulty: EXERCISE_DIFFICULTIES[0], key: nextKey++ };
@@ -69,6 +76,10 @@ function emptyExerciseRow(kind: ExerciseRow["kind"]): ExerciseRow {
   if (kind === "order") return { ...shared, kind, pieces: "", end: ".", orders: [""] };
   if (kind === "cloze") return { ...shared, kind, gaps: Array.from({ length: CLOZE_GAPS_MIN }, () => [""]) };
   if (kind === "judge") return { ...shared, kind, correct: true, corrections: [""] };
+  if (kind === "matching") {
+    const pairs = Array.from({ length: MATCHING_PAIRS_MIN }, () => ({ left: "", right: "" }));
+    return { ...shared, kind, prompt: MATCHING_PROMPT, pairs };
+  }
   return { ...shared, kind, options: Array.from({ length: CHOICE_OPTIONS }, () => ""), answer: 0 };
 }
 
@@ -83,6 +94,7 @@ export function exerciseRow(exercise: GrammarExercise): ExerciseRow {
     // A correct sentence has none saved: a blank one is there to type in once it is marked wrong.
     return { ...exercise, corrections: exercise.correct ? [""] : [...exercise.corrections], key: nextKey++ };
   }
+  if (exercise.kind === "matching") return { ...exercise, pairs: [...exercise.pairs], key: nextKey++ };
   return { ...exercise, answers: [...exercise.answers], key: nextKey++ };
 }
 
@@ -97,6 +109,7 @@ export function exerciseInput(row: ExerciseRow): GrammarExerciseInput {
   if (row.kind === "rewrite") return { ...shared, kind: row.kind, instruction: row.instruction, answers: row.answers };
   if (row.kind === "cloze") return { ...shared, kind: row.kind, gaps: row.gaps };
   if (row.kind === "judge") return { ...shared, kind: row.kind, correct: row.correct, corrections: row.corrections };
+  if (row.kind === "matching") return { ...shared, kind: row.kind, pairs: row.pairs };
   return { ...shared, kind: row.kind, answers: row.answers };
 }
 
@@ -130,6 +143,7 @@ const PROMPT_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
   rewrite: "Study hard or you will fail.",
   cloze: "Yesterday Lan ___ (go) to the market. She ___ (not, buy) any fish.",
   judge: "She very tall.",
+  matching: MATCHING_PROMPT,
 };
 
 const EXPLANATION_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
@@ -140,6 +154,7 @@ const EXPLANATION_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
   rewrite: "Câu điều kiện loại 1: If + hiện tại đơn, will + động từ.",
   cloze: "Yesterday cho biết việc đã xong nên dùng quá khứ đơn.",
   judge: "Trước tính từ cần có to be.",
+  matching: "Loại 1 nói về việc có thể xảy ra, loại 2 nói về việc không có thật.",
 };
 
 /** What the prompt and the explanation of `row` show while empty: those of a right-or-wrong one go with how its sentence is marked. */
@@ -157,6 +172,7 @@ const PROMPT_LABELS: Record<ExerciseRow["kind"], string> = {
   rewrite: "Câu gốc",
   cloze: "Đoạn văn",
   judge: "Câu cần xét",
+  matching: "Yêu cầu",
 };
 
 /**
@@ -164,8 +180,9 @@ const PROMPT_LABELS: Record<ExerciseRow["kind"], string> = {
  * is right: four options with the right one picked; a gap with every
  * answer accepted in it; pieces to put in order, with every right
  * order; a wrong sentence, or one to rewrite as told, with every right
- * one accepted; a text, with the answers accepted in each gap; or a
- * sentence to judge, with every correction accepted when it is wrong. Each has
+ * one accepted; a text, with the answers accepted in each gap; a sentence to
+ * judge, with every correction accepted when it is wrong; or pairs of
+ * halves to put together. Each has
  * a difficulty and one of the `points` the lesson teaches.
  * The list can be narrowed to one difficulty or kind. Saved with the rest
  * of the lesson.
@@ -226,6 +243,8 @@ export function ExerciseEditor({
           phải điền đúng mọi chỗ mới được tính đúng, và chỉ gặp dạng này từ lượt thứ hai.
           Câu đúng hay sai: viết một câu, đánh dấu câu đó đúng hay sai; nếu sai thì ghi mọi cách sửa được chấp nhận, viết
           đầy đủ is, has, had, would như ở câu sửa lỗi. Gặp câu sai, người học phải chọn Sai và sửa đúng cả câu mới được tính đúng.
+          Câu ghép vế: viết ít nhất {MATCHING_PAIRS_MIN} cặp, mỗi vế trái chỉ ghép đúng với một vế phải. Người học thấy
+          các vế phải theo thứ tự xáo trộn và phải ghép đúng hết mới được tính đúng.
         </p>
       </div>
       {rows.length < BANK_EXERCISES && (
@@ -358,6 +377,7 @@ export function ExerciseEditor({
               )}
               {row.kind === "cloze" && <ClozeGaps row={row} disabled={disabled} onChange={change} />}
               {row.kind === "judge" && <JudgeAnswer id={id} row={row} disabled={disabled} onChange={change} />}
+              {row.kind === "matching" && <MatchingPairs row={row} disabled={disabled} onChange={change} />}
               {row.kind === "order" && <OrderPieces id={id} row={row} disabled={disabled} onChange={change} />}
               <div className="flex flex-col gap-2">
                 <Label htmlFor={`${id}-explanation`}>Lời giải thích</Label>
@@ -411,6 +431,10 @@ export function ExerciseEditor({
         <Button type="button" variant="outline" disabled={disabled} onClick={() => add("judge")}>
           <Plus />
           Thêm câu đúng hay sai
+        </Button>
+        <Button type="button" variant="outline" disabled={disabled} onClick={() => add("matching")}>
+          <Plus />
+          Thêm câu ghép vế
         </Button>
       </div>
     </section>
@@ -501,6 +525,7 @@ type ChoiceRow = Extract<ExerciseRow, { kind: "choice" }>;
 type OrderRow = Extract<ExerciseRow, { kind: "order" }>;
 type ClozeRow = Extract<ExerciseRow, { kind: "cloze" }>;
 type JudgeRow = Extract<ExerciseRow, { kind: "judge" }>;
+type MatchingRow = Extract<ExerciseRow, { kind: "matching" }>;
 
 /** The four options of a multiple choice exercise, with the right one picked. */
 function ChoiceOptions({
@@ -733,6 +758,64 @@ function AcceptedAnswers({
       >
         <Plus />
         Thêm {noun}
+      </Button>
+    </fieldset>
+  );
+}
+
+/** The pairs of a matching exercise, each its left half and the right one that goes with it. */
+function MatchingPairs({
+  row,
+  disabled,
+  onChange,
+}: {
+  row: MatchingRow;
+  disabled: boolean;
+  onChange: (row: MatchingRow) => void;
+}) {
+  const setPairs = (pairs: GrammarPair[]) => onChange({ ...row, pairs });
+  const setHalf = (i: number, half: Partial<GrammarPair>) => setPairs(row.pairs.with(i, { ...row.pairs[i], ...half }));
+  return (
+    <fieldset className="flex flex-col gap-2">
+      <legend className="mb-2 text-sm font-medium">Các cặp vế (vế trái và vế phải đi với nó)</legend>
+      <ul className="flex flex-col gap-2">
+        {row.pairs.map(({ left, right }, i) => (
+          <li key={i} className="flex items-center gap-2">
+            <Input
+              aria-label={`Vế trái của cặp ${i + 1}`}
+              value={left}
+              disabled={disabled}
+              placeholder={i === 0 ? "If it rains," : undefined}
+              onChange={(event) => setHalf(i, { left: event.target.value })}
+            />
+            <Input
+              aria-label={`Vế phải của cặp ${i + 1}`}
+              value={right}
+              disabled={disabled}
+              placeholder={i === 0 ? "we will stay home." : undefined}
+              onChange={(event) => setHalf(i, { right: event.target.value })}
+            />
+            <IconButton
+              label={`Xoá cặp ${i + 1}`}
+              hint="Xoá cặp"
+              disabled={disabled || row.pairs.length <= MATCHING_PAIRS_MIN}
+              onClick={() => setPairs(row.pairs.filter((_, j) => j !== i))}
+            >
+              <X />
+            </IconButton>
+          </li>
+        ))}
+      </ul>
+      <Button
+        type="button"
+        variant="ghost"
+        size="sm"
+        className="self-start"
+        disabled={disabled}
+        onClick={() => setPairs([...row.pairs, { left: "", right: "" }])}
+      >
+        <Plus />
+        Thêm cặp
       </Button>
     </fieldset>
   );

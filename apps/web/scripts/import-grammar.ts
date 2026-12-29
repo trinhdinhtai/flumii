@@ -31,7 +31,8 @@
  *       { "kind": "rewrite", "prompt": "They are late.", "instruction": "Đổi sang phủ định.", "answers": ["They aren't late."], "explanation": "…" }
  *       { "kind": "cloze", "prompt": "I ___ (be) tired. They ___ (be) not.", "gaps": [["am"], ["are"]], "explanation": "…" },
  *       { "kind": "judge", "prompt": "They are late.", "correct": true, "explanation": "…" },
- *       { "kind": "judge", "prompt": "He tired.", "correct": false, "corrections": ["He is tired."], "explanation": "…" }
+ *       { "kind": "judge", "prompt": "He tired.", "correct": false, "corrections": ["He is tired."], "explanation": "…" },
+ *       { "kind": "matching", "prompt": "Ghép hai vế thành câu đúng.", "pairs": [{ "left": "I", "right": "am tired." }, …], "explanation": "…" }
  *     ]
  *   }
  */

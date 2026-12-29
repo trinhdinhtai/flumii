@@ -917,7 +917,8 @@ export const grammarExample = pgTable(
  * its pieces, the punctuation that ends the sentence, and every right order
  * of the pieces, each as their texts; for a cloze one, the answers accepted in
  * each gap of its text, in order; for a right-or-wrong one, whether the
- * sentence of its prompt is correct, and when not the corrections accepted.
+ * sentence of its prompt is correct, and when not the corrections accepted;
+ * for a matching one, the halves that go together.
  */
 export type GrammarExerciseDataRow =
   | { kind: "choice"; options: string[]; answer: number }
@@ -926,7 +927,8 @@ export type GrammarExerciseDataRow =
   | { kind: "rewrite"; instruction: string; answers: string[] }
   | { kind: "order"; pieces: string[]; end: string; orders: string[][] }
   | { kind: "cloze"; gaps: string[][] }
-  | { kind: "judge"; correct: boolean; corrections: string[] };
+  | { kind: "judge"; correct: boolean; corrections: string[] }
+  | { kind: "matching"; pairs: { left: string; right: string }[] };
 
 /**
  * A Grammar Exercise of a Grammar Lesson, in order: its prompt, what its
@@ -941,7 +943,7 @@ export const grammarExercise = pgTable(
       .notNull()
       .references(() => grammarLesson.id, { onDelete: "cascade" }),
     position: integer("position").notNull(),
-    kind: text("kind", { enum: ["choice", "gap", "order", "correction", "rewrite", "cloze", "judge"] }).notNull(),
+    kind: text("kind", { enum: ["choice", "gap", "order", "correction", "rewrite", "cloze", "judge", "matching"] }).notNull(),
     prompt: text("prompt").notNull(),
     data: jsonb("data").$type<GrammarExerciseDataRow>().notNull(),
     explanation: text("explanation").notNull(),
@@ -957,8 +959,8 @@ export const grammarExercise = pgTable(
  * A Grammar Run: one go of a Learner at a Grammar Lesson from its start.
  * `exerciseIds` keeps the Grammar Exercises it is made of, in the order it
  * shows them, fixed when it begins; a completed run still lists one removed
- * since. `shuffles` keeps, by Grammar Exercise id, the order its options, or
- * its pieces, are shown in, so a run picked up again shows them the same. It
+ * since. `shuffles` keeps, by Grammar Exercise id, the order its options, its
+ * pieces, or its right halves, are shown in, so a run picked up again shows them the same. It
  * is completed once every exercise is answered, and keeps its score: how many were right of
  * how many there were, and whether that completes the lesson. A Learner has at most one run of a lesson not
  * completed.
@@ -1001,8 +1003,10 @@ export const grammarRun = pgTable(
  * What a Learner answered to a Grammar Exercise, by its kind: the option
  * chosen, as the exercise numbers them; what they typed; its
  * pieces in the order they put them, as the exercise numbers them; what
- * they typed in each gap of a text, and whether each was right then; or
- * whether they judged a sentence correct, with their correction when not.
+ * they typed in each gap of a text, and whether each was right then; whether
+ * they judged a sentence correct, with their correction when not; or, for
+ * each left half in order, the right half they matched it with, as the
+ * exercise numbers its pairs.
  */
 export type GrammarAnswerRow =
   | { kind: "choice"; option: number }
@@ -1010,7 +1014,8 @@ export type GrammarAnswerRow =
   | { kind: "order"; pieces: number[] }
   | { kind: "cloze"; texts: string[]; rights: boolean[] }
   | { kind: "judge"; judged: true }
-  | { kind: "judge"; judged: false; text: string };
+  | { kind: "judge"; judged: false; text: string }
+  | { kind: "matching"; matches: number[] };
 
 /** A Learner's answer to a Grammar Exercise in a Grammar Run. Each exercise is answered once in a run. */
 export const grammarAnswer = pgTable(
