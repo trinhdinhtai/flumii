@@ -109,14 +109,29 @@ export type GrammarClozeInput = ExerciseBase & { kind: "cloze"; gaps: readonly (
 /** How few gaps the text of a cloze Grammar Exercise may have: with one it would be a gap exercise. */
 export const CLOZE_GAPS_MIN = 2;
 
-/** A Grammar Exercise as an Operator writes it: multiple choice, gap, word order, error correction, rewriting or cloze. */
+/** Two halves of a sentence that go together, as "If it rains," and "we will stay home." */
+export type GrammarPair = { left: string; right: string };
+
+/**
+ * A matching Grammar Exercise as an Operator writes it: its prompt, what
+ * to do, and the pairs a Learner puts back together. No two left halves
+ * are alike and no two right ones, so each half goes with one other. A
+ * Learner sees the right halves shuffled.
+ */
+export type GrammarMatchingInput = ExerciseBase & { kind: "matching"; pairs: readonly GrammarPair[] };
+
+/** How few pairs a matching Grammar Exercise may have: with two, one pair gives the other away. */
+export const MATCHING_PAIRS_MIN = 3;
+
+/** A Grammar Exercise as an Operator writes it: multiple choice, gap, word order, error correction, rewriting, cloze or matching. */
 export type GrammarExerciseInput =
   | GrammarChoiceInput
   | GrammarGapInput
   | GrammarOrderInput
   | GrammarCorrectionInput
   | GrammarRewriteInput
-  | GrammarClozeInput;
+  | GrammarClozeInput
+  | GrammarMatchingInput;
 
 /** A Grammar Exercise as an Operator reads it. */
 export type GrammarExercise = {
@@ -132,6 +147,7 @@ export type GrammarExercise = {
   | (GrammarCorrectionInput & { answers: string[] })
   | (GrammarRewriteInput & { answers: string[] })
   | (GrammarClozeInput & { gaps: string[][] })
+  | (GrammarMatchingInput & { pairs: GrammarPair[] })
 );
 
 /** Everything an Operator writes for a Grammar Lesson, saved in one go. */
@@ -218,7 +234,9 @@ export class GrammarExampleError extends Error {
  * no right sentence accepted, or whose prompt would itself be graded
  * right; a cloze one whose text, once written, has fewer than two gaps or
  * not as many as there are lists of answers, or with a gap no answer is
- * accepted in; any with a difficulty other than 1, 2 or 3.
+ * accepted in; a matching one with fewer than three pairs, a pair with one
+ * half blank, or two left or two right halves that would be graded the
+ * same; any with a difficulty other than 1, 2 or 3.
  */
 export type GrammarExerciseProblem =
   | "option-count"
@@ -233,6 +251,10 @@ export type GrammarExerciseProblem =
   | "order-pieces"
   | "few-gaps"
   | "gap-answers"
+  | "few-pairs"
+  | "half-pair"
+  | "same-lefts"
+  | "same-rights"
   | "difficulty";
 
 /** Thrown when Grammar Exercises are not made as their kind needs. */
@@ -689,6 +711,16 @@ export function checkExercises(exercises: readonly GrammarExerciseInput[]): Gram
       }
       return { kind: "cloze", prompt, gaps, explanation: tidyLine(exercise.explanation) };
     }
+    if (exercise.kind === "matching") {
+      const pairs = exercise.pairs
+        .map(({ left, right }) => ({ left: tidyLine(left), right: tidyLine(right) }))
+        .filter(({ left, right }) => left || right);
+      if (pairs.length < MATCHING_PAIRS_MIN) problems.push({ position, problem: "few-pairs" });
+      else if (pairs.some(({ left, right }) => !hasWords(left) || !hasWords(right))) problems.push({ position, problem: "half-pair" });
+      else if (hasAlike(pairs.map(({ left }) => left))) problems.push({ position, problem: "same-lefts" });
+      else if (hasAlike(pairs.map(({ right }) => right))) problems.push({ position, problem: "same-rights" });
+      return { kind: "matching", prompt: tidyLine(exercise.prompt), pairs, explanation: tidyLine(exercise.explanation) };
+    }
     if (exercise.kind !== "choice") throw new Error(`No Grammar Exercise kind "${(exercise as { kind: string }).kind}"`);
     const options = exercise.options.map(tidyLine);
     // Lowercased here: the same words in another case would be two right answers.
@@ -721,6 +753,11 @@ function tidyAnswers(answers: readonly string[]): string[] {
     keys.add(key);
     return true;
   });
+}
+
+/** Whether two of `texts` are alike as typed answers are graded, so that either would do in place of the other. */
+function hasAlike(texts: string[]): boolean {
+  return texts.some((text, i) => matchedAnswer(text, texts.slice(0, i)) !== null);
 }
 
 /**
@@ -826,16 +863,21 @@ async function writeExercises(db: Db, lessonId: string, exercises: GrammarExerci
 }
 
 /** What exerciseKey tells exercises apart by. */
-export type ExerciseIdentity = Pick<GrammarExerciseInput, "kind" | "prompt"> & { instruction?: string };
+export type ExerciseIdentity = Pick<GrammarExerciseInput, "kind" | "prompt"> & {
+  instruction?: string;
+  pairs?: readonly Pick<GrammarPair, "left">[];
+};
 
 /**
  * What two exercises of a content file, or one of a file and one of a
  * lesson, have alike when they are the same one: their kind and prompt,
- * and for rewriting ones what to do, as one sentence may be rewritten in several ways.
+ * for rewriting ones what to do, as one sentence may be rewritten in several
+ * ways, and for matching ones their left halves in any order, as many are told to do the same.
  */
 export function exerciseKey(exercise: ExerciseIdentity): string {
-  const { kind, prompt, instruction = "" } = exercise;
-  return [kind, tidyLine(prompt), ...(kind === "rewrite" ? [tidyLine(instruction)] : [])].join("\n");
+  const { kind, prompt, instruction = "", pairs = [] } = exercise;
+  const more = kind === "rewrite" ? [instruction] : kind === "matching" ? pairs.map(({ left }) => left).sort() : [];
+  return [kind, ...[prompt, ...more].map(tidyLine)].join("\n");
 }
 
 /** What mergeExercises did to a lesson. */
@@ -979,6 +1021,8 @@ function exerciseData(exercise: Tidied): schema.GrammarExerciseDataRow {
       return { kind: exercise.kind, pieces: exercise.pieces, end: exercise.end, orders: exercise.orders };
     case "cloze":
       return { kind: exercise.kind, gaps: exercise.gaps };
+    case "matching":
+      return { kind: exercise.kind, pairs: exercise.pairs };
   }
 }
 

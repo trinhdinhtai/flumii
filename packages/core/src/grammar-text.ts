@@ -311,8 +311,9 @@ export function hasWords(text: string): boolean {
  * saving `next` over them removes or scores otherwise: the Grammar Runs
  * under way that have one of them are cancelled, and no others. Scored
  * otherwise is a new kind; a new right option, or new words for it; an
- * answer or sentence no longer accepted; a text with more or fewer gaps; or word order pieces, or a right order of
- * them, changed or taken away. New text elsewhere, a new accepted
+ * answer or sentence no longer accepted; a text with more or fewer gaps; word order pieces, or a right order of
+ * them, changed or taken away; or pairs of halves added, taken away, moved
+ * or put together otherwise, or a right half with new words. New text elsewhere, a new accepted
  * answer or a new right order cancels nothing, and nor does writing one
  * otherwise that sentencesMatch takes for the same.
  * Exercises are told apart by id, so moving one, or adding another,
@@ -345,6 +346,14 @@ function scoresAlike(old: GrammarExerciseInput, next: GrammarExerciseInput): boo
   if (old.kind === "cloze") {
     if (next.kind !== "cloze" || next.gaps.length !== old.gaps.length) return false;
     return old.gaps.every((answers, i) => acceptsAll(next.gaps[i], answers));
+  }
+  if (old.kind === "matching") {
+    if (next.kind !== "matching" || next.pairs.length !== old.pairs.length) return false;
+    const alike = (a: string, b: string) => matchedAnswer(a, [b]) !== null;
+    // Answers keep right halves by their place. A left one may be worded otherwise, but not trade places.
+    return next.pairs.every(
+      ({ left, right }, i) => alike(right, old.pairs[i].right) && !old.pairs.some((pair, j) => j !== i && alike(left, pair.left)),
+    );
   }
   if (old.kind !== "order" || next.kind !== "order") return false;
   // Answers keep pieces by their place, so each must stay the piece it was.
