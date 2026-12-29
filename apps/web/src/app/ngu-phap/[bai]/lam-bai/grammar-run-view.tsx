@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Fragment, useEffect, useRef, useState, useTransition, type KeyboardEvent as ReactKeyboardEvent, type ReactNode } from "react";
+import { Fragment, useEffect, useRef, useState, useTransition, type KeyboardEvent as ReactKeyboardEvent, type ReactNode, type RefObject } from "react";
 import { Check, PartyPopper, RotateCcw, Target, X } from "lucide-react";
 import { playFeedback, readyFeedback } from "@/components/feedback-sound";
 import { isComposing, Message, ProgressMarks, SessionHeader } from "@/components/lesson";
@@ -22,6 +22,7 @@ import {
   type GrammarAnswered,
   type GrammarChoiceAnswered,
   type GrammarClozeAnswered,
+  type GrammarJudgeAnswered,
   type GrammarMatchingAnswered,
   type GrammarTypedAnswered,
   type GrammarOrderAnswered,
@@ -41,6 +42,7 @@ type GapExercise = Extract<GrammarExerciseToDo, { kind: "gap" }>;
 type SentenceExercise = Extract<GrammarExerciseToDo, { kind: "correction" | "rewrite" }>;
 type OrderExercise = Extract<GrammarExerciseToDo, { kind: "order" }>;
 type ClozeExercise = Extract<GrammarExerciseToDo, { kind: "cloze" }>;
+type JudgeExercise = Extract<GrammarExerciseToDo, { kind: "judge" }>;
 type MatchingExercise = Extract<GrammarExerciseToDo, { kind: "matching" }>;
 
 /**
@@ -136,6 +138,7 @@ function withAnswer(exercise: GrammarExerciseToDo, answered: GrammarAnswered): G
   if (exercise.kind === "order" && "orders" in answered) return { ...exercise, answered };
   if ((exercise.kind === "gap" || isSentence(exercise)) && "answers" in answered) return { ...exercise, answered };
   if (exercise.kind === "cloze" && "gaps" in answered) return { ...exercise, answered };
+  if (exercise.kind === "judge" && "judged" in answered) return { ...exercise, answered };
   if (exercise.kind === "matching" && "pairs" in answered) return { ...exercise, answered };
   if (exercise.kind === "choice" && "chosen" in answered) return { ...exercise, answered };
   return exercise;
@@ -178,6 +181,11 @@ function ExerciseView({
             />
           )}
         </h1>
+        {exercise.kind === "judge" && (
+          <p id="yeu-cau" className="text-pretty">
+            Câu này đúng hay sai? Nếu sai, hãy viết lại cả câu cho đúng.
+          </p>
+        )}
         {isSentence(exercise) && (
           <p id="yeu-cau" className="text-pretty">
             {exercise.kind === "rewrite" ? (
@@ -210,6 +218,7 @@ function ExerciseView({
       {exercise.kind === "cloze" && (
         <ClozeFields exercise={exercise} pending={pending} onAnswer={(texts) => onAnswer({ kind: "cloze", texts })} />
       )}
+      {exercise.kind === "judge" && <JudgeForm exercise={exercise} pending={pending} onAnswer={onAnswer} />}
       {exercise.kind === "matching" && !exercise.answered && (
         <MatchingBoard exercise={exercise} pending={pending} onAnswer={(matches) => onAnswer({ kind: "matching", matches })} />
       )}
@@ -232,6 +241,9 @@ function ExerciseView({
           <Feedback answered={exercise.answered} details={<GapResults answered={exercise.answered} />}>
             {clozeVerdict(exercise.answered)}
           </Feedback>
+        )}
+        {exercise.kind === "judge" && exercise.answered && (
+          <Feedback answered={exercise.answered}>{judgeVerdict(exercise.answered)}</Feedback>
         )}
         {exercise.kind === "matching" && exercise.answered && (
           <Feedback answered={exercise.answered} details={<PairResults answered={exercise.answered} />}>
@@ -262,7 +274,7 @@ function useEnterToCheck(check: (() => void) | null) {
       if (event.key !== "Enter" || event.repeat || event.defaultPrevented) return;
       if (event.metaKey || event.ctrlKey || event.altKey) return;
       // On the option chosen, as after a click, Enter would only choose it again.
-      const other = event.target instanceof Element && event.target.closest("a, input, button:enabled:not([aria-pressed=true])");
+      const other = event.target instanceof Element && event.target.closest("a, input, textarea, button:enabled:not([aria-pressed=true])");
       if (other) return;
       event.preventDefault();
       check();
@@ -270,6 +282,26 @@ function useEnterToCheck(check: (() => void) | null) {
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [check]);
+}
+
+/** Keys 1 to `count` pick that option of `list`, from 0, but while a text is being typed. */
+function useNumberKeys(list: RefObject<HTMLElement | null>, count: number, locked: boolean, pick: (option: number) => void) {
+  useEffect(() => {
+    if (locked) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return;
+      if (event.target instanceof Element && event.target.closest("input, textarea")) return;
+      const option = Number(event.key) - 1;
+      if (!Number.isInteger(option) || option < 0 || option >= count) return;
+      // Else a field the pick opens and focuses would get the number typed in it.
+      event.preventDefault();
+      pick(option);
+      // The focus goes along: left on another option, Enter would choose that one.
+      list.current?.querySelectorAll("button")[option]?.focus();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [list, count, locked, pick]);
 }
 
 /** The button that checks an answer, in the form that gives it. */
@@ -296,19 +328,7 @@ function ChoiceOptions({
   const chosen = answered ? answered.chosen : picked;
   const locked = !!answered || pending;
   const list = useRef<HTMLUListElement>(null);
-  useEffect(() => {
-    if (locked) return;
-    const onKey = (event: KeyboardEvent) => {
-      if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return;
-      const option = Number(event.key) - 1;
-      if (!Number.isInteger(option) || option < 0 || option >= options.length) return;
-      setPicked(option);
-      // The focus goes along: left on another option, Enter would choose that one.
-      list.current?.querySelectorAll("button")[option]?.focus();
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [locked, options.length]);
+  useNumberKeys(list, options.length, locked, setPicked);
   const check = picked === null || locked ? null : () => onAnswer(picked);
   useEnterToCheck(check);
 
@@ -321,44 +341,19 @@ function ChoiceOptions({
       }}
     >
       <ul ref={list} className="flex flex-col gap-2.5" aria-label="Các lựa chọn">
-        {options.map((option, i) => {
-          const isRight = answered?.answer === i;
-          const isPicked = !answered && chosen === i;
-          const isWrongChoice = answered && answered.chosen === i && !answered.right;
-          return (
-            <li key={i}>
-              <Button
-                type="button"
-                variant="outline"
-                disabled={locked}
-                aria-pressed={chosen === i}
-                onClick={() => setPicked(i)}
-                className={cn(
-                  "h-auto w-full justify-start gap-4 rounded-xl px-4 py-3.5 text-left text-base font-normal whitespace-normal disabled:opacity-100",
-                  answered && !isRight && !isWrongChoice && "disabled:opacity-60",
-                  isPicked && "border-primary bg-primary/10 dark:border-primary dark:bg-primary/10",
-                  isRight && "border-emerald-600 bg-emerald-500/10 dark:border-emerald-500 dark:bg-emerald-500/10",
-                  isWrongChoice && "border-destructive bg-destructive/10 dark:border-destructive dark:bg-destructive/10",
-                )}
-              >
-                <span
-                  aria-hidden
-                  className={cn(
-                    "flex size-7 shrink-0 items-center justify-center rounded-lg bg-muted text-sm font-medium text-muted-foreground",
-                    isPicked && "bg-primary text-primary-foreground",
-                    isRight && "bg-emerald-600 text-white dark:bg-emerald-500",
-                    isWrongChoice && "bg-destructive text-white",
-                  )}
-                >
-                  {isRight ? <Check className="size-4" /> : isWrongChoice ? <X className="size-4" /> : LETTERS[i]}
-                </span>
-                <span className="min-w-0 flex-1">{option}</span>
-                {isRight && <span className="sr-only">(đáp án đúng)</span>}
-                {isWrongChoice && <span className="sr-only">(bạn chọn, chưa đúng)</span>}
-              </Button>
-            </li>
-          );
-        })}
+        {options.map((option, i) => (
+          <li key={i}>
+            <OptionButton
+              mark={LETTERS[i]}
+              chosen={chosen === i}
+              answer={answered ? answered.answer === i : null}
+              locked={locked}
+              onPick={() => setPicked(i)}
+            >
+              {option}
+            </OptionButton>
+          </li>
+        ))}
       </ul>
       {!answered && (
         <div className="flex justify-end">
@@ -366,6 +361,57 @@ function ChoiceOptions({
         </div>
       )}
     </form>
+  );
+}
+
+/** One option to pick, after its `mark`. `answer` tells whether it is the right one; null until answered. */
+function OptionButton({
+  mark,
+  chosen,
+  answer,
+  locked,
+  onPick,
+  children,
+}: {
+  mark: string;
+  chosen: boolean;
+  answer: boolean | null;
+  locked: boolean;
+  onPick: () => void;
+  children: ReactNode;
+}) {
+  const isPicked = answer === null && chosen;
+  const isWrongChoice = answer === false && chosen;
+  return (
+    <Button
+      type="button"
+      variant="outline"
+      disabled={locked}
+      aria-pressed={chosen}
+      onClick={onPick}
+      className={cn(
+        "h-auto w-full justify-start gap-4 rounded-xl px-4 py-3.5 text-left text-base font-normal whitespace-normal disabled:opacity-100",
+        answer === false && !chosen && "disabled:opacity-60",
+        isPicked && "border-primary bg-primary/10 dark:border-primary dark:bg-primary/10",
+        answer && "border-emerald-600 bg-emerald-500/10 dark:border-emerald-500 dark:bg-emerald-500/10",
+        isWrongChoice && "border-destructive bg-destructive/10 dark:border-destructive dark:bg-destructive/10",
+      )}
+    >
+      <span
+        aria-hidden
+        className={cn(
+          "flex size-7 shrink-0 items-center justify-center rounded-lg bg-muted text-sm font-medium text-muted-foreground",
+          isPicked && "bg-primary text-primary-foreground",
+          answer && "bg-emerald-600 text-white dark:bg-emerald-500",
+          isWrongChoice && "bg-destructive text-white",
+        )}
+      >
+        {answer ? <Check className="size-4" /> : isWrongChoice ? <X className="size-4" /> : mark}
+      </span>
+      <span className="min-w-0 flex-1">{children}</span>
+      {answer && <span className="sr-only">(đáp án đúng)</span>}
+      {isWrongChoice && <span className="sr-only">(bạn chọn, chưa đúng)</span>}
+    </Button>
   );
 }
 
@@ -461,36 +507,136 @@ function SentenceField({
         if (!blank) onAnswer(text);
       }}
     >
-      <Textarea
-        aria-label="Câu của bạn"
-        aria-describedby="yeu-cau"
-        value={text}
-        rows={2}
-        maxLength={TYPED_ANSWER_MAX}
-        autoFocus
-        autoComplete="off"
-        autoCorrect="off"
-        spellCheck={false}
-        enterKeyHint="done"
+      <SentenceInput
+        label="Câu của bạn"
+        text={text}
+        right={answered ? answered.right : null}
         disabled={!!answered || pending}
-        placeholder="Gõ cả câu vào đây"
-        aria-invalid={answered ? !answered.right : undefined}
-        onChange={(event) => setText(event.target.value)}
-        onKeyDown={(event) => {
-          // While composing, as with a Vietnamese keyboard, Enter only ends the word.
-          if (event.key !== "Enter" || isComposing(event.nativeEvent)) return;
-          event.preventDefault();
-          if (!event.repeat) event.currentTarget.form?.requestSubmit();
-        }}
-        className={cn(
-          "resize-none text-base disabled:opacity-100 md:text-base",
-          answered?.right && "border-emerald-600 bg-emerald-500/10 dark:border-emerald-500",
-          answered && !answered.right && "border-destructive bg-destructive/10 line-through",
-        )}
+        onChange={setText}
       />
       {!answered && (
         <div className="flex justify-end">
           <CheckButton ready={!blank} pending={pending} />
+        </div>
+      )}
+    </form>
+  );
+}
+
+/** The field a whole sentence is typed in, focused once shown; Enter submits its form. `right` tells how the sentence went; null while it is not told. */
+function SentenceInput({
+  label,
+  text,
+  right,
+  disabled,
+  onChange,
+}: {
+  label: string;
+  text: string;
+  right: boolean | null;
+  disabled: boolean;
+  onChange: (text: string) => void;
+}) {
+  return (
+    <Textarea
+      aria-label={label}
+      aria-describedby="yeu-cau"
+      value={text}
+      rows={2}
+      maxLength={TYPED_ANSWER_MAX}
+      autoFocus
+      autoComplete="off"
+      autoCorrect="off"
+      spellCheck={false}
+      enterKeyHint="done"
+      disabled={disabled}
+      placeholder="Gõ cả câu vào đây"
+      aria-invalid={right === null ? undefined : !right}
+      onChange={(event) => onChange(event.target.value)}
+      onKeyDown={(event) => {
+        // While composing, as with a Vietnamese keyboard, Enter only ends the word.
+        if (event.key !== "Enter" || isComposing(event.nativeEvent)) return;
+        event.preventDefault();
+        if (!event.repeat) event.currentTarget.form?.requestSubmit();
+      }}
+      className={cn(
+        "resize-none text-base disabled:opacity-100 md:text-base",
+        right === true && "border-emerald-600 bg-emerald-500/10 dark:border-emerald-500",
+        right === false && "border-destructive bg-destructive/10 line-through",
+      )}
+    />
+  );
+}
+
+/** The two ways to judge a sentence, in the order they are shown. */
+const JUDGEMENTS = [
+  { correct: true, label: "Đúng" },
+  { correct: false, label: "Sai" },
+];
+
+/**
+ * Where a Learner judges a sentence: a tap or keys 1 and 2 pick "Đúng" or
+ * "Sai", and "Sai" opens the field to write it right in. Enter checks,
+ * once there is a correction to check when they picked "Sai".
+ */
+function JudgeForm({
+  exercise,
+  pending,
+  onAnswer,
+}: {
+  exercise: JudgeExercise;
+  pending: boolean;
+  onAnswer: (answer: GrammarAnswer) => void;
+}) {
+  const { answered } = exercise;
+  // As an index into JUDGEMENTS.
+  const [picked, setPicked] = useState<number | null>(null);
+  const [text, setText] = useState(answered?.given ?? "");
+  const judged = answered ? answered.judged : picked === null ? null : JUDGEMENTS[picked].correct;
+  const locked = !!answered || pending;
+  const list = useRef<HTMLUListElement>(null);
+  useNumberKeys(list, JUDGEMENTS.length, locked, setPicked);
+  const ready = judged === true || (judged === false && !isTypedAnswerBlank(text));
+  const check =
+    ready && !locked ? () => onAnswer(judged ? { kind: "judge", judged } : { kind: "judge", judged: false, text }) : null;
+  useEnterToCheck(check);
+
+  return (
+    <form
+      className="flex flex-col gap-5"
+      onSubmit={(event) => {
+        event.preventDefault();
+        check?.();
+      }}
+    >
+      <ul ref={list} className="grid grid-cols-2 gap-2.5" aria-label="Câu này đúng hay sai">
+        {JUDGEMENTS.map(({ correct, label }, i) => (
+          <li key={label}>
+            <OptionButton
+              mark={String(i + 1)}
+              chosen={judged === correct}
+              answer={answered ? answered.correct === correct : null}
+              locked={locked}
+              onPick={() => setPicked(i)}
+            >
+              {label}
+            </OptionButton>
+          </li>
+        ))}
+      </ul>
+      {judged === false && (
+        <SentenceInput
+          label="Câu sửa lại của bạn"
+          text={text}
+          // A correct sentence had nothing to correct, so what was typed is neither right nor wrong.
+          right={answered && !answered.correct ? answered.right : null}
+          disabled={locked}
+          onChange={setText}
+        />
+      )}
+      {!answered && (
+        <div className="flex justify-end">
+          <CheckButton ready={ready} pending={pending} />
         </div>
       )}
     </form>
@@ -909,12 +1055,26 @@ function gapVerdict(answered: GrammarTypedAnswered, prompt: string): string {
   return `Chưa đúng. Đáp án là: ${shown}${also}`;
 }
 
-/** Whether a sentence typed in full was right, with the right one it matched, else the main one, and every other one accepted. */
+/** Whether a sentence typed in full was right, and the right ones. */
 function sentenceVerdict({ given, right, answers }: GrammarTypedAnswered): string {
-  const shown = (right && matchedAnswer(given, answers)) || answers[0];
+  return `${right ? "Chính xác!" : "Chưa đúng."} ${rightSentences(answers, right ? given : null)}`;
+}
+
+/** Tells the right sentences: the one of `answers` that `matching` reads as, else the main one, then every other one accepted. */
+function rightSentences(answers: string[], matching: string | null): string {
+  const shown = (matching !== null && matchedAnswer(matching, answers)) || answers[0];
   const others = answers.filter((answer) => answer !== shown);
   const also = others.length > 0 ? ` (cũng đúng: ${others.join("; ")})` : "";
-  return `${right ? "Chính xác!" : "Chưa đúng."} Câu đúng là: ${shown}${also}`;
+  return `Câu đúng là: ${shown}${also}`;
+}
+
+/** Whether a sentence was judged right, told apart from whether its correction was, and the right ones when it is wrong. */
+function judgeVerdict({ judged, given, right, correct, corrections }: GrammarJudgeAnswered): string {
+  if (correct) return right ? "Chính xác! Câu này đúng." : "Chưa đúng. Câu này đúng, không cần sửa.";
+  const sentences = rightSentences(corrections, right ? given : null);
+  if (right) return `Chính xác! ${sentences}`;
+  if (judged) return `Chưa đúng. Câu này sai. ${sentences}`;
+  return `Bạn chọn "Sai" là đúng, nhưng phần sửa chưa đúng. ${sentences}`;
 }
 
 /** Whether a sentence put in order was right, with the main right order when not and every other one. */

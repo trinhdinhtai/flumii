@@ -17,7 +17,8 @@ export type AnswerGrammarExerciseState = { ok: true; result: GrammarAnswerResult
 /**
  * Answers one Grammar Exercise of the Learner's Grammar Run: with the
  * option chosen, as shown; with what they typed, for a cloze one in each
- * gap of its text; with its pieces in the order they put them, as shown; or
+ * gap of its text; with its pieces in the order they put them, as shown;
+ * with whether its sentence is correct, and their correction when not; or
  * with the right half they matched with each left one, as shown.
  */
 export async function answerGrammarExerciseAction(
@@ -63,12 +64,13 @@ const CLOZE_GAPS_MAX = 50;
 /** Whether `answer`, sent by the browser, is shaped as a Grammar Exercise answer. */
 function isAnswer(answer: unknown): answer is GrammarAnswer {
   if (typeof answer !== "object" || answer === null) return false;
-  const { kind, option, text, texts, pieces, matches } = answer as Record<string, unknown>;
+  const { kind, option, text, texts, pieces, judged, matches } = answer as Record<string, unknown>;
   if (kind === "choice") return Number.isInteger(option);
   if (kind === "order") return isIndexList(pieces, ORDER_PIECES_MAX);
   if (kind === "matching") return isIndexList(matches, MATCHING_PAIRS_MAX);
   if (kind === "gap" || kind === "correction" || kind === "rewrite") return isTypedText(text);
   if (kind === "cloze") return Array.isArray(texts) && texts.length <= CLOZE_GAPS_MAX && texts.every(isTypedText);
+  if (kind === "judge") return judged === true || (judged === false && isTypedText(text));
   return false;
 }
 

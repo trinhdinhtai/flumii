@@ -73,6 +73,7 @@ const EXERCISE_PROBLEM_LABELS: Record<GrammarExerciseProblem, string> = {
   "order-pieces": "có thứ tự đúng không dùng đúng đủ các mảnh từ, mỗi mảnh một lần",
   "few-gaps": `phải có ít nhất ${CLOZE_GAPS_MIN} chỗ trống trong đoạn văn, mỗi chỗ viết bằng ___`,
   "gap-answers": "có số chỗ trống trong đoạn văn không khớp số danh sách đáp án",
+  "no-corrections": "là câu sai nhưng chưa có cách sửa nào",
   "few-pairs": `phải có ít nhất ${MATCHING_PAIRS_MIN} cặp vế`,
   "half-pair": "có cặp còn thiếu một vế",
   "same-lefts": "có hai vế trái được chấm giống nhau, nên không chỉ một cách ghép đúng",

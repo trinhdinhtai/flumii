@@ -8,5 +8,6 @@ export const EXERCISE_KIND_LABELS: Record<GrammarExerciseInput["kind"], string> 
   correction: "Sửa lỗi",
   rewrite: "Viết lại câu",
   cloze: "Điền đoạn văn",
+  judge: "Đúng hay sai",
   matching: "Ghép vế",
 };

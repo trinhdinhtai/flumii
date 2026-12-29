@@ -36,7 +36,7 @@ Với dạng viết tắt, tô cả cụm: viết `**I'm**`, `**It's**`, `**I'm 
 
 ## Bài tập
 
-Bài tập của bài là một ngân hàng câu; mỗi lượt luyện tập rút 8 câu từ đó, từ dễ tới khó, nên thứ tự câu trong file không quan trọng. Nên có 40 câu: 15 câu độ khó 1, 15 câu độ khó 2, 10 câu độ khó 3. Bài chỉ đăng được khi có ít nhất 8 câu độ khó 1 hoặc 2 thuộc các dạng của lượt đầu; trong các dạng dưới đây, Trắc nghiệm, Điền vào chỗ trống, Sắp xếp và Ghép vế thuộc lượt đầu, còn Sửa lỗi, Viết lại câu và Điền đoạn văn chỉ có từ lượt thứ hai. Chỉ hỏi điều bài đã dạy, và có câu cho từng lỗi hay gặp.
+Bài tập của bài là một ngân hàng câu; mỗi lượt luyện tập rút 8 câu từ đó, từ dễ tới khó, nên thứ tự câu trong file không quan trọng. Nên có 40 câu: 15 câu độ khó 1, 15 câu độ khó 2, 10 câu độ khó 3. Bài chỉ đăng được khi có ít nhất 8 câu độ khó 1 hoặc 2 thuộc các dạng của lượt đầu; trong các dạng dưới đây, Trắc nghiệm, Điền vào chỗ trống, Sắp xếp, Đúng hay sai và Ghép vế thuộc lượt đầu, còn Sửa lỗi, Viết lại câu và Điền đoạn văn chỉ có từ lượt thứ hai. Chỉ hỏi điều bài đã dạy, và có câu cho từng lỗi hay gặp.
 
 - **Trắc nghiệm** (`choice`): bốn lựa chọn, `answer` là vị trí của lựa chọn đúng, tính từ 0. Lựa chọn sai lấy từ lỗi người Việt hay mắc. Chỉ một lựa chọn được đúng.
 - **Điền vào chỗ trống** (`gap`): đúng một chỗ `___`. Cho từ gốc trong ngoặc khi cần chia, như `(work)`. `answers` ghi mọi đáp án đúng. Dạng viết tắt và dạng đầy đủ là một, nên chỉ cần ghi một trong hai; câu mà đảo vị trí khi viết đầy đủ (`Isn't she` / `Is she not`) thì ghi cả hai. Phần trong ngoặc đơn không tính vào câu khi Learner gõ lại cả câu.
@@ -54,6 +54,13 @@ Trong `answers` của hai dạng này, viết đầy đủ *is*, *has*, *had*, *
 ```
 
 - **Điền đoạn văn** (`cloze`): `prompt` là một đoạn ngắn có từ hai chỗ `___`, từ gốc ghi trong ngoặc ngay sau chỗ trống như ở câu điền. `gaps` ghi, theo thứ tự các chỗ trống, danh sách đáp án đúng của từng chỗ, ví dụ `[["went"], ["didn't buy"]]`; số danh sách phải bằng số chỗ trống. Learner phải điền đúng hết mới được tính là đúng, nên mỗi chỗ chỉ nên có một cách chia hợp lý.
+- **Đúng hay sai** (`judge`): `prompt` là câu cần xét, `correct` ghi `true` nếu câu đúng, `false` nếu câu sai. Câu sai phải có `corrections`, ghi mọi cách sửa đúng, cách đầu tiên là câu hiện cho Learner; câu đúng thì không ghi `corrections`. Gặp câu sai, Learner phải chọn Sai và gõ lại cả câu cho đúng mới được tính đúng. Cách sửa viết và chấm như `answers` của dạng Sửa lỗi, nên câu sai cũng phải khác mọi cách sửa ở điểm có chấm. Nên có cả câu đúng lẫn câu sai, để Learner không đoán được.
+
+```json
+{ "kind": "judge", "prompt": "They are late.", "correct": true, "explanation": "They đi với are." }
+{ "kind": "judge", "prompt": "He tired.", "correct": false, "corrections": ["He is tired."], "explanation": "Trước tính từ cần có to be." }
+```
+
 - **Ghép vế** (`matching`): `prompt` là yêu cầu, thường là "Ghép hai vế thành câu đúng.". `pairs` ghi ít nhất 3 cặp, mỗi cặp có vế trái `left` và vế phải `right` đi với nó. App xáo các vế phải. Mỗi vế trái chỉ được ghép đúng với một vế phải: đọc thử từng vế trái với mọi vế phải khác, cặp nào cũng thành câu hợp lý thì phải sửa. Hai vế cùng bên không được giống nhau, kể cả khi chỉ khác dạng viết tắt. Learner phải ghép đúng hết mới được tính là đúng.
 
 ```json

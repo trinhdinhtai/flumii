@@ -109,6 +109,14 @@ export type GrammarClozeInput = ExerciseBase & { kind: "cloze"; gaps: readonly (
 /** How few gaps the text of a cloze Grammar Exercise may have: with one it would be a gap exercise. */
 export const CLOZE_GAPS_MIN = 2;
 
+/**
+ * A right-or-wrong Grammar Exercise as an Operator writes it: its prompt a
+ * sentence, whether that is correct, and, when it is not, every right
+ * sentence accepted in its place. The first is the one shown as the
+ * answer. A correct sentence keeps no corrections.
+ */
+export type GrammarJudgeInput = ExerciseBase & { kind: "judge"; correct: boolean; corrections: readonly string[] };
+
 /** Two halves of a sentence that go together, as "If it rains," and "we will stay home." */
 export type GrammarPair = { left: string; right: string };
 
@@ -123,7 +131,7 @@ export type GrammarMatchingInput = ExerciseBase & { kind: "matching"; pairs: rea
 /** How few pairs a matching Grammar Exercise may have: with two, one pair gives the other away. */
 export const MATCHING_PAIRS_MIN = 3;
 
-/** A Grammar Exercise as an Operator writes it: multiple choice, gap, word order, error correction, rewriting, cloze or matching. */
+/** A Grammar Exercise as an Operator writes it: multiple choice, gap, word order, error correction, rewriting, cloze, right-or-wrong or matching. */
 export type GrammarExerciseInput =
   | GrammarChoiceInput
   | GrammarGapInput
@@ -131,6 +139,7 @@ export type GrammarExerciseInput =
   | GrammarCorrectionInput
   | GrammarRewriteInput
   | GrammarClozeInput
+  | GrammarJudgeInput
   | GrammarMatchingInput;
 
 /** A Grammar Exercise as an Operator reads it. */
@@ -147,6 +156,7 @@ export type GrammarExercise = {
   | (GrammarCorrectionInput & { answers: string[] })
   | (GrammarRewriteInput & { answers: string[] })
   | (GrammarClozeInput & { gaps: string[][] })
+  | (GrammarJudgeInput & { corrections: string[] })
   | (GrammarMatchingInput & { pairs: GrammarPair[] })
 );
 
@@ -234,9 +244,11 @@ export class GrammarExampleError extends Error {
  * no right sentence accepted, or whose prompt would itself be graded
  * right; a cloze one whose text, once written, has fewer than two gaps or
  * not as many as there are lists of answers, or with a gap no answer is
- * accepted in; a matching one with fewer than three pairs, a pair with one
- * half blank, or two left or two right halves that would be graded the
- * same; any with a difficulty other than 1, 2 or 3.
+ * accepted in; a right-or-wrong one whose sentence is wrong with no
+ * correction accepted, or would itself be graded a right correction; a
+ * matching one with fewer than three pairs, a pair with one half blank, or
+ * two left or two right halves that would be graded the same; any with a
+ * difficulty other than 1, 2 or 3.
  */
 export type GrammarExerciseProblem =
   | "option-count"
@@ -251,6 +263,7 @@ export type GrammarExerciseProblem =
   | "order-pieces"
   | "few-gaps"
   | "gap-answers"
+  | "no-corrections"
   | "few-pairs"
   | "half-pair"
   | "same-lefts"
@@ -711,6 +724,14 @@ export function checkExercises(exercises: readonly GrammarExerciseInput[]): Gram
       }
       return { kind: "cloze", prompt, gaps, explanation: tidyLine(exercise.explanation) };
     }
+    if (exercise.kind === "judge") {
+      const { correct } = exercise;
+      const prompt = tidyLine(exercise.prompt);
+      const corrections = correct ? [] : tidyAnswers(exercise.corrections);
+      if (!correct && corrections.length === 0) problems.push({ position, problem: "no-corrections" });
+      else if (matchedAnswer(prompt, corrections) !== null) problems.push({ position, problem: "prompt-accepted" });
+      return { kind: "judge", prompt, correct, corrections, explanation: tidyLine(exercise.explanation) };
+    }
     if (exercise.kind === "matching") {
       const pairs = exercise.pairs
         .map(({ left, right }) => ({ left: tidyLine(left), right: tidyLine(right) }))
@@ -1021,6 +1042,8 @@ function exerciseData(exercise: Tidied): schema.GrammarExerciseDataRow {
       return { kind: exercise.kind, pieces: exercise.pieces, end: exercise.end, orders: exercise.orders };
     case "cloze":
       return { kind: exercise.kind, gaps: exercise.gaps };
+    case "judge":
+      return { kind: exercise.kind, correct: exercise.correct, corrections: exercise.corrections };
     case "matching":
       return { kind: exercise.kind, pairs: exercise.pairs };
   }

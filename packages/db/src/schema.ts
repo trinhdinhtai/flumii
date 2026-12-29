@@ -916,8 +916,9 @@ export const grammarExample = pgTable(
  * sentence of its prompt, and the sentences accepted; for a word order one,
  * its pieces, the punctuation that ends the sentence, and every right order
  * of the pieces, each as their texts; for a cloze one, the answers accepted in
- * each gap of its text, in order; for a matching one, the halves that go
- * together.
+ * each gap of its text, in order; for a right-or-wrong one, whether the
+ * sentence of its prompt is correct, and when not the corrections accepted;
+ * for a matching one, the halves that go together.
  */
 export type GrammarExerciseDataRow =
   | { kind: "choice"; options: string[]; answer: number }
@@ -926,6 +927,7 @@ export type GrammarExerciseDataRow =
   | { kind: "rewrite"; instruction: string; answers: string[] }
   | { kind: "order"; pieces: string[]; end: string; orders: string[][] }
   | { kind: "cloze"; gaps: string[][] }
+  | { kind: "judge"; correct: boolean; corrections: string[] }
   | { kind: "matching"; pairs: { left: string; right: string }[] };
 
 /**
@@ -941,7 +943,7 @@ export const grammarExercise = pgTable(
       .notNull()
       .references(() => grammarLesson.id, { onDelete: "cascade" }),
     position: integer("position").notNull(),
-    kind: text("kind", { enum: ["choice", "gap", "order", "correction", "rewrite", "cloze", "matching"] }).notNull(),
+    kind: text("kind", { enum: ["choice", "gap", "order", "correction", "rewrite", "cloze", "judge", "matching"] }).notNull(),
     prompt: text("prompt").notNull(),
     data: jsonb("data").$type<GrammarExerciseDataRow>().notNull(),
     explanation: text("explanation").notNull(),
@@ -1001,7 +1003,8 @@ export const grammarRun = pgTable(
  * What a Learner answered to a Grammar Exercise, by its kind: the option
  * chosen, as the exercise numbers them; what they typed; its
  * pieces in the order they put them, as the exercise numbers them; what
- * they typed in each gap of a text, and whether each was right then; or, for
+ * they typed in each gap of a text, and whether each was right then; whether
+ * they judged a sentence correct, with their correction when not; or, for
  * each left half in order, the right half they matched it with, as the
  * exercise numbers its pairs.
  */
@@ -1010,6 +1013,8 @@ export type GrammarAnswerRow =
   | { kind: "gap" | "correction" | "rewrite"; text: string }
   | { kind: "order"; pieces: number[] }
   | { kind: "cloze"; texts: string[]; rights: boolean[] }
+  | { kind: "judge"; judged: true }
+  | { kind: "judge"; judged: false; text: string }
   | { kind: "matching"; matches: number[] };
 
 /** A Learner's answer to a Grammar Exercise in a Grammar Run. Each exercise is answered once in a run. */
