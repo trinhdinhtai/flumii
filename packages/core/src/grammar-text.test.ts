@@ -6,7 +6,7 @@ import {
   gapParts,
   lessonFormula,
   lessonSummary,
-  matchedGapAnswer,
+  matchedAnswer, matchedGapAnswer,
   matchedOrder,
 } from "./grammar-text";
 
@@ -222,6 +222,27 @@ describe("Grading a gap Grammar Exercise", () => {
     const both = { prompt: "She ___ here.", answers: ["isn't", "is not"] };
     expect(matchedGapAnswer("Is not", both)).toBe("is not");
     expect(matchedGapAnswer("Isn't", both)).toBe("isn't");
+  });
+});
+
+describe("Grading a sentence typed in full", () => {
+  const answers = ["If it rains, we won't go.", "We won't go if it rains."];
+
+  it.each([
+    ["if it rains we will not go", answers[0]],
+    ["If it rains,  we won’t go!", answers[0]],
+    ["we will not go, if it rains", answers[1]],
+  ])("takes %j", (given, answer) => {
+    expect(matchedAnswer(given, answers)).toBe(answer);
+  });
+
+  it.each(["If it rains, we don't go.", "If it rains", "If it will rain, we won't go.", "", "."])("does not take %j", (given) => {
+    expect(matchedAnswer(given, answers)).toBeNull();
+  });
+
+  it("reads 's as is or has, but never one of them as the other", () => {
+    expect(matchedAnswer("She's gone.", ["She has gone."])).toBe("She has gone.");
+    expect(matchedAnswer("She is gone.", ["She has gone."])).toBeNull();
   });
 });
 

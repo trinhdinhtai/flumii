@@ -214,7 +214,57 @@ describe("Grammar Lesson import", () => {
       "one.json: exercises[0]: option-count",
       "one.json: exercises[1]: gap-count",
       "two.json: exercises[0].explanation: must not be blank",
-      "two.json: exercises[1].kind: must be one of choice, gap, order",
+      "two.json: exercises[1].kind: must be one of choice, gap, order, correction, rewrite",
+    ]);
+    expect(await operator.listGrammarLessons()).toEqual([]);
+  });
+
+  const CORRECTION = { kind: "correction", prompt: "She very tall.", answers: ["She is very tall."], explanation: "Cần is." };
+  const REWRITE = {
+    kind: "rewrite",
+    prompt: "Study hard or you will fail.",
+    instruction: "Bắt đầu bằng If.",
+    answers: ["If you don't study hard, you will fail."],
+    explanation: "Điều kiện loại 1.",
+  };
+
+  it("creates error correction and rewriting exercises, the same sentence once for each instruction", async () => {
+    const { core, operator } = await setUp();
+    const unless = { ...REWRITE, instruction: "Dùng unless.", answers: ["Unless you study hard, you will fail."] };
+    const file = lessonFile({ exercises: [CORRECTION, REWRITE, unless, ...BANK] });
+
+    await core.importGrammarLessons([file]);
+
+    const { exercises } = await onlyLesson(operator);
+    expect(exercises.slice(0, 3)).toMatchObject([CORRECTION, REWRITE, unless]);
+    expect(await core.importGrammarLessons([file], { update: true })).toMatchObject({ exercisesAdded: [], exercisesUpdated: [] });
+    expect((await onlyLesson(operator)).exercises).toEqual(exercises);
+  });
+
+  it("lists what is wrong with error correction and rewriting exercises, and imports nothing", async () => {
+    const { core, operator } = await setUp();
+    const problemsOf = async (...exercises: unknown[]) => {
+      const error = await core.importGrammarLessons([lessonFile({ exercises }, "one.json")]).catch((e: unknown) => e);
+      return (error as GrammarImportValidationError).problems;
+    };
+
+    expect(
+      await problemsOf(
+        { ...CORRECTION, answers: "She is very tall." },
+        { ...REWRITE, instruction: " " },
+        { ...REWRITE, prompt: "I am tall.", answers: undefined },
+        REWRITE,
+        REWRITE,
+      ),
+    ).toEqual([
+      "one.json: exercises[0].answers: must be a list of texts",
+      "one.json: exercises[1].instruction: must not be blank",
+      "one.json: exercises[2].answers: must be a list of texts",
+      "one.json: exercises[4]: has the kind, prompt and instruction of exercises[3]",
+    ]);
+    expect(await problemsOf({ ...CORRECTION, answers: [] }, { ...CORRECTION, prompt: "She's very tall" })).toEqual([
+      "one.json: exercises[0]: no-answers",
+      "one.json: exercises[1]: prompt-accepted",
     ]);
     expect(await operator.listGrammarLessons()).toEqual([]);
   });

@@ -241,6 +241,22 @@ describe("Editing a published Grammar Lesson", () => {
     expect(await kept()).toBe(false);
   });
 
+  it("cancels a run under way that has an error correction exercise only when a sentence it accepted is taken away", async () => {
+    const { core, learnerId, slug, edit, finish } = await withRunUnderWay();
+    const correction = { kind: "correction", prompt: "She very tall.", answers: ["She's very tall."], explanation: "Vì vậy." } as const;
+    await edit((exercises) => [...exercises, correction]);
+    // A first run never has the exercise, so this one is completed first.
+    await finish();
+    const later = (await core.startGrammarRun(learnerId, slug))!;
+    expect(later.exercises.map(({ kind }) => kind)).toContain("correction");
+    const kept = async () => (await core.startGrammarRun(learnerId, slug))!.runId === later.runId;
+
+    await edit((exercises) => exercises.with(8, { ...exercises[8], prompt: "She so tall.", answers: ["She is so tall.", "She's very tall!"] } as GrammarExercise));
+    expect(await kept()).toBe(true);
+    await edit((exercises) => exercises.with(8, { ...exercises[8], answers: ["She is so tall."] } as GrammarExercise));
+    expect(await kept()).toBe(false);
+  });
+
   it.each<[string, number, GrammarExerciseInput]>([
     ["new option text", 0, { ...CHOICE, options: ["is", "am", "are", "was"] } as GrammarExerciseInput],
     ["a gap answer accepted more, the main one put second", 1, gap("She ___ like coffee.", ["does not", "Doesn't"])],

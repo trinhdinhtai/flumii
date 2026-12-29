@@ -38,6 +38,22 @@ async function withLesson(exercises = EXERCISES, title = "Động từ to be") {
   return { ...test, operator, slug, learnerId, start };
 }
 
+/**
+ * A Learner who has completed a first Grammar Run of a lesson, so that the
+ * next, which `start` begins or picks up, has `exercises`, never in a first
+ * run. They come first in it, in the order given.
+ */
+async function withLaterRun(exercises: GrammarExerciseInput[]) {
+  const test = await withLesson([...exercises, ...fullBank([])]);
+  const { core, learnerId, slug } = test;
+  const start = async () => inOrderOf(exercises, (await core.startGrammarRun(learnerId, slug))!);
+  const first = await start();
+  for (const { id } of first.exercises) {
+    await core.answerGrammarExercise(learnerId, first.runId, id, { kind: "gap", text: "right" });
+  }
+  return { ...test, start };
+}
+
 type Operator = Awaited<ReturnType<Awaited<ReturnType<typeof createTestCore>>["signInOperator"]>>;
 
 async function publish(operator: Operator, title: string, exercises: GrammarExerciseInput[], level = "A1" as const) {
@@ -271,6 +287,102 @@ describe("Answering a gap Grammar Exercise", () => {
     const last = (await answerAll(core, learnerId, rest, ["am"])).at(-1);
 
     expect(last!.completed).toMatchObject({ right: 1, total: 8, xp: 17 });
+  });
+});
+
+describe("Answering an error correction Grammar Exercise", () => {
+  const CORRECTION: GrammarExerciseInput = {
+    kind: "correction",
+    prompt: "If it will rain, we won't go.",
+    answers: ["If it rains, we won't go.", "We won't go if it rains."],
+    explanation: "Sau if dùng thì hiện tại đơn.",
+  };
+
+  it("shows the wrong sentence alone, not answered", async () => {
+    const { start } = await withLaterRun([CORRECTION]);
+
+    expect((await start()).exercises[0]).toEqual({
+      id: expect.any(String),
+      kind: "correction",
+      prompt: "If it will rain, we won't go.",
+      answered: null,
+    });
+  });
+
+  it("marks right any accepted sentence, past letter case, commas, end punctuation and contractions", async () => {
+    const { core, start, learnerId } = await withLaterRun([CORRECTION]);
+    const run = await start();
+
+    const result = await core.answerGrammarExercise(learnerId, run.runId, run.exercises[0].id, {
+      kind: "correction",
+      text: " we will not go,  if it rains ",
+    });
+
+    const answered = {
+      given: "we will not go, if it rains",
+      right: true,
+      answers: ["If it rains, we won't go.", "We won't go if it rains."],
+      explanation: "Sau if dùng thì hiện tại đơn.",
+    };
+    expect(result).toEqual({ ...answered, completed: null });
+    expect((await start()).exercises[0].answered).toEqual(answered);
+  });
+
+  it("marks wrong the sentence left as it was, or only its corrected words", async () => {
+    const { core, start, learnerId } = await withLaterRun([CORRECTION, { ...CORRECTION, prompt: "If it rained, we won't go." }]);
+    const run = await start();
+
+    for (const [i, text] of ["If it will rain, we won't go.", "it rains"].entries()) {
+      await expect(
+        core.answerGrammarExercise(learnerId, run.runId, run.exercises[i].id, { kind: "correction", text }),
+      ).resolves.toMatchObject({ right: false });
+    }
+  });
+
+  it("does not take a blank answer or one of another kind", async () => {
+    const { core, start, learnerId } = await withLaterRun([CORRECTION]);
+    const run = await start();
+    const answer = (answer: GrammarAnswer) => core.answerGrammarExercise(learnerId, run.runId, run.exercises[0].id, answer);
+
+    await expect(answer({ kind: "correction", text: " . " })).rejects.toThrow(/blank/);
+    await expect(answer({ kind: "gap", text: "If it rains, we won't go." })).rejects.toThrow(/kind/);
+    expect((await start()).exercises[0].answered).toBeNull();
+  });
+});
+
+describe("Answering a rewriting Grammar Exercise", () => {
+  const REWRITE: GrammarExerciseInput = {
+    kind: "rewrite",
+    prompt: "Study hard or you will fail.",
+    instruction: "Bắt đầu bằng If.",
+    answers: ["If you don't study hard, you will fail.", "If you don't study hard, you'll fail the exam."],
+    explanation: "Điều kiện loại 1.",
+  };
+
+  it("shows the first sentence and what to do with it, not answered", async () => {
+    const { start } = await withLaterRun([REWRITE]);
+
+    expect((await start()).exercises[0]).toEqual({
+      id: expect.any(String),
+      kind: "rewrite",
+      prompt: "Study hard or you will fail.",
+      instruction: "Bắt đầu bằng If.",
+      answered: null,
+    });
+  });
+
+  it.each([
+    ["if you do not study hard you'll fail", true],
+    ["Study hard or you will fail.", false],
+  ])("grades %j as right: %s, telling every accepted sentence and why", async (text, right) => {
+    const { core, start, learnerId } = await withLaterRun([REWRITE]);
+    const run = await start();
+
+    const result = await core.answerGrammarExercise(learnerId, run.runId, run.exercises[0].id, { kind: "rewrite", text });
+
+    const answered = { given: text, right, answers: REWRITE.answers, explanation: "Điều kiện loại 1." };
+    expect(result).toEqual({ ...answered, completed: null });
+    expect((await start()).exercises[0].answered).toEqual(answered);
   });
 });
 

@@ -6,8 +6,10 @@ import { createFakeWordAudio, createTestCore } from "./testing";
 const now = new Date("2026-12-28T08:00:00Z");
 const MINUTE = 60_000;
 
+/** The kinds a first run may have, and those only later ones do. */
 const KINDS = ["choice", "gap", "order"] as const;
-type Kind = (typeof KINDS)[number];
+const LATER_KINDS = ["correction", "rewrite"] as const;
+type Kind = (typeof KINDS | typeof LATER_KINDS)[number];
 type Difficulty = 1 | 2 | 3;
 
 /** `count` exercises of `difficulty`, their kinds taken in turn. */
@@ -16,7 +18,8 @@ function some(count: number, difficulty: Difficulty, kinds: readonly Kind[] = KI
     const kind = kinds[i % kinds.length];
     const shared = { prompt: `${difficulty}-${i} ___.`, explanation: "Lời giải thích.", difficulty };
     if (kind === "choice") return { ...shared, kind, options: ["a", "b", "c", "d"], answer: 0 };
-    if (kind === "gap") return { ...shared, kind, answers: ["accepted"] };
+    if (kind === "gap" || kind === "correction") return { ...shared, kind, answers: ["accepted"] };
+    if (kind === "rewrite") return { ...shared, kind, instruction: "Dùng not.", answers: ["accepted"] };
     return { ...shared, kind, pieces: ["x", "y", "z"], end: ".", orders: [["x", "y", "z"]] };
   });
 }
@@ -49,7 +52,7 @@ async function withBank(exercises: GrammarExerciseInput[]) {
 
 function anyAnswer({ kind }: GrammarRunToDo["exercises"][number]) {
   if (kind === "choice") return { kind, option: 0 };
-  if (kind === "gap") return { kind, text: "any" };
+  if (kind !== "order") return { kind, text: "any" };
   return { kind, pieces: [0, 1, 2] };
 }
 
@@ -76,6 +79,18 @@ describe("Drawing a Grammar Run from the bank", () => {
     const before = runs.slice(0, 4).map((run) => new Set(ids(run)));
     const hard = ids(runs[4].slice(5)).map((id) => before.findIndex((run) => run.has(id)));
     expect(hard.sort()).toEqual([-1, 1, 1]);
+  });
+
+  it.each(LATER_KINDS)("has %s exercises from the second run on only, their answers not sent", async (kind) => {
+    const { start, complete } = await withBank([...some(8, 1), ...some(8, 2), ...some(4, 1, [kind]), ...some(4, 2, [kind])]);
+
+    const first = await complete();
+    const later = await start();
+
+    expect(first).toHaveLength(8);
+    expect(first.map((exercise) => exercise.kind)).not.toContain(kind);
+    expect(later.exercises.map((exercise) => exercise.kind)).toContain(kind);
+    expect(JSON.stringify(later)).not.toMatch(/accepted|"(answer|answers|explanation)":/);
   });
 
   it("goes on with the same exercises in the same order, shuffled the same, until the run is completed", async () => {

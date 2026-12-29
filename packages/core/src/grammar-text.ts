@@ -200,13 +200,26 @@ export function gapParts(prompt: string): { before: string; after: string } | nu
 }
 
 /**
- * A gap answer as it is written: lowercase, curly apostrophes made
+ * A typed answer as it is written: lowercase, curly apostrophes made
  * straight, spaces collapsed, with no punctuation at its end. Two answers
  * alike in this form are written once. Grading is looser: see
- * matchedGapAnswer.
+ * matchedAnswer.
  */
-export function gapAnswerKey(text: string): string {
+export function typedAnswerKey(text: string): string {
   return orderPieceKey(text).replace(/[\s.,!?;:…]+$/u, "");
+}
+
+/**
+ * The one of `answers` that `given` is, compared as sentencesMatch does,
+ * or null when it is none. Of several, the one written like `given` comes first.
+ */
+export function matchedAnswer(given: string, answers: readonly string[]): string | null {
+  const key = typedAnswerKey(given);
+  return (
+    answers.find((answer) => key !== "" && typedAnswerKey(answer) === key) ??
+    answers.find((answer) => sentencesMatch(given, answer)) ??
+    null
+  );
 }
 
 /** A hint in a gap prompt, as "(be, phủ định)": no part of its sentence. */
@@ -237,11 +250,9 @@ export function matchedGapAnswer(
   given: string,
   { prompt, answers }: { prompt: string; answers: readonly string[] },
 ): string | null {
-  const key = gapAnswerKey(given);
   const sentence = given.replace(HINT, " ");
   return (
-    answers.find((answer) => key !== "" && gapAnswerKey(answer) === key) ??
-    answers.find((answer) => sentencesMatch(given, answer)) ??
+    matchedAnswer(given, answers) ??
     answers.find((answer) => filledSentences(prompt, answer).some((filled) => sentencesMatch(sentence, filled))) ??
     null
   );
@@ -277,11 +288,11 @@ export function usesEveryPiece(order: readonly string[], pieces: readonly string
   return order.length === pieces.length && keyed(order) === keyed(pieces);
 }
 
-/** The longest answer a Learner may type in a gap: the whole sentence, with room to spare. */
-export const GAP_ANSWER_MAX = 200;
+/** The longest answer a Learner may type: a whole sentence, with room to spare. */
+export const TYPED_ANSWER_MAX = 300;
 
-/** Whether `text` gives nothing to grade in a gap: it has no letter or digit. */
-export function isGapAnswerBlank(text: string): boolean {
+/** Whether `text`, typed as an answer, gives nothing to grade: it has no letter or digit. */
+export function isTypedAnswerBlank(text: string): boolean {
   return !hasWords(text);
 }
 
@@ -294,9 +305,9 @@ export function hasWords(text: string): boolean {
  * The ids of the `saved` exercises of a published Grammar Lesson that
  * saving `next` over them removes or scores otherwise: the Grammar Runs
  * under way that have one of them are cancelled, and no others. Scored
- * otherwise is a new kind; a new right option, or new words for it; a gap
- * answer no longer accepted; or word order pieces, or a right order of
- * them, changed or taken away. New text elsewhere, a new accepted gap
+ * otherwise is a new kind; a new right option, or new words for it; an
+ * answer or sentence no longer accepted; or word order pieces, or a right order of
+ * them, changed or taken away. New text elsewhere, a new accepted
  * answer or a new right order cancels nothing, and nor does writing one
  * otherwise that sentencesMatch takes for the same.
  * Exercises are told apart by id, so moving one, or adding another,
@@ -323,11 +334,11 @@ function scoresAlike(old: GrammarExerciseInput, next: GrammarExerciseInput): boo
       orderPieceKey(next.options[next.answer] ?? "") === orderPieceKey(old.options[old.answer] ?? "")
     );
   }
-  if (old.kind === "gap") {
-    if (next.kind !== "gap") return false;
+  if (old.kind === "gap" || old.kind === "correction" || old.kind === "rewrite") {
+    if (next.kind !== old.kind) return false;
     return old.answers.every((answer) => next.answers.some((accepted) => sentenceCovers(accepted, answer)));
   }
-  if (next.kind !== "order") return false;
+  if (old.kind !== "order" || next.kind !== "order") return false;
   // Answers keep pieces by their place, so each must stay the piece it was.
   const [was, is] = [old, next].map(({ pieces }) => pieces.filter((piece) => piece.trim() !== ""));
   if (was.length !== is.length || !was.every((piece, i) => sameOrCovered(is[i], piece))) return false;

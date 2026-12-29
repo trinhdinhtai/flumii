@@ -5,20 +5,22 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, useTransition, type ReactNode } from "react";
 import { Check, PartyPopper, RotateCcw, Target, X } from "lucide-react";
 import { playFeedback, readyFeedback } from "@/components/feedback-sound";
-import { Message, ProgressMarks, SessionHeader } from "@/components/lesson";
+import { isComposing, Message, ProgressMarks, SessionHeader } from "@/components/lesson";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
 import { XpEarned } from "@/components/xp-earned";
 import {
-  GAP_ANSWER_MAX,
+  TYPED_ANSWER_MAX,
   gapParts,
-  isGapAnswerBlank,
+  isTypedAnswerBlank,
+  matchedAnswer,
   matchedGapAnswer,
   matchedOrder,
   type GrammarAnswer,
   type GrammarAnswered,
   type GrammarChoiceAnswered,
-  type GrammarGapAnswered,
+  type GrammarTypedAnswered,
   type GrammarOrderAnswered,
   type GrammarExerciseToDo,
   type GrammarRunToDo,
@@ -33,6 +35,7 @@ const LETTERS = ["A", "B", "C", "D"];
 
 type ChoiceExercise = Extract<GrammarExerciseToDo, { kind: "choice" }>;
 type GapExercise = Extract<GrammarExerciseToDo, { kind: "gap" }>;
+type SentenceExercise = Extract<GrammarExerciseToDo, { kind: "correction" | "rewrite" }>;
 type OrderExercise = Extract<GrammarExerciseToDo, { kind: "order" }>;
 
 /**
@@ -118,10 +121,15 @@ export function GrammarRunView({ run, lesson }: { run: GrammarRunToDo; lesson: {
   );
 }
 
+/** Whether `exercise` is answered by typing a whole sentence. */
+function isSentence(exercise: GrammarExerciseToDo): exercise is SentenceExercise {
+  return exercise.kind === "correction" || exercise.kind === "rewrite";
+}
+
 /** `exercise` with how it went, when `answered` is of its kind. */
 function withAnswer(exercise: GrammarExerciseToDo, answered: GrammarAnswered): GrammarExerciseToDo {
   if (exercise.kind === "order" && "orders" in answered) return { ...exercise, answered };
-  if (exercise.kind === "gap" && "answers" in answered) return { ...exercise, answered };
+  if ((exercise.kind === "gap" || isSentence(exercise)) && "answers" in answered) return { ...exercise, answered };
   if (exercise.kind === "choice" && "chosen" in answered) return { ...exercise, answered };
   return exercise;
 }
@@ -158,6 +166,17 @@ function ExerciseView({
             filled={exercise.kind === "gap" && exercise.answered ? shownAnswer(exercise.answered, exercise.prompt) : null}
           />
         </h1>
+        {isSentence(exercise) && (
+          <p id="yeu-cau" className="text-pretty">
+            {exercise.kind === "rewrite" ? (
+              <>
+                <span className="font-medium">Yêu cầu:</span> {exercise.instruction}
+              </>
+            ) : (
+              "Câu này có lỗi. Hãy viết lại cả câu cho đúng."
+            )}
+          </p>
+        )}
       </div>
 
       {exercise.kind === "choice" && (
@@ -165,6 +184,13 @@ function ExerciseView({
       )}
       {exercise.kind === "gap" && (
         <GapField exercise={exercise} pending={pending} onAnswer={(text) => onAnswer({ kind: "gap", text })} />
+      )}
+      {isSentence(exercise) && (
+        <SentenceField
+          exercise={exercise}
+          pending={pending}
+          onAnswer={(text) => onAnswer({ kind: exercise.kind, text })}
+        />
       )}
       {exercise.kind === "order" && (
         <OrderBoard exercise={exercise} pending={pending} onAnswer={(pieces) => onAnswer({ kind: "order", pieces })} />
@@ -177,6 +203,9 @@ function ExerciseView({
         )}
         {exercise.kind === "gap" && exercise.answered && (
           <Feedback answered={exercise.answered}>{gapVerdict(exercise.answered, exercise.prompt)}</Feedback>
+        )}
+        {isSentence(exercise) && exercise.answered && (
+          <Feedback answered={exercise.answered}>{sentenceVerdict(exercise.answered)}</Feedback>
         )}
         {exercise.kind === "order" && exercise.answered && (
           <Feedback answered={exercise.answered}>{orderVerdict(exercise.answered, exercise.end)}</Feedback>
@@ -350,7 +379,7 @@ function GapField({
 }) {
   const { answered } = exercise;
   const [text, setText] = useState(answered?.given ?? "");
-  const blank = isGapAnswerBlank(text);
+  const blank = isTypedAnswerBlank(text);
   return (
     <form
       className="flex flex-col gap-3 sm:flex-row"
@@ -362,7 +391,7 @@ function GapField({
       <Input
         aria-label="Câu trả lời"
         value={text}
-        maxLength={GAP_ANSWER_MAX}
+        maxLength={TYPED_ANSWER_MAX}
         autoFocus
         autoComplete="off"
         autoCapitalize="none"
@@ -379,6 +408,63 @@ function GapField({
         )}
       />
       {!answered && <CheckButton ready={!blank} pending={pending} />}
+    </form>
+  );
+}
+
+/** Where a Learner types a whole sentence, on as many lines as it takes; Enter checks it. */
+function SentenceField({
+  exercise,
+  pending,
+  onAnswer,
+}: {
+  exercise: SentenceExercise;
+  pending: boolean;
+  onAnswer: (text: string) => void;
+}) {
+  const { answered } = exercise;
+  const [text, setText] = useState(answered?.given ?? "");
+  const blank = isTypedAnswerBlank(text);
+  return (
+    <form
+      className="flex flex-col gap-5"
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (!blank) onAnswer(text);
+      }}
+    >
+      <Textarea
+        aria-label="Câu của bạn"
+        aria-describedby="yeu-cau"
+        value={text}
+        rows={2}
+        maxLength={TYPED_ANSWER_MAX}
+        autoFocus
+        autoComplete="off"
+        autoCorrect="off"
+        spellCheck={false}
+        enterKeyHint="done"
+        disabled={!!answered || pending}
+        placeholder="Gõ cả câu vào đây"
+        aria-invalid={answered ? !answered.right : undefined}
+        onChange={(event) => setText(event.target.value)}
+        onKeyDown={(event) => {
+          // While composing, as with a Vietnamese keyboard, Enter only ends the word.
+          if (event.key !== "Enter" || isComposing(event.nativeEvent)) return;
+          event.preventDefault();
+          if (!event.repeat) event.currentTarget.form?.requestSubmit();
+        }}
+        className={cn(
+          "resize-none text-base disabled:opacity-100 md:text-base",
+          answered?.right && "border-emerald-600 bg-emerald-500/10 dark:border-emerald-500",
+          answered && !answered.right && "border-destructive bg-destructive/10 line-through",
+        )}
+      />
+      {!answered && (
+        <div className="flex justify-end">
+          <CheckButton ready={!blank} pending={pending} />
+        </div>
+      )}
     </form>
   );
 }
@@ -506,12 +592,20 @@ function choiceVerdict(answered: GrammarChoiceAnswered, options: string[]): stri
 }
 
 /** Whether a gap answer was right, with the main answer when not and every other one accepted. */
-function gapVerdict(answered: GrammarGapAnswered, prompt: string): string {
+function gapVerdict(answered: GrammarTypedAnswered, prompt: string): string {
   const shown = shownAnswer(answered, prompt);
   const others = answered.answers.filter((answer) => answer !== shown);
   const also = others.length > 0 ? ` (cũng đúng: ${others.join(", ")})` : "";
   if (answered.right) return `Chính xác!${also}`;
   return `Chưa đúng. Đáp án là: ${shown}${also}`;
+}
+
+/** Whether a sentence typed in full was right, with the right one it matched, else the main one, and every other one accepted. */
+function sentenceVerdict({ given, right, answers }: GrammarTypedAnswered): string {
+  const shown = (right && matchedAnswer(given, answers)) || answers[0];
+  const others = answers.filter((answer) => answer !== shown);
+  const also = others.length > 0 ? ` (cũng đúng: ${others.join("; ")})` : "";
+  return `${right ? "Chính xác!" : "Chưa đúng."} Câu đúng là: ${shown}${also}`;
 }
 
 /** Whether a sentence put in order was right, with the main right order when not and every other one. */
@@ -528,7 +622,7 @@ function orderVerdict(answered: GrammarOrderAnswered, end: string): string {
  * The accepted answer a gap shows once answered: the one the Learner's
  * answer matched, as the Operator wrote it, else the main one.
  */
-function shownAnswer({ given, right, answers }: GrammarGapAnswered, prompt: string): string {
+function shownAnswer({ given, right, answers }: GrammarTypedAnswered, prompt: string): string {
   return (right && matchedGapAnswer(given, { prompt, answers })) || answers[0];
 }
 

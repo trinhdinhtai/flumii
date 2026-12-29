@@ -30,6 +30,7 @@ const EXAMPLE_PART_LABELS: Record<GrammarExamplePart, string> = {
 
 const EXERCISE_TEXT_LABELS: Record<GrammarExerciseText, string> = {
   prompt: "đề",
+  instruction: "yêu cầu",
   options: "lựa chọn",
   explanation: "lời giải thích",
 };
@@ -63,6 +64,7 @@ const EXERCISE_PROBLEM_LABELS: Record<GrammarExerciseProblem, string> = {
   "same-options": "có hai lựa chọn giống nhau, nên không chỉ một đáp án đúng",
   "gap-count": "phải có đúng một chỗ trống, viết bằng ___",
   "no-answers": "chưa có đáp án nào",
+  "prompt-accepted": "có câu đúng được chấm giống hệt câu trong đề, vì khi chấm không tính chữ hoa, dấu phẩy, dấu cuối câu và dạng viết tắt",
   "piece-count": `phải có ít nhất ${ORDER_PIECES_MIN} mảnh từ`,
   end: "chỉ được có dấu câu ở ô dấu câu cuối câu, như . hoặc ?",
   "no-orders": "chưa có thứ tự đúng nào",

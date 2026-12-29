@@ -1,10 +1,10 @@
 "use server";
 
 import {
-  GAP_ANSWER_MAX,
+  TYPED_ANSWER_MAX,
   GrammarExerciseAnsweredError,
   GrammarRunCancelledError,
-  isGapAnswerBlank,
+  isTypedAnswerBlank,
   type GrammarAnswer,
   type GrammarAnswerResult,
 } from "@flumii/core";
@@ -16,7 +16,7 @@ export type AnswerGrammarExerciseState = { ok: true; result: GrammarAnswerResult
 
 /**
  * Answers one Grammar Exercise of the Learner's Grammar Run: with the
- * option chosen, as shown; with what they typed in its gap; or with its
+ * option chosen, as shown; with what they typed; or with its
  * pieces in the order they put them, as shown.
  */
 export async function answerGrammarExerciseAction(
@@ -26,8 +26,8 @@ export async function answerGrammarExerciseAction(
 ): Promise<AnswerGrammarExerciseState> {
   const { learner } = await requireLearner();
   if (!isUuid(runId) || !isUuid(exerciseId) || !isAnswer(answer)) throw new Error("Invalid Grammar Exercise answer");
-  if (answer.kind === "gap" && isGapAnswerBlank(answer.text)) {
-    return { ok: false, error: "Hãy gõ câu trả lời vào chỗ trống." };
+  if ("text" in answer && isTypedAnswerBlank(answer.text)) {
+    return { ok: false, error: "Hãy gõ câu trả lời." };
   }
   try {
     const result = await core.answerGrammarExercise(learner.id, runId, exerciseId, answer);
@@ -58,6 +58,6 @@ function isAnswer(answer: unknown): answer is GrammarAnswer {
   if (kind === "order") {
     return Array.isArray(pieces) && pieces.length <= ORDER_PIECES_MAX && pieces.every((i) => Number.isInteger(i));
   }
-  if (kind === "gap") return typeof text === "string" && text.length <= GAP_ANSWER_MAX;
+  if (kind === "gap" || kind === "correction" || kind === "rewrite") return typeof text === "string" && text.length <= TYPED_ANSWER_MAX;
   return false;
 }

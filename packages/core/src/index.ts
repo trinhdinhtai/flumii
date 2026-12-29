@@ -420,12 +420,14 @@ export {
 } from "./grammar-lesson";
 export type {
   GrammarChoiceInput,
+  GrammarCorrectionInput,
   GrammarExample,
   GrammarExercise,
   GrammarExerciseDifficulty,
   GrammarExerciseInput,
   GrammarGapInput,
   GrammarOrderInput,
+  GrammarRewriteInput,
   GrammarExerciseProblem,
   GrammarExerciseText,
   GrammarExampleInput,
@@ -444,11 +446,12 @@ export type {
 export { GrammarImportValidationError } from "./grammar-import";
 export type { GrammarImportSummary } from "./grammar-import";
 export {
-  GAP_ANSWER_MAX,
+  TYPED_ANSWER_MAX,
   exampleParts,
   exercisesCancellingRuns,
   gapParts,
-  isGapAnswerBlank,
+  isTypedAnswerBlank,
+  matchedAnswer,
   matchedGapAnswer,
   matchedOrder,
 } from "./grammar-text";
@@ -466,7 +469,7 @@ export type {
   GrammarAnswered,
   GrammarAnswerResult,
   GrammarChoiceAnswered,
-  GrammarGapAnswered,
+  GrammarTypedAnswered,
   GrammarOrderAnswered,
   GrammarExerciseToDo,
   GrammarLessonStatus,
