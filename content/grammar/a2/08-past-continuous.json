@@ -32,6 +32,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "past-continuous",
       "prompt": "At nine o'clock last night, I ___ a book.",
       "options": [
         "was reading",
@@ -44,6 +46,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "past-continuous",
       "prompt": "They ___ football when it started to rain.",
       "options": [
         "were playing",
@@ -56,6 +60,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "past-continuous",
       "prompt": "She ___ dinner when I came home. (cook)",
       "answers": [
         "was cooking"
@@ -64,6 +70,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "past-continuous",
       "prompt": "We were having lunch when Nam ___. (arrive)",
       "answers": [
         "arrived"
@@ -72,6 +80,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "past-continuous",
       "prompt": "I ___ the answer yesterday.",
       "options": [
         "knew",
@@ -84,6 +94,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "past-continuous",
       "prompt": "What ___ you doing at ten last night? (be)",
       "answers": [
         "were"
@@ -92,6 +104,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "past-continuous",
       "prompt": "While I was studying, my brother ___.",
       "options": [
         "was sleeping",
@@ -104,6 +118,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "past-continuous",
       "prompt": "Nam didn't hear the question because he ___. (not, listen)",
       "answers": [
         "wasn't listening",
@@ -113,6 +129,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "past-continuous",
       "prompt": "Lúc chúng tôi rời đi thì trời đang mưa.",
       "orders": [
         [
@@ -136,6 +154,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "past-continuous",
       "prompt": "Lúc đó họ đang làm gì?",
       "orders": [
         [
@@ -155,6 +175,470 @@
       ],
       "end": "?",
       "explanation": "Từ để hỏi đứng trước, rồi were đảo lên trước they."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "past-continuous",
+      "prompt": "It ___ at six yesterday morning.",
+      "options": [
+        "was raining",
+        "were raining",
+        "raining",
+        "is raining"
+      ],
+      "answer": 0,
+      "explanation": "Việc đang diễn ra lúc sáu giờ sáng hôm qua dùng quá khứ tiếp diễn. It đi với was."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "past-continuous",
+      "prompt": "We ___ waiting for the bus at that time.",
+      "options": [
+        "were",
+        "was",
+        "did",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "Trước waiting cần was hoặc were. We đi với were."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "past-continuous",
+      "prompt": "\"Were you sleeping?\" \"No, I ___.\"",
+      "options": [
+        "wasn't",
+        "weren't",
+        "didn't",
+        "not"
+      ],
+      "answer": 0,
+      "explanation": "Hỏi you nhưng trả lời bằng I, và I đi với was: No, I wasn't."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "past-continuous",
+      "prompt": "Chọn câu đúng để nói: Khi tôi đến, họ đang ăn tối.",
+      "options": [
+        "When I arrived, they were having dinner.",
+        "When I was arriving, they had dinner.",
+        "When I arrived, they was having dinner.",
+        "When I arrived, they are having dinner."
+      ],
+      "answer": 0,
+      "explanation": "Đến là việc ngắn nên dùng quá khứ đơn. Ăn tối là việc đang diễn ra nên dùng quá khứ tiếp diễn, và they đi với were."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "past-continuous",
+      "prompt": "At nine last night, Lan was still ___ a letter. (write)",
+      "answers": [
+        "writing"
+      ],
+      "explanation": "Sau was là động từ-ing. Write bỏ e rồi thêm -ing."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "past-continuous",
+      "prompt": "The children ___ in the garden when I got home. (play)",
+      "answers": [
+        "were playing"
+      ],
+      "explanation": "Chơi là việc đang diễn ra khi tôi về. The children là they nên đi với were."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "past-continuous",
+      "prompt": "While we were driving home, the car suddenly ___. (stop)",
+      "answers": [
+        "stopped"
+      ],
+      "explanation": "Xe dừng đột ngột là việc ngắn xen vào nên dùng quá khứ đơn. Stop gấp đôi p rồi thêm -ed."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "past-continuous",
+      "prompt": "Lúc đó tôi đang ngủ.",
+      "orders": [
+        [
+          "I",
+          "was",
+          "sleeping",
+          "at that time"
+        ],
+        [
+          "at that time",
+          "I",
+          "was",
+          "sleeping"
+        ]
+      ],
+      "explanation": "I đi với was, rồi tới động từ-ing."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "past-continuous",
+      "prompt": "Lúc chín giờ tối qua các con tôi đang xem TV.",
+      "orders": [
+        [
+          "my children",
+          "were",
+          "watching",
+          "TV",
+          "at nine last night"
+        ],
+        [
+          "at nine last night",
+          "my children",
+          "were",
+          "watching",
+          "TV"
+        ]
+      ],
+      "explanation": "My children là they nên đi với were, rồi tới động từ-ing."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "past-continuous",
+      "prompt": "Tối qua họ có đang học bài không?",
+      "orders": [
+        [
+          "were",
+          "they",
+          "studying last night"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đưa were lên trước chủ ngữ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "past-continuous",
+      "prompt": "Tôi đang lái xe thì nhìn thấy một con mèo.",
+      "orders": [
+        [
+          "I",
+          "was",
+          "driving",
+          "when",
+          "I",
+          "saw",
+          "a cat"
+        ],
+        [
+          "when",
+          "I",
+          "saw",
+          "a cat",
+          "I",
+          "was",
+          "driving"
+        ],
+        [
+          "I",
+          "saw",
+          "a cat",
+          "when",
+          "I",
+          "was",
+          "driving"
+        ],
+        [
+          "when",
+          "I",
+          "was",
+          "driving",
+          "I",
+          "saw",
+          "a cat"
+        ]
+      ],
+      "explanation": "Lái xe là việc dài nên dùng was driving. Nhìn thấy là việc ngắn xen vào nên dùng saw."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "past-continuous",
+      "prompt": "She was wearing a red dress.",
+      "correct": true,
+      "explanation": "She đi với was, rồi tới động từ-ing."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "past-continuous",
+      "prompt": "You was talking too fast.",
+      "correct": false,
+      "corrections": [
+        "You were talking too fast."
+      ],
+      "explanation": "You đi với were, kể cả khi chỉ một người."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "past-continuous",
+      "prompt": "I was watch TV at eight last night.",
+      "correct": false,
+      "corrections": [
+        "I was watching TV at eight last night.",
+        "I watched TV at eight last night."
+      ],
+      "explanation": "Sau was phải là động từ-ing: watching."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "past-continuous",
+      "prompt": "While I was walking home, it started to rain.",
+      "correct": true,
+      "explanation": "While đi với việc dài was walking. Việc ngắn xen vào dùng quá khứ đơn started."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "past-continuous",
+      "prompt": "She was knowing him when she lived in Hue.",
+      "correct": false,
+      "corrections": [
+        "She knew him when she lived in Hue."
+      ],
+      "explanation": "Know chỉ trạng thái nên không chia tiếp diễn, dùng quá khứ đơn knew."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "past-continuous",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Was she working?",
+          "right": "Yes, she was."
+        },
+        {
+          "left": "Were they sleeping?",
+          "right": "No, they weren't."
+        },
+        {
+          "left": "Were you listening?",
+          "right": "Yes, I was."
+        },
+        {
+          "left": "Was it raining?",
+          "right": "No, it wasn't."
+        }
+      ],
+      "explanation": "Trả lời ngắn dùng was hoặc were theo chủ ngữ. Hỏi you thì trả lời bằng I was."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "past-continuous",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "What was he doing in the kitchen?",
+          "right": "He was making a cake."
+        },
+        {
+          "left": "What were they doing in the park?",
+          "right": "They were playing football."
+        },
+        {
+          "left": "What were you doing in the library?",
+          "right": "I was reading."
+        },
+        {
+          "left": "What was Lan doing outside?",
+          "right": "She was washing the car."
+        }
+      ],
+      "explanation": "Hỏi việc đang làm trong quá khứ thì trả lời bằng was, were + động từ-ing."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "past-continuous",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "What were you doing when I called?",
+          "right": "I was taking a shower."
+        },
+        {
+          "left": "What did you do when the rain started?",
+          "right": "I ran home."
+        },
+        {
+          "left": "Was she driving when you saw her?",
+          "right": "No, she was walking."
+        },
+        {
+          "left": "Who was Nam waiting for?",
+          "right": "He was waiting for his sister."
+        }
+      ],
+      "explanation": "Hỏi việc đang làm dở thì trả lời bằng quá khứ tiếp diễn. Hỏi bằng did về việc làm sau đó thì trả lời bằng quá khứ đơn."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "past-continuous",
+      "prompt": "They was watching TV when I came home.",
+      "answers": [
+        "They were watching TV when I came home."
+      ],
+      "explanation": "They đi với were, không đi với was."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "past-continuous",
+      "prompt": "Where you were going yesterday evening?",
+      "answers": [
+        "Where were you going yesterday evening?",
+        "Where did you go yesterday evening?"
+      ],
+      "explanation": "Trong câu hỏi, were đảo lên trước chủ ngữ. Hỏi bằng quá khứ đơn did you go cũng đúng."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "past-continuous",
+      "prompt": "While I walking home, I was seeing an accident.",
+      "answers": [
+        "While I was walking home, I saw an accident.",
+        "While walking home, I saw an accident."
+      ],
+      "explanation": "Trước walking cần was. Nhìn thấy là việc ngắn xen vào nên dùng quá khứ đơn saw."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "past-continuous",
+      "prompt": "I didn't hear the question because I were talk to Lan.",
+      "answers": [
+        "I didn't hear the question because I was talking to Lan."
+      ],
+      "explanation": "I đi với was, và sau was là động từ-ing: talking."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "past-continuous",
+      "prompt": "She was listening to the teacher.",
+      "instruction": "Đổi sang câu phủ định.",
+      "answers": [
+        "She wasn't listening to the teacher."
+      ],
+      "explanation": "Phủ định thêm not sau was, động từ-ing giữ nguyên."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "past-continuous",
+      "prompt": "They were waiting for the bus.",
+      "instruction": "Đổi sang câu hỏi, bắt đầu bằng Were.",
+      "answers": [
+        "Were they waiting for the bus?"
+      ],
+      "explanation": "Were đảo lên trước chủ ngữ, động từ-ing giữ nguyên."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "past-continuous",
+      "prompt": "I am cooking dinner now.",
+      "instruction": "Đổi sang quá khứ tiếp diễn, thay now bằng at seven last night.",
+      "answers": [
+        "I was cooking dinner at seven last night.",
+        "At seven last night I was cooking dinner.",
+        "I was cooking dinner at 7 last night.",
+        "At 7 last night I was cooking dinner."
+      ],
+      "explanation": "Việc đang diễn ra lúc bảy giờ tối qua: am đổi thành was, cooking giữ nguyên."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "past-continuous",
+      "prompt": "The phone rang during our dinner.",
+      "instruction": "Giữ nguyên ý, bắt đầu bằng We were having dinner và dùng when.",
+      "answers": [
+        "We were having dinner when the phone rang."
+      ],
+      "explanation": "Ăn tối là việc dài nên dùng quá khứ tiếp diễn. Điện thoại reo là việc ngắn, đứng sau when và dùng quá khứ đơn."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "past-continuous",
+      "prompt": "It was eight o'clock last night. My mother ___ (cook), my father ___ (read), and my sisters ___ (watch) TV.",
+      "gaps": [
+        [
+          "was cooking"
+        ],
+        [
+          "was reading"
+        ],
+        [
+          "were watching"
+        ]
+      ],
+      "explanation": "Ba việc cùng đang diễn ra lúc tám giờ. My mother và my father đi với was, my sisters đi với were."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "past-continuous",
+      "prompt": "I ___ (walk) home when I ___ (see) Nam. He ___ (wait) for a taxi because it ___ (rain).",
+      "gaps": [
+        [
+          "was walking"
+        ],
+        [
+          "saw"
+        ],
+        [
+          "was waiting"
+        ],
+        [
+          "was raining"
+        ]
+      ],
+      "explanation": "Nhìn thấy là việc ngắn nên dùng saw. Các việc đang diễn ra lúc đó dùng was + động từ-ing."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "past-continuous",
+      "prompt": "\"What ___ (be) you doing when I ___ (call)?\" \"I ___ (have) a shower, so I ___ (hear, phủ định) the phone.\"",
+      "gaps": [
+        [
+          "were"
+        ],
+        [
+          "called"
+        ],
+        [
+          "was having"
+        ],
+        [
+          "didn't hear"
+        ]
+      ],
+      "explanation": "Tắm là việc đang làm dở nên dùng quá khứ tiếp diễn. Gọi điện là việc ngắn, còn hear không chia tiếp diễn ở đây, nên dùng quá khứ đơn."
     }
   ]
 }
