@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "must-have-to",
       "prompt": "She ___ go now.",
       "options": [
         "must",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "must-have-to",
       "prompt": "The museum is free. You ___ pay.",
       "options": [
         "don't have to",
@@ -60,6 +64,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "must-have-to",
       "prompt": "He ___ work late tonight. (have to)",
       "answers": [
         "has to"
@@ -68,6 +74,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "must-have-to",
       "prompt": "Yesterday I ___ stay at home with my sister.",
       "options": [
         "had to",
@@ -80,6 +88,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "must-have-to",
       "prompt": "This is a hospital. You ___ smoke here. (must, phủ định)",
       "answers": [
         "mustn't",
@@ -89,6 +99,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "must-have-to",
       "prompt": "___ your brother have to work on Sundays?",
       "answers": [
         "Does"
@@ -97,6 +109,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "must-have-to",
       "prompt": "The water is very deep. Children ___ swim here.",
       "options": [
         "mustn't",
@@ -109,6 +123,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "must-have-to",
       "prompt": "It's Sunday, so I ___ get up early. (have to, phủ định)",
       "answers": [
         "don't have to",
@@ -118,6 +134,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "must-have-to",
       "prompt": "Học sinh phải mặc đồng phục.",
       "orders": [
         [
@@ -131,6 +149,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "must-have-to",
       "prompt": "Chúng ta có phải đợi ở đây không?",
       "orders": [
         [
@@ -143,6 +163,446 @@
       ],
       "end": "?",
       "explanation": "Câu hỏi với have to đưa do lên đầu."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "must-have-to",
+      "prompt": "My parents ___ work on Saturdays.",
+      "options": [
+        "have to",
+        "has to",
+        "must to",
+        "having to"
+      ],
+      "answer": 0,
+      "explanation": "My parents là they nên đi với have to. Sau must không có to."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "must-have-to",
+      "prompt": "You ___ wear a helmet on a motorbike. It's the law.",
+      "options": [
+        "must",
+        "musts",
+        "must to",
+        "has to"
+      ],
+      "answer": 0,
+      "explanation": "Luật bắt buộc thì dùng must. Must không thêm -s và không có to theo sau."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "must-have-to",
+      "prompt": "\"Do you have to work tomorrow?\" \"No, I ___.\"",
+      "options": [
+        "don't",
+        "haven't",
+        "mustn't",
+        "am not"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi dùng do nên trả lời ngắn cũng dùng do: No, I don't."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "must-have-to",
+      "prompt": "Chọn câu đúng để nói: Bạn không cần đến sớm, nhưng bạn không được đến muộn.",
+      "options": [
+        "You don't have to come early, but you mustn't be late.",
+        "You mustn't come early, but you don't have to be late.",
+        "You don't must come early, but you mustn't be late.",
+        "You don't have to come early, but you mustn't to be late."
+      ],
+      "answer": 0,
+      "explanation": "Không cần thì dùng don't have to, cấm thì dùng mustn't. Sau mustn't không có to."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "must-have-to",
+      "prompt": "We ___ to take a taxi last night. There were no buses. (have)",
+      "answers": [
+        "had"
+      ],
+      "explanation": "Last night là quá khứ. Việc bắt buộc trong quá khứ dùng had to."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "must-have-to",
+      "prompt": "My sister ___ cook tonight. We're eating out. (have to, phủ định)",
+      "answers": [
+        "doesn't have to"
+      ],
+      "explanation": "Không cần làm thì dùng phủ định của have to. My sister là she nên dùng doesn't, rồi have trở về nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "must-have-to",
+      "prompt": "What time ___ you have to get up yesterday? (do)",
+      "answers": [
+        "did"
+      ],
+      "explanation": "Yesterday là quá khứ nên câu hỏi với have to dùng did."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "must-have-to",
+      "prompt": "Bây giờ tôi phải về nhà.",
+      "orders": [
+        [
+          "I",
+          "have to",
+          "go home",
+          "now"
+        ],
+        [
+          "now",
+          "I",
+          "have to",
+          "go home"
+        ],
+        [
+          "I",
+          "now",
+          "have to",
+          "go home"
+        ]
+      ],
+      "explanation": "Have to đứng trước động từ nguyên dạng go."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "must-have-to",
+      "prompt": "Cô ấy không phải làm việc vào thứ Bảy.",
+      "orders": [
+        [
+          "she",
+          "doesn't",
+          "have to",
+          "work",
+          "on Saturdays"
+        ],
+        [
+          "on Saturdays",
+          "she",
+          "doesn't",
+          "have to",
+          "work"
+        ]
+      ],
+      "explanation": "Không cần làm thì dùng doesn't have to + động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "must-have-to",
+      "prompt": "Bạn không được chạm vào bức tranh này.",
+      "orders": [
+        [
+          "you",
+          "mustn't",
+          "touch",
+          "this picture"
+        ]
+      ],
+      "explanation": "Cấm làm thì dùng mustn't, ngay trước động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "must-have-to",
+      "prompt": "Tại sao anh ấy phải về sớm?",
+      "orders": [
+        [
+          "why",
+          "does",
+          "he",
+          "have to",
+          "leave",
+          "early"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Từ để hỏi đứng đầu, rồi tới does và chủ ngữ. Đã có does thì dùng have to, không dùng has to."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "must-have-to",
+      "prompt": "Drivers must stop at a red light.",
+      "correct": true,
+      "explanation": "Luật giao thông là bắt buộc: must + động từ nguyên dạng stop."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "must-have-to",
+      "prompt": "He must to see a doctor.",
+      "correct": false,
+      "corrections": [
+        "He must see a doctor.",
+        "He has to see a doctor."
+      ],
+      "explanation": "Sau must không có to. Dùng has to cũng đúng."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "must-have-to",
+      "prompt": "My mother have to get up early.",
+      "correct": false,
+      "corrections": [
+        "My mother has to get up early.",
+        "My mother must get up early.",
+        "My mother had to get up early."
+      ],
+      "explanation": "My mother là she nên đi với has to."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "must-have-to",
+      "prompt": "Do we have to pay now?",
+      "correct": true,
+      "explanation": "Câu hỏi với have to đưa do lên đầu. We đi với do."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "must-have-to",
+      "prompt": "The shop is open all day, so you mustn't hurry.",
+      "correct": false,
+      "corrections": [
+        "The shop is open all day, so you don't have to hurry.",
+        "The shop is open all day, so you don't need to hurry.",
+        "The shop is open all day, so you needn't hurry."
+      ],
+      "explanation": "Cửa hàng mở cả ngày nên không cần vội: don't have to. Mustn't nghĩa là cấm."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "must-have-to",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Do you have to go now?",
+          "right": "Yes, I do."
+        },
+        {
+          "left": "Does she have to work today?",
+          "right": "No, she doesn't."
+        },
+        {
+          "left": "Do they have to wear a uniform?",
+          "right": "Yes, they do."
+        },
+        {
+          "left": "Did he have to pay?",
+          "right": "No, he didn't."
+        }
+      ],
+      "explanation": "Trả lời ngắn dùng lại do, does hoặc did của câu hỏi."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "must-have-to",
+      "prompt": "Ghép câu với nghĩa đúng.",
+      "pairs": [
+        {
+          "left": "You must stay.",
+          "right": "Bạn phải ở lại."
+        },
+        {
+          "left": "You mustn't stay.",
+          "right": "Bạn không được ở lại."
+        },
+        {
+          "left": "You don't have to stay.",
+          "right": "Bạn không cần ở lại."
+        },
+        {
+          "left": "You had to stay.",
+          "right": "Bạn đã phải ở lại."
+        }
+      ],
+      "explanation": "Mustn't là cấm, còn don't have to là không cần. Had to nói về quá khứ."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "must-have-to",
+      "prompt": "Ghép tình huống với câu phù hợp.",
+      "pairs": [
+        {
+          "left": "The baby is sleeping.",
+          "right": "You mustn't make noise."
+        },
+        {
+          "left": "There's a lot of food at home.",
+          "right": "You don't have to cook."
+        },
+        {
+          "left": "Your tooth really hurts.",
+          "right": "You must see a dentist."
+        },
+        {
+          "left": "This milk smells bad.",
+          "right": "You mustn't drink it."
+        }
+      ],
+      "explanation": "Cấm làm thì dùng mustn't, không cần làm thì dùng don't have to, lời khuyên mạnh thì dùng must."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "must-have-to",
+      "prompt": "She musts finish this today.",
+      "answers": [
+        "She must finish this today.",
+        "She has to finish this today."
+      ],
+      "explanation": "Must giống nhau với mọi chủ ngữ, không thêm -s."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "must-have-to",
+      "prompt": "Do he has to work tonight?",
+      "answers": [
+        "Does he have to work tonight?"
+      ],
+      "explanation": "Câu hỏi với he dùng does, và has trở về nguyên dạng have."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "must-have-to",
+      "prompt": "Last week I must work every evening.",
+      "answers": [
+        "Last week I had to work every evening."
+      ],
+      "explanation": "Must không có dạng quá khứ. Last week là quá khứ nên dùng had to."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "must-have-to",
+      "prompt": "My brother don't have to wears a uniform.",
+      "answers": [
+        "My brother doesn't have to wear a uniform.",
+        "My brothers don't have to wear a uniform."
+      ],
+      "explanation": "My brother là he nên dùng doesn't. Sau have to là động từ nguyên dạng wear."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "must-have-to",
+      "prompt": "I have to wear a tie at work.",
+      "instruction": "Đổi chủ ngữ I thành He.",
+      "answers": [
+        "He has to wear a tie at work."
+      ],
+      "explanation": "He đi với has to, động từ wear giữ nguyên dạng."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "must-have-to",
+      "prompt": "Swimming is not allowed here.",
+      "instruction": "Giữ nguyên ý, bắt đầu bằng You và dùng must.",
+      "answers": [
+        "You mustn't swim here.",
+        "You mustn't go swimming here."
+      ],
+      "explanation": "Không được phép nghĩa là cấm: mustn't + động từ nguyên dạng."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "must-have-to",
+      "prompt": "It isn't necessary to bring food.",
+      "instruction": "Giữ nguyên ý, bắt đầu bằng You và dùng have to.",
+      "answers": [
+        "You don't have to bring food."
+      ],
+      "explanation": "Không cần thiết thì dùng don't have to, không dùng mustn't."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "must-have-to",
+      "prompt": "She must stay late today.",
+      "instruction": "Đổi sang quá khứ, thay today bằng yesterday.",
+      "answers": [
+        "She had to stay late yesterday.",
+        "Yesterday she had to stay late."
+      ],
+      "explanation": "Must không có dạng quá khứ nên đổi thành had to."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "must-have-to",
+      "prompt": "My brother is a cook. He ___ (have to) get up at five every day, but he ___ (have to, phủ định) work on Sundays. Last night he ___ (have to) stay late.",
+      "gaps": [
+        [
+          "has to"
+        ],
+        [
+          "doesn't have to"
+        ],
+        [
+          "had to"
+        ]
+      ],
+      "explanation": "He đi với has to, phủ định là doesn't have to. Last night là quá khứ nên dùng had to."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "must-have-to",
+      "prompt": "At our school, students ___ (must, phủ định) use their phones in class. We ___ (have to) wear a uniform on Mondays, but we ___ (have to, phủ định) wear it on other days.",
+      "gaps": [
+        [
+          "mustn't"
+        ],
+        [
+          "have to"
+        ],
+        [
+          "don't have to"
+        ]
+      ],
+      "explanation": "Cấm dùng điện thoại thì dùng mustn't. Các ngày khác không cần mặc đồng phục thì dùng don't have to."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "must-have-to",
+      "prompt": "\"Why ___ (do) you have to leave early yesterday?\" \"I ___ (have to) take my son to the doctor. He's fine now, so he ___ (have to, phủ định) stay in bed.\"",
+      "gaps": [
+        [
+          "did"
+        ],
+        [
+          "had to"
+        ],
+        [
+          "doesn't have to"
+        ]
+      ],
+      "explanation": "Yesterday là quá khứ nên dùng did và had to. Bây giờ con đã khoẻ nên không cần nằm nghỉ: doesn't have to."
     }
   ]
 }

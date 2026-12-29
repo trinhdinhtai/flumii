@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "present-perfect",
       "prompt": "She ___ here since 2018.",
       "options": [
         "has worked",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "present-perfect",
       "prompt": "I ___ him yesterday.",
       "options": [
         "saw",
@@ -60,6 +64,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "present-perfect",
       "prompt": "He can't open the door. He has ___ his keys. (lose)",
       "answers": [
         "lost"
@@ -68,6 +74,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "present-perfect",
       "prompt": "We have lived in this house ___ ten years.",
       "options": [
         "for",
@@ -80,6 +88,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "present-perfect",
       "prompt": "I have known Mai ___ 2015. (for, since)",
       "answers": [
         "since"
@@ -88,6 +98,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "present-perfect",
       "prompt": "Have you ever ___ sushi?",
       "options": [
         "eaten",
@@ -100,6 +112,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "present-perfect",
       "prompt": "My parents ___ to Da Nang many times. (be)",
       "answers": [
         "have been"
@@ -108,6 +122,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "present-perfect",
       "prompt": "They ___ yet. We have to wait. (not, arrive)",
       "answers": [
         "haven't arrived",
@@ -117,6 +133,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "present-perfect",
       "prompt": "Cô ấy vừa ăn trưa xong.",
       "orders": [
         [
@@ -131,6 +149,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "present-perfect",
       "prompt": "Bạn đã làm xong bài tập về nhà chưa?",
       "orders": [
         [
@@ -143,6 +163,442 @@
       ],
       "end": "?",
       "explanation": "Câu hỏi đưa have lên đầu, yet đứng cuối câu."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "present-perfect",
+      "prompt": "They ___ finished their work.",
+      "options": [
+        "have",
+        "has",
+        "are",
+        "do"
+      ],
+      "answer": 0,
+      "explanation": "They đi với have, sau đó là quá khứ phân từ finished."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "present-perfect",
+      "prompt": "\"Has she left?\" \"No, she ___.\"",
+      "options": [
+        "hasn't",
+        "haven't",
+        "isn't",
+        "doesn't"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi dùng has nên trả lời ngắn cũng dùng has: No, she hasn't."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "present-perfect",
+      "prompt": "I've had this job ___ last March.",
+      "options": [
+        "since",
+        "for",
+        "from",
+        "in"
+      ],
+      "answer": 0,
+      "explanation": "Last March là một mốc thời gian nên dùng since."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "present-perfect",
+      "prompt": "Chọn câu đúng để nói: Tôi sống ở đây từ năm 2020 đến nay.",
+      "options": [
+        "I have lived here since 2020.",
+        "I live here since 2020.",
+        "I have lived here for 2020.",
+        "I lived here since 2020."
+      ],
+      "answer": 0,
+      "explanation": "Việc kéo dài tới nay dùng hiện tại hoàn thành. 2020 là một mốc nên đi với since."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "present-perfect",
+      "prompt": "She has ___ that film three times. (see)",
+      "answers": [
+        "seen"
+      ],
+      "explanation": "Sau has là quá khứ phân từ. Dạng này của see là seen, không phải saw."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "present-perfect",
+      "prompt": "My father is sixty, but he ___ never been abroad. (have)",
+      "answers": [
+        "has"
+      ],
+      "explanation": "Trải nghiệm tới bây giờ dùng hiện tại hoàn thành. He đi với has."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "present-perfect",
+      "prompt": "I ___ Nam since we were children. (know)",
+      "answers": [
+        "have known"
+      ],
+      "explanation": "Since cho biết việc kéo dài tới nay nên dùng have + quá khứ phân từ known."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "present-perfect",
+      "prompt": "Tôi bị mất điện thoại rồi.",
+      "orders": [
+        [
+          "I",
+          "have",
+          "lost",
+          "my phone"
+        ]
+      ],
+      "explanation": "Việc đã xảy ra còn ảnh hưởng tới bây giờ: have + quá khứ phân từ lost."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "present-perfect",
+      "prompt": "Cô ấy chưa bao giờ ăn sushi.",
+      "orders": [
+        [
+          "she",
+          "has",
+          "never",
+          "eaten",
+          "sushi"
+        ]
+      ],
+      "explanation": "Never đứng giữa has và quá khứ phân từ eaten."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "present-perfect",
+      "prompt": "Họ quen nhau được mười năm rồi.",
+      "orders": [
+        [
+          "they",
+          "have",
+          "known",
+          "each other",
+          "for ten years"
+        ],
+        [
+          "for ten years",
+          "they",
+          "have",
+          "known",
+          "each other"
+        ]
+      ],
+      "explanation": "Việc kéo dài tới nay dùng have + quá khứ phân từ. Ten years là một khoảng thời gian nên dùng for."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "present-perfect",
+      "prompt": "Tôi chưa gặp cô ấy từ thứ Hai đến giờ.",
+      "orders": [
+        [
+          "I",
+          "haven't",
+          "seen",
+          "her",
+          "since Monday"
+        ],
+        [
+          "since Monday",
+          "I",
+          "haven't",
+          "seen",
+          "her"
+        ]
+      ],
+      "explanation": "Haven't đứng trước quá khứ phân từ seen. Monday là một mốc nên đi với since."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "present-perfect",
+      "prompt": "He has never been to Hue.",
+      "correct": true,
+      "explanation": "Trải nghiệm tới bây giờ: has never + quá khứ phân từ been."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "present-perfect",
+      "prompt": "My sister have found a new job.",
+      "correct": false,
+      "corrections": [
+        "My sister has found a new job.",
+        "My sisters have found a new job.",
+        "My sister found a new job."
+      ],
+      "explanation": "My sister là she nên đi với has."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "present-perfect",
+      "prompt": "She has finish her homework.",
+      "correct": false,
+      "corrections": [
+        "She has finished her homework.",
+        "She has to finish her homework.",
+        "She finished her homework."
+      ],
+      "explanation": "Sau has là quá khứ phân từ: finished."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "present-perfect",
+      "prompt": "She has already left the office.",
+      "correct": true,
+      "explanation": "Already đứng giữa has và quá khứ phân từ left."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "present-perfect",
+      "prompt": "I've known Lan for a long time, but I've never met her brother.",
+      "correct": true,
+      "explanation": "A long time là một khoảng thời gian nên đi với for. Known và met đều là quá khứ phân từ."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "present-perfect",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Have you ever been to Japan?",
+          "right": "No, I haven't."
+        },
+        {
+          "left": "Has he called you?",
+          "right": "Yes, he has."
+        },
+        {
+          "left": "Have they eaten?",
+          "right": "Yes, they have."
+        },
+        {
+          "left": "Has it stopped raining?",
+          "right": "No, it hasn't."
+        }
+      ],
+      "explanation": "Trả lời ngắn dùng lại have hoặc has. He, it đi với has; I, they đi với have."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "present-perfect",
+      "prompt": "Ghép động từ với quá khứ phân từ (V3) của nó.",
+      "pairs": [
+        {
+          "left": "go",
+          "right": "gone"
+        },
+        {
+          "left": "see",
+          "right": "seen"
+        },
+        {
+          "left": "eat",
+          "right": "eaten"
+        },
+        {
+          "left": "know",
+          "right": "known"
+        }
+      ],
+      "explanation": "Đây là bốn động từ bất quy tắc. Sau have, has phải dùng dạng này."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "present-perfect",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "I have lived here since",
+          "right": "I was born."
+        },
+        {
+          "left": "She has been a nurse for",
+          "right": "twenty years."
+        },
+        {
+          "left": "He saw",
+          "right": "the doctor yesterday."
+        },
+        {
+          "left": "He has just",
+          "right": "seen the doctor."
+        }
+      ],
+      "explanation": "Since đi với một mốc, for đi với một khoảng thời gian. Có yesterday thì dùng quá khứ đơn, còn sau has just là quá khứ phân từ."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "present-perfect",
+      "prompt": "I have saw this film before.",
+      "answers": [
+        "I have seen this film before.",
+        "I saw this film before."
+      ],
+      "explanation": "Sau have là quá khứ phân từ: seen. Saw là quá khứ đơn, không đi sau have."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "present-perfect",
+      "prompt": "I have met her last week.",
+      "answers": [
+        "I met her last week."
+      ],
+      "explanation": "Last week là thời gian cụ thể đã qua nên dùng quá khứ đơn."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "present-perfect",
+      "prompt": "She works here since 2019.",
+      "answers": [
+        "She has worked here since 2019.",
+        "She has been working here since 2019."
+      ],
+      "explanation": "Việc bắt đầu từ 2019 và kéo dài tới nay thì dùng hiện tại hoàn thành. She đi với has."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "present-perfect",
+      "prompt": "He have been ill since three days.",
+      "answers": [
+        "He has been ill for three days."
+      ],
+      "explanation": "He đi với has. Three days là một khoảng thời gian nên dùng for, không dùng since."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "present-perfect",
+      "prompt": "They have sold their car.",
+      "instruction": "Đổi sang câu phủ định.",
+      "answers": [
+        "They haven't sold their car."
+      ],
+      "explanation": "Phủ định thêm not sau have, còn sold giữ nguyên."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "present-perfect",
+      "prompt": "She has visited Hue.",
+      "instruction": "Đổi sang câu hỏi và thêm ever.",
+      "answers": [
+        "Has she ever visited Hue?"
+      ],
+      "explanation": "Has đảo lên đầu câu, ever đứng trước quá khứ phân từ."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "present-perfect",
+      "prompt": "We bought this car in 2015, and we still have it.",
+      "instruction": "Viết lại bằng một vế, bắt đầu bằng We have had this car và dùng since.",
+      "answers": [
+        "We have had this car since 2015."
+      ],
+      "explanation": "Việc có chiếc xe kéo dài từ 2015 tới nay. 2015 là một mốc nên đi với since."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "present-perfect",
+      "prompt": "We met five years ago, and we are still friends.",
+      "instruction": "Viết lại bằng một vế, bắt đầu bằng We have been friends và dùng for.",
+      "answers": [
+        "We have been friends for five years.",
+        "We have been friends for 5 years."
+      ],
+      "explanation": "Tình bạn kéo dài tới nay dùng hiện tại hoàn thành. Five years là một khoảng thời gian nên đi với for."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "present-perfect",
+      "prompt": "Nam has just ___ (lose) his wallet. He hasn't ___ (find) it yet, and he has ___ (be) sad since this morning.",
+      "gaps": [
+        [
+          "lost"
+        ],
+        [
+          "found"
+        ],
+        [
+          "been"
+        ]
+      ],
+      "explanation": "Sau has và hasn't đều là quá khứ phân từ: lost, found, been."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "present-perfect",
+      "prompt": "My sister ___ (be) a teacher since 2016. She ___ (start) at a small school that year, and she ___ (work) there since then.",
+      "gaps": [
+        [
+          "has been"
+        ],
+        [
+          "started"
+        ],
+        [
+          "has worked",
+          "has been working"
+        ]
+      ],
+      "explanation": "Since cho biết việc kéo dài tới nay nên dùng hiện tại hoàn thành. That year là thời gian đã qua nên dùng quá khứ đơn started."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "present-perfect",
+      "prompt": "\"___ (have) you ever ___ (eat) Thai food?\" \"Yes, I ___ (have). I ___ (go) to Bangkok last year and ___ (eat) it every day.\"",
+      "gaps": [
+        [
+          "Have"
+        ],
+        [
+          "eaten"
+        ],
+        [
+          "have"
+        ],
+        [
+          "went"
+        ],
+        [
+          "ate"
+        ]
+      ],
+      "explanation": "Hỏi trải nghiệm dùng have + quá khứ phân từ. Có last year thì chuyển sang quá khứ đơn: went, ate."
     }
   ]
 }

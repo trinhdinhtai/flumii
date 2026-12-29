@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
       "prompt": "I ___ to school by bus.",
       "options": [
         "always go",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
       "prompt": "She ___ late for work.",
       "options": [
         "is never",
@@ -60,6 +64,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
       "prompt": "___ often do you play football?",
       "answers": [
         "How"
@@ -68,6 +74,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
       "prompt": "My father ___ meat.",
       "options": [
         "never eats",
@@ -80,6 +88,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
       "prompt": "We ___ at home on Sundays. (always, be)",
       "answers": [
         "are always"
@@ -88,6 +98,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
       "prompt": "I don't like coffee, so I ___ drink it. (tần suất 0%)",
       "answers": [
         "never"
@@ -96,6 +108,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
       "prompt": "Do you ___ at home?",
       "options": [
         "usually cook",
@@ -108,6 +122,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
       "prompt": "She ___ TV in the evening. (often, watch)",
       "answers": [
         "often watches"
@@ -116,6 +132,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
       "prompt": "Thỉnh thoảng tôi đi bộ đến trường.",
       "orders": [
         [
@@ -141,6 +159,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
       "prompt": "Anh ấy luôn rất bận.",
       "orders": [
         [
@@ -151,6 +171,445 @@
         ]
       ],
       "explanation": "Với to be, trạng từ đứng sau is."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
+      "prompt": "My mother ___ tired after work.",
+      "options": [
+        "is often",
+        "often",
+        "often be",
+        "does often"
+      ],
+      "answer": 0,
+      "explanation": "Tired là tính từ nên cần to be, và trạng từ đứng sau is."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
+      "prompt": "\"___ do you visit your grandparents?\" \"Twice a month.\"",
+      "options": [
+        "How often",
+        "How many",
+        "How much",
+        "What time"
+      ],
+      "answer": 0,
+      "explanation": "Twice a month nói về tần suất nên hỏi bằng how often."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
+      "prompt": "I have ___ to Japan.",
+      "options": [
+        "never been",
+        "been never",
+        "not never been",
+        "never be"
+      ],
+      "answer": 0,
+      "explanation": "Trạng từ đứng giữa trợ động từ have và động từ chính been."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "adverbs-of-frequency",
+      "prompt": "Chọn câu đúng để nói: Anh ấy không bao giờ đi muộn và luôn làm bài tập về nhà.",
+      "options": [
+        "He is never late and always does his homework.",
+        "He is never late and does always his homework.",
+        "He isn't never late and always does his homework.",
+        "He is never late and always do his homework."
+      ],
+      "answer": 0,
+      "explanation": "Trạng từ đứng sau is nhưng đứng trước động từ thường does. Never đã mang nghĩa phủ định nên không dùng isn't."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
+      "prompt": "I ___ eat fish, only once or twice a year. (tần suất khoảng 10%)",
+      "answers": [
+        "rarely",
+        "seldom",
+        "hardly ever",
+        "almost never"
+      ],
+      "explanation": "Hiếm khi là rarely. Seldom, hardly ever và almost never cũng mang nghĩa này."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
+      "prompt": "How often ___ your brother play tennis? (do)",
+      "answers": [
+        "does"
+      ],
+      "explanation": "Sau how often cần trợ động từ. Your brother là he nên dùng does."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
+      "prompt": "I ___ a tiger. (never, see, hiện tại hoàn thành)",
+      "answers": [
+        "have never seen"
+      ],
+      "explanation": "Trạng từ đứng giữa have và quá khứ phân từ seen."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
+      "prompt": "Cô ấy thường dậy sớm.",
+      "orders": [
+        [
+          "she",
+          "usually",
+          "gets up",
+          "early"
+        ],
+        [
+          "usually",
+          "she",
+          "gets up",
+          "early"
+        ]
+      ],
+      "explanation": "Usually đứng trước động từ thường, và cũng đứng được ở đầu câu."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
+      "prompt": "Bao lâu bạn nấu ăn một lần?",
+      "orders": [
+        [
+          "how often",
+          "do",
+          "you",
+          "cook"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Hỏi tần suất dùng how often, rồi tới trợ động từ do và chủ ngữ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
+      "prompt": "Họ không hay ăn ngoài.",
+      "orders": [
+        [
+          "they",
+          "don't",
+          "often",
+          "eat out"
+        ],
+        [
+          "they",
+          "don't",
+          "eat out",
+          "often"
+        ]
+      ],
+      "explanation": "Trạng từ thường đứng giữa trợ động từ don't và động từ chính eat. Often cũng đứng được ở cuối câu."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "adverbs-of-frequency",
+      "prompt": "Bố tôi luôn bận nên ông ấy hiếm khi nấu ăn.",
+      "orders": [
+        [
+          "my father",
+          "is",
+          "always",
+          "busy",
+          "so",
+          "he",
+          "rarely",
+          "cooks"
+        ]
+      ],
+      "explanation": "Always đứng sau to be, còn rarely đứng trước động từ thường cooks."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
+      "prompt": "We sometimes play chess after dinner.",
+      "correct": true,
+      "explanation": "Sometimes đứng trước động từ thường play là đúng."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
+      "prompt": "She drinks usually tea in the morning.",
+      "correct": false,
+      "corrections": [
+        "She usually drinks tea in the morning.",
+        "Usually she drinks tea in the morning.",
+        "In the morning she usually drinks tea."
+      ],
+      "explanation": "Trạng từ tần suất đứng trước động từ thường, không chen giữa drinks và tea."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
+      "prompt": "My room always is clean.",
+      "correct": false,
+      "corrections": [
+        "My room is always clean."
+      ],
+      "explanation": "Với to be, trạng từ đứng sau is."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
+      "prompt": "Sometimes I work at home.",
+      "correct": true,
+      "explanation": "Sometimes đứng được ở đầu câu."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "adverbs-of-frequency",
+      "prompt": "My father always is tired, but he goes never to bed early.",
+      "correct": false,
+      "corrections": [
+        "My father is always tired, but he never goes to bed early."
+      ],
+      "explanation": "Always đứng sau to be. Never đứng trước động từ thường goes."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
+      "prompt": "Ghép mức độ thường xuyên với trạng từ đúng.",
+      "pairs": [
+        {
+          "left": "100%",
+          "right": "always"
+        },
+        {
+          "left": "khoảng 50%",
+          "right": "sometimes"
+        },
+        {
+          "left": "khoảng 10%",
+          "right": "rarely"
+        },
+        {
+          "left": "0%",
+          "right": "never"
+        }
+      ],
+      "explanation": "Từ nhiều đến ít: always, sometimes, rarely, never."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "adverbs-of-frequency",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "She is",
+          "right": "never late."
+        },
+        {
+          "left": "He never",
+          "right": "drinks coffee."
+        },
+        {
+          "left": "They never",
+          "right": "drink coffee."
+        },
+        {
+          "left": "I have",
+          "right": "never seen the sea."
+        }
+      ],
+      "explanation": "Never đứng sau is và sau have, nhưng đứng trước động từ thường. He đi với drinks, they đi với drink."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "How often do you exercise?",
+          "right": "Every morning."
+        },
+        {
+          "left": "Are you often late?",
+          "right": "No, I'm never late."
+        },
+        {
+          "left": "Do you often eat out?",
+          "right": "No, I rarely eat out."
+        },
+        {
+          "left": "Does he usually walk to work?",
+          "right": "No, he usually drives."
+        }
+      ],
+      "explanation": "How often hỏi tần suất. Trong câu trả lời, trạng từ đứng sau to be và đứng trước động từ thường."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
+      "prompt": "I don't never drink beer.",
+      "answers": [
+        "I never drink beer.",
+        "I don't ever drink beer.",
+        "I don't drink beer."
+      ],
+      "explanation": "Never đã mang nghĩa phủ định nên không dùng thêm don't."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
+      "prompt": "How often your parents eat out?",
+      "answers": [
+        "How often do your parents eat out?"
+      ],
+      "explanation": "Sau how often cần trợ động từ. Your parents là they nên dùng do."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "adverbs-of-frequency",
+      "prompt": "How many times she goes to the gym?",
+      "answers": [
+        "How often does she go to the gym?",
+        "How many times does she go to the gym?"
+      ],
+      "explanation": "Hỏi tần suất dùng how often. Câu hỏi với she cần does, và goes trở về nguyên dạng go."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "adverbs-of-frequency",
+      "prompt": "I have seen never that film.",
+      "answers": [
+        "I have never seen that film."
+      ],
+      "explanation": "Trạng từ đứng giữa have và quá khứ phân từ seen."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
+      "prompt": "He is late for work.",
+      "instruction": "Thêm always vào câu.",
+      "answers": [
+        "He is always late for work."
+      ],
+      "explanation": "Với to be, trạng từ đứng sau is."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "adverbs-of-frequency",
+      "prompt": "I don't drink milk.",
+      "instruction": "Viết lại với never.",
+      "answers": [
+        "I never drink milk."
+      ],
+      "explanation": "Never đã mang nghĩa phủ định nên bỏ don't."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "adverbs-of-frequency",
+      "prompt": "She plays tennis twice a week.",
+      "instruction": "Đặt câu hỏi cho phần twice a week, bắt đầu bằng How often.",
+      "answers": [
+        "How often does she play tennis?"
+      ],
+      "explanation": "Sau how often là does, chủ ngữ, rồi động từ nguyên dạng play."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "adverbs-of-frequency",
+      "prompt": "Do you walk to school?",
+      "instruction": "Thêm usually vào câu, giữ nguyên dạng câu hỏi.",
+      "answers": [
+        "Do you usually walk to school?"
+      ],
+      "explanation": "Trong câu hỏi, trạng từ đứng sau chủ ngữ và trước động từ chính."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "adverbs-of-frequency",
+      "prompt": "I ___ (always, get) up at six. I ___ (usually, have) coffee, but I ___ (never, be) hungry in the morning.",
+      "gaps": [
+        [
+          "always get"
+        ],
+        [
+          "usually have"
+        ],
+        [
+          "am never"
+        ]
+      ],
+      "explanation": "Trạng từ đứng trước động từ thường get, have, nhưng đứng sau to be: am never."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "adverbs-of-frequency",
+      "prompt": "My brother ___ (often, work) at night, so he ___ (always, be) tired. He ___ (never, have) breakfast, and he ___ (rarely, see) his friends.",
+      "gaps": [
+        [
+          "often works"
+        ],
+        [
+          "is always"
+        ],
+        [
+          "never has"
+        ],
+        [
+          "rarely sees"
+        ]
+      ],
+      "explanation": "Trạng từ đứng trước động từ thường và đứng sau is. He đi với works, has, sees."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "adverbs-of-frequency",
+      "prompt": "\"How often ___ (do) Lan ___ (cook)?\" \"She ___ (usually, cook) on Sundays, but her husband ___ (never, cook).\"",
+      "gaps": [
+        [
+          "does"
+        ],
+        [
+          "cook"
+        ],
+        [
+          "usually cooks"
+        ],
+        [
+          "never cooks"
+        ]
+      ],
+      "explanation": "Câu hỏi với Lan dùng does, và động từ giữ nguyên dạng. Trong câu trả lời, trạng từ đứng trước cooks."
     }
   ]
 }

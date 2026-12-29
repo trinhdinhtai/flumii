@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "will",
       "prompt": "Someone is at the door. ___ open it.",
       "options": [
         "I'll",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "be-going-to",
       "prompt": "Look at those black clouds! It ___.",
       "options": [
         "is going to rain",
@@ -60,6 +64,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "be-going-to",
       "prompt": "Lan ___ study in Japan next year. She has a ticket already. (be going to)",
       "answers": [
         "is going to"
@@ -68,6 +74,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "will",
       "prompt": "I ___ you tonight.",
       "options": [
         "will call",
@@ -80,6 +88,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "will",
       "prompt": "I promise I ___ be late again. (will, phủ định)",
       "answers": [
         "won't",
@@ -89,6 +99,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "be-going-to",
       "prompt": "___ you going to buy a new phone? (be)",
       "answers": [
         "Are"
@@ -97,6 +109,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "be-going-to",
       "prompt": "We ___ Hue next month. The hotel is booked.",
       "options": [
         "are going to visit",
@@ -109,6 +123,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "will",
       "prompt": "I think our team ___ the match. (win, will)",
       "answers": [
         "will win"
@@ -117,6 +133,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "will",
       "prompt": "Ngày mai họ sẽ không đến.",
       "orders": [
         [
@@ -136,6 +154,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "be-going-to",
       "prompt": "Tối nay bạn định làm gì?",
       "orders": [
         [
@@ -149,6 +169,428 @@
       ],
       "end": "?",
       "explanation": "Từ để hỏi đứng đầu, rồi are đảo lên trước you."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "will",
+      "prompt": "Don't worry. I ___ tell anyone.",
+      "options": [
+        "won't",
+        "willn't",
+        "won't to",
+        "not will"
+      ],
+      "answer": 0,
+      "explanation": "Lời hứa dùng will. Phủ định của will viết tắt là won't, và sau đó không có to."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "be-going-to",
+      "prompt": "___ she going to sell her car?",
+      "options": [
+        "Is",
+        "Will",
+        "Does",
+        "Are"
+      ],
+      "answer": 0,
+      "explanation": "Đã có going to thì câu hỏi đưa am, is, are lên đầu. She đi với is."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "will",
+      "prompt": "\"Will they be here soon?\" \"Yes, they ___.\"",
+      "options": [
+        "will",
+        "are",
+        "do",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi dùng will nên trả lời ngắn cũng dùng will."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "be-going-to",
+      "prompt": "\"Why are you buying paint?\" \"___ paint my room this weekend.\"",
+      "options": [
+        "I'm going to",
+        "I'll",
+        "I going to",
+        "I'll to"
+      ],
+      "answer": 0,
+      "explanation": "Đang mua sơn tức là đã có kế hoạch từ trước nên dùng be going to, không dùng will."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "will",
+      "prompt": "That bag looks heavy. I ___ you. (help, will)",
+      "answers": [
+        "will help"
+      ],
+      "explanation": "Lời đề nghị ngay lúc nói dùng will + động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "be-going-to",
+      "prompt": "They are ___ to move to a new house next month. (go)",
+      "answers": [
+        "going"
+      ],
+      "explanation": "Kế hoạch đã có dùng are going to + động từ."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "be-going-to",
+      "prompt": "We ___ TV tonight. We're too tired. (watch, be going to, phủ định)",
+      "answers": [
+        "aren't going to watch"
+      ],
+      "explanation": "We đi với are. Phủ định thêm not sau are, rồi going to + động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "be-going-to",
+      "prompt": "Cô ấy định mua một chiếc ô tô.",
+      "orders": [
+        [
+          "she",
+          "is",
+          "going to",
+          "buy",
+          "a car"
+        ]
+      ],
+      "explanation": "Dự định dùng is going to + động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "will",
+      "prompt": "Tôi sẽ mở cửa sổ.",
+      "orders": [
+        [
+          "I",
+          "will",
+          "open",
+          "the window"
+        ]
+      ],
+      "explanation": "Will đứng trước động từ nguyên dạng open."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "will",
+      "prompt": "Ngày mai bạn sẽ gọi cho tôi chứ?",
+      "orders": [
+        [
+          "will",
+          "you",
+          "call",
+          "me tomorrow"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đưa will lên đầu, rồi tới chủ ngữ và động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "be-going-to",
+      "prompt": "Năm sau anh trai tôi không định học ở Hà Nội.",
+      "orders": [
+        [
+          "my brother",
+          "isn't",
+          "going to",
+          "study in Hanoi",
+          "next year"
+        ],
+        [
+          "next year",
+          "my brother",
+          "isn't",
+          "going to",
+          "study in Hanoi"
+        ]
+      ],
+      "explanation": "Phủ định của be going to thêm not sau is: isn't going to + động từ nguyên dạng."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "will",
+      "prompt": "You look cold. I'll make some coffee.",
+      "correct": true,
+      "explanation": "Lời đề nghị ngay lúc nói dùng will + động từ nguyên dạng."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "be-going-to",
+      "prompt": "We going to eat out tonight.",
+      "correct": false,
+      "corrections": [
+        "We are going to eat out tonight.",
+        "We are eating out tonight."
+      ],
+      "explanation": "Be going to cần am, is, are. We đi với are."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "will",
+      "prompt": "She will helps you tomorrow.",
+      "correct": false,
+      "corrections": [
+        "She will help you tomorrow."
+      ],
+      "explanation": "Sau will, động từ luôn ở nguyên dạng, kể cả với she."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "be-going-to",
+      "prompt": "Look! That glass is going to fall.",
+      "correct": true,
+      "explanation": "Có dấu hiệu nhìn thấy ngay trước mắt nên dùng be going to."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "be-going-to",
+      "prompt": "Are they going to selling their house?",
+      "correct": false,
+      "corrections": [
+        "Are they going to sell their house?",
+        "Are they selling their house?"
+      ],
+      "explanation": "Sau going to là động từ nguyên dạng: sell."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "will",
+      "prompt": "Ghép câu nói với câu đáp lại phù hợp.",
+      "pairs": [
+        {
+          "left": "The phone is ringing.",
+          "right": "I'll answer it."
+        },
+        {
+          "left": "This box is very heavy.",
+          "right": "I'll carry it for you."
+        },
+        {
+          "left": "I'm hungry.",
+          "right": "I'll make you a sandwich."
+        },
+        {
+          "left": "It's hot in here.",
+          "right": "I'll open the window."
+        }
+      ],
+      "explanation": "Quyết định và lời đề nghị ngay lúc nói đều dùng will."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "be-going-to",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Are you going to cook tonight?",
+          "right": "Yes, I am."
+        },
+        {
+          "left": "Will you help me?",
+          "right": "Yes, I will."
+        },
+        {
+          "left": "Is he going to come?",
+          "right": "No, he isn't."
+        },
+        {
+          "left": "Will it be cold?",
+          "right": "No, it won't."
+        }
+      ],
+      "explanation": "Hỏi bằng be going to thì trả lời bằng am, is, are. Hỏi bằng will thì trả lời bằng will."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "be-going-to",
+      "prompt": "Ghép dấu hiệu với dự đoán phù hợp.",
+      "pairs": [
+        {
+          "left": "Look at those clouds.",
+          "right": "It's going to rain."
+        },
+        {
+          "left": "He's driving too fast.",
+          "right": "He's going to have an accident."
+        },
+        {
+          "left": "She has a ticket to Japan.",
+          "right": "She's going to travel next week."
+        },
+        {
+          "left": "The children are very tired.",
+          "right": "They're going to fall asleep."
+        }
+      ],
+      "explanation": "Có dấu hiệu nhìn thấy hoặc kế hoạch đã có thì dùng be going to."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "will",
+      "prompt": "I will to help you with the report.",
+      "answers": [
+        "I will help you with the report."
+      ],
+      "explanation": "Sau will không có to."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "be-going-to",
+      "prompt": "Lan is going buy a new laptop.",
+      "answers": [
+        "Lan is going to buy a new laptop.",
+        "Lan is buying a new laptop."
+      ],
+      "explanation": "Be going to cần đủ cả to trước động từ."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "will",
+      "prompt": "What time you will come home?",
+      "answers": [
+        "What time will you come home?"
+      ],
+      "explanation": "Trong câu hỏi, will đảo lên trước chủ ngữ, kể cả khi có từ để hỏi."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "be-going-to",
+      "prompt": "They not going to invite him because they is angry.",
+      "answers": [
+        "They are not going to invite him because they are angry.",
+        "They are not inviting him because they are angry."
+      ],
+      "explanation": "Be going to cần am, is, are, và phủ định thêm not sau đó. They luôn đi với are."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "will",
+      "prompt": "I will tell him.",
+      "instruction": "Đổi sang câu phủ định.",
+      "answers": [
+        "I won't tell him."
+      ],
+      "explanation": "Phủ định của will là will not, viết tắt là won't."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "be-going-to",
+      "prompt": "He plans to learn Chinese.",
+      "instruction": "Giữ nguyên ý, dùng be going to thay cho plans to.",
+      "answers": [
+        "He is going to learn Chinese."
+      ],
+      "explanation": "Dự định đã có dùng be going to. He đi với is."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "be-going-to",
+      "prompt": "They are going to get married in May.",
+      "instruction": "Đặt câu hỏi cho phần in May, bắt đầu bằng When.",
+      "answers": [
+        "When are they going to get married?"
+      ],
+      "explanation": "Sau When, are đảo lên trước they, còn going to + động từ giữ nguyên."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "will",
+      "prompt": "I promise to call you tonight.",
+      "instruction": "Giữ nguyên ý, bắt đầu bằng I promise I và dùng will.",
+      "answers": [
+        "I promise I will call you tonight."
+      ],
+      "explanation": "Lời hứa dùng will + động từ nguyên dạng, không có to."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "will",
+      "prompt": "I promise I ___ (be, will) careful. I ___ (drive, will, phủ định) fast, and I ___ (call, will) you tonight.",
+      "gaps": [
+        [
+          "will be"
+        ],
+        [
+          "won't drive"
+        ],
+        [
+          "will call"
+        ]
+      ],
+      "explanation": "Cả ba đều là lời hứa nên dùng will. Phủ định là won't, và sau will luôn là động từ nguyên dạng."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "be-going-to",
+      "prompt": "\"What ___ (be) you going to do this summer?\" \"We ___ (visit, be going to) my aunt in Hue. My brother ___ (come, be going to, phủ định) with us. He's too busy.\"",
+      "gaps": [
+        [
+          "are"
+        ],
+        [
+          "are going to visit"
+        ],
+        [
+          "isn't going to come"
+        ]
+      ],
+      "explanation": "Đây là kế hoạch đã có. You và we đi với are, my brother đi với is, và phủ định thêm not sau is."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "will",
+      "prompt": "\"Look at the sky! It ___ (rain, be going to), and I don't have an umbrella.\" \"Don't worry. I ___ (give, will) you mine. I think the rain ___ (stop, will) soon.\"",
+      "gaps": [
+        [
+          "is going to rain"
+        ],
+        [
+          "will give"
+        ],
+        [
+          "will stop"
+        ]
+      ],
+      "explanation": "Có dấu hiệu nhìn thấy thì dùng be going to. Lời đề nghị ngay lúc nói và dự đoán sau I think thì dùng will."
     }
   ]
 }
