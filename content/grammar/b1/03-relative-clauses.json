@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "relative-clauses",
       "prompt": "The man ___ repaired our car is my uncle.",
       "options": [
         "who",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "relative-clauses",
       "prompt": "The keys ___ are on the table are mine. (who, which)",
       "answers": [
         "which"
@@ -56,6 +60,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "relative-clauses",
       "prompt": "I have a friend ___ mother is a singer.",
       "options": [
         "whose",
@@ -68,6 +74,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "relative-clauses",
       "prompt": "This is the book that I ___ yesterday.",
       "options": [
         "bought",
@@ -80,6 +88,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "relative-clauses",
       "prompt": "That is the café ___ we first met. (đại từ quan hệ chỉ nơi chốn)",
       "answers": [
         "where"
@@ -88,6 +98,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "relative-clauses",
       "prompt": "Hue, ___ is famous for its food, is in central Vietnam.",
       "options": [
         "which",
@@ -100,6 +112,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "relative-clauses",
       "prompt": "Mr Nam, ___ is 70 years old, swims every day. (who, that)",
       "answers": [
         "who"
@@ -108,6 +122,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "relative-clauses",
       "prompt": "The students ___ names are on this list can go in. (đại từ quan hệ chỉ sở hữu)",
       "answers": [
         "whose"
@@ -116,6 +132,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "relative-clauses",
       "prompt": "Bộ phim mà tôi xem tối qua rất hay.",
       "orders": [
         [
@@ -132,6 +150,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "relative-clauses",
       "prompt": "Đây là ngôi nhà nơi tôi sinh ra.",
       "orders": [
         [
@@ -144,6 +164,422 @@
         ]
       ],
       "explanation": "Where đứng sau the house, theo sau là chủ ngữ và động từ."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "relative-clauses",
+      "prompt": "The bus ___ goes to the airport is late.",
+      "options": [
+        "which",
+        "who",
+        "whose",
+        "where"
+      ],
+      "answer": 0,
+      "explanation": "The bus là vật và làm chủ ngữ của goes nên dùng which."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "relative-clauses",
+      "prompt": "This is the shop ___ I buy my clothes.",
+      "options": [
+        "where",
+        "which",
+        "who",
+        "whose"
+      ],
+      "answer": 0,
+      "explanation": "Sau chỗ trống là mệnh đề đủ chủ ngữ, động từ và tân ngữ, nói về nơi chốn, nên dùng where."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "relative-clauses",
+      "prompt": "Chọn câu viết đúng dấu phẩy.",
+      "options": [
+        "My father, who is sixty, still works.",
+        "My father who is sixty still works.",
+        "My father, who is sixty still works.",
+        "My father who is sixty, still works."
+      ],
+      "answer": 0,
+      "explanation": "Ai cũng biết my father là ai nên mệnh đề chỉ thêm thông tin, phải đặt giữa hai dấu phẩy."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "relative-clauses",
+      "prompt": "Chọn câu đúng để nói: Trong lớp, chỉ những học sinh đỗ kỳ thi là vui.",
+      "options": [
+        "The students who passed the exam were happy.",
+        "The students, who passed the exam, were happy.",
+        "The students passed the exam were happy.",
+        "The students which passed the exam were happy."
+      ],
+      "answer": 0,
+      "explanation": "Mệnh đề cho biết là những học sinh nào nên không có dấu phẩy. Có hai dấu phẩy thì câu nghĩa là tất cả học sinh đều đỗ và đều vui."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "relative-clauses",
+      "prompt": "The woman ___ teaches us English is Australian. (who, which)",
+      "answers": [
+        "who"
+      ],
+      "explanation": "The woman là người nên dùng who."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "relative-clauses",
+      "prompt": "That's the cat ___ tail is very short. (which, whose)",
+      "answers": [
+        "whose"
+      ],
+      "explanation": "Đuôi của con mèo là sở hữu nên dùng whose, ngay sau là danh từ tail."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "relative-clauses",
+      "prompt": "The hotel ___ has a big pool is full this week. (where, which)",
+      "answers": [
+        "which"
+      ],
+      "explanation": "The hotel làm chủ ngữ của has nên dùng which. Where chỉ dùng khi sau nó đã có đủ chủ ngữ và động từ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "relative-clauses",
+      "prompt": "Cô gái gọi cho bạn là em gái tôi.",
+      "orders": [
+        [
+          "the girl",
+          "who",
+          "called",
+          "you",
+          "is my sister"
+        ]
+      ],
+      "explanation": "Mệnh đề who called you đứng ngay sau the girl để nói rõ là cô gái nào."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "relative-clauses",
+      "prompt": "Cái áo mẹ tặng tôi rộng quá.",
+      "orders": [
+        [
+          "the shirt",
+          "my mother",
+          "gave me",
+          "is",
+          "too big"
+        ]
+      ],
+      "explanation": "The shirt là tân ngữ của gave nên bỏ được that. Chủ ngữ my mother đứng ngay sau the shirt."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "relative-clauses",
+      "prompt": "Tôi có một người bạn có nhà gần biển.",
+      "orders": [
+        [
+          "I",
+          "have",
+          "a friend",
+          "whose",
+          "house",
+          "is near the sea"
+        ]
+      ],
+      "explanation": "Nhà của người bạn là sở hữu: whose + danh từ house."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "relative-clauses",
+      "prompt": "Nhà hàng nơi chúng tôi ăn tối hôm qua không đắt.",
+      "orders": [
+        [
+          "the restaurant",
+          "where",
+          "we",
+          "had dinner last night",
+          "wasn't",
+          "expensive"
+        ]
+      ],
+      "explanation": "Mệnh đề bắt đầu bằng where đứng ngay sau the restaurant, rồi mới tới động từ chính wasn't."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "relative-clauses",
+      "prompt": "The man who lives upstairs is a musician.",
+      "correct": true,
+      "explanation": "The man là người và làm chủ ngữ của lives nên dùng who."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "relative-clauses",
+      "prompt": "I know a girl which speaks four languages.",
+      "correct": false,
+      "corrections": [
+        "I know a girl who speaks four languages.",
+        "I know a girl that speaks four languages."
+      ],
+      "explanation": "A girl là người nên dùng who; that cũng dùng được cho người."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "relative-clauses",
+      "prompt": "The phone who I want is very expensive.",
+      "correct": false,
+      "corrections": [
+        "The phone which I want is very expensive.",
+        "The phone that I want is very expensive.",
+        "The phone I want is very expensive."
+      ],
+      "explanation": "The phone là vật nên dùng which hoặc that. Nó là tân ngữ của want nên cũng có thể bỏ đại từ."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "relative-clauses",
+      "prompt": "The cake you made was delicious.",
+      "correct": true,
+      "explanation": "The cake là tân ngữ của made nên bỏ được which hoặc that."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "relative-clauses",
+      "prompt": "She works for a company who its office is in Da Nang.",
+      "correct": false,
+      "corrections": [
+        "She works for a company whose office is in Da Nang."
+      ],
+      "explanation": "Sở hữu dùng whose, kể cả với vật. Whose đã thay cho its nên không viết who its."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "relative-clauses",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "A doctor is a person",
+          "right": "who helps sick people."
+        },
+        {
+          "left": "A bakery is a place",
+          "right": "where you can buy bread."
+        },
+        {
+          "left": "A fridge is a machine",
+          "right": "which keeps food cold."
+        }
+      ],
+      "explanation": "Người dùng who, nơi chốn dùng where, vật dùng which."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "relative-clauses",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "That's the boy",
+          "right": "whose bike was stolen."
+        },
+        {
+          "left": "This is the key",
+          "right": "which opens the front door."
+        },
+        {
+          "left": "This is the park",
+          "right": "where I walk my dog."
+        }
+      ],
+      "explanation": "Xe của cậu bé là sở hữu nên dùng whose, chìa khoá là vật nên dùng which, công viên là nơi chốn nên dùng where."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "relative-clauses",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "The people who live next door",
+          "right": "are very friendly."
+        },
+        {
+          "left": "The bag which is on the chair",
+          "right": "is made of leather."
+        },
+        {
+          "left": "The café where we had lunch",
+          "right": "was full of tourists."
+        },
+        {
+          "left": "The man whose car you hit",
+          "right": "wants to talk to you."
+        }
+      ],
+      "explanation": "Động từ chính đứng sau mệnh đề quan hệ và chia theo danh từ đứng đầu câu, như the people are, the man wants."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "relative-clauses",
+      "prompt": "The people which work here are very helpful.",
+      "answers": [
+        "The people who work here are very helpful.",
+        "The people that work here are very helpful.",
+        "The people working here are very helpful."
+      ],
+      "explanation": "The people là người nên dùng who hoặc that, không dùng which."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "relative-clauses",
+      "prompt": "This is the film that I told you about it.",
+      "answers": [
+        "This is the film that I told you about.",
+        "This is the film which I told you about.",
+        "This is the film I told you about.",
+        "This is the film about which I told you."
+      ],
+      "explanation": "That đã thay cho the film nên không lặp lại it."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "relative-clauses",
+      "prompt": "The man who his wife is a nurse lives near us.",
+      "answers": [
+        "The man whose wife is a nurse lives near us."
+      ],
+      "explanation": "Vợ của người đàn ông là sở hữu nên dùng whose, không viết who his."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "relative-clauses",
+      "prompt": "The city where I visited last year is very beautiful.",
+      "answers": [
+        "The city which I visited last year is very beautiful.",
+        "The city that I visited last year is very beautiful.",
+        "The city I visited last year is very beautiful."
+      ],
+      "explanation": "The city là tân ngữ của visited nên dùng which, that hoặc bỏ đại từ. Where chỉ dùng khi mệnh đề sau nó đã đủ ý."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "relative-clauses",
+      "prompt": "The man is my teacher. He is wearing a hat.",
+      "instruction": "Nối thành một câu, bắt đầu bằng The man who is wearing.",
+      "answers": [
+        "The man who is wearing a hat is my teacher."
+      ],
+      "explanation": "Who thay cho he. Mệnh đề quan hệ đứng ngay sau the man, rồi tới động từ chính is."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "relative-clauses",
+      "prompt": "I met a woman. Her son is a pilot.",
+      "instruction": "Nối thành một câu, dùng whose.",
+      "answers": [
+        "I met a woman whose son is a pilot."
+      ],
+      "explanation": "Whose thay cho her và đứng ngay trước danh từ son."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "relative-clauses",
+      "prompt": "That is the market. We buy fresh fish there.",
+      "instruction": "Nối thành một câu, bắt đầu bằng That is và dùng where.",
+      "answers": [
+        "That is the market where we buy fresh fish."
+      ],
+      "explanation": "Where thay cho there, nên bỏ there đi."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "relative-clauses",
+      "prompt": "The photos were beautiful. You took them in Hue.",
+      "instruction": "Nối thành một câu, bắt đầu bằng The photos which.",
+      "answers": [
+        "The photos which you took in Hue were beautiful."
+      ],
+      "explanation": "Which thay cho them nên bỏ them đi. Động từ chính were đứng sau mệnh đề quan hệ."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "relative-clauses",
+      "prompt": "This is a photo of the street ___ (where, which) I grew up. The man ___ (who, which) is standing by the tree is my uncle. The car ___ (who, which) is behind him was very old.",
+      "gaps": [
+        [
+          "where"
+        ],
+        [
+          "who"
+        ],
+        [
+          "which"
+        ]
+      ],
+      "explanation": "The street là nơi chốn và I grew up đã đủ ý nên dùng where. Người dùng who, vật dùng which."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "relative-clauses",
+      "prompt": "Mrs Lan, ___ (who, that) lives opposite us, has a son ___ (who, whose) hobby is cooking. He often gives us cakes ___ (which, where) he makes himself.",
+      "gaps": [
+        [
+          "who"
+        ],
+        [
+          "whose"
+        ],
+        [
+          "which"
+        ]
+      ],
+      "explanation": "Giữa hai dấu phẩy không dùng that. Sở thích của con trai là sở hữu nên dùng whose. Cakes là vật nên dùng which."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "relative-clauses",
+      "prompt": "The office ___ (where, which) I work is small, but it has a kitchen ___ (where, which) is always clean. The people ___ (who, whose) desks are near mine are friendly.",
+      "gaps": [
+        [
+          "where"
+        ],
+        [
+          "which"
+        ],
+        [
+          "whose"
+        ]
+      ],
+      "explanation": "I work đã đủ chủ ngữ và động từ nên dùng where. A kitchen làm chủ ngữ của is nên dùng which. Sau chỗ trống cuối là danh từ desks nên dùng whose."
     }
   ]
 }

@@ -32,6 +32,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
       "prompt": "She has worked all day. She ___ be tired.",
       "options": [
         "must",
@@ -44,6 +46,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
       "prompt": "He has just had a big lunch. He ___ be hungry.",
       "options": [
         "can't",
@@ -56,6 +60,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
       "prompt": "The ground is wet. It must ___ last night. (rain)",
       "answers": [
         "have rained",
@@ -65,6 +71,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
       "prompt": "The house is dark. They might ___ to bed already.",
       "options": [
         "have gone",
@@ -77,6 +85,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
       "prompt": "Listen to that music! The neighbours must ___ a party. (have, việc đang diễn ra)",
       "answers": [
         "be having"
@@ -85,6 +95,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
       "prompt": "I'm not sure where Nam is. He ___ at work.",
       "options": [
         "might be",
@@ -97,6 +109,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
       "prompt": "I can't find my phone. I must ___ it on the bus. (leave)",
       "answers": [
         "have left"
@@ -105,6 +119,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
       "prompt": "That man looks like Tom, but it ___ be him. Tom is in Japan now. (gần như chắc chắn sai)",
       "answers": [
         "can't",
@@ -116,6 +132,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
       "prompt": "Chắc hẳn cô ấy đã quên cuộc hẹn.",
       "orders": [
         [
@@ -130,6 +148,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
       "prompt": "Không thể nào họ đã đọc hết cuốn sách.",
       "orders": [
         [
@@ -141,6 +161,427 @@
         ]
       ],
       "explanation": "Không thể nào đã là can't have + quá khứ phân từ."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
+      "prompt": "There's no light in her room, and she isn't answering. She ___ be asleep.",
+      "options": [
+        "must",
+        "mustn't",
+        "can",
+        "must to"
+      ],
+      "answer": 0,
+      "explanation": "Có căn cứ rõ nên gần như chắc chắn đúng: must + động từ nguyên dạng, không có to."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
+      "prompt": "That ___ be Mai's bike. Hers is blue, and this one is red.",
+      "options": [
+        "can't",
+        "mustn't",
+        "must",
+        "might to"
+      ],
+      "answer": 0,
+      "explanation": "Màu xe khác nhau nên gần như chắc chắn sai: dùng can't."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
+      "prompt": "Someone ___ my umbrella. It was here this morning.",
+      "options": [
+        "must have taken",
+        "must took",
+        "must has taken",
+        "mustn't have taken"
+      ],
+      "answer": 0,
+      "explanation": "Suy đoán về quá khứ dùng must have + quá khứ phân từ. Have giữ nguyên với mọi chủ ngữ."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "modals-of-deduction",
+      "prompt": "Chọn câu đúng để nói: Không thể nào anh ấy đã quên sinh nhật bạn.",
+      "options": [
+        "He can't have forgotten your birthday.",
+        "He mustn't have forgotten your birthday.",
+        "He can't forgot your birthday.",
+        "He might not have forgotten your birthday."
+      ],
+      "answer": 0,
+      "explanation": "Không thể nào đã là can't have + quá khứ phân từ. Might not have chỉ có nghĩa là có lẽ đã không."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
+      "prompt": "Your grandmother is 98? She must ___ a lot of stories. (know)",
+      "answers": [
+        "know"
+      ],
+      "explanation": "Suy đoán về hiện tại: sau must là động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
+      "prompt": "Ask Lan. She might ___ a map in her car. (have)",
+      "answers": [
+        "have"
+      ],
+      "explanation": "Suy đoán về hiện tại: sau might là động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
+      "prompt": "Don't call him now. He might ___. (sleep, việc đang diễn ra)",
+      "answers": [
+        "be sleeping"
+      ],
+      "explanation": "Suy đoán việc đang diễn ra dùng might be + động từ-ing."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
+      "prompt": "Chắc hẳn bạn rất đói.",
+      "orders": [
+        [
+          "you",
+          "must",
+          "be",
+          "very hungry"
+        ]
+      ],
+      "explanation": "Chắc hẳn là must + động từ nguyên dạng be."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
+      "prompt": "Có lẽ họ đã lỡ chuyến bay.",
+      "orders": [
+        [
+          "they",
+          "might",
+          "have",
+          "missed",
+          "their flight"
+        ]
+      ],
+      "explanation": "Có lẽ đã là might have + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
+      "prompt": "Có lẽ tối nay cô ấy không đến.",
+      "orders": [
+        [
+          "she",
+          "might",
+          "not",
+          "come",
+          "tonight"
+        ],
+        [
+          "tonight",
+          "she",
+          "might",
+          "not",
+          "come"
+        ]
+      ],
+      "explanation": "Có thể là không thì dùng might not + động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "modals-of-deduction",
+      "prompt": "Có lẽ Nam đã không nhận được tin nhắn của tôi.",
+      "orders": [
+        [
+          "Nam",
+          "might",
+          "not",
+          "have",
+          "received",
+          "my message"
+        ]
+      ],
+      "explanation": "Phủ định của suy đoán về quá khứ: might not + have + quá khứ phân từ."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
+      "prompt": "He isn't answering his phone. He might be busy.",
+      "correct": true,
+      "explanation": "Không chắc chắn, chỉ là một khả năng, nên dùng might + be."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
+      "prompt": "This must is the right address.",
+      "correct": false,
+      "corrections": [
+        "This must be the right address.",
+        "This is the right address."
+      ],
+      "explanation": "Sau must là động từ nguyên dạng be, không phải is."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
+      "prompt": "She can't to be at school. It's Sunday.",
+      "correct": false,
+      "corrections": [
+        "She can't be at school. It's Sunday."
+      ],
+      "explanation": "Sau can't là động từ nguyên dạng, không có to."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
+      "prompt": "They could have taken the wrong bus.",
+      "correct": true,
+      "explanation": "Could have + quá khứ phân từ nói một khả năng đã xảy ra."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "modals-of-deduction",
+      "prompt": "Nobody answered the door. They must went out.",
+      "correct": false,
+      "corrections": [
+        "Nobody answered the door. They must have gone out.",
+        "Nobody answered the door. They must have been out.",
+        "Nobody answered the door. They must be out."
+      ],
+      "explanation": "Suy đoán về quá khứ cần must have + quá khứ phân từ gone, không phải went."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
+      "prompt": "Ghép mỗi dấu hiệu với điều suy ra được.",
+      "pairs": [
+        {
+          "left": "She's yawning.",
+          "right": "She must be tired."
+        },
+        {
+          "left": "He's eating his third sandwich.",
+          "right": "He must be hungry."
+        },
+        {
+          "left": "They're wearing coats indoors.",
+          "right": "They must be cold."
+        }
+      ],
+      "explanation": "Có dấu hiệu rõ nên suy đoán gần như chắc chắn bằng must be."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "modals-of-deduction",
+      "prompt": "Ghép mỗi câu với nghĩa của nó.",
+      "pairs": [
+        {
+          "left": "He must be at home.",
+          "right": "Chắc hẳn anh ấy đang ở nhà."
+        },
+        {
+          "left": "He might be at home.",
+          "right": "Có lẽ anh ấy đang ở nhà."
+        },
+        {
+          "left": "He can't be at home.",
+          "right": "Không thể nào anh ấy đang ở nhà."
+        },
+        {
+          "left": "He might not be at home.",
+          "right": "Có lẽ anh ấy không ở nhà."
+        }
+      ],
+      "explanation": "Must là gần như chắc chắn đúng, can't là gần như chắc chắn sai, might là có lẽ và might not là có lẽ không."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
+      "prompt": "Ghép mỗi dấu hiệu với việc chắc hẳn đã xảy ra.",
+      "pairs": [
+        {
+          "left": "The plate is empty.",
+          "right": "Someone must have eaten the cake."
+        },
+        {
+          "left": "Everyone is laughing.",
+          "right": "Someone must have told a joke."
+        },
+        {
+          "left": "The bus stop is empty now.",
+          "right": "The bus must have left."
+        },
+        {
+          "left": "The front door is open.",
+          "right": "I must have forgotten to lock it."
+        }
+      ],
+      "explanation": "Nhìn dấu hiệu bây giờ để đoán việc đã xảy ra thì dùng must have + quá khứ phân từ."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
+      "prompt": "She might to be ill.",
+      "answers": [
+        "She might be ill."
+      ],
+      "explanation": "Sau might là động từ nguyên dạng, không có to."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
+      "prompt": "He might have ate all the biscuits.",
+      "answers": [
+        "He might have eaten all the biscuits."
+      ],
+      "explanation": "Sau have là quá khứ phân từ eaten, không phải ate."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "modals-of-deduction",
+      "prompt": "It mustn't be Tuesday today. Yesterday was Sunday.",
+      "answers": [
+        "It can't be Tuesday today. Yesterday was Sunday.",
+        "It couldn't be Tuesday today. Yesterday was Sunday.",
+        "It must be Monday today. Yesterday was Sunday."
+      ],
+      "explanation": "Gần như chắc chắn sai thì dùng can't, không dùng mustn't. Mustn't nghĩa là cấm."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "modals-of-deduction",
+      "prompt": "The car isn't outside. Dad must drove to work this morning.",
+      "answers": [
+        "The car isn't outside. Dad must have driven to work this morning."
+      ],
+      "explanation": "Suy đoán về việc đã qua dùng must have + quá khứ phân từ driven."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
+      "prompt": "I'm sure she is at the office.",
+      "instruction": "Viết lại suy đoán, bắt đầu bằng She must.",
+      "answers": [
+        "She must be at the office."
+      ],
+      "explanation": "Gần như chắc chắn đúng ở hiện tại: must + động từ nguyên dạng."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "modals-of-deduction",
+      "prompt": "I'm sure he didn't see us.",
+      "instruction": "Viết lại suy đoán, bắt đầu bằng He can't.",
+      "answers": [
+        "He can't have seen us."
+      ],
+      "explanation": "Gần như chắc chắn việc đã không xảy ra: can't have + quá khứ phân từ."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "modals-of-deduction",
+      "prompt": "Maybe they went to the wrong room.",
+      "instruction": "Viết lại suy đoán, bắt đầu bằng They might.",
+      "answers": [
+        "They might have gone to the wrong room."
+      ],
+      "explanation": "Có lẽ việc đã xảy ra: might have + quá khứ phân từ gone."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "modals-of-deduction",
+      "prompt": "Perhaps she is studying in the library.",
+      "instruction": "Viết lại suy đoán, bắt đầu bằng She might.",
+      "answers": [
+        "She might be studying in the library."
+      ],
+      "explanation": "Có lẽ việc đang diễn ra: might be + động từ-ing."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "modals-of-deduction",
+      "prompt": "\"Whose coat is this?\" \"It ___ (must, can't) be Ba's. He's very tall, and this coat is tiny. It ___ (must, can't) be Mai's. Her name is in it. She must ___ (leave) it here yesterday.\"",
+      "gaps": [
+        [
+          "can't"
+        ],
+        [
+          "must"
+        ],
+        [
+          "have left"
+        ]
+      ],
+      "explanation": "Áo quá nhỏ so với Ba nên dùng can't. Có tên Mai nên dùng must. Yesterday là việc đã qua nên dùng must have + quá khứ phân từ."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "modals-of-deduction",
+      "prompt": "The kitchen window is broken, and there's a ball on the floor. The boys next door must ___ (break) it. They ___ (can, phủ định) be at school, because I can hear them. They must ___ (hide, việc đang diễn ra) in the garden.",
+      "gaps": [
+        [
+          "have broken"
+        ],
+        [
+          "can't",
+          "couldn't"
+        ],
+        [
+          "be hiding"
+        ]
+      ],
+      "explanation": "Việc đã qua dùng must have + quá khứ phân từ. Gần như chắc chắn sai thì dùng can't. Việc đang diễn ra dùng must be + động từ-ing."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "modals-of-deduction",
+      "prompt": "It's eight o'clock, and Linh isn't here. She might ___ (miss) the seven o'clock bus, or she might ___ (wait, việc đang diễn ra) for her brother. She can't ___ (forget) the party, because I called her this morning.",
+      "gaps": [
+        [
+          "have missed"
+        ],
+        [
+          "be waiting"
+        ],
+        [
+          "have forgotten"
+        ]
+      ],
+      "explanation": "Chuyến bảy giờ đã đi rồi nên dùng might have + quá khứ phân từ. Việc đang diễn ra dùng be + động từ-ing. Không thể nào đã quên là can't have forgotten."
     }
   ]
 }
