@@ -22,6 +22,7 @@ import {
   type GrammarAnswered,
   type GrammarChoiceAnswered,
   type GrammarClozeAnswered,
+  type GrammarMatchingAnswered,
   type GrammarTypedAnswered,
   type GrammarOrderAnswered,
   type GrammarExerciseToDo,
@@ -40,6 +41,7 @@ type GapExercise = Extract<GrammarExerciseToDo, { kind: "gap" }>;
 type SentenceExercise = Extract<GrammarExerciseToDo, { kind: "correction" | "rewrite" }>;
 type OrderExercise = Extract<GrammarExerciseToDo, { kind: "order" }>;
 type ClozeExercise = Extract<GrammarExerciseToDo, { kind: "cloze" }>;
+type MatchingExercise = Extract<GrammarExerciseToDo, { kind: "matching" }>;
 
 /**
  * A Grammar Run: one exercise at a time, from the first not answered. Each
@@ -134,6 +136,7 @@ function withAnswer(exercise: GrammarExerciseToDo, answered: GrammarAnswered): G
   if (exercise.kind === "order" && "orders" in answered) return { ...exercise, answered };
   if ((exercise.kind === "gap" || isSentence(exercise)) && "answers" in answered) return { ...exercise, answered };
   if (exercise.kind === "cloze" && "gaps" in answered) return { ...exercise, answered };
+  if (exercise.kind === "matching" && "pairs" in answered) return { ...exercise, answered };
   if (exercise.kind === "choice" && "chosen" in answered) return { ...exercise, answered };
   return exercise;
 }
@@ -207,6 +210,9 @@ function ExerciseView({
       {exercise.kind === "cloze" && (
         <ClozeFields exercise={exercise} pending={pending} onAnswer={(texts) => onAnswer({ kind: "cloze", texts })} />
       )}
+      {exercise.kind === "matching" && !exercise.answered && (
+        <MatchingBoard exercise={exercise} pending={pending} onAnswer={(matches) => onAnswer({ kind: "matching", matches })} />
+      )}
 
       <div aria-live="polite" className="flex flex-col gap-4">
         {error && <p className="text-sm text-destructive">{error}</p>}
@@ -225,6 +231,11 @@ function ExerciseView({
         {exercise.kind === "cloze" && exercise.answered && (
           <Feedback answered={exercise.answered} details={<GapResults answered={exercise.answered} />}>
             {clozeVerdict(exercise.answered)}
+          </Feedback>
+        )}
+        {exercise.kind === "matching" && exercise.answered && (
+          <Feedback answered={exercise.answered} details={<PairResults answered={exercise.answered} />}>
+            {matchingVerdict(exercise.answered)}
           </Feedback>
         )}
       </div>
@@ -585,6 +596,138 @@ function OrderBoard({
   );
 }
 
+/** A half of a matching exercise, as an index into those on its side. */
+type Half = { side: "left" | "right"; at: number };
+
+/**
+ * Where a Learner puts the halves of a matching exercise together: a tap on
+ * a half chooses it, then a tap on one across matches the two, whatever
+ * either was matched with. A tap on a matched half alone parts it again.
+ * The halves of a pair have the same number. Once every half is matched the
+ * focus goes to the button that checks, so Enter does, while on a half it
+ * parts the pair; once answered, PairResults takes its place.
+ */
+function MatchingBoard({
+  exercise,
+  pending,
+  onAnswer,
+}: {
+  exercise: MatchingExercise;
+  pending: boolean;
+  onAnswer: (matches: number[]) => void;
+}) {
+  const { lefts, rights } = exercise;
+  // For each left half, the right one matched with it.
+  const [matches, setMatches] = useState<(number | null)[]>(() => lefts.map(() => null));
+  const [chosen, setChosen] = useState<Half | null>(null);
+  const done = matches.filter((match) => match !== null);
+  const ready = done.length === lefts.length;
+  const check = ready && !pending ? () => onAnswer(done) : null;
+  useEnterToCheck(check);
+  const form = useRef<HTMLFormElement>(null);
+  useEffect(() => {
+    if (ready) form.current?.querySelector<HTMLButtonElement>("button[type=submit]")?.focus();
+  }, [ready]);
+
+  const tap = ({ side, at }: Half) => {
+    const matched = side === "left" ? matches[at] !== null : matches.includes(at);
+    if (chosen && chosen.side !== side) {
+      const [left, right] = side === "left" ? [at, chosen.at] : [chosen.at, at];
+      setMatches((all) => all.map((match, i) => (i === left ? right : match === right ? null : match)));
+      setChosen(null);
+    } else if (matched) {
+      setMatches((all) => all.map((match, i) => ((side === "left" ? i : match) === at ? null : match)));
+      setChosen(null);
+    } else {
+      setChosen(chosen?.at === at ? null : { side, at });
+    }
+  };
+
+  const column = (side: Half["side"], label: string, texts: string[]) => (
+    <ul className="flex min-w-0 flex-col gap-2.5" aria-label={label}>
+      {texts.map((text, at) => {
+        const left = side === "left" ? at : matches.indexOf(at);
+        const partner = side === "left" ? matches[at] : left === -1 ? null : left;
+        const isChosen = chosen?.side === side && chosen.at === at;
+        return (
+          <li key={at} className="flex flex-1">
+            <Button
+              type="button"
+              variant="outline"
+              disabled={pending}
+              aria-pressed={isChosen}
+              onClick={() => tap({ side, at })}
+              className={cn(
+                "h-auto min-h-12 w-full justify-start gap-2.5 rounded-xl px-3 py-2.5 text-left text-base font-normal whitespace-normal disabled:opacity-100",
+                partner !== null && "border-primary/50 bg-primary/5 dark:border-primary/50 dark:bg-primary/5",
+                isChosen && "border-primary bg-primary/10 ring-2 ring-primary/40 dark:border-primary dark:bg-primary/10",
+              )}
+            >
+              <span
+                aria-hidden
+                className={cn(
+                  "flex size-6 shrink-0 items-center justify-center rounded-md bg-muted text-sm font-medium text-muted-foreground tabular-nums",
+                  partner !== null && "bg-primary text-primary-foreground",
+                )}
+              >
+                {left === -1 ? "" : left + 1}
+              </span>
+              <span className="min-w-0 flex-1 wrap-break-word">{text}</span>
+              {partner !== null && (
+                <span className="sr-only">{`(đã ghép với "${(side === "left" ? rights : lefts)[partner]}")`}</span>
+              )}
+            </Button>
+          </li>
+        );
+      })}
+    </ul>
+  );
+
+  return (
+    <form
+      ref={form}
+      className="flex flex-col gap-5"
+      onSubmit={(event) => {
+        event.preventDefault();
+        check?.();
+      }}
+    >
+      <p className="text-sm text-muted-foreground">
+        Chọn một vế rồi chọn vế đi với nó ở cột bên kia. Chọn lại vế đã ghép để bỏ ghép.
+      </p>
+      <div className="grid grid-cols-2 gap-3">
+        {column("left", "Vế trái", lefts)}
+        {column("right", "Vế phải", rights)}
+      </div>
+      <div className="flex items-center justify-between gap-3">
+        <p aria-live="polite" className="text-sm text-muted-foreground tabular-nums">
+          Đã ghép {done.length}/{lefts.length} cặp
+        </p>
+        <CheckButton ready={ready} pending={pending} />
+      </div>
+    </form>
+  );
+}
+
+/** How each pair a Learner matched went: the two halves, and the right one that goes with the left when wrong. */
+function PairResults({ answered }: { answered: GrammarMatchingAnswered }) {
+  return (
+    <ol className="flex flex-col gap-2" aria-label="Kết quả từng cặp">
+      {answered.pairs.map(({ left, given, right, answer }, i) => (
+        <ResultItem key={i} right={right}>
+          <span className="sr-only">{right ? "Đúng: " : "Chưa đúng, bạn ghép: "}</span>
+          {left} <span className={cn(right ? "font-medium" : "text-destructive line-through")}>{given}</span>
+          {!right && (
+            <span className="block">
+              Cặp đúng: {left} <span className="font-medium">{answer}</span>
+            </span>
+          )}
+        </ResultItem>
+      ))}
+    </ol>
+  );
+}
+
 /**
  * The text of a cloze exercise, each gap a numbered field in its place.
  * Enter goes to the next gap still blank, and checks once there is none.
@@ -700,21 +843,28 @@ function GapResults({ answered }: { answered: GrammarClozeAnswered }) {
         const shown = shownGapAnswer(gap);
         const others = gap.answers.filter((answer) => answer !== shown);
         return (
-          <li key={i} className="flex items-start gap-2">
-            {gap.right ? (
-              <Check aria-hidden className="mt-1 size-4 shrink-0 text-emerald-700 dark:text-emerald-400" />
-            ) : (
-              <X aria-hidden className="mt-1 size-4 shrink-0 text-destructive" />
-            )}
-            <span className="min-w-0 wrap-break-word">
-              {`Chỗ ${i + 1}: ${gap.right ? "đúng" : "chưa đúng"}, đáp án là `}
-              <span className="font-medium">{shown}</span>
-              {others.length > 0 && ` (cũng đúng: ${others.join(", ")})`}
-            </span>
-          </li>
+          <ResultItem key={i} right={gap.right}>
+            {`Chỗ ${i + 1}: ${gap.right ? "đúng" : "chưa đúng"}, đáp án là `}
+            <span className="font-medium">{shown}</span>
+            {others.length > 0 && ` (cũng đúng: ${others.join(", ")})`}
+          </ResultItem>
         );
       })}
     </ol>
+  );
+}
+
+/** How one part of an answer went, marked right or wrong. */
+function ResultItem({ right, children }: { right: boolean; children: ReactNode }) {
+  return (
+    <li className="flex items-start gap-2">
+      {right ? (
+        <Check aria-hidden className="mt-1 size-4 shrink-0 text-emerald-700 dark:text-emerald-400" />
+      ) : (
+        <X aria-hidden className="mt-1 size-4 shrink-0 text-destructive" />
+      )}
+      <span className="min-w-0 wrap-break-word">{children}</span>
+    </li>
   );
 }
 
@@ -781,6 +931,12 @@ function orderVerdict(answered: GrammarOrderAnswered, end: string): string {
 function clozeVerdict({ right, gaps }: GrammarClozeAnswered): string {
   if (right) return "Chính xác!";
   return `Chưa đúng: đúng ${gaps.filter((gap) => gap.right).length}/${gaps.length} chỗ trống.`;
+}
+
+/** Whether every half was matched right, and how many pairs were when not. */
+function matchingVerdict({ right, pairs }: GrammarMatchingAnswered): string {
+  if (right) return "Chính xác!";
+  return `Chưa đúng: đúng ${pairs.filter((pair) => pair.right).length}/${pairs.length} cặp.`;
 }
 
 /** The accepted answer a gap of a text shows once answered: the one typed when right, else the main one. */

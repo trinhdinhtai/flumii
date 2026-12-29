@@ -17,7 +17,8 @@ export type AnswerGrammarExerciseState = { ok: true; result: GrammarAnswerResult
 /**
  * Answers one Grammar Exercise of the Learner's Grammar Run: with the
  * option chosen, as shown; with what they typed, for a cloze one in each
- * gap of its text; or with its pieces in the order they put them, as shown.
+ * gap of its text; with its pieces in the order they put them, as shown; or
+ * with the right half they matched with each left one, as shown.
  */
 export async function answerGrammarExerciseAction(
   runId: string,
@@ -53,20 +54,27 @@ export async function answerGrammarExerciseAction(
 /** More pieces than any word order exercise has: a sentence of a few dozen words at most. */
 const ORDER_PIECES_MAX = 100;
 
+/** More pairs than any matching exercise has. */
+const MATCHING_PAIRS_MAX = 50;
+
 /** More gaps than any short text has. */
 const CLOZE_GAPS_MAX = 50;
 
 /** Whether `answer`, sent by the browser, is shaped as a Grammar Exercise answer. */
 function isAnswer(answer: unknown): answer is GrammarAnswer {
   if (typeof answer !== "object" || answer === null) return false;
-  const { kind, option, text, texts, pieces } = answer as Record<string, unknown>;
+  const { kind, option, text, texts, pieces, matches } = answer as Record<string, unknown>;
   if (kind === "choice") return Number.isInteger(option);
-  if (kind === "order") {
-    return Array.isArray(pieces) && pieces.length <= ORDER_PIECES_MAX && pieces.every((i) => Number.isInteger(i));
-  }
+  if (kind === "order") return isIndexList(pieces, ORDER_PIECES_MAX);
+  if (kind === "matching") return isIndexList(matches, MATCHING_PAIRS_MAX);
   if (kind === "gap" || kind === "correction" || kind === "rewrite") return isTypedText(text);
   if (kind === "cloze") return Array.isArray(texts) && texts.length <= CLOZE_GAPS_MAX && texts.every(isTypedText);
   return false;
+}
+
+/** Whether `list` is at most `max` whole numbers, as places of pieces or halves are sent. */
+function isIndexList(list: unknown, max: number): list is number[] {
+  return Array.isArray(list) && list.length <= max && list.every((i) => Number.isInteger(i));
 }
 
 /** Whether `text` may have been typed as an answer, or in a gap. */
