@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "present-continuous",
       "prompt": "Look! It ___.",
       "options": [
         "is raining",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "present-continuous",
       "prompt": "___ the children sleeping now? (be)",
       "answers": [
         "Are"
@@ -56,6 +60,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "present-continuous",
       "prompt": "She ___ a letter now.",
       "options": [
         "is writing",
@@ -68,6 +74,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "present-continuous",
       "prompt": "He ___ in the park now. (run)",
       "answers": [
         "is running"
@@ -76,6 +84,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "present-continuous",
       "prompt": "What ___ doing?",
       "options": [
         "are you",
@@ -88,6 +98,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "present-continuous",
       "prompt": "Hôm nay cô ấy không làm việc.",
       "orders": [
         [
@@ -107,6 +119,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "present-continuous",
       "prompt": "They ___ TV now. (not, watch)",
       "answers": [
         "aren't watching",
@@ -116,6 +130,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "present-continuous",
       "prompt": "I ___ the answer.",
       "options": [
         "know",
@@ -128,6 +144,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "present-continuous",
       "prompt": "We ___ our teacher tomorrow. (meet, thì hiện tại tiếp diễn)",
       "answers": [
         "are meeting"
@@ -136,6 +154,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "present-continuous",
       "prompt": "Tháng này anh trai tôi đang ở cùng chúng tôi.",
       "orders": [
         [
@@ -154,6 +174,431 @@
         ]
       ],
       "explanation": "Việc tạm thời trong giai đoạn này dùng is + staying."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "present-continuous",
+      "prompt": "The baby ___ now.",
+      "options": [
+        "is sleeping",
+        "sleeping",
+        "is sleep",
+        "are sleeping"
+      ],
+      "answer": 0,
+      "explanation": "The baby là số ít nên dùng is, rồi động từ thêm -ing."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "present-continuous",
+      "prompt": "Be quiet! The students ___ an exam.",
+      "options": [
+        "are taking",
+        "is taking",
+        "take",
+        "are takeing"
+      ],
+      "answer": 0,
+      "explanation": "Be quiet! cho biết việc đang diễn ra. The students đi với are, và take bỏ e trước khi thêm -ing."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "present-continuous",
+      "prompt": "Nam ___ in the sea now.",
+      "options": [
+        "is swimming",
+        "is swiming",
+        "swimming",
+        "is swim"
+      ],
+      "answer": 0,
+      "explanation": "Cần đủ is và động từ-ing. Swim gấp đôi m trước khi thêm -ing."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "present-continuous",
+      "prompt": "I usually drink tea, but now I ___ coffee.",
+      "options": [
+        "am drinking",
+        "drink",
+        "drinking",
+        "am drink"
+      ],
+      "answer": 0,
+      "explanation": "Usually nói về thói quen nên dùng hiện tại đơn, còn now nói về lúc này nên dùng am drinking."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "present-continuous",
+      "prompt": "Mai ___ to music now. (listen)",
+      "answers": [
+        "is listening"
+      ],
+      "explanation": "Now cho biết việc đang diễn ra. Mai đi với is, rồi listen thêm -ing."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "present-continuous",
+      "prompt": "They ___ dinner now. (cook)",
+      "answers": [
+        "are cooking"
+      ],
+      "explanation": "They đi với are, rồi cook thêm -ing."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "present-continuous",
+      "prompt": "I ___ for the bus now. (wait)",
+      "answers": [
+        "am waiting"
+      ],
+      "explanation": "I đi với am, rồi wait thêm -ing."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "present-continuous",
+      "prompt": "Tôi đang học tiếng Anh.",
+      "orders": [
+        [
+          "I",
+          "am",
+          "learning",
+          "English"
+        ]
+      ],
+      "explanation": "Am đứng giữa chủ ngữ và động từ-ing."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "present-continuous",
+      "prompt": "Bọn trẻ đang chơi trong vườn.",
+      "orders": [
+        [
+          "the children",
+          "are",
+          "playing",
+          "in the garden"
+        ],
+        [
+          "in the garden",
+          "the children",
+          "are",
+          "playing"
+        ]
+      ],
+      "explanation": "The children là số nhiều nên dùng are playing."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "present-continuous",
+      "prompt": "Mẹ bạn đang nấu bữa tối à?",
+      "orders": [
+        [
+          "is",
+          "your mother",
+          "cooking",
+          "dinner"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đưa is lên trước chủ ngữ, còn cooking vẫn đứng sau chủ ngữ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "present-continuous",
+      "prompt": "Họ đang làm gì trong bếp?",
+      "orders": [
+        [
+          "what",
+          "are",
+          "they",
+          "doing",
+          "in the kitchen"
+        ],
+        [
+          "in the kitchen",
+          "what",
+          "are",
+          "they",
+          "doing"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Từ để hỏi what đứng trước are, rồi tới chủ ngữ they và doing."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "present-continuous",
+      "prompt": "The dog is sleeping under the table.",
+      "correct": true,
+      "explanation": "The dog là số ít nên dùng is, và động từ có -ing."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "present-continuous",
+      "prompt": "I eating an apple now.",
+      "correct": false,
+      "corrections": [
+        "I am eating an apple now."
+      ],
+      "explanation": "Thì tiếp diễn luôn cần am, is hoặc are trước động từ-ing."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "present-continuous",
+      "prompt": "They is dancing.",
+      "correct": false,
+      "corrections": [
+        "They are dancing."
+      ],
+      "explanation": "They đi với are."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "present-continuous",
+      "prompt": "Lan isn't listening to me.",
+      "correct": true,
+      "explanation": "Phủ định thêm not sau is, và động từ vẫn giữ -ing."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "present-continuous",
+      "prompt": "I am needing some help now.",
+      "correct": false,
+      "corrections": [
+        "I need some help now."
+      ],
+      "explanation": "Need chỉ trạng thái nên không dùng thì tiếp diễn, dù câu có now."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "present-continuous",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "I",
+          "right": "am doing my homework."
+        },
+        {
+          "left": "My friend",
+          "right": "is waiting for me outside."
+        },
+        {
+          "left": "The boys",
+          "right": "are playing chess."
+        }
+      ],
+      "explanation": "I đi với am, my friend là một người nên đi với is, the boys là số nhiều nên đi với are."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "present-continuous",
+      "prompt": "Ghép mỗi câu với việc người đó đang làm.",
+      "pairs": [
+        {
+          "left": "She's in the kitchen.",
+          "right": "She's making lunch."
+        },
+        {
+          "left": "They're at the swimming pool.",
+          "right": "They're swimming."
+        },
+        {
+          "left": "He's in bed.",
+          "right": "He's sleeping."
+        },
+        {
+          "left": "I'm at the shops.",
+          "right": "I'm buying some bread."
+        }
+      ],
+      "explanation": "Việc đang diễn ra dùng am, is, are + động từ-ing, và chủ ngữ của hai câu phải là cùng một người."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "present-continuous",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "What are you making?",
+          "right": "I'm making a cake."
+        },
+        {
+          "left": "Is it raining?",
+          "right": "No, it isn't."
+        },
+        {
+          "left": "Where is Tom going?",
+          "right": "He's going to the bank."
+        },
+        {
+          "left": "Are they working today?",
+          "right": "Yes, they are."
+        }
+      ],
+      "explanation": "Câu hỏi có what, where thì trả lời bằng cả câu. Câu hỏi bắt đầu bằng is, are thì trả lời ngắn bằng is, are."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "present-continuous",
+      "prompt": "He is play football now.",
+      "answers": [
+        "He is playing football now."
+      ],
+      "explanation": "Sau is phải là động từ thêm -ing."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "present-continuous",
+      "prompt": "The girls are siting on the grass.",
+      "answers": [
+        "The girls are sitting on the grass."
+      ],
+      "explanation": "Sit gấp đôi t trước khi thêm -ing."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "present-continuous",
+      "prompt": "Why you are crying?",
+      "answers": [
+        "Why are you crying?"
+      ],
+      "explanation": "Câu hỏi phải đảo are lên trước you, kể cả khi có why ở đầu."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "present-continuous",
+      "prompt": "She not is working today. She visiting her aunt.",
+      "answers": [
+        "She is not working today. She is visiting her aunt."
+      ],
+      "explanation": "Not đứng ngay sau is. Câu thứ hai cũng cần is trước visiting."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "present-continuous",
+      "prompt": "Tom is wearing a coat.",
+      "instruction": "Đổi sang câu phủ định.",
+      "answers": [
+        "Tom isn't wearing a coat."
+      ],
+      "explanation": "Phủ định thêm not ngay sau is, còn wearing giữ nguyên."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "present-continuous",
+      "prompt": "The children are doing their homework.",
+      "instruction": "Đổi sang câu hỏi.",
+      "answers": [
+        "Are the children doing their homework?"
+      ],
+      "explanation": "Câu hỏi chỉ đưa are lên trước the children, còn doing vẫn đứng sau chủ ngữ."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "present-continuous",
+      "prompt": "We play tennis every Sunday.",
+      "instruction": "Thay every Sunday bằng now, và đổi thì cho phù hợp.",
+      "answers": [
+        "We are playing tennis now.",
+        "Now we are playing tennis.",
+        "We are now playing tennis."
+      ],
+      "explanation": "Every Sunday là thói quen, còn now là lúc này nên dùng are playing."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "present-continuous",
+      "prompt": "He is reading a newspaper.",
+      "instruction": "Đặt câu hỏi cho phần a newspaper, bắt đầu bằng What.",
+      "answers": [
+        "What is he reading?"
+      ],
+      "explanation": "Sau what là is, chủ ngữ he, rồi reading."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "present-continuous",
+      "prompt": "It's eight in the evening, and we are all busy now. My father ___ (wash) the dishes, and my sisters ___ (do) their homework. I ___ (write) an email.",
+      "gaps": [
+        [
+          "is washing"
+        ],
+        [
+          "are doing"
+        ],
+        [
+          "am writing"
+        ]
+      ],
+      "explanation": "Cả ba việc đang diễn ra lúc tám giờ. My father đi với is, my sisters với are, I với am; write bỏ e trước -ing."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "present-continuous",
+      "prompt": "\"What ___ (be) you ___ (cook)?\" \"I ___ (make) soup. Lan ___ (be, phủ định) helping me.\"",
+      "gaps": [
+        [
+          "are"
+        ],
+        [
+          "cooking"
+        ],
+        [
+          "am making"
+        ],
+        [
+          "isn't"
+        ]
+      ],
+      "explanation": "Câu hỏi đảo are lên trước you. Make bỏ e trước khi thêm -ing, và Lan đi với isn't."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "present-continuous",
+      "prompt": "We're in a café now. I ___ (drink) juice, and Nam ___ (talk) to the owner. He ___ (know) her very well.",
+      "gaps": [
+        [
+          "am drinking"
+        ],
+        [
+          "is talking"
+        ],
+        [
+          "knows"
+        ]
+      ],
+      "explanation": "Hai việc đầu đang diễn ra nên dùng tiếp diễn. Know chỉ trạng thái nên dùng hiện tại đơn: knows."
     }
   ]
 }
