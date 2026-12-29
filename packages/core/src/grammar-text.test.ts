@@ -296,7 +296,7 @@ describe("The Grammar Exercises of content/grammar", () => {
   const banks = lessons.filter((lesson) => lesson.exercises.length > 10);
 
   it("are a whole bank in every lesson of the levels written so far", () => {
-    const levels = ["A1", "A2"];
+    const levels = ["A1", "A2", "C1", "C2"];
     const written = lessons.filter(({ level }) => levels.includes(level));
     expect([...new Set(written.map(({ level }) => level))]).toEqual(levels);
     expect(written.filter((lesson) => !banks.includes(lesson)).map(({ title }) => title)).toEqual([]);
