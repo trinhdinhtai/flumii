@@ -14,6 +14,7 @@ import { cn } from "@/lib/utils";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { LEVEL_NAMES } from "../labels";
+import { LINK_CARD } from "../link-card";
 import { ExampleList } from "./example-list";
 import { ExplanationBlocks, ExplanationGroups, groupId } from "./explanation-blocks";
 import { LessonContents, type ContentsItem } from "./lesson-contents";
@@ -240,7 +241,3 @@ function LessonEnd({ level, place }: { level: GrammarLevel; place: Place }) {
     </nav>
   );
 }
-
-/** A card that is a link as a whole. */
-const LINK_CARD =
-  "group flex items-center gap-4 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 outline-none transition-shadow duration-200 ease-out hover:ring-foreground/25 focus-visible:ring-3 focus-visible:ring-ring/50";
