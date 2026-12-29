@@ -192,6 +192,11 @@ export function gapCount(prompt: string): number {
   return prompt.match(GAP)?.length ?? 0;
 }
 
+/** What `prompt` says around its gaps: before the first, between each two, and after the last. */
+export function textsAroundGaps(prompt: string): string[] {
+  return prompt.split(GAP);
+}
+
 /** The text of `prompt` before and after its first gap; null when it has none. */
 export function gapParts(prompt: string): { before: string; after: string } | null {
   const gap = new RegExp(GAP.source).exec(prompt);
@@ -306,7 +311,7 @@ export function hasWords(text: string): boolean {
  * saving `next` over them removes or scores otherwise: the Grammar Runs
  * under way that have one of them are cancelled, and no others. Scored
  * otherwise is a new kind; a new right option, or new words for it; an
- * answer or sentence no longer accepted; or word order pieces, or a right order of
+ * answer or sentence no longer accepted; a text with more or fewer gaps; or word order pieces, or a right order of
  * them, changed or taken away. New text elsewhere, a new accepted
  * answer or a new right order cancels nothing, and nor does writing one
  * otherwise that sentencesMatch takes for the same.
@@ -335,14 +340,22 @@ function scoresAlike(old: GrammarExerciseInput, next: GrammarExerciseInput): boo
     );
   }
   if (old.kind === "gap" || old.kind === "correction" || old.kind === "rewrite") {
-    if (next.kind !== old.kind) return false;
-    return old.answers.every((answer) => next.answers.some((accepted) => sentenceCovers(accepted, answer)));
+    return next.kind === old.kind && acceptsAll(next.answers, old.answers);
+  }
+  if (old.kind === "cloze") {
+    if (next.kind !== "cloze" || next.gaps.length !== old.gaps.length) return false;
+    return old.gaps.every((answers, i) => acceptsAll(next.gaps[i], answers));
   }
   if (old.kind !== "order" || next.kind !== "order") return false;
   // Answers keep pieces by their place, so each must stay the piece it was.
   const [was, is] = [old, next].map(({ pieces }) => pieces.filter((piece) => piece.trim() !== ""));
   if (was.length !== is.length || !was.every((piece, i) => sameOrCovered(is[i], piece))) return false;
   return old.orders.every((order) => next.orders.some((right) => sameOrCovered(right.join(" "), order.join(" "))));
+}
+
+/** Whether a gap that accepts `next` still accepts every answer it did with `old`. */
+function acceptsAll(next: readonly string[], old: readonly string[]): boolean {
+  return old.every((answer) => next.some((accepted) => sentenceCovers(accepted, answer)));
 }
 
 /** Whether `next` is right for all `old` was: sentenceCovers, or the same text when it has no words, as a dash alone. */

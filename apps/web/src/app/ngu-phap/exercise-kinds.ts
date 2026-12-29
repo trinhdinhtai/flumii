@@ -7,4 +7,5 @@ export const EXERCISE_KIND_LABELS: Record<GrammarExerciseInput["kind"], string> 
   order: "Sắp xếp từ",
   correction: "Sửa lỗi",
   rewrite: "Viết lại câu",
+  cloze: "Điền đoạn văn",
 };

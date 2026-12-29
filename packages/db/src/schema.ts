@@ -915,14 +915,16 @@ export const grammarExample = pgTable(
  * the right sentences accepted; for a rewriting one, what to do with the
  * sentence of its prompt, and the sentences accepted; for a word order one,
  * its pieces, the punctuation that ends the sentence, and every right order
- * of the pieces, each as their texts.
+ * of the pieces, each as their texts; for a cloze one, the answers accepted in
+ * each gap of its text, in order.
  */
 export type GrammarExerciseDataRow =
   | { kind: "choice"; options: string[]; answer: number }
   | { kind: "gap"; answers: string[] }
   | { kind: "correction"; answers: string[] }
   | { kind: "rewrite"; instruction: string; answers: string[] }
-  | { kind: "order"; pieces: string[]; end: string; orders: string[][] };
+  | { kind: "order"; pieces: string[]; end: string; orders: string[][] }
+  | { kind: "cloze"; gaps: string[][] };
 
 /**
  * A Grammar Exercise of a Grammar Lesson, in order: its prompt, what its
@@ -937,7 +939,7 @@ export const grammarExercise = pgTable(
       .notNull()
       .references(() => grammarLesson.id, { onDelete: "cascade" }),
     position: integer("position").notNull(),
-    kind: text("kind", { enum: ["choice", "gap", "order", "correction", "rewrite"] }).notNull(),
+    kind: text("kind", { enum: ["choice", "gap", "order", "correction", "rewrite", "cloze"] }).notNull(),
     prompt: text("prompt").notNull(),
     data: jsonb("data").$type<GrammarExerciseDataRow>().notNull(),
     explanation: text("explanation").notNull(),
@@ -995,13 +997,15 @@ export const grammarRun = pgTable(
 
 /**
  * What a Learner answered to a Grammar Exercise, by its kind: the option
- * chosen, as the exercise numbers them; what they typed; or its
- * pieces in the order they put them, as the exercise numbers them.
+ * chosen, as the exercise numbers them; what they typed; its
+ * pieces in the order they put them, as the exercise numbers them; or what
+ * they typed in each gap of a text, and whether each was right then.
  */
 export type GrammarAnswerRow =
   | { kind: "choice"; option: number }
   | { kind: "gap" | "correction" | "rewrite"; text: string }
-  | { kind: "order"; pieces: number[] };
+  | { kind: "order"; pieces: number[] }
+  | { kind: "cloze"; texts: string[]; rights: boolean[] };
 
 /** A Learner's answer to a Grammar Exercise in a Grammar Run. Each exercise is answered once in a run. */
 export const grammarAnswer = pgTable(

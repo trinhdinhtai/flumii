@@ -410,6 +410,7 @@ export {
   CHOICE_OPTIONS,
   EXERCISE_DIFFICULTIES,
   ORDER_PIECES_MIN,
+  CLOZE_GAPS_MIN,
   GRAMMAR_LEVELS,
   GrammarExampleAudioError,
   GrammarExampleError,
@@ -420,6 +421,7 @@ export {
 } from "./grammar-lesson";
 export type {
   GrammarChoiceInput,
+  GrammarClozeInput,
   GrammarCorrectionInput,
   GrammarExample,
   GrammarExercise,
@@ -449,11 +451,13 @@ export {
   TYPED_ANSWER_MAX,
   exampleParts,
   exercisesCancellingRuns,
+  gapCount,
   gapParts,
   isTypedAnswerBlank,
   matchedAnswer,
   matchedGapAnswer,
   matchedOrder,
+  textsAroundGaps,
 } from "./grammar-text";
 export type { ExamplePart } from "./grammar-text";
 export type {
@@ -469,6 +473,7 @@ export type {
   GrammarAnswered,
   GrammarAnswerResult,
   GrammarChoiceAnswered,
+  GrammarClozeAnswered,
   GrammarTypedAnswered,
   GrammarOrderAnswered,
   GrammarExerciseToDo,
