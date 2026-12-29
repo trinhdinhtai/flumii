@@ -471,11 +471,11 @@ export type {
   GrammarPathLevel,
 } from "./grammar";
 export { BANK_EXERCISES, FIRST_RUN_KINDS, RUN_EXERCISES } from "./grammar-draw";
-export { GrammarExerciseAnsweredError, GrammarRunCancelledError } from "./grammar-run";
+export { GrammarExerciseAnsweredError } from "./grammar-answer";
+export { GrammarRunCancelledError } from "./grammar-run";
 export type {
   GrammarAnswer,
   GrammarAnswered,
-  GrammarAnswerResult,
   GrammarChoiceAnswered,
   GrammarClozeAnswered,
   GrammarJudgeAnswered,
@@ -483,6 +483,9 @@ export type {
   GrammarTypedAnswered,
   GrammarOrderAnswered,
   GrammarExerciseToDo,
+} from "./grammar-answer";
+export type {
+  GrammarAnswerResult,
   GrammarLessonStatus,
   GrammarRunCompleted,
   GrammarRunToDo,
