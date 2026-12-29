@@ -32,6 +32,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "subjunctive",
       "prompt": "The doctor recommended that she ___ more water.",
       "options": [
         "drink",
@@ -44,6 +46,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "subjunctive",
       "prompt": "It is essential that everyone ___ on time. (be)",
       "answers": [
         "be",
@@ -53,6 +57,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "subjunctive",
       "prompt": "The residents demanded that the factory ___.",
       "options": [
         "be closed",
@@ -65,6 +71,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "subjunctive",
       "prompt": "She insisted that he ___ alone. (not, go)",
       "answers": [
         "not go",
@@ -75,6 +83,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "subjunctive",
       "prompt": "My teacher suggested ___ for the scholarship.",
       "options": [
         "that I apply",
@@ -87,6 +97,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "subjunctive",
       "prompt": "We request that all phones ___ off during the exam. (turn, bị động)",
       "answers": [
         "be turned",
@@ -96,6 +108,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "subjunctive",
       "prompt": "It is vital that she ___ the truth.",
       "options": [
         "know",
@@ -108,6 +122,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "subjunctive",
       "prompt": "I propose that the team ___ a new leader. (choose)",
       "answers": [
         "choose",
@@ -117,6 +133,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "subjunctive",
       "prompt": "Người quản lý đề nghị anh ấy xin lỗi.",
       "orders": [
         [
@@ -131,6 +149,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "subjunctive",
       "prompt": "Quy định yêu cầu mỗi du khách mang theo hộ chiếu.",
       "orders": [
         [
@@ -143,6 +163,449 @@
         ]
       ],
       "explanation": "Require that đi với động từ nguyên dạng carry, dù every visitor là số ít."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "subjunctive",
+      "prompt": "It is important that each child ___ breakfast.",
+      "options": [
+        "eat",
+        "eats",
+        "eating",
+        "to eat"
+      ],
+      "answer": 0,
+      "explanation": "Sau it is important that dùng động từ nguyên dạng, dù each child là số ít."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "subjunctive",
+      "prompt": "The teacher requested that Nam ___ quiet.",
+      "options": [
+        "be",
+        "is",
+        "being",
+        "to be"
+      ],
+      "answer": 0,
+      "explanation": "Sau request that, to be giữ nguyên be cho mọi chủ ngữ."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "subjunctive",
+      "prompt": "They recommended that he ___ the contract yet.",
+      "options": [
+        "not sign",
+        "doesn't sign",
+        "not signs",
+        "not to sign"
+      ],
+      "answer": 0,
+      "explanation": "Phủ định của giả định cách là not + động từ nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "subjunctive",
+      "prompt": "Chọn câu đúng.",
+      "options": [
+        "The committee proposed that the meeting be moved to Friday.",
+        "The committee proposed that the meeting is moved to Friday.",
+        "The committee proposed that the meeting be move to Friday.",
+        "The committee proposed the meeting to be moved to Friday."
+      ],
+      "answer": 0,
+      "explanation": "Propose that + chủ ngữ + be + quá khứ phân từ, vì cuộc họp được dời lịch."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "subjunctive",
+      "prompt": "The law requires that every driver ___ a licence. (have)",
+      "answers": [
+        "have",
+        "should have"
+      ],
+      "explanation": "Require that đi với động từ nguyên dạng have, không phải has."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "subjunctive",
+      "prompt": "It is vital that the letter ___ today. (arrive)",
+      "answers": [
+        "arrive",
+        "should arrive"
+      ],
+      "explanation": "Sau it is vital that dùng động từ nguyên dạng, không thêm -s."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "subjunctive",
+      "prompt": "They demand that the money ___ back by Monday. (pay, bị động)",
+      "answers": [
+        "be paid",
+        "should be paid"
+      ],
+      "explanation": "Tiền được trả lại nên dùng bị động của giả định cách: be + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "subjunctive",
+      "prompt": "Cô ấy nhất quyết yêu cầu tôi không kể với ai.",
+      "orders": [
+        [
+          "she",
+          "insisted",
+          "that",
+          "I",
+          "not tell",
+          "anyone"
+        ]
+      ],
+      "explanation": "Insist that + chủ ngữ + not + động từ nguyên dạng, không dùng didn't."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "subjunctive",
+      "prompt": "Điều cần thiết là mọi cửa sổ phải được đóng.",
+      "orders": [
+        [
+          "it",
+          "is essential",
+          "that",
+          "every window",
+          "be",
+          "closed"
+        ]
+      ],
+      "explanation": "It is essential that + chủ ngữ + be + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "subjunctive",
+      "prompt": "Ban giám đốc yêu cầu anh ấy từ chức ngay.",
+      "orders": [
+        [
+          "the board",
+          "demanded",
+          "that",
+          "he",
+          "resign immediately"
+        ]
+      ],
+      "explanation": "Sau demand that dùng resign, không thêm -s hay -ed."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "subjunctive",
+      "prompt": "Luật sư khuyên rằng không nên công bố bản báo cáo.",
+      "orders": [
+        [
+          "the lawyer",
+          "recommended",
+          "that",
+          "the report",
+          "not",
+          "be",
+          "published"
+        ]
+      ],
+      "explanation": "Phủ định và bị động cùng lúc: not + be + quá khứ phân từ."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "subjunctive",
+      "prompt": "It is essential that she be there.",
+      "correct": true,
+      "explanation": "Sau it is essential that, to be giữ nguyên be, kể cả với she."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "subjunctive",
+      "prompt": "The coach demands that every player arrives early.",
+      "correct": false,
+      "corrections": [
+        "The coach demands that every player arrive early.",
+        "The coach demands that every player should arrive early."
+      ],
+      "explanation": "Demand that đi với động từ nguyên dạng nên bỏ -s."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "subjunctive",
+      "prompt": "He suggested me to call you.",
+      "correct": false,
+      "corrections": [
+        "He suggested that I call you.",
+        "He suggested I call you.",
+        "He suggested that I should call you.",
+        "He suggested I should call you.",
+        "He suggested to me that I call you.",
+        "He suggested to me that I should call you.",
+        "He suggested calling you.",
+        "He advised me to call you."
+      ],
+      "explanation": "Suggest không đi với tân ngữ + to V. Dùng suggest that + chủ ngữ + động từ nguyên dạng. Muốn giữ me to call thì đổi sang advise."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "subjunctive",
+      "prompt": "They requested that the door not be locked.",
+      "correct": true,
+      "explanation": "Phủ định của bị động trong giả định cách là not be + quá khứ phân từ."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "subjunctive",
+      "prompt": "She demanded that the letter is opened and that nobody leaves the room.",
+      "correct": false,
+      "corrections": [
+        "She demanded that the letter be opened and that nobody leave the room.",
+        "She demanded that the letter should be opened and that nobody should leave the room.",
+        "She demanded that the letter should be opened and that nobody leave the room.",
+        "She demanded that the letter be opened and that nobody should leave the room."
+      ],
+      "explanation": "Cả hai mệnh đề that đều theo sau demanded: is thành be, leaves thành leave."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "subjunctive",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "The bank requires that the form",
+          "right": "be signed by both customers."
+        },
+        {
+          "left": "The doctor insisted that my father",
+          "right": "give up smoking."
+        },
+        {
+          "left": "The guests requested that dinner",
+          "right": "be served at eight."
+        }
+      ],
+      "explanation": "Động từ sau that đều ở nguyên dạng. Mẫu đơn được ký, bữa tối được dọn nên dùng be + quá khứ phân từ."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "subjunctive",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "It is important that the milk",
+          "right": "be kept cold."
+        },
+        {
+          "left": "We demand that the thief",
+          "right": "return the money."
+        },
+        {
+          "left": "I suggest that the meeting",
+          "right": "begin at nine."
+        }
+      ],
+      "explanation": "Động từ sau that đều ở nguyên dạng, dù chủ ngữ là số ít."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "subjunctive",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "If I were you,",
+          "right": "I would accept the offer."
+        },
+        {
+          "left": "She insisted that I",
+          "right": "not pay for the meal."
+        },
+        {
+          "left": "It is vital that the truth",
+          "right": "be told to everyone."
+        }
+      ],
+      "explanation": "If I were you là cụm cố định. Sau insist that có not + động từ, sau it is vital that có be + quá khứ phân từ."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "subjunctive",
+      "prompt": "My boss demanded that I am on time.",
+      "answers": [
+        "My boss demanded that I be on time.",
+        "My boss demanded that I should be on time."
+      ],
+      "explanation": "Sau demand that, to be giữ nguyên be cho mọi chủ ngữ."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "subjunctive",
+      "prompt": "The doctor recommended that he doesn't eat sugar.",
+      "answers": [
+        "The doctor recommended that he not eat sugar.",
+        "The doctor recommended that he should not eat sugar."
+      ],
+      "explanation": "Phủ định của giả định cách là not + động từ nguyên dạng, không dùng doesn't."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "subjunctive",
+      "prompt": "It is essential that every guest shows a ticket and is seated by seven.",
+      "answers": [
+        "It is essential that every guest show a ticket and be seated by seven.",
+        "It is essential that every guest should show a ticket and be seated by seven.",
+        "It is essential that every guest should show a ticket and should be seated by seven."
+      ],
+      "explanation": "Cả hai động từ đều thuộc mệnh đề sau essential that: shows thành show, is thành be."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "subjunctive",
+      "prompt": "The lawyer suggested us to not sign the letter.",
+      "answers": [
+        "The lawyer suggested that we not sign the letter.",
+        "The lawyer suggested we not sign the letter.",
+        "The lawyer suggested that we should not sign the letter.",
+        "The lawyer suggested we should not sign the letter.",
+        "The lawyer suggested to us that we not sign the letter.",
+        "The lawyer suggested to us that we should not sign the letter.",
+        "The lawyer suggested not signing the letter.",
+        "The lawyer advised us not to sign the letter.",
+        "The lawyer advised us to not sign the letter."
+      ],
+      "explanation": "Suggest that + chủ ngữ we + not + động từ nguyên dạng, không dùng us to. Muốn giữ us to thì đổi sang advise."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "subjunctive",
+      "prompt": "He should see a doctor.",
+      "instruction": "Bắt đầu bằng I suggest that he.",
+      "answers": [
+        "I suggest that he see a doctor.",
+        "I suggest that he should see a doctor."
+      ],
+      "explanation": "Sau suggest that dùng động từ nguyên dạng see, không thêm -s."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "subjunctive",
+      "prompt": "Every student must wear a uniform.",
+      "instruction": "Bắt đầu bằng It is essential that và không dùng must.",
+      "answers": [
+        "It is essential that every student wear a uniform.",
+        "It is essential that every student should wear a uniform."
+      ],
+      "explanation": "Essential that đã mang ý bắt buộc nên bỏ must, động từ ở nguyên dạng wear."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "subjunctive",
+      "prompt": "\"Don't tell my parents,\" she said to me.",
+      "instruction": "Bắt đầu bằng She insisted that I.",
+      "answers": [
+        "She insisted that I not tell her parents.",
+        "She insisted that I should not tell her parents."
+      ],
+      "explanation": "Mệnh lệnh phủ định thành not + động từ nguyên dạng. My đổi thành her."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "subjunctive",
+      "prompt": "They must repair the road at once.",
+      "instruction": "Dùng câu bị động, bắt đầu bằng We demand that the road.",
+      "answers": [
+        "We demand that the road be repaired at once.",
+        "We demand that the road should be repaired at once."
+      ],
+      "explanation": "Con đường được sửa nên dùng be + quá khứ phân từ, be giữ nguyên với the road."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "subjunctive",
+      "prompt": "The hotel rules are strict. They require that every guest ___ (leave) by noon and that each room ___ (be) clean. It is also important that nobody ___ (smoke) inside.",
+      "gaps": [
+        [
+          "leave",
+          "should leave"
+        ],
+        [
+          "be",
+          "should be"
+        ],
+        [
+          "smoke",
+          "should smoke"
+        ]
+      ],
+      "explanation": "Sau require that và it is important that, động từ ở nguyên dạng với mọi chủ ngữ."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "subjunctive",
+      "prompt": "The school board met last night. One member proposed that the old library ___ (close, bị động). Mrs Lan demanded that the board ___ (not, make) a decision yet. She recommended that every parent ___ (be) asked first.",
+      "gaps": [
+        [
+          "be closed",
+          "should be closed"
+        ],
+        [
+          "not make",
+          "should not make"
+        ],
+        [
+          "be",
+          "should be"
+        ]
+      ],
+      "explanation": "Bị động là be closed, phủ định là not make, còn to be giữ nguyên be."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "subjunctive",
+      "prompt": "If I ___ (be) you, I would listen to the doctor. He recommends that you ___ (not, work) at night. It is vital that the medicine ___ (take, bị động) every morning.",
+      "gaps": [
+        [
+          "were",
+          "was"
+        ],
+        [
+          "not work",
+          "should not work"
+        ],
+        [
+          "be taken",
+          "should be taken"
+        ]
+      ],
+      "explanation": "If I were you là cụm cố định, khi nói người ta cũng dùng was. Sau recommend that và it is vital that là động từ nguyên dạng."
     }
   ]
 }

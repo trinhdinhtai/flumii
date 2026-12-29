@@ -32,6 +32,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "would-rather",
       "prompt": "I'd rather you ___ anyone about this.",
       "options": [
         "didn't tell",
@@ -44,6 +46,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "would-rather",
       "prompt": "I'd rather ___ than take the bus.",
       "options": [
         "walk",
@@ -56,6 +60,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "its-time",
       "prompt": "It's very late. It's high time we ___ home. (go)",
       "answers": [
         "went"
@@ -64,6 +70,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "as-if",
       "prompt": "He isn't rich, but he spends money as if he ___ a millionaire. (be)",
       "answers": [
         "were",
@@ -73,6 +81,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "its-time",
       "prompt": "It's six o'clock. It's time ___ dinner.",
       "options": [
         "to cook",
@@ -85,6 +95,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "would-rather",
       "prompt": "I'd rather you ___ him my secret yesterday. (not, tell)",
       "answers": [
         "hadn't told",
@@ -94,6 +106,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "its-time",
       "prompt": "He's thirty. It's about time he ___ a job.",
       "options": [
         "found",
@@ -106,6 +120,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "would-rather",
       "prompt": "Would you rather ___ at home tonight? (stay)",
       "answers": [
         "stay"
@@ -114,6 +130,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "would-rather",
       "prompt": "Tôi muốn ở nhà hơn là ra ngoài.",
       "orders": [
         [
@@ -128,6 +146,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "its-time",
       "prompt": "Đáng lẽ chúng ta phải đưa ra quyết định rồi.",
       "orders": [
         [
@@ -139,6 +159,424 @@
         ]
       ],
       "explanation": "It's high time + chủ ngữ + quá khứ đơn."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "as-if",
+      "prompt": "He's a child, but he talks as if he ___ an old man.",
+      "options": [
+        "were",
+        "be",
+        "has been",
+        "will be"
+      ],
+      "answer": 0,
+      "explanation": "Cậu bé không phải ông già nên sau as if dùng quá khứ đơn: were."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "as-if",
+      "prompt": "They've only just met, but they act as if they ___ each other for years.",
+      "options": [
+        "had known",
+        "would know",
+        "know",
+        "knowing"
+      ],
+      "answer": 0,
+      "explanation": "Việc quen nhau từ nhiều năm trước là không có thật nên lùi sang quá khứ hoàn thành."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "as-if",
+      "prompt": "She doesn't own this shop, but she acts as though she ___ it. (own)",
+      "answers": [
+        "owned"
+      ],
+      "explanation": "As though giống as if: điều không đúng thì dùng quá khứ đơn."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "as-if",
+      "prompt": "Con mèo đi quanh nhà như thể nó là vua.",
+      "orders": [
+        [
+          "the cat",
+          "walks",
+          "around the house",
+          "as if",
+          "it",
+          "were",
+          "a king"
+        ]
+      ],
+      "explanation": "As if + chủ ngữ + quá khứ đơn, vì con mèo không phải là vua."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "as-if",
+      "prompt": "Cô ấy nhìn tôi như thể chưa từng gặp tôi.",
+      "orders": [
+        [
+          "she",
+          "looked",
+          "at me",
+          "as if",
+          "she",
+          "had never",
+          "met",
+          "me"
+        ]
+      ],
+      "explanation": "Việc gặp nhau xảy ra trước lúc nhìn nên sau as if dùng quá khứ hoàn thành."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "as-if",
+      "prompt": "He runs as if he were a young boy.",
+      "correct": true,
+      "explanation": "Ông ấy không phải cậu bé nên sau as if dùng were."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "as-if",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "He isn't a king, but he acts as if",
+          "right": "he ruled the world."
+        },
+        {
+          "left": "She wasn't ill, but she looked as if",
+          "right": "she hadn't slept for days."
+        },
+        {
+          "left": "It isn't cold, but they dress as if",
+          "right": "it were snowing."
+        }
+      ],
+      "explanation": "Điều không có thật lúc này dùng quá khứ đơn. Điều không có thật xảy ra trước đó dùng quá khứ hoàn thành."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "as-if",
+      "prompt": "He isn't a teacher, but he talks to us as if he is our teacher and knows everything.",
+      "answers": [
+        "He isn't a teacher, but he talks to us as if he were our teacher and knew everything.",
+        "He isn't a teacher, but he talks to us as if he was our teacher and knew everything."
+      ],
+      "explanation": "Anh ấy không phải giáo viên nên cả hai động từ sau as if đều lùi về quá khứ đơn."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "as-if",
+      "prompt": "She isn't my boss, but she talks like my boss.",
+      "instruction": "Thay like my boss bằng as if she và động từ be.",
+      "answers": [
+        "She isn't my boss, but she talks as if she were my boss.",
+        "She isn't my boss, but she talks as if she was my boss."
+      ],
+      "explanation": "Điều không đúng sự thật nên sau as if dùng were. Khi nói, người ta cũng dùng was."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "as-if",
+      "prompt": "My neighbour isn't a doctor, but he talks as if he ___ (know) everything about medicine. Yesterday he looked at my old car as if he ___ (never, see) one before. He always acts as though he ___ (be) better than us.",
+      "gaps": [
+        [
+          "knew"
+        ],
+        [
+          "had never seen"
+        ],
+        [
+          "were",
+          "was"
+        ]
+      ],
+      "explanation": "Điều không có thật lúc này dùng quá khứ đơn. Before cho biết chuyện xảy ra trước hôm qua nên dùng had never seen."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "as-if",
+      "prompt": "Lan isn't my mother, but she worries about me as if she ___ (be). She spends money as if it ___ (grow) on trees, but I'd rather ___ (save) mine.",
+      "gaps": [
+        [
+          "were",
+          "was"
+        ],
+        [
+          "grew"
+        ],
+        [
+          "save"
+        ]
+      ],
+      "explanation": "Sau as if dùng quá khứ đơn cho điều không có thật. Sau would rather cùng chủ ngữ dùng động từ nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "would-rather",
+      "prompt": "Bạn không muốn em trai mở cửa sổ. Chọn câu đúng để nói với em.",
+      "options": [
+        "I'd rather you didn't open the window.",
+        "I'd rather not open the window.",
+        "I'd rather you don't open the window.",
+        "I'd rather you not to open the window."
+      ],
+      "answer": 0,
+      "explanation": "Muốn người khác đừng làm gì thì dùng would rather + you + quá khứ đơn. I'd rather not open là chính mình không muốn mở."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "would-rather",
+      "prompt": "My wife would rather I ___ at weekends. (not, work)",
+      "answers": [
+        "didn't work",
+        "not work"
+      ],
+      "explanation": "Hai chủ ngữ khác nhau nên dùng would rather + I + quá khứ đơn. Người Mỹ cũng nói I not work."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "would-rather",
+      "prompt": "Tôi muốn bạn đừng đến muộn.",
+      "orders": [
+        [
+          "I'd rather",
+          "you",
+          "didn't",
+          "come",
+          "late"
+        ]
+      ],
+      "explanation": "Would rather + người khác + quá khứ đơn, phủ định là didn't."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "would-rather",
+      "prompt": "I'd rather to stay here.",
+      "correct": false,
+      "corrections": [
+        "I would rather stay here.",
+        "I would prefer to stay here."
+      ],
+      "explanation": "Would rather đi thẳng với động từ nguyên dạng, không có to."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "would-rather",
+      "prompt": "I'd rather you didn't lend him money last week.",
+      "correct": false,
+      "corrections": [
+        "I would rather you hadn't lent him money last week."
+      ],
+      "explanation": "Last week là việc đã qua nên lùi thêm một thì, sang quá khứ hoàn thành."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "would-rather",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "I'd rather",
+          "right": "walk than drive."
+        },
+        {
+          "left": "I'd rather you",
+          "right": "didn't tell anyone."
+        },
+        {
+          "left": "It's time",
+          "right": "to start dinner."
+        }
+      ],
+      "explanation": "Cùng chủ ngữ thì would rather + động từ nguyên dạng, khác chủ ngữ thì dùng quá khứ đơn. It's time đi với to V."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "would-rather",
+      "prompt": "I'd rather you don't park here.",
+      "answers": [
+        "I would rather you didn't park here.",
+        "I would rather you not park here."
+      ],
+      "explanation": "Sau would rather + you dùng quá khứ đơn nên don't thành didn't. Người Mỹ cũng nói you not park."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "would-rather",
+      "prompt": "I want you to stay here.",
+      "instruction": "Bắt đầu bằng I'd rather you.",
+      "answers": [
+        "I would rather you stayed here.",
+        "I would rather you stay here."
+      ],
+      "explanation": "Muốn người khác làm gì thì dùng would rather + you + quá khứ đơn. Người Mỹ cũng nói you stay."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "would-rather",
+      "prompt": "You sold my old bike. I'm not happy about that.",
+      "instruction": "Viết thành một câu, bắt đầu bằng I'd rather you.",
+      "answers": [
+        "I would rather you hadn't sold my old bike."
+      ],
+      "explanation": "Việc bán xe đã xảy ra nên dùng quá khứ hoàn thành, và ở phủ định vì ta mong nó đã không xảy ra."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "its-time",
+      "prompt": "It's ten o'clock. It's high time the children ___ in bed.",
+      "options": [
+        "were",
+        "are",
+        "will be",
+        "have been"
+      ],
+      "answer": 0,
+      "explanation": "Sau it's high time + chủ ngữ dùng quá khứ đơn, dù nói về hiện tại."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "its-time",
+      "prompt": "You're twenty! It's about time you ___ to cook. (learn)",
+      "answers": [
+        "learned",
+        "learnt"
+      ],
+      "explanation": "Sau it's about time + chủ ngữ dùng quá khứ đơn. Learned và learnt đều đúng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "its-time",
+      "prompt": "Đáng lẽ bạn phải xin lỗi cô ấy rồi.",
+      "orders": [
+        [
+          "it's",
+          "about time",
+          "you",
+          "said",
+          "sorry",
+          "to her"
+        ]
+      ],
+      "explanation": "It's about time + chủ ngữ + quá khứ đơn: said, không phải say."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "its-time",
+      "prompt": "It's time we had lunch.",
+      "correct": true,
+      "explanation": "Sau it's time + chủ ngữ dùng quá khứ đơn, dù bữa trưa chưa diễn ra."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "its-time",
+      "prompt": "It's high time he stops smoking.",
+      "correct": false,
+      "corrections": [
+        "It is high time he stopped smoking.",
+        "It is high time for him to stop smoking."
+      ],
+      "explanation": "Sau it's high time + chủ ngữ dùng quá khứ đơn nên stops thành stopped."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "its-time",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "It's time",
+          "right": "to go to bed."
+        },
+        {
+          "left": "It's time the baby",
+          "right": "went to bed."
+        },
+        {
+          "left": "I'd rather",
+          "right": "go to bed now."
+        }
+      ],
+      "explanation": "It's time đi với to V, it's time + chủ ngữ đi với quá khứ đơn, would rather đi với động từ nguyên dạng."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "its-time",
+      "prompt": "It's about time they tell us the truth.",
+      "answers": [
+        "It is about time they told us the truth.",
+        "It is about time for them to tell us the truth."
+      ],
+      "explanation": "Sau it's about time + chủ ngữ dùng quá khứ đơn nên tell thành told."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "its-time",
+      "prompt": "I'd rather to leave now, and it's time you go to bed.",
+      "answers": [
+        "I would rather leave now, and it is time you went to bed.",
+        "I would rather leave now, and it is time for you to go to bed.",
+        "I would rather leave now, and it is time to go to bed."
+      ],
+      "explanation": "Would rather không có to. Sau it's time + you dùng quá khứ đơn."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "its-time",
+      "prompt": "You should have cleaned your room already.",
+      "instruction": "Bắt đầu bằng It's high time you.",
+      "answers": [
+        "It is high time you cleaned your room."
+      ],
+      "explanation": "Đáng lẽ đã phải làm rồi: it's high time + chủ ngữ + quá khứ đơn."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "its-time",
+      "prompt": "It's seven o'clock. It's time ___ (get) up, Nam! You're fifteen, so it's high time you ___ (make) your own breakfast.",
+      "gaps": [
+        [
+          "to get",
+          "you got",
+          "we got"
+        ],
+        [
+          "made"
+        ]
+      ],
+      "explanation": "It's time không có chủ ngữ theo sau thì dùng to V, thêm chủ ngữ thì dùng quá khứ đơn: you got. It's high time + you thì dùng quá khứ đơn."
     }
   ]
 }

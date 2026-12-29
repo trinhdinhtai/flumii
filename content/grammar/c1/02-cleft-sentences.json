@@ -32,6 +32,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "cleft-sentences",
       "prompt": "It was Nam ___ broke the window.",
       "options": [
         "who",
@@ -44,6 +46,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "cleft-sentences",
       "prompt": "What this city needs ___ more trees.",
       "options": [
         "is",
@@ -56,6 +60,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "cleft-sentences",
       "prompt": "It ___ until midnight that we got home. (be, phủ định)",
       "answers": [
         "wasn't",
@@ -65,6 +71,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "cleft-sentences",
       "prompt": "What he did was ___ the fire brigade.",
       "options": [
         "call",
@@ -77,6 +85,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "cleft-sentences",
       "prompt": "___ worries me most is the cost. (điều khiến tôi lo nhất)",
       "answers": [
         "What"
@@ -85,6 +95,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "cleft-sentences",
       "prompt": "It was in Hue ___ they first met. (that, which)",
       "answers": [
         "that"
@@ -93,6 +105,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "cleft-sentences",
       "prompt": "No, it ___ Lan who called you, not Mai.",
       "options": [
         "was",
@@ -105,6 +119,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "cleft-sentences",
       "prompt": "The ___ she left early was that she felt ill. (lý do)",
       "answers": [
         "reason"
@@ -113,6 +129,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "cleft-sentences",
       "prompt": "Cái chúng ta cần là một kế hoạch tốt hơn. (bắt đầu bằng what)",
       "orders": [
         [
@@ -127,6 +145,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "cleft-sentences",
       "prompt": "Chính thời tiết đã làm hỏng chuyến đi.",
       "orders": [
         [
@@ -139,6 +159,433 @@
         ]
       ],
       "explanation": "It was + phần nhấn mạnh + that + phần còn lại."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "cleft-sentences",
+      "prompt": "It is the noise ___ keeps me awake, not the light.",
+      "options": [
+        "that",
+        "what",
+        "who",
+        "it"
+      ],
+      "answer": 0,
+      "explanation": "Nhấn mạnh vật trong it-cleft dùng that. Who chỉ dùng cho người."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "cleft-sentences",
+      "prompt": "It was not until 2010 ___ they opened a second shop.",
+      "options": [
+        "that",
+        "what",
+        "which",
+        "than"
+      ],
+      "answer": 0,
+      "explanation": "Mãi đến … mới là It was not until … that."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "cleft-sentences",
+      "prompt": "What annoyed us ___ the long wait.",
+      "options": [
+        "was",
+        "it was",
+        "were",
+        "that was"
+      ],
+      "answer": 0,
+      "explanation": "Sau mệnh đề what là to be, không thêm it hay that. The long wait là số ít nên dùng was."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "cleft-sentences",
+      "prompt": "Tom tưởng bạn làm vỡ cốc, nhưng người làm vỡ là Mai. Chọn câu đúng để sửa lại ý của Tom.",
+      "options": [
+        "No, it was Mai who broke the glass, not me.",
+        "No, it was Mai which broke the glass, not me.",
+        "No, it was me who broke the glass, not Mai.",
+        "No, it was the glass that Mai broke, not me."
+      ],
+      "answer": 0,
+      "explanation": "Cần nhấn mạnh người làm là Mai nên đặt Mai ngay sau it was, rồi dùng who."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "cleft-sentences",
+      "prompt": "It ___ my brother who called you last night. (be, thì quá khứ)",
+      "answers": [
+        "was"
+      ],
+      "explanation": "It-cleft nói về chuyện đã qua mở đầu bằng it was."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "cleft-sentences",
+      "prompt": "What I want now ___ a cup of tea. (be)",
+      "answers": [
+        "is"
+      ],
+      "explanation": "Mệnh đề what I want now được nối với a cup of tea bằng is."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "cleft-sentences",
+      "prompt": "What they did was ___ the old bridge. (repair)",
+      "answers": [
+        "repair",
+        "to repair"
+      ],
+      "explanation": "Sau What … did was, động từ ở nguyên dạng. Người bản ngữ cũng có khi thêm to."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "cleft-sentences",
+      "prompt": "Mãi đến tối qua tôi mới biết sự thật.",
+      "orders": [
+        [
+          "it",
+          "wasn't",
+          "until last night",
+          "that",
+          "I",
+          "learned",
+          "the truth"
+        ]
+      ],
+      "explanation": "Mãi đến … mới là It wasn't until … that, sau that là trật tự thường."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "cleft-sentences",
+      "prompt": "Điều làm họ ngạc nhiên là giá vé. (bắt đầu bằng what)",
+      "orders": [
+        [
+          "what",
+          "surprised",
+          "them",
+          "was",
+          "the ticket price"
+        ]
+      ],
+      "explanation": "What + động từ + tân ngữ làm chủ ngữ, rồi tới was và phần nhấn mạnh."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "cleft-sentences",
+      "prompt": "Chính em gái tôi đã vẽ bức tranh này.",
+      "orders": [
+        [
+          "it",
+          "was",
+          "my sister",
+          "who",
+          "painted",
+          "this picture"
+        ]
+      ],
+      "explanation": "It was + người được nhấn mạnh + who + phần còn lại."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "cleft-sentences",
+      "prompt": "Lý do tôi gọi là tôi cần lời khuyên của bạn. (bắt đầu bằng the reason)",
+      "orders": [
+        [
+          "the reason",
+          "I called",
+          "is",
+          "that",
+          "I need",
+          "your advice"
+        ],
+        [
+          "the reason",
+          "that",
+          "I called",
+          "is",
+          "I need",
+          "your advice"
+        ]
+      ],
+      "explanation": "The reason + mệnh đề + is + that + lời giải thích. That cũng có thể đứng ngay sau the reason."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "cleft-sentences",
+      "prompt": "It was Minh who won the prize.",
+      "correct": true,
+      "explanation": "Nhấn mạnh người làm: It was + người + who."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "cleft-sentences",
+      "prompt": "What I need it is a new phone.",
+      "correct": false,
+      "corrections": [
+        "What I need is a new phone.",
+        "It is a new phone that I need."
+      ],
+      "explanation": "Không thêm it vào sau mệnh đề what."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "cleft-sentences",
+      "prompt": "It was my uncle which taught me to swim.",
+      "correct": false,
+      "corrections": [
+        "It was my uncle who taught me to swim.",
+        "It was my uncle that taught me to swim."
+      ],
+      "explanation": "Nhấn mạnh người thì dùng who hoặc that, không dùng which."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "cleft-sentences",
+      "prompt": "What she did was lock all the doors.",
+      "correct": true,
+      "explanation": "Sau What … did was, động từ ở nguyên dạng lock."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "cleft-sentences",
+      "prompt": "It was until last year that he learned to drive.",
+      "correct": false,
+      "corrections": [
+        "It wasn't until last year that he learned to drive.",
+        "It was last year that he learned to drive.",
+        "It was only last year that he learned to drive.",
+        "He didn't learn to drive until last year."
+      ],
+      "explanation": "Mãi đến … mới phải có phủ định: It wasn't until … that."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "cleft-sentences",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "It was Lan",
+          "right": "who won the race."
+        },
+        {
+          "left": "What I need",
+          "right": "is a glass of water."
+        },
+        {
+          "left": "The reason I'm late",
+          "right": "is that I missed the bus."
+        }
+      ],
+      "explanation": "It was + người đi với who, mệnh đề what đi với is, còn the reason đi với is that."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "cleft-sentences",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "It is the price",
+          "right": "that worries me."
+        },
+        {
+          "left": "What worries me",
+          "right": "is the price."
+        },
+        {
+          "left": "What he did",
+          "right": "was say sorry."
+        }
+      ],
+      "explanation": "Cùng nhấn mạnh the price nhưng it-cleft đặt nó sau it is, còn what-cleft đưa nó xuống cuối câu."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "cleft-sentences",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "It wasn't until midnight",
+          "right": "that the guests left."
+        },
+        {
+          "left": "What surprised us",
+          "right": "was his calm voice."
+        },
+        {
+          "left": "What she did next",
+          "right": "was open all the windows."
+        }
+      ],
+      "explanation": "It wasn't until đi với that. Nhấn mạnh hành động bằng What … did thì sau was là động từ nguyên dạng."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "cleft-sentences",
+      "prompt": "It was my parents which chose this school.",
+      "answers": [
+        "It was my parents who chose this school.",
+        "It was my parents that chose this school."
+      ],
+      "explanation": "Nhấn mạnh người, kể cả số nhiều, thì vẫn là It was … who hoặc that."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "cleft-sentences",
+      "prompt": "What he did was wrote a letter to the manager.",
+      "answers": [
+        "What he did was write a letter to the manager.",
+        "What he did was to write a letter to the manager."
+      ],
+      "explanation": "Did đã mang thì quá khứ nên sau was dùng động từ nguyên dạng write."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "cleft-sentences",
+      "prompt": "It was until ten o'clock that the doctor arrived, and what surprised me it was his smile.",
+      "answers": [
+        "It wasn't until ten o'clock that the doctor arrived, and what surprised me was his smile.",
+        "It was ten o'clock when the doctor arrived, and what surprised me was his smile.",
+        "It was at ten o'clock that the doctor arrived, and what surprised me was his smile."
+      ],
+      "explanation": "Mãi đến … mới là It wasn't until. Sau mệnh đề what thì không thêm it."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "cleft-sentences",
+      "prompt": "The reason I called it is that what I need it is your help.",
+      "answers": [
+        "The reason I called is that what I need is your help.",
+        "The reason I called is that I need your help."
+      ],
+      "explanation": "Cả mệnh đề the reason I called lẫn mệnh đề what I need đều nối thẳng với is, không thêm it."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "cleft-sentences",
+      "prompt": "Hoa wrote this poem.",
+      "instruction": "Nhấn mạnh Hoa, bắt đầu bằng It was.",
+      "answers": [
+        "It was Hoa who wrote this poem.",
+        "It was Hoa that wrote this poem."
+      ],
+      "explanation": "Đặt người được nhấn mạnh sau it was, rồi dùng who hoặc that."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "cleft-sentences",
+      "prompt": "We need more time.",
+      "instruction": "Nhấn mạnh more time, bắt đầu bằng What.",
+      "answers": [
+        "What we need is more time."
+      ],
+      "explanation": "What we need làm chủ ngữ, rồi tới is và phần được nhấn mạnh."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "cleft-sentences",
+      "prompt": "They didn't get married until 2020.",
+      "instruction": "Bắt đầu bằng It wasn't.",
+      "answers": [
+        "It wasn't until 2020 that they got married."
+      ],
+      "explanation": "Phủ định đã chuyển lên It wasn't nên sau that là câu khẳng định: they got married."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "cleft-sentences",
+      "prompt": "She sold her old bike.",
+      "instruction": "Nhấn mạnh hành động, bắt đầu bằng What she did.",
+      "answers": [
+        "What she did was sell her old bike.",
+        "What she did was to sell her old bike."
+      ],
+      "explanation": "Thì quá khứ nằm ở did và was, còn động từ chính về nguyên dạng sell."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "cleft-sentences",
+      "prompt": "What I love most about my job ___ (be) the freedom. It is my boss, though, ___ (who, which) makes it special. The reason I stay ___ (be) that I learn something every day.",
+      "gaps": [
+        [
+          "is"
+        ],
+        [
+          "who"
+        ],
+        [
+          "is"
+        ]
+      ],
+      "explanation": "Mệnh đề what và the reason I stay đều nối với phần sau bằng is. My boss là người nên dùng who."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "cleft-sentences",
+      "prompt": "Everyone thanked Nam for the party last week, but it ___ (be) Lan who planned it. What Nam did was ___ (buy) the cake. It ___ (be, phủ định) until yesterday that I found out.",
+      "gaps": [
+        [
+          "was"
+        ],
+        [
+          "buy",
+          "to buy"
+        ],
+        [
+          "wasn't"
+        ]
+      ],
+      "explanation": "It was … who nhấn mạnh người làm. Sau What … did was là động từ nguyên dạng. Mãi đến … mới là It wasn't until."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "cleft-sentences",
+      "prompt": "___ (what, that) surprised me most about the trip was the food. It was in a small village ___ (that, which) we had our best meal. What we did afterwards was ___ (ask) the cook for the recipe.",
+      "gaps": [
+        [
+          "What"
+        ],
+        [
+          "that"
+        ],
+        [
+          "ask",
+          "to ask"
+        ]
+      ],
+      "explanation": "What mở đầu mệnh đề làm chủ ngữ. Nhấn mạnh nơi chốn dùng that. Sau What … did was là động từ nguyên dạng."
     }
   ]
 }
