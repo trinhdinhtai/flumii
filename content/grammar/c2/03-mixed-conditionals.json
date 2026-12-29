@@ -32,6 +32,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
       "prompt": "If I had saved some money, I ___ a car now.",
       "options": [
         "would have",
@@ -44,6 +46,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
       "prompt": "If he weren't so shy, he ___ to her at the party last night.",
       "options": [
         "would have talked",
@@ -56,14 +60,20 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
       "prompt": "If she hadn't missed her flight this morning, she ___ here now. (be)",
       "answers": [
-        "would be"
+        "would be",
+        "could be",
+        "might be"
       ],
       "explanation": "Điều kiện ở quá khứ, kết quả ở hiện tại: would + động từ nguyên dạng."
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
       "prompt": "If we ___ that mistake last year, we would be rich today. (not, make)",
       "answers": [
         "hadn't made",
@@ -73,6 +83,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
       "prompt": "If they had followed the doctor's advice, they ___ healthy today.",
       "options": [
         "would be",
@@ -85,15 +97,20 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
       "prompt": "I'm not good at maths. If I ___ good at it, I would have passed last week's test. (be)",
       "answers": [
         "were",
-        "was"
+        "was",
+        "had been"
       ],
       "explanation": "Đây là sự thật lúc nào cũng đúng nên mệnh đề if dùng quá khứ đơn."
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
       "prompt": "If I ___ my wallet yesterday, I would have some money now.",
       "options": [
         "hadn't lost",
@@ -106,6 +123,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
       "prompt": "He doesn't speak English. If he did, he ___ that job last year. (get, would)",
       "answers": [
         "would have got",
@@ -117,35 +136,533 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
       "prompt": "Nếu tối qua bạn đi ngủ sớm thì giờ bạn đã không mệt.",
       "orders": [
         [
           "if",
           "you had",
           "gone to bed",
-          "early,",
+          "early",
           "you wouldn't",
           "be",
           "tired now"
+        ],
+        [
+          "you wouldn't",
+          "be",
+          "tired now",
+          "if",
+          "you had",
+          "gone to bed",
+          "early"
         ]
       ],
       "explanation": "Điều kiện ở quá khứ dùng had + V3, kết quả bây giờ dùng wouldn't + nguyên dạng."
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
       "prompt": "Nếu tôi cao hơn thì năm ngoái tôi đã vào được đội bóng.",
       "orders": [
         [
           "if",
           "I",
           "were",
-          "taller,",
+          "taller",
           "I would",
           "have joined",
           "the team last year"
+        ],
+        [
+          "I would",
+          "have joined",
+          "the team last year",
+          "if",
+          "I",
+          "were",
+          "taller"
         ]
       ],
       "explanation": "Sự thật hiện tại dùng quá khứ đơn, chuyện đã qua dùng would have + V3."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
+      "prompt": "If I had learned Japanese at school, I ___ it now.",
+      "options": [
+        "would speak",
+        "would have spoken",
+        "will speak",
+        "had spoken"
+      ],
+      "answer": 0,
+      "explanation": "Now cho biết kết quả ở hiện tại nên dùng would + động từ nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
+      "prompt": "If she ___ the job last year, she would be our boss today.",
+      "options": [
+        "had taken",
+        "took",
+        "would take",
+        "has taken"
+      ],
+      "answer": 0,
+      "explanation": "Last year cho biết điều kiện ở quá khứ nên dùng quá khứ hoàn thành."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
+      "prompt": "If I weren't afraid of flying, I ___ with you last summer.",
+      "options": [
+        "would have gone",
+        "would go",
+        "would have went",
+        "had gone"
+      ],
+      "answer": 0,
+      "explanation": "Nỗi sợ là sự thật bây giờ, còn chuyến đi là chuyện mùa hè trước nên dùng would have + quá khứ phân từ gone."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "mixed-conditionals",
+      "prompt": "Thực tế: I ate too much at lunch, so I'm not hungry now. Chọn câu điều kiện đúng nghĩa.",
+      "options": [
+        "If I hadn't eaten so much at lunch, I would be hungry now.",
+        "If I didn't eat so much at lunch, I would be hungry now.",
+        "If I hadn't eaten so much at lunch, I would have been hungry now.",
+        "If I had eaten so much at lunch, I wouldn't be hungry now."
+      ],
+      "answer": 0,
+      "explanation": "Thực tế đã ăn nhiều nên viết hadn't eaten. Thực tế bây giờ không đói nên viết would be."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
+      "prompt": "If it had snowed last night, the roads ___ white now. (be, would)",
+      "answers": [
+        "would be"
+      ],
+      "explanation": "Now cho biết kết quả ở hiện tại: would + động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
+      "prompt": "If you had brought your coat this morning, you ___ cold now. (be, would, phủ định)",
+      "answers": [
+        "wouldn't be"
+      ],
+      "explanation": "Điều kiện ở quá khứ, kết quả bây giờ: wouldn't + động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
+      "prompt": "If we ___ our tickets at home this morning, we would be inside the theatre now. (not, leave)",
+      "answers": [
+        "hadn't left"
+      ],
+      "explanation": "Việc quên vé đã xảy ra sáng nay nên mệnh đề if dùng hadn't + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
+      "prompt": "Giờ này chúng tôi đang ở nhà nếu không lỡ chuyến xe buýt.",
+      "orders": [
+        [
+          "we",
+          "would be",
+          "at home now",
+          "if we",
+          "hadn't missed",
+          "the bus"
+        ],
+        [
+          "if we",
+          "hadn't missed",
+          "the bus",
+          "we",
+          "would be",
+          "at home now"
+        ]
+      ],
+      "explanation": "Việc lỡ xe đã qua nên dùng hadn't missed, còn kết quả bây giờ dùng would be."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
+      "prompt": "Anh ấy đã không ngã hôm qua nếu anh ấy cẩn thận hơn.",
+      "orders": [
+        [
+          "he",
+          "wouldn't have",
+          "fallen yesterday",
+          "if he",
+          "were",
+          "more careful"
+        ],
+        [
+          "if he",
+          "were",
+          "more careful",
+          "he",
+          "wouldn't have",
+          "fallen yesterday"
+        ]
+      ],
+      "explanation": "Tính cẩn thận là sự thật nói chung nên dùng were, còn việc ngã hôm qua dùng wouldn't have + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
+      "prompt": "Bây giờ bạn sẽ giàu nếu hồi đó bạn mua mảnh đất ấy.",
+      "orders": [
+        [
+          "you",
+          "would be",
+          "rich now",
+          "if you",
+          "had bought",
+          "that land"
+        ],
+        [
+          "if you",
+          "had bought",
+          "that land",
+          "you",
+          "would be",
+          "rich now"
+        ]
+      ],
+      "explanation": "Việc mua đất thuộc quá khứ nên dùng had bought, kết quả bây giờ dùng would be."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "mixed-conditionals",
+      "prompt": "Bây giờ bạn có làm đầu bếp không nếu hồi đó bạn không gặp ông ấy?",
+      "orders": [
+        [
+          "would",
+          "you",
+          "be",
+          "a chef now",
+          "if you",
+          "hadn't met",
+          "him"
+        ],
+        [
+          "if you",
+          "hadn't met",
+          "him",
+          "would",
+          "you",
+          "be",
+          "a chef now"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đưa would lên trước you. Mệnh đề if giữ trật tự thường và dùng hadn't + quá khứ phân từ."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
+      "prompt": "If I had bought that phone, I would be poor now.",
+      "correct": true,
+      "explanation": "Điều kiện ở quá khứ dùng had bought, kết quả bây giờ dùng would be."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
+      "prompt": "If he had studied law, he would have been a lawyer now.",
+      "correct": false,
+      "corrections": [
+        "If he had studied law, he would be a lawyer now.",
+        "If he had studied law, he could be a lawyer now.",
+        "If he had studied law, he might be a lawyer now."
+      ],
+      "explanation": "Now cho biết kết quả ở hiện tại nên dùng would be, không dùng would have been."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
+      "prompt": "If they didn't sell the house last year, they would live here now.",
+      "correct": false,
+      "corrections": [
+        "If they hadn't sold the house last year, they would live here now."
+      ],
+      "explanation": "Việc bán nhà đã xảy ra năm ngoái nên dùng quá khứ hoàn thành."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
+      "prompt": "If she liked music, she would have come to the concert last night.",
+      "correct": true,
+      "explanation": "Sở thích là sự thật bây giờ nên dùng liked, còn buổi hoà nhạc tối qua dùng would have come."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "mixed-conditionals",
+      "prompt": "If I wasn't allergic to cats, I would adopt that kitten last week.",
+      "correct": false,
+      "corrections": [
+        "If I wasn't allergic to cats, I would have adopted that kitten last week.",
+        "If I weren't allergic to cats, I would have adopted that kitten last week.",
+        "If I hadn't been allergic to cats, I would have adopted that kitten last week.",
+        "If I wasn't allergic to cats, I could have adopted that kitten last week.",
+        "If I weren't allergic to cats, I could have adopted that kitten last week.",
+        "If I hadn't been allergic to cats, I could have adopted that kitten last week.",
+        "If I wasn't allergic to cats, I might have adopted that kitten last week.",
+        "If I weren't allergic to cats, I might have adopted that kitten last week.",
+        "If I hadn't been allergic to cats, I might have adopted that kitten last week."
+      ],
+      "explanation": "Dị ứng là sự thật lúc nào cũng đúng nên giữ quá khứ đơn. Last week thì kết quả dùng would have + quá khứ phân từ."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "If I had eaten breakfast,",
+          "right": "I wouldn't be hungry now."
+        },
+        {
+          "left": "If she had finished medical school,",
+          "right": "she would be a doctor today."
+        },
+        {
+          "left": "If they had fixed the car,",
+          "right": "they would be on the road now."
+        }
+      ],
+      "explanation": "Cả ba điều kiện đều ở quá khứ, còn kết quả ở hiện tại dùng would + động từ nguyên dạng."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "mixed-conditionals",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "He would be at school now",
+          "right": "if he hadn't broken his leg."
+        },
+        {
+          "left": "We would have a garden now",
+          "right": "if we had bought the bigger house."
+        },
+        {
+          "left": "I would speak Spanish now",
+          "right": "if I had grown up in Mexico."
+        }
+      ],
+      "explanation": "Mệnh đề if đứng sau vẫn dùng quá khứ hoàn thành để nói về việc đã qua."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "If Lan weren't so kind,",
+          "right": "she would have shouted at us yesterday."
+        },
+        {
+          "left": "If Minh hadn't hurt his foot,",
+          "right": "he would be running with us now."
+        },
+        {
+          "left": "If my parents had a car,",
+          "right": "they would have driven us home last night."
+        }
+      ],
+      "explanation": "Sự thật bây giờ dùng quá khứ đơn và đi với chuyện đã qua. Việc đã qua dùng quá khứ hoàn thành và đi với kết quả bây giờ."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
+      "prompt": "If you had listened to me, you would have been safe now.",
+      "answers": [
+        "If you had listened to me, you would be safe now.",
+        "If you had listened to me, you could be safe now.",
+        "If you had listened to me, you might be safe now."
+      ],
+      "explanation": "Now cho biết kết quả ở hiện tại nên dùng would + động từ nguyên dạng."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
+      "prompt": "If she was stronger, she would win the match yesterday.",
+      "answers": [
+        "If she was stronger, she would have won the match yesterday.",
+        "If she were stronger, she would have won the match yesterday.",
+        "If she had been stronger, she would have won the match yesterday.",
+        "If she was stronger, she could have won the match yesterday.",
+        "If she were stronger, she could have won the match yesterday.",
+        "If she had been stronger, she could have won the match yesterday.",
+        "If she was stronger, she might have won the match yesterday.",
+        "If she were stronger, she might have won the match yesterday.",
+        "If she had been stronger, she might have won the match yesterday."
+      ],
+      "explanation": "Yesterday cho biết kết quả trong quá khứ nên dùng would have + quá khứ phân từ won."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "mixed-conditionals",
+      "prompt": "If I didn't spend all my money yesterday, I could have bought lunch now.",
+      "answers": [
+        "If I hadn't spent all my money yesterday, I could buy lunch now.",
+        "If I hadn't spent all my money yesterday, I would buy lunch now.",
+        "If I hadn't spent all my money yesterday, I would be able to buy lunch now."
+      ],
+      "explanation": "Yesterday thì mệnh đề if dùng quá khứ hoàn thành. Now thì kết quả dùng could + động từ nguyên dạng."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "mixed-conditionals",
+      "prompt": "He would have been rich today if he would have kept those paintings.",
+      "answers": [
+        "He would be rich today if he had kept those paintings.",
+        "He could be rich today if he had kept those paintings.",
+        "He might be rich today if he had kept those paintings."
+      ],
+      "explanation": "Today thì kết quả là would be. Mệnh đề if không dùng would mà dùng had + quá khứ phân từ."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
+      "prompt": "I didn't save any money, so I can't travel now.",
+      "instruction": "Bắt đầu bằng If I had và dùng could.",
+      "answers": [
+        "If I had saved some money, I could travel now.",
+        "If I had saved any money, I could travel now.",
+        "If I had saved money, I could travel now."
+      ],
+      "explanation": "Điều kiện ở quá khứ: had saved. Kết quả bây giờ: could + động từ nguyên dạng."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "mixed-conditionals",
+      "prompt": "I don't know her address, so I didn't send her a card last week.",
+      "instruction": "Bắt đầu bằng If I và dùng would.",
+      "answers": [
+        "If I knew her address, I would have sent her a card last week.",
+        "If I had known her address, I would have sent her a card last week."
+      ],
+      "explanation": "Không biết địa chỉ là sự thật bây giờ nên dùng knew; had known cũng đúng nếu chỉ nói về lúc đó. Last week thì dùng would have + quá khứ phân từ."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "mixed-conditionals",
+      "prompt": "He is lazy, so he didn't finish the work yesterday.",
+      "instruction": "Bắt đầu bằng If he, giữ từ lazy và dùng would.",
+      "answers": [
+        "If he weren't lazy, he would have finished the work yesterday.",
+        "If he wasn't lazy, he would have finished the work yesterday.",
+        "If he weren't so lazy, he would have finished the work yesterday.",
+        "If he wasn't so lazy, he would have finished the work yesterday.",
+        "If he hadn't been lazy, he would have finished the work yesterday.",
+        "If he hadn't been so lazy, he would have finished the work yesterday."
+      ],
+      "explanation": "Tính lười là sự thật bây giờ nên dùng weren't; hadn't been cũng đúng nếu chỉ nói về hôm qua. Còn việc hôm qua dùng would have + quá khứ phân từ."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "mixed-conditionals",
+      "prompt": "They didn't follow the map, so they are lost now.",
+      "instruction": "Bắt đầu bằng They wouldn't và dùng if.",
+      "answers": [
+        "They wouldn't be lost now if they had followed the map."
+      ],
+      "explanation": "Kết quả bây giờ: wouldn't be. Điều kiện ở quá khứ: had followed."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "mixed-conditionals",
+      "prompt": "I failed my driving test last month. If I ___ (pass) it, I ___ (have, would) a car now, and we ___ (be, would) at the beach today.",
+      "gaps": [
+        [
+          "had passed"
+        ],
+        [
+          "would have"
+        ],
+        [
+          "would be"
+        ]
+      ],
+      "explanation": "Bài thi đã qua nên dùng had passed. Now và today cho biết kết quả ở hiện tại nên dùng would + động từ nguyên dạng."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "mixed-conditionals",
+      "prompt": "Nam is a very careful man. If he ___ (be, phủ định) so careful, he ___ (lose, would) his passport in Paris last week. And if he ___ (lose) it then, he would still be in France now.",
+      "gaps": [
+        [
+          "weren't",
+          "wasn't",
+          "hadn't been"
+        ],
+        [
+          "would have lost"
+        ],
+        [
+          "had lost"
+        ]
+      ],
+      "explanation": "Tính cẩn thận là sự thật bây giờ nên dùng quá khứ đơn. Last week thì dùng would have lost. Câu cuối điều kiện ở quá khứ nên dùng had lost."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "mixed-conditionals",
+      "prompt": "My sister moved to Japan in 2015. If she ___ (stay) in Vietnam, she ___ (speak, would, phủ định) Japanese so well now. If I ___ (be) as brave as her, I would have gone with her then.",
+      "gaps": [
+        [
+          "had stayed"
+        ],
+        [
+          "wouldn't speak",
+          "wouldn't be speaking"
+        ],
+        [
+          "were",
+          "was",
+          "had been"
+        ]
+      ],
+      "explanation": "Việc ở lại thuộc quá khứ nên dùng had stayed, kết quả bây giờ dùng wouldn't speak. Sự can đảm là chuyện nói chung nên dùng were."
     }
   ]
 }
