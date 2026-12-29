@@ -1,5 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
+import { drawExercises } from "./grammar-draw";
+import type { GrammarExerciseDifficulty } from "./grammar-lesson";
 import {
   explanationGroups,
   explanationSections,
@@ -256,11 +258,20 @@ describe("Grading a word order Grammar Exercise", () => {
 });
 
 describe("The Grammar Exercises of content/grammar", () => {
-  type Exercise = { kind: string; prompt: string; answers: string[]; orders: string[][] };
+  type Exercise = {
+    kind: string;
+    prompt: string;
+    difficulty: GrammarExerciseDifficulty;
+    point: string;
+    answers: string[];
+    orders: string[][];
+  };
+  type Lesson = { title: string; points: string[]; exercises: Exercise[] };
   const folder = new URL("../../../content/grammar/", import.meta.url);
-  const exercises = readdirSync(folder, { recursive: true, encoding: "utf8" })
+  const lessons = readdirSync(folder, { recursive: true, encoding: "utf8" })
     .filter((name) => name.endsWith(".json"))
-    .flatMap((name) => JSON.parse(readFileSync(new URL(name.replaceAll("\\", "/"), folder), "utf8")).exercises as Exercise[]);
+    .map((name) => JSON.parse(readFileSync(new URL(name.replaceAll("\\", "/"), folder), "utf8")) as Lesson);
+  const exercises = lessons.flatMap((lesson) => lesson.exercises);
   const gaps = exercises.filter(({ kind }) => kind === "gap");
   const wordOrders = exercises.filter(({ kind }) => kind === "order");
 
@@ -279,5 +290,30 @@ describe("The Grammar Exercises of content/grammar", () => {
   it("take every right order of theirs", () => {
     expect(wordOrders.length).toBeGreaterThan(50);
     for (const { orders } of wordOrders) for (const order of orders) expect(matchedOrder(order, orders)).toBe(order);
+  });
+
+  // The lessons whose bank is not written yet still have the 10 exercises they began with.
+  const banks = lessons.filter((lesson) => lesson.exercises.length > 10);
+
+  it("make banks of 40, of the difficulties and eight kinds of the template, about every point of their lesson", () => {
+    expect(banks.map(({ title }) => title)).toEqual(expect.arrayContaining(["Động từ to be", "Câu điều kiện loại 1 và loại 2"]));
+    for (const { title, points, exercises: bank } of banks) {
+      const ofDifficulty = [1, 2, 3].map((level) => bank.filter(({ difficulty }) => difficulty === level).length);
+      expect(ofDifficulty, title).toEqual([15, 15, 10]);
+      expect([...new Set(bank.map(({ kind }) => kind))].sort(), title).toEqual(
+        ["choice", "cloze", "correction", "gap", "judge", "matching", "order", "rewrite"],
+      );
+      expect([...new Set(bank.map(({ point }) => point))].sort(), title).toEqual([...points].sort());
+    }
+  });
+
+  it("make banks a first run draws 4 of difficulty 1 and 4 of 2 from, at most 2 of a kind", () => {
+    for (const { title, exercises: bank } of banks) {
+      const drawable = bank.map((exercise, i) => ({ ...exercise, id: `${i}` }));
+      const run = drawExercises(drawable, { first: true, metAt: new Map(), previous: new Set() }, Math.random);
+      expect(run.map(({ difficulty }) => difficulty), title).toEqual([1, 1, 1, 1, 2, 2, 2, 2]);
+      const kinds = run.map(({ kind }) => kind);
+      expect(kinds.filter((kind) => kinds.filter((other) => other === kind).length > 2), title).toEqual([]);
+    }
   });
 });

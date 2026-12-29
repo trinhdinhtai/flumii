@@ -36,17 +36,37 @@ Với dạng viết tắt, tô cả cụm: viết `**I'm**`, `**It's**`, `**I'm 
 
 ## Bài tập
 
-Bài tập của bài là một ngân hàng câu; mỗi lượt luyện tập rút 8 câu từ đó, từ dễ tới khó, nên thứ tự câu trong file không quan trọng. Nên có 40 câu: 15 câu độ khó 1, 15 câu độ khó 2, 10 câu độ khó 3. Bài chỉ đăng được khi có ít nhất 8 câu độ khó 1 hoặc 2 thuộc các dạng của lượt đầu; trong các dạng dưới đây, Trắc nghiệm, Điền vào chỗ trống, Sắp xếp, Đúng hay sai và Ghép vế thuộc lượt đầu, còn Sửa lỗi, Viết lại câu và Điền đoạn văn chỉ có từ lượt thứ hai. Chỉ hỏi điều bài đã dạy, và có câu cho từng lỗi hay gặp.
+Bài tập của bài là một ngân hàng 40 câu; mỗi lượt luyện tập rút 8 câu từ đó, từ dễ tới khó, nên thứ tự câu trong file không quan trọng. Câu tự soạn, không chép từ sách hay trang khác. Chỉ hỏi điều bài đã dạy. Mỗi lỗi hay gặp và mỗi điểm trong `points` đều phải có câu hỏi; bài có nhiều điểm thì chia gần đều.
 
-- **Trắc nghiệm** (`choice`): bốn lựa chọn, `answer` là vị trí của lựa chọn đúng, tính từ 0. Lựa chọn sai lấy từ lỗi người Việt hay mắc. Chỉ một lựa chọn được đúng.
-- **Điền vào chỗ trống** (`gap`): đúng một chỗ `___`. Cho từ gốc trong ngoặc khi cần chia, như `(work)`. `answers` ghi mọi đáp án đúng. Dạng viết tắt và dạng đầy đủ là một, nên chỉ cần ghi một trong hai; câu mà đảo vị trí khi viết đầy đủ (`Isn't she` / `Is she not`) thì ghi cả hai. Phần trong ngoặc đơn không tính vào câu khi Learner gõ lại cả câu.
-- **Sắp xếp** (`order`): `prompt` là nghĩa tiếng Việt. `orders` ghi mọi thứ tự đúng; các mảnh viết thường, trừ I và tên riêng.
+### Phân bổ độ khó và dạng
+
+| Dạng | Mức 1 | Mức 2 | Mức 3 | Tổng | Có ở lượt đầu |
+| --- | --- | --- | --- | --- | --- |
+| Trắc nghiệm (`choice`) | 4 | 3 | 1 | 8 | có |
+| Điền từ (`gap`) | 4 | 3 | 0 | 7 | có |
+| Sắp xếp từ (`order`) | 2 | 3 | 1 | 6 | có |
+| Đúng hay sai (`judge`) | 3 | 1 | 1 | 5 | có |
+| Ghép vế (`matching`) | 2 | 1 | 0 | 3 | có |
+| Sửa lỗi (`correction`) | 0 | 2 | 2 | 4 | không |
+| Viết lại câu (`rewrite`) | 0 | 1 | 3 | 4 | không |
+| Điền đoạn văn (`cloze`) | 0 | 1 | 2 | 3 | không |
+| **Tổng** | **15** | **15** | **10** | **40** | |
+
+Tổng mỗi mức và việc có đủ tám dạng là bắt buộc với mọi bài trong `content/grammar` đã có ngân hàng, có test kiểm tra; bài chưa soạn ngân hàng còn 10 câu cũ thì chưa bị xét. Số câu từng dạng xê dịch một hai câu cũng được, miễn là lượt đầu vẫn rút được 4 câu mức 1 và 4 câu mức 2 với nhiều nhất 2 câu mỗi dạng. Lượt đầu không có câu mức 3 và chỉ có các dạng ghi "có" ở bảng trên. Trong app, bài chỉ đăng được khi có ít nhất 8 câu mức 1 hoặc 2 thuộc các dạng đó.
+
+- **Mức 1:** một câu ngắn, hỏi thẳng quy tắc chính của bài. Nhìn chủ ngữ hay một dấu hiệu là chọn được.
+- **Mức 2:** cần nhớ thêm một bước: phủ định, câu hỏi, số nhiều không có -s, mệnh đề đứng sau. Các lỗi hay gặp quen thuộc nằm ở đây.
+- **Mức 3:** phải tự viết cả câu, để ý hai chỗ cùng lúc, hoặc phân biệt hai điểm dễ nhầm. Khó ở ngữ pháp, không khó ở từ vựng: từ dùng trong câu không vượt trình độ của bài.
+
+### Cách viết từng dạng trong file
+
+- **Trắc nghiệm** (`choice`): bốn lựa chọn, `answer` là vị trí của lựa chọn đúng, tính từ 0. Lựa chọn sai lấy từ lỗi người Việt hay mắc. Chỉ một lựa chọn được đúng: câu phải có dấu hiệu loại ba lựa chọn kia, như *now*, *tomorrow* hay thì của vế còn lại.
+- **Điền từ** (`gap`): đúng một chỗ `___`. Cho từ gốc trong ngoặc khi cần chia, như `(work)`. `answers` ghi mọi đáp án đúng. Dạng viết tắt và dạng đầy đủ là một, nên chỉ cần ghi một trong hai; câu mà đảo vị trí khi viết đầy đủ (`Isn't she` / `Is she not`) thì ghi cả hai. Nếu nhiều thì hay nhiều động từ khuyết thiếu đều hợp thì ghi thêm vào ngoặc, như `(be, phủ định)` hay `(go, will)`. Phần trong ngoặc đơn không tính vào câu khi Learner gõ lại cả câu.
+- **Sắp xếp từ** (`order`): `prompt` là nghĩa tiếng Việt. `orders` ghi mọi thứ tự đúng; các mảnh viết thường, trừ I và tên riêng. Dấu cuối câu là dấu chấm, câu hỏi thì ghi `"end": "?"`. Với các mảnh đã có, thử đưa trạng từ chỉ thời gian, mệnh đề if hay hai tên nối bằng *and* sang chỗ khác: thứ tự nào vẫn thành câu đúng thì ghi thêm, hoặc gộp mảnh cho bớt thứ tự (`rains tomorrow`). Không để dấu phẩy trong mảnh, vì nó lộ thứ tự: cho mệnh đề phụ đứng sau trong đề và trong thứ tự đầu tiên.
 - **Sửa lỗi** (`correction`): `prompt` là một câu sai, lấy từ lỗi người Việt hay mắc. `answers` ghi mọi câu đúng, câu đầu tiên là câu hiện cho Learner. Learner gõ lại cả câu.
-- **Viết lại câu** (`rewrite`): `prompt` là câu gốc, `instruction` là yêu cầu bằng tiếng Việt, `answers` ghi mọi câu đúng. Yêu cầu phải đủ chặt để chỉ có vài cách viết đúng, ví dụ "Bắt đầu bằng If".
+- **Viết lại câu** (`rewrite`): `prompt` là câu gốc, `instruction` là yêu cầu bằng tiếng Việt, `answers` ghi mọi câu đúng. Yêu cầu phải đủ chặt để chỉ có vài cách viết đúng, ví dụ "Bắt đầu bằng If I had và dùng would."; nếu không thì *could*, *might* cũng đúng và phải ghi thêm.
 
-Khi chấm hai dạng này, app không tính chữ hoa, dấu phẩy, dấu câu cuối câu, khoảng trắng thừa và dạng viết tắt. Vì vậy câu trong đề phải khác mọi câu đúng ở điểm khác, nếu không thì file bị báo lỗi `prompt-accepted`: lỗi dấu phẩy chỉ hỏi được bằng trắc nghiệm.
-
-Trong `answers` của hai dạng này, viết đầy đủ *is*, *has*, *had*, *would*, không viết *'s*, *'d*: *'s* được hiểu là cả *is* lẫn *has*, nên ghi `She's very tall.` thì `She has very tall.` cũng được tính đúng. Ghi `She is very tall.` thì `She's very tall.` vẫn đúng.
+Với câu sai mà sửa được ở nhiều chỗ, ghi đủ các cách sửa: `If I had a car, I will drive you.` sửa thành *would*, *could*, *might*, hay đổi *had* thành *have* đều đúng.
 
 ```json
 { "kind": "correction", "prompt": "She very tall.", "answers": ["She is very tall."], "explanation": "Trước tính từ cần có to be." }
@@ -67,18 +87,31 @@ Trong `answers` của hai dạng này, viết đầy đủ *is*, *has*, *had*, *
 { "kind": "matching", "prompt": "Ghép hai vế thành câu đúng.", "pairs": [{ "left": "If you heat ice,", "right": "it melts." }, { "left": "If it rains tomorrow,", "right": "we will stay home." }, { "left": "If I were you,", "right": "I would see a doctor." }], "explanation": "Loại 0 nói sự thật, loại 1 nói việc có thể xảy ra, loại 2 nói việc không có thật." }
 ```
 
-`explanation` nói vì sao đáp án đúng, một hai câu tiếng Việt.
+`explanation` nói vì sao đáp án đúng, một hai câu tiếng Việt. Nói quy tắc hay dấu hiệu trong câu, không chỉ nhắc lại đáp án.
 
-Mỗi câu còn có hai giá trị, trong file hay trong trình soạn:
+### Dấu phẩy, dạng viết tắt và cách viết khác
+
+Khi chấm câu tự viết, app không tính chữ hoa, dấu phẩy, dấu câu cuối câu, khoảng trắng thừa và dạng viết tắt.
+
+- **Dấu phẩy:** câu trong đề phải khác mọi câu đúng ở điểm khác dấu phẩy, nếu không thì file bị báo lỗi `prompt-accepted`. Lỗi dấu phẩy, như ở mệnh đề quan hệ, chỉ hỏi được bằng trắc nghiệm.
+- **Dạng viết tắt:** *don't* và *do not*, *I'm* và *I am* là một, chỉ cần ghi một dạng. Trong `answers` và `corrections`, viết đầy đủ *is*, *has*, *had*, *would*, không viết *'s*, *'d*: *'s* được hiểu là cả *is* lẫn *has*, nên ghi `She's very tall.` thì `She has very tall.` cũng được tính đúng. Ghi `She is very tall.` thì `She's very tall.` vẫn đúng.
+- **Số:** *15* và *fifteen* là hai cách viết khác nhau, nên ghi cả hai.
+- **Cách nói thân mật:** cách nào người bản ngữ hay dùng, như *if I was*, thì vẫn ghi vào đáp án, đứng sau cách bài dạy, và nói rõ trong lời giải thích.
+
+Rủi ro lớn nhất là thiếu một đáp án đúng, vì Learner bị chấm sai oan. Soạn xong, tự gõ vài cách viết cho mỗi câu tự viết: còn cách đúng nào chưa có thì ghi thêm hoặc siết yêu cầu.
+
+### Độ khó, điểm ngữ pháp và nạp lại
+
+Mỗi câu còn có hai giá trị, trong file hay trong trình soạn. Trong file thì ghi cả hai cho mọi câu:
 
 - `difficulty`: độ khó 1 (dễ), 2 (vừa) hoặc 3 (khó). Câu mới không ghi thì là 1.
 - `point`: mã điểm ngữ pháp của câu, phải là một trong các `points` của bài. Câu mới không ghi thì là điểm đầu tiên của bài.
 
-Khi nạp lại với `--update`, một câu được nhận ra bằng dạng và đề (`prompt`), câu Viết lại thì thêm cả yêu cầu (`instruction`), câu Ghép vế thì thêm cả các vế trái, nên trong một file không được có hai câu trùng hết các phần đó. Câu đã có chỉ được đặt lại hai giá trị trên khi file có ghi; chữ của câu giữ nguyên và không câu nào bị xoá. Nếu Operator đã sửa đề, sửa yêu cầu, sửa vế trái hay xoá một câu thì câu trong file được coi là câu còn thiếu và được thêm vào. Bài trong app không dạy điểm mà câu trong file ghi thì câu mới không được thêm, câu đã có giữ điểm cũ, và script báo ra.
+Khi nạp lại với `--update`, một câu được nhận ra bằng dạng và đề (`prompt`), câu Viết lại thì thêm cả yêu cầu (`instruction`), câu Ghép vế thì thêm cả các vế trái, nên trong một file không được có hai câu trùng hết các phần đó. Câu đã có chỉ được đặt lại hai giá trị trên khi file có ghi; chữ và đáp án của câu giữ nguyên và không câu nào bị xoá, nên đáp án thêm vào file cho câu đã có thì Operator phải tự thêm trong app. Nếu Operator đã sửa đề, sửa yêu cầu, sửa vế trái hay xoá một câu thì câu trong file được coi là câu còn thiếu và được thêm vào. Bài trong app không dạy điểm mà câu trong file ghi thì câu mới không được thêm, câu đã có giữ điểm cũ, và script báo ra.
 
 ## Ví dụ
 
-Xem `content/grammar/a1/01-verb-to-be.json`.
+Hai bài mẫu có đủ ngân hàng 40 câu: `content/grammar/a1/01-verb-to-be.json` (một điểm) và `content/grammar/b1/02-conditionals-1-2.json` (hai điểm). Phần giải thích viết như sau:
 
 ```
 Động từ **to be** (là, thì, ở) nối chủ ngữ với điều ta nói về nó …

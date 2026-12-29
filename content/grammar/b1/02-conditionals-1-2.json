@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "first-conditional",
       "prompt": "If it ___ tomorrow, we'll stay at home.",
       "options": [
         "rains",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "second-conditional",
       "prompt": "If I ___ more money, I would buy that house. (have)",
       "answers": [
         "had"
@@ -56,6 +60,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "second-conditional",
       "prompt": "If I ___ you, I would talk to her.",
       "options": [
         "were",
@@ -68,6 +74,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "second-conditional",
       "prompt": "If she had a car, she ___ to work.",
       "options": [
         "would drive",
@@ -80,6 +88,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "first-conditional",
       "prompt": "If you don't hurry, you ___ the train. (miss, will)",
       "answers": [
         "will miss"
@@ -88,6 +98,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "first-conditional",
       "prompt": "We'll cancel the picnic if the weather ___ bad. (be)",
       "answers": [
         "is"
@@ -96,6 +108,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "second-conditional",
       "prompt": "I ___ that phone if it were cheaper.",
       "options": [
         "would buy",
@@ -108,6 +122,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "second-conditional",
       "prompt": "What ___ you do if you lost your job? (will, would)",
       "answers": [
         "would"
@@ -116,21 +132,33 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "first-conditional",
       "prompt": "Nếu bạn đi ngay bây giờ, bạn sẽ bắt kịp xe buýt.",
       "orders": [
         [
+          "you'll",
+          "catch",
+          "the bus",
           "if",
           "you",
-          "leave now,",
+          "leave now"
+        ],
+        [
+          "if",
+          "you",
+          "leave now",
           "you'll",
           "catch",
           "the bus"
         ]
       ],
-      "explanation": "Mệnh đề if đứng trước thì có dấu phẩy, rồi mới tới mệnh đề kết quả."
+      "explanation": "Loại 1: sau if dùng hiện tại đơn leave, còn will nằm ở mệnh đề kết quả."
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "second-conditional",
       "prompt": "Bạn sẽ làm gì nếu có nhiều thời gian hơn?",
       "orders": [
         [
@@ -141,10 +169,467 @@
           "if you",
           "had",
           "more time"
+        ],
+        [
+          "if you",
+          "had",
+          "more time",
+          "what",
+          "would",
+          "you",
+          "do"
         ]
       ],
       "end": "?",
       "explanation": "Loại 2: would ở mệnh đề kết quả, quá khứ đơn had ở mệnh đề if."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "first-conditional",
+      "prompt": "If you touch the stove, you ___ your hand.",
+      "options": [
+        "will burn",
+        "burned",
+        "would burn",
+        "will burned"
+      ],
+      "answer": 0,
+      "explanation": "Lời cảnh báo về việc có thể xảy ra là loại 1: kết quả dùng will + động từ nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "first-conditional",
+      "prompt": "I'll call you if I ___ late.",
+      "options": [
+        "am",
+        "will be",
+        "would be",
+        "were"
+      ],
+      "answer": 0,
+      "explanation": "I'll cho biết đây là loại 1. Mệnh đề if dùng hiện tại đơn, kể cả khi đứng sau."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "second-conditional",
+      "prompt": "If Nam ___ our boss, we would go home early every day.",
+      "options": [
+        "were",
+        "is",
+        "will be",
+        "would be"
+      ],
+      "answer": 0,
+      "explanation": "Nam không phải sếp nên đây là điều không có thật: mệnh đề if dùng were."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "second-conditional",
+      "prompt": "Chọn câu đúng để nói: Nếu tôi có cánh thì tôi sẽ bay tới chỗ bạn.",
+      "options": [
+        "If I had wings, I would fly to you.",
+        "If I have wings, I will fly to you.",
+        "If I would have wings, I would fly to you.",
+        "If I had wings, I will fly to you."
+      ],
+      "answer": 0,
+      "explanation": "Người không thể có cánh nên dùng loại 2: had ở mệnh đề if, would ở mệnh đề kết quả."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "first-conditional",
+      "prompt": "If we ___ now, we'll be on time. (leave)",
+      "answers": [
+        "leave"
+      ],
+      "explanation": "Loại 1: mệnh đề if dùng hiện tại đơn, we đi với động từ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "second-conditional",
+      "prompt": "If I ___ a bird, I would fly home. (be)",
+      "answers": [
+        "were",
+        "was"
+      ],
+      "explanation": "Tôi không phải là chim nên dùng loại 2. Were dùng cho mọi chủ ngữ; was cũng gặp khi nói thân mật."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "first-conditional",
+      "prompt": "If she ___ hard, she won't pass the exam. (study, phủ định)",
+      "answers": [
+        "doesn't study"
+      ],
+      "explanation": "Won't cho biết đây là loại 1. Mệnh đề if dùng hiện tại đơn, she đi với doesn't."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "second-conditional",
+      "prompt": "Tôi sẽ nghỉ ngơi nếu tôi là bạn.",
+      "orders": [
+        [
+          "I would",
+          "rest",
+          "if I",
+          "were you"
+        ],
+        [
+          "if I",
+          "were you",
+          "I would",
+          "rest"
+        ]
+      ],
+      "explanation": "Lời khuyên \"nếu tôi là bạn\" dùng if I were you, và kết quả dùng would."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "first-conditional",
+      "prompt": "Chúng tôi sẽ ở nhà nếu ngày mai trời mưa.",
+      "orders": [
+        [
+          "we'll",
+          "stay at home",
+          "if",
+          "it",
+          "rains tomorrow"
+        ],
+        [
+          "if",
+          "it",
+          "rains tomorrow",
+          "we'll",
+          "stay at home"
+        ]
+      ],
+      "explanation": "Sau if dùng hiện tại đơn rains dù nói về ngày mai; will chỉ nằm ở mệnh đề kết quả."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "second-conditional",
+      "prompt": "Cô ấy sẽ vui hơn nếu có nhiều bạn hơn.",
+      "orders": [
+        [
+          "she",
+          "would be",
+          "happier",
+          "if she",
+          "had",
+          "more friends"
+        ],
+        [
+          "if she",
+          "had",
+          "more friends",
+          "she",
+          "would be",
+          "happier"
+        ]
+      ],
+      "explanation": "Loại 2: would be ở mệnh đề kết quả, quá khứ đơn had ở mệnh đề if."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "first-conditional",
+      "prompt": "Bạn sẽ không kịp tàu nếu bạn không nhanh lên.",
+      "orders": [
+        [
+          "you won't",
+          "catch the train",
+          "if you",
+          "don't",
+          "hurry"
+        ],
+        [
+          "if you",
+          "don't",
+          "hurry",
+          "you won't",
+          "catch the train"
+        ]
+      ],
+      "explanation": "Won't nằm ở mệnh đề kết quả, còn mệnh đề if dùng hiện tại đơn don't."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "first-conditional",
+      "prompt": "If you are tired, we'll take a taxi.",
+      "correct": true,
+      "explanation": "Loại 1: hiện tại đơn are ở mệnh đề if, will ở mệnh đề kết quả."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "first-conditional",
+      "prompt": "If it will snow tomorrow, the school will close.",
+      "correct": false,
+      "corrections": [
+        "If it snows tomorrow, the school will close."
+      ],
+      "explanation": "Mệnh đề if của loại 1 dùng hiện tại đơn, không dùng will."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "second-conditional",
+      "prompt": "If I am you, I would say sorry.",
+      "correct": false,
+      "corrections": [
+        "If I were you, I would say sorry.",
+        "If I was you, I would say sorry."
+      ],
+      "explanation": "Tôi không thể là bạn nên đây là điều không có thật: dùng were. Was chỉ gặp khi nói thân mật."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "second-conditional",
+      "prompt": "I would visit her more often if she lived nearby.",
+      "correct": true,
+      "explanation": "Loại 2: quá khứ đơn lived ở mệnh đề if, would ở mệnh đề kết quả. Mệnh đề if đứng sau vẫn chia như vậy."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "second-conditional",
+      "prompt": "If he would have more time, he would cook every night.",
+      "correct": false,
+      "corrections": [
+        "If he had more time, he would cook every night."
+      ],
+      "explanation": "Would chỉ nằm ở mệnh đề kết quả. Mệnh đề if của loại 2 dùng quá khứ đơn had."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "first-conditional",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "If the soup",
+          "right": "is cold, I'll heat it up."
+        },
+        {
+          "left": "If Mai",
+          "right": "calls, I'll tell her you're busy."
+        },
+        {
+          "left": "If the shoes",
+          "right": "don't fit, I'll take them back to the shop."
+        }
+      ],
+      "explanation": "Sau if dùng hiện tại đơn và chia theo chủ ngữ: the soup is, Mai calls, the shoes don't."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "second-conditional",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "If it rains,",
+          "right": "we'll take an umbrella."
+        },
+        {
+          "left": "If you don't eat breakfast,",
+          "right": "you'll be hungry before lunch."
+        },
+        {
+          "left": "If you had a car,",
+          "right": "you'd get to work faster."
+        },
+        {
+          "left": "If I were you,",
+          "right": "I'd see a doctor."
+        }
+      ],
+      "explanation": "Mệnh đề if ở hiện tại đơn đi với will, còn ở quá khứ đơn thì đi với would."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "second-conditional",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "I'll buy the phone",
+          "right": "if it has a good camera."
+        },
+        {
+          "left": "I'd buy the phone",
+          "right": "if it were cheaper."
+        },
+        {
+          "left": "She'll be angry",
+          "right": "if you forget her birthday."
+        },
+        {
+          "left": "He'd speak better English",
+          "right": "if he lived in London."
+        }
+      ],
+      "explanation": "Will đi với hiện tại đơn ở mệnh đề if, would đi với quá khứ đơn."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "first-conditional",
+      "prompt": "We will miss the film if we will not hurry.",
+      "answers": [
+        "We will miss the film if we don't hurry.",
+        "We will miss the film unless we hurry."
+      ],
+      "explanation": "Mệnh đề if của loại 1 dùng hiện tại đơn, nên will not đổi thành don't."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "second-conditional",
+      "prompt": "If I would have a garden, I would grow roses.",
+      "answers": [
+        "If I had a garden, I would grow roses."
+      ],
+      "explanation": "Would chỉ nằm ở mệnh đề kết quả. Sau if dùng quá khứ đơn had."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "second-conditional",
+      "prompt": "If I had a car, I will drive you to the airport.",
+      "answers": [
+        "If I had a car, I would drive you to the airport.",
+        "If I had a car, I could drive you to the airport.",
+        "If I had a car, I might drive you to the airport.",
+        "If I have a car, I will drive you to the airport."
+      ],
+      "explanation": "Hai mệnh đề phải cùng một loại: had đi với would. Sửa thành have và will thì cả câu là loại 1."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "second-conditional",
+      "prompt": "What will you do if you were rich?",
+      "answers": [
+        "What would you do if you were rich?",
+        "What could you do if you were rich?",
+        "What will you do if you are rich?"
+      ],
+      "explanation": "If you were rich là loại 2 nên câu hỏi dùng would. Will chỉ đi với are ở loại 1."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "first-conditional",
+      "prompt": "Hurry or you will miss the bus.",
+      "instruction": "Bắt đầu bằng If you don't.",
+      "answers": [
+        "If you don't hurry, you will miss the bus.",
+        "If you don't hurry up, you will miss the bus."
+      ],
+      "explanation": "\"Nhanh lên, không thì…\" nói việc có thể xảy ra nên là loại 1: if you don't, rồi will."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "first-conditional",
+      "prompt": "Maybe it will be sunny tomorrow. Then we will go to the beach.",
+      "instruction": "Nối thành một câu điều kiện loại 1, bắt đầu bằng If it.",
+      "answers": [
+        "If it is sunny tomorrow, we will go to the beach.",
+        "If it is sunny tomorrow, then we will go to the beach.",
+        "If it is sunny, we will go to the beach tomorrow."
+      ],
+      "explanation": "Sau if, will be đổi thành hiện tại đơn is; will vẫn giữ ở mệnh đề kết quả."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "second-conditional",
+      "prompt": "I don't have a car, so I don't drive to work.",
+      "instruction": "Viết lại bằng câu điều kiện loại 2, bắt đầu bằng If I had và dùng would.",
+      "answers": [
+        "If I had a car, I would drive to work."
+      ],
+      "explanation": "Thực tế là không có xe, nên điều ngược lại dùng loại 2: had và would."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "second-conditional",
+      "prompt": "You should see a doctor.",
+      "instruction": "Viết lại lời khuyên, bắt đầu bằng If I were you và dùng would.",
+      "answers": [
+        "If I were you, I would see a doctor."
+      ],
+      "explanation": "Lời khuyên bằng loại 2: If I were you, I would + động từ nguyên dạng."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "first-conditional",
+      "prompt": "If the weather ___ (be) nice on Sunday, we ___ (go, will) camping. If it ___ (rain), we'll watch a film at home.",
+      "gaps": [
+        [
+          "is"
+        ],
+        [
+          "will go"
+        ],
+        [
+          "rains"
+        ]
+      ],
+      "explanation": "Cả hai câu là loại 1: hiện tại đơn sau if, will ở mệnh đề kết quả."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "second-conditional",
+      "prompt": "I live in a small flat in the city. If I ___ (have) a house with a garden, I ___ (get, would) a dog. We ___ (play, would) outside every day.",
+      "gaps": [
+        [
+          "had"
+        ],
+        [
+          "would get"
+        ],
+        [
+          "would play"
+        ]
+      ],
+      "explanation": "Thực tế người nói ở căn hộ nhỏ nên dùng loại 2. Câu sau vẫn kể điều tưởng tượng nên giữ would."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "second-conditional",
+      "prompt": "\"I can't sleep at night.\" \"If I ___ (be) you, I ___ (drink, would, phủ định) coffee in the evening. If you ___ (stop) now, you'll sleep better.\"",
+      "gaps": [
+        [
+          "were",
+          "was"
+        ],
+        [
+          "wouldn't drink"
+        ],
+        [
+          "stop"
+        ]
+      ],
+      "explanation": "Lời khuyên \"nếu tôi là bạn\" là loại 2, dùng were; was chỉ gặp khi nói thân mật. Câu cuối có you'll nên là loại 1, sau if dùng hiện tại đơn."
     }
   ]
 }

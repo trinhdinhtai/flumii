@@ -40,6 +40,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "to-be",
       "prompt": "My parents ___ at home now.",
       "options": [
         "are",
@@ -52,6 +54,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "to-be",
       "prompt": "Chọn câu đúng để nói: Nhà tôi ở gần trường.",
       "options": [
         "My house is near the school.",
@@ -64,6 +68,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "to-be",
       "prompt": "I ___ twelve years old. (be)",
       "answers": [
         "am"
@@ -72,6 +78,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "to-be",
       "prompt": "Chọn câu hỏi đúng.",
       "options": [
         "Are you ready?",
@@ -84,6 +92,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "to-be",
       "prompt": "The children ___ in the garden now. (be)",
       "answers": [
         "are"
@@ -92,6 +102,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "to-be",
       "prompt": "Cô ấy rất vui.",
       "orders": [
         [
@@ -105,6 +117,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "to-be",
       "prompt": "My brother ___ a teacher. He's a doctor. (be, phủ định)",
       "answers": [
         "isn't",
@@ -114,6 +128,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "to-be",
       "prompt": "Lan is my friend. ___ from Hue.",
       "options": [
         "She's",
@@ -126,6 +142,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "to-be",
       "prompt": "___ Tom and Ann from London? (be)",
       "answers": [
         "Are"
@@ -134,6 +152,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "to-be",
       "prompt": "Điện thoại của bạn có trong túi không?",
       "orders": [
         [
@@ -145,6 +165,445 @@
       ],
       "end": "?",
       "explanation": "Câu hỏi đưa is lên trước chủ ngữ your phone."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "to-be",
+      "prompt": "It ___ very hot this morning.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "Câu nói thời tiết dùng chủ ngữ it, và it đi với is."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "to-be",
+      "prompt": "Chọn câu đúng để nói: Tôi là giáo viên.",
+      "options": [
+        "I'm a teacher.",
+        "I'm am a teacher.",
+        "I a teacher.",
+        "I is a teacher."
+      ],
+      "answer": 0,
+      "explanation": "I'm đã là I am, nên không thêm am lần nữa."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "to-be",
+      "prompt": "I ___ with you. That's a good idea.",
+      "options": [
+        "agree",
+        "am agree",
+        "is agree",
+        "agrees"
+      ],
+      "answer": 0,
+      "explanation": "Agree đã là động từ chính của câu, nên không đặt to be trước nó."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "to-be",
+      "prompt": "\"Are you and Minh in the same class?\" \"Yes, ___.\"",
+      "options": [
+        "we are",
+        "we do",
+        "I am",
+        "you are"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi về you and Minh nên người trả lời nói we. Trả lời ngắn dùng lại chính to be, không dùng do."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "to-be",
+      "prompt": "This is my sister. She ___ a nurse. (be)",
+      "answers": [
+        "is"
+      ],
+      "explanation": "She đi với is. Nói nghề nghiệp cần có to be."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "to-be",
+      "prompt": "Thank you, Nam! You ___ a good friend. (be)",
+      "answers": [
+        "are"
+      ],
+      "explanation": "You luôn đi với are, kể cả khi chỉ nói với một người."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "to-be",
+      "prompt": "Look! Your books ___ under the bed. (be)",
+      "answers": [
+        "are"
+      ],
+      "explanation": "Your books là nhiều quyển sách nên đi với are."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "to-be",
+      "prompt": "Tôi không buồn ngủ.",
+      "orders": [
+        [
+          "I",
+          "am",
+          "not",
+          "sleepy"
+        ]
+      ],
+      "explanation": "Phủ định thêm not ngay sau to be: I am not."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "to-be",
+      "prompt": "Các bạn của tôi không ở trường.",
+      "orders": [
+        [
+          "my friends",
+          "are",
+          "not",
+          "at",
+          "school"
+        ]
+      ],
+      "explanation": "My friends là số nhiều nên dùng are, và not đứng ngay sau are."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "to-be",
+      "prompt": "Hôm nay trời không lạnh.",
+      "orders": [
+        [
+          "it",
+          "is",
+          "not",
+          "cold",
+          "today"
+        ],
+        [
+          "today",
+          "it",
+          "is",
+          "not",
+          "cold"
+        ]
+      ],
+      "explanation": "Câu nói thời tiết cần chủ ngữ it, dù tiếng Việt chỉ nói \"trời\"."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "to-be",
+      "prompt": "Anh trai bạn và Tom có học cùng lớp không?",
+      "orders": [
+        [
+          "are",
+          "your brother",
+          "and",
+          "Tom",
+          "in the same class"
+        ],
+        [
+          "are",
+          "Tom",
+          "and",
+          "your brother",
+          "in the same class"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Chủ ngữ là hai người nên dùng are, và are đứng trước cả cụm your brother and Tom."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "to-be",
+      "prompt": "My shoes are very old.",
+      "correct": true,
+      "explanation": "My shoes là số nhiều nên đi với are, và trước tính từ old có to be."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "to-be",
+      "prompt": "My brother very tall.",
+      "correct": false,
+      "corrections": [
+        "My brother is very tall."
+      ],
+      "explanation": "Tall là tính từ nên trước nó cần to be. My brother là một người nên dùng is."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "to-be",
+      "prompt": "My two cats is black.",
+      "correct": false,
+      "corrections": [
+        "My two cats are black."
+      ],
+      "explanation": "My two cats là hai con mèo nên đi với are."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "to-be",
+      "prompt": "These people are from Da Nang.",
+      "correct": true,
+      "explanation": "People là số nhiều dù không có đuôi -s, nên đi với are."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "to-be",
+      "prompt": "My mother and my aunt is at the market.",
+      "correct": false,
+      "corrections": [
+        "My mother and my aunt are at the market."
+      ],
+      "explanation": "Chủ ngữ là cả hai người, không chỉ my aunt, nên dùng are."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "to-be",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "I",
+          "right": "am at school."
+        },
+        {
+          "left": "My father",
+          "right": "is a doctor."
+        },
+        {
+          "left": "The tea",
+          "right": "is in the cup."
+        },
+        {
+          "left": "My parents",
+          "right": "are at home."
+        }
+      ],
+      "explanation": "I đi với am, một người hay một vật đi với is, hai người trở lên đi với are."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "to-be",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "I",
+          "right": "am twelve years old."
+        },
+        {
+          "left": "My name",
+          "right": "is Lan."
+        },
+        {
+          "left": "The bus stop",
+          "right": "is next to the school."
+        },
+        {
+          "left": "The bananas",
+          "right": "are very sweet."
+        }
+      ],
+      "explanation": "I đi với am. My name và the bus stop là số ít nên đi với is, the bananas là số nhiều nên đi với are."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "to-be",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Are you tired?",
+          "right": "No, I'm not."
+        },
+        {
+          "left": "Is he your teacher?",
+          "right": "Yes, he is."
+        },
+        {
+          "left": "Are they at school?",
+          "right": "Yes, they are."
+        },
+        {
+          "left": "Is it cold today?",
+          "right": "No, it isn't."
+        }
+      ],
+      "explanation": "Trả lời ngắn dùng lại chính to be. Hỏi you thì trả lời bằng I, còn he, they và it giữ nguyên."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "to-be",
+      "prompt": "My sister has ten years old.",
+      "answers": [
+        "My sister is ten years old.",
+        "My sister is ten.",
+        "My sister is 10 years old.",
+        "My sister is 10."
+      ],
+      "explanation": "Tiếng Anh nói tuổi bằng to be, không dùng have."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "to-be",
+      "prompt": "Do they are at home?",
+      "answers": [
+        "Are they at home?"
+      ],
+      "explanation": "To be tự đảo lên đầu để hỏi, không thêm do."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "to-be",
+      "prompt": "I am agree with my teacher.",
+      "answers": [
+        "I agree with my teacher."
+      ],
+      "explanation": "Agree đã là động từ chính của câu, nên bỏ am."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "to-be",
+      "prompt": "In summer, is very hot.",
+      "answers": [
+        "In summer, it is very hot.",
+        "It is very hot in summer.",
+        "In the summer, it is very hot.",
+        "It is very hot in the summer.",
+        "In summer, the weather is very hot.",
+        "The weather is very hot in summer.",
+        "Summer is very hot."
+      ],
+      "explanation": "Câu nói thời tiết vẫn cần chủ ngữ, nên thêm it trước is."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "to-be",
+      "prompt": "Mai is at home.",
+      "instruction": "Đổi sang câu hỏi.",
+      "answers": [
+        "Is Mai at home?"
+      ],
+      "explanation": "Câu hỏi đưa is lên trước chủ ngữ Mai, phần còn lại giữ nguyên."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "to-be",
+      "prompt": "Lan is at home. Nam is at home too.",
+      "instruction": "Nối thành một câu, bắt đầu bằng Lan and Nam.",
+      "answers": [
+        "Lan and Nam are at home.",
+        "Lan and Nam are both at home."
+      ],
+      "explanation": "Lan and Nam là hai người nên is đổi thành are."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "to-be",
+      "prompt": "Are your parents teachers?",
+      "instruction": "Viết câu trả lời ngắn, bắt đầu bằng No.",
+      "answers": [
+        "No, they aren't."
+      ],
+      "explanation": "Your parents được thay bằng they. Trả lời ngắn dùng lại to be và thêm not."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "to-be",
+      "prompt": "My age is fifteen.",
+      "instruction": "Viết lại câu, bắt đầu bằng I.",
+      "answers": [
+        "I am fifteen years old.",
+        "I am fifteen.",
+        "I am 15 years old.",
+        "I am 15."
+      ],
+      "explanation": "Nói tuổi của mình bằng I am, không dùng have."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "to-be",
+      "prompt": "My name ___ (be) Hoa. I ___ (be) a student. My brothers ___ (be) students too.",
+      "gaps": [
+        [
+          "is"
+        ],
+        [
+          "am"
+        ],
+        [
+          "are"
+        ]
+      ],
+      "explanation": "My name là số ít nên dùng is, I đi với am, my brothers là số nhiều nên dùng are."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "to-be",
+      "prompt": "Nam and I ___ (be) good friends. Nam ___ (be) from Hue, but I ___ (be, phủ định) from Hue. I'm from Da Nang.",
+      "gaps": [
+        [
+          "are"
+        ],
+        [
+          "is"
+        ],
+        [
+          "am not"
+        ]
+      ],
+      "explanation": "Nam and I là hai người nên dùng are, còn riêng Nam thì dùng is. Phủ định của I am là I am not."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "to-be",
+      "prompt": "\"___ (be) your parents at home?\" \"No, they ___ (be, phủ định). They ___ (be) at the market.\"",
+      "gaps": [
+        [
+          "Are"
+        ],
+        [
+          "aren't"
+        ],
+        [
+          "are"
+        ]
+      ],
+      "explanation": "Your parents và they đều đi với are. Câu hỏi đưa are lên đầu, câu phủ định thêm not."
     }
   ]
 }
