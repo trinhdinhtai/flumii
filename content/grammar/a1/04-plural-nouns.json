@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "plural-nouns",
       "prompt": "I have two ___.",
       "options": [
         "brothers",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "plural-nouns",
       "prompt": "There are two ___ on the table. (box)",
       "answers": [
         "boxes"
@@ -56,6 +60,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "plural-nouns",
       "prompt": "There are three ___ in the room.",
       "options": [
         "children",
@@ -68,6 +74,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "plural-nouns",
       "prompt": "There are seven ___ in a week. (day)",
       "answers": [
         "days"
@@ -76,6 +84,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "plural-nouns",
       "prompt": "Chọn từ viết đúng ở số nhiều của city.",
       "options": [
         "cities",
@@ -88,6 +98,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "plural-nouns",
       "prompt": "Tôi có ba chiếc đồng hồ.",
       "orders": [
         [
@@ -101,6 +113,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "plural-nouns",
       "prompt": "We need four ___ for dinner. (knife)",
       "answers": [
         "knives"
@@ -109,6 +123,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "plural-nouns",
       "prompt": "Many ___ came to my party.",
       "options": [
         "people",
@@ -121,6 +137,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "plural-nouns",
       "prompt": "Brush your ___ twice a day. (tooth)",
       "answers": [
         "teeth"
@@ -129,6 +147,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "plural-nouns",
       "prompt": "Những đứa trẻ này rất vui.",
       "orders": [
         [
@@ -140,6 +160,431 @@
         ]
       ],
       "explanation": "These đi với danh từ số nhiều children, và children đi với are."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "plural-nouns",
+      "prompt": "She has three ___.",
+      "options": [
+        "cats",
+        "cat",
+        "cates",
+        "caties"
+      ],
+      "answer": 0,
+      "explanation": "Three là số từ hai trở lên nên dùng số nhiều. Cat chỉ thêm -s."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "plural-nouns",
+      "prompt": "My two ___ are very cold.",
+      "options": [
+        "feet",
+        "foot",
+        "foots",
+        "feets"
+      ],
+      "answer": 0,
+      "explanation": "Foot có dạng số nhiều riêng là feet, không thêm -s nữa."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "plural-nouns",
+      "prompt": "The ___ are red in autumn.",
+      "options": [
+        "leaves",
+        "leafs",
+        "leaf",
+        "leafes"
+      ],
+      "answer": 0,
+      "explanation": "Are cho biết chủ ngữ là số nhiều. Leaf tận cùng f nên đổi thành -ves."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "plural-nouns",
+      "prompt": "Chọn câu viết đúng mọi danh từ số nhiều.",
+      "options": [
+        "I need two knives and three dishes.",
+        "I need two knifes and three dishes.",
+        "I need two knives and three dishs.",
+        "I need two knifes and three dishs."
+      ],
+      "answer": 0,
+      "explanation": "Knife đổi fe thành -ves, còn dish tận cùng sh nên thêm -es."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "plural-nouns",
+      "prompt": "These ___ are new. (pen)",
+      "answers": [
+        "pens"
+      ],
+      "explanation": "These đi với danh từ số nhiều. Pen chỉ thêm -s."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "plural-nouns",
+      "prompt": "My sister has four ___. (dress)",
+      "answers": [
+        "dresses"
+      ],
+      "explanation": "Từ tận cùng là ss thì thêm -es."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "plural-nouns",
+      "prompt": "I want to visit many ___. (country)",
+      "answers": [
+        "countries"
+      ],
+      "explanation": "Many đi với số nhiều. Trước y là phụ âm r nên đổi y thành -ies."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "plural-nouns",
+      "prompt": "Cô ấy có bốn quyển sách.",
+      "orders": [
+        [
+          "she",
+          "has",
+          "four",
+          "books"
+        ]
+      ],
+      "explanation": "Số từ four đứng trước danh từ, và book thêm -s."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "plural-nouns",
+      "prompt": "Những người phụ nữ đó là bác sĩ.",
+      "orders": [
+        [
+          "those",
+          "women",
+          "are",
+          "doctors"
+        ]
+      ],
+      "explanation": "Women là số nhiều của woman. Doctors cũng ở số nhiều vì nói về nhiều người."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "plural-nouns",
+      "prompt": "Thành phố này có nhiều xe buýt.",
+      "orders": [
+        [
+          "this",
+          "city",
+          "has",
+          "many",
+          "buses"
+        ]
+      ],
+      "explanation": "City là một thành phố nên giữ số ít. Sau many dùng số nhiều buses."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "plural-nouns",
+      "prompt": "Hai người đàn ông và ba đứa trẻ đang ở trong công viên.",
+      "orders": [
+        [
+          "two men",
+          "and",
+          "three children",
+          "are",
+          "in the park"
+        ],
+        [
+          "three children",
+          "and",
+          "two men",
+          "are",
+          "in the park"
+        ]
+      ],
+      "explanation": "Man và child đều có dạng số nhiều riêng: men và children."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "plural-nouns",
+      "prompt": "My hands are cold.",
+      "correct": true,
+      "explanation": "Nói về hai bàn tay nên dùng số nhiều hands, đi với are."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "plural-nouns",
+      "prompt": "We need two ticket for the film.",
+      "correct": false,
+      "corrections": [
+        "We need two tickets for the film."
+      ],
+      "explanation": "Tiếng Việt không đổi chữ khi đếm, nhưng tiếng Anh phải thêm -s sau two."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "plural-nouns",
+      "prompt": "These glass are clean.",
+      "correct": false,
+      "corrections": [
+        "These glasses are clean.",
+        "This glass is clean."
+      ],
+      "explanation": "These đi với số nhiều. Glass tận cùng ss nên thêm -es."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "plural-nouns",
+      "prompt": "The women are at work.",
+      "correct": true,
+      "explanation": "Women đã là số nhiều của woman nên không thêm -s, và đi với are."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "plural-nouns",
+      "prompt": "The childrens have many toys.",
+      "correct": false,
+      "corrections": [
+        "The children have many toys.",
+        "The child has many toys."
+      ],
+      "explanation": "Children đã là số nhiều của child nên không thêm -s nữa."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "plural-nouns",
+      "prompt": "Ghép danh từ số ít với dạng số nhiều của nó.",
+      "pairs": [
+        {
+          "left": "man",
+          "right": "men"
+        },
+        {
+          "left": "woman",
+          "right": "women"
+        },
+        {
+          "left": "person",
+          "right": "people"
+        },
+        {
+          "left": "foot",
+          "right": "feet"
+        }
+      ],
+      "explanation": "Bốn danh từ này có dạng số nhiều riêng, phải học thuộc."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "plural-nouns",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "A week has",
+          "right": "seven days."
+        },
+        {
+          "left": "A year has",
+          "right": "twelve months."
+        },
+        {
+          "left": "A hand has",
+          "right": "five fingers."
+        },
+        {
+          "left": "A cat has",
+          "right": "four legs."
+        }
+      ],
+      "explanation": "Sau số từ hai trở lên, danh từ luôn ở số nhiều."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "plural-nouns",
+      "prompt": "Ghép danh từ với cách đổi nó sang số nhiều.",
+      "pairs": [
+        {
+          "left": "dish",
+          "right": "thêm -es"
+        },
+        {
+          "left": "baby",
+          "right": "đổi y thành -ies"
+        },
+        {
+          "left": "boy",
+          "right": "chỉ thêm -s"
+        },
+        {
+          "left": "wife",
+          "right": "đổi fe thành -ves"
+        }
+      ],
+      "explanation": "Dish tận cùng sh, baby có phụ âm trước y, boy có nguyên âm trước y, còn wife tận cùng fe."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "plural-nouns",
+      "prompt": "The babys are hungry.",
+      "answers": [
+        "The babies are hungry.",
+        "The baby is hungry."
+      ],
+      "explanation": "Trước y là phụ âm b nên đổi y thành -ies."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "plural-nouns",
+      "prompt": "These peoples are my friends.",
+      "answers": [
+        "These people are my friends.",
+        "This person is my friend."
+      ],
+      "explanation": "People đã là số nhiều của person nên không thêm -s."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "plural-nouns",
+      "prompt": "Two man are in the car with three childs.",
+      "answers": [
+        "Two men are in the car with three children."
+      ],
+      "explanation": "Man và child không thêm -s mà có dạng số nhiều riêng: men, children."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "plural-nouns",
+      "prompt": "We need six egg and two box of tea.",
+      "answers": [
+        "We need six eggs and two boxes of tea."
+      ],
+      "explanation": "Sau six và two đều dùng số nhiều. Egg thêm -s, còn box tận cùng x nên thêm -es."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "plural-nouns",
+      "prompt": "This watch is new.",
+      "instruction": "Đổi sang số nhiều, bắt đầu bằng These.",
+      "answers": [
+        "These watches are new."
+      ],
+      "explanation": "Watch tận cùng ch nên thêm -es, và is đổi thành are."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "plural-nouns",
+      "prompt": "The child is in the kitchen.",
+      "instruction": "Đổi chủ ngữ sang số nhiều, và đổi động từ cho phù hợp.",
+      "answers": [
+        "The children are in the kitchen."
+      ],
+      "explanation": "Số nhiều của child là children, nên is đổi thành are."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "plural-nouns",
+      "prompt": "A woman is at the door.",
+      "instruction": "Thay A bằng Three, và đổi các từ khác cho phù hợp.",
+      "answers": [
+        "Three women are at the door.",
+        "3 women are at the door."
+      ],
+      "explanation": "Sau three dùng số nhiều women, và is đổi thành are."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "plural-nouns",
+      "prompt": "That man is a dentist.",
+      "instruction": "Đổi cả câu sang số nhiều, bắt đầu bằng Those.",
+      "answers": [
+        "Those men are dentists."
+      ],
+      "explanation": "Man đổi thành men, is thành are. Dentist cũng thêm -s và bỏ a."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "plural-nouns",
+      "prompt": "My family has three ___ (person) and two ___ (dog). We live near two ___ (lake).",
+      "gaps": [
+        [
+          "people"
+        ],
+        [
+          "dogs"
+        ],
+        [
+          "lakes"
+        ]
+      ],
+      "explanation": "Person có dạng số nhiều riêng là people. Dog và lake chỉ thêm -s."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "plural-nouns",
+      "prompt": "Our school has ten ___ (class) and two ___ (library). Twenty ___ (child) are in my class.",
+      "gaps": [
+        [
+          "classes"
+        ],
+        [
+          "libraries"
+        ],
+        [
+          "children"
+        ]
+      ],
+      "explanation": "Class tận cùng ss nên thêm -es, library đổi y thành -ies, còn child có dạng riêng là children."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "plural-nouns",
+      "prompt": "We need some things for the party: ten ___ (plate), ten ___ (knife) and five ___ (bottle) of juice. Fifteen ___ (person) are coming.",
+      "gaps": [
+        [
+          "plates"
+        ],
+        [
+          "knives"
+        ],
+        [
+          "bottles"
+        ],
+        [
+          "people"
+        ]
+      ],
+      "explanation": "Sau số từ hai trở lên đều dùng số nhiều. Knife đổi fe thành -ves, person đổi thành people."
     }
   ]
 }
