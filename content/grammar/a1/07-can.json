@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "can",
       "prompt": "She ___ swim.",
       "options": [
         "can",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "can",
       "prompt": "I can ___ English.",
       "options": [
         "speak",
@@ -60,6 +64,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "can",
       "prompt": "My brother can ___ the guitar. (play)",
       "answers": [
         "play"
@@ -68,6 +74,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "can",
       "prompt": "Chọn câu hỏi đúng.",
       "options": [
         "Can you help me?",
@@ -80,6 +88,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "can",
       "prompt": "___ I use your pen? (can)",
       "answers": [
         "Can"
@@ -88,6 +98,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "can",
       "prompt": "Anh ấy có thể hát hay.",
       "orders": [
         [
@@ -101,6 +113,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "can",
       "prompt": "Look at the sign. You ___ park here. (can, phủ định)",
       "answers": [
         "can't",
@@ -111,6 +125,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "can",
       "prompt": "It's cold. ___ you close the window, please?",
       "options": [
         "Could",
@@ -123,6 +139,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "can",
       "prompt": "Can your sister drive? No, she ___. (can, phủ định)",
       "answers": [
         "can't",
@@ -133,6 +151,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "can",
       "prompt": "Tôi có thể ngồi đây không?",
       "orders": [
         [
@@ -144,6 +164,432 @@
       ],
       "end": "?",
       "explanation": "Câu hỏi đưa can lên trước chủ ngữ I."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "can",
+      "prompt": "Birds can ___.",
+      "options": [
+        "fly",
+        "flies",
+        "to fly",
+        "flying"
+      ],
+      "answer": 0,
+      "explanation": "Sau can là động từ nguyên dạng, không có to."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "can",
+      "prompt": "I'm sorry, I ___ come to your party. I'm ill.",
+      "options": [
+        "can't",
+        "don't can",
+        "am not can",
+        "not can"
+      ],
+      "answer": 0,
+      "explanation": "Phủ định của can là can't, không thêm do hay to be."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "can",
+      "prompt": "\"Can they swim?\" \"Yes, they ___.\"",
+      "options": [
+        "can",
+        "do",
+        "are",
+        "cans"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi dùng can nên trả lời ngắn cũng dùng can."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "can",
+      "prompt": "Bạn muốn xin phép về sớm. Bạn nói gì?",
+      "options": [
+        "Can I leave early?",
+        "Can you leave early?",
+        "Do I can leave early?",
+        "Can I to leave early?"
+      ],
+      "answer": 0,
+      "explanation": "Xin phép cho mình thì dùng Can I, còn Can you là nhờ người khác. Câu hỏi với can không cần do hay to."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "can",
+      "prompt": "My father can ___ Italian food. (cook)",
+      "answers": [
+        "cook"
+      ],
+      "explanation": "Động từ sau can giữ nguyên dạng, dù chủ ngữ là my father."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "can",
+      "prompt": "Penguins are birds, but they ___ fly. (can, phủ định)",
+      "answers": [
+        "can't"
+      ],
+      "explanation": "Từ but cho biết chim cánh cụt không biết bay, nên dùng can't."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "can",
+      "prompt": "The box is very heavy. I ___ it. (can, carry, phủ định)",
+      "answers": [
+        "can't carry"
+      ],
+      "explanation": "Phủ định là can't, rồi tới động từ nguyên dạng carry."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "can",
+      "prompt": "Em gái tôi không biết đi xe đạp.",
+      "orders": [
+        [
+          "my sister",
+          "can't",
+          "ride",
+          "a bike"
+        ]
+      ],
+      "explanation": "Can't giống nhau với mọi chủ ngữ và đứng trước động từ nguyên dạng ride."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "can",
+      "prompt": "Bạn nói chậm hơn được không?",
+      "orders": [
+        [
+          "can",
+          "you",
+          "speak",
+          "more slowly"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Nhờ vả thì đưa can lên trước you, rồi tới động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "can",
+      "prompt": "Các con của bạn có biết bơi không?",
+      "orders": [
+        [
+          "can",
+          "your children",
+          "swim"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Can tự đứng lên đầu câu hỏi, trước cả cụm chủ ngữ your children."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "can",
+      "prompt": "Tôi biết chơi đàn piano nhưng không biết hát.",
+      "orders": [
+        [
+          "I",
+          "can",
+          "play the piano",
+          "but",
+          "can't",
+          "sing"
+        ]
+      ],
+      "explanation": "Can đi với việc biết làm, can't đi với việc không biết. Sau cả hai đều là động từ nguyên dạng."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "can",
+      "prompt": "We can see the sea from here.",
+      "correct": true,
+      "explanation": "Sau can là động từ nguyên dạng see."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "can",
+      "prompt": "He can drives a car.",
+      "correct": false,
+      "corrections": [
+        "He can drive a car.",
+        "He drives a car."
+      ],
+      "explanation": "Động từ sau can giữ nguyên dạng, không thêm -s."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "can",
+      "prompt": "My cat cans jump very high.",
+      "correct": false,
+      "corrections": [
+        "My cat can jump very high.",
+        "My cats can jump very high."
+      ],
+      "explanation": "Can không thêm -s với he, she, it."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "can",
+      "prompt": "Can Lan speak Chinese?",
+      "correct": true,
+      "explanation": "Can đứng đầu câu hỏi, và speak giữ nguyên dạng dù chủ ngữ là Lan."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "can",
+      "prompt": "Does your sister can dance?",
+      "correct": false,
+      "corrections": [
+        "Can your sister dance?",
+        "Does your sister dance?"
+      ],
+      "explanation": "Hỏi với can thì đưa can lên đầu câu, không thêm does."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "can",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "Fish can swim, but",
+          "right": "they can't walk."
+        },
+        {
+          "left": "My grandfather can walk, but",
+          "right": "he can't run."
+        },
+        {
+          "left": "Lan can sing, but",
+          "right": "she can't dance."
+        },
+        {
+          "left": "I can cook, but",
+          "right": "I can't make cakes."
+        }
+      ],
+      "explanation": "Vế sau dùng đại từ chỉ đúng người hay con vật ở vế trước. Can và can't giống nhau với mọi chủ ngữ."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "can",
+      "prompt": "Ghép mỗi tình huống với câu nói phù hợp.",
+      "pairs": [
+        {
+          "left": "I'm hungry.",
+          "right": "Can I have a sandwich?"
+        },
+        {
+          "left": "It's hot in here.",
+          "right": "Can you open the window?"
+        },
+        {
+          "left": "I don't have a pen.",
+          "right": "Can I borrow yours?"
+        },
+        {
+          "left": "This bag is very heavy.",
+          "right": "Can you carry it?"
+        }
+      ],
+      "explanation": "Can I dùng để xin phép hay xin thứ gì cho mình, Can you dùng để nhờ người khác làm."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "can",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Can you swim?",
+          "right": "Yes, I can."
+        },
+        {
+          "left": "Can your brother cook?",
+          "right": "No, he can't."
+        },
+        {
+          "left": "Can I sit here?",
+          "right": "Yes, you can."
+        },
+        {
+          "left": "Can they hear us?",
+          "right": "No, they can't."
+        }
+      ],
+      "explanation": "Trả lời ngắn dùng lại can hoặc can't. Hỏi you thì trả lời bằng I, và hỏi I thì trả lời bằng you."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "can",
+      "prompt": "She can to dance.",
+      "answers": [
+        "She can dance."
+      ],
+      "explanation": "Sau can là động từ nguyên dạng, không có to."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "can",
+      "prompt": "I don't can hear you.",
+      "answers": [
+        "I can't hear you.",
+        "I don't hear you."
+      ],
+      "explanation": "Can tự thêm not để phủ định, không cần do."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "can",
+      "prompt": "Do I can using your computer?",
+      "answers": [
+        "Can I use your computer?",
+        "Could I use your computer?",
+        "May I use your computer?"
+      ],
+      "explanation": "Can tự đứng lên đầu câu hỏi, không cần do. Động từ sau can giữ nguyên dạng use."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "can",
+      "prompt": "My brother cans speaks English very well.",
+      "answers": [
+        "My brother can speak English very well.",
+        "My brother speaks English very well."
+      ],
+      "explanation": "Can không thêm -s, và động từ sau can cũng không thêm -s."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "can",
+      "prompt": "Minh can play chess.",
+      "instruction": "Đổi sang câu hỏi.",
+      "answers": [
+        "Can Minh play chess?"
+      ],
+      "explanation": "Câu hỏi đưa can lên trước chủ ngữ Minh."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "can",
+      "prompt": "My grandmother knows how to use a computer.",
+      "instruction": "Viết lại câu, dùng can thay cho knows how to.",
+      "answers": [
+        "My grandmother can use a computer."
+      ],
+      "explanation": "Can cũng nói biết làm việc gì. Sau can là động từ nguyên dạng, không có to."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "can",
+      "prompt": "Take a photo of us.",
+      "instruction": "Đổi thành lời nhờ lịch sự, bắt đầu bằng Could you.",
+      "answers": [
+        "Could you take a photo of us?",
+        "Could you take a photo of us, please?",
+        "Could you please take a photo of us?"
+      ],
+      "explanation": "Could you lịch sự hơn can you, và sau đó cũng là động từ nguyên dạng."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "can",
+      "prompt": "Don't eat in this room.",
+      "instruction": "Nói việc này không được phép, bắt đầu bằng You và dùng can.",
+      "answers": [
+        "You can't eat in this room."
+      ],
+      "explanation": "Không được phép làm gì thì dùng can't + động từ nguyên dạng."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "can",
+      "prompt": "My sister ___ (can) speak English, but she ___ (can, phủ định) speak French. She can ___ (write) English too.",
+      "gaps": [
+        [
+          "can"
+        ],
+        [
+          "can't"
+        ],
+        [
+          "write"
+        ]
+      ],
+      "explanation": "Can giống nhau với mọi chủ ngữ, phủ định là can't, và động từ theo sau giữ nguyên dạng."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "can",
+      "prompt": "\"___ (can) you ___ (play) tennis?\" \"No, I ___ (can, phủ định), but I ___ (can, play) football.\"",
+      "gaps": [
+        [
+          "Can"
+        ],
+        [
+          "play"
+        ],
+        [
+          "can't"
+        ],
+        [
+          "can play"
+        ]
+      ],
+      "explanation": "Câu hỏi đưa can lên đầu, trả lời ngắn dùng can't. Sau can là động từ nguyên dạng play."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "can",
+      "prompt": "My daughter is five. She ___ (can, read), but she ___ (can, write, phủ định) yet. ___ (can) your son ___ (read)?",
+      "gaps": [
+        [
+          "can read"
+        ],
+        [
+          "can't write"
+        ],
+        [
+          "Can"
+        ],
+        [
+          "read"
+        ]
+      ],
+      "explanation": "But cho biết vế sau trái với vế trước nên dùng can't write. Câu hỏi đưa can lên trước your son."
     }
   ]
 }

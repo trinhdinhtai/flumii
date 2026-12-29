@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
       "prompt": "The class starts ___ 8 o'clock.",
       "options": [
         "at",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
       "prompt": "I was born ___ 1998.",
       "options": [
         "in",
@@ -60,6 +64,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
       "prompt": "See you ___ Monday! (in, on, at)",
       "answers": [
         "on"
@@ -68,6 +74,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
       "prompt": "I study ___ the evening. (in, on, at)",
       "answers": [
         "in"
@@ -76,6 +84,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
       "prompt": "We met ___ last Friday.",
       "options": [
         "không cần từ nào",
@@ -88,6 +98,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
       "prompt": "She goes to bed ___ midnight. (in, on, at)",
       "answers": [
         "at"
@@ -96,6 +108,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
       "prompt": "Sinh nhật tôi vào ngày 2 tháng 9.",
       "orders": [
         [
@@ -109,6 +123,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
       "prompt": "The shop is closed ___ Sunday mornings.",
       "options": [
         "on",
@@ -121,6 +137,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
       "prompt": "We often go swimming ___ summer. (in, on, at)",
       "answers": [
         "in"
@@ -129,6 +147,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
       "prompt": "Tuần sau tôi sẽ gọi cho bạn.",
       "orders": [
         [
@@ -145,6 +165,463 @@
         ]
       ],
       "explanation": "Next week đứng một mình, không có giới từ phía trước."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
+      "prompt": "My birthday is ___ July.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "không cần từ nào"
+      ],
+      "answer": 0,
+      "explanation": "Trước tháng dùng in."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
+      "prompt": "We have English ___ Tuesday.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "answer": 0,
+      "explanation": "Trước thứ trong tuần dùng on."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
+      "prompt": "It's very quiet here ___ night.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "answer": 0,
+      "explanation": "In dùng cho buổi sáng, chiều, tối, nhưng riêng night thì dùng at."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "prepositions-of-time",
+      "prompt": "Chọn câu đúng để nói: Cô ấy làm việc mỗi sáng thứ Bảy.",
+      "options": [
+        "She works every Saturday morning.",
+        "She works on every Saturday morning.",
+        "She works in every Saturday morning.",
+        "She works at every Saturday morning."
+      ],
+      "answer": 0,
+      "explanation": "Sáng thứ Bảy thường đi với on, nhưng khi có every thì không dùng giới từ."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
+      "prompt": "Lunch is ___ noon. (in, on, at)",
+      "answers": [
+        "at"
+      ],
+      "explanation": "Noon là một thời điểm nên dùng at."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
+      "prompt": "We always have a party ___ my birthday. (in, on, at)",
+      "answers": [
+        "on"
+      ],
+      "explanation": "Sinh nhật là một ngày nên dùng on."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
+      "prompt": "We live ___ the twenty-first century. (in, on, at)",
+      "answers": [
+        "in"
+      ],
+      "explanation": "Thế kỷ là khoảng thời gian dài nên dùng in."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
+      "prompt": "Tôi ăn trưa lúc mười hai giờ.",
+      "orders": [
+        [
+          "I",
+          "have lunch",
+          "at",
+          "twelve o'clock"
+        ],
+        [
+          "at",
+          "twelve o'clock",
+          "I",
+          "have lunch"
+        ]
+      ],
+      "explanation": "Trước giờ dùng at."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
+      "prompt": "Cô ấy không làm việc vào thứ Sáu.",
+      "orders": [
+        [
+          "she",
+          "doesn't",
+          "work",
+          "on",
+          "Friday"
+        ],
+        [
+          "on",
+          "Friday",
+          "she",
+          "doesn't",
+          "work"
+        ]
+      ],
+      "explanation": "On đứng ngay trước thứ trong tuần."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
+      "prompt": "Buổi tối bạn có xem tivi không?",
+      "orders": [
+        [
+          "do",
+          "you",
+          "watch TV",
+          "in",
+          "the evening"
+        ],
+        [
+          "in",
+          "the evening",
+          "do",
+          "you",
+          "watch TV"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Buổi tối dùng in the evening."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "prepositions-of-time",
+      "prompt": "Lớp học bắt đầu lúc tám giờ sáng thứ Hai.",
+      "orders": [
+        [
+          "the class",
+          "starts",
+          "at eight",
+          "on Monday morning"
+        ],
+        [
+          "the class",
+          "starts",
+          "on Monday morning",
+          "at eight"
+        ],
+        [
+          "on Monday morning",
+          "the class",
+          "starts",
+          "at eight"
+        ],
+        [
+          "at eight",
+          "on Monday morning",
+          "the class",
+          "starts"
+        ],
+        [
+          "on Monday morning",
+          "at eight",
+          "the class",
+          "starts"
+        ]
+      ],
+      "explanation": "Giờ dùng at. Buổi sáng của một ngày cụ thể dùng on, không dùng in."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
+      "prompt": "My sister was born in 2010.",
+      "correct": true,
+      "explanation": "Trước năm dùng in."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
+      "prompt": "I get up on six o'clock.",
+      "correct": false,
+      "corrections": [
+        "I get up at six o'clock."
+      ],
+      "explanation": "Trước giờ dùng at."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
+      "prompt": "The party is in Saturday.",
+      "correct": false,
+      "corrections": [
+        "The party is on Saturday."
+      ],
+      "explanation": "Trước thứ trong tuần dùng on."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
+      "prompt": "I'm busy this evening.",
+      "correct": true,
+      "explanation": "Trước this không dùng giới từ, nên không nói in this evening."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "prepositions-of-time",
+      "prompt": "We have a test in Wednesday morning.",
+      "correct": false,
+      "corrections": [
+        "We have a test on Wednesday morning."
+      ],
+      "explanation": "In the morning dùng in, nhưng sáng của một ngày cụ thể thì dùng on."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "The film starts at",
+          "right": "half past seven."
+        },
+        {
+          "left": "My exam is on",
+          "right": "Thursday."
+        },
+        {
+          "left": "These flowers open in",
+          "right": "spring."
+        }
+      ],
+      "explanation": "At đi với giờ, on đi với thứ, in đi với mùa."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "prepositions-of-time",
+      "prompt": "Ghép giới từ với từ chỉ thời gian đi cùng nó.",
+      "pairs": [
+        {
+          "left": "at",
+          "right": "night"
+        },
+        {
+          "left": "on",
+          "right": "10 October"
+        },
+        {
+          "left": "in",
+          "right": "the afternoon"
+        },
+        {
+          "left": "không cần giới từ",
+          "right": "last week"
+        }
+      ],
+      "explanation": "Night đi với at, ngày cụ thể đi với on, buổi chiều đi với in. Trước last không dùng giới từ."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "What year were you born in?",
+          "right": "In 1995."
+        },
+        {
+          "left": "What time is the bus?",
+          "right": "At ten past nine."
+        },
+        {
+          "left": "What day is the meeting?",
+          "right": "On Tuesday."
+        },
+        {
+          "left": "What month is your birthday in?",
+          "right": "In March."
+        }
+      ],
+      "explanation": "Hỏi giờ thì trả lời với at, hỏi thứ thì với on, hỏi năm hay tháng thì với in."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
+      "prompt": "She drinks coffee at the morning.",
+      "answers": [
+        "She drinks coffee in the morning.",
+        "She drinks coffee in the mornings."
+      ],
+      "explanation": "Buổi sáng dùng in the morning."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
+      "prompt": "I visit my grandparents on every summer.",
+      "answers": [
+        "I visit my grandparents every summer."
+      ],
+      "explanation": "Trước every không dùng giới từ."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "prepositions-of-time",
+      "prompt": "My parents get up in 5 o'clock on the morning.",
+      "answers": [
+        "My parents get up at 5 o'clock in the morning."
+      ],
+      "explanation": "Giờ dùng at, còn buổi sáng dùng in the morning."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "prepositions-of-time",
+      "prompt": "We went to Hue on last week, and we came home in Sunday.",
+      "answers": [
+        "We went to Hue last week, and we came home on Sunday."
+      ],
+      "explanation": "Trước last không dùng giới từ, còn trước thứ trong tuần thì dùng on."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
+      "prompt": "The shop opens at nine o'clock.",
+      "instruction": "Thay nine o'clock bằng Monday, và đổi giới từ cho phù hợp.",
+      "answers": [
+        "The shop opens on Monday."
+      ],
+      "explanation": "At đi với giờ, còn Monday là một ngày nên đổi thành on."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "prepositions-of-time",
+      "prompt": "My holiday starts in August.",
+      "instruction": "Thay August bằng 10 August, và đổi giới từ cho phù hợp.",
+      "answers": [
+        "My holiday starts on 10 August."
+      ],
+      "explanation": "Chỉ nói tháng thì dùng in, nhưng có ngày cụ thể thì dùng on."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "prepositions-of-time",
+      "prompt": "She runs in the morning.",
+      "instruction": "Viết lại câu, dùng every morning.",
+      "answers": [
+        "She runs every morning.",
+        "Every morning, she runs."
+      ],
+      "explanation": "Trước every không dùng giới từ, nên bỏ cả in the."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "prepositions-of-time",
+      "prompt": "The film is on Saturday. It is at 8 o'clock.",
+      "instruction": "Nối thành một câu, bắt đầu bằng The film is và không dùng and.",
+      "answers": [
+        "The film is on Saturday at 8 o'clock.",
+        "The film is at 8 o'clock on Saturday."
+      ],
+      "explanation": "Mỗi từ chỉ thời gian vẫn giữ giới từ của nó: on trước thứ, at trước giờ."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "prepositions-of-time",
+      "prompt": "My school year starts ___ (in, on, at) September. Lessons start ___ (in, on, at) 7:30, and we have no lessons ___ (in, on, at) Sundays.",
+      "gaps": [
+        [
+          "in"
+        ],
+        [
+          "at"
+        ],
+        [
+          "on"
+        ]
+      ],
+      "explanation": "Tháng dùng in, giờ dùng at, thứ trong tuần dùng on."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "prepositions-of-time",
+      "prompt": "My daughter was born ___ (in, on, at) 2015. Her birthday is ___ (in, on, at) 3 October. This year, the party is ___ (in, on, at) the evening, ___ (in, on, at) 6 o'clock.",
+      "gaps": [
+        [
+          "in"
+        ],
+        [
+          "on"
+        ],
+        [
+          "in"
+        ],
+        [
+          "at"
+        ]
+      ],
+      "explanation": "Năm và buổi tối dùng in, ngày cụ thể dùng on, giờ dùng at."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "prepositions-of-time",
+      "prompt": "I work ___ (in, on, at) night, so I sleep ___ (in, on, at) the morning. ___ (in, on, at) Saturday evening, I have dinner with my friends.",
+      "gaps": [
+        [
+          "at"
+        ],
+        [
+          "in"
+        ],
+        [
+          "On"
+        ]
+      ],
+      "explanation": "At night và in the morning là hai cụm cố định. Buổi tối của một ngày cụ thể thì dùng on."
     }
   ]
 }

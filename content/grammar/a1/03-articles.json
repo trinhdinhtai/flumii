@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "articles",
       "prompt": "Chọn câu đúng để nói: Cô ấy là kỹ sư.",
       "options": [
         "She is an engineer.",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "articles",
       "prompt": "I'd like ___ apple, please. (a, an)",
       "answers": [
         "an"
@@ -56,6 +60,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "articles",
       "prompt": "I have a cat and a dog. ___ cat is white.",
       "options": [
         "The",
@@ -68,6 +74,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "articles",
       "prompt": "___ sun is very bright today. (a, an, the)",
       "answers": [
         "The"
@@ -76,6 +84,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "articles",
       "prompt": "We waited for ___ hour.",
       "options": [
         "an",
@@ -88,6 +98,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "articles",
       "prompt": "He studies at ___ university in Hue. (a, an)",
       "answers": [
         "a"
@@ -96,6 +108,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "articles",
       "prompt": "Làm ơn đóng cửa lại.",
       "orders": [
         [
@@ -115,6 +129,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "articles",
       "prompt": "Chọn câu đúng để nói: Cuộc sống thật đẹp.",
       "options": [
         "Life is beautiful.",
@@ -127,6 +143,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "articles",
       "prompt": "My father is ___ bus driver. (a, an)",
       "answers": [
         "a"
@@ -135,6 +153,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "articles",
       "prompt": "Tôi có một con chó và một con mèo.",
       "orders": [
         [
@@ -153,6 +173,431 @@
         ]
       ],
       "explanation": "Nhắc tới lần đầu thì dùng a trước mỗi con vật."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "articles",
+      "prompt": "This is ___ orange. (một quả cam)",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "không cần từ nào"
+      ],
+      "answer": 0,
+      "explanation": "Một quả cam bất kỳ thì dùng a hoặc an. Orange bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "articles",
+      "prompt": "Minh is ___ student.",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "không cần từ nào"
+      ],
+      "answer": 0,
+      "explanation": "Nói một người là học sinh cũng cần mạo từ. Student bắt đầu bằng phụ âm nên dùng a."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "articles",
+      "prompt": "Look! ___ moon is very big tonight.",
+      "options": [
+        "The",
+        "A",
+        "An",
+        "không cần từ nào"
+      ],
+      "answer": 0,
+      "explanation": "Chỉ có một mặt trăng nên dùng the."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "articles",
+      "prompt": "Chọn câu đúng để nói: Tôi thích âm nhạc, và tôi có một cây đàn ghi-ta.",
+      "options": [
+        "I like music, and I have a guitar.",
+        "I like the music, and I have a guitar.",
+        "I like music, and I have guitar.",
+        "I like a music, and I have the guitar."
+      ],
+      "answer": 0,
+      "explanation": "Nói chung về âm nhạc thì không dùng mạo từ. Một cây đàn nhắc tới lần đầu thì dùng a."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "articles",
+      "prompt": "It's ___ old house. (a, an)",
+      "answers": [
+        "an"
+      ],
+      "explanation": "Chọn theo từ đứng ngay sau. Old bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "articles",
+      "prompt": "I'd like ___ one-way ticket to Hue, please. (a, an)",
+      "answers": [
+        "a"
+      ],
+      "explanation": "One đọc bắt đầu bằng âm /w/, là phụ âm, nên dùng a."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "articles",
+      "prompt": "My room has a door and a window. ___ window is very small. (a, an, the)",
+      "answers": [
+        "The"
+      ],
+      "explanation": "Cửa sổ đã được nhắc ở câu trước nên lần này dùng the."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "articles",
+      "prompt": "Anh ấy là nghệ sĩ.",
+      "orders": [
+        [
+          "he",
+          "is",
+          "an",
+          "artist"
+        ]
+      ],
+      "explanation": "Nói nghề nghiệp cần mạo từ. Artist bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "articles",
+      "prompt": "Sáng nào cô ấy cũng ăn một quả trứng.",
+      "orders": [
+        [
+          "she",
+          "eats",
+          "an",
+          "egg",
+          "every morning"
+        ],
+        [
+          "every morning",
+          "she",
+          "eats",
+          "an",
+          "egg"
+        ]
+      ],
+      "explanation": "Một quả trứng bất kỳ thì dùng a hoặc an. Egg bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "articles",
+      "prompt": "Đây là một ý tưởng hay.",
+      "orders": [
+        [
+          "this",
+          "is",
+          "a",
+          "good",
+          "idea"
+        ]
+      ],
+      "explanation": "Mạo từ đứng trước cả tính từ và danh từ: a good idea. Chọn a vì từ ngay sau là good."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "articles",
+      "prompt": "Con mèo đang ở trên một chiếc ghế cũ.",
+      "orders": [
+        [
+          "the",
+          "cat",
+          "is",
+          "on",
+          "an",
+          "old",
+          "chair"
+        ]
+      ],
+      "explanation": "Người nghe biết là con mèo nào nên dùng the cat. Chiếc ghế nhắc tới lần đầu, và an đứng ngay trước old."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "articles",
+      "prompt": "The sky is blue today.",
+      "correct": true,
+      "explanation": "Chỉ có một bầu trời nên dùng the."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "articles",
+      "prompt": "He is a old man.",
+      "correct": false,
+      "corrections": [
+        "He is an old man."
+      ],
+      "explanation": "Old bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "articles",
+      "prompt": "My mother is doctor.",
+      "correct": false,
+      "corrections": [
+        "My mother is a doctor."
+      ],
+      "explanation": "Tiếng Việt nói \"mẹ tôi là bác sĩ\", nhưng tiếng Anh cần a trước nghề nghiệp."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "articles",
+      "prompt": "This is a useful book.",
+      "correct": true,
+      "explanation": "Useful viết bắt đầu bằng u nhưng đọc bắt đầu bằng âm /j/, là phụ âm, nên dùng a."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "articles",
+      "prompt": "Nam is a actor, and his sister is nurse.",
+      "correct": false,
+      "corrections": [
+        "Nam is an actor, and his sister is a nurse."
+      ],
+      "explanation": "Actor bắt đầu bằng âm nguyên âm nên dùng an. Nurse cũng là nghề nghiệp nên cần a."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "articles",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "This is a",
+          "right": "new pen."
+        },
+        {
+          "left": "This is an",
+          "right": "old pen."
+        },
+        {
+          "left": "These are",
+          "right": "old pens."
+        }
+      ],
+      "explanation": "A đứng trước new, an đứng trước old. These are đi với danh từ số nhiều nên không có a hay an."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "articles",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "He drives a bus. He is a",
+          "right": "bus driver."
+        },
+        {
+          "left": "She paints pictures. She is an",
+          "right": "artist."
+        },
+        {
+          "left": "He helps sick people. He is a",
+          "right": "doctor."
+        },
+        {
+          "left": "She teaches English. She is a",
+          "right": "teacher."
+        }
+      ],
+      "explanation": "Nói nghề nghiệp luôn cần a hoặc an. Artist bắt đầu bằng âm nguyên âm nên đi với an."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "articles",
+      "prompt": "Ghép mỗi câu với câu nói tiếp về đúng vật đó.",
+      "pairs": [
+        {
+          "left": "I have a cat.",
+          "right": "The cat is asleep now."
+        },
+        {
+          "left": "We have an old car.",
+          "right": "The car is very slow."
+        },
+        {
+          "left": "Lan has an umbrella.",
+          "right": "The umbrella is red."
+        },
+        {
+          "left": "My father has a shop.",
+          "right": "The shop is near the station."
+        }
+      ],
+      "explanation": "Nhắc tới lần đầu thì dùng a hoặc an, nhắc lại lần sau thì dùng the."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "articles",
+      "prompt": "She has an uniform for work.",
+      "answers": [
+        "She has a uniform for work."
+      ],
+      "explanation": "Uniform đọc bắt đầu bằng âm /j/, là phụ âm, nên dùng a."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "articles",
+      "prompt": "I want to be teacher.",
+      "answers": [
+        "I want to be a teacher."
+      ],
+      "explanation": "Trước nghề nghiệp cần có a hoặc an, kể cả sau to be."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "articles",
+      "prompt": "The love is important in the life.",
+      "answers": [
+        "Love is important in life."
+      ],
+      "explanation": "Nói chung về tình yêu và cuộc sống thì không dùng the ở cả hai chỗ."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "articles",
+      "prompt": "My aunt is engineer, and she works at an university.",
+      "answers": [
+        "My aunt is an engineer, and she works at a university.",
+        "My aunt is an engineer, and she works at the university."
+      ],
+      "explanation": "Trước nghề nghiệp cần an engineer. University đọc bắt đầu bằng âm /j/ nên dùng a; the cũng đúng nếu người nghe biết là trường nào."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "articles",
+      "prompt": "This is a bag.",
+      "instruction": "Thêm orange vào trước bag.",
+      "answers": [
+        "This is an orange bag."
+      ],
+      "explanation": "Mạo từ chọn theo từ đứng ngay sau. Orange bắt đầu bằng âm nguyên âm nên a đổi thành an."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "articles",
+      "prompt": "This hotel is old.",
+      "instruction": "Viết lại câu, bắt đầu bằng This is.",
+      "answers": [
+        "This is an old hotel."
+      ],
+      "explanation": "Hotel là danh từ đếm được số ít nên cần mạo từ, và an chọn theo old."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "articles",
+      "prompt": "My mother teaches English.",
+      "instruction": "Nói nghề của mẹ, bắt đầu bằng My mother is và dùng từ teacher.",
+      "answers": [
+        "My mother is an English teacher.",
+        "My mother is a teacher.",
+        "My mother is a teacher of English."
+      ],
+      "explanation": "Nói nghề nghiệp cần mạo từ: an trước English, a trước teacher."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "articles",
+      "prompt": "An apple is good for you.",
+      "instruction": "Đổi sang danh từ số nhiều, bắt đầu bằng Apples.",
+      "answers": [
+        "Apples are good for you."
+      ],
+      "explanation": "Nói chung bằng danh từ số nhiều thì không dùng mạo từ."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "articles",
+      "prompt": "I live in ___ (a, an) small town. My town has ___ (a, an) old market and ___ (a, an) hospital.",
+      "gaps": [
+        [
+          "a"
+        ],
+        [
+          "an"
+        ],
+        [
+          "a"
+        ]
+      ],
+      "explanation": "Nhìn âm đầu của từ ngay sau: small và hospital bắt đầu bằng phụ âm, old bắt đầu bằng nguyên âm."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "articles",
+      "prompt": "Lan has ___ (a, an) umbrella and ___ (a, an) bag. ___ (a, an, the) umbrella is blue, and ___ (a, an, the) bag is black.",
+      "gaps": [
+        [
+          "an"
+        ],
+        [
+          "a"
+        ],
+        [
+          "The"
+        ],
+        [
+          "the"
+        ]
+      ],
+      "explanation": "Nhắc lần đầu thì dùng an umbrella, a bag. Nhắc lại lần sau thì cả hai đều dùng the."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "articles",
+      "prompt": "My brother is ___ (a, an) student at ___ (a, an) university in Hanoi. He has ___ (a, an) English class today. ___ (a, an, the) class is very long.",
+      "gaps": [
+        [
+          "a"
+        ],
+        [
+          "a"
+        ],
+        [
+          "an"
+        ],
+        [
+          "The"
+        ]
+      ],
+      "explanation": "University đọc bắt đầu bằng âm /j/ nên dùng a, English thì dùng an. Lớp học nhắc lại lần sau nên dùng the."
     }
   ]
 }

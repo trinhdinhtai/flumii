@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "there-is-are",
       "prompt": "Chọn câu đúng để nói: Có một con mèo dưới bàn.",
       "options": [
         "There is a cat under the table.",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "there-is-are",
       "prompt": "There ___ many people in the park.",
       "options": [
         "are",
@@ -60,6 +64,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "there-is-are",
       "prompt": "There ___ a park near my house. (be)",
       "answers": [
         "is"
@@ -68,6 +74,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "there-is-are",
       "prompt": "There ___ some milk in the fridge.",
       "options": [
         "is",
@@ -80,6 +88,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "there-is-are",
       "prompt": "Trong gia đình tôi có năm người.",
       "orders": [
         [
@@ -99,6 +109,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "there-is-are",
       "prompt": "___ a bank near here? (Gần đây có ngân hàng không?)",
       "options": [
         "Is there",
@@ -111,6 +123,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "there-is-are",
       "prompt": "There ___ any eggs. We need to buy some. (be, phủ định)",
       "answers": [
         "aren't",
@@ -120,6 +134,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "there-is-are",
       "prompt": "___ there any students in the classroom now? (be)",
       "answers": [
         "Are"
@@ -128,6 +144,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "there-is-are",
       "prompt": "How many students ___ in your class? (there, be)",
       "answers": [
         "are there"
@@ -136,6 +154,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "there-is-are",
       "prompt": "Trong bếp không có cái ghế nào.",
       "orders": [
         [
@@ -152,6 +172,469 @@
         ]
       ],
       "explanation": "Phủ định số nhiều dùng there aren't, rồi any và danh từ."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "there-is-are",
+      "prompt": "There ___ two bathrooms in this house.",
+      "options": [
+        "are",
+        "is",
+        "have",
+        "has"
+      ],
+      "answer": 0,
+      "explanation": "Two bathrooms là số nhiều nên dùng there are."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "there-is-are",
+      "prompt": "___ a book on the chair.",
+      "options": [
+        "There is",
+        "There are",
+        "Have",
+        "Has"
+      ],
+      "answer": 0,
+      "explanation": "A book là số ít nên dùng there is. Nói một thứ có ở đâu đó thì không dùng have."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "there-is-are",
+      "prompt": "There ___ any water in the bottle.",
+      "options": [
+        "isn't",
+        "aren't",
+        "is",
+        "haven't"
+      ],
+      "answer": 0,
+      "explanation": "Water không đếm được nên đi với is. Any ở đây đi với phủ định: there isn't any."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "there-is-are",
+      "prompt": "There's a new park near my house. ___ very big.",
+      "options": [
+        "It's",
+        "There's",
+        "They're",
+        "Its"
+      ],
+      "answer": 0,
+      "explanation": "Công viên đã được nhắc ở câu trước nên lần này chuyển sang it's, không lặp lại there's."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "there-is-are",
+      "prompt": "Look! There ___ three cups on the table. (be)",
+      "answers": [
+        "are"
+      ],
+      "explanation": "Three cups là số nhiều nên dùng there are."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "there-is-are",
+      "prompt": "There ___ a bus stop near the school. (be)",
+      "answers": [
+        "is"
+      ],
+      "explanation": "A bus stop là số ít nên dùng there is."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "there-is-are",
+      "prompt": "There ___ twelve months in a year. (be)",
+      "answers": [
+        "are"
+      ],
+      "explanation": "Twelve months là số nhiều nên dùng there are."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "there-is-are",
+      "prompt": "Trong túi tôi có hai quả táo.",
+      "orders": [
+        [
+          "there",
+          "are",
+          "two apples",
+          "in my bag"
+        ],
+        [
+          "in my bag",
+          "there",
+          "are",
+          "two apples"
+        ]
+      ],
+      "explanation": "Nói ở đâu có gì thì dùng there are với danh từ số nhiều, không dùng have."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "there-is-are",
+      "prompt": "Trong phòng có cái tivi nào không?",
+      "orders": [
+        [
+          "is",
+          "there",
+          "a TV",
+          "in the room"
+        ],
+        [
+          "in the room",
+          "is",
+          "there",
+          "a TV"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đưa is lên trước there."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "there-is-are",
+      "prompt": "Trên đường không có nhiều xe ô tô.",
+      "orders": [
+        [
+          "there",
+          "aren't",
+          "many cars",
+          "on the road"
+        ],
+        [
+          "on the road",
+          "there",
+          "aren't",
+          "many cars"
+        ]
+      ],
+      "explanation": "Many cars là số nhiều nên phủ định là there aren't."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "there-is-are",
+      "prompt": "Có bao nhiêu phòng trong khách sạn này?",
+      "orders": [
+        [
+          "how many",
+          "rooms",
+          "are",
+          "there",
+          "in this hotel"
+        ],
+        [
+          "in this hotel",
+          "how many",
+          "rooms",
+          "are",
+          "there"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Hỏi số lượng: how many + danh từ số nhiều, rồi are đứng trước there."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "there-is-are",
+      "prompt": "There is a clock on the wall.",
+      "correct": true,
+      "explanation": "A clock là số ít nên dùng there is."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "there-is-are",
+      "prompt": "There are some flowers in the garden.",
+      "correct": true,
+      "explanation": "Flowers là số nhiều nên dùng there are."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "there-is-are",
+      "prompt": "There is five chairs around the table.",
+      "correct": false,
+      "corrections": [
+        "There are five chairs around the table."
+      ],
+      "explanation": "Five chairs là số nhiều nên dùng there are."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "there-is-are",
+      "prompt": "In my room have a desk.",
+      "correct": false,
+      "corrections": [
+        "In my room, there is a desk.",
+        "There is a desk in my room.",
+        "My room has a desk.",
+        "I have a desk in my room.",
+        "In my room, I have a desk."
+      ],
+      "explanation": "Tiếng Việt nói \"trong phòng có\", nhưng tiếng Anh dùng there is. In my room không làm chủ ngữ của have được."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "there-is-are",
+      "prompt": "There are a lot of traffic in the city.",
+      "correct": false,
+      "corrections": [
+        "There is a lot of traffic in the city."
+      ],
+      "explanation": "A lot of đi được với cả hai loại danh từ, nên phải nhìn traffic: từ này không đếm được nên dùng there is."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "there-is-are",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "There is a",
+          "right": "lamp on the desk."
+        },
+        {
+          "left": "There is an",
+          "right": "umbrella in the corner."
+        },
+        {
+          "left": "There are some",
+          "right": "books on the desk."
+        },
+        {
+          "left": "There is some",
+          "right": "sugar in the box."
+        }
+      ],
+      "explanation": "There are đi với danh từ số nhiều books. Danh từ số ít và sugar, là từ không đếm được, đi với there is."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "there-is-are",
+      "prompt": "Ghép mỗi câu với câu nói tiếp về đúng người hay vật đó.",
+      "pairs": [
+        {
+          "left": "There's a cat in the garden.",
+          "right": "It's asleep under a tree."
+        },
+        {
+          "left": "There are two books on your desk.",
+          "right": "They're very old and heavy."
+        },
+        {
+          "left": "There's a café near here.",
+          "right": "It's open until ten."
+        },
+        {
+          "left": "There are three boys at the door.",
+          "right": "They're Nam's friends."
+        }
+      ],
+      "explanation": "Lần đầu nhắc tới thì dùng there is, there are. Sau đó chuyển sang it cho một vật, they cho nhiều người hay nhiều vật."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "there-is-are",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Is there a lift in this building?",
+          "right": "No, there isn't."
+        },
+        {
+          "left": "Are there any shops near here?",
+          "right": "Yes, there are."
+        },
+        {
+          "left": "How many rooms are there?",
+          "right": "There are five rooms."
+        },
+        {
+          "left": "Is it a big house?",
+          "right": "No, it isn't."
+        }
+      ],
+      "explanation": "Trả lời ngắn dùng lại is there hay are there của câu hỏi. Câu hỏi với it thì trả lời bằng it."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "there-is-are",
+      "prompt": "There are some sugar in my coffee.",
+      "answers": [
+        "There is some sugar in my coffee."
+      ],
+      "explanation": "Sugar không đếm được nên đi với is, dù có some."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "there-is-are",
+      "prompt": "Is it a shower in this room?",
+      "answers": [
+        "Is there a shower in this room?"
+      ],
+      "explanation": "Hỏi có hay không thì dùng there, không dùng it."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "there-is-are",
+      "prompt": "How many people is there in your family?",
+      "answers": [
+        "How many people are there in your family?",
+        "How many people are in your family?"
+      ],
+      "explanation": "People là số nhiều nên dùng are, dù từ này không có đuôi -s."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "there-is-are",
+      "prompt": "In this town doesn't have a cinema.",
+      "answers": [
+        "In this town, there isn't a cinema.",
+        "There isn't a cinema in this town.",
+        "This town doesn't have a cinema.",
+        "There isn't any cinema in this town.",
+        "In this town, there isn't any cinema.",
+        "In this town, we don't have a cinema.",
+        "In this town, they don't have a cinema.",
+        "There is no cinema in this town.",
+        "In this town, there is no cinema.",
+        "This town has no cinema.",
+        "This town doesn't have any cinemas.",
+        "This town has no cinemas.",
+        "There aren't any cinemas in this town.",
+        "In this town, there aren't any cinemas.",
+        "There are no cinemas in this town.",
+        "In this town, there are no cinemas."
+      ],
+      "explanation": "\"Ở thị trấn này không có\" là there isn't. In this town không làm chủ ngữ của have được."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "there-is-are",
+      "prompt": "There is a taxi outside.",
+      "instruction": "Đổi sang câu hỏi.",
+      "answers": [
+        "Is there a taxi outside?"
+      ],
+      "explanation": "Câu hỏi đưa is lên trước there."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "there-is-are",
+      "prompt": "There are some biscuits in the box.",
+      "instruction": "Đổi sang câu phủ định, dùng any.",
+      "answers": [
+        "There aren't any biscuits in the box."
+      ],
+      "explanation": "Thêm not sau are, và some đổi thành any."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "there-is-are",
+      "prompt": "There is one lamp on the desk.",
+      "instruction": "Thay one bằng three, và đổi các từ khác cho phù hợp.",
+      "answers": [
+        "There are three lamps on the desk.",
+        "There are 3 lamps on the desk."
+      ],
+      "explanation": "Three đi với số nhiều lamps, nên is đổi thành are."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "there-is-are",
+      "prompt": "My school has twenty classrooms.",
+      "instruction": "Viết lại câu, bắt đầu bằng There are.",
+      "answers": [
+        "There are twenty classrooms in my school.",
+        "There are twenty classrooms at my school.",
+        "There are 20 classrooms in my school.",
+        "There are 20 classrooms at my school."
+      ],
+      "explanation": "My school không còn làm chủ ngữ mà thành nơi chốn ở cuối câu: in my school."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "there-is-are",
+      "prompt": "There ___ (be) a small kitchen in my flat. There ___ (be) two bedrooms, but there ___ (be, phủ định) a garden.",
+      "gaps": [
+        [
+          "is"
+        ],
+        [
+          "are"
+        ],
+        [
+          "isn't"
+        ]
+      ],
+      "explanation": "Nhìn danh từ ngay sau: a kitchen và a garden là số ít, two bedrooms là số nhiều."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "there-is-are",
+      "prompt": "\"___ (there, be) any juice in the fridge?\" \"No, but ___ (there, be) some milk, and ___ (there, be) two bottles of water.\"",
+      "gaps": [
+        [
+          "Is there"
+        ],
+        [
+          "there is"
+        ],
+        [
+          "there are"
+        ]
+      ],
+      "explanation": "Juice và milk không đếm được nên đi với is. Two bottles là số nhiều nên dùng there are, và câu hỏi đưa is lên trước."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "there-is-are",
+      "prompt": "There ___ (be) a new bookshop on my street. ___ (đại từ) is very quiet. There ___ (be) a lot of books, but there ___ (be, phủ định) any music.",
+      "gaps": [
+        [
+          "is"
+        ],
+        [
+          "It"
+        ],
+        [
+          "are"
+        ],
+        [
+          "isn't"
+        ]
+      ],
+      "explanation": "Hiệu sách nhắc lại lần sau thì dùng it. Books là số nhiều nên dùng are, music không đếm được nên dùng isn't."
     }
   ]
 }
