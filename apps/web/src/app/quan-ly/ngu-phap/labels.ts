@@ -1,4 +1,5 @@
 import {
+  CLOZE_GAPS_MIN,
   FIRST_RUN_KINDS,
   GRAMMAR_LEVELS,
   ORDER_PIECES_MIN,
@@ -63,12 +64,14 @@ const EXERCISE_PROBLEM_LABELS: Record<GrammarExerciseProblem, string> = {
   answer: "chưa chọn đáp án đúng",
   "same-options": "có hai lựa chọn giống nhau, nên không chỉ một đáp án đúng",
   "gap-count": "phải có đúng một chỗ trống, viết bằng ___",
-  "no-answers": "chưa có đáp án nào",
+  "no-answers": "chưa có đáp án, hoặc có chỗ trống chưa có đáp án",
   "prompt-accepted": "có câu đúng được chấm giống hệt câu trong đề, vì khi chấm không tính chữ hoa, dấu phẩy, dấu cuối câu và dạng viết tắt",
   "piece-count": `phải có ít nhất ${ORDER_PIECES_MIN} mảnh từ`,
   end: "chỉ được có dấu câu ở ô dấu câu cuối câu, như . hoặc ?",
   "no-orders": "chưa có thứ tự đúng nào",
   "order-pieces": "có thứ tự đúng không dùng đúng đủ các mảnh từ, mỗi mảnh một lần",
+  "few-gaps": `phải có ít nhất ${CLOZE_GAPS_MIN} chỗ trống trong đoạn văn, mỗi chỗ viết bằng ___`,
+  "gap-answers": "có số chỗ trống trong đoạn văn không khớp số danh sách đáp án",
   difficulty: "phải có độ khó 1, 2 hoặc 3",
 };
 

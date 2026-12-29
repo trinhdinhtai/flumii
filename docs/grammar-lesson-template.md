@@ -36,7 +36,7 @@ Với dạng viết tắt, tô cả cụm: viết `**I'm**`, `**It's**`, `**I'm 
 
 ## Bài tập
 
-Bài tập của bài là một ngân hàng câu; mỗi lượt luyện tập rút 8 câu từ đó, từ dễ tới khó, nên thứ tự câu trong file không quan trọng. Nên có 40 câu: 15 câu độ khó 1, 15 câu độ khó 2, 10 câu độ khó 3. Bài chỉ đăng được khi có ít nhất 8 câu độ khó 1 hoặc 2 thuộc các dạng của lượt đầu; trong các dạng dưới đây, Trắc nghiệm, Điền vào chỗ trống và Sắp xếp thuộc lượt đầu, còn Sửa lỗi và Viết lại câu chỉ có từ lượt thứ hai. Chỉ hỏi điều bài đã dạy, và có câu cho từng lỗi hay gặp.
+Bài tập của bài là một ngân hàng câu; mỗi lượt luyện tập rút 8 câu từ đó, từ dễ tới khó, nên thứ tự câu trong file không quan trọng. Nên có 40 câu: 15 câu độ khó 1, 15 câu độ khó 2, 10 câu độ khó 3. Bài chỉ đăng được khi có ít nhất 8 câu độ khó 1 hoặc 2 thuộc các dạng của lượt đầu; trong các dạng dưới đây, Trắc nghiệm, Điền vào chỗ trống và Sắp xếp thuộc lượt đầu, còn Sửa lỗi, Viết lại câu và Điền đoạn văn chỉ có từ lượt thứ hai. Chỉ hỏi điều bài đã dạy, và có câu cho từng lỗi hay gặp.
 
 - **Trắc nghiệm** (`choice`): bốn lựa chọn, `answer` là vị trí của lựa chọn đúng, tính từ 0. Lựa chọn sai lấy từ lỗi người Việt hay mắc. Chỉ một lựa chọn được đúng.
 - **Điền vào chỗ trống** (`gap`): đúng một chỗ `___`. Cho từ gốc trong ngoặc khi cần chia, như `(work)`. `answers` ghi mọi đáp án đúng. Dạng viết tắt và dạng đầy đủ là một, nên chỉ cần ghi một trong hai; câu mà đảo vị trí khi viết đầy đủ (`Isn't she` / `Is she not`) thì ghi cả hai. Phần trong ngoặc đơn không tính vào câu khi Learner gõ lại cả câu.
@@ -52,6 +52,8 @@ Trong `answers` của hai dạng này, viết đầy đủ *is*, *has*, *had*, *
 { "kind": "correction", "prompt": "She very tall.", "answers": ["She is very tall."], "explanation": "Trước tính từ cần có to be." }
 { "kind": "rewrite", "prompt": "Study hard or you will fail.", "instruction": "Bắt đầu bằng If.", "answers": ["If you don't study hard, you will fail."], "explanation": "Điều kiện loại 1: If + hiện tại đơn, will + động từ." }
 ```
+
+- **Điền đoạn văn** (`cloze`): `prompt` là một đoạn ngắn có từ hai chỗ `___`, từ gốc ghi trong ngoặc ngay sau chỗ trống như ở câu điền. `gaps` ghi, theo thứ tự các chỗ trống, danh sách đáp án đúng của từng chỗ, ví dụ `[["went"], ["didn't buy"]]`; số danh sách phải bằng số chỗ trống. Learner phải điền đúng hết mới được tính là đúng, nên mỗi chỗ chỉ nên có một cách chia hợp lý.
 
 `explanation` nói vì sao đáp án đúng, một hai câu tiếng Việt.
 

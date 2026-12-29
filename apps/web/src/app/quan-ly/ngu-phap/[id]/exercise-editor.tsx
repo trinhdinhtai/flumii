@@ -1,19 +1,24 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { Plus, Trash2, X } from "lucide-react";
 import { EXERCISE_KIND_LABELS } from "@/app/ngu-phap/exercise-kinds";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
+import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import {
   BANK_EXERCISES,
   RUN_EXERCISES,
   CHOICE_OPTIONS,
+  CLOZE_GAPS_MIN,
   EXERCISE_DIFFICULTIES,
+  gapCount,
+  textsAroundGaps,
   type GrammarChoiceInput,
+  type GrammarClozeInput,
   type GrammarCorrectionInput,
   type GrammarExercise,
   type GrammarExerciseDifficulty,
@@ -36,6 +41,7 @@ export type ExerciseRow = { key: number; difficulty: GrammarExerciseDifficulty }
   | (GrammarCorrectionInput & { answers: string[] })
   | (GrammarRewriteInput & { answers: string[] })
   | (Omit<GrammarOrderInput, "pieces" | "orders"> & { pieces: string; orders: string[] })
+  | (Omit<GrammarClozeInput, "gaps"> & { gaps: string[][] })
 );
 
 /** What splits the pieces of a word order exercise written on one line. */
@@ -59,6 +65,7 @@ function emptyExerciseRow(kind: ExerciseRow["kind"]): ExerciseRow {
   if (kind === "gap" || kind === "correction") return { ...shared, kind, answers: [""] };
   if (kind === "rewrite") return { ...shared, kind, instruction: "", answers: [""] };
   if (kind === "order") return { ...shared, kind, pieces: "", end: ".", orders: [""] };
+  if (kind === "cloze") return { ...shared, kind, gaps: Array.from({ length: CLOZE_GAPS_MIN }, () => [""]) };
   return { ...shared, kind, options: Array.from({ length: CHOICE_OPTIONS }, () => ""), answer: 0 };
 }
 
@@ -68,6 +75,7 @@ export function exerciseRow(exercise: GrammarExercise): ExerciseRow {
   if (exercise.kind === "order") {
     return { ...exercise, pieces: joinPieces(exercise.pieces), orders: exercise.orders.map(joinPieces), key: nextKey++ };
   }
+  if (exercise.kind === "cloze") return { ...exercise, gaps: exercise.gaps.map((answers) => [...answers]), key: nextKey++ };
   return { ...exercise, answers: [...exercise.answers], key: nextKey++ };
 }
 
@@ -80,6 +88,7 @@ export function exerciseInput(row: ExerciseRow): GrammarExerciseInput {
     return { ...shared, kind: row.kind, pieces: splitPieces(row.pieces), end: row.end, orders: row.orders.map(splitPieces) };
   }
   if (row.kind === "rewrite") return { ...shared, kind: row.kind, instruction: row.instruction, answers: row.answers };
+  if (row.kind === "cloze") return { ...shared, kind: row.kind, gaps: row.gaps };
   return { ...shared, kind: row.kind, answers: row.answers };
 }
 
@@ -111,6 +120,7 @@ const PROMPT_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
   order: "Hôm qua tôi đã đi học.",
   correction: "She very tall.",
   rewrite: "Study hard or you will fail.",
+  cloze: "Yesterday Lan ___ (go) to the market. She ___ (not, buy) any fish.",
 };
 
 const EXPLANATION_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
@@ -119,6 +129,7 @@ const EXPLANATION_PLACEHOLDERS: Record<ExerciseRow["kind"], string> = {
   order: "Trạng từ chỉ thời gian đứng đầu hoặc cuối câu.",
   correction: "Trước tính từ cần có to be.",
   rewrite: "Câu điều kiện loại 1: If + hiện tại đơn, will + động từ.",
+  cloze: "Yesterday cho biết việc đã xong nên dùng quá khứ đơn.",
 };
 
 /** What the prompt of each kind is called. */
@@ -128,14 +139,16 @@ const PROMPT_LABELS: Record<ExerciseRow["kind"], string> = {
   order: "Đề",
   correction: "Câu sai",
   rewrite: "Câu gốc",
+  cloze: "Đoạn văn",
 };
 
 /**
  * The Grammar Exercises of a lesson, each a prompt, its answer and why it
  * is right: four options with the right one picked; a gap with every
  * answer accepted in it; pieces to put in order, with every right
- * order; or a wrong sentence, or one to rewrite as told, with every right
- * one accepted. Each has a difficulty and one of the `points` the lesson teaches.
+ * order; a wrong sentence, or one to rewrite as told, with every right
+ * one accepted; or a text, with the answers accepted in each gap. Each has
+ * a difficulty and one of the `points` the lesson teaches.
  * The list can be narrowed to one difficulty or kind. Saved with the rest
  * of the lesson.
  */
@@ -191,6 +204,8 @@ export function ExerciseEditor({
           câu đúng ở điểm có chấm. Câu viết lại: viết câu gốc, yêu cầu đủ chặt để chỉ có vài cách viết đúng, ví dụ Bắt đầu
           bằng If, và mọi câu đúng được chấp nhận. Ở hai dạng này, câu đúng nên viết đầy đủ is, has, had,
           would: ghi She&apos;s thì She is và She has đều được tính đúng. Hai dạng này chỉ có từ lượt thứ hai của người học.
+          Câu điền đoạn văn: viết một đoạn ngắn có từ {CLOZE_GAPS_MIN} chỗ trống ___ và đáp án cho từng chỗ. Người học
+          phải điền đúng mọi chỗ mới được tính đúng, và chỉ gặp dạng này từ lượt thứ hai.
         </p>
       </div>
       {rows.length < BANK_EXERCISES && (
@@ -268,13 +283,24 @@ export function ExerciseEditor({
               </div>
               <div className="flex flex-col gap-2">
                 <Label htmlFor={`${id}-prompt`}>{PROMPT_LABELS[row.kind]}</Label>
-                <Input
-                  id={`${id}-prompt`}
-                  value={row.prompt}
-                  disabled={disabled}
-                  placeholder={PROMPT_PLACEHOLDERS[row.kind]}
-                  onChange={(event) => change({ ...row, prompt: event.target.value })}
-                />
+                {row.kind === "cloze" ? (
+                  <Textarea
+                    id={`${id}-prompt`}
+                    rows={3}
+                    value={row.prompt}
+                    disabled={disabled}
+                    placeholder={PROMPT_PLACEHOLDERS[row.kind]}
+                    onChange={(event) => change(withText(row, event.target.value))}
+                  />
+                ) : (
+                  <Input
+                    id={`${id}-prompt`}
+                    value={row.prompt}
+                    disabled={disabled}
+                    placeholder={PROMPT_PLACEHOLDERS[row.kind]}
+                    onChange={(event) => change({ ...row, prompt: event.target.value })}
+                  />
+                )}
               </div>
               {row.kind === "choice" && <ChoiceOptions row={row} disabled={disabled} onChange={change} />}
               {row.kind === "gap" && (
@@ -309,6 +335,7 @@ export function ExerciseEditor({
                   onChange={(answers) => change({ ...row, answers })}
                 />
               )}
+              {row.kind === "cloze" && <ClozeGaps row={row} disabled={disabled} onChange={change} />}
               {row.kind === "order" && <OrderPieces id={id} row={row} disabled={disabled} onChange={change} />}
               <div className="flex flex-col gap-2">
                 <Label htmlFor={`${id}-explanation`}>Lời giải thích</Label>
@@ -354,6 +381,10 @@ export function ExerciseEditor({
         <Button type="button" variant="outline" disabled={disabled} onClick={() => add("rewrite")}>
           <Plus />
           Thêm câu viết lại
+        </Button>
+        <Button type="button" variant="outline" disabled={disabled} onClick={() => add("cloze")}>
+          <Plus />
+          Thêm câu điền đoạn văn
         </Button>
       </div>
     </section>
@@ -442,6 +473,7 @@ function PointField({
 
 type ChoiceRow = Extract<ExerciseRow, { kind: "choice" }>;
 type OrderRow = Extract<ExerciseRow, { kind: "order" }>;
+type ClozeRow = Extract<ExerciseRow, { kind: "cloze" }>;
 
 /** The four options of a multiple choice exercise, with the right one picked. */
 function ChoiceOptions({
@@ -480,38 +512,135 @@ function ChoiceOptions({
   );
 }
 
-/** Every answer accepted to an exercise a Learner types, each called `noun`, the first shown to them as the answer. */
+/**
+ * `row` with the text `prompt`. A gap it adds gets a blank list of answers
+ * at its place, so those of the gaps after it stay theirs, unless a list
+ * has been left without a gap: then it is that one's again. Lists left
+ * blank past the last gap go.
+ */
+function withText(row: ClozeRow, prompt: string): ClozeRow {
+  const count = Math.max(gapCount(prompt), CLOZE_GAPS_MIN);
+  const gaps = [...row.gaps];
+  const isBlank = (answers: string[]) => answers.every((answer) => !answer.trim());
+  const written = gaps.findLastIndex((answers) => !isBlank(answers)) + 1;
+  const added = gapCount(prompt) - Math.max(gapCount(row.prompt), written);
+  if (added > 0) {
+    let same = 0;
+    while (same < prompt.length && prompt[same] === row.prompt[same]) same++;
+    // Underscores where the texts part belong to a gap being written.
+    const at = gapCount(prompt.slice(0, same).replace(/_+$/, ""));
+    gaps.splice(at, 0, ...Array.from({ length: added }, () => [""]));
+  }
+  while (gaps.length > count && isBlank(gaps.at(-1)!)) gaps.pop();
+  while (gaps.length < count) gaps.push([""]);
+  return { ...row, prompt, gaps };
+}
+
+/** How much of the text around a gap tells it from the others. */
+const GAP_CONTEXT = 24;
+
+/**
+ * The answers accepted in each gap of a text, in order, each shown with
+ * the words around its gap. A list with no gap in the text says so, and
+ * can be taken away.
+ */
+function ClozeGaps({
+  row,
+  disabled,
+  onChange,
+}: {
+  row: ClozeRow;
+  disabled: boolean;
+  onChange: (row: ClozeRow) => void;
+}) {
+  const around = textsAroundGaps(row.prompt);
+  const gapsInText = gapCount(row.prompt);
+  return (
+    <div className="flex flex-col gap-4">
+      {row.gaps.map((answers, i) => {
+        const inText = i < gapsInText;
+        return (
+          <div key={i} className="flex flex-col gap-2">
+            <AcceptedAnswers
+              legend={`Đáp án chỗ trống ${i + 1} (đáp án đầu tiên hiện cho người học)`}
+              noun="đáp án"
+              hint={
+                inText ? (
+                  <span className="text-muted-foreground">
+                    …{around[i].slice(-GAP_CONTEXT)}___{around[i + 1].slice(0, GAP_CONTEXT)}…
+                  </span>
+                ) : (
+                  <span className={row.prompt.trim() ? "text-destructive" : "text-muted-foreground"}>
+                    Đoạn văn chưa có chỗ trống này. Thêm ___ vào đoạn văn.
+                  </span>
+                )
+              }
+              answers={answers}
+              place={`chỗ trống ${i + 1}`}
+              disabled={disabled}
+              onChange={(next) => onChange({ ...row, gaps: row.gaps.with(i, next) })}
+            />
+            {row.gaps.length > Math.max(gapsInText, CLOZE_GAPS_MIN) && (
+              <Button
+                type="button"
+                variant="ghost"
+                size="sm"
+                className="self-start"
+                disabled={disabled}
+                onClick={() => onChange({ ...row, gaps: row.gaps.filter((_, j) => j !== i) })}
+              >
+                <Trash2 />
+                Xoá danh sách đáp án {i + 1}
+              </Button>
+            )}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+/**
+ * Every answer accepted to an exercise a Learner types, each called `noun`, the first shown to
+ * them as the answer; `place` names the gap they go in when there are several.
+ */
 function AcceptedAnswers({
   legend,
+  hint,
   noun,
-  placeholders,
+  place,
+  placeholders = [],
   answers,
   disabled,
   onChange,
 }: {
   legend: string;
+  hint?: ReactNode;
   noun: string;
+  place?: string;
   /** What the first fields show while empty, one each. */
-  placeholders: string[];
+  placeholders?: string[];
   answers: string[];
   disabled: boolean;
   onChange: (answers: string[]) => void;
 }) {
+  const of = place ? ` của ${place}` : "";
   return (
     <fieldset className="flex flex-col gap-2">
       <legend className="mb-2 text-sm font-medium">{legend}</legend>
+      {hint && <p className="text-sm">{hint}</p>}
       <ul className="flex flex-col gap-2">
         {answers.map((answer, i) => (
           <li key={i} className="flex items-center gap-2">
             <Input
-              aria-label={`${noun[0].toLocaleUpperCase("vi")}${noun.slice(1)} ${i + 1}`}
+              aria-label={`${noun[0].toLocaleUpperCase("vi")}${noun.slice(1)} ${i + 1}${of}`}
               value={answer}
               disabled={disabled}
               placeholder={placeholders[i]}
               onChange={(event) => onChange(answers.map((other, j) => (j === i ? event.target.value : other)))}
             />
             <IconButton
-              label={`Xoá ${noun} ${i + 1}`}
+              label={`Xoá ${noun} ${i + 1}${of}`}
               hint={`Xoá ${noun}`}
               disabled={disabled || answers.length === 1}
               onClick={() => onChange(answers.filter((_, j) => j !== i))}

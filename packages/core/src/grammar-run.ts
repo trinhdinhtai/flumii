@@ -14,12 +14,14 @@ import { grammarRunXp } from "./xp-rules";
  * the option chosen, as shown to them, from 0; to a gap one, what they
  * typed in the gap; to an error correction or rewriting one, the whole
  * sentence they typed; to a word order one, every piece in the order they
- * put them, each as shown to them, from 0.
+ * put them, each as shown to them, from 0; to a cloze one, what they typed
+ * in each gap of the text, in order.
  */
 export type GrammarAnswer =
   | { kind: "choice"; option: number }
   | { kind: "gap" | "correction" | "rewrite"; text: string }
-  | { kind: "order"; pieces: number[] };
+  | { kind: "order"; pieces: number[] }
+  | { kind: "cloze"; texts: string[] };
 
 /** How an answered multiple choice Grammar Exercise went, its options numbered as shown to the Learner. */
 export type GrammarChoiceAnswered = {
@@ -53,12 +55,23 @@ export type GrammarOrderAnswered = {
   explanation: string;
 };
 
+/** How an answered cloze Grammar Exercise went. */
+export type GrammarClozeAnswered = {
+  /** Whether every gap is right. */
+  right: boolean;
+  /** Each gap: what the Learner typed in it, tidied, whether that is right, and every answer accepted, the main one first. */
+  gaps: { given: string; right: boolean; answers: string[] }[];
+  /** Why the answers are right, in Vietnamese. */
+  explanation: string;
+};
+
 /** How an answered Grammar Exercise went. */
-export type GrammarAnswered = GrammarChoiceAnswered | GrammarTypedAnswered | GrammarOrderAnswered;
+export type GrammarAnswered = GrammarChoiceAnswered | GrammarTypedAnswered | GrammarOrderAnswered | GrammarClozeAnswered;
 
 /**
  * A Grammar Exercise in a Learner's Grammar Run: a multiple choice one with
- * its options in the order the run shows them; a gap one, its prompt alone;
+ * its options in the order the run shows them; a gap one, or a cloze
+ * one, its prompt alone;
  * an error correction one, its wrong sentence as the prompt; a rewriting
  * one, its sentence as the prompt and what to do with it; or a word order
  * one with its pieces in the order the run shows them and the punctuation
@@ -69,6 +82,7 @@ export type GrammarExerciseToDo = { id: string; prompt: string } & (
   | { kind: "gap"; /** How it went; null until answered. */ answered: GrammarTypedAnswered | null }
   | { kind: "correction"; /** How it went; null until answered. */ answered: GrammarTypedAnswered | null }
   | { kind: "rewrite"; instruction: string; /** How it went; null until answered. */ answered: GrammarTypedAnswered | null }
+  | { kind: "cloze"; /** How it went; null until answered. */ answered: GrammarClozeAnswered | null }
   | {
       kind: "order";
       pieces: string[];
@@ -199,6 +213,15 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
               answered: put === null ? null : orderAnswered(data, put, explanation, answer!.right),
             };
           }
+          if (data.kind === "cloze") {
+            const kept = answer?.answer.kind === "cloze" ? answer.answer : null;
+            return {
+              id,
+              kind: "cloze",
+              prompt,
+              answered: kept && clozeAnswered(data.gaps, kept.texts, kept.rights, explanation),
+            };
+          }
           const order = orderOf(run.shuffles, id, data.options.length);
           const option = answer?.answer.kind === "choice" ? answer.answer.option : null;
           return {
@@ -282,6 +305,17 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
           const right = isRightOrder(data, given);
           saving = { answer: { kind: "order", pieces }, right };
           result = orderAnswered(data, pieces, explanation, right);
+        } else if (data.kind === "cloze") {
+          if (answer.kind !== "cloze") throw new GrammarAnswerKindError(answer.kind, data.kind);
+          const texts = answer.texts.map(tidyLine);
+          if (texts.length !== data.gaps.length) {
+            throw new Error("A cloze Grammar Exercise is answered with a text for every gap");
+          }
+          if (texts.some(isTypedAnswerBlank)) throw new Error("A cloze Grammar Exercise cannot have a gap left blank");
+          const rights = data.gaps.map((answers, i) => matchedAnswer(texts[i], answers) !== null);
+          const answered = clozeAnswered(data.gaps, texts, rights, explanation);
+          saving = { answer: { kind: "cloze", texts, rights }, right: answered.right };
+          result = answered;
         } else {
           if (answer.kind !== "choice") throw new GrammarAnswerKindError(answer.kind, data.kind);
           const shown = answer.option;
@@ -469,6 +503,24 @@ function orderAnswered(
   right: boolean,
 ): GrammarOrderAnswered {
   return { given: pieces.map((i) => data.pieces[i]), right, orders: data.orders, explanation };
+}
+
+/**
+ * How a cloze exercise went with `texts` typed in its `gaps`, `rights`
+ * telling which were right when it was answered: an answer accepted since
+ * makes none of them right.
+ */
+function clozeAnswered(
+  gaps: string[][],
+  texts: string[],
+  rights: boolean[],
+  explanation: string,
+): GrammarClozeAnswered {
+  return {
+    right: rights.every(Boolean),
+    gaps: gaps.map((answers, i) => ({ given: texts[i], right: rights[i], answers })),
+    explanation,
+  };
 }
 
 /**

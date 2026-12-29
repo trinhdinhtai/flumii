@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState, useTransition, type ReactNode } from "react";
+import { Fragment, useEffect, useRef, useState, useTransition, type KeyboardEvent as ReactKeyboardEvent, type ReactNode } from "react";
 import { Check, PartyPopper, RotateCcw, Target, X } from "lucide-react";
 import { playFeedback, readyFeedback } from "@/components/feedback-sound";
 import { isComposing, Message, ProgressMarks, SessionHeader } from "@/components/lesson";
@@ -12,6 +12,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { XpEarned } from "@/components/xp-earned";
 import {
   TYPED_ANSWER_MAX,
+  textsAroundGaps,
   gapParts,
   isTypedAnswerBlank,
   matchedAnswer,
@@ -20,6 +21,7 @@ import {
   type GrammarAnswer,
   type GrammarAnswered,
   type GrammarChoiceAnswered,
+  type GrammarClozeAnswered,
   type GrammarTypedAnswered,
   type GrammarOrderAnswered,
   type GrammarExerciseToDo,
@@ -37,6 +39,7 @@ type ChoiceExercise = Extract<GrammarExerciseToDo, { kind: "choice" }>;
 type GapExercise = Extract<GrammarExerciseToDo, { kind: "gap" }>;
 type SentenceExercise = Extract<GrammarExerciseToDo, { kind: "correction" | "rewrite" }>;
 type OrderExercise = Extract<GrammarExerciseToDo, { kind: "order" }>;
+type ClozeExercise = Extract<GrammarExerciseToDo, { kind: "cloze" }>;
 
 /**
  * A Grammar Run: one exercise at a time, from the first not answered. Each
@@ -130,6 +133,7 @@ function isSentence(exercise: GrammarExerciseToDo): exercise is SentenceExercise
 function withAnswer(exercise: GrammarExerciseToDo, answered: GrammarAnswered): GrammarExerciseToDo {
   if (exercise.kind === "order" && "orders" in answered) return { ...exercise, answered };
   if ((exercise.kind === "gap" || isSentence(exercise)) && "answers" in answered) return { ...exercise, answered };
+  if (exercise.kind === "cloze" && "gaps" in answered) return { ...exercise, answered };
   if (exercise.kind === "choice" && "chosen" in answered) return { ...exercise, answered };
   return exercise;
 }
@@ -161,10 +165,15 @@ function ExerciseView({
       <div className="flex flex-col gap-3">
         <p className="text-sm text-muted-foreground">{EXERCISE_KIND_LABELS[exercise.kind]}</p>
         <h1 id="de-bai" className="text-2xl font-semibold tracking-tight text-pretty">
-          <Prompt
-            text={exercise.prompt}
-            filled={exercise.kind === "gap" && exercise.answered ? shownAnswer(exercise.answered, exercise.prompt) : null}
-          />
+          {exercise.kind === "cloze" ? (
+            // The text itself is below, with its gaps to type in.
+            "Điền vào các chỗ trống trong đoạn văn."
+          ) : (
+            <Prompt
+              text={exercise.prompt}
+              filled={exercise.kind === "gap" && exercise.answered ? shownAnswer(exercise.answered, exercise.prompt) : null}
+            />
+          )}
         </h1>
         {isSentence(exercise) && (
           <p id="yeu-cau" className="text-pretty">
@@ -195,6 +204,9 @@ function ExerciseView({
       {exercise.kind === "order" && (
         <OrderBoard exercise={exercise} pending={pending} onAnswer={(pieces) => onAnswer({ kind: "order", pieces })} />
       )}
+      {exercise.kind === "cloze" && (
+        <ClozeFields exercise={exercise} pending={pending} onAnswer={(texts) => onAnswer({ kind: "cloze", texts })} />
+      )}
 
       <div aria-live="polite" className="flex flex-col gap-4">
         {error && <p className="text-sm text-destructive">{error}</p>}
@@ -209,6 +221,11 @@ function ExerciseView({
         )}
         {exercise.kind === "order" && exercise.answered && (
           <Feedback answered={exercise.answered}>{orderVerdict(exercise.answered, exercise.end)}</Feedback>
+        )}
+        {exercise.kind === "cloze" && exercise.answered && (
+          <Feedback answered={exercise.answered} details={<GapResults answered={exercise.answered} />}>
+            {clozeVerdict(exercise.answered)}
+          </Feedback>
         )}
       </div>
 
@@ -568,8 +585,149 @@ function OrderBoard({
   );
 }
 
-/** How an answer went, and why. */
-function Feedback({ answered, children }: { answered: GrammarAnswered; children: ReactNode }) {
+/**
+ * The text of a cloze exercise, each gap a numbered field in its place.
+ * Enter goes to the next gap still blank, and checks once there is none.
+ * Once answered, each gap shows what was typed and, when wrong, the answer.
+ */
+function ClozeFields({
+  exercise,
+  pending,
+  onAnswer,
+}: {
+  exercise: ClozeExercise;
+  pending: boolean;
+  onAnswer: (texts: string[]) => void;
+}) {
+  const { answered } = exercise;
+  const parts = textsAroundGaps(exercise.prompt);
+  const [texts, setTexts] = useState(() => parts.slice(1).map(() => ""));
+  const ready = !texts.some(isTypedAnswerBlank);
+  const form = useRef<HTMLFormElement>(null);
+
+  const onEnter = (event: ReactKeyboardEvent, from: number) => {
+    if (event.key !== "Enter" || isComposing(event.nativeEvent) || ready) return;
+    event.preventDefault();
+    // The next one after `from`, else the first from the start of the text.
+    const blank = texts.flatMap((text, i) => (isTypedAnswerBlank(text) ? [i] : []));
+    const next = blank.find((i) => i > from) ?? blank[0];
+    form.current?.querySelectorAll("input")[next]?.focus();
+  };
+
+  return (
+    <form
+      ref={form}
+      className="flex flex-col gap-5"
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (ready && !answered && !pending) onAnswer(texts);
+      }}
+    >
+      <p className={cn("text-lg wrap-break-word", answered ? "leading-10" : "leading-[3.25rem]")}>
+        {parts.map((part, i) => (
+          <Fragment key={i}>
+            {i > 0 &&
+              (answered ? (
+                <AnsweredGap number={i} gap={answered.gaps[i - 1]} />
+              ) : (
+                <span className="inline-flex items-center gap-1 align-middle">
+                  <GapNumber number={i} />
+                  <Input
+                    aria-label={`Chỗ trống ${i}`}
+                    value={texts[i - 1]}
+                    maxLength={TYPED_ANSWER_MAX}
+                    autoFocus={i === 1}
+                    autoComplete="off"
+                    autoCapitalize="none"
+                    autoCorrect="off"
+                    spellCheck={false}
+                    enterKeyHint={i < parts.length - 1 ? "next" : "done"}
+                    disabled={pending}
+                    onChange={(event) => setTexts((all) => all.with(i - 1, event.target.value))}
+                    onKeyDown={(event) => onEnter(event, i - 1)}
+                    className="h-11 w-36 text-base disabled:opacity-100"
+                  />
+                </span>
+              ))}
+            {part}
+          </Fragment>
+        ))}
+      </p>
+      {!answered && (
+        <div className="flex justify-end">
+          <CheckButton ready={ready} pending={pending} />
+        </div>
+      )}
+    </form>
+  );
+}
+
+/** The number a gap of a text goes by, from 1. */
+function GapNumber({ number }: { number: number }) {
+  return (
+    <span aria-hidden className="text-sm font-medium text-muted-foreground tabular-nums">
+      {number}
+    </span>
+  );
+}
+
+type ClozeGap = GrammarClozeAnswered["gaps"][number];
+
+/** A gap of a text once answered: what was typed in it, struck out before the answer when wrong. */
+function AnsweredGap({ number, gap }: { number: number; gap: ClozeGap }) {
+  return (
+    <>
+      <GapNumber number={number} />{" "}
+      <span className="sr-only">{`(chỗ trống ${number}, ${gap.right ? "đúng" : "chưa đúng, bạn điền"}) `}</span>
+      {!gap.right && (
+        <>
+          <span className="rounded-md bg-destructive/10 box-decoration-clone px-1.5 py-1 text-destructive line-through">{gap.given}</span>{" "}
+          <span className="sr-only">, đáp án là </span>
+        </>
+      )}
+      <span className="rounded-md bg-emerald-500/15 box-decoration-clone px-1.5 py-1 text-emerald-700 dark:text-emerald-400">
+        {shownGapAnswer(gap)}
+      </span>
+    </>
+  );
+}
+
+/** How each gap of a text went, by its number, with the answer and every other one accepted. */
+function GapResults({ answered }: { answered: GrammarClozeAnswered }) {
+  return (
+    <ol className="flex flex-col gap-1.5" aria-label="Kết quả từng chỗ trống">
+      {answered.gaps.map((gap, i) => {
+        const shown = shownGapAnswer(gap);
+        const others = gap.answers.filter((answer) => answer !== shown);
+        return (
+          <li key={i} className="flex items-start gap-2">
+            {gap.right ? (
+              <Check aria-hidden className="mt-1 size-4 shrink-0 text-emerald-700 dark:text-emerald-400" />
+            ) : (
+              <X aria-hidden className="mt-1 size-4 shrink-0 text-destructive" />
+            )}
+            <span className="min-w-0 wrap-break-word">
+              {`Chỗ ${i + 1}: ${gap.right ? "đúng" : "chưa đúng"}, đáp án là `}
+              <span className="font-medium">{shown}</span>
+              {others.length > 0 && ` (cũng đúng: ${others.join(", ")})`}
+            </span>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+/** How an answer went, with any `details` of its parts, and why. */
+function Feedback({
+  answered,
+  details,
+  children,
+}: {
+  answered: GrammarAnswered;
+  details?: ReactNode;
+  children: ReactNode;
+}) {
   return (
     <div
       className={cn(
@@ -580,6 +738,7 @@ function Feedback({ answered, children }: { answered: GrammarAnswered; children:
       <p className={cn("font-semibold", answered.right ? "text-emerald-700 dark:text-emerald-400" : "text-destructive")}>
         {children}
       </p>
+      {details}
       <p className="text-pretty">{answered.explanation}</p>
     </div>
   );
@@ -616,6 +775,17 @@ function orderVerdict(answered: GrammarOrderAnswered, end: string): string {
   const also = others.length > 0 ? ` (cũng đúng: ${others.map(said).join("; ")})` : "";
   if (answered.right) return `Chính xác!${also}`;
   return `Chưa đúng. Câu đúng là: ${said(matched)}${also}`;
+}
+
+/** Whether a text was filled in right, and how many of its gaps were when not. */
+function clozeVerdict({ right, gaps }: GrammarClozeAnswered): string {
+  if (right) return "Chính xác!";
+  return `Chưa đúng: đúng ${gaps.filter((gap) => gap.right).length}/${gaps.length} chỗ trống.`;
+}
+
+/** The accepted answer a gap of a text shows once answered: the one typed when right, else the main one. */
+function shownGapAnswer({ given, right, answers }: ClozeGap): string {
+  return (right && matchedAnswer(given, answers)) || answers[0];
 }
 
 /**
