@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "personal-pronouns",
       "prompt": "___ are my friends.",
       "options": [
         "They",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "possessive-adjectives",
       "prompt": "Lan loves ___ mother. (mẹ của Lan)",
       "options": [
         "her",
@@ -60,6 +64,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "possessive-adjectives",
       "prompt": "___ name is Minh. I'm from Hue.",
       "answers": [
         "My"
@@ -68,6 +74,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "possessive-adjectives",
       "prompt": "The cat is eating ___ food.",
       "options": [
         "its",
@@ -80,6 +88,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "personal-pronouns",
       "prompt": "Mr Ba is my teacher. ___ is very kind. (đại từ)",
       "answers": [
         "He"
@@ -88,6 +98,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "possessive-adjectives",
       "prompt": "We live in Da Nang. ___ house is near the beach. (của chúng tôi)",
       "answers": [
         "Our"
@@ -96,6 +108,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "possessive-adjectives",
       "prompt": "Đây có phải điện thoại của bạn không?",
       "orders": [
         [
@@ -110,6 +124,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "possessive-adjectives",
       "prompt": "Nam has a sister. ___ sister is a nurse.",
       "options": [
         "His",
@@ -122,6 +138,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "possessive-adjectives",
       "prompt": "Tom and Ann have a dog. ___ dog is very old. (của họ)",
       "answers": [
         "Their"
@@ -130,6 +148,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "possessive-adjectives",
       "prompt": "Họ thăm ông bà của họ vào mỗi Chủ nhật.",
       "orders": [
         [
@@ -148,6 +168,424 @@
         ]
       ],
       "explanation": "They làm chủ ngữ, their đứng trước danh từ grandparents."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "personal-pronouns",
+      "prompt": "Hoa is my sister. ___ is fifteen years old.",
+      "options": [
+        "She",
+        "Her",
+        "He",
+        "They"
+      ],
+      "answer": 0,
+      "explanation": "Hoa là chị em gái và đang làm chủ ngữ nên dùng she. Her phải có danh từ theo sau."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "personal-pronouns",
+      "prompt": "I have a new bike. ___ is red.",
+      "options": [
+        "It",
+        "He",
+        "They",
+        "Its"
+      ],
+      "answer": 0,
+      "explanation": "Nói về một đồ vật thì dùng it."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "personal-pronouns",
+      "prompt": "Nam and I are in the same class. ___ are good friends.",
+      "options": [
+        "We",
+        "They",
+        "Our",
+        "I"
+      ],
+      "answer": 0,
+      "explanation": "Nam and I có cả người nói nên thay bằng we, không dùng they."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "possessive-adjectives",
+      "prompt": "Chọn câu đúng để nói: Đó là một con chó nhỏ, và tên nó là Lucky.",
+      "options": [
+        "It's a small dog, and its name is Lucky.",
+        "It's a small dog, and it's name is Lucky.",
+        "Its a small dog, and it's name is Lucky.",
+        "Its a small dog, and its name is Lucky."
+      ],
+      "answer": 0,
+      "explanation": "It's là it is nên đứng đầu câu. Its nghĩa là của nó, đứng trước danh từ name và không có dấu nháy."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "personal-pronouns",
+      "prompt": "\"Are you and Lan at home?\" \"Yes, ___ are.\" (đại từ)",
+      "answers": [
+        "we"
+      ],
+      "explanation": "Câu hỏi về you and Lan, nên người trả lời nói về cả mình và Lan: we."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "personal-pronouns",
+      "prompt": "My books are old, but ___ are very interesting. (đại từ)",
+      "answers": [
+        "they"
+      ],
+      "explanation": "My books là nhiều đồ vật. Nhiều người hay nhiều vật đều thay bằng they."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "personal-pronouns",
+      "prompt": "Take your coat. ___ is cold today. (đại từ)",
+      "answers": [
+        "It"
+      ],
+      "explanation": "Nói về thời tiết thì dùng it làm chủ ngữ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "personal-pronouns",
+      "prompt": "Cô ấy là cô giáo của tôi.",
+      "orders": [
+        [
+          "she",
+          "is",
+          "my",
+          "teacher"
+        ]
+      ],
+      "explanation": "She làm chủ ngữ, còn my đứng trước danh từ teacher."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "personal-pronouns",
+      "prompt": "Nó là một con mèo rất già.",
+      "orders": [
+        [
+          "it",
+          "is",
+          "a very old",
+          "cat"
+        ]
+      ],
+      "explanation": "Nói về một con vật thì dùng it làm chủ ngữ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "possessive-adjectives",
+      "prompt": "Anh trai của cô ấy là bác sĩ.",
+      "orders": [
+        [
+          "her",
+          "brother",
+          "is",
+          "a doctor"
+        ]
+      ],
+      "explanation": "Người có anh trai là cô ấy nên dùng her, dù brother là nam."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "possessive-adjectives",
+      "prompt": "Lan và anh trai của cô ấy yêu con mèo của họ.",
+      "orders": [
+        [
+          "Lan and",
+          "her",
+          "brother",
+          "love",
+          "their",
+          "cat"
+        ]
+      ],
+      "explanation": "Anh trai của Lan là her brother. Con mèo là của cả hai người nên dùng their cat."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "personal-pronouns",
+      "prompt": "My friends are from Hue. They are very kind.",
+      "correct": true,
+      "explanation": "My friends là nhiều người nên câu sau dùng they."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "personal-pronouns",
+      "prompt": "Where is my pen? He is on the table.",
+      "correct": false,
+      "corrections": [
+        "Where is my pen? It is on the table."
+      ],
+      "explanation": "Cái bút là đồ vật nên dùng it, không dùng he."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "possessive-adjectives",
+      "prompt": "Me sister is a student.",
+      "correct": false,
+      "corrections": [
+        "My sister is a student."
+      ],
+      "explanation": "Trước danh từ sister cần tính từ sở hữu my, không dùng me."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "possessive-adjectives",
+      "prompt": "Lan and her father are at the market.",
+      "correct": true,
+      "explanation": "Tính từ sở hữu chọn theo người sở hữu. Bố của Lan là her father, dù father là nam."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "possessive-adjectives",
+      "prompt": "Mr Hung and her wife live in Hue.",
+      "correct": false,
+      "corrections": [
+        "Mr Hung and his wife live in Hue."
+      ],
+      "explanation": "Người có vợ là Mr Hung nên dùng his, dù wife là nữ."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "personal-pronouns",
+      "prompt": "Ghép mỗi câu với câu nói tiếp về đúng người hay vật đó.",
+      "pairs": [
+        {
+          "left": "My father is a driver.",
+          "right": "He is at work now."
+        },
+        {
+          "left": "My mother is a teacher.",
+          "right": "She is at school now."
+        },
+        {
+          "left": "My shoes are new.",
+          "right": "They are black."
+        },
+        {
+          "left": "My phone is old.",
+          "right": "It is very slow."
+        }
+      ],
+      "explanation": "Bố là he, mẹ là she, đôi giày là nhiều vật nên dùng they, còn một cái điện thoại dùng it."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "personal-pronouns",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Is your mother a doctor?",
+          "right": "No, she's a nurse."
+        },
+        {
+          "left": "Are your parents at home?",
+          "right": "Yes, they are."
+        },
+        {
+          "left": "Is your new bag black?",
+          "right": "No, it's brown."
+        },
+        {
+          "left": "Are you and Nam friends?",
+          "right": "Yes, we are."
+        }
+      ],
+      "explanation": "Your mother thành she, your parents thành they, your bag thành it. Hỏi you and Nam thì trả lời bằng we."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "possessive-adjectives",
+      "prompt": "Ghép hai vế thành câu đúng. Mỗi người sống cùng bố mẹ của chính mình.",
+      "pairs": [
+        {
+          "left": "I live with",
+          "right": "my parents."
+        },
+        {
+          "left": "Nam lives with",
+          "right": "his parents."
+        },
+        {
+          "left": "Lan lives with",
+          "right": "her parents."
+        },
+        {
+          "left": "Tom and Ann live with",
+          "right": "their parents."
+        }
+      ],
+      "explanation": "I đi với my, Nam là nam nên dùng his, Lan là nữ nên dùng her, hai người thì dùng their."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "personal-pronouns",
+      "prompt": "My parents are teachers. He are at school now.",
+      "answers": [
+        "My parents are teachers. They are at school now."
+      ],
+      "explanation": "My parents là hai người nên thay bằng they."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "personal-pronouns",
+      "prompt": "My grandmother is seventy. He loves his garden.",
+      "answers": [
+        "My grandmother is seventy. She loves her garden.",
+        "My grandfather is seventy. He loves his garden."
+      ],
+      "explanation": "Grandmother là nữ nên cả đại từ và tính từ sở hữu đều phải đổi: she và her."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "possessive-adjectives",
+      "prompt": "What is you name?",
+      "answers": [
+        "What is your name?"
+      ],
+      "explanation": "Trước danh từ name cần tính từ sở hữu your, không dùng you."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "possessive-adjectives",
+      "prompt": "The school is old, but it's garden is beautiful.",
+      "answers": [
+        "The school is old, but its garden is beautiful."
+      ],
+      "explanation": "It's là it is. Khu vườn của trường là its garden, không có dấu nháy."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "personal-pronouns",
+      "prompt": "Tom and Ann are in the kitchen.",
+      "instruction": "Thay Tom and Ann bằng một đại từ.",
+      "answers": [
+        "They are in the kitchen."
+      ],
+      "explanation": "Tom and Ann là hai người nên thay bằng they."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "possessive-adjectives",
+      "prompt": "I am with my parents.",
+      "instruction": "Đổi chủ ngữ I thành They, và đổi các từ khác cho phù hợp.",
+      "answers": [
+        "They are with their parents."
+      ],
+      "explanation": "They đi với are, và tính từ sở hữu của they là their."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "possessive-adjectives",
+      "prompt": "My name is Minh, and I am a student.",
+      "instruction": "Viết lại để giới thiệu Minh, một bạn nam, bắt đầu bằng His.",
+      "answers": [
+        "His name is Minh, and he is a student."
+      ],
+      "explanation": "My đổi thành his vì đứng trước danh từ name; I làm chủ ngữ nên đổi thành he."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "possessive-adjectives",
+      "prompt": "Mrs Lan is my teacher. Mrs Lan's school is near my house.",
+      "instruction": "Viết lại câu thứ hai, thay Mrs Lan's bằng một tính từ sở hữu.",
+      "answers": [
+        "Her school is near my house.",
+        "Mrs Lan is my teacher. Her school is near my house."
+      ],
+      "explanation": "Mrs Lan là nữ nên trường của cô ấy là her school."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "personal-pronouns",
+      "prompt": "This is my family. My grandfather is eighty. ___ (đại từ) is very funny. My aunt is a cook. ___ (đại từ) is forty. I have two brothers. ___ (đại từ) are very tall.",
+      "gaps": [
+        [
+          "He"
+        ],
+        [
+          "She"
+        ],
+        [
+          "They"
+        ]
+      ],
+      "explanation": "Ông là he, cô là she, hai anh em trai là nhiều người nên dùng they."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "personal-pronouns",
+      "prompt": "\"Is Tom your brother?\" \"No, ___ (đại từ) isn't. Tom and I are friends. ___ (đại từ) are in the same class, and ___ (của anh ấy) house is next to ___ (của tôi) house.\"",
+      "gaps": [
+        [
+          "he"
+        ],
+        [
+          "We"
+        ],
+        [
+          "his"
+        ],
+        [
+          "my"
+        ]
+      ],
+      "explanation": "He và we làm chủ ngữ. His và my đứng trước danh từ house."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "possessive-adjectives",
+      "prompt": "Hi! ___ (của tôi) name is Hoa. I have a brother. ___ (của anh ấy) name is Nam. We live in Hue with ___ (của chúng tôi) parents. ___ (của họ) shop is near the river.",
+      "gaps": [
+        [
+          "My"
+        ],
+        [
+          "His"
+        ],
+        [
+          "our"
+        ],
+        [
+          "Their"
+        ]
+      ],
+      "explanation": "Cả bốn chỗ đều đứng trước danh từ nên dùng tính từ sở hữu: my, his, our, their."
     }
   ]
 }
