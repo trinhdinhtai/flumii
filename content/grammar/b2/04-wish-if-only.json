@@ -32,6 +32,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "wish-if-only",
       "prompt": "I walk to work every day. I wish I ___ a motorbike.",
       "options": [
         "had",
@@ -44,6 +46,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "wish-if-only",
       "prompt": "I wish I ___ so much money yesterday.",
       "options": [
         "hadn't spent",
@@ -56,6 +60,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "wish-if-only",
       "prompt": "She wishes she ___ play the guitar. (can)",
       "answers": [
         "could"
@@ -64,6 +70,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "wish-if-only",
       "prompt": "He wishes he ___ rich and famous. (be)",
       "answers": [
         "were",
@@ -73,6 +81,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "wish-if-only",
       "prompt": "I ___ you will enjoy the trip.",
       "options": [
         "hope",
@@ -85,6 +95,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "wish-if-only",
       "prompt": "I wish you ___ so loudly. I can't hear the film.",
       "options": [
         "wouldn't talk",
@@ -97,6 +109,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "wish-if-only",
       "prompt": "I want to call her now. If only I ___ her number! (know)",
       "answers": [
         "knew"
@@ -105,6 +119,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "wish-if-only",
       "prompt": "I failed the test last week. I wish I ___ harder. (study)",
       "answers": [
         "had studied"
@@ -113,6 +129,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "wish-if-only",
       "prompt": "Cô ấy ước mình sống gần biển.",
       "orders": [
         [
@@ -126,6 +144,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "wish-if-only",
       "prompt": "Giá mà tôi đã nghe lời mẹ!",
       "orders": [
         [
@@ -138,6 +158,424 @@
       ],
       "end": "!",
       "explanation": "Tiếc về quá khứ: if only + quá khứ hoàn thành."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "wish-if-only",
+      "prompt": "My flat is very small. I wish it ___ bigger.",
+      "options": [
+        "were",
+        "is",
+        "will be",
+        "has been"
+      ],
+      "answer": 0,
+      "explanation": "Ước về hiện tại thì lùi về quá khứ đơn. Với to be, dùng were cho mọi chủ ngữ."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "wish-if-only",
+      "prompt": "Lan has to work today. She wishes she ___ have to work.",
+      "options": [
+        "didn't",
+        "doesn't",
+        "won't",
+        "isn't"
+      ],
+      "answer": 0,
+      "explanation": "Ước ngược với hiện tại nên doesn't lùi về quá khứ đơn didn't."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "wish-if-only",
+      "prompt": "Ba is always late. I wish he ___ on time.",
+      "options": [
+        "would come",
+        "will come",
+        "comes",
+        "would came"
+      ],
+      "answer": 0,
+      "explanation": "Phàn nàn, muốn người khác thay đổi thì dùng wish + would + động từ nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "wish-if-only",
+      "prompt": "Thực tế: I didn't bring my camera yesterday. Chọn câu nói lên sự tiếc nuối.",
+      "options": [
+        "I wish I had brought my camera.",
+        "I wish I brought my camera.",
+        "I wish I have brought my camera.",
+        "I wish I would bring my camera."
+      ],
+      "answer": 0,
+      "explanation": "Tiếc về quá khứ thì dùng wish + quá khứ hoàn thành had brought."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "wish-if-only",
+      "prompt": "Nam's car is very small. He wishes he ___ a bigger one. (own)",
+      "answers": [
+        "owned"
+      ],
+      "explanation": "Ước về hiện tại thì lùi về quá khứ đơn owned."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "wish-if-only",
+      "prompt": "He wishes he ___ English better. (speak)",
+      "answers": [
+        "spoke",
+        "could speak"
+      ],
+      "explanation": "Ước về hiện tại thì lùi về quá khứ đơn. Ước có khả năng thì could speak cũng đúng."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "wish-if-only",
+      "prompt": "My neighbour plays loud music every night. I wish he ___ playing it. (stop, would)",
+      "answers": [
+        "would stop"
+      ],
+      "explanation": "Muốn người khác thay đổi thì dùng wish + would + động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "wish-if-only",
+      "prompt": "Ước gì tôi có một khu vườn.",
+      "orders": [
+        [
+          "I wish",
+          "I",
+          "had",
+          "a garden"
+        ]
+      ],
+      "explanation": "Ước về hiện tại nên have lùi về quá khứ đơn had."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "wish-if-only",
+      "prompt": "Cô ấy ước mình đã không bán chiếc xe.",
+      "orders": [
+        [
+          "she wishes",
+          "she",
+          "hadn't",
+          "sold",
+          "the car"
+        ]
+      ],
+      "explanation": "Tiếc việc đã làm thì dùng wish + hadn't + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "wish-if-only",
+      "prompt": "Giá mà tôi nói được tiếng Nhật!",
+      "orders": [
+        [
+          "if only",
+          "I",
+          "could",
+          "speak",
+          "Japanese"
+        ]
+      ],
+      "end": "!",
+      "explanation": "Ước có khả năng làm gì thì dùng if only + could + động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "wish-if-only",
+      "prompt": "Ước gì bạn đừng hút thuốc trong nhà nữa.",
+      "orders": [
+        [
+          "I wish",
+          "you",
+          "would",
+          "stop",
+          "smoking",
+          "in the house"
+        ]
+      ],
+      "explanation": "Muốn người khác thay đổi thì dùng wish + would + động từ nguyên dạng stop."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "wish-if-only",
+      "prompt": "She wishes her brother lived nearby.",
+      "correct": true,
+      "explanation": "Ước về hiện tại nên động từ lùi về quá khứ đơn lived."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "wish-if-only",
+      "prompt": "I wish I know how to drive.",
+      "correct": false,
+      "corrections": [
+        "I wish I knew how to drive."
+      ],
+      "explanation": "Ước về hiện tại thì know lùi về quá khứ đơn knew."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "wish-if-only",
+      "prompt": "I wish you are here with me now.",
+      "correct": false,
+      "corrections": [
+        "I wish you were here with me now.",
+        "I wish you could be here with me now."
+      ],
+      "explanation": "Ước về hiện tại thì are lùi về were."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "wish-if-only",
+      "prompt": "If only we had bought the tickets earlier!",
+      "correct": true,
+      "explanation": "If only + quá khứ hoàn thành nói lên sự tiếc nuối về việc đã qua."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "wish-if-only",
+      "prompt": "I wish I would have more free time.",
+      "correct": false,
+      "corrections": [
+        "I wish I had more free time.",
+        "I wish I could have more free time.",
+        "I hope I will have more free time.",
+        "I hope I have more free time."
+      ],
+      "explanation": "Không dùng would với chính mình. Ước về hiện tại thì dùng quá khứ đơn had."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "wish-if-only",
+      "prompt": "Ghép mỗi tình huống với điều ước hợp lý.",
+      "pairs": [
+        {
+          "left": "I'm cold.",
+          "right": "I wish I had a warm coat."
+        },
+        {
+          "left": "I'm lost.",
+          "right": "I wish I had a map."
+        },
+        {
+          "left": "I'm tired.",
+          "right": "I wish I didn't have to work."
+        }
+      ],
+      "explanation": "Wish + quá khứ đơn nói điều ngược với hiện tại: không có áo ấm thì ước had, phải đi làm thì ước didn't have to."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "wish-if-only",
+      "prompt": "Ghép mỗi câu với điều ước ngược lại.",
+      "pairs": [
+        {
+          "left": "She can't sing.",
+          "right": "She wishes she could sing."
+        },
+        {
+          "left": "She isn't tall.",
+          "right": "She wishes she were taller."
+        },
+        {
+          "left": "She doesn't have a car.",
+          "right": "She wishes she had a car."
+        }
+      ],
+      "explanation": "Động từ lùi một bậc: can thành could, is thành were, have thành had."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "wish-if-only",
+      "prompt": "Ghép mỗi câu với điều ước đi với nó.",
+      "pairs": [
+        {
+          "left": "I don't speak Thai.",
+          "right": "I wish I spoke it."
+        },
+        {
+          "left": "I ate too much cake.",
+          "right": "I wish I hadn't eaten it."
+        },
+        {
+          "left": "My brother never cleans his room.",
+          "right": "I wish he would clean it."
+        },
+        {
+          "left": "I can't come tonight.",
+          "right": "I wish I could come."
+        }
+      ],
+      "explanation": "Ước về hiện tại dùng quá khứ đơn hoặc could, tiếc về quá khứ dùng quá khứ hoàn thành, muốn người khác thay đổi dùng would."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "wish-if-only",
+      "prompt": "I wish I can play the piano, but I never learned.",
+      "answers": [
+        "I wish I could play the piano, but I never learned.",
+        "I wish I played the piano, but I never learned."
+      ],
+      "explanation": "Ước có khả năng làm gì thì can lùi thành could."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "wish-if-only",
+      "prompt": "I wish I didn't go to that party last night.",
+      "answers": [
+        "I wish I hadn't gone to that party last night."
+      ],
+      "explanation": "Last night là quá khứ nên dùng wish + quá khứ hoàn thành hadn't gone."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "wish-if-only",
+      "prompt": "I wish you will pass your exam tomorrow.",
+      "answers": [
+        "I hope you will pass your exam tomorrow.",
+        "I hope you pass your exam tomorrow.",
+        "I hope that you will pass your exam tomorrow.",
+        "I hope that you pass your exam tomorrow."
+      ],
+      "explanation": "Mong điều có thể xảy ra thì dùng hope, không dùng wish."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "wish-if-only",
+      "prompt": "She wishes she has studied medicine when she was younger.",
+      "answers": [
+        "She wishes she had studied medicine when she was younger.",
+        "She wishes she could have studied medicine when she was younger."
+      ],
+      "explanation": "Tiếc về quá khứ thì dùng quá khứ hoàn thành: had studied, không phải has studied."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "wish-if-only",
+      "prompt": "I don't have enough time.",
+      "instruction": "Viết điều ước ngược với thực tế, bắt đầu bằng I wish I had và giữ nguyên enough time.",
+      "answers": [
+        "I wish I had enough time."
+      ],
+      "explanation": "Ước về hiện tại nên don't have đổi thành quá khứ đơn had."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "wish-if-only",
+      "prompt": "I'm sorry that I shouted at you.",
+      "instruction": "Viết lại điều tiếc nuối, bắt đầu bằng I wish I hadn't.",
+      "answers": [
+        "I wish I hadn't shouted at you."
+      ],
+      "explanation": "Tiếc việc đã làm thì dùng wish + hadn't + quá khứ phân từ."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "wish-if-only",
+      "prompt": "It's a pity that we didn't take any photos.",
+      "instruction": "Viết lại điều tiếc nuối, bắt đầu bằng If only và dùng some.",
+      "answers": [
+        "If only we had taken some photos!"
+      ],
+      "explanation": "Tiếc việc đã không làm thì dùng if only + quá khứ hoàn thành had taken."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "wish-if-only",
+      "prompt": "Please stop interrupting me.",
+      "instruction": "Viết lại lời phàn nàn, bắt đầu bằng I wish you would.",
+      "answers": [
+        "I wish you would stop interrupting me.",
+        "I wish you wouldn't interrupt me."
+      ],
+      "explanation": "Muốn người khác thay đổi thì dùng wish + would + động từ nguyên dạng."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "wish-if-only",
+      "prompt": "I live in a noisy street. I wish I ___ (live) in a quiet village. I wish there ___ (be) more trees here, and I wish I ___ (can) sleep at night.",
+      "gaps": [
+        [
+          "lived",
+          "could live"
+        ],
+        [
+          "were"
+        ],
+        [
+          "could"
+        ]
+      ],
+      "explanation": "Cả ba điều đều trái với hiện tại nên động từ lùi về quá khứ đơn, còn can lùi thành could."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "wish-if-only",
+      "prompt": "I failed my driving test yesterday. I wish I ___ (practise) more last month. If only I ___ (be, phủ định) so nervous during the test! Now I have to walk to work. I wish I ___ (have) a licence.",
+      "gaps": [
+        [
+          "had practised",
+          "had practiced"
+        ],
+        [
+          "hadn't been"
+        ],
+        [
+          "had"
+        ]
+      ],
+      "explanation": "Hai điều đầu tiếc về quá khứ nên dùng quá khứ hoàn thành. Điều cuối ước về hiện tại nên dùng quá khứ đơn."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "wish-if-only",
+      "prompt": "My flatmate never washes the dishes. I wish she ___ (help, would) me. I wish I ___ (choose, phủ định) this flat last year. I ___ (hope, wish) we'll find a better one soon.",
+      "gaps": [
+        [
+          "would help"
+        ],
+        [
+          "hadn't chosen"
+        ],
+        [
+          "hope"
+        ]
+      ],
+      "explanation": "Muốn người khác thay đổi dùng would, tiếc việc năm ngoái dùng hadn't + quá khứ phân từ. Điều có thể xảy ra, có will, thì dùng hope."
     }
   ]
 }

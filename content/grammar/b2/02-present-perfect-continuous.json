@@ -32,6 +32,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
       "prompt": "I ___ here for two hours, and the bus still hasn't come.",
       "options": [
         "have been waiting",
@@ -44,6 +46,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
       "prompt": "I ___ Mai since we were children.",
       "options": [
         "have known",
@@ -56,6 +60,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
       "prompt": "How long have you ___ Japanese? (learn, dạng tiếp diễn)",
       "answers": [
         "been learning"
@@ -64,6 +70,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
       "prompt": "She ___ well lately. (not, sleep, dạng tiếp diễn)",
       "answers": [
         "hasn't been sleeping",
@@ -73,6 +81,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
       "prompt": "I ___ twelve emails so far today.",
       "options": [
         "have written",
@@ -85,6 +95,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
       "prompt": "Your hands are dirty. ___ in the garden?",
       "options": [
         "Have you been working",
@@ -97,6 +109,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
       "prompt": "My brother ___ in that bank since May. (work, dạng tiếp diễn)",
       "answers": [
         "has been working"
@@ -105,6 +119,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
       "prompt": "The streets are wet. It ___ all morning. (rain, dạng tiếp diễn)",
       "answers": [
         "has been raining"
@@ -113,6 +129,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
       "prompt": "Cô ấy đã dạy ở đây được mười năm.",
       "orders": [
         [
@@ -134,6 +152,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
       "prompt": "Bạn đợi bao lâu rồi?",
       "orders": [
         [
@@ -146,6 +166,429 @@
       ],
       "end": "?",
       "explanation": "How long đứng đầu, have đảo lên trước you."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
+      "prompt": "She ___ TV since lunchtime.",
+      "options": [
+        "has been watching",
+        "is watching",
+        "have been watching",
+        "has been watch"
+      ],
+      "answer": 0,
+      "explanation": "Since lunchtime cho biết việc kéo dài tới nay. She đi với has been + động từ-ing."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
+      "prompt": "They ___ football for an hour, and they still aren't tired.",
+      "options": [
+        "have been playing",
+        "are playing",
+        "has been playing",
+        "have been played"
+      ],
+      "answer": 0,
+      "explanation": "For an hour cho biết việc kéo dài tới nay. They đi với have been + động từ-ing."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
+      "prompt": "We ___ this car for ten years, and it still runs well.",
+      "options": [
+        "have owned",
+        "have been owning",
+        "are owning",
+        "own"
+      ],
+      "answer": 0,
+      "explanation": "Own chỉ trạng thái nên dùng hiện tại hoàn thành, không dùng tiếp diễn."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "present-perfect-continuous",
+      "prompt": "Chọn câu đúng để nói: Sáng nay tôi đã đọc được năm mươi trang.",
+      "options": [
+        "I've read fifty pages this morning.",
+        "I've been reading fifty pages this morning.",
+        "I'm reading fifty pages this morning.",
+        "I've been read fifty pages this morning."
+      ],
+      "answer": 0,
+      "explanation": "Năm mươi trang là kết quả, trả lời bao nhiêu, nên dùng hiện tại hoàn thành."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
+      "prompt": "Tom ___ his homework since four o'clock. (do, dạng tiếp diễn)",
+      "answers": [
+        "has been doing"
+      ],
+      "explanation": "Since four o'clock cho biết việc kéo dài tới nay. Tom đi với has been + động từ-ing."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
+      "prompt": "We ___ in this flat for six months. (live, dạng tiếp diễn)",
+      "answers": [
+        "have been living"
+      ],
+      "explanation": "For six months cho biết việc kéo dài tới nay. We đi với have been + động từ-ing."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
+      "prompt": "Why is your hair wet? ___ you been swimming? (have)",
+      "answers": [
+        "Have"
+      ],
+      "explanation": "Câu hỏi đưa have lên trước you, rồi been + động từ-ing."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
+      "prompt": "Tom tìm chìa khoá từ bữa sáng tới giờ.",
+      "orders": [
+        [
+          "Tom",
+          "has",
+          "been",
+          "looking for his keys",
+          "since breakfast"
+        ],
+        [
+          "since breakfast",
+          "Tom",
+          "has",
+          "been",
+          "looking for his keys"
+        ]
+      ],
+      "explanation": "Việc kéo dài tới nay: has been + động từ-ing, rồi since + mốc bắt đầu."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
+      "prompt": "Dạo này họ không tập thể dục.",
+      "orders": [
+        [
+          "they",
+          "haven't",
+          "been",
+          "exercising lately"
+        ]
+      ],
+      "explanation": "Phủ định thêm not ngay sau have: haven't been + động từ-ing."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
+      "prompt": "Bọn trẻ chơi ngoài trời cả ngày à?",
+      "orders": [
+        [
+          "have",
+          "the children",
+          "been",
+          "playing outside",
+          "all day"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đảo have lên trước chủ ngữ, còn been + động từ-ing đứng sau."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "present-perfect-continuous",
+      "prompt": "Họ làm từ sáng tới giờ nhưng mới sơn được một phòng.",
+      "orders": [
+        [
+          "they",
+          "have",
+          "been working since this morning",
+          "but they",
+          "have only",
+          "painted",
+          "one room"
+        ],
+        [
+          "they",
+          "have only",
+          "painted",
+          "one room",
+          "but they",
+          "have",
+          "been working since this morning"
+        ]
+      ],
+      "explanation": "Quá trình làm từ sáng tới giờ dùng tiếp diễn have been working. Một phòng là kết quả đã xong nên dùng have painted."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
+      "prompt": "He has been sleeping for ten hours.",
+      "correct": true,
+      "explanation": "He đi với has been + động từ-ing, và for ten hours cho biết kéo dài bao lâu."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
+      "prompt": "I have been wait since nine o'clock.",
+      "correct": false,
+      "corrections": [
+        "I have been waiting since nine o'clock.",
+        "I have waited since nine o'clock."
+      ],
+      "explanation": "Sau been phải là động từ thêm -ing."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
+      "prompt": "My parents has been cooking all morning.",
+      "correct": false,
+      "corrections": [
+        "My parents have been cooking all morning."
+      ],
+      "explanation": "My parents là số nhiều nên đi với have."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
+      "prompt": "How long have you owned this shop?",
+      "correct": true,
+      "explanation": "Own chỉ trạng thái nên câu hỏi bao lâu dùng hiện tại hoàn thành, không dùng tiếp diễn."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "present-perfect-continuous",
+      "prompt": "She has been writing four books since 2015.",
+      "correct": false,
+      "corrections": [
+        "She has written four books since 2015."
+      ],
+      "explanation": "Four books là số lượng đã xong nên dùng hiện tại hoàn thành."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
+      "prompt": "Ghép mỗi dấu hiệu với lý do của nó.",
+      "pairs": [
+        {
+          "left": "Her eyes are red.",
+          "right": "She's been crying."
+        },
+        {
+          "left": "He's out of breath.",
+          "right": "He's been running."
+        },
+        {
+          "left": "They're very wet.",
+          "right": "They've been swimming."
+        }
+      ],
+      "explanation": "Dấu hiệu nhìn thấy bây giờ là do một việc vừa kéo dài: have hoặc has been + động từ-ing."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "present-perfect-continuous",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "I",
+          "right": "have been working all day."
+        },
+        {
+          "left": "The baby",
+          "right": "has been crying all night."
+        },
+        {
+          "left": "How long",
+          "right": "have you been standing here?"
+        }
+      ],
+      "explanation": "I đi với have, the baby đi với has, còn sau how long thì have đảo lên trước you."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "She's been writing",
+          "right": "emails all morning."
+        },
+        {
+          "left": "She's written",
+          "right": "ten emails so far."
+        },
+        {
+          "left": "She's known",
+          "right": "her boss for ten years."
+        }
+      ],
+      "explanation": "Nhấn mạnh quá trình thì dùng tiếp diễn, nói số lượng thì dùng hiện tại hoàn thành. Know chỉ trạng thái nên không dùng tiếp diễn."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
+      "prompt": "I am learning English since 2020.",
+      "answers": [
+        "I have been learning English since 2020.",
+        "I have learned English since 2020.",
+        "I have learnt English since 2020."
+      ],
+      "explanation": "Since 2020 cho biết việc kéo dài tới nay nên không dùng hiện tại tiếp diễn."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
+      "prompt": "They have been knowing each other for a long time.",
+      "answers": [
+        "They have known each other for a long time."
+      ],
+      "explanation": "Know chỉ trạng thái nên dùng hiện tại hoàn thành."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "present-perfect-continuous",
+      "prompt": "How long have you been have this bike?",
+      "answers": [
+        "How long have you had this bike?"
+      ],
+      "explanation": "Have nghĩa là có chỉ trạng thái nên dùng hiện tại hoàn thành: have you had."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "present-perfect-continuous",
+      "prompt": "We have been painting two rooms so far, and we are painting since eight o'clock.",
+      "answers": [
+        "We have painted two rooms so far, and we have been painting since eight o'clock."
+      ],
+      "explanation": "Two rooms so far là số lượng đã xong nên dùng have painted. Since eight o'clock nói quá trình kéo dài nên dùng have been painting."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
+      "prompt": "It started raining two hours ago, and it is still raining.",
+      "instruction": "Viết thành một câu ở thì hiện tại hoàn thành tiếp diễn, bắt đầu bằng It và dùng for.",
+      "answers": [
+        "It has been raining for two hours."
+      ],
+      "explanation": "Việc bắt đầu trong quá khứ và vẫn tiếp tục: has been raining, rồi for + khoảng thời gian."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "present-perfect-continuous",
+      "prompt": "I started working here in May, and I still work here.",
+      "instruction": "Viết thành một câu ở thì hiện tại hoàn thành tiếp diễn, bắt đầu bằng I và dùng since.",
+      "answers": [
+        "I have been working here since May."
+      ],
+      "explanation": "Since đi với mốc bắt đầu là May, và việc còn tiếp tục nên dùng have been working."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "present-perfect-continuous",
+      "prompt": "She started playing the piano when she was six, and she still plays it.",
+      "instruction": "Viết thành một câu ở thì hiện tại hoàn thành tiếp diễn, bắt đầu bằng She và dùng since.",
+      "answers": [
+        "She has been playing the piano since she was six.",
+        "She has been playing the piano since she was six years old.",
+        "She has been playing the piano since the age of six."
+      ],
+      "explanation": "Since đi với mốc bắt đầu, ở đây là một mệnh đề ở quá khứ đơn: since she was six."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "present-perfect-continuous",
+      "prompt": "When did you start learning to cook?",
+      "instruction": "Hỏi lại ở thì hiện tại hoàn thành tiếp diễn, bắt đầu bằng How long.",
+      "answers": [
+        "How long have you been learning to cook?"
+      ],
+      "explanation": "Hỏi việc đã kéo dài bao lâu: how long + have you been + động từ-ing."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "present-perfect-continuous",
+      "prompt": "\"Sorry I'm late! ___ (have) you been ___ (wait) long?\" \"Yes! I ___ (stand, dạng tiếp diễn) here since six o'clock.\"",
+      "gaps": [
+        [
+          "Have"
+        ],
+        [
+          "waiting"
+        ],
+        [
+          "have been standing"
+        ]
+      ],
+      "explanation": "Câu hỏi đưa have lên trước you, sau been là động từ-ing. Since six o'clock cho biết việc kéo dài tới nay."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "present-perfect-continuous",
+      "prompt": "Nam and I are old friends. We ___ (know) each other since 2012. We ___ (play, dạng tiếp diễn) in a band for three years, and we ___ (write) twenty songs so far.",
+      "gaps": [
+        [
+          "have known"
+        ],
+        [
+          "have been playing"
+        ],
+        [
+          "have written"
+        ]
+      ],
+      "explanation": "Know chỉ trạng thái và twenty songs là số lượng đã xong nên dùng hiện tại hoàn thành. Chơi trong ban nhạc ba năm nay là quá trình."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "present-perfect-continuous",
+      "prompt": "Linh has an exam tomorrow, so she ___ (study, dạng tiếp diễn) all day. She ___ (finish) six units so far. She's tired because she ___ (sleep, dạng tiếp diễn, phủ định) well this week.",
+      "gaps": [
+        [
+          "has been studying"
+        ],
+        [
+          "has finished"
+        ],
+        [
+          "hasn't been sleeping"
+        ]
+      ],
+      "explanation": "All day nhấn mạnh quá trình, còn six units so far là số lượng đã xong. Phủ định của tiếp diễn là hasn't been + động từ-ing."
     }
   ]
 }

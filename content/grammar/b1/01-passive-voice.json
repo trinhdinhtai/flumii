@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "passive-voice",
       "prompt": "This house ___ in 1990.",
       "options": [
         "was built",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "passive-voice",
       "prompt": "A lot of coffee ___ in this shop every day.",
       "options": [
         "is sold",
@@ -60,6 +64,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "passive-voice",
       "prompt": "My bike ___ last night. (steal)",
       "answers": [
         "was stolen"
@@ -68,18 +74,22 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "passive-voice",
       "prompt": "These photos were taken ___ my brother.",
       "options": [
         "by",
         "from",
         "with",
-        "of"
+        "to"
       ],
       "answer": 0,
       "explanation": "Trong câu bị động, người làm đứng sau by."
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "passive-voice",
       "prompt": "These rooms ___ every day. (clean)",
       "answers": [
         "are cleaned"
@@ -88,6 +98,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "passive-voice",
       "prompt": "A strange thing ___ yesterday.",
       "options": [
         "happened",
@@ -100,6 +112,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "passive-voice",
       "prompt": "The results will ___ next Monday. (announce)",
       "answers": [
         "be announced"
@@ -108,6 +122,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "passive-voice",
       "prompt": "There are no tickets left. They have all ___. (sell)",
       "answers": [
         "been sold"
@@ -116,6 +132,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "passive-voice",
       "prompt": "Bức tranh này do một cậu bé mười tuổi vẽ.",
       "orders": [
         [
@@ -130,6 +148,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "passive-voice",
       "prompt": "Cửa sổ đã được sửa chưa?",
       "orders": [
         [
@@ -142,6 +162,451 @@
       ],
       "end": "?",
       "explanation": "Câu hỏi đưa trợ động từ đầu tiên là has lên trước chủ ngữ."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "passive-voice",
+      "prompt": "This programme ___ by millions of people every week.",
+      "options": [
+        "is watched",
+        "watched",
+        "is watch",
+        "are watched"
+      ],
+      "answer": 0,
+      "explanation": "Chương trình được xem nên dùng be + quá khứ phân từ. This programme là số ít nên đi với is."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "passive-voice",
+      "prompt": "The telephone was ___ by Alexander Graham Bell.",
+      "options": [
+        "invented",
+        "invent",
+        "inventing",
+        "invents"
+      ],
+      "answer": 0,
+      "explanation": "Trong câu bị động, sau was là quá khứ phân từ invented."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "passive-voice",
+      "prompt": "This medicine must ___ in a cool place.",
+      "options": [
+        "be kept",
+        "keep",
+        "be keep",
+        "kept"
+      ],
+      "answer": 0,
+      "explanation": "Sau động từ khuyết thiếu must, be giữ nguyên dạng, rồi tới quá khứ phân từ kept."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "passive-voice",
+      "prompt": "Chọn câu đúng để nói: Cây cầu này vẫn chưa được sửa.",
+      "options": [
+        "This bridge hasn't been repaired yet.",
+        "This bridge hasn't repaired yet.",
+        "This bridge hasn't been repair yet.",
+        "This bridge isn't been repaired yet."
+      ],
+      "answer": 0,
+      "explanation": "Hiện tại hoàn thành bị động là has + been + quá khứ phân từ; phủ định thêm not sau has."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "passive-voice",
+      "prompt": "This song ___ by a Vietnamese singer in 2010. (write)",
+      "answers": [
+        "was written"
+      ],
+      "explanation": "In 2010 là quá khứ nên be chia thành was. Quá khứ phân từ của write là written."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "passive-voice",
+      "prompt": "Today tea ___ in many countries. (grow)",
+      "answers": [
+        "is grown"
+      ],
+      "explanation": "Tea không đếm được nên đi với is. Quá khứ phân từ của grow là grown."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "passive-voice",
+      "prompt": "Last week the office ___ because the cleaner was ill. (clean, phủ định)",
+      "answers": [
+        "wasn't cleaned"
+      ],
+      "explanation": "Phủ định thêm not ngay sau be. Last week là quá khứ nên dùng wasn't + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "passive-voice",
+      "prompt": "Bữa sáng được phục vụ lúc bảy giờ.",
+      "orders": [
+        [
+          "breakfast",
+          "is",
+          "served",
+          "at seven"
+        ],
+        [
+          "at seven",
+          "breakfast",
+          "is",
+          "served"
+        ]
+      ],
+      "explanation": "Bữa sáng được phục vụ: is + quá khứ phân từ served."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "passive-voice",
+      "prompt": "Cuốn sách này được viết khi nào?",
+      "orders": [
+        [
+          "when",
+          "was",
+          "this book",
+          "written"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Sau từ để hỏi, was đảo lên trước chủ ngữ, còn written đứng sau chủ ngữ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "passive-voice",
+      "prompt": "Những chiếc hộp này không được mở trước thứ Hai.",
+      "orders": [
+        [
+          "these boxes",
+          "must not",
+          "be",
+          "opened",
+          "before Monday"
+        ],
+        [
+          "before Monday",
+          "these boxes",
+          "must not",
+          "be",
+          "opened"
+        ]
+      ],
+      "explanation": "Với động từ khuyết thiếu, câu bị động là must not + be + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "passive-voice",
+      "prompt": "Con chó được hàng xóm của chúng tôi tìm thấy trong công viên.",
+      "orders": [
+        [
+          "the dog",
+          "was",
+          "found",
+          "in the park",
+          "by",
+          "our neighbour"
+        ],
+        [
+          "the dog",
+          "was",
+          "found",
+          "by",
+          "our neighbour",
+          "in the park"
+        ],
+        [
+          "in the park",
+          "the dog",
+          "was",
+          "found",
+          "by",
+          "our neighbour"
+        ]
+      ],
+      "explanation": "Con chó chịu tác động nên làm chủ ngữ, rồi was found; người làm đứng sau by."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "passive-voice",
+      "prompt": "This cheese is made in France.",
+      "correct": true,
+      "explanation": "Is + quá khứ phân từ made: phô mai được làm ở Pháp."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "passive-voice",
+      "prompt": "This wall painted last year.",
+      "correct": false,
+      "corrections": [
+        "This wall was painted last year."
+      ],
+      "explanation": "Bức tường được sơn nên cần có be. Last year là quá khứ nên dùng was."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "passive-voice",
+      "prompt": "The first goal was scored from Nam.",
+      "correct": false,
+      "corrections": [
+        "The first goal was scored by Nam.",
+        "Nam scored the first goal."
+      ],
+      "explanation": "Trong câu bị động, người làm đứng sau by, không phải from."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "passive-voice",
+      "prompt": "Has the car been washed?",
+      "correct": true,
+      "explanation": "Câu hỏi bị động ở hiện tại hoàn thành: has đứng trước chủ ngữ, rồi been + quá khứ phân từ."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "passive-voice",
+      "prompt": "The plane was arrived two hours late because of the storm.",
+      "correct": false,
+      "corrections": [
+        "The plane arrived two hours late because of the storm.",
+        "The plane had arrived two hours late because of the storm.",
+        "The plane has arrived two hours late because of the storm."
+      ],
+      "explanation": "Arrive không có tân ngữ nên không có dạng bị động: dùng arrived, không dùng was arrived."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "passive-voice",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "These shoes",
+          "right": "are made in Italy."
+        },
+        {
+          "left": "This shirt",
+          "right": "is made of cotton."
+        },
+        {
+          "left": "The match",
+          "right": "will be played tomorrow."
+        }
+      ],
+      "explanation": "Be chia theo chủ ngữ và thời gian: these shoes are, this shirt is, việc ngày mai dùng will be."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "passive-voice",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "The thief",
+          "right": "was caught by the police."
+        },
+        {
+          "left": "The soup",
+          "right": "was cooked by my father."
+        },
+        {
+          "left": "The poem",
+          "right": "was written by a student."
+        }
+      ],
+      "explanation": "Was + quá khứ phân từ cho biết việc gì đã được làm, by cho biết ai làm."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "passive-voice",
+      "prompt": "Ghép mỗi câu với câu nói tiếp hợp lý.",
+      "pairs": [
+        {
+          "left": "The window is broken.",
+          "right": "It hasn't been repaired yet."
+        },
+        {
+          "left": "The shop is empty.",
+          "right": "Everything has been sold."
+        },
+        {
+          "left": "The floor is dirty.",
+          "right": "It hasn't been cleaned for a week."
+        },
+        {
+          "left": "We don't know the result.",
+          "right": "It will be announced tomorrow."
+        }
+      ],
+      "explanation": "Việc đã xong hay chưa xong tới lúc này dùng has been + quá khứ phân từ, việc ngày mai dùng will be + quá khứ phân từ."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "passive-voice",
+      "prompt": "The book was wrote by a famous doctor.",
+      "answers": [
+        "The book was written by a famous doctor.",
+        "A famous doctor wrote the book."
+      ],
+      "explanation": "Sau be phải là quá khứ phân từ: written, không phải wrote."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "passive-voice",
+      "prompt": "This temple built 300 years ago.",
+      "answers": [
+        "This temple was built 300 years ago."
+      ],
+      "explanation": "Ngôi đền được xây nên cần có be: was built. Tiếng Việt bỏ được chữ \"được\", tiếng Anh thì không bỏ được be."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "passive-voice",
+      "prompt": "The prizes will given to the winners tomorrow.",
+      "answers": [
+        "The prizes will be given to the winners tomorrow."
+      ],
+      "explanation": "Sau will cần be rồi mới tới quá khứ phân từ given."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "passive-voice",
+      "prompt": "Two people were died in the fire, and five people were took to hospital.",
+      "answers": [
+        "Two people died in the fire, and five people were taken to hospital.",
+        "Two people died in the fire, and five people were taken to the hospital.",
+        "Two people were killed in the fire, and five people were taken to hospital.",
+        "Two people were killed in the fire, and five people were taken to the hospital."
+      ],
+      "explanation": "Die không có dạng bị động nên bỏ were. Vế sau là bị động, cần quá khứ phân từ taken."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "passive-voice",
+      "prompt": "People speak French in Canada.",
+      "instruction": "Chuyển sang câu bị động, bắt đầu bằng French và không nhắc tới people.",
+      "answers": [
+        "French is spoken in Canada."
+      ],
+      "explanation": "Tân ngữ French lên làm chủ ngữ. Hiện tại đơn bị động là is + spoken."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "passive-voice",
+      "prompt": "My sister will make the cake.",
+      "instruction": "Chuyển sang câu bị động, bắt đầu bằng The cake và nói rõ ai làm.",
+      "answers": [
+        "The cake will be made by my sister."
+      ],
+      "explanation": "Tương lai bị động là will be + quá khứ phân từ, người làm đứng sau by."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "passive-voice",
+      "prompt": "They have sent the invitations.",
+      "instruction": "Chuyển sang câu bị động, bắt đầu bằng The invitations và không nhắc tới they.",
+      "answers": [
+        "The invitations have been sent."
+      ],
+      "explanation": "Hiện tại hoàn thành bị động là have been + quá khứ phân từ. The invitations là số nhiều nên dùng have."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "passive-voice",
+      "prompt": "Did a student break the window?",
+      "instruction": "Chuyển sang câu hỏi bị động, bắt đầu bằng Was và nói rõ ai làm.",
+      "answers": [
+        "Was the window broken by a student?"
+      ],
+      "explanation": "Did cho biết là quá khứ, nên câu bị động đưa was lên đầu, rồi chủ ngữ và quá khứ phân từ broken."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "passive-voice",
+      "prompt": "Our school ___ (build) in 1985. Last summer the walls ___ (paint) blue. Today the school ___ (use) by 600 students every day.",
+      "gaps": [
+        [
+          "was built"
+        ],
+        [
+          "were painted"
+        ],
+        [
+          "is used"
+        ]
+      ],
+      "explanation": "Hai việc đầu ở quá khứ: school đi với was, walls đi với were. Việc hằng ngày dùng is + quá khứ phân từ."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "passive-voice",
+      "prompt": "This morning an accident ___ (happen) near my house. A car ___ (hit) by a bus. Luckily, nobody ___ (hurt), and the car can ___ (repair).",
+      "gaps": [
+        [
+          "happened"
+        ],
+        [
+          "was hit",
+          "got hit"
+        ],
+        [
+          "was hurt",
+          "got hurt"
+        ],
+        [
+          "be repaired"
+        ]
+      ],
+      "explanation": "Happen không có dạng bị động. Các chỗ còn lại là bị động: was + quá khứ phân từ, sau can thì dùng be."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "passive-voice",
+      "prompt": "\"Where is the report?\" \"It ___ (finish) yesterday, but it ___ (send, phủ định) yet. It will ___ (check) by Ms Lan this afternoon.\"",
+      "gaps": [
+        [
+          "was finished"
+        ],
+        [
+          "hasn't been sent"
+        ],
+        [
+          "be checked"
+        ]
+      ],
+      "explanation": "Yesterday đi với was, yet đi với hiện tại hoàn thành hasn't been, và sau will là be."
     }
   ]
 }

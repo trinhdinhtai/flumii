@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
       "prompt": "I enjoy ___ to music.",
       "options": [
         "listening",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
       "prompt": "She decided ___ a new job.",
       "options": [
         "to find",
@@ -60,6 +64,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
       "prompt": "My sister is good at ___. (cook)",
       "answers": [
         "cooking"
@@ -68,6 +74,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
       "prompt": "We hope ___ you again soon. (see)",
       "answers": [
         "to see"
@@ -76,6 +84,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
       "prompt": "I'm looking forward to ___ your family.",
       "options": [
         "meeting",
@@ -88,6 +98,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
       "prompt": "Have you finished ___ your report? (write)",
       "answers": [
         "writing"
@@ -96,6 +108,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
       "prompt": "Please remember ___ the lights when you leave.",
       "options": [
         "to turn off",
@@ -108,6 +122,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
       "prompt": "My father stopped ___ ten years ago. He is much healthier now. (smoke)",
       "answers": [
         "smoking"
@@ -116,6 +132,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
       "prompt": "Cô ấy từ chối giúp chúng tôi.",
       "orders": [
         [
@@ -129,6 +147,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
       "prompt": "Bạn mở cửa sổ giúp tôi được không?",
       "orders": [
         [
@@ -141,6 +161,425 @@
       ],
       "end": "?",
       "explanation": "Mind đi với V-ing. Would you mind…? là cách nhờ lịch sự."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
+      "prompt": "My parents want ___ a new house.",
+      "options": [
+        "to buy",
+        "buying",
+        "buy",
+        "bought"
+      ],
+      "answer": 0,
+      "explanation": "Want đi với to V."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
+      "prompt": "He avoids ___ in the city centre.",
+      "options": [
+        "driving",
+        "to drive",
+        "drive",
+        "drives"
+      ],
+      "answer": 0,
+      "explanation": "Avoid đi với V-ing."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
+      "prompt": "___ too much sugar is bad for you.",
+      "options": [
+        "Eating",
+        "Eat",
+        "Eaten",
+        "Ate"
+      ],
+      "answer": 0,
+      "explanation": "Động từ làm chủ ngữ của câu thì dùng V-ing."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "gerund-infinitive",
+      "prompt": "Chọn câu đúng để nói: Tôi dừng lại để uống cà phê.",
+      "options": [
+        "I stopped to drink coffee.",
+        "I stopped drinking coffee.",
+        "I stopped drink coffee.",
+        "I stopped to drinking coffee."
+      ],
+      "answer": 0,
+      "explanation": "Stop to do là dừng lại để làm việc khác. I stopped drinking coffee nghĩa là tôi đã bỏ cà phê."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
+      "prompt": "They promised ___ on time. (come)",
+      "answers": [
+        "to come"
+      ],
+      "explanation": "Promise đi với to V."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
+      "prompt": "Keep ___! You're nearly there. (walk)",
+      "answers": [
+        "walking"
+      ],
+      "explanation": "Keep đi với V-ing."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
+      "prompt": "I went to the market ___ some fruit. (buy)",
+      "answers": [
+        "to buy",
+        "in order to buy"
+      ],
+      "explanation": "Chỉ mục đích, đi chợ để mua trái cây, thì dùng to V."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
+      "prompt": "Cô ấy thích chụp ảnh.",
+      "orders": [
+        [
+          "she",
+          "enjoys",
+          "taking",
+          "photos"
+        ]
+      ],
+      "explanation": "Enjoy đi với V-ing."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
+      "prompt": "Anh ấy gợi ý đi xem phim.",
+      "orders": [
+        [
+          "he",
+          "suggested",
+          "going",
+          "to the cinema"
+        ]
+      ],
+      "explanation": "Suggest đi với V-ing."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
+      "prompt": "Nấu ăn cho gia đình làm tôi vui.",
+      "orders": [
+        [
+          "cooking",
+          "for my family",
+          "makes",
+          "me",
+          "happy"
+        ]
+      ],
+      "explanation": "Động từ làm chủ ngữ dùng V-ing, và động từ chính chia số ít: cooking makes."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "gerund-infinitive",
+      "prompt": "Tôi nhớ là đã gặp cô ấy ở Huế.",
+      "orders": [
+        [
+          "I",
+          "remember",
+          "meeting",
+          "her",
+          "in Hue"
+        ]
+      ],
+      "explanation": "Nhớ đã làm một việc thì dùng remember doing. Remember to do là nhớ phải làm."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
+      "prompt": "We hope to win the match.",
+      "correct": true,
+      "explanation": "Hope đi với to V."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
+      "prompt": "I finished to read the book last night.",
+      "correct": false,
+      "corrections": [
+        "I finished reading the book last night.",
+        "I finished the book last night."
+      ],
+      "explanation": "Finish đi với V-ing."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
+      "prompt": "She wants learning French.",
+      "correct": false,
+      "corrections": [
+        "She wants to learn French."
+      ],
+      "explanation": "Want đi với to V."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
+      "prompt": "Thank you for helping me.",
+      "correct": true,
+      "explanation": "Sau giới từ for dùng V-ing."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "gerund-infinitive",
+      "prompt": "I remember to visit this town when I was a child.",
+      "correct": false,
+      "corrections": [
+        "I remember visiting this town when I was a child.",
+        "I remember having visited this town when I was a child."
+      ],
+      "explanation": "Nhớ đã làm một việc trong quá khứ thì dùng remember doing. Remember to do là nhớ phải làm."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "She decided",
+          "right": "to move to Hanoi."
+        },
+        {
+          "left": "She enjoys",
+          "right": "living in Hanoi."
+        },
+        {
+          "left": "She is interested",
+          "right": "in working in Hanoi."
+        }
+      ],
+      "explanation": "Decide đi với to V, enjoy đi với V-ing, còn interested đi với in + V-ing."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "gerund-infinitive",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "We can't afford",
+          "right": "to buy a new car."
+        },
+        {
+          "left": "He is very good at",
+          "right": "making his friends laugh."
+        },
+        {
+          "left": "Would you mind",
+          "right": "closing the window?"
+        }
+      ],
+      "explanation": "Afford đi với to V. Sau giới từ at và sau mind dùng V-ing."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
+      "prompt": "Ghép mỗi câu với nghĩa của nó.",
+      "pairs": [
+        {
+          "left": "He stopped eating.",
+          "right": "Anh ấy ngừng ăn."
+        },
+        {
+          "left": "He stopped to eat.",
+          "right": "Anh ấy dừng lại để ăn."
+        },
+        {
+          "left": "He remembered to call her.",
+          "right": "Anh ấy đã không quên gọi cho cô ấy."
+        },
+        {
+          "left": "He remembered calling her.",
+          "right": "Anh ấy nhớ là đã từng gọi cho cô ấy."
+        }
+      ],
+      "explanation": "Stop và remember đổi nghĩa theo dạng: V-ing nói việc đã hoặc đang làm từ trước, to V nói việc làm sau đó."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
+      "prompt": "She practises to speak English every day.",
+      "answers": [
+        "She practises speaking English every day.",
+        "She practices speaking English every day."
+      ],
+      "explanation": "Practise đi với V-ing. Người Mỹ viết động từ này là practice."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
+      "prompt": "I'm looking forward to hear from you.",
+      "answers": [
+        "I'm looking forward to hearing from you.",
+        "I look forward to hearing from you."
+      ],
+      "explanation": "To trong look forward to là giới từ nên sau nó là V-ing."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "gerund-infinitive",
+      "prompt": "She is afraid of fly, so she refused going by plane.",
+      "answers": [
+        "She is afraid of flying, so she refused to go by plane.",
+        "She is afraid to fly, so she refused to go by plane."
+      ],
+      "explanation": "Sau giới từ of dùng V-ing, còn refuse đi với to V."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "gerund-infinitive",
+      "prompt": "Learn a language takes time, but I enjoy to do it.",
+      "answers": [
+        "Learning a language takes time, but I enjoy doing it.",
+        "To learn a language takes time, but I enjoy doing it.",
+        "Learning a language takes time, but I enjoy it.",
+        "To learn a language takes time, but I enjoy it."
+      ],
+      "explanation": "Động từ làm chủ ngữ dùng V-ing; to learn cũng đúng nhưng trang trọng hơn. Enjoy đi với V-ing."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
+      "prompt": "It is fun to play board games.",
+      "instruction": "Viết lại câu, bắt đầu bằng Playing.",
+      "answers": [
+        "Playing board games is fun."
+      ],
+      "explanation": "V-ing làm chủ ngữ thì đứng đầu câu, và động từ theo sau chia số ít is."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "gerund-infinitive",
+      "prompt": "He can draw animals very well.",
+      "instruction": "Viết lại câu, bắt đầu bằng He is very good at.",
+      "answers": [
+        "He is very good at drawing animals."
+      ],
+      "explanation": "Sau giới từ at dùng V-ing."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "gerund-infinitive",
+      "prompt": "I went to the library because I wanted to borrow a book.",
+      "instruction": "Viết lại câu, dùng to V chỉ mục đích thay cho because I wanted.",
+      "answers": [
+        "I went to the library to borrow a book.",
+        "I went to the library in order to borrow a book.",
+        "I went to the library so as to borrow a book.",
+        "To borrow a book, I went to the library.",
+        "In order to borrow a book, I went to the library."
+      ],
+      "explanation": "To V đứng một mình đã có nghĩa là để làm gì."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "gerund-infinitive",
+      "prompt": "He doesn't eat meat any more.",
+      "instruction": "Viết lại câu, bắt đầu bằng He has stopped.",
+      "answers": [
+        "He has stopped eating meat."
+      ],
+      "explanation": "Ngừng làm một việc thì dùng stop + V-ing."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "gerund-infinitive",
+      "prompt": "Last year I decided ___ (move) to Da Lat. I enjoy ___ (live) here, and I hope ___ (stay) for a long time.",
+      "gaps": [
+        [
+          "to move"
+        ],
+        [
+          "living"
+        ],
+        [
+          "to stay"
+        ]
+      ],
+      "explanation": "Decide và hope đi với to V, enjoy đi với V-ing."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "gerund-infinitive",
+      "prompt": "\"Would you mind ___ (help) me? I need ___ (finish) this report, but I'm not very good at ___ (use) Excel.\" \"Sure. I've just finished ___ (do) my own work.\"",
+      "gaps": [
+        [
+          "helping"
+        ],
+        [
+          "to finish"
+        ],
+        [
+          "using"
+        ],
+        [
+          "doing"
+        ]
+      ],
+      "explanation": "Mind và finish đi với V-ing, sau giới từ at cũng là V-ing. Need đi với to V."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "gerund-infinitive",
+      "prompt": "On the way home, Dad stopped ___ (buy) some bread, but he had no money. He remembered ___ (put) his wallet in his bag that morning, but it wasn't there. The baker agreed ___ (wait) until the next day.",
+      "gaps": [
+        [
+          "to buy"
+        ],
+        [
+          "putting",
+          "having put"
+        ],
+        [
+          "to wait"
+        ]
+      ],
+      "explanation": "Dừng lại để mua thì dùng stop to do. Nhớ đã làm thì dùng remember doing. Agree đi với to V."
     }
   ]
 }
