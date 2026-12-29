@@ -214,7 +214,7 @@ describe("Grammar Lesson import", () => {
       "one.json: exercises[0]: option-count",
       "one.json: exercises[1]: gap-count",
       "two.json: exercises[0].explanation: must not be blank",
-      "two.json: exercises[1].kind: must be one of choice, gap, order, correction, rewrite, cloze",
+      "two.json: exercises[1].kind: must be one of choice, gap, order, correction, rewrite, cloze, matching",
     ]);
     expect(await operator.listGrammarLessons()).toEqual([]);
   });
@@ -305,6 +305,74 @@ describe("Grammar Lesson import", () => {
       "two.json: exercises[0]: few-gaps",
       "two.json: exercises[1]: gap-answers",
       "two.json: exercises[2]: no-answers",
+    ]);
+    expect(await operator.listGrammarLessons()).toEqual([]);
+  });
+
+  const MATCHING = {
+    kind: "matching",
+    prompt: "Ghép hai vế thành câu đúng.",
+    pairs: [
+      { left: "I", right: "am tired." },
+      { left: "She", right: "is a teacher." },
+      { left: "They", right: "are at home." },
+    ],
+    explanation: "I đi với am, she đi với is, they đi với are.",
+  };
+
+  it("creates matching exercises, told apart by their left halves when imported again", async () => {
+    const { core, operator } = await setUp();
+    const other = {
+      ...MATCHING,
+      pairs: [{ left: "We", right: "are late." }, { left: "He", right: "is tall." }, { left: "I", right: "am hungry." }],
+    };
+    const file = lessonFile({ exercises: [MATCHING, other, ...BANK] });
+
+    await core.importGrammarLessons([file]);
+
+    const { exercises } = await onlyLesson(operator);
+    expect(exercises.slice(0, 2)).toMatchObject([MATCHING, other]);
+    expect(await core.importGrammarLessons([file], { update: true })).toMatchObject({ exercisesAdded: [], exercisesUpdated: [] });
+    const moved = lessonFile({ exercises: [{ ...MATCHING, pairs: MATCHING.pairs.toReversed() }, other, ...BANK] });
+    expect(await core.importGrammarLessons([moved], { update: true })).toMatchObject({ exercisesAdded: [], exercisesUpdated: [] });
+    expect((await onlyLesson(operator)).exercises).toEqual(exercises);
+  });
+
+  it("lists what is wrong with matching exercises, and imports nothing", async () => {
+    const { core, operator } = await setUp();
+    const [i, she, they] = MATCHING.pairs;
+    const written = (prompt: string, pairs: unknown) => ({ ...MATCHING, prompt, pairs });
+
+    const shapes = lessonFile(
+      {
+        exercises: [
+          written("A", undefined),
+          written("B", [i, she, ["They", "are at home."]]),
+          written("C", [i, she, { left: "They", right: " " }]),
+          MATCHING,
+          MATCHING,
+        ],
+      },
+      "one.json",
+    );
+    const pairs = lessonFile(
+      {
+        title: "Bài hai",
+        exercises: [written("A", [i, she]), written("B", [i, she, { ...they, right: she.right }]), written("C", [i, she, { ...they, left: "She" }])],
+      },
+      "two.json",
+    );
+    const error = await core.importGrammarLessons([shapes, pairs]).catch((e) => e);
+
+    expect(error).toBeInstanceOf(GrammarImportValidationError);
+    expect(error.problems).toEqual([
+      "one.json: exercises[0].pairs: must be a list of pairs, each with a left and a right text",
+      "one.json: exercises[1].pairs: must be a list of pairs, each with a left and a right text",
+      "one.json: exercises[2].pairs: must be a list of pairs, each with a left and a right text",
+      "one.json: exercises[4]: has the kind, prompt and left halves of exercises[3]",
+      "two.json: exercises[0]: few-pairs",
+      "two.json: exercises[1]: same-rights",
+      "two.json: exercises[2]: same-lefts",
     ]);
     expect(await operator.listGrammarLessons()).toEqual([]);
   });

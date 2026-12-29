@@ -16,6 +16,7 @@ import {
   type GrammarExerciseDifficulty,
   type GrammarExerciseInput,
   type GrammarLevel,
+  type GrammarPair,
   type GrammarPublishBlocker,
 } from "./grammar-lesson";
 import { grammarPointName } from "./grammar-point";
@@ -73,6 +74,20 @@ function isTextList(value: unknown): value is string[] {
   return Array.isArray(value) && value.every(isText);
 }
 
+function isPairList(value: unknown): value is GrammarPair[] {
+  return Array.isArray(value) && value.every((pair) => isObject(pair) && isText(pair.left) && isText(pair.right));
+}
+
+/** What more than its kind and prompt exerciseKey tells an exercise of each kind apart by. */
+const KEY_PARTS: Partial<Record<GrammarExerciseInput["kind"], string>> = { rewrite: "instruction", matching: "left halves" };
+
+/** Whether `value` has all exerciseKey tells an exercise of its kind apart by. */
+function hasKey(value: unknown): value is ExerciseIdentity {
+  if (!isObject(value) || !isText(value.prompt)) return false;
+  if (value.kind === "rewrite") return isText(value.instruction);
+  return value.kind !== "matching" || isPairList(value.pairs);
+}
+
 /**
  * A Grammar Exercise as a file of a lesson teaching `points` writes it, or
  * null with what is wrong told to `problem`. Its difficulty and Grammar
@@ -88,7 +103,7 @@ function parseExercise(
     problem("", "must be an object");
     return null;
   }
-  const { kind, prompt, explanation, difficulty, point, instruction, options, answer, answers, orders, end = ".", gaps } = value;
+  const { kind, prompt, explanation, difficulty, point, instruction, options, answer, answers, orders, end = ".", gaps, pairs } = value;
   if (!isText(prompt)) return problem(".prompt", "must not be blank"), null;
   if (!isText(explanation)) return problem(".explanation", "must not be blank"), null;
   const rightDifficulty = difficulty === undefined || EXERCISE_DIFFICULTIES.includes(difficulty as GrammarExerciseDifficulty);
@@ -126,8 +141,11 @@ function parseExercise(
         return problem(".gaps", "must be a list, for each gap, of a list of texts"), null;
       }
       return { ...shared, kind, gaps };
+    case "matching":
+      if (!isPairList(pairs)) return problem(".pairs", "must be a list of pairs, each with a left and a right text"), null;
+      return { ...shared, kind, pairs };
     default:
-      return problem(".kind", "must be one of choice, gap, order, correction, rewrite, cloze"), null;
+      return problem(".kind", "must be one of choice, gap, order, correction, rewrite, cloze, matching"), null;
   }
 }
 
@@ -171,11 +189,12 @@ function parseLessonFiles(files: ContentFile[], problems: string[]): LessonFile[
       const places = new Map<string, number>();
       exercises.forEach((value, i) => {
         // Told apart by exerciseKey when imported again, no two may have it alike.
-        if (isObject(value) && isText(value.prompt) && (value.kind !== "rewrite" || isText(value.instruction))) {
-          const key = exerciseKey(value as ExerciseIdentity);
+        if (hasKey(value)) {
+          const key = exerciseKey(value);
           const same = places.get(key);
           if (same !== undefined) {
-            const alike = value.kind === "rewrite" ? "kind, prompt and instruction" : "kind and prompt";
+            const part = KEY_PARTS[value.kind];
+            const alike = part ? `kind, prompt and ${part}` : "kind and prompt";
             return problem(`exercises[${i}]`, `has the ${alike} of exercises[${same}]`);
           }
           places.set(key, i);
@@ -223,8 +242,9 @@ export function grammarImport(deps: CoreDeps) {
      * keeps its examples. It also gets the exercises of its file it lacks,
      * and those it has get the difficulty and Grammar Point the file gives
      * them; none is reworded or removed, so no Grammar Run is cancelled. An
-     * exercise is known by its kind and prompt, and a rewriting one by its
-     * instruction too, so one an Operator changed any of these of is added again.
+     * exercise is known by its kind and prompt, a rewriting one by its
+     * instruction too and a matching one by its left halves, so one an
+     * Operator changed any of these of is added again.
      * Throws GrammarImportValidationError, with nothing imported, when any
      * file is wrong.
      */
