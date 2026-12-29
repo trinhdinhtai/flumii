@@ -296,7 +296,7 @@ describe("The Grammar Exercises of content/grammar", () => {
   const banks = lessons.filter((lesson) => lesson.exercises.length > 10);
 
   it("make banks of 40, of the difficulties and eight kinds of the template, about every point of their lesson", () => {
-    expect(banks.map(({ title }) => title)).toEqual(expect.arrayContaining(["Động từ to be"]));
+    expect(banks.map(({ title }) => title)).toEqual(expect.arrayContaining(["Động từ to be", "Câu điều kiện loại 1 và loại 2"]));
     for (const { title, points, exercises: bank } of banks) {
       const ofDifficulty = [1, 2, 3].map((level) => bank.filter(({ difficulty }) => difficulty === level).length);
       expect(ofDifficulty, title).toEqual([15, 15, 10]);
