@@ -36,6 +36,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "past-simple",
       "prompt": "Yesterday I ___ to the market.",
       "options": [
         "went",
@@ -48,6 +50,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "past-simple",
       "prompt": "She ___ English last night. (study)",
       "answers": [
         "studied"
@@ -56,6 +60,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "past-simple",
       "prompt": "Nam ___ to my party last Saturday.",
       "options": [
         "didn't come",
@@ -68,6 +74,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "past-simple",
       "prompt": "We ___ a new TV last month. (buy)",
       "answers": [
         "bought"
@@ -76,6 +84,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "past-simple",
       "prompt": "___ you see Nam yesterday?",
       "options": [
         "Did",
@@ -88,6 +98,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "past-simple",
       "prompt": "The bus ___ in front of the school an hour ago. (stop)",
       "answers": [
         "stopped"
@@ -96,6 +108,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "past-simple",
       "prompt": "I didn't ___ breakfast this morning.",
       "options": [
         "eat",
@@ -108,6 +122,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "past-simple",
       "prompt": "Lan and Mai ___ at home last night. They were at the cinema. (be, phủ định)",
       "answers": [
         "weren't",
@@ -117,6 +133,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "past-simple",
       "prompt": "Cô ấy đã về nhà sớm.",
       "orders": [
         [
@@ -130,6 +148,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "past-simple",
       "prompt": "Bạn có thích bộ phim đó không? (đã xem xong)",
       "orders": [
         [
@@ -141,6 +161,444 @@
       ],
       "end": "?",
       "explanation": "Did đứng đầu câu hỏi, động từ like giữ nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "past-simple",
+      "prompt": "We ___ very tired last night.",
+      "options": [
+        "were",
+        "was",
+        "did",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "Last night là quá khứ. We đi với were."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "past-simple",
+      "prompt": "They ___ in Da Nang in 2015.",
+      "options": [
+        "lived",
+        "live",
+        "are living",
+        "were live"
+      ],
+      "answer": 0,
+      "explanation": "In 2015 là thời gian đã qua. Live tận cùng e nên chỉ thêm -d."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "past-simple",
+      "prompt": "\"Did you call Lan?\" \"Yes, I ___.\"",
+      "options": [
+        "did",
+        "do",
+        "was",
+        "am"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi dùng did nên trả lời ngắn cũng dùng did."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "past-simple",
+      "prompt": "Chọn câu đúng để nói: Hôm qua tôi không đi làm vì tôi bị ốm.",
+      "options": [
+        "I didn't go to work yesterday because I was sick.",
+        "I didn't went to work yesterday because I was sick.",
+        "I wasn't go to work yesterday because I was sick.",
+        "I didn't go to work yesterday because I were sick."
+      ],
+      "answer": 0,
+      "explanation": "Go là động từ thường nên phủ định dùng didn't + nguyên dạng. Sick là tính từ nên cần to be, và I đi với was."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "past-simple",
+      "prompt": "My parents ___ to Da Lat two years ago. (move)",
+      "answers": [
+        "moved"
+      ],
+      "explanation": "Two years ago là thời gian đã qua. Move tận cùng e nên chỉ thêm -d."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "past-simple",
+      "prompt": "I ___ my old teacher last Friday. (see)",
+      "answers": [
+        "saw"
+      ],
+      "explanation": "Last Friday là thời gian đã qua. See là động từ bất quy tắc: saw."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "past-simple",
+      "prompt": "Where ___ you last night? I called you three times. (be)",
+      "answers": [
+        "were"
+      ],
+      "explanation": "Câu hỏi với to be đưa was, were lên trước chủ ngữ, không dùng did. You đi với were."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "past-simple",
+      "prompt": "Hôm qua họ ở nhà.",
+      "orders": [
+        [
+          "they",
+          "were",
+          "at home",
+          "yesterday"
+        ],
+        [
+          "yesterday",
+          "they",
+          "were",
+          "at home"
+        ]
+      ],
+      "explanation": "Nói ở đâu trong quá khứ thì dùng was, were. They đi với were."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "past-simple",
+      "prompt": "Tối qua tôi không xem TV.",
+      "orders": [
+        [
+          "I",
+          "didn't",
+          "watch",
+          "TV",
+          "last night"
+        ],
+        [
+          "last night",
+          "I",
+          "didn't",
+          "watch",
+          "TV"
+        ]
+      ],
+      "explanation": "Phủ định dùng didn't, rồi động từ nguyên dạng watch."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "past-simple",
+      "prompt": "Bạn đã mua cái túi này ở đâu?",
+      "orders": [
+        [
+          "where",
+          "did",
+          "you",
+          "buy",
+          "this bag"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Từ để hỏi đứng đầu, rồi tới did, chủ ngữ và động từ nguyên dạng."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "past-simple",
+      "prompt": "Họ ăn tối xong rồi đi bộ về nhà.",
+      "orders": [
+        [
+          "they",
+          "had",
+          "dinner",
+          "and",
+          "then",
+          "walked",
+          "home"
+        ]
+      ],
+      "explanation": "Hai việc nối tiếp nhau trong quá khứ đều chia quá khứ đơn: had, walked."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "past-simple",
+      "prompt": "She visited her aunt last Sunday.",
+      "correct": true,
+      "explanation": "Last Sunday là thời gian đã qua, visit thêm -ed là đúng."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "past-simple",
+      "prompt": "We was at the beach yesterday.",
+      "correct": false,
+      "corrections": [
+        "We were at the beach yesterday."
+      ],
+      "explanation": "We đi với were, không đi với was."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "past-simple",
+      "prompt": "When I was a child, I play chess every evening.",
+      "correct": false,
+      "corrections": [
+        "When I was a child, I played chess every evening.",
+        "When I was a child, I used to play chess every evening."
+      ],
+      "explanation": "Thói quen trong quá khứ dùng quá khứ đơn: played. Used to play cũng đúng."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "past-simple",
+      "prompt": "Did she went to work yesterday?",
+      "correct": false,
+      "corrections": [
+        "Did she go to work yesterday?"
+      ],
+      "explanation": "Đã có did thì động từ trở về nguyên dạng: go."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "past-simple",
+      "prompt": "I was tired, so I didn't go out.",
+      "correct": true,
+      "explanation": "Tired là tính từ nên dùng was. Go là động từ thường nên phủ định dùng didn't + nguyên dạng."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "past-simple",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "The children",
+          "right": "were very tired."
+        },
+        {
+          "left": "My grandfather",
+          "right": "was a teacher."
+        },
+        {
+          "left": "Did you",
+          "right": "see the match?"
+        },
+        {
+          "left": "Were they",
+          "right": "at school yesterday?"
+        }
+      ],
+      "explanation": "Số nhiều đi với were, số ít đi với was. Sau did là động từ nguyên dạng, còn were đứng đầu câu hỏi khi không có động từ thường."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "past-simple",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Did you see Lan?",
+          "right": "Yes, I did."
+        },
+        {
+          "left": "Was the film good?",
+          "right": "Yes, it was."
+        },
+        {
+          "left": "Were they at home?",
+          "right": "No, they weren't."
+        },
+        {
+          "left": "Did he call you?",
+          "right": "No, he didn't."
+        }
+      ],
+      "explanation": "Hỏi bằng did thì trả lời bằng did. Hỏi bằng was, were thì trả lời bằng was, were."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "past-simple",
+      "prompt": "Ghép câu hỏi với câu trả lời đúng.",
+      "pairs": [
+        {
+          "left": "Where did you go last summer?",
+          "right": "I went to Hue."
+        },
+        {
+          "left": "When did you go there?",
+          "right": "I went there in June."
+        },
+        {
+          "left": "Who did you go with?",
+          "right": "I went with my sister."
+        },
+        {
+          "left": "How was the trip?",
+          "right": "It was great."
+        }
+      ],
+      "explanation": "Câu hỏi có did thì động từ là go. Câu trả lời khẳng định không có did nên go đổi thành went."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "past-simple",
+      "prompt": "She didn't called me last night.",
+      "answers": [
+        "She didn't call me last night."
+      ],
+      "explanation": "Sau didn't, động từ trở về nguyên dạng: call."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "past-simple",
+      "prompt": "My brother buyed a new bike last week.",
+      "answers": [
+        "My brother bought a new bike last week."
+      ],
+      "explanation": "Buy là động từ bất quy tắc, dạng quá khứ là bought, không thêm -ed."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "past-simple",
+      "prompt": "When you arrived in Hanoi?",
+      "answers": [
+        "When did you arrive in Hanoi?"
+      ],
+      "explanation": "Câu hỏi quá khứ cần did trước chủ ngữ, và arrived trở về nguyên dạng arrive."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "past-simple",
+      "prompt": "My parents was at home, but I didn't saw them.",
+      "answers": [
+        "My parents were at home, but I didn't see them."
+      ],
+      "explanation": "My parents là they nên đi với were. Sau didn't là động từ nguyên dạng see."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "past-simple",
+      "prompt": "I walk to school every day.",
+      "instruction": "Đổi sang quá khứ đơn, thay every day bằng yesterday.",
+      "answers": [
+        "I walked to school yesterday.",
+        "Yesterday I walked to school."
+      ],
+      "explanation": "Yesterday là thời gian đã qua nên walk thêm -ed."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "past-simple",
+      "prompt": "She bought a new dress.",
+      "instruction": "Đổi sang câu phủ định.",
+      "answers": [
+        "She didn't buy a new dress."
+      ],
+      "explanation": "Phủ định dùng didn't, rồi bought trở về nguyên dạng buy."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "past-simple",
+      "prompt": "They went to the zoo last Sunday.",
+      "instruction": "Đổi sang câu hỏi, bắt đầu bằng Did.",
+      "answers": [
+        "Did they go to the zoo last Sunday?"
+      ],
+      "explanation": "Đã có did thì went trở về nguyên dạng go."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "past-simple",
+      "prompt": "He moved to Hue in 2019.",
+      "instruction": "Đặt câu hỏi cho phần in 2019, bắt đầu bằng When.",
+      "answers": [
+        "When did he move to Hue?"
+      ],
+      "explanation": "Sau When là did, chủ ngữ, rồi động từ nguyên dạng move."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "past-simple",
+      "prompt": "Last Saturday we ___ (go) to the beach. The water ___ (be) warm, and the children ___ (want) to stay all day.",
+      "gaps": [
+        [
+          "went"
+        ],
+        [
+          "was"
+        ],
+        [
+          "wanted"
+        ]
+      ],
+      "explanation": "Go là động từ bất quy tắc: went. The water là it nên đi với was. Want có quy tắc nên thêm -ed."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "past-simple",
+      "prompt": "\"___ (do) you ___ (have) a good weekend?\" \"Yes, I ___ (do). I ___ (see) my cousins, and we ___ (cook) dinner together.\"",
+      "gaps": [
+        [
+          "Did"
+        ],
+        [
+          "have"
+        ],
+        [
+          "did"
+        ],
+        [
+          "saw"
+        ],
+        [
+          "cooked"
+        ]
+      ],
+      "explanation": "Câu hỏi có did thì have giữ nguyên dạng, và trả lời ngắn cũng dùng did. Câu khẳng định thì chia quá khứ: saw, cooked."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "past-simple",
+      "prompt": "It ___ (be) my birthday yesterday. My parents ___ (buy) me a book, but my brother ___ (remember, phủ định). He ___ (be) very sorry.",
+      "gaps": [
+        [
+          "was"
+        ],
+        [
+          "bought"
+        ],
+        [
+          "didn't remember"
+        ],
+        [
+          "was"
+        ]
+      ],
+      "explanation": "It và he đi với was. Buy đổi thành bought, còn phủ định là didn't + động từ nguyên dạng."
     }
   ]
 }
