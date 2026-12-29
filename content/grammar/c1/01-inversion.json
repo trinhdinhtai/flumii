@@ -32,6 +32,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "inversion",
       "prompt": "Never ___ such a beautiful garden.",
       "options": [
         "have I seen",
@@ -44,6 +46,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "inversion",
       "prompt": "Rarely ___ late for work.",
       "options": [
         "is she",
@@ -56,6 +60,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "inversion",
       "prompt": "Seldom ___ he complain about his job. (do, thì hiện tại)",
       "answers": [
         "does"
@@ -64,6 +70,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "inversion",
       "prompt": "No sooner had we sat down ___ the phone rang.",
       "options": [
         "than",
@@ -76,6 +84,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "inversion",
       "prompt": "Hardly had I closed the door ___ it started to rain. (when, than)",
       "answers": [
         "when"
@@ -84,6 +94,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "inversion",
       "prompt": "Only when I got to the airport ___ I had forgotten my passport.",
       "options": [
         "did I realise",
@@ -96,6 +108,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "inversion",
       "prompt": "Not only ___ she sing well, but she also plays the piano. (do, thì hiện tại)",
       "answers": [
         "does"
@@ -104,6 +118,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "inversion",
       "prompt": "___ no circumstances should you open this door. (giới từ)",
       "answers": [
         "Under",
@@ -113,6 +129,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "inversion",
       "prompt": "Chưa bao giờ tôi thấy mệt như vậy. (bắt đầu bằng never)",
       "orders": [
         [
@@ -127,6 +145,8 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "inversion",
       "prompt": "Hiếm khi anh ấy nói về quá khứ. (bắt đầu bằng rarely)",
       "orders": [
         [
@@ -138,6 +158,436 @@
         ]
       ],
       "explanation": "Rarely đứng đầu, thêm does, động từ talk trở về nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "inversion",
+      "prompt": "Seldom ___ such good service in a small hotel.",
+      "options": [
+        "do we get",
+        "we get",
+        "we do get",
+        "get we"
+      ],
+      "answer": 0,
+      "explanation": "Seldom đứng đầu câu. Câu không có trợ động từ nên thêm do trước chủ ngữ we."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "inversion",
+      "prompt": "Little ___ about the danger ahead.",
+      "options": [
+        "did they know",
+        "they knew",
+        "they did know",
+        "knew they"
+      ],
+      "answer": 0,
+      "explanation": "Little mang nghĩa hầu như không, đứng đầu câu thì đảo ngữ: did + chủ ngữ + động từ nguyên dạng."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "inversion",
+      "prompt": "Not until he apologised ___ to him again.",
+      "options": [
+        "did she speak",
+        "she spoke",
+        "she did speak",
+        "did she spoke"
+      ],
+      "answer": 0,
+      "explanation": "Với not until, đảo ngữ nằm ở mệnh đề chính: did + she + động từ nguyên dạng speak."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "inversion",
+      "prompt": "Chọn câu đúng.",
+      "options": [
+        "Only after the guests had left did we start cleaning.",
+        "Only after had the guests left we started cleaning.",
+        "Only after the guests had left we did start cleaning.",
+        "Only after had the guests left did we start cleaning."
+      ],
+      "answer": 0,
+      "explanation": "Mệnh đề ngay sau only after giữ trật tự thường, chỉ mệnh đề chính đảo ngữ: did we start."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "inversion",
+      "prompt": "Never ___ they been so happy. (have, thì hiện tại)",
+      "answers": [
+        "have"
+      ],
+      "explanation": "Never đứng đầu nên trợ động từ have lên trước chủ ngữ they."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "inversion",
+      "prompt": "Rarely ___ he eat meat when he was a child. (do)",
+      "answers": [
+        "did"
+      ],
+      "explanation": "When he was a child cho biết chuyện quá khứ nên trợ động từ là did, động từ eat giữ nguyên dạng."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "inversion",
+      "prompt": "No sooner ___ I opened the shop than the first customer walked in. (have)",
+      "answers": [
+        "had"
+      ],
+      "explanation": "No sooner + had + chủ ngữ + quá khứ phân từ: việc mở cửa hàng xảy ra ngay trước việc khách bước vào."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "inversion",
+      "prompt": "Cô ấy không chỉ biết lái xe tải mà còn biết sửa xe. (bắt đầu bằng not only)",
+      "orders": [
+        [
+          "not only",
+          "can",
+          "she",
+          "drive a truck",
+          "but",
+          "she",
+          "can also",
+          "fix it"
+        ]
+      ],
+      "explanation": "Not only đứng đầu thì can lên trước she. Vế sau but giữ trật tự thường."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "inversion",
+      "prompt": "Mãi đến khi về nhà tôi mới nhận ra lỗi của mình. (bắt đầu bằng not until)",
+      "orders": [
+        [
+          "not until",
+          "I got home",
+          "did",
+          "I",
+          "realise",
+          "my mistake"
+        ]
+      ],
+      "explanation": "Mệnh đề sau not until giữ trật tự thường, mệnh đề chính đảo ngữ với did."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "inversion",
+      "prompt": "Chúng tôi vừa ra khỏi nhà thì trời đổ mưa. (bắt đầu bằng hardly)",
+      "orders": [
+        [
+          "hardly",
+          "had",
+          "we",
+          "left",
+          "the house",
+          "when",
+          "it started",
+          "to rain"
+        ]
+      ],
+      "explanation": "Hardly + had + chủ ngữ + quá khứ phân từ, rồi tới when."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "inversion",
+      "prompt": "Trong bất kỳ trường hợp nào học sinh cũng không được rời phòng thi trước mười giờ. (bắt đầu bằng under)",
+      "orders": [
+        [
+          "under",
+          "no circumstances",
+          "should",
+          "students",
+          "leave",
+          "the exam room",
+          "before ten"
+        ]
+      ],
+      "explanation": "Under no circumstances đã mang nghĩa phủ định nên không thêm not, và should lên trước students."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "inversion",
+      "prompt": "Never have I eaten such good food.",
+      "correct": true,
+      "explanation": "Never đứng đầu, have lên trước I, rồi tới quá khứ phân từ eaten."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "inversion",
+      "prompt": "Rarely she drinks coffee.",
+      "correct": false,
+      "corrections": [
+        "Rarely does she drink coffee.",
+        "She rarely drinks coffee."
+      ],
+      "explanation": "Rarely đứng đầu thì phải đảo ngữ: thêm does, động từ trở về drink. Để rarely sau chủ ngữ thì không đảo."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "inversion",
+      "prompt": "Never I have been so angry.",
+      "correct": false,
+      "corrections": [
+        "Never have I been so angry.",
+        "I have never been so angry."
+      ],
+      "explanation": "Sau never đứng đầu, have phải lên trước chủ ngữ I. Để never sau have thì không đảo."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "inversion",
+      "prompt": "Not only was the film long, but it was also boring.",
+      "correct": true,
+      "explanation": "Câu có to be thì đảo was lên trước the film. Vế sau but giữ trật tự thường."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "inversion",
+      "prompt": "No sooner had the film started when the lights went out.",
+      "correct": false,
+      "corrections": [
+        "No sooner had the film started than the lights went out.",
+        "Hardly had the film started when the lights went out.",
+        "Scarcely had the film started when the lights went out.",
+        "Barely had the film started when the lights went out.",
+        "The film had no sooner started than the lights went out.",
+        "The film had hardly started when the lights went out."
+      ],
+      "explanation": "No sooner đi với than, hardly mới đi với when."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "inversion",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "Little did",
+          "right": "they know about the surprise."
+        },
+        {
+          "left": "Not only was",
+          "right": "the food cold, but it was also expensive."
+        },
+        {
+          "left": "Seldom have",
+          "right": "we seen so much snow."
+        }
+      ],
+      "explanation": "Sau did là động từ nguyên dạng know, sau have là quá khứ phân từ seen, còn was đi với tính từ cold."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "inversion",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "Never have",
+          "right": "I seen such a big fish."
+        },
+        {
+          "left": "Rarely does",
+          "right": "he call his parents."
+        },
+        {
+          "left": "Seldom are",
+          "right": "they at home on Sundays."
+        }
+      ],
+      "explanation": "Have đi với quá khứ phân từ, does đi với động từ nguyên dạng, are đi với phần chỉ nơi chốn."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "inversion",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "No sooner had the bell rung",
+          "right": "than the students ran out."
+        },
+        {
+          "left": "Hardly had she sat down",
+          "right": "when someone knocked on the door."
+        },
+        {
+          "left": "Not only is he clever,",
+          "right": "but he is also kind."
+        }
+      ],
+      "explanation": "Ba cặp cố định: no sooner … than, hardly … when, not only … but also."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "inversion",
+      "prompt": "Seldom we go to the cinema.",
+      "answers": [
+        "Seldom do we go to the cinema.",
+        "We seldom go to the cinema."
+      ],
+      "explanation": "Seldom đứng đầu câu thì thêm do trước chủ ngữ we."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "inversion",
+      "prompt": "Only when she called me I remembered the meeting.",
+      "answers": [
+        "Only when she called me did I remember the meeting.",
+        "I only remembered the meeting when she called me.",
+        "I remembered the meeting only when she called me."
+      ],
+      "explanation": "Với only when đứng đầu, đảo ngữ ở mệnh đề chính: did I remember."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "inversion",
+      "prompt": "Not only he forgot my name, but he also forgot my birthday.",
+      "answers": [
+        "Not only did he forget my name, but he also forgot my birthday.",
+        "Not only did he forget my name, but also my birthday.",
+        "He not only forgot my name, but he also forgot my birthday.",
+        "He not only forgot my name but also forgot my birthday.",
+        "He not only forgot my name but also my birthday.",
+        "Not only did he forget my name, he also forgot my birthday.",
+        "He forgot not only my name but also my birthday."
+      ],
+      "explanation": "Not only đứng đầu thì vế đầu đảo ngữ: did he forget. Vế sau but he also không đảo."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "inversion",
+      "prompt": "Hardly had we reached home than the phone rang.",
+      "answers": [
+        "Hardly had we reached home when the phone rang.",
+        "No sooner had we reached home than the phone rang.",
+        "Scarcely had we reached home when the phone rang.",
+        "Barely had we reached home when the phone rang.",
+        "We had hardly reached home when the phone rang.",
+        "We had no sooner reached home than the phone rang."
+      ],
+      "explanation": "Hardly đi với when. Muốn giữ than thì đổi hardly thành no sooner."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "inversion",
+      "prompt": "I have never heard such a strange story.",
+      "instruction": "Bắt đầu bằng Never.",
+      "answers": [
+        "Never have I heard such a strange story."
+      ],
+      "explanation": "Đưa never lên đầu thì have cũng lên trước chủ ngữ I."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "inversion",
+      "prompt": "She speaks English, and she also speaks Japanese.",
+      "instruction": "Bắt đầu bằng Not only và dùng but she also.",
+      "answers": [
+        "Not only does she speak English, but she also speaks Japanese."
+      ],
+      "explanation": "Vế đầu đảo ngữ với does nên động từ về speak. Vế sau không đảo nên vẫn là speaks."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "inversion",
+      "prompt": "We didn't eat until everyone had arrived.",
+      "instruction": "Bắt đầu bằng Not until.",
+      "answers": [
+        "Not until everyone had arrived did we eat.",
+        "Not until everyone arrived did we eat."
+      ],
+      "explanation": "Not đã lên đầu cùng until nên mệnh đề chính không còn didn't, chỉ còn did we eat."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "inversion",
+      "prompt": "As soon as I closed my eyes, the baby started to cry.",
+      "instruction": "Bắt đầu bằng No sooner had I.",
+      "answers": [
+        "No sooner had I closed my eyes than the baby started to cry.",
+        "No sooner had I closed my eyes than the baby started crying."
+      ],
+      "explanation": "Vừa … thì là no sooner had + chủ ngữ + quá khứ phân từ … than + quá khứ đơn."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "inversion",
+      "prompt": "My grandfather was a quiet man. Rarely ___ (do) he talk about himself. Not only ___ (be) he kind, but he was also very patient.",
+      "gaps": [
+        [
+          "did"
+        ],
+        [
+          "was"
+        ]
+      ],
+      "explanation": "Chuyện quá khứ nên dùng did với động từ talk. Trước tính từ kind thì đảo to be: was he."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "inversion",
+      "prompt": "What a day! Hardly ___ (have) I got on the train when it stopped. Only after two hours ___ (do) it move again. Never ___ (have) I been so glad to get home.",
+      "gaps": [
+        [
+          "had"
+        ],
+        [
+          "did"
+        ],
+        [
+          "had",
+          "have"
+        ]
+      ],
+      "explanation": "Hardly đi với had + quá khứ phân từ. Only after đứng đầu thì mệnh đề chính đảo với did. Câu cuối dùng had hay have đều được."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "inversion",
+      "prompt": "No sooner had we found a table ___ (than, when) the waiter told us to leave. Little ___ (do) we know that the restaurant was about to close. Under no circumstances ___ (will) we go back there.",
+      "gaps": [
+        [
+          "than"
+        ],
+        [
+          "did"
+        ],
+        [
+          "will"
+        ]
+      ],
+      "explanation": "No sooner đi với than. Little và under no circumstances đứng đầu thì trợ động từ lên trước chủ ngữ we."
     }
   ]
 }
