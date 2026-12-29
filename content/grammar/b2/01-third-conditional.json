@@ -32,6 +32,8 @@
   "exercises": [
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "third-conditional",
       "prompt": "If I ___ about the party, I would have come.",
       "options": [
         "had known",
@@ -44,6 +46,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 1,
+      "point": "third-conditional",
       "prompt": "If you had asked me yesterday, I ___ you.",
       "options": [
         "would have helped",
@@ -56,6 +60,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "third-conditional",
       "prompt": "If we had left earlier, we ___ the flight. (catch, would)",
       "answers": [
         "would have caught",
@@ -65,6 +71,8 @@
     },
     {
       "kind": "gap",
+      "difficulty": 1,
+      "point": "third-conditional",
       "prompt": "If she had ___ to the meeting, we would have met her. (come)",
       "answers": [
         "come"
@@ -73,6 +81,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "third-conditional",
       "prompt": "We ___ the match if our best player hadn't been ill.",
       "options": [
         "could have won",
@@ -85,15 +95,20 @@
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "third-conditional",
       "prompt": "If he ___ so fast, he wouldn't have had an accident. (not, drive)",
       "answers": [
         "hadn't driven",
-        "had not driven"
+        "had not driven",
+        "hadn't been driving"
       ],
       "explanation": "Việc đã xảy ra trong quá khứ nên mệnh đề if dùng hadn't + quá khứ phân từ."
     },
     {
       "kind": "gap",
+      "difficulty": 2,
+      "point": "third-conditional",
       "prompt": "What would you have ___ if you had lost all your money? (do)",
       "answers": [
         "done"
@@ -102,6 +117,8 @@
     },
     {
       "kind": "choice",
+      "difficulty": 2,
+      "point": "third-conditional",
       "prompt": "If they had bought that house, they ___ near us now.",
       "options": [
         "would live",
@@ -114,22 +131,35 @@
     },
     {
       "kind": "order",
+      "difficulty": 1,
+      "point": "third-conditional",
       "prompt": "Nếu tôi đặt báo thức thì tôi đã không dậy muộn.",
       "orders": [
         [
           "if I",
           "had set",
-          "an alarm,",
+          "an alarm",
           "I",
           "wouldn't have",
           "got up",
           "late"
+        ],
+        [
+          "I",
+          "wouldn't have",
+          "got up",
+          "late",
+          "if I",
+          "had set",
+          "an alarm"
         ]
       ],
       "explanation": "Mệnh đề if dùng had + V3, mệnh đề kết quả dùng wouldn't have + V3."
     },
     {
       "kind": "order",
+      "difficulty": 2,
+      "point": "third-conditional",
       "prompt": "Bạn đã làm gì nếu bị lỡ chuyến tàu?",
       "orders": [
         [
@@ -140,10 +170,465 @@
           "if you",
           "had missed",
           "the train"
+        ],
+        [
+          "if you",
+          "had missed",
+          "the train",
+          "what",
+          "would",
+          "you",
+          "have done"
         ]
       ],
       "end": "?",
       "explanation": "Câu hỏi đảo would lên trước you, mệnh đề if giữ trật tự thường."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "third-conditional",
+      "prompt": "If it hadn't rained, we ___ to the beach.",
+      "options": [
+        "would have gone",
+        "would have went",
+        "had gone",
+        "will have gone"
+      ],
+      "answer": 0,
+      "explanation": "Kết quả trong quá khứ dùng would have + quá khứ phân từ gone."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 1,
+      "point": "third-conditional",
+      "prompt": "If she ___ harder, she would have won the race.",
+      "options": [
+        "had trained",
+        "would have trained",
+        "has trained",
+        "trains"
+      ],
+      "answer": 0,
+      "explanation": "Mệnh đề if của loại 3 dùng quá khứ hoàn thành."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 2,
+      "point": "third-conditional",
+      "prompt": "You wouldn't have been so tired if you ___ to bed earlier.",
+      "options": [
+        "had gone",
+        "had went",
+        "would have gone",
+        "have gone"
+      ],
+      "answer": 0,
+      "explanation": "Mệnh đề if đứng sau vẫn dùng quá khứ hoàn thành. Quá khứ phân từ của go là gone."
+    },
+    {
+      "kind": "choice",
+      "difficulty": 3,
+      "point": "third-conditional",
+      "prompt": "Thực tế: She didn't have enough money, so she didn't buy the dress. Chọn câu điều kiện đúng nghĩa.",
+      "options": [
+        "If she had had enough money, she would have bought the dress.",
+        "If she hadn't had enough money, she would have bought the dress.",
+        "If she had had enough money, she wouldn't have bought the dress.",
+        "If she would have had enough money, she had bought the dress."
+      ],
+      "answer": 0,
+      "explanation": "Câu loại 3 nói ngược lại thực tế: thực tế không đủ tiền thì viết had had, thực tế không mua thì viết would have bought."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "third-conditional",
+      "prompt": "If I had seen you, I would have ___ hello. (say)",
+      "answers": [
+        "said"
+      ],
+      "explanation": "Sau would have là quá khứ phân từ said."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 1,
+      "point": "third-conditional",
+      "prompt": "If you ___ me, I would have come at once. (call)",
+      "answers": [
+        "had called"
+      ],
+      "explanation": "Would have come cho biết đây là loại 3, nên mệnh đề if dùng had + quá khứ phân từ."
+    },
+    {
+      "kind": "gap",
+      "difficulty": 2,
+      "point": "third-conditional",
+      "prompt": "The plants wouldn't have died if you ___ them. (water)",
+      "answers": [
+        "had watered",
+        "had been watering"
+      ],
+      "explanation": "Mệnh đề if đứng sau vẫn dùng quá khứ hoàn thành."
+    },
+    {
+      "kind": "order",
+      "difficulty": 1,
+      "point": "third-conditional",
+      "prompt": "Nếu hôm đó anh ấy chơi thì chúng tôi đã thắng rồi.",
+      "orders": [
+        [
+          "we",
+          "would have",
+          "won",
+          "if he",
+          "had played"
+        ],
+        [
+          "if he",
+          "had played",
+          "we",
+          "would have",
+          "won"
+        ]
+      ],
+      "explanation": "Thực tế là đã không thắng: would have + quá khứ phân từ, và had + quá khứ phân từ sau if."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "third-conditional",
+      "prompt": "Nếu hôm đó mặc áo khoác thì cô ấy đã không bị ốm.",
+      "orders": [
+        [
+          "she",
+          "wouldn't have",
+          "got ill",
+          "if she",
+          "had worn",
+          "a coat"
+        ],
+        [
+          "if she",
+          "had worn",
+          "a coat",
+          "she",
+          "wouldn't have",
+          "got ill"
+        ]
+      ],
+      "explanation": "Phủ định của kết quả là wouldn't have + quá khứ phân từ, còn sau if là had worn."
+    },
+    {
+      "kind": "order",
+      "difficulty": 2,
+      "point": "third-conditional",
+      "prompt": "Nếu đi taxi thì có lẽ chúng tôi đã đến đúng giờ.",
+      "orders": [
+        [
+          "we",
+          "might have",
+          "arrived",
+          "on time",
+          "if we",
+          "had taken",
+          "a taxi"
+        ],
+        [
+          "if we",
+          "had taken",
+          "a taxi",
+          "we",
+          "might have",
+          "arrived",
+          "on time"
+        ]
+      ],
+      "explanation": "Không chắc chắn về kết quả thì dùng might have + quá khứ phân từ."
+    },
+    {
+      "kind": "order",
+      "difficulty": 3,
+      "point": "third-conditional",
+      "prompt": "Hồi đó, nếu căn nhà rẻ hơn thì bạn có mua nó không?",
+      "orders": [
+        [
+          "would",
+          "you",
+          "have bought",
+          "the house",
+          "if it",
+          "had been",
+          "cheaper"
+        ],
+        [
+          "if it",
+          "had been",
+          "cheaper",
+          "would",
+          "you",
+          "have bought",
+          "the house"
+        ]
+      ],
+      "end": "?",
+      "explanation": "Câu hỏi đảo would lên trước you, còn have bought đứng sau. Mệnh đề if giữ trật tự thường."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "third-conditional",
+      "prompt": "If we had run, we would have caught the bus.",
+      "correct": true,
+      "explanation": "Loại 3: had + quá khứ phân từ sau if, would have + quá khứ phân từ ở kết quả."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "third-conditional",
+      "prompt": "If they would have invited me, I would have gone.",
+      "correct": false,
+      "corrections": [
+        "If they had invited me, I would have gone."
+      ],
+      "explanation": "Mệnh đề if dùng quá khứ hoàn thành, không dùng would."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 1,
+      "point": "third-conditional",
+      "prompt": "If he had drove more slowly, he would have seen the dog.",
+      "correct": false,
+      "corrections": [
+        "If he had driven more slowly, he would have seen the dog."
+      ],
+      "explanation": "Sau had là quá khứ phân từ driven, không phải drove."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 2,
+      "point": "third-conditional",
+      "prompt": "She might have passed if she had studied more.",
+      "correct": true,
+      "explanation": "Might have + quá khứ phân từ nói kết quả có thể đã xảy ra, không chắc chắn."
+    },
+    {
+      "kind": "judge",
+      "difficulty": 3,
+      "point": "third-conditional",
+      "prompt": "If Nam had woken up earlier yesterday, he wouldn't miss the flight.",
+      "correct": false,
+      "corrections": [
+        "If Nam had woken up earlier yesterday, he wouldn't have missed the flight."
+      ],
+      "explanation": "Việc lỡ chuyến bay cũng là chuyện hôm qua nên kết quả dùng wouldn't have + quá khứ phân từ."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "third-conditional",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "If I had been hungry,",
+          "right": "I would have eaten something."
+        },
+        {
+          "left": "If she had had an umbrella,",
+          "right": "she wouldn't have got wet."
+        },
+        {
+          "left": "If they had left any later,",
+          "right": "they would have missed the plane."
+        }
+      ],
+      "explanation": "Mệnh đề if dùng had + quá khứ phân từ, kết quả dùng would have hoặc wouldn't have + quá khứ phân từ."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 1,
+      "point": "third-conditional",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "I would have called you",
+          "right": "if I had known your number."
+        },
+        {
+          "left": "The picnic would have been nicer",
+          "right": "if it hadn't rained."
+        },
+        {
+          "left": "He would have got the job",
+          "right": "if he had spoken better English."
+        }
+      ],
+      "explanation": "Mệnh đề if đứng sau vẫn dùng had + quá khứ phân từ để nói điều ngược với thực tế trong quá khứ."
+    },
+    {
+      "kind": "matching",
+      "difficulty": 2,
+      "point": "third-conditional",
+      "prompt": "Ghép hai vế thành câu đúng.",
+      "pairs": [
+        {
+          "left": "If I had slept well last night,",
+          "right": "I wouldn't be so tired now."
+        },
+        {
+          "left": "If I had brought an umbrella this morning,",
+          "right": "I wouldn't have got wet."
+        },
+        {
+          "left": "If I had learned to cook as a child,",
+          "right": "I could make dinner for you tonight."
+        }
+      ],
+      "explanation": "Cả ba điều kiện đều ở quá khứ. Kết quả ở quá khứ dùng would have + quá khứ phân từ, còn kết quả ở hiện tại dùng would hoặc could + động từ nguyên dạng."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "third-conditional",
+      "prompt": "If I had knew the answer, I would have told you.",
+      "answers": [
+        "If I had known the answer, I would have told you.",
+        "If I knew the answer, I would have told you."
+      ],
+      "explanation": "Sau had là quá khứ phân từ known, không phải knew."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 2,
+      "point": "third-conditional",
+      "prompt": "If you didn't help me yesterday, I would have failed.",
+      "answers": [
+        "If you hadn't helped me yesterday, I would have failed."
+      ],
+      "explanation": "Nói về hôm qua thì mệnh đề if lùi về quá khứ hoàn thành: hadn't helped."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "third-conditional",
+      "prompt": "What would you do if you had missed the last bus yesterday?",
+      "answers": [
+        "What would you have done if you had missed the last bus yesterday?",
+        "What could you have done if you had missed the last bus yesterday?"
+      ],
+      "explanation": "Cả hai vế đều nói về hôm qua nên câu hỏi dùng would you have done."
+    },
+    {
+      "kind": "correction",
+      "difficulty": 3,
+      "point": "third-conditional",
+      "prompt": "She would has called us last night if she would have had a problem.",
+      "answers": [
+        "She would have called us last night if she had had a problem."
+      ],
+      "explanation": "Sau would là have cho mọi chủ ngữ. Mệnh đề if không dùng would mà dùng had + quá khứ phân từ had."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 2,
+      "point": "third-conditional",
+      "prompt": "I didn't see the sign, so I didn't stop.",
+      "instruction": "Viết lại bằng câu điều kiện loại 3, bắt đầu bằng If I had và dùng would.",
+      "answers": [
+        "If I had seen the sign, I would have stopped."
+      ],
+      "explanation": "Nói ngược lại thực tế trong quá khứ: didn't see thành had seen, didn't stop thành would have stopped."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "third-conditional",
+      "prompt": "He ate too much, so he felt ill.",
+      "instruction": "Viết lại bằng câu điều kiện loại 3, bắt đầu bằng If he hadn't và dùng would.",
+      "answers": [
+        "If he hadn't eaten too much, he wouldn't have felt ill.",
+        "If he hadn't eaten so much, he wouldn't have felt ill."
+      ],
+      "explanation": "Thực tế đã ăn và đã thấy khó chịu nên cả hai vế chuyển sang phủ định: hadn't eaten, wouldn't have felt."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "third-conditional",
+      "prompt": "They got lost because they didn't have a map.",
+      "instruction": "Viết lại bằng câu điều kiện loại 3, bắt đầu bằng They wouldn't have và dùng if.",
+      "answers": [
+        "They wouldn't have got lost if they had had a map.",
+        "They wouldn't have gotten lost if they had had a map."
+      ],
+      "explanation": "Kết quả chuyển thành wouldn't have + quá khứ phân từ; sau if là had + had. Người Mỹ dùng gotten."
+    },
+    {
+      "kind": "rewrite",
+      "difficulty": 3,
+      "point": "third-conditional",
+      "prompt": "I didn't learn to drive, so I can't drive you home now.",
+      "instruction": "Viết lại bằng câu điều kiện hỗn hợp, bắt đầu bằng If I had và dùng could.",
+      "answers": [
+        "If I had learned to drive, I could drive you home now.",
+        "If I had learnt to drive, I could drive you home now."
+      ],
+      "explanation": "Điều kiện ở quá khứ dùng had learned, còn kết quả ở hiện tại, có now, dùng could + động từ nguyên dạng."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 2,
+      "point": "third-conditional",
+      "prompt": "Our holiday was terrible. If we ___ (check) the weather, we ___ (go, would, phủ định) in July. We ___ (stay, would) at home.",
+      "gaps": [
+        [
+          "had checked"
+        ],
+        [
+          "wouldn't have gone"
+        ],
+        [
+          "would have stayed"
+        ]
+      ],
+      "explanation": "Kỳ nghỉ đã qua nên dùng loại 3. Câu cuối vẫn nói điều đã không xảy ra nên cũng dùng would have."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "third-conditional",
+      "prompt": "Last night Minh left his phone at work. If he ___ (remember) it, I ___ (call, could) him, and he ___ (miss, would, phủ định) the party.",
+      "gaps": [
+        [
+          "had remembered"
+        ],
+        [
+          "could have called"
+        ],
+        [
+          "wouldn't have missed"
+        ]
+      ],
+      "explanation": "Chuyện tối qua nên sau if là had remembered. Kết quả là could have và wouldn't have + quá khứ phân từ."
+    },
+    {
+      "kind": "cloze",
+      "difficulty": 3,
+      "point": "third-conditional",
+      "prompt": "Ten years ago, my parents nearly moved to Canada. If they ___ (move), I ___ (grow, would) up there, and I ___ (speak, would) perfect French now.",
+      "gaps": [
+        [
+          "had moved"
+        ],
+        [
+          "would have grown"
+        ],
+        [
+          "would speak",
+          "would be speaking"
+        ]
+      ],
+      "explanation": "Hai việc đầu thuộc quá khứ nên dùng loại 3. Now cho biết kết quả cuối ở hiện tại nên dùng would + động từ nguyên dạng."
     }
   ]
 }
