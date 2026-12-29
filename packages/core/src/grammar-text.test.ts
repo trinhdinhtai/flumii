@@ -266,7 +266,7 @@ describe("The Grammar Exercises of content/grammar", () => {
     answers: string[];
     orders: string[][];
   };
-  type Lesson = { title: string; points: string[]; exercises: Exercise[] };
+  type Lesson = { title: string; level: string; points: string[]; exercises: Exercise[] };
   const folder = new URL("../../../content/grammar/", import.meta.url);
   const lessons = readdirSync(folder, { recursive: true, encoding: "utf8" })
     .filter((name) => name.endsWith(".json"))
@@ -294,6 +294,13 @@ describe("The Grammar Exercises of content/grammar", () => {
 
   // The lessons whose bank is not written yet still have the 10 exercises they began with.
   const banks = lessons.filter((lesson) => lesson.exercises.length > 10);
+
+  it("are a whole bank in every lesson of the levels written so far", () => {
+    const levels = ["A1"];
+    const written = lessons.filter(({ level }) => levels.includes(level));
+    expect([...new Set(written.map(({ level }) => level))]).toEqual(levels);
+    expect(written.filter((lesson) => !banks.includes(lesson)).map(({ title }) => title)).toEqual([]);
+  });
 
   it("make banks of 40, of the difficulties and eight kinds of the template, about every point of their lesson", () => {
     expect(banks.map(({ title }) => title)).toEqual(expect.arrayContaining(["Động từ to be", "Câu điều kiện loại 1 và loại 2"]));
