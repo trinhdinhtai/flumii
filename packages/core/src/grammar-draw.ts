@@ -7,7 +7,7 @@ export const RUN_EXERCISES = 8;
 export const BANK_EXERCISES = 40;
 
 /** The kinds of Grammar Exercise a Learner's first Grammar Run of a lesson is made of. */
-export const FIRST_RUN_KINDS: readonly GrammarExerciseInput["kind"][] = ["choice", "gap", "order"];
+export const FIRST_RUN_KINDS: readonly GrammarExerciseInput["kind"][] = ["choice", "gap", "order", "judge"];
 
 /** How many exercises of each difficulty, 1 to 3, a run draws when the bank has them. */
 const FIRST_RUN_MIX: Counts = [4, 4, 0];

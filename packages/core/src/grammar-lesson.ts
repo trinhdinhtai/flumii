@@ -109,14 +109,23 @@ export type GrammarClozeInput = ExerciseBase & { kind: "cloze"; gaps: readonly (
 /** How few gaps the text of a cloze Grammar Exercise may have: with one it would be a gap exercise. */
 export const CLOZE_GAPS_MIN = 2;
 
-/** A Grammar Exercise as an Operator writes it: multiple choice, gap, word order, error correction, rewriting or cloze. */
+/**
+ * A right-or-wrong Grammar Exercise as an Operator writes it: its prompt a
+ * sentence, whether that is correct, and, when it is not, every right
+ * sentence accepted in its place. The first is the one shown as the
+ * answer. A correct sentence keeps no corrections.
+ */
+export type GrammarJudgeInput = ExerciseBase & { kind: "judge"; correct: boolean; corrections: readonly string[] };
+
+/** A Grammar Exercise as an Operator writes it: multiple choice, gap, word order, error correction, rewriting, cloze or right-or-wrong. */
 export type GrammarExerciseInput =
   | GrammarChoiceInput
   | GrammarGapInput
   | GrammarOrderInput
   | GrammarCorrectionInput
   | GrammarRewriteInput
-  | GrammarClozeInput;
+  | GrammarClozeInput
+  | GrammarJudgeInput;
 
 /** A Grammar Exercise as an Operator reads it. */
 export type GrammarExercise = {
@@ -132,6 +141,7 @@ export type GrammarExercise = {
   | (GrammarCorrectionInput & { answers: string[] })
   | (GrammarRewriteInput & { answers: string[] })
   | (GrammarClozeInput & { gaps: string[][] })
+  | (GrammarJudgeInput & { corrections: string[] })
 );
 
 /** Everything an Operator writes for a Grammar Lesson, saved in one go. */
@@ -218,7 +228,9 @@ export class GrammarExampleError extends Error {
  * no right sentence accepted, or whose prompt would itself be graded
  * right; a cloze one whose text, once written, has fewer than two gaps or
  * not as many as there are lists of answers, or with a gap no answer is
- * accepted in; any with a difficulty other than 1, 2 or 3.
+ * accepted in; a right-or-wrong one whose sentence is wrong with no
+ * correction accepted, or would itself be graded a right correction; any
+ * with a difficulty other than 1, 2 or 3.
  */
 export type GrammarExerciseProblem =
   | "option-count"
@@ -233,6 +245,7 @@ export type GrammarExerciseProblem =
   | "order-pieces"
   | "few-gaps"
   | "gap-answers"
+  | "no-corrections"
   | "difficulty";
 
 /** Thrown when Grammar Exercises are not made as their kind needs. */
@@ -689,6 +702,14 @@ export function checkExercises(exercises: readonly GrammarExerciseInput[]): Gram
       }
       return { kind: "cloze", prompt, gaps, explanation: tidyLine(exercise.explanation) };
     }
+    if (exercise.kind === "judge") {
+      const { correct } = exercise;
+      const prompt = tidyLine(exercise.prompt);
+      const corrections = correct ? [] : tidyAnswers(exercise.corrections);
+      if (!correct && corrections.length === 0) problems.push({ position, problem: "no-corrections" });
+      else if (matchedAnswer(prompt, corrections) !== null) problems.push({ position, problem: "prompt-accepted" });
+      return { kind: "judge", prompt, correct, corrections, explanation: tidyLine(exercise.explanation) };
+    }
     if (exercise.kind !== "choice") throw new Error(`No Grammar Exercise kind "${(exercise as { kind: string }).kind}"`);
     const options = exercise.options.map(tidyLine);
     // Lowercased here: the same words in another case would be two right answers.
@@ -979,6 +1000,8 @@ function exerciseData(exercise: Tidied): schema.GrammarExerciseDataRow {
       return { kind: exercise.kind, pieces: exercise.pieces, end: exercise.end, orders: exercise.orders };
     case "cloze":
       return { kind: exercise.kind, gaps: exercise.gaps };
+    case "judge":
+      return { kind: exercise.kind, correct: exercise.correct, corrections: exercise.corrections };
   }
 }
 
