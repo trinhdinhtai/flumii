@@ -15,6 +15,7 @@ const sections = [
       "Khi bạn đăng nhập bằng Google: tên, địa chỉ email và ảnh đại diện trong tài khoản Google của bạn. Flumii không đọc danh bạ, email hay bất kỳ dữ liệu nào khác trong tài khoản Google.",
       "Khi bạn đăng nhập bằng email: địa chỉ email bạn nhập.",
       "Quá trình học: các thẻ bạn đã học, kết quả mỗi lần ôn, từ bạn tự thêm, danh sách từ, bản dịch bạn gõ khi luyện dịch và các cài đặt như giọng phát âm và múi giờ.",
+      "Lượt xem trang: trang được mở, trang web dẫn bạn tới Flumii, khu vực (quốc gia, thành phố), loại thiết bị, hệ điều hành và trình duyệt. Số liệu này không gắn với tài khoản của bạn. Mã trong liên kết đăng nhập và những gì bạn gõ vào ô tìm kiếm được bỏ khỏi địa chỉ trang trước khi gửi đi.",
     ],
   },
   {
@@ -33,6 +34,7 @@ const sections = [
       "Tạo và giữ tài khoản của bạn, cho bạn đăng nhập.",
       "Gửi liên kết đăng nhập tới email của bạn khi bạn yêu cầu.",
       "Xếp lịch ôn tập và hiện tiến độ học của bạn.",
+      "Đếm lượt xem để biết trang nào hữu ích và người học tìm thấy Flumii từ đâu.",
       "Flumii không bán, không cho thuê dữ liệu của bạn, không dùng để quảng cáo và không gửi email quảng cáo.",
     ],
   },
@@ -40,6 +42,7 @@ const sections = [
     title: "Nơi lưu và bên xử lý dữ liệu",
     items: [
       "Dữ liệu được lưu trong cơ sở dữ liệu Neon và ứng dụng chạy trên Vercel.",
+      "Lượt xem trang được đếm bằng Vercel Web Analytics, không dùng cookie. Vercel nhận ra các lượt xem của cùng một người bằng một mã tạo từ yêu cầu của trình duyệt và bỏ mã đó sau 24 giờ.",
       "Email đăng nhập được gửi qua Brevo, chỉ kèm địa chỉ email của bạn.",
       "Khi bạn nhờ AI soạn một từ, Flumii gửi từ đó, kèm những loại từ đã có sẵn để AI khỏi soạn lại, tới Gemini của Google. Flumii không gửi tên, email hay thông tin tài khoản của bạn. Từ bạn tự thêm được gửi tới dịch vụ đọc văn bản của Google để tạo phát âm, và âm thanh được lưu trên Cloudflare. Khi bạn bấm nghe, trình duyệt tải âm thanh từ đó.",
       "Các bên này chỉ xử lý dữ liệu để Flumii hoạt động, không dùng cho mục đích riêng của họ.",
@@ -81,7 +84,7 @@ export default function PrivacyPolicyPage() {
           <h1 className="text-3xl font-medium tracking-[-0.03em] text-balance">
             Chính sách quyền riêng tư
           </h1>
-          <p className="text-sm text-muted-foreground">Cập nhật ngày 26/12/2026</p>
+          <p className="text-sm text-muted-foreground">Cập nhật ngày 30/12/2026</p>
         </div>
 
         <p className="text-pretty">
