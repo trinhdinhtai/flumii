@@ -10,6 +10,12 @@ Người dùng có tài khoản, học từ vựng trong ứng dụng. Đối t�
 
 _Tránh_: người dùng, user.
 
+## Visitor (Khách)
+
+Người đang dùng Flumii mà chưa đăng nhập, kể cả **Learner** đã đăng xuất. Visitor đọc được các trang công khai, gồm lộ trình ngữ pháp và mọi **Grammar Lesson** đã đăng, nhưng không có tiến độ hay điểm, và phải đăng nhập mới làm được **Grammar Exercise** (ADR 0019).
+
+_Tránh_: người dùng, guest.
+
 ## Friendship (Bạn bè)
 
 Quan hệ hai chiều giữa hai **Learner**: A là bạn của B thì B cũng là bạn của A. Friendship ra đời khi một **Friend Request** được chấp nhận và mất khi một trong hai bên huỷ kết bạn; bên kia không được báo.
@@ -292,6 +298,14 @@ _Tránh_: Luyện lại (tên của **Practice**).
 
 Một quy tắc tiếng Anh nhỏ, học riêng được, ví dụ câu bị động hay câu hỏi đuôi. Các Grammar Point nằm trong một danh mục chung, mỗi điểm có một tên duy nhất. Một Grammar Point có thể chưa có **Grammar Lesson** nào dạy, hoặc có nhiều bài ở các trình độ khác nhau.
 
+## Grammar Group (Nhóm ngữ pháp)
+
+Nhóm các **Grammar Point** cùng loại, để tìm bài theo chủ điểm thay vì theo trình độ. Đây là danh sách cố định, theo thứ tự: Các thì; Câu điều kiện và câu ước; Mệnh đề và câu phức; Động từ và động từ khuyết thiếu; Danh từ, đại từ và mạo từ; Tính từ, trạng từ và so sánh; Giới từ; Cấu trúc câu và nhấn mạnh. **Operator** không thêm hay sửa. Mỗi Grammar Point thuộc đúng một Grammar Group. **Grammar Lesson** dạy các điểm thuộc nhiều nhóm thì hiện ở từng nhóm đó.
+
+Grammar Group khác nhóm điểm dễ nhầm của **Mixed Grammar Run**, vốn có thể gộp các điểm từ nhiều Grammar Group.
+
+_Tránh_: Topic, Vocabulary Topic (là chủ đề của bài đọc và bộ từ).
+
 ## Grammar Lesson (Bài ngữ pháp)
 
 Một bài học về một **Grammar Point**, hoặc vài Grammar Point gần nhau như câu điều kiện loại 1 và loại 2, ở một trình độ CEFR (A1, A2…), ví dụ "Câu bị động cơ bản" ở A2. Cùng một điểm ngữ pháp mà học ở nhiều trình độ thì là nhiều Grammar Lesson khác nhau. Mỗi bài gồm phần giải thích bằng tiếng Việt, các câu ví dụ có bản dịch và audio, và một ngân hàng câu bài tập (**Grammar Exercise**) để luyện.
@@ -302,7 +316,7 @@ Bài **đã luyện** khi Learner đã có lượt xong nhưng chưa lượt nà
 
 Bài **đã biết** khi Learner chưa hoàn thành bài nhưng đã chứng tỏ mình biết qua **Placement Test**. Bài đã biết không có điểm; Learner vẫn luyện được, và đạt từ 70% thì bài thành hoàn thành. Cả bài hoàn thành và bài đã biết đều tính vào tiến độ của trình độ. Learner không tự đánh dấu đã biết.
 
-Các Grammar Lesson được sắp thành một lộ trình chung, dùng cho mọi **Learner** và không chia theo **Course** hay kỳ thi. Trong mỗi trình độ, bài đi theo thứ tự **Operator** đặt, nhưng Learner mở được bài nào cũng được, không phải học bài trước. Operator tự đặt tên bài, chọn Grammar Point bài dạy, soạn và đăng Grammar Lesson; bài chỉ đăng được khi mọi câu ví dụ có audio giọng Anh và giọng Mỹ, và ngân hàng có đủ câu cho một lượt đầu tiên. Grammar Lesson ở trạng thái nháp thì Learner không thấy; bài đã ẩn thì không còn hiện trong lộ trình, nhưng kết quả cũ của Learner vẫn giữ. Grammar Lesson không tạo **Card** (ADR 0013).
+Các Grammar Lesson được sắp thành một lộ trình chung, dùng cho mọi **Learner** và không chia theo **Course** hay kỳ thi. Trong mỗi trình độ, bài đi theo thứ tự **Operator** đặt, nhưng Learner mở được bài nào cũng được, không phải học bài trước. Operator tự đặt tên bài, chọn Grammar Point bài dạy, soạn và đăng Grammar Lesson; bài chỉ đăng được khi mọi câu ví dụ có audio giọng Anh và giọng Mỹ, và ngân hàng có đủ câu cho một lượt đầu tiên. **Visitor** cũng đọc được mọi bài đã đăng. Grammar Lesson ở trạng thái nháp thì Learner và Visitor không thấy; bài đã ẩn thì không còn hiện trong lộ trình, nhưng kết quả cũ của Learner vẫn giữ. Grammar Lesson không tạo **Card** (ADR 0013).
 
 _Tránh_: gọi tắt là Lesson (dễ lẫn với bài trong **Learn Session** và **Dictation Lesson**).
 
