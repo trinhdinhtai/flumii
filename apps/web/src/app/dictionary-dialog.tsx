@@ -36,7 +36,14 @@ export function DictionaryProvider({
   canDraftWords: boolean;
 }) {
   const [open, setOpen] = useState(false);
+  // The list the Dictionary was opened from, where a Word written goes first.
+  const [fromList, setFromList] = useState<string | undefined>();
   const touch = useTouchLayout();
+
+  const openDictionary = useCallback((listId?: string) => {
+    setFromList(listId);
+    setOpen(true);
+  }, []);
 
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
@@ -44,15 +51,15 @@ export function DictionaryProvider({
       if (event.shiftKey || event.altKey) return;
       event.preventDefault();
       // One dialog at a time, this one included.
-      if (!document.querySelector("[role=dialog], [role=alertdialog]")) setOpen(true);
+      if (!document.querySelector("[role=dialog], [role=alertdialog]")) openDictionary();
     }
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, []);
+  }, [openDictionary]);
 
   return (
     <NewWordProvider canDraftWords={canDraftWords}>
-      <DictionaryContext value={{ openDictionary: () => setOpen(true) }}>{children}</DictionaryContext>
+      <DictionaryContext value={{ openDictionary }}>{children}</DictionaryContext>
       {touch ? (
         <Drawer open={open} onOpenChange={setOpen} showSwipeHandle>
           {/* Else iOS scrolls the page to show the box, and the box with it off the top. */}
@@ -63,7 +70,11 @@ export function DictionaryProvider({
               </DrawerHeader>
               {/* One height, so the box stays put; over a keyboard the list gives way. */}
               <div className="flex h-[78dvh] min-h-0 flex-col px-2">
-                <Dictionary onLeave={() => setOpen(false)} listClassName="max-h-none min-h-0 flex-1" />
+                <Dictionary
+                  listId={fromList}
+                  onLeave={() => setOpen(false)}
+                  listClassName="max-h-none min-h-0 flex-1"
+                />
               </div>
             </DrawerContent>
           </DrawerVirtualKeyboardProvider>
@@ -76,7 +87,11 @@ export function DictionaryProvider({
           description="Gõ từ tiếng Anh để tìm kiếm và lưu vào sổ tay."
           className="top-[12vh] sm:max-w-2xl"
         >
-          <Dictionary onLeave={() => setOpen(false)} listClassName="max-h-[min(32rem,64vh)]" />
+          <Dictionary
+            listId={fromList}
+            onLeave={() => setOpen(false)}
+            listClassName="max-h-[min(32rem,64vh)]"
+          />
         </CommandDialog>
       )}
     </NewWordProvider>
@@ -85,7 +100,9 @@ export function DictionaryProvider({
 
 /** Opens the Dictionary: as a search box where the header has room, else as an icon. */
 export function DictionaryButton({ compact = false }: { compact?: boolean }) {
-  const open = useOpenDictionary();
+  const openDictionary = useOpenDictionary();
+  // Not opened from a list; and a click's event is no list id.
+  const open = () => openDictionary();
   return (
     <>
       {!compact && (
@@ -124,9 +141,18 @@ export function DictionaryButton({ compact = false }: { compact?: boolean }) {
 
 /**
  * The search, each Word it finds with a menu to save it to any Word List.
- * Calls `onLeave` as the form for a new Word takes its place.
+ * Calls `onLeave` as the form for a new Word, `listId` picked first, takes
+ * its place.
  */
-function Dictionary({ onLeave, listClassName }: { onLeave: () => void; listClassName?: string }) {
+function Dictionary({
+  listId,
+  onLeave,
+  listClassName,
+}: {
+  listId?: string;
+  onLeave: () => void;
+  listClassName?: string;
+}) {
   const { lists, reload } = useWordLists();
   const { addWord, canDraftWords } = useNewWord();
 
@@ -143,7 +169,7 @@ function Dictionary({ onLeave, listClassName }: { onLeave: () => void; listClass
       onAddWord={(term, draft) => {
         // One dialog at a time.
         onLeave();
-        addWord({ term, draft });
+        addWord({ term, draft, listId });
       }}
       canDraft={canDraftWords}
     />
