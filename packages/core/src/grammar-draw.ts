@@ -22,11 +22,11 @@ type Counts = readonly [number, number, number];
 /** What drawing needs to know of a Grammar Exercise. */
 type Drawable = { id: string; kind: string; difficulty: GrammarExerciseDifficulty };
 
-/** What a Learner has done of a lesson: its exercises they have met, and when last. */
+/** What a Learner has done, for a new run of a lesson or of a group of Grammar Points to be drawn by. */
 export type GrammarRunHistory = {
   /** Whether they have completed no run of it yet. */
   first: boolean;
-  /** When they last met each exercise, by id; those never met are left out. */
+  /** When they last met each exercise in a run of any kind, by id; those never met are left out. */
   metAt: ReadonlyMap<string, Date>;
   /** The exercises of their latest completed run. */
   previous: ReadonlySet<string>;

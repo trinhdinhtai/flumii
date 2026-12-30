@@ -1,5 +1,5 @@
 import { randomInt } from "node:crypto";
-import { and, asc, count, eq, inArray, isNotNull, isNull, sql, type SQL } from "drizzle-orm";
+import { and, asc, count, eq, inArray, isNotNull, isNull, sql } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import {
@@ -14,7 +14,7 @@ import {
 } from "./grammar-answer";
 import { isPassingScore } from "./grammar-pass";
 import { drawExercises, type GrammarRunHistory } from "./grammar-draw";
-import { startReviewOver } from "./grammar-review";
+import { lockLearner, startReviewOver } from "./grammar-review";
 import { grammarRunXp } from "./xp-rules";
 
 /** A Learner's Grammar Run not completed yet, with the exercises it began with, in order. */
@@ -66,7 +66,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
           .where(and(eq(schema.grammarLesson.slug, slug), eq(schema.grammarLesson.state, "published")))
           .for("share");
         if (!lesson) return null;
-        const underWay = await readUnfinishedRun(tx, isRunOf(learnerId, lesson.id));
+        const underWay = await readUnfinishedRun(tx, learnerId, { lessonId: lesson.id });
         if (underWay) return underWay;
 
         const bank = await tx
@@ -81,7 +81,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         const exercises = drawExercises(bank, await readHistory(tx, learnerId, { lessonId: lesson.id }), random);
         if (exercises.length === 0) return null;
         await beginRun(tx, { learnerId, lessonId: lesson.id, startedAt: clock.now() }, exercises);
-        return readUnfinishedRun(tx, isRunOf(learnerId, lesson.id));
+        return readUnfinishedRun(tx, learnerId, { lessonId: lesson.id });
       });
       if (!run) return null;
       const answers = await readRunAnswers(db, run.id);
@@ -110,11 +110,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
     ): Promise<GrammarAnswerResult | null> {
       return db.transaction(async (tx) => {
         // Locked like the other actions that award XP, so none races the XP conversion.
-        const [learner] = await tx
-          .select({ id: schema.learner.id, timezone: schema.learner.timezone })
-          .from(schema.learner)
-          .where(eq(schema.learner.id, learnerId))
-          .for("update");
+        const { timezone } = await lockLearner(tx, learnerId);
         // Locked so answers given at once, from two devices too, complete it once.
         const [run] = await tx
           .select({
@@ -132,7 +128,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         if (!run) throw new GrammarRunCancelledError();
         if (run.state !== "published") return null;
         const now = clock.now();
-        const { answered, score } = await answerInRun(tx, learner, { id: runId, ...run }, exerciseId, answer, now);
+        const { answered, score } = await answerInRun(tx, { id: learnerId, timezone }, { id: runId, ...run }, exerciseId, answer, now);
         if (!score) return { ...answered, completed: null };
         const completedBefore = await tx
           .select({ passed: schema.grammarRun.passed })
@@ -248,8 +244,11 @@ async function readRunExercises(db: Db, ids: string[]) {
   return ids.flatMap((id) => byId.get(id) ?? []);
 }
 
-/** The run not completed of those `which` tells, with its exercises in order; null when there is none. */
-export async function readUnfinishedRun(db: Db, which: SQL | undefined) {
+/** What a run is of: a lesson, or a group of Grammar Points by its code. */
+type RunSubject = { lessonId: string } | { mix: string };
+
+/** The Learner's run of `of` not completed, with its exercises in order; null when they have none. */
+export async function readUnfinishedRun(db: Db, learnerId: string, of: RunSubject) {
   const [run] = await db
     .select({
       id: schema.grammarRun.id,
@@ -257,24 +256,18 @@ export async function readUnfinishedRun(db: Db, which: SQL | undefined) {
       shuffles: schema.grammarRun.shuffles,
     })
     .from(schema.grammarRun)
-    .where(and(which, isNull(schema.grammarRun.completedAt)));
+    .where(
+      and(
+        eq(schema.grammarRun.learnerId, learnerId),
+        "mix" in of ? eq(schema.grammarRun.mix, of.mix) : eq(schema.grammarRun.lessonId, of.lessonId),
+        isNull(schema.grammarRun.completedAt),
+      ),
+    );
   return run ? { ...run, exercises: await readRunExercises(db, run.exerciseIds) } : null;
 }
 
-/** Whether a run is one of the Learner's of the lesson `lessonId`. */
-function isRunOf(learnerId: string, lessonId: string) {
-  return and(eq(schema.grammarRun.learnerId, learnerId), eq(schema.grammarRun.lessonId, lessonId));
-}
-
-/**
- * What the Learner's completed runs tell of the exercises they have met, in
- * any run, for a new one of the lesson or the group of Grammar Points `of`.
- */
-export async function readHistory(
-  db: Db,
-  learnerId: string,
-  of: { lessonId: string } | { mix: string },
-): Promise<GrammarRunHistory> {
+/** What the Learner's completed runs tell of the exercises they have met, in any run, for a new one of `of`. */
+export async function readHistory(db: Db, learnerId: string, of: RunSubject): Promise<GrammarRunHistory> {
   const runs = await db
     .select({
       lessonId: schema.grammarRun.lessonId,

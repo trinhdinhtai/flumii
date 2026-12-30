@@ -52,7 +52,8 @@ export function dictationRunXp({ typed, typedRight }: { typed: number; typedRigh
 /**
  * The XP for a completed Grammar Run: for each exercise answered, and
  * more for each answered right, whether the run passes or not. `redo` when
- * the Learner had completed a run of the lesson before.
+ * the Learner had completed a run of the lesson before, and for every Mixed
+ * Grammar Run, which is made of what lessons already teach.
  */
 export function grammarRunXp({ right, total }: GrammarScore, redo: boolean): number {
   const xp = total * XP_PER_GRAMMAR_EXERCISE + right * XP_PER_GRAMMAR_EXERCISE_RIGHT;
