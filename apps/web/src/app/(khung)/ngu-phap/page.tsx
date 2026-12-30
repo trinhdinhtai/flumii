@@ -8,6 +8,7 @@ import { requireLearner } from "@/server/session";
 import { cn } from "@/lib/utils";
 import { LessonPath } from "./lesson-path";
 import { LINK_CARD } from "./link-card";
+import { EmptyPath, PathHeader } from "./path-header";
 
 export const metadata: Metadata = { title: "Ngữ pháp · Flumii" };
 
@@ -37,13 +38,7 @@ async function GrammarPath() {
 
   return (
     <>
-      <header className="flex max-w-2xl flex-col gap-3">
-        <h1 className="text-3xl font-semibold tracking-tight text-balance">Ngữ pháp</h1>
-        <p className="text-muted-foreground text-pretty">
-          Mọi cấu trúc bạn sẽ gặp trong tiếng Anh thực tế, từ cơ bản đến nâng cao — có công thức, câu ví dụ và bài tập
-          chấm ngay.
-        </p>
-      </header>
+      <PathHeader />
 
       {(due > 0 || mixes.length > 0) && (
         <div className="grid max-w-5xl gap-3 lg:grid-cols-2">
@@ -66,13 +61,7 @@ async function GrammarPath() {
         </div>
       )}
 
-      {path.length === 0 ? (
-        <p className="rounded-2xl bg-card p-6 text-muted-foreground ring-1 ring-foreground/10">
-          Chưa có bài ngữ pháp nào. Bài mới sẽ hiện ở đây khi được đăng.
-        </p>
-      ) : (
-        <LessonPath path={path} tests={tests} />
-      )}
+      {path.length === 0 ? <EmptyPath /> : <LessonPath path={path} tests={tests} />}
     </>
   );
 }

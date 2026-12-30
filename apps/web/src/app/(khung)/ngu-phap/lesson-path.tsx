@@ -12,7 +12,7 @@ import type { GrammarPathLevel, PlacementTestOffer } from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { LEVEL_NAMES } from "./labels";
 import { LevelNav } from "./level-nav";
-import { searchPath, type FoundLevel, type NumberedLesson } from "./path-search";
+import { searchPath, type FoundLevel, type NumberedLesson, type PathLesson } from "./path-search";
 
 /** The anchor of a level's part of the path, which the level map links to. */
 function levelId(level: string) {
@@ -27,9 +27,10 @@ function levelId(level: string) {
  * it. The box keeps only the lessons that match, as the Learner
  * types: the whole path is already here, so nothing is asked of the server.
  * The term is the `tim` of the address, so a reload or Back keeps it. Each
- * level offers its Placement Test, of `tests`, but while searching for a lesson.
+ * level offers its Placement Test, of `tests`, but while searching for a lesson;
+ * a Visitor is offered none.
  */
-export function LessonPath({ path, tests }: { path: GrammarPathLevel[]; tests: PlacementTestOffer[] }) {
+export function LessonPath({ path, tests = [] }: { path: GrammarPathLevel<PathLesson>[]; tests?: PlacementTestOffer[] }) {
   const [term, setTerm] = useQueryState("tim", parseAsString.withDefault(""));
   const box = useRef<HTMLInputElement>(null);
   const levels = useMemo(() => searchPath(path, term), [path, term]);
@@ -42,8 +43,10 @@ export function LessonPath({ path, tests }: { path: GrammarPathLevel[]; tests: P
           level,
           name: LEVEL_NAMES[level],
           count: lessons.length,
-          // Done again or not, a lesson completed or known once stays done.
-          done: lessons.filter(({ completed, known }) => completed || known).length,
+          // Done again or not, a lesson completed or known once stays done. A Visitor has nothing to count.
+          done: lessons.some(({ status }) => status)
+            ? lessons.filter(({ completed, known }) => completed || known).length
+            : null,
         })),
     [path, levels],
   );
@@ -226,11 +229,11 @@ function LevelPart({
 /** What the path calls where a Learner is with a lesson they have begun. */
 const STATUS_LABELS = { "in-progress": "Đang làm", practiced: "Đã luyện", completed: "Hoàn thành" };
 
-/** What the path says of how a Learner stands with a lesson; null when they have not begun it and are not known to know it. */
+/** What the path says of how a Learner stands with a lesson; null when they have not begun it and are not known to know it, or are a Visitor. */
 function standingLabel({ status, completed, known }: NumberedLesson): string | null {
   if (completed && status === "in-progress") return "Hoàn thành · đang làm lại";
   if (known) return status === "in-progress" ? "Đã biết, đang làm" : "Đã biết";
-  return status === "not-started" ? null : STATUS_LABELS[status];
+  return !status || status === "not-started" ? null : STATUS_LABELS[status];
 }
 
 /**
