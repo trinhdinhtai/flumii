@@ -12,7 +12,10 @@ import {
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
+import { Progress } from "@/components/ui/progress";
 import type { Progress as LearnerProgress, Xp } from "@flumii/core";
+import { xpLevelOf } from "@flumii/core/xp-level";
+import { count } from "@/lib/count";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { PageSkeleton } from "@/components/loading";
@@ -47,8 +50,8 @@ async function Today() {
       </h1>
 
       {/*
-        DOM order is the phone order (today, then the Streak, then the rest);
-        from lg the Streak moves to a column on the right.
+        DOM order is the phone order (today, then the Streak and Cấp, then the
+        rest); from lg those two move to a column on the right.
       */}
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start lg:gap-x-8 lg:gap-y-10">
         <div className="lg:col-start-1">
@@ -64,6 +67,7 @@ async function Today() {
           className="flex flex-col gap-4 lg:col-start-2 lg:row-span-3 lg:row-start-1"
         >
           <Streak progress={progress} xp={xp} />
+          <XpLevel totalXp={xp.total} />
         </aside>
 
         <div className="lg:col-start-1">
@@ -147,9 +151,30 @@ function XpStat({ label, xp }: { label: string; xp: number }) {
       <dt className="text-sm text-muted-foreground">{label}</dt>
       <dd className="flex items-center gap-1.5 font-semibold tabular-nums">
         <Leaf aria-hidden className="size-4 text-primary" />
-        {xp} lá
+        {count(xp)} lá
       </dd>
     </div>
+  );
+}
+
+/** The Learner's XP Level (Cấp), and how far they are toward the next. */
+function XpLevel({ totalXp }: { totalXp: number }) {
+  const { xpLevel, earned, needed, missing } = xpLevelOf(totalXp);
+  return (
+    <section aria-labelledby="cap" className={`${panel} flex flex-col gap-3 p-5`}>
+      <h2 id="cap" className="font-semibold tabular-nums">
+        Cấp {xpLevel}
+      </h2>
+      <Progress
+        value={earned}
+        max={needed}
+        aria-label={`Tiến độ lên Cấp ${xpLevel + 1}`}
+        aria-valuetext={`${count(earned)}/${count(needed)} lá`}
+      />
+      <p className="text-sm text-muted-foreground tabular-nums">
+        Còn {count(missing)} lá nữa lên Cấp {xpLevel + 1}
+      </p>
+    </section>
   );
 }
 
