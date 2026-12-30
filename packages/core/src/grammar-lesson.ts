@@ -855,11 +855,11 @@ async function writeExercises(db: Db, lessonId: string, exercises: GrammarExerci
   if (cancelling.length > 0) {
     // Gone first, so no Learner answers an exercise about to go. Completed runs keep
     // their score on the run, while their answers go with the exercises.
+    // Mixed Grammar Runs have exercises of the lesson too, so not only its own runs go.
     await db
       .delete(schema.grammarRun)
       .where(
         and(
-          eq(schema.grammarRun.lessonId, lessonId),
           isNull(schema.grammarRun.completedAt),
           arrayOverlaps(schema.grammarRun.exerciseIds, cancelling),
         ),

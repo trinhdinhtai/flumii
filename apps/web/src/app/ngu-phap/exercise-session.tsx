@@ -38,6 +38,9 @@ type ClozeExercise = Extract<GrammarExerciseToDo, { kind: "cloze" }>;
 type JudgeExercise = Extract<GrammarExerciseToDo, { kind: "judge" }>;
 type MatchingExercise = Extract<GrammarExerciseToDo, { kind: "matching" }>;
 
+/** An exercise of a session, with the name of the Grammar Point it is about, told once answered where that is not known beforehand. */
+type SessionExercise = GrammarExerciseToDo & { point?: string | null };
+
 /**
  * Grammar Exercises done one at a time, from the first not answered. Each
  * is answered once, checked only when the Learner says so, then shows and
@@ -53,17 +56,17 @@ export function ExerciseSession({
   onAnswer,
   children,
 }: {
-  exercises: GrammarExerciseToDo[];
+  exercises: SessionExercise[];
   backHref: string;
   /** What the way out says to screen readers. */
   exitLabel: string;
   deckName: string;
   modeName: string;
-  /** Saves an answer, and tells how it went or why it was not saved. */
+  /** Saves an answer, and tells how it went, with the exercise's Grammar Point if it is to be shown, or why it was not saved. */
   onAnswer: (
     exerciseId: string,
     answer: GrammarAnswer,
-  ) => Promise<{ ok: true; answered: GrammarAnswered } | { ok: false; error: string }>;
+  ) => Promise<{ ok: true; answered: GrammarAnswered; point?: string | null } | { ok: false; error: string }>;
   children: (right: number) => ReactNode;
 }) {
   const [exercises, setExercises] = useState(begun);
@@ -73,7 +76,7 @@ export function ExerciseSession({
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
   const total = exercises.length;
-  const exercise = exercises[at] as GrammarExerciseToDo | undefined;
+  const exercise = exercises[at] as SessionExercise | undefined;
 
   const answer = (given: GrammarAnswer) => {
     if (!exercise || exercise.answered || pending) return;
@@ -85,9 +88,9 @@ export function ExerciseSession({
         setError(saved.error);
         return;
       }
-      const { answered } = saved;
+      const { answered, point } = saved;
       playFeedback(answered.right ? "right" : "wrong");
-      setExercises((all) => all.map((other) => (other.id === exercise.id ? withAnswer(other, answered) : other)));
+      setExercises((all) => all.map((other) => (other.id === exercise.id ? { ...withAnswer(other, answered), point } : other)));
     });
   };
 
@@ -145,7 +148,7 @@ function ExerciseView({
   onAnswer,
   onNext,
 }: {
-  exercise: GrammarExerciseToDo;
+  exercise: SessionExercise;
   pending: boolean;
   error: string | null;
   last: boolean;
@@ -241,6 +244,11 @@ function ExerciseView({
           <Feedback answered={exercise.answered} details={<PairResults answered={exercise.answered} />}>
             {matchingVerdict(exercise.answered)}
           </Feedback>
+        )}
+        {answered && exercise.point && (
+          <p className="text-sm text-muted-foreground">
+            Điểm ngữ pháp: <span className="font-medium text-foreground">{exercise.point}</span>
+          </p>
         )}
       </div>
 

@@ -22,11 +22,11 @@ type Counts = readonly [number, number, number];
 /** What drawing needs to know of a Grammar Exercise. */
 type Drawable = { id: string; kind: string; difficulty: GrammarExerciseDifficulty };
 
-/** What a Learner has done of a lesson: its exercises they have met, and when last. */
+/** What a Learner has done, for a new run of a lesson or of a group of Grammar Points to be drawn by. */
 export type GrammarRunHistory = {
   /** Whether they have completed no run of it yet. */
   first: boolean;
-  /** When they last met each exercise, by id; those never met are left out. */
+  /** When they last met each exercise in a run of any kind, by id; those never met are left out. */
   metAt: ReadonlyMap<string, Date>;
   /** The exercises of their latest completed run. */
   previous: ReadonlySet<string>;
@@ -76,6 +76,55 @@ export function drawExercises<E extends Drawable>(
     if (drawn && drawn.filter(({ id }) => previous.has(id)).length === repeats) return easiestFirst(drawn, random);
   }
   return easiestFirst(pool, random);
+}
+
+/** The easiest a Grammar Exercise of a Mixed Grammar Run may be. */
+export const MIXED_RUN_MIN_DIFFICULTY = 2;
+
+/**
+ * The exercises of a new Mixed Grammar Run, easiest first: RUN_EXERCISES
+ * drawn from `banks`, one of each Grammar Point, or all when there are
+ * fewer. The points take turns, in a random order, so each has as many as
+ * the others while its bank lasts. At its turn a point gives one not in the
+ * `previous` run if it can, then one of a kind drawn less than KIND_CAP
+ * times, then one never met, or met longest ago. `random` gives numbers
+ * from 0 up to 1.
+ */
+export function drawMixedExercises<E extends Drawable>(
+  banks: readonly (readonly E[])[],
+  { metAt, previous }: Pick<GrammarRunHistory, "metAt" | "previous">,
+  random: () => number,
+): E[] {
+  // Shuffled first, so that sorting leaves those alike in all the rest in a random order.
+  const left = shuffled(banks, random).map((bank) => shuffled(bank, random));
+  const drawn: E[] = [];
+  const rank = ({ id, kind }: E) => [
+    Number(previous.has(id)),
+    Number(drawn.filter((other) => other.kind === kind).length >= KIND_CAP),
+    metAt.get(id)?.getTime() ?? 0,
+  ];
+  while (drawn.length < RUN_EXERCISES && left.some((bank) => bank.length > 0)) {
+    for (const bank of left) {
+      if (bank.length === 0 || drawn.length === RUN_EXERCISES) continue;
+      bank.sort((a, b) => compareRanks(rank(a), rank(b)));
+      drawn.push(bank.shift()!);
+    }
+  }
+  return easiestFirst(drawn, random);
+}
+
+/** Orders two ranks by the first number they differ in. */
+function compareRanks(a: number[], b: number[]): number {
+  const at = a.findIndex((value, i) => value !== b[i]);
+  return at === -1 ? 0 : a[at] - b[at];
+}
+
+/** `items` in a random order. */
+function shuffled<T>(items: readonly T[], random: () => number): T[] {
+  return items
+    .map((item) => ({ item, at: random() }))
+    .sort((a, b) => a.at - b.at)
+    .map(({ item }) => item);
 }
 
 type Candidate<E> = { exercise: E; /** The less, the sooner it is drawn. */ cost: number };

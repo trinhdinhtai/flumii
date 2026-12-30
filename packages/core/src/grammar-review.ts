@@ -192,7 +192,7 @@ export async function startReviewOver(
 }
 
 /** The Learner, locked until the transaction ends. */
-async function lockLearner(db: Db, learnerId: string) {
+export async function lockLearner(db: Db, learnerId: string) {
   const [learner] = await db
     .select({ timezone: schema.learner.timezone })
     .from(schema.learner)
