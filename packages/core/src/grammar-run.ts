@@ -12,6 +12,7 @@ import {
   type GrammarExerciseToDo,
   type GrammarExerciseToMark,
 } from "./grammar-answer";
+import type { GrammarLevel } from "./grammar-lesson";
 import { isPassingScore } from "./grammar-pass";
 import { drawExercises, type GrammarRunHistory } from "./grammar-draw";
 import { lockLearner, startReviewOver } from "./grammar-review";
@@ -164,7 +165,7 @@ type RunToAnswer = { id: string } & Pick<typeof schema.grammarRun.$inferSelect, 
  */
 export async function beginRun(
   db: Db,
-  run: Pick<typeof schema.grammarRun.$inferInsert, "learnerId" | "lessonId" | "mix" | "startedAt">,
+  run: Pick<typeof schema.grammarRun.$inferInsert, "learnerId" | "lessonId" | "mix" | "level" | "startedAt">,
   exercises: readonly Pick<GrammarExerciseToMark, "id" | "data">[],
 ) {
   await db
@@ -243,8 +244,15 @@ async function readRunExercises(db: Db, ids: string[]) {
   return ids.flatMap((id) => byId.get(id) ?? []);
 }
 
-/** What a run is of: a lesson, or a group of Grammar Points by its code. */
-type RunSubject = { lessonId: string } | { mix: string };
+/** What a run is of: a lesson, a group of Grammar Points by its code, or, for a Placement Test, a level. */
+type RunSubject = { lessonId: string } | { mix: string } | { level: GrammarLevel };
+
+/** Whether a run is of `of`. */
+function isRunOf(of: RunSubject) {
+  if ("mix" in of) return eq(schema.grammarRun.mix, of.mix);
+  if ("level" in of) return eq(schema.grammarRun.level, of.level);
+  return eq(schema.grammarRun.lessonId, of.lessonId);
+}
 
 /** The Learner's run of `of` not completed, with its exercises in order; null when they have none. */
 export async function readUnfinishedRun(db: Db, learnerId: string, of: RunSubject) {
@@ -258,7 +266,7 @@ export async function readUnfinishedRun(db: Db, learnerId: string, of: RunSubjec
     .where(
       and(
         eq(schema.grammarRun.learnerId, learnerId),
-        "mix" in of ? eq(schema.grammarRun.mix, of.mix) : eq(schema.grammarRun.lessonId, of.lessonId),
+        isRunOf(of),
         isNull(schema.grammarRun.completedAt),
       ),
     );
@@ -269,15 +277,14 @@ export async function readUnfinishedRun(db: Db, learnerId: string, of: RunSubjec
 export async function readHistory(db: Db, learnerId: string, of: RunSubject): Promise<GrammarRunHistory> {
   const runs = await db
     .select({
-      lessonId: schema.grammarRun.lessonId,
-      mix: schema.grammarRun.mix,
+      own: sql<boolean>`${isRunOf(of)} is true`,
       exerciseIds: schema.grammarRun.exerciseIds,
       completedAt: schema.grammarRun.completedAt,
     })
     .from(schema.grammarRun)
     .where(and(eq(schema.grammarRun.learnerId, learnerId), isNotNull(schema.grammarRun.completedAt)))
     .orderBy(asc(schema.grammarRun.completedAt));
-  const own = runs.filter((run) => ("mix" in of ? run.mix === of.mix : run.lessonId === of.lessonId));
+  const own = runs.filter((run) => run.own);
   return {
     first: own.length === 0,
     // Oldest first, so the last time an exercise was met is the one kept.
@@ -328,7 +335,7 @@ export async function readGrammarStandings(db: Db, learnerId: string): Promise<M
       answers: count(schema.grammarAnswer.exerciseId),
     })
     .from(schema.grammarRun)
-    // Leaves out Mixed Grammar Runs, which are of no lesson.
+    // Leaves out Mixed Grammar Runs and Placement Tests, which are of no lesson.
     .innerJoin(schema.grammarLesson, eq(schema.grammarLesson.id, schema.grammarRun.lessonId))
     .leftJoin(schema.grammarAnswer, eq(schema.grammarAnswer.runId, schema.grammarRun.id))
     .where(eq(schema.grammarRun.learnerId, learnerId))

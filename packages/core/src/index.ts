@@ -15,6 +15,7 @@ import { friendships } from "./friendship";
 import { grammar } from "./grammar";
 import { grammarImport } from "./grammar-import";
 import { mixedGrammarRuns } from "./grammar-mixed-run";
+import { placementTests } from "./grammar-placement";
 import { grammarReviews } from "./grammar-review";
 import { grammarRuns } from "./grammar-run";
 import { learnSessions } from "./learn-session";
@@ -85,6 +86,7 @@ export function createCore(deps: CoreDeps) {
     ...grammarImport(deps),
     ...grammarRuns({ db, clock }),
     ...mixedGrammarRuns({ db, clock }),
+    ...placementTests({ db, clock }),
     ...grammarReviews({ db, clock }),
     ...learnSessions({ db, clock }),
     ...notifications({ db, clock }),
@@ -483,6 +485,12 @@ export type {
   MixedGrammarRunCompleted,
   MixedGrammarRunToDo,
 } from "./grammar-mixed-run";
+export type {
+  PlacementTestAnswerResult,
+  PlacementTestCompleted,
+  PlacementTestOffer,
+  PlacementTestToDo,
+} from "./grammar-placement";
 export { GrammarReviewStaleError } from "./grammar-review";
 export type { GrammarExerciseToReview, GrammarReviewResult, GrammarReviewToDo } from "./grammar-review";
 export type {

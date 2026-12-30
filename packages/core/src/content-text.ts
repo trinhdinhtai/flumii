@@ -30,9 +30,19 @@ export function tidyTitle(title: string): string {
  * /tu-vung/so-tay or /tu-vung/on-tap beside /tu-vung/[khoa-hoc], so no
  * Course or Deck may take them. cua-toi, the old path of /tu-vung/so-tay,
  * and tu-dien, where Từ điển was, stay taken for their redirects.
- * /ngu-phap/on-cau-sai and /ngu-phap/on-tap-tron are beside /ngu-phap/[bai].
+ * /ngu-phap/on-cau-sai, /ngu-phap/on-tap-tron and /ngu-phap/kiem-tra-dau-vao
+ * are beside /ngu-phap/[bai].
  */
-export const RESERVED_SLUGS = new Set(["moi", "so-tay", "tu-dien", "cua-toi", "on-tap", "on-cau-sai", "on-tap-tron"]);
+export const RESERVED_SLUGS = new Set([
+  "moi",
+  "so-tay",
+  "tu-dien",
+  "cua-toi",
+  "on-tap",
+  "on-cau-sai",
+  "on-tap-tron",
+  "kiem-tra-dau-vao",
+]);
 
 /**
  * `text` as an unaccented slug of lowercase letters, digits and dashes, as
