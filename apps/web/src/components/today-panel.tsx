@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { ChevronRight, CircleCheck, Play, RotateCcw, type LucideIcon } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
+import { count } from "@/lib/count";
 import { cn } from "@/lib/utils";
 import type { DeckInProgress, Progress as LearnerProgress } from "@flumii/core";
 import { learnPath, levelLabel } from "@/app/tu-vung-labels";
@@ -87,11 +88,6 @@ export function TodayPanel({
       <CardStates progress={progress} />
     </section>
   );
-}
-
-/** A count as Vietnamese write it: 1.204. */
-function count(n: number) {
-  return n.toLocaleString("vi-VN");
 }
 
 function Figure({ label, value }: { label: string; value: ReactNode }) {
