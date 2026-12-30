@@ -291,3 +291,58 @@ describe("Answering in a Mixed Grammar Run", () => {
     ).rejects.toThrow(GrammarRunCancelledError);
   });
 });
+
+describe("A Mixed Grammar Run under way when an Operator changes a lesson", () => {
+  it("goes on when exercises are added or moved, or one it does not have is removed", async () => {
+    const { start, lessons } = await underWay();
+    const run = await start();
+    const asked = new Set(promptsOf(run));
+    await lessons[0].edit((all) => [...gaps("to-be", 3, 9).slice(8), ...all.filter(({ prompt }) => asked.has(prompt) || prompt.startsWith("to-be 1"))]);
+
+    expect(await start()).toEqual(run);
+  });
+
+  it("is cancelled when one of its exercises is removed, and a run of another group is not", async () => {
+    const { core, learnerId, start, lessons, publishPoint } = await underWay();
+    await publishPoint("present-continuous");
+    const run = await start();
+    const other = await start("hien-tai-don-hay-tiep-dien");
+    const gone = run.exercises.find(({ prompt }) => prompt.startsWith("to-be"))!;
+    await lessons[0].edit((all) => all.filter(({ id }) => id !== gone.id));
+
+    await expect(
+      core.answerMixedGrammarExercise(learnerId, run.runId, run.exercises[1].id, answerTo(run.exercises[1], true)),
+    ).rejects.toThrow(GrammarRunCancelledError);
+    const again = await start();
+    expect(again.runId).not.toBe(run.runId);
+    expect(promptsOf(again)).not.toContain(gone.prompt);
+    expect(await start("hien-tai-don-hay-tiep-dien")).toEqual(other);
+  });
+
+  it("is cancelled when the right answer of one of its exercises changes", async () => {
+    const { start, lessons } = await underWay();
+    const run = await start();
+    const changed = run.exercises.find(({ prompt }) => prompt.startsWith("to-be"))!;
+    await lessons[0].edit((all) =>
+      all.map((exercise) => (exercise.id === changed.id && exercise.kind === "gap" ? { ...exercise, answers: ["other"] } : exercise)),
+    );
+
+    expect((await start()).runId).not.toBe(run.runId);
+  });
+
+  it("goes on to its end when a lesson it draws from is hidden", async () => {
+    const { operator, start, finish, lessons } = await underWay();
+    const run = await start();
+    await operator.hideGrammarLesson(lessons[0].id);
+
+    expect(await finish(await start(), 8)).toMatchObject({ right: 8, total: 8 });
+    expect(run.exercises).toHaveLength(8);
+  });
+
+  /** A Learner, and the lessons about to-be and present-simple, in that order. */
+  async function underWay() {
+    const test = await withLearner();
+    const lessons = [await test.publishPoint("to-be"), await test.publishPoint("present-simple")];
+    return { ...test, lessons };
+  }
+});
