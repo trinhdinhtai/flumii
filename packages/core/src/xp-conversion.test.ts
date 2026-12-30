@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { type Direction, MAX_ATTEMPTS, RATINGS } from ".";
 import { createFakeWordAudio, createTestCore, deckFile as deck } from "./testing";
+import { xpLevelOf } from "./xp-level";
 
 // Learners default to Asia/Ho_Chi_Minh (UTC+7). 2026-11-30 is a Monday.
 const mondayMorning = new Date("2026-11-30T01:00:00Z"); // 08:00 in Hà Nội
@@ -194,6 +195,18 @@ describe("converting past learning to lá", () => {
     await core.convertPastXp();
 
     expect(await xp()).toEqual({ today: 0, week: 0, total });
+  });
+
+  it("counts toward the XP Level", async () => {
+    const { core, learnLesson, forgetXp, xp } = await setup(13);
+    await learnLesson(0, 13);
+    await forgetXp();
+    expect(xpLevelOf((await xp()).total).xpLevel).toBe(1);
+
+    await core.convertPastXp();
+
+    // 13 Words at 4 lá each: 52 lá, 2 into Cấp 2.
+    expect(xpLevelOf((await xp()).total)).toMatchObject({ xpLevel: 2, earned: 2 });
   });
 
   it("changes nothing when run again", async () => {
