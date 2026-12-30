@@ -78,7 +78,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
           })
           .from(schema.grammarExercise)
           .where(eq(schema.grammarExercise.lessonId, lesson.id));
-        const exercises = drawExercises(bank, await readHistory(tx, learnerId, lesson.id), random);
+        const exercises = drawExercises(bank, await readHistory(tx, learnerId, { lessonId: lesson.id }), random);
         if (exercises.length === 0) return null;
         await beginRun(tx, { learnerId, lessonId: lesson.id, startedAt: clock.now() }, exercises);
         return readUnfinishedRun(tx, isRunOf(learnerId, lesson.id));
@@ -266,24 +266,31 @@ function isRunOf(learnerId: string, lessonId: string) {
   return and(eq(schema.grammarRun.learnerId, learnerId), eq(schema.grammarRun.lessonId, lessonId));
 }
 
-/** What the Learner's completed runs of the lesson `lessonId` tell of the exercises they have met. */
-async function readHistory(db: Db, learnerId: string, lessonId: string): Promise<GrammarRunHistory> {
+/**
+ * What the Learner's completed runs tell of the exercises they have met, in
+ * any run, for a new one of the lesson or the group of Grammar Points `of`.
+ */
+export async function readHistory(
+  db: Db,
+  learnerId: string,
+  of: { lessonId: string } | { mix: string },
+): Promise<GrammarRunHistory> {
   const runs = await db
-    .select({ exerciseIds: schema.grammarRun.exerciseIds, completedAt: schema.grammarRun.completedAt })
+    .select({
+      lessonId: schema.grammarRun.lessonId,
+      mix: schema.grammarRun.mix,
+      exerciseIds: schema.grammarRun.exerciseIds,
+      completedAt: schema.grammarRun.completedAt,
+    })
     .from(schema.grammarRun)
-    .where(
-      and(
-        eq(schema.grammarRun.learnerId, learnerId),
-        eq(schema.grammarRun.lessonId, lessonId),
-        isNotNull(schema.grammarRun.completedAt),
-      ),
-    )
+    .where(and(eq(schema.grammarRun.learnerId, learnerId), isNotNull(schema.grammarRun.completedAt)))
     .orderBy(asc(schema.grammarRun.completedAt));
+  const own = runs.filter((run) => ("mix" in of ? run.mix === of.mix : run.lessonId === of.lessonId));
   return {
-    first: runs.length === 0,
+    first: own.length === 0,
     // Oldest first, so the last time an exercise was met is the one kept.
     metAt: new Map(runs.flatMap(({ exerciseIds, completedAt }) => exerciseIds.map((id) => [id, completedAt!]))),
-    previous: new Set(runs.at(-1)?.exerciseIds),
+    previous: new Set(own.at(-1)?.exerciseIds),
   };
 }
 
