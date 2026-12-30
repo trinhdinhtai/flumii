@@ -91,9 +91,15 @@ const wordFields = {
   definitionTranslation: schema.word.definitionTranslation,
 };
 
+/**
+ * Fuzz moves each wait FSRS sets by a few days, so Cards learned together and
+ * rated alike do not all come due on one day. It is drawn from the Card's id
+ * and review count: a preview matches its Rating, and undoing a Rating and
+ * making it again gives the same day.
+ */
 let scheduler: Promise<DefaultScheduler<"FSRS-7">> | undefined;
 function getScheduler() {
-  scheduler ??= DefaultScheduler({ version: "FSRS-7", enableFuzz: false });
+  scheduler ??= DefaultScheduler({ version: "FSRS-7", enableFuzz: true });
   return scheduler;
 }
 
