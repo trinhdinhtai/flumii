@@ -958,14 +958,15 @@ export const grammarExercise = pgTable(
 /**
  * A Grammar Run: one go of a Learner at a Grammar Lesson from its start; or
  * a Mixed Grammar Run, one of a group of Grammar Points that `mix` names,
- * whose exercises come from the lessons that teach them.
+ * whose exercises come from the lessons that teach them; or a Placement
+ * Test, one of a CEFR `level`, whose exercises come from each of its lessons.
  * `exerciseIds` keeps the Grammar Exercises it is made of, in the order it
  * shows them, fixed when it begins; a completed run still lists one removed
  * since. `shuffles` keeps, by Grammar Exercise id, the order its options, its
  * pieces, or its right halves, are shown in, so a run picked up again shows them the same. It
  * is completed once every exercise is answered, and keeps its score: how many were right of
- * how many there were, and whether that completes the lesson. A Learner has at most one run of a lesson, and
- * of a group, not completed.
+ * how many there were, and whether that completes the lesson. A Learner has at most one run of a lesson, of a
+ * group, and of a level, not completed.
  */
 export const grammarRun = pgTable(
   "grammar_run",
@@ -974,10 +975,12 @@ export const grammarRun = pgTable(
     learnerId: uuid("learner_id")
       .notNull()
       .references(() => learner.id, { onDelete: "cascade" }),
-    /** The lesson it is of; null for a Mixed Grammar Run. */
+    /** The lesson it is of; null for a Mixed Grammar Run and a Placement Test. */
     lessonId: uuid("lesson_id").references(() => grammarLesson.id, { onDelete: "cascade" }),
-    /** The code of the group of Grammar Points a Mixed Grammar Run is of, from the catalogue in packages/core/src/grammar-mix.ts; null for a run of a lesson. */
+    /** The code of the group of Grammar Points a Mixed Grammar Run is of, from the catalogue in packages/core/src/grammar-mix.ts; null for any other run. */
     mix: text("mix"),
+    /** The CEFR level a Placement Test is of; null for any other run. */
+    level: text("level", { enum: ["A1", "A2", "B1", "B2", "C1", "C2"] }),
     exerciseIds: uuid("exercise_ids").array().notNull(),
     shuffles: jsonb("shuffles").$type<Record<string, number[]>>().notNull(),
     startedAt: timestamp("started_at", { withTimezone: true }).notNull(),
@@ -990,8 +993,8 @@ export const grammarRun = pgTable(
      * Whether the run completes its lesson; null until completed. True of
      * every run from before there was a pass mark, whatever its score. A
      * completed run with null is one the app of the release before saved,
-     * so it counts as true. Always null for a Mixed Grammar Run, which
-     * completes no lesson.
+     * so it counts as true. Always null for a Mixed Grammar Run and a
+     * Placement Test, which complete no lesson.
      */
     passed: boolean("passed"),
   },
@@ -1003,8 +1006,31 @@ export const grammarRun = pgTable(
     uniqueIndex("grammar_run_unfinished_mix_unique")
       .on(t.learnerId, t.mix)
       .where(sql`${t.completedAt} is null`),
-    check("grammar_run_lesson_or_mix", sql`num_nonnulls(${t.lessonId}, ${t.mix}) = 1`),
+    uniqueIndex("grammar_run_unfinished_level_unique")
+      .on(t.learnerId, t.level)
+      .where(sql`${t.completedAt} is null`),
+    check("grammar_run_one_subject", sql`num_nonnulls(${t.lessonId}, ${t.mix}, ${t.level}) = 1`),
   ],
+);
+
+/**
+ * A Grammar Lesson a Learner showed they know by passing a Placement Test.
+ * It stays so whatever they do later; once they complete the lesson, that
+ * is what counts.
+ */
+export const grammarKnownLesson = pgTable(
+  "grammar_known_lesson",
+  {
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    lessonId: uuid("lesson_id")
+      .notNull()
+      .references(() => grammarLesson.id, { onDelete: "cascade" }),
+    /** When the first Placement Test that showed it was completed. */
+    knownAt: timestamp("known_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.learnerId, t.lessonId] })],
 );
 
 /**

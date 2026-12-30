@@ -12,6 +12,7 @@ import {
   type GrammarExerciseToDo,
   type GrammarExerciseToMark,
 } from "./grammar-answer";
+import type { GrammarLevel } from "./grammar-lesson";
 import { isPassingScore } from "./grammar-pass";
 import { drawExercises, type GrammarRunHistory } from "./grammar-draw";
 import { lockLearner, startReviewOver } from "./grammar-review";
@@ -128,7 +129,8 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         if (!run) throw new GrammarRunCancelledError();
         if (run.state !== "published") return null;
         const now = clock.now();
-        const { answered, score } = await answerInRun(tx, { id: learnerId, timezone }, { id: runId, ...run }, exerciseId, answer, now);
+        const { answered, score } = await answerInRun(tx, { id: runId, ...run }, exerciseId, answer, now);
+        if (!answered.right) await startReviewOver(tx, { id: learnerId, timezone }, exerciseId, now);
         if (!score) return { ...answered, completed: null };
         const completedBefore = await tx
           .select({ passed: schema.grammarRun.passed })
@@ -163,7 +165,7 @@ type RunToAnswer = { id: string } & Pick<typeof schema.grammarRun.$inferSelect, 
  */
 export async function beginRun(
   db: Db,
-  run: Pick<typeof schema.grammarRun.$inferInsert, "learnerId" | "lessonId" | "mix" | "startedAt">,
+  run: Pick<typeof schema.grammarRun.$inferInsert, "learnerId" | "lessonId" | "mix" | "level" | "startedAt">,
   exercises: readonly Pick<GrammarExerciseToMark, "id" | "data">[],
 ) {
   await db
@@ -184,14 +186,13 @@ export async function beginRun(
 /**
  * Saves the Learner's answer to the exercise `exerciseId` in `run`, and
  * tells how it went, with the run's score when it was the last exercise
- * left. Answered wrong, it is due in Grammar Review the next day. Throws
- * GrammarExerciseAnsweredError when the exercise is answered already. Call
+ * left. Whether one answered wrong goes to Grammar Review is the caller's
+ * to do. Throws GrammarExerciseAnsweredError when the exercise is answered already. Call
  * it in a transaction with the run locked, so answers given at once, from
  * two devices too, complete it once.
  */
 export async function answerInRun(
   db: Db,
-  learner: { id: string; timezone: string },
   run: RunToAnswer,
   exerciseId: string,
   answer: GrammarAnswer,
@@ -209,7 +210,6 @@ export async function answerInRun(
     .onConflictDoNothing()
     .returning({ runId: schema.grammarAnswer.runId });
   if (saved.length === 0) throw new GrammarExerciseAnsweredError();
-  if (!kept.right) await startReviewOver(db, learner, exerciseId, now);
 
   const [{ done, right }] = await db
     .select({
@@ -244,8 +244,15 @@ async function readRunExercises(db: Db, ids: string[]) {
   return ids.flatMap((id) => byId.get(id) ?? []);
 }
 
-/** What a run is of: a lesson, or a group of Grammar Points by its code. */
-type RunSubject = { lessonId: string } | { mix: string };
+/** What a run is of: a lesson, a group of Grammar Points by its code, or, for a Placement Test, a level. */
+type RunSubject = { lessonId: string } | { mix: string } | { level: GrammarLevel };
+
+/** Whether a run is of `of`. */
+function isRunOf(of: RunSubject) {
+  if ("mix" in of) return eq(schema.grammarRun.mix, of.mix);
+  if ("level" in of) return eq(schema.grammarRun.level, of.level);
+  return eq(schema.grammarRun.lessonId, of.lessonId);
+}
 
 /** The Learner's run of `of` not completed, with its exercises in order; null when they have none. */
 export async function readUnfinishedRun(db: Db, learnerId: string, of: RunSubject) {
@@ -259,7 +266,7 @@ export async function readUnfinishedRun(db: Db, learnerId: string, of: RunSubjec
     .where(
       and(
         eq(schema.grammarRun.learnerId, learnerId),
-        "mix" in of ? eq(schema.grammarRun.mix, of.mix) : eq(schema.grammarRun.lessonId, of.lessonId),
+        isRunOf(of),
         isNull(schema.grammarRun.completedAt),
       ),
     );
@@ -270,15 +277,14 @@ export async function readUnfinishedRun(db: Db, learnerId: string, of: RunSubjec
 export async function readHistory(db: Db, learnerId: string, of: RunSubject): Promise<GrammarRunHistory> {
   const runs = await db
     .select({
-      lessonId: schema.grammarRun.lessonId,
-      mix: schema.grammarRun.mix,
+      own: sql<boolean>`${isRunOf(of)} is true`,
       exerciseIds: schema.grammarRun.exerciseIds,
       completedAt: schema.grammarRun.completedAt,
     })
     .from(schema.grammarRun)
     .where(and(eq(schema.grammarRun.learnerId, learnerId), isNotNull(schema.grammarRun.completedAt)))
     .orderBy(asc(schema.grammarRun.completedAt));
-  const own = runs.filter((run) => ("mix" in of ? run.mix === of.mix : run.lessonId === of.lessonId));
+  const own = runs.filter((run) => run.own);
   return {
     first: own.length === 0,
     // Oldest first, so the last time an exercise was met is the one kept.
@@ -304,16 +310,18 @@ export type GrammarStanding = {
   status: GrammarLessonStatus;
   /** Whether they have completed the lesson, which a run under way again does not undo. */
   completed: boolean;
+  /** Whether they showed they know the lesson in a Placement Test, and have not completed it. */
+  known: boolean;
   /** The best score of their completed runs; null when none is. */
   best: GrammarScore | null;
 };
 
-/** How a Learner stands with a Grammar Lesson they have no Grammar Run of. */
-export const NOT_STARTED: GrammarStanding = { status: "not-started", completed: false, best: null };
+/** How a Learner stands with a Grammar Lesson they have no Grammar Run of and have not shown they know. */
+export const NOT_STARTED: GrammarStanding = { status: "not-started", completed: false, known: false, best: null };
 
 /**
  * How the Learner stands with each Grammar Lesson they have a Grammar Run
- * of, by lesson id. A run not completed counts as under way once it has an
+ * of or have shown they know, by lesson id. A run not completed counts as under way once it has an
  * answer: opening the exercises alone begins nothing.
  */
 export async function readGrammarStandings(db: Db, learnerId: string): Promise<Map<string, GrammarStanding>> {
@@ -327,7 +335,7 @@ export async function readGrammarStandings(db: Db, learnerId: string): Promise<M
       answers: count(schema.grammarAnswer.exerciseId),
     })
     .from(schema.grammarRun)
-    // Leaves out Mixed Grammar Runs, which are of no lesson.
+    // Leaves out Mixed Grammar Runs and Placement Tests, which are of no lesson.
     .innerJoin(schema.grammarLesson, eq(schema.grammarLesson.id, schema.grammarRun.lessonId))
     .leftJoin(schema.grammarAnswer, eq(schema.grammarAnswer.runId, schema.grammarRun.id))
     .where(eq(schema.grammarRun.learnerId, learnerId))
@@ -342,6 +350,14 @@ export async function readGrammarStandings(db: Db, learnerId: string): Promise<M
       if (standing.status !== "in-progress") standing.status = standing.completed ? "completed" : "practiced";
     } else if (run.answers > 0) standing.status = "in-progress";
     standings.set(run.lessonId, standing);
+  }
+  const known = await db
+    .select({ lessonId: schema.grammarKnownLesson.lessonId })
+    .from(schema.grammarKnownLesson)
+    .where(eq(schema.grammarKnownLesson.learnerId, learnerId));
+  for (const { lessonId } of known) {
+    const standing = standings.get(lessonId) ?? NOT_STARTED;
+    if (!standing.completed) standings.set(lessonId, { ...standing, known: true });
   }
   return standings;
 }

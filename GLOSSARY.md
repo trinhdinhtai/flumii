@@ -359,7 +359,7 @@ Một lần một **Learner** làm 8 **Grammar Exercise** độ khó 2–3 về 
 
 ## Placement Test (Kiểm tra đầu vào)
 
-Bài kiểm tra cho một trình độ CEFR của lộ trình ngữ pháp, để **Learner** khỏi học lại bài mình đã biết. Mỗi **Grammar Lesson** của trình độ góp 2 câu độ khó 2. Đúng từ 80% số câu là **đạt**: các bài đúng cả 2 câu thành **đã biết**, bài còn sai vẫn phải học. Không đạt thì không bài nào thành đã biết. Làm lại được bất cứ lúc nào, với câu khác. Câu sai ở đây không vào **Grammar Review**, vì Learner có thể chưa học điểm đó. Trên giao diện, một trình độ của lộ trình còn gọi là "chặng".
+Bài kiểm tra cho một trình độ CEFR của lộ trình ngữ pháp, để **Learner** khỏi học lại bài mình đã biết. Mỗi **Grammar Lesson** của trình độ góp 2 câu độ khó 2; bài thiếu câu độ khó 2 thì lấy câu khó hơn, rồi mới tới câu dễ hơn. Đúng từ 80% số câu là **đạt**: các bài đúng cả 2 câu thành **đã biết**, bài còn sai vẫn phải học. Không đạt thì không bài nào thành đã biết. Làm lại được bất cứ lúc nào, với câu khác. Câu sai ở đây không vào **Grammar Review**, vì Learner có thể chưa học điểm đó. Trên giao diện, một trình độ của lộ trình còn gọi là "chặng".
 
 ## Accepted Spelling (Cách viết khác)
 

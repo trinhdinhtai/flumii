@@ -22,7 +22,7 @@ type Counts = readonly [number, number, number];
 /** What drawing needs to know of a Grammar Exercise. */
 type Drawable = { id: string; kind: string; difficulty: GrammarExerciseDifficulty };
 
-/** What a Learner has done, for a new run of a lesson or of a group of Grammar Points to be drawn by. */
+/** What a Learner has done, for a new run of a lesson, a group of Grammar Points or a level to be drawn by. */
 export type GrammarRunHistory = {
   /** Whether they have completed no run of it yet. */
   first: boolean;
@@ -110,6 +110,40 @@ export function drawMixedExercises<E extends Drawable>(
       drawn.push(bank.shift()!);
     }
   }
+  return easiestFirst(drawn, random);
+}
+
+/** How many exercises a Placement Test asks of each Grammar Lesson. */
+export const PLACEMENT_EXERCISES_PER_LESSON = 2;
+
+/** The difficulties a Placement Test takes a lesson's exercises from, each when those before it run short: harder ones first, as an easy one shows less. */
+const PLACEMENT_DIFFICULTIES: readonly GrammarExerciseDifficulty[] = [2, 3, 1];
+
+/**
+ * The exercises of a new Placement Test, easiest first, those of one
+ * lesson not together: PLACEMENT_EXERCISES_PER_LESSON from each of `banks`,
+ * one of each lesson, by PLACEMENT_DIFFICULTIES. Of one difficulty, those
+ * not in the `previous` test come first, then those never met, or met
+ * longest ago. A lesson with too few exercises to show it is known is left
+ * out. `random` gives numbers from 0 up to 1.
+ */
+export function drawPlacementExercises<E extends Drawable>(
+  banks: readonly (readonly E[])[],
+  { metAt, previous }: Pick<GrammarRunHistory, "metAt" | "previous">,
+  random: () => number,
+): E[] {
+  const rank = ({ id, difficulty }: E) => [
+    PLACEMENT_DIFFICULTIES.indexOf(difficulty),
+    Number(previous.has(id)),
+    metAt.get(id)?.getTime() ?? 0,
+  ];
+  const drawn = banks
+    .filter((bank) => bank.length >= PLACEMENT_EXERCISES_PER_LESSON)
+    .flatMap((bank) =>
+      shuffled(bank, random)
+        .sort((a, b) => compareRanks(rank(a), rank(b)))
+        .slice(0, PLACEMENT_EXERCISES_PER_LESSON),
+    );
   return easiestFirst(drawn, random);
 }
 

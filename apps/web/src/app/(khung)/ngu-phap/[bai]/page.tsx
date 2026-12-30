@@ -163,17 +163,20 @@ function placeIn(path: GrammarPathLevel[], slug: string) {
 /**
  * The way into the lesson's exercises, the whole card a link: to begin
  * them, pick them up where they were left, or do them again, with the best
- * score so far and whether it completed the lesson.
+ * score so far and whether it completed the lesson, or that the Learner knows it.
  */
 function Exercises({
   slug,
   standing,
 }: {
   slug: string;
-  standing: Pick<GrammarLessonInPath, "status" | "completed" | "best"> | null;
+  standing: Pick<GrammarLessonInPath, "status" | "completed" | "known" | "best"> | null;
 }) {
   const status = standing?.status ?? "not-started";
   const best = standing?.best ?? null;
+  const toComplete = standing?.known
+    ? `Bạn đã biết bài này. Đạt từ ${GRAMMAR_PASS_PERCENT}% để chuyển thành hoàn thành.`
+    : `Đạt từ ${GRAMMAR_PASS_PERCENT}% để hoàn thành bài.`;
   const action = { "not-started": "Luyện tập", "in-progress": "Làm tiếp", practiced: "Làm lại", completed: "Làm lại" }[status];
   return (
     <Link href={`/ngu-phap/${slug}/lam-bai`} className={cn(LINK_CARD, "hover:ring-primary/50")}>
@@ -188,11 +191,13 @@ function Exercises({
         <span className="text-sm text-muted-foreground text-pretty tabular-nums">
           {best
             ? `Điểm cao nhất của bạn: đúng ${best.right}/${best.total} câu. ${
-                standing?.completed ? "Bạn đã hoàn thành bài này." : `Đạt từ ${GRAMMAR_PASS_PERCENT}% để hoàn thành bài.`
+                standing?.completed ? "Bạn đã hoàn thành bài này." : toComplete
               }`
             : status === "in-progress"
               ? "Bạn đang làm dở, làm tiếp từ câu đang dừng."
-              : "Mỗi câu trả lời một lần, có đáp án và giải thích ngay."}
+              : standing?.known
+                ? toComplete
+                : "Mỗi câu trả lời một lần, có đáp án và giải thích ngay."}
         </span>
       </span>
     </Link>

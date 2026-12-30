@@ -54,7 +54,7 @@ function MixCard({ mix: { code, name, suggested, underWay, best } }: { mix: Gram
   const notes = [
     underWay && "Đang làm dở",
     best && `Điểm cao nhất ${best.right}/${best.total}`,
-    suggested && "Bạn đã học các bài liên quan",
+    suggested && "Bạn đã nắm các bài liên quan",
   ].filter((note) => note !== false && note !== null);
   return (
     <Link href={`/ngu-phap/on-tap-tron/${code}`} className={cn(LINK_CARD, "hover:ring-primary/50")}>
