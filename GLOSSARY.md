@@ -36,7 +36,7 @@ Một **Learner** được gợi ý để kết bạn, hiện ở tab Tìm bạn
 
 ## Profile (Hồ sơ)
 
-Trang công khai của một **Learner** với mọi Learner khác, kể cả khi chưa là bạn: ảnh đại diện, tên, ngày tham gia, **Last Active**, **Streak**, số **Word đã học**, Tổng **XP** và **Study Time**. Profile không bao giờ hiện email hay Word List, Card cụ thể. Learner tự sửa được tên của mình trên Profile (tối đa 50 ký tự, không để trống), và tải lên hoặc gỡ ảnh đại diện (ADR 0012). Learner không có tên thì hiện là "Người học Flumii" và không tìm được theo tên.
+Trang công khai của một **Learner** với mọi Learner khác, kể cả khi chưa là bạn: ảnh đại diện, tên, ngày tham gia, **Last Active**, **Streak**, số **Word đã học**, Tổng **XP**, **XP Level** và **Study Time**. Profile không bao giờ hiện email hay Word List, Card cụ thể. Learner tự sửa được tên của mình trên Profile (tối đa 50 ký tự, không để trống), và tải lên hoặc gỡ ảnh đại diện (ADR 0012). Learner không có tên thì hiện là "Người học Flumii" và không tìm được theo tên.
 
 ## Notification (Thông báo)
 
@@ -194,6 +194,14 @@ XP nói về khối lượng đã học, Streak nói về sự đều đặn; ha
 
 _Tránh_: điểm, điểm kinh nghiệm.
 
+## XP Level (Cấp)
+
+Số nói một **Learner** đã học nhiều tới đâu, tính thẳng từ Tổng **XP**: ai cũng bắt đầu ở Cấp 1, và lên từ Cấp N tới Cấp N+1 cần thêm 50 × N XP, nên Cấp 2 cần tổng 50 XP, Cấp 5 cần 500, Cấp 10 cần 2.250. Không có cấp cao nhất. Vì XP không bao giờ bị trừ nên Learner không tụt cấp, trừ khi hoàn tác chính **Rating** vừa đưa mình lên cấp. XP Level hiện công khai trên **Profile** và cạnh tên trong danh sách bạn bè; còn thiếu bao nhiêu XP để lên cấp thì chỉ mình Learner thấy. XP Level không mở khoá nội dung nào.
+
+XP Level nói về công sức, không nói Learner giỏi tiếng Anh tới đâu; A1, A2… là **trình độ** của nội dung, không phải cấp.
+
+_Tránh_: cấp độ, trình độ, level (đứng một mình).
+
 ## Study Time (Thời gian học)
 
 Tổng thời gian một **Learner** thực sự học trên các màn học toàn màn hình: **Daily Review**, **Learn Session**, **Practice**, học Word List, luyện dịch **Passage**, **Dictation**, làm bài ngữ pháp (**Grammar Run**, **Grammar Review**, **Mixed Grammar Run**, **Placement Test**) và Luyện viết. Chỉ những giây tab đang hiện và Learner có thao tác trong 60 giây gần nhất mới được tính; để màn học mở rồi bỏ đi thì không tính. Được lưu theo ngày, theo múi giờ của Learner, và chỉ có từ ngày tính năng ra mắt (ADR 0011).
@@ -212,7 +220,7 @@ Chủ đề ngữ nghĩa mà một **Curated Deck** thuộc về, ví dụ Con n
 
 ## Passage (Bài đọc)
 
-Một đoạn văn tiếng Anh kèm bản tiếng Việt khớp nhau từng **Sentence**, có cấp độ (A1, A2…), độ dài và **Topic**. Passage do **Operator** đăng thì dùng chung; Passage riêng do một **Learner** tạo chỉ Learner đó thấy, trừ khi họ đề xuất và Operator đăng.
+Một đoạn văn tiếng Anh kèm bản tiếng Việt khớp nhau từng **Sentence**, có trình độ (A1, A2…), độ dài và **Topic**. Passage do **Operator** đăng thì dùng chung; Passage riêng do một **Learner** tạo chỉ Learner đó thấy, trừ khi họ đề xuất và Operator đăng.
 
 Độ dài của Passage đo bằng số **Sentence**:
 
