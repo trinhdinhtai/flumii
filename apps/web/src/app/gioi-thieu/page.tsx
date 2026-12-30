@@ -1,6 +1,10 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Brand } from "@/components/brand";
 import { buttonVariants } from "@/components/ui/button";
+
+// The same page shows at / to a Visitor, and that is its address.
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const features = [
   {

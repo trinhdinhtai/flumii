@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import { connection } from "next/server";
 import { LessonPath } from "@/app/(khung)/ngu-phap/lesson-path";
 import { EmptyPath, PathHeader } from "@/app/(khung)/ngu-phap/path-header";
+import { GRAMMAR_PATH_METADATA } from "@/lib/search-engines";
 import { core } from "@/server/core";
 import { VisitorFrame } from "../visitor-frame";
 
-export const metadata: Metadata = { title: "Ngữ pháp · Flumii" };
+export const metadata: Metadata = GRAMMAR_PATH_METADATA;
 
 // Sent whole rather than streamed into a skeleton, so a search engine reads the lessons without running scripts.
 export const instant = false;

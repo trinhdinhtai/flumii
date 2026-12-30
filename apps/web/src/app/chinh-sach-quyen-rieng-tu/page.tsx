@@ -3,7 +3,10 @@ import Link from "next/link";
 import { Brand } from "@/components/brand";
 import { CONTACT_EMAIL } from "@/lib/contact";
 
-export const metadata: Metadata = { title: "Chính sách quyền riêng tư · Flumii" };
+export const metadata: Metadata = {
+  title: "Chính sách quyền riêng tư · Flumii",
+  alternates: { canonical: "/chinh-sach-quyen-rieng-tu" },
+};
 
 const sections = [
   {

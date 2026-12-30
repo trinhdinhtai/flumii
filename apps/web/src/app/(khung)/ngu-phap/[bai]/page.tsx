@@ -5,6 +5,7 @@ import { Pencil } from "lucide-react";
 import { PageSkeleton } from "@/components/loading";
 import type { GrammarLessonInPath } from "@flumii/core";
 import { GRAMMAR_PASS_PERCENT } from "@flumii/core/grammar-pass";
+import { lessonMetadata } from "@/lib/search-engines";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { ExerciseCard } from "./exercise-card";
@@ -13,8 +14,7 @@ import { LessonArticle } from "./lesson-article";
 type Props = PageProps<"/ngu-phap/[bai]">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const lesson = await core.grammarLesson((await params).bai);
-  return { title: `${lesson?.title ?? "Bài ngữ pháp"} · Ngữ pháp · Flumii` };
+  return lessonMetadata(await core.grammarLesson((await params).bai));
 }
 
 export default function GrammarLessonPage({ params }: Props) {

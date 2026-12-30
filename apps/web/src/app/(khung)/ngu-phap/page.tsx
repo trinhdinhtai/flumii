@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { ArrowRight, RotateCcw, Shuffle, type LucideIcon } from "lucide-react";
 import { GrammarPathSkeleton } from "@/components/loading";
+import { GRAMMAR_PATH_METADATA } from "@/lib/search-engines";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { cn } from "@/lib/utils";
@@ -10,7 +11,7 @@ import { LessonPath } from "./lesson-path";
 import { LINK_CARD } from "./link-card";
 import { EmptyPath, PathHeader } from "./path-header";
 
-export const metadata: Metadata = { title: "Ngữ pháp · Flumii" };
+export const metadata: Metadata = GRAMMAR_PATH_METADATA;
 
 export default function GrammarPage() {
   return (

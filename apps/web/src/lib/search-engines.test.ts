@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { robotsFor, sitemapFor } from "./search-engines";
+import { GRAMMAR_PATH_METADATA, lessonMetadata, robotsFor, sitemapFor } from "./search-engines";
 
 const origin = new URL("https://flumii.app");
 
@@ -27,5 +27,39 @@ describe("robotsFor", () => {
       rules: { userAgent: "*", allow: "/" },
       sitemap: "https://flumii.app/sitemap.xml",
     });
+  });
+});
+
+describe("the metadata of the grammar path", () => {
+  it("says Ngữ pháp tiếng Anh in its title, and has one address", () => {
+    expect(GRAMMAR_PATH_METADATA.title).toContain("Ngữ pháp tiếng Anh");
+    expect(GRAMMAR_PATH_METADATA.alternates).toEqual({ canonical: "/ngu-phap" });
+  });
+});
+
+describe("lessonMetadata", () => {
+  const lesson = {
+    slug: "cau-che-b2",
+    title: "Câu chẻ",
+    level: "B2" as const,
+    explanation: "Câu chẻ dùng **it is** để nhấn mạnh một phần của câu. Phần đó đứng sau be.\n\n## Cấu trúc\n> It + be + X + that",
+  };
+
+  it("names the lesson and its level, sums it up in plain text, and gives it one address", () => {
+    expect(lessonMetadata(lesson)).toEqual({
+      title: "Câu chẻ (B2) · Ngữ pháp tiếng Anh · Flumii",
+      description: "Câu chẻ dùng it is để nhấn mạnh một phần của câu.",
+      alternates: { canonical: "/ngu-phap/cau-che-b2" },
+    });
+  });
+
+  it("falls back to what the app says of itself when the explanation has no paragraph", () => {
+    expect(lessonMetadata({ ...lesson, explanation: "- chỉ có danh sách" }).description).toContain("Flumii");
+  });
+
+  it("keeps an address with no published lesson out of search results", () => {
+    const metadata = lessonMetadata(null);
+    expect(metadata.robots).toEqual({ index: false });
+    expect(metadata.alternates).toBeUndefined();
   });
 });

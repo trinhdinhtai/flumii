@@ -11,7 +11,7 @@ import { LAST_SIGN_IN_COOKIE, parseSignInMethod } from "@/lib/sign-in-request";
 import { SIGN_IN_ERRORS } from "./sign-in-errors";
 import { SignInForm, SignInIntro } from "./sign-in-form";
 
-export const metadata: Metadata = { title: "Đăng nhập · Flumii" };
+export const metadata: Metadata = { title: "Đăng nhập · Flumii", alternates: { canonical: "/dang-nhap" } };
 
 type Props = PageProps<"/dang-nhap">;
 

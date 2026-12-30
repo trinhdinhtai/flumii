@@ -6,6 +6,7 @@ import { PageTrail, GRAMMAR } from "@/app/(khung)/@thanh/page-trail";
 import { ExerciseCard } from "@/app/(khung)/ngu-phap/[bai]/exercise-card";
 import { LessonArticle } from "@/app/(khung)/ngu-phap/[bai]/lesson-article";
 import { signInPath } from "@/lib/return-path";
+import { lessonMetadata } from "@/lib/search-engines";
 import { core } from "@/server/core";
 import { VisitorFrame } from "../../visitor-frame";
 
@@ -18,8 +19,7 @@ const VISITOR_ACCENT: Accent = "uk";
 export const instant = false;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const lesson = await core.grammarLesson((await params).bai);
-  return { title: `${lesson?.title ?? "Bài ngữ pháp"} · Ngữ pháp · Flumii` };
+  return lessonMetadata(await core.grammarLesson((await params).bai));
 }
 
 /** A Grammar Lesson as a Visitor reads it at /ngu-phap/[bai]: all of it but the exercises, which need an account. */
