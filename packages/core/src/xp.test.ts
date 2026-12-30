@@ -186,9 +186,9 @@ describe("XP (lá) from Daily Review", () => {
     });
 
     it("keeps the week going through the days before Monday", async () => {
-      const { clock, learnLesson, rateNext, waitUntilAllDue, xp } = await setup(1);
-      await learnLesson(1);
-      await waitUntilAllDue();
+      const { core, clock, learner, words, rateNext, xp } = await setup(1);
+      // Missed in its lesson, the Word is due again the same Monday.
+      await core.finishLesson(learner.id, [{ wordId: words[0].id, missed: true }]);
       await rateNext();
 
       clock.set(sundayNight);
