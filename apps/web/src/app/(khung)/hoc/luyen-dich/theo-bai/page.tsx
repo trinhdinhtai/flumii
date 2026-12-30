@@ -64,8 +64,8 @@ async function PassageList({ searchParams }: { searchParams: SearchParams }) {
       />
       {passages.length === 0 ? (
         <p className="rounded-xl p-6 text-center text-muted-foreground ring-1 ring-foreground/10">
-          Chưa có bài đọc nào ở cấp độ {level}
-          {topicId ? " với chủ đề này" : ""}. Hãy thử cấp độ hoặc chủ đề khác.
+          Chưa có bài đọc nào ở trình độ {level}
+          {topicId ? " với chủ đề này" : ""}. Hãy thử trình độ hoặc chủ đề khác.
         </p>
       ) : (
         <ul className="flex flex-col gap-3">
