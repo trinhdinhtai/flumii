@@ -274,6 +274,25 @@ describe("Studying grammar", () => {
     ]);
   });
 
+  it("lists the published lessons to a Visitor, who stands nowhere with them", async () => {
+    const { core, operator } = await withPublished({ title: "Thì hiện tại đơn", level: "A1" });
+    await operator.createGrammarLesson({ title: "Bản nháp", level: "A1" });
+
+    // Exactly this: no status, so a page cannot show progress a Visitor does not have.
+    expect(await core.grammarPathForVisitors()).toEqual([
+      {
+        level: "A1",
+        lessons: [{ slug: "thi-hien-tai-don-a1", title: "Thì hiện tại đơn", summary: "Dùng cho thói quen.", formula: null }],
+      },
+    ]);
+  });
+
+  it("leaves a hidden lesson out of a Visitor's path", async () => {
+    const { core, operator, id } = await withPublished();
+    await operator.hideGrammarLesson(id);
+    expect(await core.grammarPathForVisitors()).toEqual([]);
+  });
+
   it("sums a lesson up in the path by the first sentence of its explanation, without its marks", async () => {
     const { core, signUp } = await withPublished({
       title: "Động từ to be",
