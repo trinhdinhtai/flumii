@@ -956,14 +956,16 @@ export const grammarExercise = pgTable(
 );
 
 /**
- * A Grammar Run: one go of a Learner at a Grammar Lesson from its start.
+ * A Grammar Run: one go of a Learner at a Grammar Lesson from its start; or
+ * a Mixed Grammar Run, one of a group of Grammar Points that `mix` names,
+ * whose exercises come from the lessons that teach them.
  * `exerciseIds` keeps the Grammar Exercises it is made of, in the order it
  * shows them, fixed when it begins; a completed run still lists one removed
  * since. `shuffles` keeps, by Grammar Exercise id, the order its options, its
  * pieces, or its right halves, are shown in, so a run picked up again shows them the same. It
  * is completed once every exercise is answered, and keeps its score: how many were right of
- * how many there were, and whether that completes the lesson. A Learner has at most one run of a lesson not
- * completed.
+ * how many there were, and whether that completes the lesson. A Learner has at most one run of a lesson, and
+ * of a group, not completed.
  */
 export const grammarRun = pgTable(
   "grammar_run",
@@ -972,9 +974,10 @@ export const grammarRun = pgTable(
     learnerId: uuid("learner_id")
       .notNull()
       .references(() => learner.id, { onDelete: "cascade" }),
-    lessonId: uuid("lesson_id")
-      .notNull()
-      .references(() => grammarLesson.id, { onDelete: "cascade" }),
+    /** The lesson it is of; null for a Mixed Grammar Run. */
+    lessonId: uuid("lesson_id").references(() => grammarLesson.id, { onDelete: "cascade" }),
+    /** The code of the group of Grammar Points a Mixed Grammar Run is of, from the catalogue in packages/core/src/grammar-mix.ts; null for a run of a lesson. */
+    mix: text("mix"),
     exerciseIds: uuid("exercise_ids").array().notNull(),
     shuffles: jsonb("shuffles").$type<Record<string, number[]>>().notNull(),
     startedAt: timestamp("started_at", { withTimezone: true }).notNull(),
@@ -987,7 +990,8 @@ export const grammarRun = pgTable(
      * Whether the run completes its lesson; null until completed. True of
      * every run from before there was a pass mark, whatever its score. A
      * completed run with null is one the app of the release before saved,
-     * so it counts as true.
+     * so it counts as true. Always null for a Mixed Grammar Run, which
+     * completes no lesson.
      */
     passed: boolean("passed"),
   },
@@ -996,6 +1000,10 @@ export const grammarRun = pgTable(
     uniqueIndex("grammar_run_unfinished_unique")
       .on(t.learnerId, t.lessonId)
       .where(sql`${t.completedAt} is null`),
+    uniqueIndex("grammar_run_unfinished_mix_unique")
+      .on(t.learnerId, t.mix)
+      .where(sql`${t.completedAt} is null`),
+    check("grammar_run_lesson_or_mix", sql`num_nonnulls(${t.lessonId}, ${t.mix}) = 1`),
   ],
 );
 

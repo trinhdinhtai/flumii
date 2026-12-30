@@ -118,7 +118,7 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         // Locked so answers given at once, from two devices too, complete it once.
         const [run] = await tx
           .select({
-            lessonId: schema.grammarRun.lessonId,
+            lessonId: schema.grammarLesson.id,
             exerciseIds: schema.grammarRun.exerciseIds,
             shuffles: schema.grammarRun.shuffles,
             completedAt: schema.grammarRun.completedAt,
@@ -167,7 +167,7 @@ type RunToAnswer = { id: string } & Pick<typeof schema.grammarRun.$inferSelect, 
  */
 export async function beginRun(
   db: Db,
-  run: Pick<typeof schema.grammarRun.$inferInsert, "learnerId" | "lessonId" | "startedAt">,
+  run: Pick<typeof schema.grammarRun.$inferInsert, "learnerId" | "lessonId" | "mix" | "startedAt">,
   exercises: readonly Pick<GrammarExerciseToMark, "id" | "data">[],
 ) {
   await db
@@ -319,7 +319,7 @@ export const NOT_STARTED: GrammarStanding = { status: "not-started", completed: 
 export async function readGrammarStandings(db: Db, learnerId: string): Promise<Map<string, GrammarStanding>> {
   const runs = await db
     .select({
-      lessonId: schema.grammarRun.lessonId,
+      lessonId: schema.grammarLesson.id,
       completedAt: schema.grammarRun.completedAt,
       right: schema.grammarRun.rightCount,
       total: schema.grammarRun.exerciseCount,
@@ -327,9 +327,11 @@ export async function readGrammarStandings(db: Db, learnerId: string): Promise<M
       answers: count(schema.grammarAnswer.exerciseId),
     })
     .from(schema.grammarRun)
+    // Leaves out Mixed Grammar Runs, which are of no lesson.
+    .innerJoin(schema.grammarLesson, eq(schema.grammarLesson.id, schema.grammarRun.lessonId))
     .leftJoin(schema.grammarAnswer, eq(schema.grammarAnswer.runId, schema.grammarRun.id))
     .where(eq(schema.grammarRun.learnerId, learnerId))
-    .groupBy(schema.grammarRun.id);
+    .groupBy(schema.grammarRun.id, schema.grammarLesson.id);
   const standings = new Map<string, GrammarStanding>();
   for (const run of runs) {
     const standing = standings.get(run.lessonId) ?? { ...NOT_STARTED };
