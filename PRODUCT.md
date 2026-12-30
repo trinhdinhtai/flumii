@@ -8,7 +8,7 @@ web
 
 ## Users
 
-**Learner:** người Việt học từ vựng tiếng Anh, trình độ A1 đến C1, với nhiều mục đích: đời sống, công việc, thi IELTS/TOEIC, học thuật. Công việc là một mục đích trong số đó, không phải trọng tâm duy nhất (đã xác nhận; trang chủ hiện chỉ nói "người đi làm A2–B1" và cần sửa theo).
+**Learner:** người Việt học từ vựng tiếng Anh, trình độ A1 đến C1, với nhiều mục đích: đời sống, công việc, thi IELTS/TOEIC, học thuật. Công việc là một mục đích trong số đó, không phải trọng tâm duy nhất (đã xác nhận).
 
 **Operator:** người soạn, duyệt và đăng nội dung dùng chung (Library Word, Course, Curated Deck, Passage) ở khu `/quan-ly`.
 
