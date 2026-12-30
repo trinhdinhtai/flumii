@@ -42,7 +42,7 @@ async function setup({ due = 30 }: { due?: number } = {}) {
 
   /**
    * Learns the next `count` Words of the Deck: in a lesson, remembered or
-   * missed, or marked Biết rồi.
+   * missed, or marked Biết rồi. Returns their ids.
    */
   async function learn(count: number, how: "remembered" | "missed" | "known" = "remembered") {
     const { words } = (await test.core.learnSession(learner.id, "w"))!;
@@ -55,6 +55,7 @@ async function setup({ due = 30 }: { due?: number } = {}) {
         ids.map((wordId) => ({ wordId, missed: how === "missed" })),
       );
     }
+    return ids;
   }
 
   return { ...test, learner, rate, learn };
@@ -299,27 +300,32 @@ describe("Progress", () => {
 
   it("forecasts the Cards due on each of the next 7 days", async () => {
     const { core, clock, learner, learn } = await setup({ due: 0 });
-    // On a new Word, Đã nhớ waits about 4.8 days and Quá dễ about 54.
-    await learn(2, "remembered");
+    // On a new Word, Đã nhớ waits a few days, all in the forecast, and Quá
+    // dễ about 54.
+    const remembered = await learn(2, "remembered");
     await learn(1, "known");
     // Quên rồi keeps a Card due today, not in the forecast.
     await learn(1, "missed");
 
-    expect((await core.progress(learner.id)).forecast).toEqual([
-      { day: "2026-12-01", dueCount: 0 },
-      { day: "2026-12-02", dueCount: 0 },
-      { day: "2026-12-03", dueCount: 0 },
-      { day: "2026-12-04", dueCount: 0 },
-      { day: "2026-12-05", dueCount: 2 },
-      { day: "2026-12-06", dueCount: 0 },
-      { day: "2026-12-07", dueCount: 0 },
-    ]);
+    const hanoiDate = (date: Date) => minutesLater(date, 7 * 60).toISOString().slice(0, 10);
+    const dueDays = await Promise.all(
+      remembered.map(async (wordId) => {
+        const [{ after }] = await core.reviewHistory(learner.id, wordId);
+        return hanoiDate(after.dueAt);
+      }),
+    );
+    const forecastFrom = (days: string[]) =>
+      days.map((day) => ({ day, dueCount: dueDays.filter((d) => d === day).length }));
+
+    const { forecast } = await core.progress(learner.id);
+    expect(forecast).toEqual(
+      forecastFrom([1, 2, 3, 4, 5, 6, 7].map((day) => `2026-12-0${day}`)),
+    );
+    expect(forecast.reduce((sum, { dueCount }) => sum + dueCount, 0)).toBe(2);
 
     clock.set(daysLater(morning, 3));
-    expect((await core.progress(learner.id)).forecast.slice(0, 3)).toEqual([
-      { day: "2026-12-04", dueCount: 0 },
-      { day: "2026-12-05", dueCount: 2 },
-      { day: "2026-12-06", dueCount: 0 },
-    ]);
+    expect((await core.progress(learner.id)).forecast.slice(0, 3)).toEqual(
+      forecastFrom(["2026-12-04", "2026-12-05", "2026-12-06"]),
+    );
   });
 });

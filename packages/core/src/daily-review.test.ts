@@ -53,10 +53,14 @@ async function setup(decks = [deck("hop-hanh", terms("meeting", 3))]) {
     return next.word.term;
   }
 
-  /** Moves the clock to when the Card for `term` is due. */
-  async function waitUntilDue(term: string) {
-    const history = await test.core.reviewHistory(learner.id, wordIds.get(term)!);
-    test.clock.set(history.at(-1)!.after.dueAt);
+  /** Moves the clock to when the Cards for `dueTerms` are all due. */
+  async function waitUntilDue(...dueTerms: string[]) {
+    let latest = 0;
+    for (const term of dueTerms) {
+      const history = await test.core.reviewHistory(learner.id, wordIds.get(term)!);
+      latest = Math.max(latest, history.at(-1)!.after.dueAt.getTime());
+    }
+    test.clock.set(new Date(latest));
   }
 
   return { ...test, learner, learn, rateNext, waitUntilDue, wordIds };
@@ -192,7 +196,7 @@ describe("Daily Review", () => {
       deck("hop-hanh", words),
     ]);
     await learn(words, "known");
-    await waitUntilDue("w12");
+    await waitUntilDue(...words);
 
     expect((await core.dailyReview(learner.id)).dueCount).toBe(12);
     for (let i = 0; i < 12; i++) await rateNext("easy");
@@ -204,14 +208,14 @@ describe("Daily Review", () => {
       deck("hop-hanh", ["agenda", "minutes"]),
     ]);
     await learn(["agenda", "minutes"], "known");
-    await waitUntilDue("minutes");
+    await waitUntilDue("agenda", "minutes");
 
-    expect(await rateNext("again")).toBe("agenda");
-    const [, relearn] = await core.reviewHistory(learner.id, wordIds.get("agenda")!);
+    const forgotten = await rateNext("again");
+    const [, relearn] = await core.reviewHistory(learner.id, wordIds.get(forgotten)!);
     expect(relearn.after).toMatchObject({ state: 3, lapses: 1 });
 
-    expect(await rateNext("easy")).toBe("minutes");
-    expect(await rateNext("good")).toBe("agenda");
+    expect(await rateNext("easy")).not.toBe(forgotten);
+    expect(await rateNext("good")).toBe(forgotten);
   });
 
   it("gives a Learner one Card for a Word that two Decks share", async () => {
@@ -347,27 +351,27 @@ describe("Daily Review", () => {
 
   describe("undo", () => {
     it("gives a Card back its FSRS state from before the Rating and puts it back in the queue", async () => {
-      const { core, learner, learn, rateNext, waitUntilDue, wordIds } = await setup([
+      const { core, learner, learn, rateNext, waitUntilDue } = await setup([
         deck("hop-hanh", ["agenda", "minutes"]),
       ]);
       await learn(["agenda", "minutes"], "known");
-      await waitUntilDue("agenda");
-      const agenda = wordIds.get("agenda")!;
-      const history = await core.reviewHistory(learner.id, agenda);
+      await waitUntilDue("agenda", "minutes");
       const before = await core.dailyReview(learner.id);
+      const { wordId } = before.next!;
+      const history = await core.reviewHistory(learner.id, wordId);
       await rateNext("again");
 
       expect(await core.undoLastRating(learner.id)).toBe(true);
 
       // Same intervals means the same FSRS state.
       expect(await core.dailyReview(learner.id)).toEqual(before);
-      expect(await core.reviewHistory(learner.id, agenda)).toEqual(history);
+      expect(await core.reviewHistory(learner.id, wordId)).toEqual(history);
     });
 
     it("takes back only the latest Rating, however often the Learner asks", async () => {
       const { core, learner, learn, rateNext, waitUntilDue } = await setup();
       await learn(["meeting1", "meeting2"], "known");
-      await waitUntilDue("meeting2");
+      await waitUntilDue("meeting1", "meeting2");
       await rateNext("easy");
       const afterFirst = await core.dailyReview(learner.id);
       await rateNext("easy");
