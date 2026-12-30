@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { GRAMMAR_PATH_METADATA, lessonMetadata, robotsFor, sitemapFor } from "./search-engines";
+import { breadcrumbData, GRAMMAR_PATH_METADATA, lessonMetadata, robotsFor, sitemapFor } from "./search-engines";
 
 const origin = new URL("https://flumii.app");
 
@@ -61,5 +61,22 @@ describe("lessonMetadata", () => {
     const metadata = lessonMetadata(null);
     expect(metadata.robots).toEqual({ index: false });
     expect(metadata.alternates).toBeUndefined();
+  });
+});
+
+describe("breadcrumbData", () => {
+  it("is the trail as a schema.org BreadcrumbList, by full address", () => {
+    const trail = [
+      { label: "Ngữ pháp", href: "/ngu-phap" },
+      { label: "Câu chẻ", href: "/ngu-phap/cau-che-b2" },
+    ];
+    expect(breadcrumbData(trail, origin)).toEqual({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Ngữ pháp", item: "https://flumii.app/ngu-phap" },
+        { "@type": "ListItem", position: 2, name: "Câu chẻ", item: "https://flumii.app/ngu-phap/cau-che-b2" },
+      ],
+    });
   });
 });

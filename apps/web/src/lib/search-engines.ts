@@ -48,3 +48,17 @@ export function lessonMetadata(
     alternates: { canonical: `/ngu-phap/${lesson.slug}` },
   };
 }
+
+/** `trail`, the breadcrumb a page shows, as the schema.org data search engines read. */
+export function breadcrumbData(trail: { label: string; href: string }[], origin: URL) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: trail.map(({ label, href }, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: label,
+      item: new URL(href, origin).href,
+    })),
+  };
+}
