@@ -3,6 +3,7 @@ import { Be_Vietnam_Pro, Bricolage_Grotesque, Google_Sans_Code } from "next/font
 import { NuqsAdapter } from "nuqs/adapters/next/app";
 import "./globals.css";
 import { OfflineNotice, RegisterServiceWorker } from "@/components/connection";
+import { PageViews } from "@/components/page-views";
 import { ThemeProvider } from "@/components/theme";
 import { SITE_ORIGIN } from "@/lib/search-engines";
 import { themeColor } from "./manifest";
@@ -68,6 +69,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <OfflineNotice />
           <RegisterServiceWorker />
         </ThemeProvider>
+        <PageViews />
       </body>
     </html>
   );
