@@ -1,0 +1,44 @@
+/* Plain CSS: next.config.ts runs every .css through Tailwind, which leaves
+   CSS modules without their names. So each class starts with the file's name. */
+/* From the <style> of public/mascot-chao.svg, with a cheer and a doze added. */
+@media (prefers-reduced-motion: no-preference) {
+  .sloth-arm { animation: sloth-wave 6s ease-in-out 0.6s infinite; }
+  .sloth-swish { animation: sloth-swish 6s ease-in-out 0.6s infinite backwards; }
+  .sloth-bubble { animation: sloth-pop 320ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+  .sloth-eyes { animation: sloth-blink 4.6s ease-in-out infinite; }
+  .sloth-bun { animation: sloth-breathe 3.2s ease-in-out infinite; }
+  .sloth-cheer { animation: sloth-cheer 700ms cubic-bezier(0.22, 1, 0.36, 1); }
+  .sloth-doze { animation: sloth-doze 3.6s ease-in-out infinite; }
+  .sloth-later { animation-delay: 500ms; }
+}
+
+@keyframes sloth-wave {
+  0%, 42%, 100% { transform: rotate(0deg); }
+  7%, 20%, 33% { transform: rotate(-6deg); }
+  13.5%, 26.5% { transform: rotate(3deg); }
+}
+@keyframes sloth-swish {
+  0%, 42%, 100% { opacity: 0; }
+  8%, 33% { opacity: 1; }
+}
+@keyframes sloth-pop {
+  from { transform: scale(0.6); opacity: 0; }
+}
+@keyframes sloth-blink {
+  0%, 93%, 100% { transform: scaleY(1); }
+  96.5% { transform: scaleY(0.08); }
+}
+@keyframes sloth-breathe {
+  0%, 100% { transform: scale(0.985, 1.03); }
+  50% { transform: scale(1.045, 0.91); }
+}
+@keyframes sloth-cheer {
+  0%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-14px); }
+  60% { transform: translateY(0); }
+  78% { transform: translateY(-5px); }
+}
+@keyframes sloth-doze {
+  0%, 100% { opacity: 0.25; transform: translateY(3px); }
+  50% { opacity: 1; transform: translateY(-3px); }
+}

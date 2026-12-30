@@ -1,0 +1,68 @@
+/** Three Words of content/decks, with the audio the app already has. */
+export const WORDS = [
+  {
+    term: "habit",
+    purpose: "Đời sống",
+    level: "A2",
+    partOfSpeech: "n",
+    meaning: "thói quen",
+    ipaUk: "/ˈhæbɪt/",
+    ipaUs: "/ˈhæbɪt/",
+    audioUk: "https://upload.flumii.app/words/uk/09aee23b1fd4f638918d2c392100518a3472890366a833e4ee09a230a80f1805.mp3",
+    audioUs: "https://upload.flumii.app/words/us/09aee23b1fd4f638918d2c392100518a3472890366a833e4ee09a230a80f1805.mp3",
+    example: "She has a habit of reading before bed.",
+    exampleTranslation: "Cô ấy có thói quen đọc sách trước khi ngủ.",
+  },
+  {
+    term: "deadline",
+    purpose: "Công việc",
+    level: "B2",
+    partOfSpeech: "n",
+    meaning: "hạn chót",
+    ipaUk: "/ˈdedlaɪn/",
+    ipaUs: "/ˈdedlaɪn/",
+    audioUk: "https://upload.flumii.app/words/uk/dfc8aeb39828e31c4cf8fec553c76b65cf91b5ec8b2b00f397788b9f58bbd80e.mp3",
+    audioUs: "https://upload.flumii.app/words/us/dfc8aeb39828e31c4cf8fec553c76b65cf91b5ec8b2b00f397788b9f58bbd80e.mp3",
+    example: "The deadline for the project is next Friday.",
+    exampleTranslation: "Hạn chót cho dự án là thứ Sáu tới.",
+  },
+  {
+    term: "plagiarism",
+    purpose: "Học thuật",
+    level: "C1",
+    partOfSpeech: "n",
+    meaning: "sự đạo văn",
+    ipaUk: "/ˈpleɪdʒərɪzəm/",
+    ipaUs: "/ˈpleɪdʒərɪzəm/",
+    audioUk: "https://upload.flumii.app/words/uk/19465de87beffcfac5fc83680a38d2d75c2a1049d6d5d08ced533beb930a2c39.mp3",
+    audioUs: "https://upload.flumii.app/words/us/19465de87beffcfac5fc83680a38d2d75c2a1049d6d5d08ced533beb930a2c39.mp3",
+    example: "The student was accused of plagiarism.",
+    exampleTranslation: "Sinh viên đó bị buộc tội đạo văn.",
+  },
+];
+
+/** Shown in the Từ vựng block, as a deck lists its Words. */
+export const DECK_WORDS = [
+  {
+    term: "recipe",
+    partOfSpeech: "n",
+    meaning: "công thức",
+    ipaUk: "/ˈresəpi/",
+    ipaUs: "/ˈresəpi/",
+    audioUk: "https://upload.flumii.app/words/uk/e1d8e552330911f9f779f85b6f2c00a15e790dcc3fbb3b28f5da1d660a30c5b8.mp3",
+    audioUs: "https://upload.flumii.app/words/us/e1d8e552330911f9f779f85b6f2c00a15e790dcc3fbb3b28f5da1d660a30c5b8.mp3",
+    example: "I followed a simple recipe to make a cake.",
+    exampleTranslation: "Tôi đã làm theo một công thức đơn giản để làm bánh.",
+  },
+  {
+    term: "borrow",
+    partOfSpeech: "v",
+    meaning: "mượn",
+    ipaUk: "/ˈbɒrəʊ/",
+    ipaUs: "/ˈbɔːroʊ/",
+    audioUk: "https://upload.flumii.app/words/uk/d106ccb1fe638b61e4cfbeb00c96818ecf8245918cb478d6bdc249eac33fe353.mp3",
+    audioUs: "https://upload.flumii.app/words/us/d106ccb1fe638b61e4cfbeb00c96818ecf8245918cb478d6bdc249eac33fe353.mp3",
+    example: "Can I borrow your pen?",
+    exampleTranslation: "Tôi có thể mượn bút của bạn không?",
+  },
+];

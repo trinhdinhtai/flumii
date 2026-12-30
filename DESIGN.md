@@ -124,7 +124,7 @@ components:
 
 Flumii is a clear, bright desk where the Learner sits down, does today's part and leaves. The ground is a cool frost white, the ink is a deep slate, and one amber does every bit of pointing: the next action, the current page, the focus ring. Nothing else competes for attention. Density is moderate and calm: small type, compact controls, generous page margins.
 
-The system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than replaced. Its personality comes from restraint and from the language: every word on screen is Vietnamese, set in Be Vietnam Pro so diacritics sit cleanly at every weight. Depth is flat; surfaces separate by tone and hairlines, never by shadow. The mascot, a golden-brown sloth, lives in the brand mark and the app icon (`apps/web/src/app/icon.svg`: the same drawing, cropped to the face and saying "Hi!" in a Desk Amber bubble, on a pale yellow tile), not in the working interface.
+The system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than replaced. Its personality comes from restraint and from the language: every word on screen is Vietnamese, set in Be Vietnam Pro so diacritics sit cleanly at every weight. Depth is flat; surfaces separate by tone and hairlines, never by shadow. The mascot, a golden-brown sloth, lives in the brand mark and the app icon (`apps/web/src/app/icon.svg`: the same drawing, cropped to the face and saying "Hi!" in a Desk Amber bubble, on a pale yellow tile), not in the working interface. The introduction page is the exception: there the sloth is the guide (see Introduction Page).
 
 **Key Characteristics:**
 - Cool frost ground, white paper surfaces, slate ink.
@@ -190,7 +190,7 @@ Chart tokens (`--chart-1..5`) are also untouched greyscale defaults; treat them 
 **Character:** One humanist sans that handles Vietnamese diacritics cleanly; hierarchy comes from size and weight. The one exception is the English Word being learned: set large on a card, it takes a display face so the content to learn stands apart from the Vietnamese interface around it.
 
 ### Hierarchy
-- **Display** (500, 3rem / 2.25rem on mobile, tracking -0.04em): the landing hero only.
+- **Display** (500, tracking -0.04em): the introduction page only. Its headline is up to 6rem, its section headings 3.75rem / 2.25rem on mobile.
 - **Headline** (600, 1.5rem, tracking tight): page titles inside the app.
 - **Title** (500, 1rem): card titles, section names.
 - **Body** (400, 0.875rem): the workhorse; most UI text and descriptions. Inputs are 1rem on mobile to prevent zoom, 0.875rem from `md`.
@@ -203,7 +203,7 @@ Chart tokens (`--chart-1..5`) are also untouched greyscale defaults; treat them 
 
 ## Layout
 
-The Learner area (`/` when signed in, `/hoc`, `/tu-vung`, `/luyen-nghe`, `/ngu-phap`) is an inset frame on wide screens (`md` and up): a white sidebar with the page set into it as a frost panel and a fixed bottom tab bar on phones, with a mobile header carrying the brand, settings and sign-out. Study sessions (Ôn tập, a Passage being translated, a Dictation Lesson) leave the frame and go full screen. The Operator area (`/quan-ly`) has the same frame with its own five places (Khoá học, Bài đọc, Luyện nghe, Ngữ pháp, Đề viết) and Về trang học at the foot of the sidebar; its pages share the parts in `apps/web/src/app/quan-ly/content-parts.tsx`: a heading with the state, facts and actions, then white lists, tables and form panels. On phones a table keeps the name and the state, and the name's cell says the rest. Page content gets 16px side padding on phones, 24px from `sm`, 40px from `md`, and 24px/40px vertical padding. Visitors read `/ngu-phap` and its lessons in a frame of their own (`apps/web/src/app/khach/visitor-frame.tsx`): a sticky top bar with the brand, Ngữ pháp and Đăng nhập, the page at most 80rem wide, and a footer. The landing page is a single centered column, max 56rem wide. Text blocks cap their width (`max-w-xl`, `max-w-prose`) for readable line lengths. Bottom padding on phones reserves the tab bar height plus the safe-area inset.
+The Learner area (`/` when signed in, `/hoc`, `/tu-vung`, `/luyen-nghe`, `/ngu-phap`) is an inset frame on wide screens (`md` and up): a white sidebar with the page set into it as a frost panel and a fixed bottom tab bar on phones, with a mobile header carrying the brand, settings and sign-out. Study sessions (Ôn tập, a Passage being translated, a Dictation Lesson) leave the frame and go full screen. The Operator area (`/quan-ly`) has the same frame with its own five places (Khoá học, Bài đọc, Luyện nghe, Ngữ pháp, Đề viết) and Về trang học at the foot of the sidebar; its pages share the parts in `apps/web/src/app/quan-ly/content-parts.tsx`: a heading with the state, facts and actions, then white lists, tables and form panels. On phones a table keeps the name and the state, and the name's cell says the rest. Page content gets 16px side padding on phones, 24px from `sm`, 40px from `md`, and 24px/40px vertical padding. Visitors read `/ngu-phap` and its lessons in a frame of their own (`apps/web/src/app/khach/visitor-frame.tsx`): a sticky top bar with the brand, Ngữ pháp and Đăng nhập, the page at most 80rem wide, and a footer. The introduction page has bars and a width that match that frame. Text blocks cap their width (`max-w-xl`, `max-w-prose`) for readable line lengths. Bottom padding on phones reserves the tab bar height plus the safe-area inset.
 
 ## Elevation & Depth
 
@@ -252,6 +252,14 @@ Compact and restrained: controls are small, quiet and consistent; the amber carr
 ### Brand Mark
 The Flumii wordmark, 36px tall: the mascot's sleeping face with a speech bubble saying "Hi!", as in the app icon, beside the name in heavy, fully rounded strokes. The face and the Desk Amber bubble, with its pale yellow rim, are the same in both themes; the name is in the accent, so there is one file per theme: `public/logo-flumii.svg` in Desk Amber for light grounds and `public/logo-flumii-dark.svg` in Night Amber for dark ones. The full mascot, a sloth hatching from an egg and lifting the top of its shell, with a little bun beside it, is in `public/mascot.svg`. A second pose, `public/mascot-chao.svg`, leaves out the egg: the sloth sits awake, waves, wears teal headphones and holds an "Aa" flashcard, says "Flumii chào bạn!" in a yellow cloud lettered by hand, and moves a little (the wave, a blink, the bun breathing, its greeting bubble popping up) except under `prefers-reduced-motion`; it greets the Learner on the sign-in page, on a mist panel beside the form from `md` up; phones show the form alone.
 
+### Introduction Page
+`/gioi-thieu`, shown at `/` to a Visitor, is the one page that persuades rather than works, so it alone has large type, a drawn scene and the sloth throughout. The parts are in `apps/web/src/app/gioi-thieu`.
+- **Scene:** flat hills, ferns and sky, by day in the light theme and by night in the dark one, closing at dusk; one sky runs behind the whole page. Its colors are its own and stay off every other page.
+- **Sloth:** the sloth of `mascot-chao.svg` in parts, doing the work of each section: asleep between reviews, listening, writing, and with a flag and a blue pack at the top of the levels. Seen from the front, so what is on its back only shows at the edges.
+- **Real parts:** examples are drawn with the app's own components and content, never as pictures of the app.
+- **One action:** "Bắt đầu học miễn phí" and "Đăng nhập" are the only amber buttons, and both lead to signing in.
+- **Motion:** small and in place, nothing on scroll, and none under `prefers-reduced-motion`.
+
 ## Do's and Don'ts
 
 ### Do:
@@ -268,5 +276,5 @@ The Flumii wordmark, 36px tall: the mascot's sleeping face with a speech bubble 
 - **Don't** use font weights above 600 or a second typeface, except Bricolage Grotesque for the Word being learned and Google Sans Code for the sign-in code.
 - **Don't** use native `<select>` or other unstyled form controls.
 - **Don't** design against the chart tokens; they are unbranded defaults.
-- **Don't** hard-code white, black or named Tailwind colors; they break in the dark theme.
+- **Don't** hard-code white, black or named Tailwind colors; they break in the dark theme. The drawings of the introduction page are the exception.
 - **Don't** join facts with a middle dot "·" in on-screen text. Separate them by layout instead: a line of their own, a label under a figure, a vertical `Separator`, or a breadcrumb above a heading. Browser tab titles are the one exception.
