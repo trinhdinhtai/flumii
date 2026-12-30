@@ -34,7 +34,7 @@ export type MixedGrammarRunToDo = { runId: string; name: string; exercises: Mixe
 export type GrammarMixToDo = {
   code: string;
   name: string;
-  /** Whether the Learner has completed a lesson that teaches each of its Grammar Points. */
+  /** Whether the Learner has completed, or knows, a lesson that teaches each of its Grammar Points. */
   suggested: boolean;
   /** Whether they have a run of it with an answer, not completed. */
   underWay: boolean;
@@ -78,12 +78,13 @@ export function mixedGrammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) 
         readMixesUnderWay(db, learnerId),
       ]);
       const toDraw = new Set(drawable.map(({ point }) => point));
-      const completed = new Set(lessons.filter(({ id }) => standings.get(id)?.completed).flatMap(({ points }) => points));
+      const done = lessons.filter(({ id }) => standings.get(id)?.completed || standings.get(id)?.known);
+      const learned = new Set(done.flatMap(({ points }) => points));
       const mixes = GRAMMAR_MIXES.filter(({ points }) => points.every((point) => toDraw.has(point))).map(
         ({ code, name, points }) => ({
           code,
           name,
-          suggested: points.every((point) => completed.has(point)),
+          suggested: points.every((point) => learned.has(point)),
           underWay: underWay.has(code),
           best: bests.get(code) ?? null,
         }),

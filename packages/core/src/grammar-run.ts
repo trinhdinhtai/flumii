@@ -303,16 +303,18 @@ export type GrammarStanding = {
   status: GrammarLessonStatus;
   /** Whether they have completed the lesson, which a run under way again does not undo. */
   completed: boolean;
+  /** Whether they showed they know the lesson in a Placement Test, and have not completed it. */
+  known: boolean;
   /** The best score of their completed runs; null when none is. */
   best: GrammarScore | null;
 };
 
-/** How a Learner stands with a Grammar Lesson they have no Grammar Run of. */
-export const NOT_STARTED: GrammarStanding = { status: "not-started", completed: false, best: null };
+/** How a Learner stands with a Grammar Lesson they have no Grammar Run of and have not shown they know. */
+export const NOT_STARTED: GrammarStanding = { status: "not-started", completed: false, known: false, best: null };
 
 /**
  * How the Learner stands with each Grammar Lesson they have a Grammar Run
- * of, by lesson id. A run not completed counts as under way once it has an
+ * of or have shown they know, by lesson id. A run not completed counts as under way once it has an
  * answer: opening the exercises alone begins nothing.
  */
 export async function readGrammarStandings(db: Db, learnerId: string): Promise<Map<string, GrammarStanding>> {
@@ -341,6 +343,14 @@ export async function readGrammarStandings(db: Db, learnerId: string): Promise<M
       if (standing.status !== "in-progress") standing.status = standing.completed ? "completed" : "practiced";
     } else if (run.answers > 0) standing.status = "in-progress";
     standings.set(run.lessonId, standing);
+  }
+  const known = await db
+    .select({ lessonId: schema.grammarKnownLesson.lessonId })
+    .from(schema.grammarKnownLesson)
+    .where(eq(schema.grammarKnownLesson.learnerId, learnerId));
+  for (const { lessonId } of known) {
+    const standing = standings.get(lessonId) ?? NOT_STARTED;
+    if (!standing.completed) standings.set(lessonId, { ...standing, known: true });
   }
   return standings;
 }

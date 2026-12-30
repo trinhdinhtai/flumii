@@ -10,6 +10,7 @@ function lesson(title: string, formula: string | null = null, summary = ""): Gra
     formula: formula === null ? null : [{ text: formula, bold: false }],
     status: "not-started",
     completed: false,
+    known: false,
     best: null,
   };
 }
