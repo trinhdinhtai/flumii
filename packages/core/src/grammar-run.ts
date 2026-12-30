@@ -128,7 +128,8 @@ export function grammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
         if (!run) throw new GrammarRunCancelledError();
         if (run.state !== "published") return null;
         const now = clock.now();
-        const { answered, score } = await answerInRun(tx, { id: learnerId, timezone }, { id: runId, ...run }, exerciseId, answer, now);
+        const { answered, score } = await answerInRun(tx, { id: runId, ...run }, exerciseId, answer, now);
+        if (!answered.right) await startReviewOver(tx, { id: learnerId, timezone }, exerciseId, now);
         if (!score) return { ...answered, completed: null };
         const completedBefore = await tx
           .select({ passed: schema.grammarRun.passed })
@@ -184,14 +185,13 @@ export async function beginRun(
 /**
  * Saves the Learner's answer to the exercise `exerciseId` in `run`, and
  * tells how it went, with the run's score when it was the last exercise
- * left. Answered wrong, it is due in Grammar Review the next day. Throws
- * GrammarExerciseAnsweredError when the exercise is answered already. Call
+ * left. Whether one answered wrong goes to Grammar Review is the caller's
+ * to do. Throws GrammarExerciseAnsweredError when the exercise is answered already. Call
  * it in a transaction with the run locked, so answers given at once, from
  * two devices too, complete it once.
  */
 export async function answerInRun(
   db: Db,
-  learner: { id: string; timezone: string },
   run: RunToAnswer,
   exerciseId: string,
   answer: GrammarAnswer,
@@ -209,7 +209,6 @@ export async function answerInRun(
     .onConflictDoNothing()
     .returning({ runId: schema.grammarAnswer.runId });
   if (saved.length === 0) throw new GrammarExerciseAnsweredError();
-  if (!kept.right) await startReviewOver(db, learner, exerciseId, now);
 
   const [{ done, right }] = await db
     .select({

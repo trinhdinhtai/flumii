@@ -5,7 +5,7 @@ import { exerciseToDo, type GrammarAnswer, type GrammarAnswered, type GrammarExe
 import { drawMixedExercises, MIXED_RUN_MIN_DIFFICULTY } from "./grammar-draw";
 import { GRAMMAR_MIXES, grammarMix } from "./grammar-mix";
 import { grammarPointName } from "./grammar-point";
-import { lockLearner } from "./grammar-review";
+import { lockLearner, startReviewOver } from "./grammar-review";
 import {
   answerInRun,
   beginRun,
@@ -176,7 +176,8 @@ export function mixedGrammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) 
           .for("update");
         if (!run?.mix) throw new GrammarRunCancelledError();
         const now = clock.now();
-        const { exercise, answered, score } = await answerInRun(tx, { id: learnerId, timezone }, run, exerciseId, answer, now);
+        const { exercise, answered, score } = await answerInRun(tx, run, exerciseId, answer, now);
+        if (!answered.right) await startReviewOver(tx, { id: learnerId, timezone }, exerciseId, now);
         const result = { ...answered, point: pointName(exercise) };
         if (!score) return { ...result, completed: null };
         await tx
