@@ -63,7 +63,7 @@ export function DraftDetailsForm({
       />
       <div className="flex items-center gap-3">
         <Button type="submit" variant="outline" disabled={!dirty || pending}>
-          Lưu cấp độ, độ dài và chủ đề
+          Lưu trình độ, độ dài và chủ đề
         </Button>
         {error && (
           <p role="alert" className="text-sm text-destructive">

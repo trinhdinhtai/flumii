@@ -33,7 +33,7 @@ export async function createPassageAction(
   const operator = await requireOperator();
   const details = detailsFrom(formData);
   if (!details) {
-    return { error: "Hãy chọn cấp độ, độ dài và chủ đề." };
+    return { error: "Hãy chọn trình độ, độ dài và chủ đề." };
   }
   const english = String(formData.get("english") ?? "");
   const vietnamese = String(formData.get("vietnamese") ?? "");
@@ -124,7 +124,7 @@ function batchFrom(formData: FormData): PassageBatch | null {
   return { ...details, count };
 }
 
-const BATCH_ERROR = `Hãy chọn cấp độ, độ dài, chủ đề và số bài (1 đến ${MAX_PASSAGES_PER_RUN}).`;
+const BATCH_ERROR = `Hãy chọn trình độ, độ dài, chủ đề và số bài (1 đến ${MAX_PASSAGES_PER_RUN}).`;
 
 export type EstimatePassagesResult =
   | { estimate: PassageBatchEstimate; error?: undefined }
