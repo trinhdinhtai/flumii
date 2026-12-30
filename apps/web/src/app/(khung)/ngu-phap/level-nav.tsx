@@ -3,11 +3,11 @@
 import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 
-/** A level of the path: `count` lessons, of which `done` are completed. */
+/** A level of the path: `count` lessons, of which `done` are completed or known. */
 export type LevelNavItem = { id: string; level: string; name: string; count: number; done: number };
 
 /**
- * The path's levels, each with how many of its lessons are completed and
+ * The path's levels, each with how many of its lessons are completed or known and
  * opening its part of the path: a column beside the lessons on wide screens,
  * a row above them, scrolled sideways, on narrower ones. The level whose
  * lessons are in view is the current one, marked as the sidebar marks the

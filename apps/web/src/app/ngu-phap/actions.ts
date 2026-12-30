@@ -11,6 +11,7 @@ import {
   type GrammarReviewResult,
   type GrammarReviewToDo,
   type MixedGrammarAnswerResult,
+  type PlacementTestAnswerResult,
 } from "@flumii/core";
 import { isUuid } from "@/app/quan-ly/bai-doc/labels";
 import { core } from "@/server/core";
@@ -52,20 +53,39 @@ export async function answerGrammarExerciseAction(
   }
 }
 
-export type AnswerMixedGrammarExerciseState = { ok: true; result: MixedGrammarAnswerResult } | { ok: false; error: string };
+type AnswerState<Result> = { ok: true; result: Result } | { ok: false; error: string };
 
 /** Answers one Grammar Exercise of the Learner's Mixed Grammar Run, the way answerGrammarExerciseAction does one of a lesson's run. */
 export async function answerMixedGrammarExerciseAction(
   runId: string,
   exerciseId: string,
   answer: unknown,
-): Promise<AnswerMixedGrammarExerciseState> {
+): Promise<AnswerState<MixedGrammarAnswerResult>> {
+  return answerAcrossLessons(runId, exerciseId, answer, core.answerMixedGrammarExercise);
+}
+
+/** Answers one Grammar Exercise of the Learner's Placement Test, the way answerGrammarExerciseAction does one of a lesson's run. */
+export async function answerPlacementTestAction(
+  runId: string,
+  exerciseId: string,
+  answer: unknown,
+): Promise<AnswerState<PlacementTestAnswerResult>> {
+  return answerAcrossLessons(runId, exerciseId, answer, core.answerPlacementTest);
+}
+
+/** Answers one Grammar Exercise of a run that is of no one lesson, saving it with `save`. */
+async function answerAcrossLessons<Result>(
+  runId: string,
+  exerciseId: string,
+  answer: unknown,
+  save: (learnerId: string, runId: string, exerciseId: string, answer: GrammarAnswer) => Promise<Result>,
+): Promise<AnswerState<Result>> {
   const { learner } = await requireLearner();
   if (!isUuid(runId) || !isUuid(exerciseId) || !isAnswer(answer)) throw new Error("Invalid Grammar Exercise answer");
   const blank = blankError(answer);
   if (blank) return { ok: false, error: blank };
   try {
-    return { ok: true, result: await core.answerMixedGrammarExercise(learner.id, runId, exerciseId, answer) };
+    return { ok: true, result: await save(learner.id, runId, exerciseId, answer) };
   } catch (error) {
     if (error instanceof GrammarExerciseAnsweredError) return { ok: false, error: ALREADY_ANSWERED };
     if (error instanceof GrammarRunCancelledError) {

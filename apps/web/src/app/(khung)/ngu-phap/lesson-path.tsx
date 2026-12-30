@@ -2,13 +2,13 @@
 
 import Link from "next/link";
 import { useMemo, useRef } from "react";
-import { ArrowRight, Check, Search, SearchX } from "lucide-react";
+import { ArrowRight, Check, ClipboardCheck, Search, SearchX } from "lucide-react";
 import { parseAsString, useQueryState } from "nuqs";
 import { BoldText } from "@/components/bold-text";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@/components/ui/empty";
 import { Input } from "@/components/ui/input";
-import type { GrammarPathLevel } from "@flumii/core";
+import type { GrammarPathLevel, PlacementTestOffer } from "@flumii/core";
 import { cn } from "@/lib/utils";
 import { LEVEL_NAMES } from "./labels";
 import { LevelNav } from "./level-nav";
@@ -26,9 +26,10 @@ function levelId(level: string) {
  * beside it that follows the reading; narrower ones show them as a map above
  * it. The box keeps only the lessons that match, as the Learner
  * types: the whole path is already here, so nothing is asked of the server.
- * The term is the `tim` of the address, so a reload or Back keeps it.
+ * The term is the `tim` of the address, so a reload or Back keeps it. Each
+ * level offers its Placement Test, of `tests`, but while searching for a lesson.
  */
-export function LessonPath({ path }: { path: GrammarPathLevel[] }) {
+export function LessonPath({ path, tests }: { path: GrammarPathLevel[]; tests: PlacementTestOffer[] }) {
   const [term, setTerm] = useQueryState("tim", parseAsString.withDefault(""));
   const box = useRef<HTMLInputElement>(null);
   const levels = useMemo(() => searchPath(path, term), [path, term]);
@@ -41,8 +42,8 @@ export function LessonPath({ path }: { path: GrammarPathLevel[] }) {
           level,
           name: LEVEL_NAMES[level],
           count: lessons.length,
-          // Done again or not, a lesson completed once stays done.
-          done: lessons.filter(({ completed }) => completed).length,
+          // Done again or not, a lesson completed or known once stays done.
+          done: lessons.filter(({ completed, known }) => completed || known).length,
         })),
     [path, levels],
   );
@@ -116,7 +117,13 @@ export function LessonPath({ path }: { path: GrammarPathLevel[] }) {
           </aside>
           <div className="min-w-0">
             {levels.map((level, i) => (
-              <LevelPart key={level.level} level={level} first={i === 0} last={i === levels.length - 1} />
+              <LevelPart
+                key={level.level}
+                level={level}
+                test={term.trim() ? undefined : tests.find((test) => test.level === level.level)}
+                first={i === 0}
+                last={i === levels.length - 1}
+              />
             ))}
           </div>
         </div>
@@ -137,13 +144,15 @@ function Rail({ from = false, to = false, top }: { from?: boolean; to?: boolean;
   );
 }
 
-/** One level on the path: a station with its code, the level's name, then its lessons as stops. */
+/** One level on the path: a station with its code, the level's name, the way into its Placement Test, then its lessons as stops. */
 function LevelPart({
   level: { level, lessons },
+  test,
   first,
   last,
 }: {
   level: FoundLevel;
+  test: PlacementTestOffer | undefined;
   first: boolean;
   last: boolean;
 }) {
@@ -181,6 +190,28 @@ function LevelPart({
           </h2>
         </div>
       </div>
+      {test && (
+        <div className="grid grid-cols-[3rem_minmax(0,1fr)] gap-x-4 md:gap-x-6">
+          <span aria-hidden className="relative">
+            <Rail top="0" />
+          </span>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 pt-1 pb-4">
+            <Link
+              href={`/ngu-phap/kiem-tra-dau-vao/${level.toLowerCase()}`}
+              className={cn(buttonVariants({ variant: "outline", size: "lg" }), "h-11 px-4")}
+            >
+              <ClipboardCheck aria-hidden />
+              {test.underWay ? "Làm tiếp bài kiểm tra" : "Kiểm tra đầu vào"}
+              <span className="sr-only"> trình độ {level}</span>
+            </Link>
+            <p className="text-sm text-muted-foreground text-pretty tabular-nums">
+              {test.underWay
+                ? "Bạn đang làm dở, làm tiếp từ câu đang dừng."
+                : `Đã có nền tảng? Làm ${test.total} câu để biết mình cần học bài nào.`}
+            </p>
+          </div>
+        </div>
+      )}
       <ol>
         {lessons.map((lesson, i) => (
           <li key={lesson.slug}>
@@ -195,22 +226,29 @@ function LevelPart({
 /** What the path calls where a Learner is with a lesson they have begun. */
 const STATUS_LABELS = { "in-progress": "Đang làm", practiced: "Đã luyện", completed: "Hoàn thành" };
 
+/** What the path says of how a Learner stands with a lesson; null when they have not begun it and are not known to know it. */
+function standingLabel({ status, completed, known }: NumberedLesson): string | null {
+  if (completed && status === "in-progress") return "Hoàn thành · đang làm lại";
+  if (known) return status === "in-progress" ? "Đã biết, đang làm" : "Đã biết";
+  return status === "not-started" ? null : STATUS_LABELS[status];
+}
+
 /**
  * One lesson on the path: its number in a ring on the line, a tick instead once
- * it is completed, beside its title, the sentence pattern it teaches and its
+ * it is completed, or an outlined one while it is only known, beside its title, the sentence pattern it teaches and its
  * first sentence. The whole row opens it; the line stops at the very last.
  */
 function LessonStop({ lesson, end }: { lesson: NumberedLesson; end: boolean }) {
-  const { number } = lesson;
+  const { number, completed, known } = lesson;
+  const label = standingLabel(lesson);
   const describedBy =
     [
-      lesson.status !== "not-started" && `${lesson.slug}-trang-thai`,
+      label && `${lesson.slug}-trang-thai`,
       lesson.formula && `${lesson.slug}-cau-truc`,
       lesson.summary && `${lesson.slug}-mo-ta`,
     ]
       .filter(Boolean)
       .join(" ") || undefined;
-  const { completed } = lesson;
   return (
     <Link
       href={`/ngu-phap/${lesson.slug}`}
@@ -227,10 +265,12 @@ function LessonStop({ lesson, end }: { lesson: NumberedLesson; end: boolean }) {
             "relative flex size-7 items-center justify-center rounded-full text-xs font-medium tabular-nums",
             completed
               ? "bg-primary text-primary-foreground"
-              : "bg-background text-muted-foreground ring-1 ring-foreground/15",
+              : known
+                ? "bg-background text-primary ring-1 ring-primary"
+                : "bg-background text-muted-foreground ring-1 ring-foreground/15",
           )}
         >
-          {completed ? <Check className="size-3.5" /> : number}
+          {completed || known ? <Check className="size-3.5" /> : number}
         </span>
       </span>
       <span className="-ml-4 my-0.5 flex min-w-0 items-center gap-4 rounded-xl px-4 py-3.5 ring-foreground/10 transition-[background-color,box-shadow] duration-200 ease-out group-hover:bg-card group-hover:ring-1">
@@ -239,16 +279,16 @@ function LessonStop({ lesson, end }: { lesson: NumberedLesson; end: boolean }) {
             <span className="sr-only">Bài {number}: </span>
             {lesson.title}
           </span>
-          {lesson.status !== "not-started" && (
+          {label && (
             <span
               id={`${lesson.slug}-trang-thai`}
               className={cn(
                 "text-sm font-medium tabular-nums",
-                lesson.status === "practiced" ? "text-muted-foreground" : "text-primary",
+                lesson.status === "practiced" && !known ? "text-muted-foreground" : "text-primary",
               )}
             >
               {/* The tick alone would not tell those who do not see it. */}
-              {completed && lesson.status === "in-progress" ? "Hoàn thành · đang làm lại" : STATUS_LABELS[lesson.status]}
+              {label}
               {lesson.best && (
                 <span className="font-normal text-muted-foreground">
                   {" "}

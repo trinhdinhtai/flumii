@@ -28,10 +28,11 @@ export default function GrammarPage() {
  */
 async function GrammarPath() {
   const { learner } = await requireLearner();
-  const [path, due, mixes] = await Promise.all([
+  const [path, due, mixes, tests] = await Promise.all([
     core.grammarPath(learner.id),
     core.grammarReviewDue(learner.id),
     core.grammarMixes(learner.id),
+    core.placementTests(learner.id),
   ]);
 
   return (
@@ -70,7 +71,7 @@ async function GrammarPath() {
           Chưa có bài ngữ pháp nào. Bài mới sẽ hiện ở đây khi được đăng.
         </p>
       ) : (
-        <LessonPath path={path} />
+        <LessonPath path={path} tests={tests} />
       )}
     </>
   );
