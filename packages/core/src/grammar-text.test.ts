@@ -167,6 +167,8 @@ describe("A Grammar Lesson's explanation", () => {
   it("is summed up by the first sentence of its first paragraph, past any heading", () => {
     expect(lessonSummary("## Khi nào dùng\n- mục\n\nDùng **to be** để nói. Câu hai.")).toBe("Dùng to be để nói.");
     expect(lessonSummary("- chỉ có danh sách")).toBe("");
+    // An explanation may have marks that are not paired.
+    expect(lessonSummary("Dùng **to be để nói. Câu hai.")).toBe("Dùng to be để nói.");
   });
 
   it("shows on the path by the first line of its first formula, with its bold words", () => {
