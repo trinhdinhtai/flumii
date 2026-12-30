@@ -4,6 +4,7 @@ import { NuqsAdapter } from "nuqs/adapters/next/app";
 import "./globals.css";
 import { OfflineNotice, RegisterServiceWorker } from "@/components/connection";
 import { ThemeProvider } from "@/components/theme";
+import { SITE_ORIGIN } from "@/lib/search-engines";
 import { themeColor } from "./manifest";
 import { DESCRIPTION, SLOGAN } from "./slogan";
 import { DeckSidebarScript } from "@/app/tu-vung/deck-sidebar-script";
@@ -35,8 +36,9 @@ const googleSansCode = Google_Sans_Code({
 
 export const metadata: Metadata = {
   // The app's own origin, so og:image is an absolute URL: Facebook and
-  // Messenger drop a relative one and show the link with no picture.
-  metadataBase: process.env.BETTER_AUTH_URL ? new URL(process.env.BETTER_AUTH_URL) : undefined,
+  // Messenger drop a relative one and show the link with no picture. Left
+  // out when not set, for Next.js to use a preview deployment's own address.
+  metadataBase: process.env.BETTER_AUTH_URL ? SITE_ORIGIN : undefined,
   title: `Flumii - ${SLOGAN}`,
   description: DESCRIPTION,
   // og:title and og:description come from each page's own title and description.
