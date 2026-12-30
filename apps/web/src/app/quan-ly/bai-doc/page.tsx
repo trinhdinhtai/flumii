@@ -141,7 +141,7 @@ async function PassageList({ searchParams }: { searchParams: SearchParams }) {
             label: "Trạng thái",
             items: Object.entries(STATE_LABELS).map(([value, label]) => ({ value, label })),
           },
-          { name: "cap-do", label: "Cấp độ", items: LEVEL_ITEMS },
+          { name: "cap-do", label: "Trình độ", items: LEVEL_ITEMS },
           {
             name: "chu-de",
             label: "Chủ đề",
@@ -161,7 +161,7 @@ async function PassageList({ searchParams }: { searchParams: SearchParams }) {
           <TableHead>
             <HeadCell>Câu đầu</HeadCell>
             <HeadCell>Chủ đề</HeadCell>
-            <HeadCell>Cấp độ</HeadCell>
+            <HeadCell>Trình độ</HeadCell>
             <HeadCell>Độ dài</HeadCell>
             <HeadCell className="text-right">Số câu</HeadCell>
             <HeadCell>Trạng thái</HeadCell>

@@ -39,9 +39,9 @@ export function PassageDetailsFields({
     <div className="grid gap-4 sm:grid-cols-3">
       <Field
         id="passage-level"
-        label="Cấp độ"
+        label="Trình độ"
         name="level"
-        placeholder="Chọn cấp độ"
+        placeholder="Chọn trình độ"
         items={LEVEL_ITEMS}
         defaultValue={level}
         disabled={disabled}

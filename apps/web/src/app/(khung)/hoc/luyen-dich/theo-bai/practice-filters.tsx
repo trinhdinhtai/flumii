@@ -68,9 +68,9 @@ export function PracticeFilters({
     },
     {
       name: "cap-do",
-      label: "Cấp độ",
+      label: "Trình độ",
       value: level,
-      items: LEVELS.map((l) => ({ value: l, label: `Cấp độ ${l}` })),
+      items: LEVELS.map((l) => ({ value: l, label: `Trình độ ${l}` })),
     },
     {
       name: "chu-de",
