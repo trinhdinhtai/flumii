@@ -67,7 +67,8 @@ export function PageBar({ children }: { children: ReactNode }) {
 
 /**
  * Where a page sits: Trang chủ and the other steps above as links, then the
- * page itself. The Operator's pages are not under Trang chủ: `home={false}`.
+ * page itself. The Operator's pages and a
+ * Visitor's are not under Trang chủ: `home={false}`.
  */
 export function PageTrail({ trail, home = true }: { trail: Crumb[]; home?: boolean }) {
   return (
