@@ -17,13 +17,13 @@ export function exampleParts(english: string): ExamplePart[] | null {
   return pieces.map((text, i) => ({ text, bold: i % 2 === 1 })).filter((part) => part.text !== "");
 }
 
-/** What a lesson is about, as the path sums it up: the first sentence of its `explanation`'s first paragraph, without its marks. */
+/** What a lesson is about, as the path sums it up: the first sentence of its `explanation`'s first paragraph, without its marks, paired or not. */
 export function lessonSummary(explanation: string): string {
   const first = explanationSections(explanation)
     .flatMap(({ blocks }) => blocks)
     .find((block) => block.kind === "paragraph");
   if (!first) return "";
-  const paragraph = first.parts.map((part) => part.text).join("").replace(/\s+/g, " ").trim();
+  const paragraph = first.parts.map((part) => part.text).join("").replaceAll(MARK, "").replace(/\s+/g, " ").trim();
   return paragraph.split(/(?<=[.!?…])\s/)[0];
 }
 
