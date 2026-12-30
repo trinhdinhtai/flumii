@@ -473,6 +473,7 @@ export type { ExamplePart } from "./grammar-text";
 export type {
   GrammarExampleToStudy,
   GrammarLessonInPath,
+  GrammarLessonListed,
   GrammarLessonToStudy,
   GrammarPathLevel,
 } from "./grammar";

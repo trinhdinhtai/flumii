@@ -3,8 +3,8 @@
 import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 
-/** A level of the path: `count` lessons, of which `done` are completed or known. */
-export type LevelNavItem = { id: string; level: string; name: string; count: number; done: number };
+/** A level of the path: `count` lessons, of which `done` are completed or known; null for a Visitor, who has no progress. */
+export type LevelNavItem = { id: string; level: string; name: string; count: number; done: number | null };
 
 /**
  * The path's levels, each with how many of its lessons are completed or known and
@@ -69,11 +69,16 @@ export function LevelNav({ items }: { items: LevelNavItem[] }) {
                     {name}
                   </span>
                   <span className={cn("shrink-0 text-xs tabular-nums", !active && "text-muted-foreground")}>
-                    <span className="sr-only">Đã xong </span>
-                    {done}/{count} bài
+                    {done !== null && (
+                      <>
+                        <span className="sr-only">Đã xong </span>
+                        {done}/
+                      </>
+                    )}
+                    {count} bài
                   </span>
                 </span>
-                <LevelProgress done={done} count={count} />
+                {done !== null && <LevelProgress done={done} count={count} />}
               </a>
             </li>
           );

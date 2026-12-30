@@ -1,7 +1,10 @@
-import type { GrammarLessonInPath, GrammarPathLevel } from "@flumii/core";
+import type { GrammarLessonInPath, GrammarLessonListed, GrammarPathLevel } from "@flumii/core";
+
+/** A Grammar Lesson on the path, with how the Learner stands with it; a Visitor has no standing. */
+export type PathLesson = GrammarLessonListed & Partial<GrammarLessonInPath>;
 
 /** A Grammar Lesson with its number in its level, which a search keeps. */
-export type NumberedLesson = GrammarLessonInPath & { number: number };
+export type NumberedLesson = PathLesson & { number: number };
 
 /** A level with the lessons a search leaves in it. */
 export type FoundLevel = { level: GrammarPathLevel["level"]; lessons: NumberedLesson[] };
@@ -31,13 +34,13 @@ function isWord(own: string | undefined, wanted: string[], at: number): boolean 
  * "thế nào" for "the". Accents and case do not count. Levels left with no lesson are
  * dropped; a query with no words matches everything.
  */
-export function searchPath(path: GrammarPathLevel[], query: string): FoundLevel[] {
+export function searchPath(path: GrammarPathLevel<PathLesson>[], query: string): FoundLevel[] {
   const wanted = words(query);
   const inOrder = (text: string) => {
     const own = words(text);
     return own.some((_, start) => wanted.every((_, at) => isWord(own[start + at], wanted, at)));
   };
-  const matches = ({ title, formula }: GrammarLessonInPath) => {
+  const matches = ({ title, formula }: PathLesson) => {
     if (wanted.length === 0) return true;
     const titleWords = words(title);
     return (

@@ -6,8 +6,8 @@ import type { GrammarLevel } from "./grammar-lesson";
 import { NOT_STARTED, readGrammarStandings, type GrammarStanding } from "./grammar-run";
 import { boldRuns, lessonFormula, lessonSummary, type ExamplePart } from "./grammar-text";
 
-/** A published Grammar Lesson as the path lists it, with how the Learner stands with it. */
-export type GrammarLessonInPath = GrammarStanding & {
+/** A published Grammar Lesson as the path lists it to anyone, a Visitor included. */
+export type GrammarLessonListed = {
   slug: string;
   title: string;
   /** The first sentence of its explanation, as plain text. */
@@ -16,8 +16,11 @@ export type GrammarLessonInPath = GrammarStanding & {
   formula: ExamplePart[] | null;
 };
 
+/** A published Grammar Lesson as the path lists it to a Learner, with how they stand with it. */
+export type GrammarLessonInPath = GrammarLessonListed & GrammarStanding;
+
 /** The published Grammar Lessons of one level, in the order an Operator set. */
-export type GrammarPathLevel = { level: GrammarLevel; lessons: GrammarLessonInPath[] };
+export type GrammarPathLevel<Lesson = GrammarLessonInPath> = { level: GrammarLevel; lessons: Lesson[] };
 
 /** An example sentence as a Learner reads and hears it. */
 export type GrammarExampleToStudy = {
@@ -75,7 +78,39 @@ export async function readLessonsTeaching(
   return teaching;
 }
 
-/** Grammar for Learners: only published Grammar Lessons. */
+/**
+ * The levels that have published Grammar Lessons, easiest first, each with
+ * its lessons in the Operator's order, and `more(id)` added to each.
+ */
+async function readPath<More extends object>(
+  db: Db,
+  more: (id: string) => More,
+): Promise<GrammarPathLevel<GrammarLessonListed & More>[]> {
+  const rows = await db
+    .select({
+      id: schema.grammarLesson.id,
+      slug: schema.grammarLesson.slug,
+      title: schema.grammarLesson.title,
+      level: schema.grammarLesson.level,
+      explanation: schema.grammarLesson.explanation,
+    })
+    .from(schema.grammarLesson)
+    .where(published)
+    .orderBy(asc(schema.grammarLesson.level), asc(schema.grammarLesson.position));
+  const path: GrammarPathLevel<GrammarLessonListed & More>[] = [];
+  for (const { id, level, explanation, ...lesson } of rows) {
+    if (path.at(-1)?.level !== level) path.push({ level, lessons: [] });
+    path.at(-1)!.lessons.push({
+      ...lesson,
+      summary: lessonSummary(explanation),
+      formula: lessonFormula(explanation),
+      ...more(id),
+    });
+  }
+  return path;
+}
+
+/** Grammar for Learners and Visitors: only published Grammar Lessons. */
 export function grammar({ db }: Pick<CoreDeps, "db">) {
   return {
     /**
@@ -84,28 +119,12 @@ export function grammar({ db }: Pick<CoreDeps, "db">) {
      */
     async grammarPath(learnerId: string): Promise<GrammarPathLevel[]> {
       const standings = await readGrammarStandings(db, learnerId);
-      const rows = await db
-        .select({
-          id: schema.grammarLesson.id,
-          slug: schema.grammarLesson.slug,
-          title: schema.grammarLesson.title,
-          level: schema.grammarLesson.level,
-          explanation: schema.grammarLesson.explanation,
-        })
-        .from(schema.grammarLesson)
-        .where(published)
-        .orderBy(asc(schema.grammarLesson.level), asc(schema.grammarLesson.position));
-      const path: GrammarPathLevel[] = [];
-      for (const { id, level, explanation, ...lesson } of rows) {
-        if (path.at(-1)?.level !== level) path.push({ level, lessons: [] });
-        path.at(-1)!.lessons.push({
-          ...lesson,
-          summary: lessonSummary(explanation),
-          formula: lessonFormula(explanation),
-          ...(standings.get(id) ?? NOT_STARTED),
-        });
-      }
-      return path;
+      return readPath(db, (id) => standings.get(id) ?? NOT_STARTED);
+    },
+
+    /** The same path for a Visitor, who has no standing with any lesson (ADR 0019). */
+    async grammarPathForVisitors(): Promise<GrammarPathLevel<GrammarLessonListed>[]> {
+      return readPath(db, () => ({}));
     },
 
     /** The published Grammar Lesson `slug`, or null when there is none. */

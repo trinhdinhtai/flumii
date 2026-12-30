@@ -31,7 +31,8 @@ export function tidyTitle(title: string): string {
  * Course or Deck may take them. cua-toi, the old path of /tu-vung/so-tay,
  * and tu-dien, where Từ điển was, stay taken for their redirects.
  * /ngu-phap/on-cau-sai, /ngu-phap/on-tap-tron and /ngu-phap/kiem-tra-dau-vao
- * are beside /ngu-phap/[bai].
+ * are beside /ngu-phap/[bai]; a page there that is not named here is taken for a
+ * lesson, open to Visitors.
  */
 export const RESERVED_SLUGS = new Set([
   "moi",
