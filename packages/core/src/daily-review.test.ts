@@ -349,6 +349,40 @@ describe("Daily Review", () => {
     });
   });
 
+  describe("fuzz", () => {
+    it("spreads Cards learned together and rated alike over several days", async () => {
+      const words = terms("w", 12);
+      const { core, learner, learn, wordIds } = await setup([deck("hop-hanh", words)]);
+      await learn(words, "known");
+
+      const waits = await Promise.all(
+        words.map(async (term) => {
+          const [{ after }] = await core.reviewHistory(learner.id, wordIds.get(term)!);
+          return after.scheduledDays;
+        }),
+      );
+
+      expect(new Set(waits).size).toBeGreaterThan(1);
+      // Without fuzz, each waits about 54 days.
+      for (const wait of waits) expect(Math.abs(wait - 54)).toBeLessThanOrEqual(6);
+    });
+
+    it("gives the same day again when a Rating is undone and made again", async () => {
+      const { core, learner, learn, rateNext, waitUntilDue, wordIds } = await setup();
+      await learn(["meeting1"], "known");
+      await waitUntilDue("meeting1");
+      const meeting1 = wordIds.get("meeting1")!;
+
+      await rateNext("good");
+      const [, first] = await core.reviewHistory(learner.id, meeting1);
+      await core.undoLastRating(learner.id);
+      await rateNext("good");
+
+      const [, again] = await core.reviewHistory(learner.id, meeting1);
+      expect(again.after).toEqual(first.after);
+    });
+  });
+
   describe("undo", () => {
     it("gives a Card back its FSRS state from before the Rating and puts it back in the queue", async () => {
       const { core, learner, learn, rateNext, waitUntilDue } = await setup([
