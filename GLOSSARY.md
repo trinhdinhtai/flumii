@@ -212,7 +212,7 @@ Chủ đề ngữ nghĩa mà một **Curated Deck** thuộc về, ví dụ Con n
 
 ## Passage (Bài đọc)
 
-Một đoạn văn tiếng Anh kèm bản tiếng Việt khớp nhau từng **Sentence**, có cấp độ (A1, A2…), độ dài và **Topic**. Passage do **Operator** đăng thì dùng chung; Passage riêng do một **Learner** tạo chỉ Learner đó thấy, trừ khi họ đề xuất và Operator đăng.
+Một đoạn văn tiếng Anh kèm bản tiếng Việt khớp nhau từng **Sentence**, có trình độ (A1, A2…), độ dài và **Topic**. Passage do **Operator** đăng thì dùng chung; Passage riêng do một **Learner** tạo chỉ Learner đó thấy, trừ khi họ đề xuất và Operator đăng.
 
 Độ dài của Passage đo bằng số **Sentence**:
 
