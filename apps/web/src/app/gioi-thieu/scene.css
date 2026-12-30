@@ -1,0 +1,108 @@
+/* Plain CSS: next.config.ts runs every .css through Tailwind, which leaves
+   CSS modules without their names. So each class starts with the file's name. */
+.scene-scene {
+  position: absolute;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  background: linear-gradient(var(--sky-top, var(--background)), var(--sky) 65%);
+}
+
+/* Between the two scenes: the clear sky under the first hills, then the
+   afternoon warms up to where the sky of the last one starts. */
+.scene-sky {
+  /* Over the last pixels of the scene, where its hills would show as a line. */
+  position: relative;
+  margin-top: -2px;
+  background: linear-gradient(#e6f2f0, #f3f5ee 45%, #fdf1e1);
+}
+.dark .scene-sky {
+  background: linear-gradient(#11212a, var(--background) 45%);
+}
+
+/* The colours, light and dark, are on the scene itself, in scene.tsx.
+   The sun low behind the hills by day; by night a small moon, high up. */
+.scene-sun {
+  position: absolute;
+  left: 46%;
+  bottom: 18%;
+  width: clamp(11rem, 24vw, 21rem);
+  aspect-ratio: 1;
+  translate: -50% 0;
+  border-radius: 50%;
+  background: var(--orb);
+}
+.scene-moon {
+  position: absolute;
+  aspect-ratio: 1;
+  translate: -50% 0;
+  border-radius: 50%;
+  left: 86%;
+  top: 40%;
+  width: clamp(2.5rem, 5vw, 4.5rem);
+  box-shadow: inset -0.9rem -0.5rem 0 0 var(--orb);
+}
+
+/* Beside the sloth on small screens, where words fill the top; else above it. */
+@media (min-width: 64rem) {
+  .scene-moon { left: 57%; top: 7%; }
+}
+
+.scene-sunset { left: 50%; bottom: 14%; }
+.scene-moonrise { left: 84%; top: 6%; }
+
+/* Low enough that its top stays under the button. */
+@media (min-width: 64rem) {
+  .scene-sunset { bottom: 4rem; }
+}
+
+.scene-land {
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  height: clamp(17rem, 52%, 26rem);
+}
+.scene-far { fill: var(--far); }
+.scene-middle { fill: var(--middle); }
+.scene-near { fill: var(--near); }
+.scene-leafDark { fill: var(--leaf-dark); }
+.scene-leafLight { fill: var(--leaf-light); }
+
+.scene-cloud { position: absolute; fill: #ffffff; }
+.scene-star { position: absolute; border-radius: 50%; background: #dfeaec; }
+.scene-firefly {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ffd978;
+  opacity: 0.8;
+}
+.scene-paper { position: absolute; top: -20px; border-radius: 2px; opacity: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .scene-cloud { animation: scene-drift 26s ease-in-out infinite alternate; }
+  .scene-slow { animation-duration: 40s; animation-direction: alternate-reverse; }
+  .scene-star { animation: scene-twinkle 4s ease-in-out infinite; }
+  .scene-firefly { animation: scene-fly 7s ease-in-out infinite; }
+  .scene-paper { animation: scene-fall 2600ms cubic-bezier(0.3, 0.2, 0.6, 1) both; }
+}
+@keyframes scene-drift {
+  from { transform: translateX(-24px); }
+  to { transform: translateX(24px); }
+}
+@keyframes scene-twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+@keyframes scene-fly {
+  0%, 100% { transform: translate(0, 0); opacity: 0; }
+  25% { opacity: 1; }
+  50% { transform: translate(18px, -26px); opacity: 0.5; }
+  75% { opacity: 1; }
+}
+@keyframes scene-fall {
+  0% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  80% { opacity: 1; }
+  100% { transform: translate(var(--drift), 46rem) rotate(var(--turn)); opacity: 0; }
+}
