@@ -131,7 +131,7 @@ export function AddWordButtons(
   const { canDraftWords } = useNewWord();
   const buttons = (
     <>
-      <Button variant={primary ? "default" : "outline"} size="lg" onClick={openDictionary}>
+      <Button variant={primary ? "default" : "outline"} size="lg" onClick={() => openDictionary(listId)}>
         <BookA aria-hidden />
         Thêm từ từ điển
       </Button>
@@ -173,13 +173,14 @@ export function AddWordButtons(
 
 /**
  * The form to write the Personal Word `word` into a list the Learner picks
- * from `lists`, "Đã lưu" first: opened from the Dictionary, or from a word
- * pressed in a Dictation Line. With `word.draft`, AI drafts it as it opens.
+ * from `lists`, `word.listId` first, else "Đã lưu": opened from the
+ * Dictionary, or from a word pressed in a Dictation Line. With `word.draft`,
+ * AI drafts it as it opens.
  */
 export function NewWordDialog({
   open,
   onOpenChange,
-  word: { draft, returnTo, ...initial },
+  word: { draft, listId, returnTo, ...initial },
   lists,
   canDraft,
 }: {
@@ -202,6 +203,7 @@ export function NewWordDialog({
         addPersonalWordAction(String(formData.get("listId")), previous, formData)
       }
       lists={lists ?? undefined}
+      firstListId={listId}
       initial={initial}
       finalFocus={returnTo}
       canDraft={canDraft}
@@ -461,6 +463,7 @@ function PersonalWordForm({
   action,
   saveExistingTo,
   lists,
+  firstListId,
   initial,
   canDraft = false,
   draftOnOpen = false,
@@ -473,8 +476,9 @@ function PersonalWordForm({
   word?: PersonalWordValues;
   action: WordAction;
   saveExistingTo?: string;
-  /** The lists to pick from, sent as `listId`; "Đã lưu" is picked first. */
+  /** The lists to pick from, sent as `listId`; `firstListId`, else "Đã lưu", is picked first. */
   lists?: WordListSummary[];
+  firstListId?: string;
   /** What to start a new Word with. */
   initial?: Pick<PersonalWordInput, "term" | "example" | "exampleTranslation">;
   canDraft?: boolean;
@@ -503,7 +507,12 @@ function PersonalWordForm({
     { error: null },
   );
   const [listId, setListId] = useState(
-    () => (lists?.find((list) => list.saved) ?? lists?.[0])?.id ?? "",
+    () =>
+      (
+        lists?.find((list) => list.id === firstListId) ??
+        lists?.find((list) => list.saved) ??
+        lists?.[0]
+      )?.id ?? "",
   );
   // Kept here, as a Select's default value may not change once it is shown.
   const [partOfSpeech, setPartOfSpeech] = useState<string | null>(word?.partOfSpeech || null);
