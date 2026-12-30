@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { ArrowRight, RotateCcw } from "lucide-react";
+import { ArrowRight, RotateCcw, Shuffle, type LucideIcon } from "lucide-react";
 import { GrammarPathSkeleton } from "@/components/loading";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
@@ -23,11 +23,16 @@ export default function GrammarPage() {
 
 /**
  * The published Grammar Lessons as one path, easiest level first, under what
- * the page is for and the way into Grammar Review while an exercise is due.
+ * the page is for, the way into Grammar Review while an exercise is due, and
+ * the way to Mixed Grammar Runs while there is a group to mix.
  */
 async function GrammarPath() {
   const { learner } = await requireLearner();
-  const [path, due] = await Promise.all([core.grammarPath(learner.id), core.grammarReviewDue(learner.id)]);
+  const [path, due, mixes] = await Promise.all([
+    core.grammarPath(learner.id),
+    core.grammarReviewDue(learner.id),
+    core.grammarMixes(learner.id),
+  ]);
 
   return (
     <>
@@ -39,7 +44,26 @@ async function GrammarPath() {
         </p>
       </header>
 
-      {due > 0 && <ReviewCard due={due} />}
+      {(due > 0 || mixes.length > 0) && (
+        <div className="grid max-w-5xl gap-3 lg:grid-cols-2">
+          {due > 0 && (
+            <PracticeCard
+              href="/ngu-phap/on-cau-sai"
+              icon={RotateCcw}
+              title={`Ôn câu sai: ${due} câu đến hạn`}
+              description="Làm lại những câu bạn từng trả lời sai để nhớ lâu hơn."
+            />
+          )}
+          {mixes.length > 0 && (
+            <PracticeCard
+              href="/ngu-phap/on-tap-tron"
+              icon={Shuffle}
+              title="Ôn tập trộn"
+              description={`Luyện phân biệt các điểm dễ nhầm, ví dụ “${mixes[0].name}”`}
+            />
+          )}
+        </div>
+      )}
 
       {path.length === 0 ? (
         <p className="rounded-2xl bg-card p-6 text-muted-foreground ring-1 ring-foreground/10">
@@ -52,16 +76,26 @@ async function GrammarPath() {
   );
 }
 
-/** The way into Grammar Review, the whole card a link, with how many exercises are due. */
-function ReviewCard({ due }: { due: number }) {
+/** The way into a kind of practice that is of no one lesson, the whole card a link. */
+function PracticeCard({
+  href,
+  icon: Icon,
+  title,
+  description,
+}: {
+  href: string;
+  icon: LucideIcon;
+  title: string;
+  description: string;
+}) {
   return (
-    <Link href="/ngu-phap/on-cau-sai" className={cn(LINK_CARD, "max-w-2xl hover:ring-primary/50")}>
+    <Link href={href} className={cn(LINK_CARD, "hover:ring-primary/50")}>
       <span aria-hidden className="grid size-12 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary">
-        <RotateCcw className="size-5" />
+        <Icon className="size-5" />
       </span>
       <span className="flex min-w-0 flex-1 flex-col gap-0.5">
-        <span className="text-lg leading-snug font-semibold tabular-nums">Ôn câu sai: {due} câu đến hạn</span>
-        <span className="text-sm text-muted-foreground text-pretty">Làm lại những câu bạn từng trả lời sai để nhớ lâu hơn.</span>
+        <span className="text-lg leading-snug font-semibold tabular-nums">{title}</span>
+        <span className="text-sm text-muted-foreground text-pretty">{description}</span>
       </span>
       <ArrowRight
         aria-hidden
