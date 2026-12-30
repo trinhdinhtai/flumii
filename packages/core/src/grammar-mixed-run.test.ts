@@ -91,6 +91,11 @@ async function withLearner() {
     await publishPoint("present-simple");
     return lesson;
   };
+  /** Does a Grammar Run of the lesson `slug`, every answer right or every one wrong. */
+  const doLesson = async (slug: string, right: boolean) => {
+    const { runId, exercises } = (await core.startGrammarRun(learnerId, slug))!;
+    for (const exercise of exercises) await core.answerGrammarExercise(learnerId, runId, exercise.id, answerTo(exercise, right));
+  };
   /** Answers every exercise of `run`, the first `rights` right, and gives how it went. */
   const finish = async (run: MixedGrammarRunToDo, rights = 8) => {
     let completed = null;
@@ -100,7 +105,7 @@ async function withLearner() {
     return completed;
   };
   const wait = (ms: number) => clock.set(new Date(clock.now().getTime() + ms));
-  return { ...test, operator, learnerId, draft, publish, publishPoint, publishBoth, start, finish, wait };
+  return { ...test, operator, learnerId, draft, publish, publishPoint, publishBoth, start, doLesson, finish, wait };
 }
 
 describe("Beginning a Mixed Grammar Run", () => {
@@ -176,14 +181,12 @@ describe("Beginning a Mixed Grammar Run", () => {
   });
 
   it("draws exercises never met first, those met in a lesson's Grammar Run counted as met", async () => {
-    const { core, learnerId, publish, start, finish } = await withLearner();
+    const { core, learnerId, publish, start, doLesson, finish } = await withLearner();
     const lesson = await publish("to-be", ["to-be"], [...easy("to-be"), ...gaps("to-be", 2, 8)]);
     await publish("present-simple", ["present-simple"], [...easy("present-simple"), ...gaps("present-simple", 2, 8)]);
     // A first run draws 4 of the 8 of difficulty 2.
     const first = (await core.startGrammarRun(learnerId, lesson.slug))!;
-    for (const exercise of first.exercises) {
-      await core.answerGrammarExercise(learnerId, first.runId, exercise.id, answerTo(exercise, true));
-    }
+    await doLesson(lesson.slug, true);
 
     const mixed = await start();
     const met = new Set(promptsOf(first));
@@ -345,4 +348,75 @@ describe("A Mixed Grammar Run under way when an Operator changes a lesson", () =
     const lessons = [await test.publishPoint("to-be"), await test.publishPoint("present-simple")];
     return { ...test, lessons };
   }
+});
+
+describe("The groups of Grammar Points to mix", () => {
+  const namesOf = (groups: { name: string }[]) => groups.map(({ name }) => name);
+
+  it("are those whose every Grammar Point has an exercise to draw, in the catalogue's order, none done yet", async () => {
+    const { core, learnerId, publish, publishPoint } = await withLearner();
+    expect(await core.grammarMixes(learnerId)).toEqual([]);
+    await publishPoint("present-continuous");
+    await publishPoint("present-simple");
+    await publishPoint("to-be");
+    // Too easy to be drawn.
+    await publish("past-simple", ["past-simple"], easy("past-simple"));
+    await publishPoint("past-continuous");
+
+    expect(await core.grammarMixes(learnerId)).toEqual([
+      { code: "be-hay-do", name: "Be hay do?", suggested: false, underWay: false, best: null },
+      {
+        code: "hien-tai-don-hay-tiep-dien",
+        name: "Hiện tại đơn hay hiện tại tiếp diễn?",
+        suggested: false,
+        underWay: false,
+        best: null,
+      },
+    ]);
+  });
+
+  it("leaves a group out while a lesson one of its Grammar Points needs is hidden", async () => {
+    const { core, operator, learnerId, publishPoint } = await withLearner();
+    const lesson = await publishPoint("to-be");
+    await publishPoint("present-simple");
+    await operator.hideGrammarLesson(lesson.id);
+
+    expect(await core.grammarMixes(learnerId)).toEqual([]);
+  });
+
+  it("begin with those whose every Grammar Point has a lesson the Learner has completed", async () => {
+    const { core, learnerId, publishPoint, doLesson } = await withLearner();
+    await publishPoint("to-be");
+    const simple = await publishPoint("present-simple");
+    const continuous = await publishPoint("present-continuous");
+
+    await doLesson(simple.slug, true);
+    // Done, but not well enough to complete the lesson.
+    await doLesson(continuous.slug, false);
+    expect(namesOf(await core.grammarMixes(learnerId))).toEqual(["Be hay do?", "Hiện tại đơn hay hiện tại tiếp diễn?"]);
+
+    await doLesson(continuous.slug, true);
+    expect((await core.grammarMixes(learnerId)).map(({ name, suggested }) => [name, suggested])).toEqual([
+      ["Hiện tại đơn hay hiện tại tiếp diễn?", true],
+      ["Be hay do?", false],
+    ]);
+  });
+
+  it("each keep the Learner's own best score, and tell when a run is under way", async () => {
+    const { core, learnerId, signUp, start, finish, publishBoth } = await withLearner();
+    await publishBoth();
+    const group = async (learner = learnerId) => (await core.grammarMixes(learner))[0];
+    await finish(await start(), 5);
+    await finish(await start(), 2);
+    expect(await group()).toMatchObject({ best: { right: 5, total: 8 }, underWay: false });
+
+    const run = await start();
+    // Opened alone, it is not begun.
+    expect(await group()).toMatchObject({ underWay: false });
+    await core.answerMixedGrammarExercise(learnerId, run.runId, run.exercises[0].id, answerTo(run.exercises[0], true));
+    expect(await group()).toMatchObject({ best: { right: 5, total: 8 }, underWay: true });
+
+    const other = (await core.ensureLearner(await signUp("other@example.com"))).id;
+    expect(await group(other)).toMatchObject({ best: null, underWay: false });
+  });
 });

@@ -1,9 +1,9 @@
-import { and, arrayOverlaps, eq, gte, inArray, isNotNull } from "drizzle-orm";
+import { and, arrayOverlaps, eq, gte, inArray, isNotNull, isNull } from "drizzle-orm";
 import * as schema from "@flumii/db/schema";
 import type { CoreDeps, Db } from ".";
 import { exerciseToDo, type GrammarAnswer, type GrammarAnswered, type GrammarExerciseToDo } from "./grammar-answer";
 import { drawMixedExercises, MIXED_RUN_MIN_DIFFICULTY } from "./grammar-draw";
-import { grammarMix } from "./grammar-mix";
+import { GRAMMAR_MIXES, grammarMix } from "./grammar-mix";
 import { grammarPointName } from "./grammar-point";
 import { lockLearner } from "./grammar-review";
 import {
@@ -12,6 +12,7 @@ import {
   better,
   GrammarRunCancelledError,
   random,
+  readGrammarStandings,
   readHistory,
   readRunAnswers,
   readUnfinishedRun,
@@ -29,6 +30,18 @@ export type MixedGrammarExerciseToDo = GrammarExerciseToDo & { point: string | n
 /** A Learner's Mixed Grammar Run not completed yet: the name of its group of Grammar Points, and its exercises in order. */
 export type MixedGrammarRunToDo = { runId: string; name: string; exercises: MixedGrammarExerciseToDo[] };
 
+/** A group of Grammar Points a Learner can do a Mixed Grammar Run of, with how they stand with it. */
+export type GrammarMixToDo = {
+  code: string;
+  name: string;
+  /** Whether the Learner has completed a lesson that teaches each of its Grammar Points. */
+  suggested: boolean;
+  /** Whether they have a run of it with an answer, not completed. */
+  underWay: boolean;
+  /** The best score of their completed runs of it; null when none is. */
+  best: GrammarScore | null;
+};
+
 /** A Mixed Grammar Run just completed: its score, the best the Learner has of its group, and the XP (lá) it earned. */
 export type MixedGrammarRunCompleted = GrammarScore & { best: GrammarScore; xp: number };
 
@@ -38,9 +51,46 @@ export type MixedGrammarAnswerResult = GrammarAnswered & {
   completed: MixedGrammarRunCompleted | null;
 };
 
+/** Whether a Mixed Grammar Run may have an exercise, by its difficulty. */
+const isHardEnough = gte(schema.grammarExercise.difficulty, MIXED_RUN_MIN_DIFFICULTY);
+
 /** The Mixed Grammar Runs of Learners. */
 export function mixedGrammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
   return {
+    /**
+     * The groups the Learner can do a Mixed Grammar Run of now: those whose
+     * every Grammar Point has an exercise to draw. The suggested ones come
+     * first, each part in the catalogue's order.
+     */
+    async grammarMixes(learnerId: string): Promise<GrammarMixToDo[]> {
+      const [drawable, lessons, standings, bests, underWay] = await Promise.all([
+        db
+          .selectDistinct({ point: schema.grammarExercise.point })
+          .from(schema.grammarExercise)
+          .innerJoin(schema.grammarLesson, eq(schema.grammarLesson.id, schema.grammarExercise.lessonId))
+          .where(and(eq(schema.grammarLesson.state, "published"), isHardEnough)),
+        db
+          .select({ id: schema.grammarLesson.id, points: schema.grammarLesson.points })
+          .from(schema.grammarLesson)
+          .where(eq(schema.grammarLesson.state, "published")),
+        readGrammarStandings(db, learnerId),
+        readBestScores(db, learnerId),
+        readMixesUnderWay(db, learnerId),
+      ]);
+      const toDraw = new Set(drawable.map(({ point }) => point));
+      const completed = new Set(lessons.filter(({ id }) => standings.get(id)?.completed).flatMap(({ points }) => points));
+      const mixes = GRAMMAR_MIXES.filter(({ points }) => points.every((point) => toDraw.has(point))).map(
+        ({ code, name, points }) => ({
+          code,
+          name,
+          suggested: points.every((point) => completed.has(point)),
+          underWay: underWay.has(code),
+          best: bests.get(code) ?? null,
+        }),
+      );
+      return mixes.toSorted((a, b) => Number(b.suggested) - Number(a.suggested));
+    },
+
     /**
      * The Learner's Mixed Grammar Run of the group `code` not completed yet,
      * begun now when they have none, with exercises drawMixedExercises draws
@@ -74,7 +124,7 @@ export function mixedGrammarRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) 
             and(
               inArray(schema.grammarExercise.lessonId, lessons.map(({ id }) => id)),
               inArray(schema.grammarExercise.point, [...mix.points]),
-              gte(schema.grammarExercise.difficulty, MIXED_RUN_MIN_DIFFICULTY),
+              isHardEnough,
             ),
           );
         const banks = mix.points.map((point) => bank.filter((exercise) => exercise.point === point));
@@ -161,6 +211,16 @@ async function readBestScores(db: Db, learnerId: string): Promise<Map<string, Gr
     if (!best || better(score, best)) bests.set(mix!, score);
   }
   return bests;
+}
+
+/** The codes of the groups the Learner has a Mixed Grammar Run of with an answer, not completed. */
+async function readMixesUnderWay(db: Db, learnerId: string): Promise<Set<string | null>> {
+  const runs = await db
+    .selectDistinct({ mix: schema.grammarRun.mix })
+    .from(schema.grammarRun)
+    .innerJoin(schema.grammarAnswer, eq(schema.grammarAnswer.runId, schema.grammarRun.id))
+    .where(and(eq(schema.grammarRun.learnerId, learnerId), isNull(schema.grammarRun.completedAt)));
+  return new Set(runs.map(({ mix }) => mix));
 }
 
 /** The name of the Grammar Point `exercise` is about; null when it has none any more. */

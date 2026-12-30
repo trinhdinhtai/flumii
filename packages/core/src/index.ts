@@ -478,6 +478,7 @@ export { BANK_EXERCISES, FIRST_RUN_KINDS, RUN_EXERCISES } from "./grammar-draw";
 export { GrammarExerciseAnsweredError } from "./grammar-answer";
 export { GrammarRunCancelledError } from "./grammar-run";
 export type {
+  GrammarMixToDo,
   MixedGrammarAnswerResult,
   MixedGrammarRunCompleted,
   MixedGrammarRunToDo,
