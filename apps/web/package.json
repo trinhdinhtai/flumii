@@ -23,6 +23,7 @@
     "@flumii/db": "workspace:*",
     "@base-ui/react": "^1.9.0",
     "@google/genai": "^3.6.1",
+    "@vercel/analytics": "^2.0.1",
     "aws4fetch": "^1.0.20",
     "better-auth": "1.7.28",
     "class-variance-authority": "^0.7.1",
